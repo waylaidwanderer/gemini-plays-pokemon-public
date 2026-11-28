@@ -14,4 +14,5 @@
 - Bare grey factory floor triggers cave-style wild encounters (verified turn 555 at `(9, 17)`).
 - **Litwick** (Fire/Ghost, #052, Candle Pokémon) — Lv. 6 (caught male blue-flame variant, nicknamed **Charon**, turn 558; sent to PC Box 1).
 - **Slugma** (Fire, #041) — Lv. 8 (caught female, nicknamed **Hestia**, turn 565 at `(2, 19)`; sent to PC Box 1).
+- **Whismur** (Normal) — Lv. 6 (seen turn 583 on eastern lower floor).
 - Uncollected purple item ball visible at `(14, 15)` across partition.
