@@ -24,6 +24,7 @@
 ## PC Box 1
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest. (Temporarily boxed for Bastion's Fire Gym.)
 - **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire — Growlithe pre-evo) — Caught on Route 3 (turn 538).
+- **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame color variant) — Caught in Catsear Industrial Glassworks (turn 558).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -106,7 +107,9 @@
 - Ground floor has shafts of sunlight, moss, shattered glass shards, and indoor weed patches (check whether floor or weeds trigger wild encounters).
 
 ## Wild Encounters & Items
-- (Exploring)
+- Bare grey factory floor triggers cave-style wild encounters (verified turn 555 at `(9, 17)`).
+- **Litwick** (Fire/Ghost, #052, Candle Pokémon) — Lv. 6 (caught male blue-flame variant, nicknamed **Charon**, turn 558; sent to PC Box 1).
+- Uncollected purple item ball visible at `(14, 15)` across partition.
 
 
 <hr>
