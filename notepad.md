@@ -13,20 +13,20 @@
 - Big Bro discovered the PokéBall belongs to **Edelweiss Labs** (Edelweiss City). Received **Pokédex**, **Potions**, and **PokéBalls** from Mom & Big Bro, and permission to journey.
 - Big Bro suggested visiting his friend **Bastion**, Gym Leader of **Catsear City**, first (and calling Big Bro via **payphone** to update Pokédex progress!).
 
-## Party
-- **Shellie** (Shellos ♀, #160, Lv. 8, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 31, Atk 13, Def 14, SpA 15, SpD 16, Spe 11 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
+## Party (Anti-Fire Lineup for Catsear Gym)
 - **Caspian** (Mishimizu ♂, #007, Lv. 10, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 32, Atk 18, Def 16, SpA 16, SpD 17, Spe 19 | Moves: Scratch, Growl, Assist, Water Gun.
+- **Shellie** (Shellos ♀, #160, Lv. 8, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 31, Atk 13, Def 14, SpA 15, SpD 16, Spe 11 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 8, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 28, Atk 14, Def 14, SpA 17, SpD 16, Spe 12 | Moves: Peck, Sand Attack, Foresight, Sing.
+- **Ares** (Scraggy ♂, #050, Lv. 6, Dark/Fighting) — Ability: Moxie | Stats: HP 22, Atk 15, Def 14, SpA 10, SpD 13, Spe 11 | Moves: Leer, Low Kick, Sand Attack.
+- **Hestia** (Slugma ♀, #041, Lv. 8, Fire) — Ability: Flame Body | Stats: HP 26, Atk 12, Def 12, SpA 18, SpD 12, Spe 8 | Moves: Yawn, Smog, Ember, Rock Throw.
+- **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire, holding Rawst Berry) — Nature: Knavish | Ability: Flash Fire | Stats: HP 23, Atk 14, Def 9, SpA 14, SpD 11, Spe 12 | Moves: Ember, Leer, Charm.
+
+## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
 - **Helios** (Kernut ♂, #012, Lv. 9, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 26, Atk 8, Def 14, SpA 10, SpD 15, Spe 12 | Moves: GrassWhistle, Growth, Absorb, Ingrain.
 - **Electra** (Joltik ♀, #019, Lv. 7, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 24, Atk 13, Def 12, SpA 13, SpD 12, Spe 14 | Moves: Absorb, String Shot, ThunderShock, Fury Cutter.
-
-## PC Box 1
-- **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest. (Temporarily boxed for Bastion's Fire Gym.)
-- **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire — Growlithe pre-evo) — Caught on Route 3 (turn 538).
-- **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame color variant) — Caught in Catsear Industrial Glassworks (turn 558).
-- **Hestia** (Slugma ♀, #041, Lv. 8, Fire) — Caught in Catsear Industrial Glassworks (turn 565).
-- **Ares** (Scraggy ♂, #050, Lv. 6, Dark/Fighting) — Caught in Catsear Industrial Glassworks in Nest Ball (turn 602).
+- **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest.
+- **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame variant) — Ability: Flame Body | Stats: HP 22, Atk 8, Def 12, SpA 13, SpD 12, Spe 8 | Moves: Ember, Astonish, Smog.
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
