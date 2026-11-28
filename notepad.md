@@ -5085,7 +5085,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon, Flygon, Altaria & Ace Salamence DEFEATED! Drake Full Restore consumed on Kingdra Lv 53 (~70% HP). Cash: ¥17,274. 3 Revives in Bag. SAGE Lv 92 (137/274 HP).
+- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon, Flygon, Altaria & Ace Salamence DEFEATED! Delivering final Quick Attack to finish Kingdra Lv 53 (red HP)! Cash: ¥17,274. 3 Revives in Bag. SAGE Lv 92 (137/274 HP).
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (27/30). Status: OK (Revived to 137/274 HP!).
