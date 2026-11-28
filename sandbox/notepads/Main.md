@@ -37,3 +37,4 @@
 - `Locations/Routes1and2.md`: Routes 1 & 2 landmarks, Berry trees, wild encounters, and trainers.
 - `Locations/CatsearCity.md`: Catsear City map, Pokémon Center, Mart, Post Office, payphone, and Bastion's Gym.
 - `Locations/Route3.md`: Route 3 landmarks, Apricorns, wild encounters, trainers, and Old Glassworks Factory.
+- `Locations/Glassworks.md`: Catsear Industrial Glassworks interior map, Bastion's Flint & Steel quest, items, and encounters.
