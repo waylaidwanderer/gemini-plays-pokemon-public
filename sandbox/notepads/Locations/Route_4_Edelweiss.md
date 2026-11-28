@@ -2,6 +2,7 @@
 
 ## Connections
 - **North Connection (`(13, 0)-(16, 0)`):** Seamless transition back to **Catsear City** (`(28, 41)-(30, 41)`).
+- **Route 4 -> Route 5 South Connection (`(14..17, 52) -> (10..13, 0)`):** Seamless transition from southern Route 4 into northern **Route 5** (`Verified Turn 732`).
 
 ## Landmarks, Trainers, Items, & Encounters (Exploration In Progress)
 - **Northern Entrance Signpost `(12, 2)` (Verified Turn 649):** `-Routes 4, 5 & 6- The Elder's Climb`.
