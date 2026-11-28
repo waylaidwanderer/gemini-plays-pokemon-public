@@ -339,7 +339,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` consumed in Bastion boss fight)
-- **Stats (Lv11, Turn 444):** HP 33/33 | Atk 16 | Def 18 | SpA 19 | SpD 18 | Spe 23
+- **Stats (Lv12, Turn 600):** HP 35/35 | Atk 17 | Def 20 | SpA 21 | SpD 20 | Spe 24
 - **Current Moves (FULL 4 SLOTS):**
   - `Constrict` (Normal, Physical, **40 BP** [buffed in Monomyth, Verified Turn 427!], 35 PP — 10% chance to lower foe Speed)
   - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445 over `Leer`!)
