@@ -24,6 +24,7 @@
 - **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire — Growlithe pre-evo) — Caught on Route 3 (turn 538).
 - **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame color variant) — Caught in Catsear Industrial Glassworks (turn 558).
 - **Hestia** (Slugma ♀, #041, Lv. 8, Fire) — Caught in Catsear Industrial Glassworks (turn 565).
+- **Ares** (Scraggy ♂, #050, Lv. 6, Dark/Fighting) — Caught in Catsear Industrial Glassworks in Nest Ball (turn 602).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
