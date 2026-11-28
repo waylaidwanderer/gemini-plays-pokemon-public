@@ -384,8 +384,8 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv11, Turn 637):** HP 30/30 | Atk 19 | Def 15 | SpA 16 | SpD 17 | Spe 14
-- **Current Moves (FULL 4 SLOTS):**
+- **Stats (Lv12, Turn 698):** HP 32/32 | Atk 21 | Def 16 | SpA 17 | SpD 18 | Spe 15
+- **Current Moves (FULL 4 SLOTS — `Constrict` & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `String Shot` (Bug, 40 PP)
   - `Poison Sting` (Poison, 35 PP — learned Lv3)
@@ -394,11 +394,11 @@
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
 - **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex):** *"Resting up is key to its evolution."* (Use `Rest` in battle / level up after `Rest`!)
+- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661 & 703):** *"Resting up is key to its evolution."* Ending a battle `SLP` from `Rest` at Lv10 (`Turn 661`) and leveling up Lv10 -> Lv11 while `SLP` from `Rest` (`Turn 703`, 0 `B` presses) did NOT evolve `Cozycoon` into `Serenight` yet; likely requires either a higher level threshold (`>= Lv12–15`) while `SLP` or multiple cumulative `Rest` uses.
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv10 Evolved, Turn 645):** HP 32/32 | Atk 9 | Def 18 | SpA 20 | SpD 18 | Spe 13
+- **Stats (Lv11, Turn 701):** HP 34/34 (currently `SLP`) | Atk 10 | Def 20 | SpA 21 | SpD 19 | Spe 14
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
