@@ -439,16 +439,19 @@
      - `Tackle` (Normal, Physical — `34 / 35` PP; dealt `8` dmg to `Athena` on Round 6)
    - **Next Tactical Sequence:** `Athena` (`5/25` HP) goes for `Sand Attack` #3 (`40%` dodge -> `-3` Accuracy!); when `Athena` goes down, `Psyche` (`25/25` HP) enters FREE for `String Shot` (`-2 Speed`) + `Struggle Bug` (`-1 SpA`), backed by `Anansi` (`25/25` HP, `String Shot` / `Infestation`) and `Seraph` (`16/33` HP + `1x Fresh Water` reserved!).
 
-## Rematch Live Tracker — Phase 2 (`Numel` Lv12 LAST POKÉMON — LOCKED ON FIELD!)
-- **Boomboom Lv9:** **DEFEATED FIRST** (`0 / 4` items used! All 6 party Pokémon alive!).
-- **Numel (♂) — Lv12:** Ability **`Simple` CONFIRMED** (`"Foe Numel's Sp. Atk harshly fell!"` on `Struggle Bug`! Every stat drop is DOUBLED: currently **`-4 Accuracy` [`43%` hit rate], `-4 Speed`, `-4 Sp. Atk`**, and `Focus Energy` gave `+4` crit)!
-- **Execution Sequence:**
-  1. [DONE] Pivoted `Seraph` -> `Athena` (`0` dmg `Magnitude`).
-  2. [DONE] `Athena` tanked `Incinerate` (`16` dmg -> `11/27` HP) & landed **`Sand Attack` #1 (`-1 Acc` = `75%` PERMANENT!)**.
-  3. [DONE] Pivoted `Athena` -> `Seraph` (`9/33` HP) -> `Demeter` (`Magnitude` MISSED — `27/27` HP!).
-  4. [NOW] Use `Potion` #1 (`1 / 4` items) on benched `Athena` `(2, 1)` (`11 -> 27/27` HP)!
-  5. `Athena` enters at `27/27` HP -> lands **`Sand Attack` #2 (`-2 Acc` = `60%` PERMANENT!)** + attempts `Sand Attack` #3 (`-3 Acc` = `50%` PERMANENT!).
-  6. `Electra` (`15` Spe!) / `Psyche` (`27/27` HP) land **`String Shot` (`-2 Speed` PERMANENT!)** + `Struggle Bug` (`-1 SpA` PERMANENT!) + `Rest`, backed by `Anansi` (`Infestation` + `Absorb`) and `Seraph` (`+ Potion` #2 / `Oran Berry`)!
+## Attempt #3 — Zero-Item `Simple` + `Screech` (`-4 Defense`) 2HKO Checkmate!
+- **Key Breakthrough (Turns 542–546):** `Numel` Lv12 has **`Simple`** (doubles all stat stage changes!) + `Oran Berry`!
+  - 1x `Sand Attack` = **`-2 Accuracy` (`60%` hit rate)**!
+  - 1x `String Shot` = **`-4 Speed` (`~5` Speed — slower than EVERY party member!)**!
+  - 1x `Electra` **`Screech`** = **`-4 Defense` (`0.33x` Def = `3.0x` Physical damage taken!)** -> `Athena`'s `Peck` (`24` dmg) + `Seraph`'s `Constrict` (`22` dmg) = **`46` damage (guaranteed 2HKO through `Oran Berry` before `Numel` ever attacks `Seraph`!)**!
+- **Exact Turn-by-Turn Execution:**
+  1. **Lead `Electra` Lv8 (`26/26` HP)** vs `Boomboom` Lv9 -> `ThunderShock` #1 (`Electra` survives `Ember` at ~`5/26` HP).
+  2. **SAVE `Electra`!** Pivot `Electra` -> `Seraph` Lv11 (`33 -> 30/33` HP) -> KO `Boomboom` Lv9 FIRST with `Ember`!
+  3. `Numel` Lv12 enters LAST -> pivot `Seraph` -> **`Athena` Lv8 (`27/27` HP)** on `Magnitude` (`0` dmg).
+  4. `Athena` uses **`Sand Attack` #1** (`Simple` -> **`-2 Accuracy` [`60%`]**; `Athena` tanks `Incinerate` at `~11/27` HP).
+  5. **SAVE `Athena` (`11/27` HP) FOR `PECK` FINISHER!** Pivot `Athena` -> `Seraph` (`Incinerate` ~`6` dmg) -> pivot `Seraph` -> **`Anansi` Lv9 (`27/27` HP)** (backed by `Demeter` `27/27` & `Psyche` `27/27`!) on `Magnitude` -> land **1x `String Shot` (`Simple` -> `-4 Speed` [`5` Spe]!)**.
+  6. Once `String Shot` lands and active bug/grass faints -> send **`Electra` (`15` Spe > `5` Spe, `Unnerve` blocks `Numel`'s `Oran Berry`!)** -> **`Screech` (`Simple` -> `-4 Defense`!)**!
+  7. **`Athena` (`12` Spe > `5` Spe) `Peck` (`~24` dmg)** + **`Seraph` (`23` Spe > `5` Spe) `Constrict` (`~22` dmg)** = **INSTANT VICTORY**!
 
 
 <hr>
