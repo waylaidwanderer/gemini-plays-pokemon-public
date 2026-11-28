@@ -341,11 +341,11 @@
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` consumed in Bastion boss fight)
 - **Stats (Lv12, Turn 600):** HP 35/35 | Atk 17 | Def 20 | SpA 21 | SpD 20 | Spe 24
-- **Current Moves (FULL 4 SLOTS):**
-  - `Constrict` (Normal, Physical, **40 BP** [buffed in Monomyth, Verified Turn 427!], 35 PP — 10% chance to lower foe Speed)
-  - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445 over `Leer`!)
-  - `Wrap` (Normal, 20 PP)
-  - `Ember` (Fire, Special, 25 PP — learned Lv8 on Turn 180!)
+- **Current Moves (FULL 4 SLOTS — `Constrict` & `Leer` available at Move Relearner):**
+  - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
+  - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445)
+  - `Wrap` (Normal, Physical, 15 BP, 20 PP — traps foe for 1/8 Max HP/turn)
+  - `Ember` (Fire, Special, 40 BP STAB, 25 PP — high-PP STAB for route attrition; learned Lv8 on Turn 180)
 
 ## 2. Anansi — Spinarak (♂) — (#017)
 - **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
