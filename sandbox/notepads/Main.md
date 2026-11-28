@@ -15,7 +15,7 @@
 - **Caspian** (Mishimizu ♂, #007, Lv. 9, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 29, Atk 16, Def 15, SpA 15, SpD 15, Spe 17 | Moves: Scratch, Growl, Assist, Water Gun.
 - **Ariadne** (Spinarak ♀, #017, Lv. 8, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 25, Atk 16, Def 11, SpA 13, SpD 13, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Stats: HP 22, Atk 9, Def 10, SpA 12, SpD 11, Spe 12 | Moves: Struggle Bug, String Shot, Rest.
-- **Orpheus** (Leonte ♂, #015, Lv. 7, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 26, Atk 13, Def 13, SpA 15, SpD 15, Spe 11 | Moves: Peck, Sand Attack, Foresight.
+- **Orpheus** (Leonte ♂, #015, Lv. 7, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 26, Atk 13, Def 13, SpA 15, SpD 15, Spe 11 | Moves: Peck, Sand Attack, Foresight, Sing.
 - **Helios** (Kernut ♂, #012, Lv. 7, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 22, Atk 8, Def 12, SpA 9, SpD 13, Spe 10 | Moves: Bide, Growth, Absorb, Ingrain.
 - **Electra** (Joltik ♀, #019, Lv. 5, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 20, Atk 11, Def 10, SpA 11, SpD 10, Spe 11 | Moves: Absorb, String Shot, ThunderShock.
 
