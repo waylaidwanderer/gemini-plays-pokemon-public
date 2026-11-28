@@ -16,8 +16,9 @@
 - **Boomboom Lv9:** **DEFEATED FIRST** (`0 / 4` items used! All 6 party Pokémon alive!).
 - **Numel (♂) — Lv12:** Entering at `100%` HP as Bastion's **final Pokémon** (CANNOT switch out to clear stat drops!).
 - **Execution Sequence:**
-  1. Pivot `Seraph` `(0, 0)` -> `Athena` `(2, 1)` (`27/27` HP, `16` SpD) on `Magnitude` (`0` dmg).
-  2. `Athena` tanks `Incinerate` (`~17` dmg -> `10/27` HP) and lands `Sand Attack` #1 (`-1 Acc` = `75%`).
-  3. Pivot `Athena` -> `Seraph` (`~6` dmg) -> `Electra` `(2, 0)` (`3/26` HP fodder) on `Magnitude`, send `Demeter`, use `Potion` #1 (`1 / 4` items) on benched `Athena` (`10 -> 27/27` HP).
-  4. `Athena` enters FREE at `27/27` HP -> lands `Sand Attack` #2 (`-2 Acc` = `60%`) + attempts `Sand Attack` #3 (`-3 Acc` = `50%`).
-  5. `Psyche` (`27/27` HP) lands `String Shot` (`-2 Speed` PERMANENT!) + `Struggle Bug` (`-1 SpA` PERMANENT!) + `Rest`, backed by `Anansi` (`Infestation` + `Absorb`) and `Seraph` (`+ Potion` #2 / `Oran Berry`)!
+  1. [DONE] Pivoted `Seraph` -> `Athena` (`0` dmg `Magnitude`).
+  2. [DONE] `Athena` tanked `Incinerate` (`16` dmg -> `11/27` HP) & landed **`Sand Attack` #1 (`-1 Acc` = `75%` PERMANENT!)**.
+  3. [DONE] Pivoted `Athena` -> `Seraph` (`9/33` HP) -> `Demeter` (`Magnitude` MISSED — `27/27` HP!).
+  4. [NOW] Use `Potion` #1 (`1 / 4` items) on benched `Athena` `(2, 1)` (`11 -> 27/27` HP)!
+  5. `Athena` enters at `27/27` HP -> lands **`Sand Attack` #2 (`-2 Acc` = `60%` PERMANENT!)** + attempts `Sand Attack` #3 (`-3 Acc` = `50%` PERMANENT!).
+  6. `Electra` (`15` Spe!) / `Psyche` (`27/27` HP) land **`String Shot` (`-2 Speed` PERMANENT!)** + `Struggle Bug` (`-1 SpA` PERMANENT!) + `Rest`, backed by `Anansi` (`Infestation` + `Absorb`) and `Seraph` (`+ Potion` #2 / `Oran Berry`)!
