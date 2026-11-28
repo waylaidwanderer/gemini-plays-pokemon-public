@@ -22,8 +22,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27561, Attempt 19)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27601, Attempt 19)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27653, Attempt 19)!
-    - [ ] Elite Four Member #4 Drake (Active Attempt 19!)
-    - [ ] Champion Wallace
+    - [x] Elite Four Member #4 Drake DEFEATED (Turn 27746, Attempt 19)!
+    - [ ] Champion Wallace (Active Attempt 19!)
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -94,7 +94,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 91 Sceptile ♂): 100% restored upon whiteout! Stats: Max HP 272, Atk 203, Def 147, SpA 221, SpD 198, Spe 267. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 
 ## Elite Four Attempt 19 (Active)
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! SAGE Lv 92 (71/274 HP, Overgrow ACTIVE!). Cash: ¥17,274. 5 Revives in Bag. Advancing to Room 4 Drake!
+- Status: Attempt 19 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia & Drake CONQUERED! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (137/274 HP). Advancing to CHAMPION WALLACE!
 - Immediate Plan:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
@@ -102,6 +102,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥6,874)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Cash: ¥11,974)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Cash: ¥17,274, Turn 27653)!
-  7. [ ] Defeat Drake in Room 4 (Active Attempt 19!)
+  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Cash: ¥22,774, Turn 27746)!
   - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi. Drake Full Restore consumed on Kingdra Lv 53 at critical red HP (Turn 27736).
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!

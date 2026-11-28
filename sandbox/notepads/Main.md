@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon, Flygon, Altaria & Ace Salamence DEFEATED! Delivering final Quick Attack to finish Kingdra Lv 53 (red HP)! Cash: ¥17,274. 3 Revives in Bag. SAGE Lv 92 (137/274 HP).
+- Status: Attempt 19 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia & Drake CONQUERED! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (137/274 HP). Advancing to CHAMPION WALLACE!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (27/30). Status: OK (Revived to 137/274 HP!).
+1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (26/30). Status: OK (Revived to 137/274 HP!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificed to Walrein).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 0/41. Status: FNT (Sacrificed to Walrein).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificed to Altaria).
@@ -22,7 +22,7 @@
 - Revive x3 (4 consumed for Sacrificial Revives on SAGE, 3 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥17,274 (won ¥5,300 from Glacia)
+- Money: ¥22,774 (won ¥5,500 from Drake)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -33,8 +33,8 @@
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27561, Attempt 19)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27601, Attempt 19)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27653, Attempt 19)!
-    - [ ] Elite Four Member #4 Drake (Active Attempt 19!)
-    - [ ] Champion Wallace
+    - [x] Elite Four Member #4 Drake DEFEATED (Turn 27746, Attempt 19)!
+    - [ ] Champion Wallace (Active Attempt 19!)
 
 ## Engine / Harness Mechanics Verified
 - Grudge Target Absorption Proof (Turn 27589-27591): When Banette #1 used Grudge upon fainting, KOing it with Bullet Seed caused Grudge to wipe Bullet Seed (0/30 PP), completely protecting physical Aerial Ace (10/20 PP) for Wallace's Ludicolo!

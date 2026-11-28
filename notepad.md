@@ -332,8 +332,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27561, Attempt 19)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27601, Attempt 19)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27653, Attempt 19)!
-    - [ ] Elite Four Member #4 Drake (Active Attempt 19!)
-    - [ ] Champion Wallace
+    - [x] Elite Four Member #4 Drake DEFEATED (Turn 27746, Attempt 19)!
+    - [ ] Champion Wallace (Active Attempt 19!)
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -404,7 +404,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 91 Sceptile ♂): 100% restored upon whiteout! Stats: Max HP 272, Atk 203, Def 147, SpA 221, SpD 198, Spe 267. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 
 ## Elite Four Attempt 19 (Active)
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! SAGE Lv 92 (71/274 HP, Overgrow ACTIVE!). Cash: ¥17,274. 5 Revives in Bag. Advancing to Room 4 Drake!
+- Status: Attempt 19 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia & Drake CONQUERED! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (137/274 HP). Advancing to CHAMPION WALLACE!
 - Immediate Plan:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
@@ -412,7 +412,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥6,874)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Cash: ¥11,974)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Cash: ¥17,274, Turn 27653)!
-  7. [ ] Defeat Drake in Room 4 (Active Attempt 19!)
+  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Cash: ¥22,774, Turn 27746)!
   - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi. Drake Full Restore consumed on Kingdra Lv 53 at critical red HP (Turn 27736).
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!
 
@@ -5085,10 +5085,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon, Flygon, Altaria & Ace Salamence DEFEATED! Delivering final Quick Attack to finish Kingdra Lv 53 (red HP)! Cash: ¥17,274. 3 Revives in Bag. SAGE Lv 92 (137/274 HP).
+- Status: Attempt 19 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia & Drake CONQUERED! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (137/274 HP). Advancing to CHAMPION WALLACE!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (27/30). Status: OK (Revived to 137/274 HP!).
+1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (26/30). Status: OK (Revived to 137/274 HP!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificed to Walrein).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 0/41. Status: FNT (Sacrificed to Walrein).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificed to Altaria).
@@ -5104,7 +5104,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x3 (4 consumed for Sacrificial Revives on SAGE, 3 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥17,274 (won ¥5,300 from Glacia)
+- Money: ¥22,774 (won ¥5,500 from Drake)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5115,8 +5115,8 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27561, Attempt 19)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27601, Attempt 19)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27653, Attempt 19)!
-    - [ ] Elite Four Member #4 Drake (Active Attempt 19!)
-    - [ ] Champion Wallace
+    - [x] Elite Four Member #4 Drake DEFEATED (Turn 27746, Attempt 19)!
+    - [ ] Champion Wallace (Active Attempt 19!)
 
 ## Engine / Harness Mechanics Verified
 - Grudge Target Absorption Proof (Turn 27589-27591): When Banette #1 used Grudge upon fainting, KOing it with Bullet Seed caused Grudge to wipe Bullet Seed (0/30 PP), completely protecting physical Aerial Ace (10/20 PP) for Wallace's Ludicolo!
