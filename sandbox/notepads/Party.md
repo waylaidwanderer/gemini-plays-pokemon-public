@@ -9,7 +9,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** `Oran Berry` (re-equipped Turn 628)
+- **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
 - **Stats (Lv13, Turn 659):** HP 37/37 | Atk 18 | Def 21 | SpA 22 | SpD 21 | Spe 26
 - **Current Moves (FULL 4 SLOTS — `Constrict` & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)

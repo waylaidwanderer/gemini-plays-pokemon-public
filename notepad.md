@@ -251,7 +251,7 @@
   - **Wild Encounters (`(17..27, 7..15)` Tall Grass):** `Pineco` Lv8 (`#062`, `Sturdy`, moves: `Protect`, `Tackle` — caught & nicknamed **`Aegis`** on Turn 669), `Swirlix` Lv7 (`Fairy`).
 - **Central Bend (`y=12..19`):**
   - **Item Ball at `(27, 15)` (hidden in tall grass):** **1x Potion** (collected Turn 675).
-  - **School Kid Cayden `(19, 13)` (rotating Trainer) — DEFEATED Turn 681:** 1 Pokémon — `Whismur` ♀ Lv8. Beside grass field `(20..27, 11..15)`.
+  - **School Kid Cayden `(19, 13)` (rotating Trainer) — DEFEATED Turn 684:** 2 Pokémon — `Whismur` ♀ Lv8 + `Ravond` ♂ Lv8 (Original Fakemon, knows **`Covet`** — steals held items!). Beside grass field `(20..27, 11..15)`.
   - Southern steps at `(21, 19)-(22, 19)`.
   - Main path continues south along `x=9..11`.
 
@@ -363,7 +363,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** `Oran Berry` (re-equipped Turn 628)
+- **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
 - **Stats (Lv13, Turn 659):** HP 37/37 | Atk 18 | Def 21 | SpA 22 | SpD 21 | Spe 26
 - **Current Moves (FULL 4 SLOTS — `Constrict` & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
