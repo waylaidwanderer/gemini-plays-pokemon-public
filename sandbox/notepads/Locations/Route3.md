@@ -13,7 +13,8 @@
 
 ## Wild Encounters Observed
 - **Leonte** (Flying/Ground, #015) — Lv. 4 (seen turn 469).
-- **Minccino** (Normal, #030, Chinchilla Pokémon) — Lv. 5 (caught female, nicknamed **Lyra**, turn 476; knows BabyDollEyes; sent to PC Box — ready for the Catsear City **Shellos** trade at `(29, 24)`!).
+- **Minccino** (Normal, #030, Chinchilla Pokémon) — Lv. 5 (caught female, nicknamed **Lyra**, turn 476; knows BabyDollEyes; traded for **Shellie** the North Athanto Shellos at Catsear City `(29, 24)` on turn 523!).
+- **Puddipup** (Fire, #078, Puppy Pokémon — Growlithe pre-evolution!) — Lv. 6 (caught male, nicknamed **Vulcan**, turn 538; knows Charm; sent to PC Box 1).
 
 ## Trainers
 - **PKMN Trainer Monty** (`(5, 18)` cutscene, defeated turn 443–450): Marmroot ♂ Lv. 6 (pure Grass; Tackle, Growl); prize ₽120.

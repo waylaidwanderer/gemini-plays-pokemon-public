@@ -21,6 +21,7 @@
 
 ## PC Box 1
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest. (Temporarily boxed for Bastion's Fire Gym.)
+- **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire — Growlithe pre-evo) — Caught on Route 3 (turn 538).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
