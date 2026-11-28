@@ -278,7 +278,9 @@
 - **Northern Entrance (`(10..13, 0)`):** Seamless transition south from Route 4 `(14..17, 52)` (giant sunflowers like `(14, 6)` are solid decorative tiles).
 - **Northwest Fork (`x=4..11, y=10..18`):**
   - **Black Apricorn Tree at `(4, 13)`:** Collected `1x Blk. Apricorn` on Turn 736.
-  - **Bug Catcher Isaac `(8, 17 -> 8, 15)` — DEFEATED Turn 744:** 3 Pokémon — `Combee` ♂ Lv8 + `Pineco` ♀ Lv9 (`Sturdy`, `Protect`, `Tackle`) + `Combee` ♀ Lv8.
+  - **Bug Catcher Isaac `(8, 17 -> 8, 15)` — DEFEATED Turn 744:** 3 Pokémon — `Combee` ♂ Lv8 + `Pineco` ♀ Lv9 (`Sturdy`, `Protect`, `Tackle`) + `Combee` ♀ Lv8; prize `¥72`.
+  - **Berry Patch `(14..17, 16)` (Harvested Turn 746):** `(14, 16)` = `2x Aspear Berry`, `(17, 16)` = `3x Nanab Berry`.
+  - **Eastern Staircase `(18, 18)-(18, 20)`:** Climbs onto fenced plateau `(19, 19)+`.
 
 
 <hr>
