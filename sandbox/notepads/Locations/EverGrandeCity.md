@@ -35,7 +35,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. Altaria Lv 54 (Dragon Dance, Double-Edge, Aerial Ace) - SAGE 253 Spe naturally outspeeds even at +2 Dragon Dance!
   4. Salamence Lv 55 (Ace, Intimidate, Dragon Claw, Flamethrower) - Facade sweep; Sacrificial Revive if needed.
   5. Kingdra Lv 53 (Hydro Pump, Body Slam, Smokescreen) - Facade / Overgrow Bullet Seed. Prize: ¥5,500.
-- Champion Wallace (Water): Lead Wailord Lv 57 (Bullet Seed OHKO), Whiscash Lv 56 (Bullet Seed 4x OHKO), Ludicolo Lv 56 (Aerial Ace 2x OHKO), Tentacruel Lv 55 & Gyarados Lv 56 (Facade/Bullet Seed), Milotic Lv 58 Ace (Overgrow Bullet Seed 2x KO). Preserve 3+ Bullet Seed PP for Wallace!
+- Champion Wallace (Water): SAGE enters with Bullet Seed (0/30 PP) and Facade (0/20 PP) exhausted. Strategy: Quick Attack (26/30 PP) handles Wailord, Tentacruel, Whiscash, and Gyarados. Reserve Aerial Ace (1/20 PP) exclusively for Ludicolo (Water/Grass, 2x Super Effective, ignores Double Team!). SAGE (270 Spe, 200 SpD) outspeeds whole team and easily survives Milotic/Wailord non-STAB Ice Beams (~34 dmg). Use Guava Lv 30 for Sacrificial Revives (3 Revives intact) to reset Intimidate and restore SAGE to 137 HP.
 
 ## Elite Four Attempt 14 (Archived Turn 26967)
 - Status: Concluded via whiteout at Drake's Ace Salamence (~15% HP).
