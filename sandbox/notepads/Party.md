@@ -61,7 +61,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv8, Turn 523):** HP 26/26 | Atk 12 | Def 13 | SpA 14 | SpD 14 | Spe 15
+- **Stats (Lv9, Turn 553):** HP 28/28 | Atk 13 | Def 14 | SpA 15 | SpD 15 | Spe 16
 - **Current Moves (FULL 4 SLOTS):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `String Shot` (Bug, Status, 40 PP)
@@ -77,7 +77,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv8, Turn 506):** HP 27/27 | Atk 12 | Def 14 | SpA 15 | SpD 16 | Spe 12
+- **Stats (Lv9, Turn 553):** HP 29/29 | Atk 13 | Def 16 | SpA 17 | SpD 17 | Spe 13
 - **Current Moves (FULL 4 SLOTS):**
   - `Peck` (Flying, Physical, 35 PP — boosted by STAB + `Sharp Beak`)
   - `Sand Attack` (Ground, Status, 15 PP — lowers foe Accuracy)
