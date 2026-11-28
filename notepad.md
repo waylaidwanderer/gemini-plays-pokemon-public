@@ -14,12 +14,15 @@
 - Big Bro suggested visiting his friend **Bastion**, Gym Leader of **Catsear City**, first (and calling Big Bro via **payphone** to update Pokédex progress!).
 
 ## Party
+- **Shellie** (Shellos ♀, #160, Lv. 5, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 23, Atk 10, Def 10, SpA 11, SpD 12, Spe 9 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
 - **Caspian** (Mishimizu ♂, #007, Lv. 9, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 29, Atk 16, Def 15, SpA 15, SpD 15, Spe 17 | Moves: Scratch, Growl, Assist, Water Gun.
-- **Ariadne** (Spinarak ♀, #017, Lv. 8, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 25, Atk 16, Def 11, SpA 13, SpD 13, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
-- **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Stats: HP 22, Atk 9, Def 10, SpA 12, SpD 11, Spe 12 | Moves: Struggle Bug, String Shot, Rest.
 - **Orpheus** (Leonte ♂, #015, Lv. 7, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 26, Atk 13, Def 13, SpA 15, SpD 15, Spe 11 | Moves: Peck, Sand Attack, Foresight, Sing.
+- **Ariadne** (Spinarak ♀, #017, Lv. 8, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 25, Atk 16, Def 11, SpA 13, SpD 13, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
 - **Helios** (Kernut ♂, #012, Lv. 8, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 24, Atk 8, Def 13, SpA 9, SpD 14, Spe 11 | Moves: GrassWhistle, Growth, Absorb, Ingrain.
 - **Electra** (Joltik ♀, #019, Lv. 6, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 22, Atk 12, Def 11, SpA 12, SpD 11, Spe 13 | Moves: Absorb, String Shot, ThunderShock.
+
+## PC Box 1
+- **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest. (Temporarily boxed for Bastion's Fire Gym.)
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -51,14 +54,14 @@
 - `(23, 5)`: **Post Office** (`POST` building; contains a PC and the main hub for Friend Code multiplayer activities — requires a PokéNav).
 - **Pokémon Center:** `(29, 17)` (east side below stairs at `(32..34, 11)`).
   - **1F Fisherman NPC `(11, 13)`:** Says his buddy hangs around **Route 7** and might loan us a **fishing rod** if we make it out there.
-  - **1F West Side Counter `(1, 14..15)`:** **Name Rater** `(1, 14)` and **Move Relearner** `(1, 15)`!
+  - **1F West Side Counter `(1, 14..15)`:** **Name Rater** `(1, 14)` and **FREE Move Relearner** `(1, 15)` (no Heart Scale needed!).
   - **2F Mezzanine Poké Mart:** PokéBall (₽200), Heal Ball (₽300), Potion (₽300), Antidote (₽100), Paralyze Heal (₽250), Awakening (₽300), Escape Rope (₽550), Repel (₽350).
 - **Catsear Gym (Leader Bastion):** `(20, 17)` (just west of Pokémon Center; sign `(24, 17)`: *"Leader: Bastion — The Scorching Hot Craftsman!"* → Fire-type Gym! Doors currently locked until we find Bastion/Monty on Route 3).
 - **Payphone (Call Big Bro):** (Locating)
 
 ## NPCs & Notes
 - **Willow `(32, 17)` (outside Pokémon Center):** Learned our starters are from Edelweiss Labs. Says the Gym Leader would know how to find Edelweiss Labs, and **Monty is already on Route 3** trying to find the Gym Leader!
-- **In-Game Trade `(29, 24)` (Flower Garden south of Pokémon Center):** Offers **Shellos** (from North Athanto) in exchange for a **Minccino**! Keep an eye out for wild Minccino on Route 3!
+- **In-Game Trade `(29, 24)` (Flower Garden south of Pokémon Center):** COMPLETED (turn 523) — traded Minccino (**Lyra**) for North Athanto **Shellos** (**Shellie**, ♀ Lv. 5, Water, Sticky Hold, Water Gun / Mud-Slap / Mud Sport / Harden).
 - **Houses Visited:**
   - `(12, 25)`: Cosmic Pokémon TV show couple (flavor).
   - `(22, 35)`: Retired owner of the **old glassworks on the edge of town** — says **Bastion** was his apprentice back in the day!
