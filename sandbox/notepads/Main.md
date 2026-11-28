@@ -3,15 +3,15 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Lead Wailord Lv 57 (~30% HP). Guava Lv 30 deployed! Opening Bag to Revive SAGE to 137 HP. Cash: ¥22,774. 3 Revives in Bag.
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Lead Wailord Lv 57 (~30% HP). SAGE Revived to 137/274 HP! Guava sacrificed. Cash: ¥22,774. 2 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 0/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (21/30). Status: FNT (Awaiting Sacrificial Revive vs Wailord).
+1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (21/30). Status: OK (Revived to 137/274 HP!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificed to Walrein).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 0/41. Status: FNT (Sacrificed to Walrein).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificed to Altaria).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash (40/40), Charm (20/20), Encore (5/5). HP: 0/42. Status: FNT (Sacrificed to Salamence).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf (25/25), Stomp (20/20), Sweet Scent (20/20), Fly (15/15). HP: 101/101. Status: OK.
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf (25/25), Stomp (20/20), Sweet Scent (20/20), Fly (15/15). HP: 0/101. Status: FNT (Sacrificed to Wailord).
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x3 (4 consumed for Sacrificial Revives on SAGE, 3 remaining!)
+- Revive x2 (5 consumed for Sacrificial Revives on SAGE, 2 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥22,774 (won ¥5,500 from Drake)
@@ -101,3 +101,5 @@
 - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 dropped to ~45% HP by Facade (Turn 27686). Sacrificial Revive initiated via Cobalu Lv 18.
 - Drake Full Restore Depletion (Turn 27736 Discovery): Drake used Full Restore on Kingdra Lv 53 when it dropped to ~10-15% HP, forfeiting Kingdra's turn to heal.
 - Wallace Full Restore Depletion (Turn 27770 Discovery): Champion Wallace used Full Restore on lead Wailord Lv 57 when it dropped to ~10-15% HP, forfeiting Wailord's turn to heal.
+- Party Medicine Targeting with 4 Fainted Anchors (Turn 27779 Discovery): When 4 anchors have fainted (Lilz, Cipher, Cobalu, Mochi), SAGE is located at Row 5 in the right column beneath Mochi (Row 4). Reaching SAGE from the Left Box requires Right then Down x4.
+- Sacrificial Revive Execution vs Champion Wallace: Sacrificing Guava Lv 30 guarantees a damage-free, turn-start +6 priority Revive on SAGE, restoring SAGE to 137/274 HP with full 270 Speed to finish off weakened opponents.
