@@ -316,7 +316,7 @@
   - **Warning:** Sending directional inputs (`Up`/`Down`/`Left`/`Right`) before the previous round's end-of-turn animations finish will move the `Fight / Bag / Pokémon / Run` cursor! Whenever spamming a repeatable attack, move selection once to the top-left move slot (`Fight -> Slot 0`) and use ONLY `A`/`B` on subsequent rounds so the cursor can never drift onto `Bag` or `Run`.
   - **Move Menu Cursor Memory & 2x2 Clamping (Verified Turns 225, 308, 422, 468, 566):** At the start of every new battle — and whenever a Pokémon switches out and returns later in the same battle (`Turn 422`) — that Pokémon's `Fight` move cursor resets to **`(0, 0)` (Slot 0)**, and remembers the last move selected while it stays on the field. Both the 2x2 `Fight / Bag / Pokémon / Run` menu and the 2x2 Move Menu **clamp at edges without wrapping**, so `Up, Left` deterministically selects `(0, 0)`. Note that sending out a Pokémon with an on-entry Ability pop-up banner (e.g. `Electra`'s `Unnerve`, `Turn 566` `filmstrip_2.png` #68) takes **`~5.5s`** (`["A", "sleep 5000", "B", "sleep 1500"]`) before `Fight` opens, compared to `~3.2s` for Pokémon without entry banners.
   - **Battle Menu Cursor After Throwing a PokéBall (Verified Turns 229, 354):** If a thrown PokéBall breaks open, `"What will <Lead> do?"` keeps the cursor on **`> Bag` `(0, 1)`** (and `Bag` stays on `PokéBalls -> > PokéBall`). Press `Left` to return to `Fight`, or throw another Ball directly with `["A", "sleep 900", "A", "sleep 600", "A", "sleep 10000"]` (`A #1` opens Bag, `A #2` opens `Use/Cancel`, `A #3` confirms `Use`; note `"sleep <ms>"` max is `10000` per entry).
-  - **Safe Post-Capture & Post-KO Level-Up Progression (Verified Turns 107, 197, 230, 314, 482):** Never press `B` after throwing a PokéBall or when a party member might evolve. **CRITICAL (`Turn 482`):** NEVER append trailing `A` presses at the end of a battle attack turn (`["...", "A", "sleep 5500", "B", "sleep 2500"]` ONLY), because if the attack fails to KO (miss, confusion self-hit, etc.), trailing `A` presses will open `Fight` and fire an unintended second round! Advance post-KO EXP/level-up text on the following turn with **2–3 `A` presses max** once the KO is visually confirmed.
+  - **Safe Post-Capture, Move-Learning, & Post-KO Level-Up Progression (Verified Turns 107, 197, 230, 314, 482, 603):** Never press `B` after throwing a PokéBall or when a party member might evolve. **CRITICAL (`Turn 482`):** NEVER append trailing `A` presses at the end of a battle attack turn (`["...", "A", "sleep 5500", "B", "sleep 2500"]` ONLY), because if the attack fails to KO (miss, confusion self-hit, etc.), trailing `A` presses will open `Fight` and fire an unintended second round! **Move-Replacement Screen (`Turn 603`):** Monomyth skips `"But <X> can't learn more than four moves."` — from `"<X> is trying to learn <Move>."`, **`A #1`** opens `"Delete a move to make room for <Move>? > Yes"`, **`A #2`** opens the 5-row move list, and **`A #3` IMMEDIATELY deletes Slot 0 without confirmation**! Always stop after **2 `A` presses** on `"<X> is trying to learn <Move>."` to inspect the move list visually (if a move is accidentally deleted, every Pokémon Center 1F `(1, 15)` has a **free Move Relearner**).
   - **Battle `Berries` Pocket (`Turns 458, 480`):** Battle Bag displays all 8 pockets; `Berries` remembers `> Close Bag` at the bottom of the list and opens a clean `> Use / Cancel` sub-menu when a Berry is selected.
 
 
@@ -406,11 +406,11 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv9, Turn 553):** HP 29/29 | Atk 13 | Def 16 | SpA 17 | SpD 17 | Spe 13
-- **Current Moves (FULL 4 SLOTS):**
-  - `Peck` (Flying, Physical, 35 PP — boosted by STAB + `Sharp Beak`)
+- **Stats (Lv10, Turn 602):** HP 32/32 | Atk 14 | Def 17 | SpA 18 | SpD 18 | Spe 14
+- **Current Moves (FULL 4 SLOTS — reteach `Peck` over `Foresight` at free Move Relearner `(1, 15)`):**
+  - `Mud-Slap` (Ground, Special, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Sand Attack` (Ground, Status, 15 PP — lowers foe Accuracy)
-  - `Foresight` (Normal, Status, 40 PP — enables Normal/Fighting hits on Ghost & ignores evasion)
+  - `Foresight` (Normal, Status, 40 PP — replace with `Peck` at Move Relearner!)
   - `Sing` (Normal, Status, learned Lv7 on Turn 439 — puts foe to Sleep!)
 
 ---

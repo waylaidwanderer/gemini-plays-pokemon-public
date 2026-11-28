@@ -77,11 +77,11 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv9, Turn 553):** HP 29/29 | Atk 13 | Def 16 | SpA 17 | SpD 17 | Spe 13
-- **Current Moves (FULL 4 SLOTS):**
-  - `Peck` (Flying, Physical, 35 PP — boosted by STAB + `Sharp Beak`)
+- **Stats (Lv10, Turn 602):** HP 32/32 | Atk 14 | Def 17 | SpA 18 | SpD 18 | Spe 14
+- **Current Moves (FULL 4 SLOTS — reteach `Peck` over `Foresight` at free Move Relearner `(1, 15)`):**
+  - `Mud-Slap` (Ground, Special, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Sand Attack` (Ground, Status, 15 PP — lowers foe Accuracy)
-  - `Foresight` (Normal, Status, 40 PP — enables Normal/Fighting hits on Ghost & ignores evasion)
+  - `Foresight` (Normal, Status, 40 PP — replace with `Peck` at Move Relearner!)
   - `Sing` (Normal, Status, learned Lv7 on Turn 439 — puts foe to Sleep!)
 
 ---
