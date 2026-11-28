@@ -390,7 +390,7 @@
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
 - **Stats (Lv8, Turn 523):** HP 26/26 | Atk 12 | Def 13 | SpA 14 | SpD 14 | Spe 15
 - **Current Moves (FULL 4 SLOTS):**
-  - `Absorb` (Grass, Special, 25 PP)
+  - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `String Shot` (Bug, Status, 40 PP)
   - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)
   - `Fury Cutter` (Bug, Physical, learned Lv7 on Turn 438!)
