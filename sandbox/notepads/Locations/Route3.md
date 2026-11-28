@@ -10,7 +10,8 @@
 - **Catsear Industrial Glassworks:** Monty warned there are tough-looking Pokémon inside the factory outside town (likely where Gym Leader Bastion is!).
 
 ## Wild Encounters Observed
-- (Not yet explored — watch out for wild **Minccino** for the Catsear City Shellos trade!)
+- **Leonte** (Flying/Ground, #015) — Lv. 4 (seen turn 469).
+- *(Watch out for wild **Minccino** for the Catsear City Shellos trade!)*
 
 ## Trainers
 - **PKMN Trainer Monty** (`(5, 18)` cutscene, defeated turn 443–450): Marmroot ♂ Lv. 6 (pure Grass; Tackle, Growl); prize ₽120.
