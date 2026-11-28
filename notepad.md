@@ -98,7 +98,7 @@
 - `(7, 7)` (NW plateau tall grass up sunflower stairs): **Awakening** (collected turn 455).
 - `(23, 14)` & `(24, 14)`: **Berry Soil** — Oran Berry tree `(23, 14)` (2x Oran Berries) and Cheri Berry tree `(24, 14)` (Cheri Berries); both harvested turns 470–471.
 - `(35, 20)`: **Grn. Apricorn Tree** (harvested turn 491).
-- **Catsear Industrial Glassworks:** Monty warned there are tough-looking Pokémon inside the factory outside town (likely where Gym Leader Bastion is!). Located at `x=40+` east of Bug Catcher Jamie.
+- **Catsear Industrial Glassworks:** Entrance at `(41, 26)`; faded monument at `(38..39, 26)` covered in debris and vandalism (red/blue diamond-eye graffiti logo) reads *"Catsear Industrial Glassworks."* Monty warned there are tough-looking Pokémon inside the factory outside town (likely where Gym Leader Bastion is!).
 
 ## Wild Encounters Observed
 - **Leonte** (Flying/Ground, #015) — Lv. 4 (seen turn 469).
