@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rival/Friend:** Monty
 - **Region:** Athanto
-- **Progression:** Recovered **Gym Leader Bastion's `Flint & Steel`** inside **Catsear Industrial Glassworks** (also caught **`Chroma`** `Tagling` `#044` `Poison / Dark` for PC Box 1, and leveled **Seraph** to Lv10 & **Electra** to Lv6); Bastion returned to **Catsear City Gym**! Heading back across upper **Route 3** to **Catsear City** for Badge #1.
+- **Progression:** Recovered **Gym Leader Bastion's `Flint & Steel`** inside **Catsear Industrial Glassworks**, cleared all **Route 3** and **Catsear City Gym** trainers (`Seraph` Lv11, `Demeter` Lv10, `Anansi` Lv9, `Psyche` Lv9, `Athena` Lv8, `Electra` Lv7), and challenging **Gym Leader Bastion** (`Fire / Steel` `Boomboom` Lv9 + `Fire / Ground` `Numel` Lv12) for Badge #1!
 - **Badges:** 0
 
 ## Notepad Index
