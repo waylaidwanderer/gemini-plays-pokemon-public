@@ -16,7 +16,7 @@
 - **Caspian** (Mishimizu ♂, #007, Lv. 10, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 32, Atk 18, Def 16, SpA 16, SpD 17, Spe 19 | Moves: Scratch, Growl, Assist, Water Gun.
 - **Orpheus** (Leonte ♂, #015, Lv. 8, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 28, Atk 14, Def 14, SpA 17, SpD 16, Spe 12 | Moves: Peck, Sand Attack, Foresight, Sing.
 - **Ariadne** (Spinarak ♀, #017, Lv. 8, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 25, Atk 16, Def 11, SpA 13, SpD 13, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
-- **Helios** (Kernut ♂, #012, Lv. 8, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 24, Atk 8, Def 13, SpA 9, SpD 14, Spe 11 | Moves: GrassWhistle, Growth, Absorb, Ingrain.
+- **Helios** (Kernut ♂, #012, Lv. 9, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 26, Atk 8, Def 14, SpA 10, SpD 15, Spe 12 | Moves: GrassWhistle, Growth, Absorb, Ingrain.
 - **Electra** (Joltik ♀, #019, Lv. 7, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 24, Atk 13, Def 12, SpA 13, SpD 12, Spe 14 | Moves: Absorb, String Shot, ThunderShock, Fury Cutter.
 
 ## PC Box 1
