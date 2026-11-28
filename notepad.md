@@ -17,7 +17,7 @@
 - **Caspian** (Mishimizu ♂, #007, Lv. 11, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 34, Atk 19, Def 17, SpA 17, SpD 18, Spe 20 | Moves: Scratch, Growl, Metal Claw, Water Gun.
 - **Shellie** (Shellos ♀, #160, Lv. 8, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 31, Atk 13, Def 14, SpA 15, SpD 16, Spe 11 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 8, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 28, Atk 14, Def 14, SpA 17, SpD 16, Spe 12 | Moves: Peck, Sand Attack, Foresight, Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 6, Dark/Fighting) — Ability: Moxie | Stats: HP 22, Atk 15, Def 14, SpA 10, SpD 13, Spe 11 | Moves: Leer, Low Kick, Sand Attack.
+- **Ares** (Scraggy ♂, #050, Lv. 7, Dark/Fighting) — Ability: Moxie | Stats: HP 24, Atk 17, Def 15, SpA 11, SpD 14, Spe 12 | Moves: Leer, Low Kick, Sand Attack.
 - **Hestia** (Slugma ♀, #041, Lv. 8, Fire) — Ability: Flame Body | Stats: HP 26, Atk 12, Def 12, SpA 18, SpD 12, Spe 8 | Moves: Yawn, Smog, Ember, Rock Throw.
 - **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire, holding Rawst Berry) — Nature: Knavish | Ability: Flash Fire | Stats: HP 23, Atk 14, Def 9, SpA 14, SpD 11, Spe 12 | Moves: Ember, Leer, Charm.
 
