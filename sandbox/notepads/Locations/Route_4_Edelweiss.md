@@ -18,3 +18,6 @@
   - **Berry Patch `(17..19, 21)` (Harvested Turn 690):** `(19, 21)` = `2x Rawst Berry`, `(18, 21)` = `2x Aguav Berry`, `(17, 21)` = `2x Pecha Berry` (empty loamy soil remains impassable, so bush at `(17, 20)` is unreachable scenery).
   - **Cliff Crevice / Cave Entrance at `(11, 17)`:** Above tall grass patch `(10..14, 18..21)` — pending inspection via western road.
   - **East Grass Bypass (`(22..26, 24..28)`):** Leads to southbound ledge `(24..25, 29)` onto lower crossroads `(24, 33)`, or east above ledge along `(27..31, 29)`.
+- **Lower Crossroads (`y=30..37`):**
+  - **Hidden Item in Standalone Round Bush `(20, 30)` (Collected Turn 693):** **1x Ether**.
+  - **Western Grass Channel (`(10..13, 31..35)`):** Guarded by southbound Trainer at `(10, 31)`; leads north along `x=10..11` toward `(11, 17)`.
