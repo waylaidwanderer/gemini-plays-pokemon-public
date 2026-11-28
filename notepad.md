@@ -5176,5 +5176,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Absol Full Restore Threshold: In Room 1, Sidney triggers his Full Restore when Absol drops to critical red HP (~5%), forfeiting Absol's attack for that turn and depleting Sidney's healing items.
 - Shift Prompt Dismissal Safety Law (Turn 27643 Discovery): Using B to dismiss the 'Will [Player] change POKéMON?' prompt is strictly superior to 'Down + A'. B automatically selects NO, advances dialogue, and is completely inert on the main battle menu, preventing accidental party menu openings.
 - Glacia Full Restore Depletion (Turn 27650 Discovery): Glacia used Full Restore on Glalie #2 Lv 52 when it dropped to ~25% HP, forfeiting Glalie's turn to heal.
+- Shelgon Lead Protect Behavior (Turn 27670 Discovery): Drake's Shelgon Lv 52 routinely opens the battle with Protect (+3 priority) to scout moves.
+- Room 3 to Room 4 Route & Navigation: From Room 3 (Glacia), walk Left to (5, 6), Up x4 to (5, 2), Right to (6, 2), Up into doorway at (6, 1) to warp to Grand Staircase at (5, 10). Ascend straight North to (5, 3) to enter Room 4 at (6, 13). Drake is at (6, 5).
 
 <hr>
