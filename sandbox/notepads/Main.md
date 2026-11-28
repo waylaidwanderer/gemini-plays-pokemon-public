@@ -12,7 +12,7 @@
 - Big Bro suggested visiting his friend **Bastion**, Gym Leader of **Catsear City**, first (and calling Big Bro via **payphone** to update Pokédex progress!).
 
 ## Party (Anti-Fire Lineup for Catsear Gym)
-- **Caspian** (Mishimizu ♂, #007, Lv. 10, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 32, Atk 18, Def 16, SpA 16, SpD 17, Spe 19 | Moves: Scratch, Growl, Assist, Water Gun.
+- **Caspian** (Mishimizu ♂, #007, Lv. 11, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 34, Atk 19, Def 17, SpA 17, SpD 18, Spe 20 | Moves: Scratch, Growl, Metal Claw, Water Gun.
 - **Shellie** (Shellos ♀, #160, Lv. 8, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 31, Atk 13, Def 14, SpA 15, SpD 16, Spe 11 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 8, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 28, Atk 14, Def 14, SpA 17, SpD 16, Spe 12 | Moves: Peck, Sand Attack, Foresight, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 6, Dark/Fighting) — Ability: Moxie | Stats: HP 22, Atk 15, Def 14, SpA 10, SpD 13, Spe 11 | Moves: Leer, Low Kick, Sand Attack.
