@@ -14,7 +14,7 @@
 - Big Bro suggested visiting his friend **Bastion**, Gym Leader of **Catsear City**, first (and calling Big Bro via **payphone** to update Pokédex progress!).
 
 ## Party
-- **Shellie** (Shellos ♀, #160, Lv. 7, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 28, Atk 12, Def 13, SpA 14, SpD 14, Spe 10 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
+- **Shellie** (Shellos ♀, #160, Lv. 8, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 31, Atk 13, Def 14, SpA 15, SpD 16, Spe 11 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
 - **Caspian** (Mishimizu ♂, #007, Lv. 10, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 32, Atk 18, Def 16, SpA 16, SpD 17, Spe 19 | Moves: Scratch, Growl, Assist, Water Gun.
 - **Orpheus** (Leonte ♂, #015, Lv. 8, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 28, Atk 14, Def 14, SpA 17, SpD 16, Spe 12 | Moves: Peck, Sand Attack, Foresight, Sing.
 - **Ariadne** (Spinarak ♀, #017, Lv. 8, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 25, Atk 16, Def 11, SpA 13, SpD 13, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
