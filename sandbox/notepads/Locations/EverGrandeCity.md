@@ -94,7 +94,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 91 Sceptile ♂): 100% restored upon whiteout! Stats: Max HP 272, Atk 203, Def 147, SpA 221, SpD 198, Spe 267. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 
 ## Elite Four Attempt 19 (Active)
-- Status: Attempt 19 Active! Sidney DEFEATED (5-0 clean sweep, Turn 27561)! SAGE Lv 91 (245/272 HP). Cash: ¥6,874. 7 Revives in Bag.
+- Status: Attempt 19 Active! Sidney & Phoebe DEFEATED! SAGE Lv 92 (137/274 HP revived, Freeze CURED!). Battling Glacia's Ace Walrein (~15% HP). Cash: ¥11,974. 5 Revives in Bag.
 - Immediate Plan:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
