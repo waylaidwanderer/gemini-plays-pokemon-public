@@ -251,7 +251,7 @@
   - **Wild Encounters (`(17..27, 7..15)` Tall Grass):** `Pineco` Lv8 (`#062`, `Sturdy`, moves: `Protect`, `Tackle` — caught & nicknamed **`Aegis`** on Turn 669), `Swirlix` Lv7 (`Fairy`).
 - **Central Bend (`y=12..19`):**
   - **Item Ball at `(27, 15)` (hidden in tall grass):** **1x Potion** (collected Turn 675).
-  - Rotating Trainer at `(19, 13)` beside grass field `(20..27, 11..15)`.
+  - **School Kid Cayden `(19, 13)` (rotating Trainer) — DEFEATED Turn 681:** 1 Pokémon — `Whismur` ♀ Lv8. Beside grass field `(20..27, 11..15)`.
   - Southern steps at `(21, 19)-(22, 19)`.
   - Main path continues south along `x=9..11`.
 
