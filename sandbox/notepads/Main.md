@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x7 (6 purchased for Attempt 19, 1 carried over)
+- Revive x6 (1 consumed on SAGE vs Walrein, 6 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥11,974 (¥6,874 + ¥5,100 won from Phoebe)
