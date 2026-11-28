@@ -438,19 +438,15 @@
      - `Tackle` (Normal, Physical — `34 / 35` PP; dealt `8` dmg to `Athena` on Round 6)
    - **Next Tactical Sequence:** `Athena` (`5/25` HP) goes for `Sand Attack` #3 (`40%` dodge -> `-3` Accuracy!); when `Athena` goes down, `Psyche` (`25/25` HP) enters FREE for `String Shot` (`-2 Speed`) + `Struggle Bug` (`-1 SpA`), backed by `Anansi` (`25/25` HP, `String Shot` / `Infestation`) and `Seraph` (`16/33` HP + `1x Fresh Water` reserved!).
 
-## Master Blueprint for Attempt #2 (100% Checkmate)
-1. **Why Attempt #1 Fell Short:**
-   - Stacking `-3 Accuracy` (`Sand Attack` x3) on `Numel` *while `Boomboom` Lv9 was still alive* allowed `Monomyth` AI to hard-switch `Numel` out on Round 13 and reset all 3 accuracy drops for free!
-   - Additionally, `Boomboom`'s confusion caused 3 consecutive self-hits on `Seraph`, burning all 28 HP of healing.
-2. **Attempt #2 Winning Macro-Order — KO `Boomboom` Lv9 FIRST!**
-   - **Completed Prep:** Defeated **Kindler Bernie** at `(12, 8)` (`Anansi` -> Lv9, `Psyche` -> Lv9, `Demeter` -> Lv10, **`Athena` -> Lv8 [`27` HP, `16` SpD!]**), buying `2x Potion` (`+20` HP each) + `1x Oran Berry` in Bag!
-   - **Lead with `Electra` Lv7 (`14` Speed!)** (NOT `Seraph`, NOT `Psyche`!) against Bastion:
-     - `Boomboom` Lv9 (`Fire / Steel`) sees `Bug / Electric` `Electra` -> **stays in with `Boomboom` Lv9 on Turn 1**!
-     - Turn 1: `Electra` (`14` Spe) outspeeds `Boomboom` Lv9 and uses **`String Shot`** (`Boomboom` -> **`-2 Speed`**)!
-     - Turn 2: Pivot `Electra` -> **`Seraph` Lv11 (`33/33` HP)** (`Ember` = `3` dmg, `Magnet Bomb` = `4` dmg) and **KO `Boomboom` Lv9 FIRST** with STAB `Ember`!
-   - **Phase 2 (`Numel` Lv12 Enters LAST — CANNOT SWITCH OUT EVER!):**
-     - With `Boomboom` Lv9 already fainted, `Numel` Lv12 is **locked on the field permanently** and can NEVER clear stat drops!
-     - Pivot `Seraph` -> **`Athena` Lv8** on `Magnitude` (`0` dmg!), stack **`Sand Attack` x2–3 (`-2` to `-3` Accuracy PERMANENTLY!)**, then use `Psyche` / `Electra` (`String Shot` `-2 Speed` PERMANENTLY!) + `Demeter` (`GrassWhistle` + `Ingrain` + `Absorb`) + `Anansi` (`Infestation` `1/8` HP/turn) + `Seraph` (`Constrict`) to sweep!
+## Rematch Live Tracker — Phase 2 (`Numel` Lv12 LAST POKÉMON — LOCKED ON FIELD!)
+- **Boomboom Lv9:** **DEFEATED FIRST** (`0 / 4` items used! All 6 party Pokémon alive!).
+- **Numel (♂) — Lv12:** Entering at `100%` HP as Bastion's **final Pokémon** (CANNOT switch out to clear stat drops!).
+- **Execution Sequence:**
+  1. Pivot `Seraph` `(0, 0)` -> `Athena` `(2, 1)` (`27/27` HP, `16` SpD) on `Magnitude` (`0` dmg).
+  2. `Athena` tanks `Incinerate` (`~17` dmg -> `10/27` HP) and lands `Sand Attack` #1 (`-1 Acc` = `75%`).
+  3. Pivot `Athena` -> `Seraph` (`~6` dmg) -> `Electra` `(2, 0)` (`3/26` HP fodder) on `Magnitude`, send `Demeter`, use `Potion` #1 (`1 / 4` items) on benched `Athena` (`10 -> 27/27` HP).
+  4. `Athena` enters FREE at `27/27` HP -> lands `Sand Attack` #2 (`-2 Acc` = `60%`) + attempts `Sand Attack` #3 (`-3 Acc` = `50%`).
+  5. `Psyche` (`27/27` HP) lands `String Shot` (`-2 Speed` PERMANENT!) + `Struggle Bug` (`-1 SpA` PERMANENT!) + `Rest`, backed by `Anansi` (`Infestation` + `Absorb`) and `Seraph` (`+ Potion` #2 / `Oran Berry`)!
 
 
 <hr>
