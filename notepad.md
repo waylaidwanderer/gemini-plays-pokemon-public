@@ -256,7 +256,8 @@
 - **Middle Terrace (`y=20..25`):**
   - **Gardener NPC `(20, 21)` (Verified Turn 689):** Gifts Key Item **`Phanpy Pail`** (watering can for Berry trees).
   - **Berry Patch `(17..19, 21)` (Harvested Turn 690):** `(19, 21)` = `2x Rawst Berry`, `(18, 21)` = `2x Aguav Berry`, `(17, 21)` = `2x Pecha Berry` (empty loamy soil remains impassable, so bush at `(17, 20)` is unreachable scenery).
-  - **Cliff Crevice / Cave Entrance at `(11, 17)`:** Above tall grass patch `(10..14, 18..21)` — pending inspection.
+  - **Cliff Crevice / Cave Entrance at `(11, 17)`:** Above tall grass patch `(10..14, 18..21)` — pending inspection via western road.
+  - **East Grass Bypass (`(22..26, 24..28)`):** Leads to southbound ledge `(24..25, 29)` onto lower crossroads `(24, 33)`, or east above ledge along `(27..31, 29)`.
 
 
 <hr>
@@ -292,7 +293,7 @@
   - Ground **Item Balls** display **2** text boxes (`"<Player> found one <Item>!"` -> `"<Player> put away..."`). **Blue-capped Item Balls** hold Battle/Held Items (e.g. `Silver Powder` at Secret Webbed Woods `(32, 21)`, Turn 223), and **Purple-capped Item Balls** hold Key Items (e.g. `Flint & Steel` at Catsear Industrial Glassworks `(14, 15)`, Turn 371).
   - Standalone **round green bushes** can hold hidden items when interacted with `A` (e.g. `1x Repel` at Route 2 `(10, 19)`, Turn 212).
   - **Apricorn Trees** display **4** text boxes (`"It's an Apricorn Tree..."` -> `"Hey! There's an Apricorn growing!"` -> `"<Player> found one <Apricorn>!"` -> `"<Player> put away..."`).
-  - **Berry Trees (Verified Turn 319):** Require **3 `A` presses** followed by **3 `B` presses** (`["A", "sleep 2000", "A", "sleep 1800", "A", "sleep 2000", "B", "sleep 1800", "B", "sleep 1800", "B", "sleep 1200"]`), because box 2 is `"Do you want to pick the <X> Berries? > Yes / No"` (pressing `B` declines picking!) and box 5 is `"The soil returned to its soft and loamy state."` Never run a multi-step `["B", "<Dir>"]` dismissal loop onto a **tall grass** tile, since a wild encounter keeps coordinates unchanged.
+  - **Berry Trees (Verified Turns 319, 690):** Require **3 `A` presses** followed by **`"sleep 4500"`** (for the ~4.0s pickup fanfare!) and **3 `B` presses** (`["A", "sleep 2000", "A", "sleep 1800", "A", "sleep 4500", "B", "sleep 1800", "B", "sleep 1800", "B", "sleep 1200"]`), because box 2 is `"Do you want to pick the <X> Berries? > Yes / No"` (pressing `B` declines picking!) and box 5 is `"The soil returned to its soft and loamy state."` Empty loamy Berry soil remains impassable after picking; Key Item **`Phanpy Pail`** (Route 4 `(20, 21)`, Turn 689) waters planted Berries. Never run a multi-step `["B", "<Dir>"]` dismissal loop onto a **tall grass** tile, since a wild encounter keeps coordinates unchanged.
 - **Forest Tree Collision Footprint (Verified Turn 123):** Large forest trees occupy a 2-row collision base; always route along clear grass/dirt channels in `latest_grid.png` rather than stepping into tree-trunk shadow tiles.
 - **Wilderness, Attrition, & Reusable TMs (`Turn 609`):** Wilderness between settlements is much wider than in mainline games, testing both battle skill and attrition (HP/PP endurance). TMs are **reusable**, though teaching a TM in the field **does not restore spent PP** (`"teaching a TM in the field won't restore spent PP"`, Bastion `Turn 609`).
 - **Economy & Blackout Rule (Verified Turns 6–7, 146, 488):** **Blacking out in a wild/trainer battle deducts 50% of current cash** (`¥150 -> lost ¥75` on Turn 146; `¥491 -> lost ¥245` on Turn 488) and respawns you with full HP/PP outside your **last-visited healing spot** (e.g. Catsear Pokémon Center `(29, 18)` on Turn 488). Money already spent on items is 100% safe—always spend spare cash before major fights or leaving civilization.

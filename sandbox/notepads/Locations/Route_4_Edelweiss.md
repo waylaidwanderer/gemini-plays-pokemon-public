@@ -16,4 +16,5 @@
 - **Middle Terrace (`y=20..25`):**
   - **Gardener NPC `(20, 21)` (Verified Turn 689):** Gifts Key Item **`Phanpy Pail`** (watering can for Berry trees).
   - **Berry Patch `(17..19, 21)` (Harvested Turn 690):** `(19, 21)` = `2x Rawst Berry`, `(18, 21)` = `2x Aguav Berry`, `(17, 21)` = `2x Pecha Berry` (empty loamy soil remains impassable, so bush at `(17, 20)` is unreachable scenery).
-  - **Cliff Crevice / Cave Entrance at `(11, 17)`:** Above tall grass patch `(10..14, 18..21)` — pending inspection.
+  - **Cliff Crevice / Cave Entrance at `(11, 17)`:** Above tall grass patch `(10..14, 18..21)` — pending inspection via western road.
+  - **East Grass Bypass (`(22..26, 24..28)`):** Leads to southbound ledge `(24..25, 29)` onto lower crossroads `(24, 33)`, or east above ledge along `(27..31, 29)`.
