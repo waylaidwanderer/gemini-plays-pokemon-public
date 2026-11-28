@@ -14,7 +14,7 @@
 
 ## Rematch Live Tracker — Phase 2 (`Numel` Lv12 LAST POKÉMON — LOCKED ON FIELD!)
 - **Boomboom Lv9:** **DEFEATED FIRST** (`0 / 4` items used! All 6 party Pokémon alive!).
-- **Numel (♂) — Lv12:** Entering at `100%` HP as Bastion's **final Pokémon** (CANNOT switch out to clear stat drops!).
+- **Numel (♂) — Lv12:** Ability **`Simple` CONFIRMED** (`"Foe Numel's Sp. Atk harshly fell!"` on `Struggle Bug`! Every stat drop is DOUBLED: currently **`-4 Accuracy` [`43%` hit rate], `-4 Speed`, `-4 Sp. Atk`**, and `Focus Energy` gave `+4` crit)!
 - **Execution Sequence:**
   1. [DONE] Pivoted `Seraph` -> `Athena` (`0` dmg `Magnitude`).
   2. [DONE] `Athena` tanked `Incinerate` (`16` dmg -> `11/27` HP) & landed **`Sand Attack` #1 (`-1 Acc` = `75%` PERMANENT!)**.
