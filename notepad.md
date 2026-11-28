@@ -61,7 +61,7 @@
   - **1F Fisherman NPC `(11, 13)`:** Says his buddy hangs around **Route 7** and might loan us a **fishing rod** if we make it out there.
   - **1F West Side Counter `(1, 14..15)`:** **Name Rater** `(1, 14)` and **FREE Move Relearner** `(1, 15)` (no Heart Scale needed!).
   - **2F Mezzanine Poké Mart:** PokéBall (₽200), Heal Ball (₽300), Potion (₽300), Antidote (₽100), Paralyze Heal (₽250), Awakening (₽300), Escape Rope (₽550), Repel (₽350).
-- **Catsear Gym (Leader Bastion):** `(20, 17)` (just west of Pokémon Center; sign `(24, 17)`: *"Leader: Bastion — The Scorching Hot Craftsman!"* → Fire-type Gym! Doors currently locked until we find Bastion/Monty on Route 3).
+- **Catsear Gym (Leader Bastion):** `(20, 17)` (just west of Pokémon Center; sign `(24, 17)`: *"Leader: Bastion — The Scorching Hot Craftsman!"* → Fire-type Gym! **UNLOCKED turn 608** after returning Bastion's Flint & Steel in the Glassworks!).
 - **Payphone (Call Big Bro):** (Locating)
 
 ## NPCs & Notes
@@ -102,7 +102,7 @@
 - Entered from Route 3 `(41, 26)` → Glassworks `(1, 24)`.
 
 ## Quest & NPCs
-- **Gym Leader Bastion `(1, 19)`:** Old friend of Big Bro from Chamomile Town. Lost his **Flint and Steel** during an expedition through the Glassworks; cannot light the kiln in Catsear Gym until it is found. Mentions we aren't the first young'in to find him today (Monty likely went deeper inside).
+- **Gym Leader Bastion `(1, 19)`:** Old friend of Big Bro from Chamomile Town. Lost his **Flint and Steel** during an expedition through the Glassworks; returned to Catsear Gym to reopen it after we delivered the Flint & Steel (turn 608)!
 
 ## Layout Notes
 - `(2, 18) -> (2, 14)`: Entrance ladder leading up to upper-west tier (`y=6..13`), passing two giant fans (`(6..7, 7..8)` and `(13..14, 7..8)`).

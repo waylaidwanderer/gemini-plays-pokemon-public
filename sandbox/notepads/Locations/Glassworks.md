@@ -4,7 +4,7 @@
 - Entered from Route 3 `(41, 26)` → Glassworks `(1, 24)`.
 
 ## Quest & NPCs
-- **Gym Leader Bastion `(1, 19)`:** Old friend of Big Bro from Chamomile Town. Lost his **Flint and Steel** during an expedition through the Glassworks; cannot light the kiln in Catsear Gym until it is found. Mentions we aren't the first young'in to find him today (Monty likely went deeper inside).
+- **Gym Leader Bastion `(1, 19)`:** Old friend of Big Bro from Chamomile Town. Lost his **Flint and Steel** during an expedition through the Glassworks; returned to Catsear Gym to reopen it after we delivered the Flint & Steel (turn 608)!
 
 ## Layout Notes
 - `(2, 18) -> (2, 14)`: Entrance ladder leading up to upper-west tier (`y=6..13`), passing two giant fans (`(6..7, 7..8)` and `(13..14, 7..8)`).
