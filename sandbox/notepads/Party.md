@@ -23,7 +23,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv10, Turn 594):** HP 28/28 | Atk 18 | Def 14 | SpA 15 | SpD 16 | Spe 13
+- **Stats (Lv11, Turn 637):** HP 30/30 | Atk 19 | Def 15 | SpA 16 | SpD 17 | Spe 14
 - **Current Moves (FULL 4 SLOTS):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `String Shot` (Bug, 40 PP)
