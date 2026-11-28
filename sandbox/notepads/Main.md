@@ -97,3 +97,5 @@
 - Glacia Full Restore Depletion (Turn 27650 Discovery): Glacia used Full Restore on Glalie #2 Lv 52 when it dropped to ~25% HP, forfeiting Glalie's turn to heal.
 - Shelgon Lead Protect Behavior (Turn 27670 Discovery): Drake's Shelgon Lv 52 routinely opens the battle with Protect (+3 priority) to scout moves.
 - Room 3 to Room 4 Route & Navigation: From Room 3 (Glacia), walk Left to (5, 6), Up x4 to (5, 2), Right to (6, 2), Up into doorway at (6, 1) to warp to Grand Staircase at (5, 10). Ascend straight North to (5, 3) to enter Room 4 at (6, 13). Drake is at (6, 5).
+- In-Battle Items Pocket Compression: When consumable items (like Full Heal) reach 0 quantity, they are removed from the list. In Attempt 19, Revive is at Row 3 directly below Macho Brace.
+- Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 dropped to ~45% HP by Facade (Turn 27686). Sacrificial Revive initiated via Cobalu Lv 18.
