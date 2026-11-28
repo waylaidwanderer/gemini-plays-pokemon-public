@@ -24,7 +24,7 @@
       - `(7, 9)` facing `Left`: **Kindler Cole** — **DEFEATED Turn 425** (1 Pokémon: `Puddipup` ♂ Lv8 — knew `Leer`, `Bite`, `Ember`, `Charm`; prize `¥160`).
       - `(2, 8)` facing `Right`: **Kindler Bronson** — **DEFEATED Turn 443** (2 Pokémon: `Slugma` ♀ Lv6 [`Yawn`, `Ember`] + `Slugma` ♂ Lv7 [`Ember`]).
       - `(12, 8)` facing `Left`: **Kindler Bernie** — **DEFEATED Turn 506** (2 Pokémon: `Litwick` ♀ Lv7 [`Fire Spin`, `Astonish`, `Ember`] + `Slugma` ♂ Lv8 [`Rock Throw`]; prize `¥160`).
-    - **Gym Leader Bastion `(7, 3)` — DEFEATED Turn 607 (`Superhot Badge` + `¥1200` + `TM38 Incinerate`, unlocks `Cut` outside battle):**
+    - **Gym Leader Bastion `(7, 3)` — DEFEATED Turn 607 (`Superhot Badge` + `¥1200` + `TM38 Incinerate` + `PokéNav` + `Woven Rug`, unlocks `Cut` outside battle; directs Iris toward `Edelweiss City` for `Edelweiss Labs`):**
       - 3 Pokémon: `Boomboom` Lv9 (`Fire / Steel`, moves: `Ember`, `Magnet Bomb`, `Supersonic`), `Numel` ♂ Lv12 (`Fire / Ground`, Ability: **`Simple`** [doubles stat stages!], Held: `Oran Berry`, moves: `Magnitude`, `Incinerate`, `Tackle`, `Focus Energy`), and `Slugma` ♀ Lv10 (`Fire`, moves: `Yawn`, etc.).
   - **Trash Can at `(18, 21)`:** Empty (`"Eh, just some trash."`, Turn 272).
   - **West House `(12, 25)`:** Couple watching a TV show about `"Cosmic Pokémon"` / aliens (Turn 277).

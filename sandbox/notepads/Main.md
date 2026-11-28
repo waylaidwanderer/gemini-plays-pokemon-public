@@ -4,7 +4,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 with zero battle items used (`0/4`), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside of battle) and **TM38 Incinerate**! Preparing to depart **south from Catsear City** (`(28..30, 41)`).
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 with zero battle items used (`0/4`), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside of battle), **TM38 Incinerate**, the **PokéNav** (Map + Match Call), and a **Woven Rug** decoration! Next story destination is **Edelweiss City** (south of Catsear City) to investigate **Edelweiss Labs**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 
 ## Notepad Index
