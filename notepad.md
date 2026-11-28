@@ -408,11 +408,11 @@
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
 - **Stats (Lv10, Turn 602):** HP 32/32 | Atk 14 | Def 17 | SpA 18 | SpD 18 | Spe 14
-- **Current Moves (FULL 4 SLOTS — reteach `Peck` over `Foresight` at free Move Relearner `(1, 15)`):**
-  - `Mud-Slap` (Ground, Special, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
+- **Current Moves (FULL 4 SLOTS):**
+  - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Sand Attack` (Ground, Status, 15 PP — lowers foe Accuracy)
-  - `Foresight` (Normal, Status, 40 PP — replace with `Peck` at Move Relearner!)
-  - `Sing` (Normal, Status, learned Lv7 on Turn 439 — puts foe to Sleep!)
+  - `Peck` (Flying, Physical, 35 BP, 35 PP — STAB + `Sharp Beak`; retaught over `Foresight` at Move Relearner on Turn 615)
+  - `Sing` (Normal, Status, 15 PP — learned Lv7 on Turn 439; puts foe to Sleep!)
 
 ---
 
