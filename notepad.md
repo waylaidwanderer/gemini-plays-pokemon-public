@@ -19,7 +19,7 @@
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Stats: HP 22, Atk 9, Def 10, SpA 12, SpD 11, Spe 12 | Moves: Struggle Bug, String Shot, Rest.
 - **Orpheus** (Leonte ♂, #015, Lv. 7, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 26, Atk 13, Def 13, SpA 15, SpD 15, Spe 11 | Moves: Peck, Sand Attack, Foresight, Sing.
 - **Helios** (Kernut ♂, #012, Lv. 7, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 22, Atk 8, Def 12, SpA 9, SpD 13, Spe 10 | Moves: Bide, Growth, Absorb, Ingrain.
-- **Electra** (Joltik ♀, #019, Lv. 5, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 20, Atk 11, Def 10, SpA 11, SpD 10, Spe 11 | Moves: Absorb, String Shot, ThunderShock.
+- **Electra** (Joltik ♀, #019, Lv. 6, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 22, Atk 12, Def 11, SpA 12, SpD 11, Spe 13 | Moves: Absorb, String Shot, ThunderShock.
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -101,7 +101,7 @@
 
 ## Wild Encounters Observed
 - **Leonte** (Flying/Ground, #015) — Lv. 4 (seen turn 469).
-- *(Watch out for wild **Minccino** for the Catsear City Shellos trade!)*
+- **Minccino** (Normal, #030, Chinchilla Pokémon) — Lv. 5 (caught female, nicknamed **Lyra**, turn 476; knows BabyDollEyes; sent to PC Box — ready for the Catsear City **Shellos** trade at `(29, 24)`!).
 
 ## Trainers
 - **PKMN Trainer Monty** (`(5, 18)` cutscene, defeated turn 443–450): Marmroot ♂ Lv. 6 (pure Grass; Tackle, Growl); prize ₽120.
