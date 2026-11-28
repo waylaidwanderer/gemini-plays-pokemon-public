@@ -108,6 +108,7 @@
 - **PKMN Trainer Monty** (`(5, 18)` cutscene, defeated turn 443–450): Marmroot ♂ Lv. 6 (pure Grass; Tackle, Growl); prize ₽120.
 - **Youngster Paulie** (`(14, 18)` tall grass, defeated turn 463–468): Poliwag ♂ Lv. 7 (Water; Water Gun).
 - **Bug Catcher Jamie** (`(36, 18)` outside Glassworks, defeated turn 488–491): Sleepillar ♂ Lv. 5, Venipede ♂ Lv. 6 (Rollout).
+- **Lass (undefeated)** (`(16, 7)` upper Route 3 plateau, accessible from upper-east side around `(19, 9)`).
 
 
 <hr>
