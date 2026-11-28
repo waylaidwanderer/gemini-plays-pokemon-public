@@ -116,6 +116,7 @@
 - **Litwick** (Fire/Ghost, #052, Candle Pokémon) — Lv. 6 (caught male blue-flame variant, nicknamed **Charon**, turn 558; sent to PC Box 1).
 - **Slugma** (Fire, #041) — Lv. 8 (caught female, nicknamed **Hestia**, turn 565 at `(2, 19)`; sent to PC Box 1).
 - **Whismur** (Normal) — Lv. 6 (seen turn 583 on eastern lower floor).
+- **Scraggy** (Dark/Fighting) — Lv. 6 (encountered turn 599 at `(27, 24)`).
 - **Flint & Steel** (Key Item — purple item ball at `(14, 15)`, collected turn 592 by descending eastern stairs `(29, 10..14)`, looping south of the furnace `(26..27, 21..23)`, and walking north underneath the red pipe bridge!).
 - Unexplored far-east section visible beyond wall at `x=35+` (giant fan at `(36, 15..16)`); no opening along `x=34|35` from the ground floor.
 
