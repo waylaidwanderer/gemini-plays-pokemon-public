@@ -373,12 +373,12 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv13, Turn 659):** HP 37/37 | Atk 18 | Def 21 | SpA 22 | SpD 21 | Spe 26
-- **Current Moves (FULL 4 SLOTS — `Constrict` & `Leer` available at Move Relearner):**
+- **Stats (Lv14, Turn 719):** HP 39/39 | Atk 19 | Def 22 | SpA 23 | SpD 22 | Spe 28
+- **Current Moves (FULL 4 SLOTS — `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445)
   - `Wrap` (Normal, Physical, 15 BP, 20 PP — traps foe for 1/8 Max HP/turn)
-  - `Ember` (Fire, Special, 40 BP STAB, 25 PP — high-PP STAB for route attrition; learned Lv8 on Turn 180)
+  - `Flame Wheel` (Fire, Physical, 60 BP STAB, 25 PP — learned Lv14 on Turn 720 over `Ember`; strong Physical Fire STAB!)
 
 ## 2. Anansi — Spinarak (♂) — (#017)
 - **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
