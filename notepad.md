@@ -253,7 +253,10 @@
   - **Item Ball at `(27, 15)` (hidden in tall grass):** **1x Potion** (collected Turn 675).
   - **School Kid Cayden `(19, 13)` (rotating Trainer) — DEFEATED Turn 684:** 2 Pokémon — `Whismur` ♀ Lv8 + `Ravond` ♂ Lv8 (Original Fakemon, knows **`Covet`** — steals held items!). Beside grass field `(20..27, 11..15)`.
   - Southern steps at `(21, 19)-(22, 19)`.
-  - Main path continues south along `x=9..11`.
+- **Middle Terrace (`y=20..25`):**
+  - **Gardener NPC `(20, 21)` (Verified Turn 689):** Gifts Key Item **`Phanpy Pail`** (watering can for Berry trees).
+  - **Berry Patch `(17..19, 21)` (Harvested Turn 690):** `(19, 21)` = `2x Rawst Berry`, `(18, 21)` = `2x Aguav Berry`, `(17, 21)` = `2x Pecha Berry` (empty loamy soil remains impassable, so bush at `(17, 20)` is unreachable scenery).
+  - **Cliff Crevice / Cave Entrance at `(11, 17)`:** Above tall grass patch `(10..14, 18..21)` — pending inspection.
 
 
 <hr>
