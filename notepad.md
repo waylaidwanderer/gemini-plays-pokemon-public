@@ -5085,7 +5085,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 (red HP). Delivering winning Quick Attack! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (66/274 HP, Overgrow ACTIVE!).
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wallace Full Restore consumed on Wailord Lv 57 (~65% HP). Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (66/274 HP, Overgrow ACTIVE!).
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 66/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (22/30). Status: OK (Overgrow ACTIVE!).
@@ -5182,5 +5182,6 @@ A large meteorological research institute located in northern Route 119 beside t
 - In-Battle Items Pocket Compression: When consumable items (like Full Heal) reach 0 quantity, they are removed from the list. In Attempt 19, Revive is at Row 3 directly below Macho Brace.
 - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 dropped to ~45% HP by Facade (Turn 27686). Sacrificial Revive initiated via Cobalu Lv 18.
 - Drake Full Restore Depletion (Turn 27736 Discovery): Drake used Full Restore on Kingdra Lv 53 when it dropped to ~10-15% HP, forfeiting Kingdra's turn to heal.
+- Wallace Full Restore Depletion (Turn 27770 Discovery): Champion Wallace used Full Restore on lead Wailord Lv 57 when it dropped to ~10-15% HP, forfeiting Wailord's turn to heal.
 
 <hr>
