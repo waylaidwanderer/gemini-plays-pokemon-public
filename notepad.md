@@ -413,7 +413,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Cash: ¥11,974)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Cash: ¥17,274, Turn 27653)!
   7. [ ] Defeat Drake in Room 4 (Active Attempt 19!)
-  - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi.
+  - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi. Drake Full Restore consumed on Kingdra Lv 53 at critical red HP (Turn 27736).
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!
 
 <hr>
@@ -5085,7 +5085,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon, Flygon, Altaria & Ace Salamence DEFEATED! Delivering final Quick Attack to Kingdra Lv 53 (red HP)! Cash: ¥17,274. 3 Revives in Bag. SAGE Lv 92 (137/274 HP).
+- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon, Flygon, Altaria & Ace Salamence DEFEATED! Drake Full Restore consumed on Kingdra Lv 53 (~70% HP). Cash: ¥17,274. 3 Revives in Bag. SAGE Lv 92 (137/274 HP).
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (3/20), Facade (0/20), Quick Attack (28/30). Status: OK (Revived to 137/274 HP!).
@@ -5181,5 +5181,6 @@ A large meteorological research institute located in northern Route 119 beside t
 - Room 3 to Room 4 Route & Navigation: From Room 3 (Glacia), walk Left to (5, 6), Up x4 to (5, 2), Right to (6, 2), Up into doorway at (6, 1) to warp to Grand Staircase at (5, 10). Ascend straight North to (5, 3) to enter Room 4 at (6, 13). Drake is at (6, 5).
 - In-Battle Items Pocket Compression: When consumable items (like Full Heal) reach 0 quantity, they are removed from the list. In Attempt 19, Revive is at Row 3 directly below Macho Brace.
 - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 dropped to ~45% HP by Facade (Turn 27686). Sacrificial Revive initiated via Cobalu Lv 18.
+- Drake Full Restore Depletion (Turn 27736 Discovery): Drake used Full Restore on Kingdra Lv 53 when it dropped to ~10-15% HP, forfeiting Kingdra's turn to heal.
 
 <hr>
