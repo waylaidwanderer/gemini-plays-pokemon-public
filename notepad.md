@@ -331,7 +331,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 19 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27561, Attempt 19)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27601, Attempt 19)!
-    - [ ] Elite Four Member #3 Glacia (Active Attempt 19!)
+    - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27653, Attempt 19)!
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
@@ -414,7 +414,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [ ] Defeat Glacia in Room 3 (Active!)
   7. [ ] Defeat Drake in Room 4
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!
-
 
 <hr>
 
