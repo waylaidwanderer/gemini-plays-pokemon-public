@@ -260,7 +260,7 @@
   - **East Grass Bypass (`(22..26, 24..28)`):** Leads to southbound ledge `(24..25, 29)` onto lower crossroads `(24, 33)`, or east above ledge along `(27..31, 29)`.
 - **Lower Crossroads (`y=30..37`):**
   - **Hidden Item in Standalone Round Bush `(20, 30)` (Collected Turn 693):** **1x Ether**.
-  - **Western Grass Channel (`(10..13, 31..35)`):** Guarded by southbound Trainer at `(10, 31)`; leads north along `x=10..11` toward `(11, 17)`.
+  - **School Kid Aidan `(10, 31 -> 10, 32)` facing `Down` — DEFEATED Turn 703:** 2 Pokémon — `Minccino` ♂ Lv10 (`Pecha Berry`, `Pound`) + `Shope` ♀ Lv9 (Original Jackalope Fakemon, `Oran Berry`, `Tackle`); prize `¥72`. Guards western grass channel `(6..13, 31..35)` leading north along `x=9..10` toward `(11, 17)`.
 
 
 <hr>
