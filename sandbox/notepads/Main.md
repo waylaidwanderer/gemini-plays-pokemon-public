@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Lead Wailord Lv 57 (~30% HP). SAGE fainted. Sending in Guava Lv 30 for Sacrificial Revive! Cash: ¥22,774. 3 Revives in Bag.
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Lead Wailord Lv 57 (~30% HP). Guava Lv 30 deployed! Opening Bag to Revive SAGE to 137 HP. Cash: ¥22,774. 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 0/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (21/30). Status: FNT (Awaiting Sacrificial Revive vs Wailord).
