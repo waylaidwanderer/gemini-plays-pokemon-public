@@ -7,8 +7,12 @@
 - **Gym Leader Bastion `(1, 19)`:** Old friend of Big Bro from Chamomile Town. Lost his **Flint and Steel** during an expedition through the Glassworks; cannot light the kiln in Catsear Gym until it is found. Mentions we aren't the first young'in to find him today (Monty likely went deeper inside).
 
 ## Layout Notes
-- `(2, 18)`: Ladder leading up to an elevated brick walkway/catwalk.
-- Ground floor has shafts of sunlight, moss, shattered glass shards, and indoor weed patches (check whether floor or weeds trigger wild encounters).
+- `(2, 18) -> (2, 14)`: Entrance ladder leading up to upper-west tier (`y=6..13`), passing two giant fans (`(6..7, 7..8)` and `(13..14, 7..8)`).
+- `(17, 7) -> (17, 11)`: Long stairs descending from upper tier to middle hall (`(17..28, 8..18)`).
+- `(24, 18) <-> (9, 18)`: Overhead red pipe bridge shortcut linking middle hall directly back to entrance room!
+- `(29, 10) -> (29, 14)`: Eastern stairs descending from middle hall to eastern ground floor (`(29..34, 11..18+)`).
+- Ground floor has shafts of sunlight, moss, shattered glass shards, indoor weeds, and old furnaces (e.g., `(10, 11)` *"The old furnace is full of hardened scrap glass."*).
+- Bare grey factory floor triggers cave-style wild encounters (verified turn 555 at `(9, 17)`).
 
 ## Wild Encounters & Items
 - Bare grey factory floor triggers cave-style wild encounters (verified turn 555 at `(9, 17)`).
