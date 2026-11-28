@@ -3,11 +3,11 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 91, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Sidney & Phoebe DEFEATED! Advancing to Room 3 Glacia. SAGE Lv 92 (129/274 HP). Cash: ¥11,974 (¥6,874 + ¥5,100). 7 Revives in Bag.
+- Status: Attempt 19 Active! Sidney & Phoebe DEFEATED! SAGE Lv 92 revived to 137/274 HP. Battling Glacia's Ace Walrein (~50% HP). Cash: ¥11,974. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 0/274 (FNT). Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (10/20), Facade (12/20), Quick Attack (30/30). Status: FNT (Sacrificial Revive via Lilz active).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK.
+1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (10/20), Facade (12/20), Quick Attack (30/30). Status: OK (Revived to 50% HP!).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificed to Walrein).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 41/41. Status: OK.
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash (40/40), Charm (20/20), Encore (5/5). HP: 42/42. Status: OK.
