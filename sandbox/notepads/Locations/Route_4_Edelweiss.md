@@ -9,4 +9,8 @@
   - **Teacher Mrs. Hayes `(19, 6)` facing `Left` — DEFEATED Turn 660:** 2 Pokémon — `Cottonee` ♀ Lv7 + `Caroot` ♀ Lv8 (Original Fakemon, moves: `Fake Out`, `Vine Whip`); prize `¥192`. Above tall grass patch `(17..21, 7..8)`.
   - **Yellow Apricorn Tree at `(25, 5)`:** Collected `1x Ylw Apricorn` on Turn 663; south ledge `(24..25, 8)` drops into lower grass corridor.
   - **Wild Encounters (`(17..21, 7..8)` Tall Grass):** `Pineco` Lv8 (`#062`, `Sturdy`, moves: `Protect`, `Tackle` — caught & nicknamed **`Aegis`** on Turn 669).
+- **Central Bend (`y=12..19`):**
+  - **Item Ball at `(27, 15)` (hidden in tall grass):** **1x Potion** (collected Turn 675).
+  - Rotating Trainer at `(19, 13)` beside grass field `(20..27, 11..15)`.
+  - Southern steps at `(21, 19)-(22, 19)`.
   - Main path continues south along `x=9..11`.
