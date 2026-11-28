@@ -16,6 +16,7 @@
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
 - [Route 3 & Catsear Industrial Glassworks](Locations/Route_3_Glass_Factory.md) — Route 3 wild encounters, trainers, items, `Surf`-gated upper ridge, and Glassworks quest.
+- [Route 4 & Road to Edelweiss City](Locations/Route_4_Edelweiss.md) — Southern wilderness route from Catsear City toward Edelweiss City.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -231,6 +232,19 @@
     - Lower floor loops south around furnace `(26..27, 22)` along `y=24` (`(29, 24) -> (23, 24)`), north under the overhead pipe `(23, 21..17)`, and west to **`(14, 15)` Purple Item Ball = `Flint & Steel` (Key Item — COLLECTED Turn 371!)**.
   - `(6..7, 10..12)` & `(10..11, 10..12)`: Two unlit glass-blowing furnaces; cyan spiral graffiti tag at `(14, 10..11)` and purple-capped Item Ball visible on east terrace at `(14, 15)`.
 
+
+
+<hr>
+
+<h1><code>Locations/Route_4_Edelweiss</code></h1>
+
+# Route 4 & Road to Edelweiss City
+
+## Connections
+- **North Connection (`(13, 0)-(16, 0)`):** Seamless transition back to **Catsear City** (`(28, 41)-(30, 41)`).
+
+## Landmarks, Trainers, Items, & Encounters (Exploration In Progress)
+- **Northern Entrance Signpost `(12, 2)`:** Checking Turn 649.
 
 
 <hr>
