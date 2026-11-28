@@ -249,6 +249,7 @@
 - **Battle Item Limit:** Trainer Tips sign in Webbed Woods `(34, 19)` states it is against the rules to use more than **4 items** during a battle (verified turn 207).
 - **Set Battle Style:** Trainer battles use Set mode (no free switch prompt between opponent Pokémon; verified turn 255).
 - **Modern Move Mechanics:** String Shot lowers Speed harshly (-2 stages) and hits both foes in double battles (verified turn 80). Overworld poison stops at 1 HP (`"X survived the poisoning. The poison faded away!"`, verified turn 606).
+- **Custom Dual-Weakness Multiplier (verified turn 625, Catsear Gym Guide):** Moves super-effective against **both** types of a dual-type Pokémon deal **2.5x** damage (instead of 4x in mainline games!).
 - **Bedroom PC:** Contains 1 free Potion (withdrawn turn 39).
 - **Wall Clock:** Must be set in bedroom before going downstairs (defaults to No on confirmation prompt; verified turns 40-45).
 - **Naming Screen Confirmation (verified turns 99, 482):** Pressing `A` on `OK` ALWAYS opens an "Are you sure you want the name X? Yes / No" prompt inside the naming screen — press `A` (NOT `B`) after `OK` to confirm! If the party is full, `"It was placed in Box 'Box 1.'"` also requires `A` (not `B`) to dismiss back to the overworld. Auto-switch from UPPER to LOWER after the 1st letter preserves `(col, row)` cursor position.
