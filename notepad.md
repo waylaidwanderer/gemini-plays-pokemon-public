@@ -248,6 +248,7 @@
 - **Northern Clearing (`y=3..11`):**
   - **Teacher Mrs. Hayes `(19, 6)` facing `Left` — DEFEATED Turn 660:** 2 Pokémon — `Cottonee` ♀ Lv7 + `Caroot` ♀ Lv8 (Original Fakemon, moves: `Fake Out`, `Vine Whip`); prize `¥192`. Above tall grass patch `(17..21, 7..8)`.
   - **Yellow Apricorn Tree at `(25, 5)`:** Collected `1x Ylw Apricorn` on Turn 663; south ledge `(24..25, 8)` drops into lower grass corridor.
+  - **Wild Encounters (`(17..21, 7..8)` Tall Grass):** `Pineco` Lv8 (`#062`, `Sturdy`, moves: `Protect`, `Tackle` — caught & nicknamed **`Aegis`** on Turn 669).
   - Main path continues south along `x=9..11`.
 
 
@@ -437,8 +438,9 @@
 
 ---
 
-## Boxed Pokémon (PC Box Server)
+## Boxed Pokémon (PC Box Server — Box 1)
 - **Chroma — Tagling (♀, Lv6, `#044` Infraction Pokémon):** **`Poison / Dark`** (caught at Catsear Industrial Glassworks `(11, 7)` on Turn 356–360; only weak to Ground, immune to Psychic; observed moves: `Acid`, `Gastro Acid`).
+- **Aegis — Pineco (♂, Lv8, `#062` Bagworm Pokémon):** **`Bug`** (caught at Route 4 `(19, 7)` on Turn 669; Ability: **`Sturdy`**; observed moves: `Protect`, `Tackle`; evolves into `Forretress` `Bug / Steel`).
 
 
 

@@ -88,8 +88,9 @@
 
 ---
 
-## Boxed Pokémon (PC Box Server)
+## Boxed Pokémon (PC Box Server — Box 1)
 - **Chroma — Tagling (♀, Lv6, `#044` Infraction Pokémon):** **`Poison / Dark`** (caught at Catsear Industrial Glassworks `(11, 7)` on Turn 356–360; only weak to Ground, immune to Psychic; observed moves: `Acid`, `Gastro Acid`).
+- **Aegis — Pineco (♂, Lv8, `#062` Bagworm Pokémon):** **`Bug`** (caught at Route 4 `(19, 7)` on Turn 669; Ability: **`Sturdy`**; observed moves: `Protect`, `Tackle`; evolves into `Forretress` `Bug / Steel`).
 
 
 
