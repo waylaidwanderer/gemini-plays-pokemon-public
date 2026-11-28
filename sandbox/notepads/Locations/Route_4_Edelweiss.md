@@ -17,7 +17,7 @@
   - **Gardener NPC `(20, 21)` (Verified Turn 689):** Gifts Key Item **`Phanpy Pail`** (watering can for Berry trees).
   - **Berry Patch `(17..19, 21)` (Harvested Turn 690):** `(19, 21)` = `2x Rawst Berry`, `(18, 21)` = `2x Aguav Berry`, `(17, 21)` = `2x Pecha Berry` (empty loamy soil remains impassable, so bush at `(17, 20)` is unreachable scenery).
   - **Secret Base Cliff Indent `(11, 17)` (Verified Turn 709):** `"There's a small indent in the wall."` (for `Secret Power` bases; bushes `(8, 23)` & `(12, 27)` empty).
-  - **East Grass Bypass (`(22..26, 24..28)`):** Leads to southbound ledge `(24..25, 29)` onto lower crossroads `(24, 33)`, or east above ledge along `(27..31, 29)`.
+  - **East Grass Bypass (`(22..26, 24..28)`):** Leads to southbound ledge `(24..25, 29)` onto lower crossroads `(24, 33)`, or east above ledge along `(27..35, 29) -> (36, 32..33)` to an **Acro Bike white rail bridge `(37..43, 32..33)`** crossing an eastern river (impassable on foot, Verified Turn 713 — revisit with Acro Bike / `Surf`!).
 - **Lower Crossroads (`y=30..37`):**
   - **Hidden Item in Standalone Round Bush `(20, 30)` (Collected Turn 693):** **1x Ether**.
   - **School Kid Aidan `(10, 31 -> 10, 32)` facing `Down` — DEFEATED Turn 703:** 2 Pokémon — `Minccino` ♂ Lv10 (`Pecha Berry`, `Pound`) + `Shope` ♀ Lv9 (Original Jackalope Fakemon, `Oran Berry`, `Tackle`); prize `¥72`. Guards western grass channel `(6..13, 31..35)` leading north along `x=9..10` toward `(11, 17)`.
