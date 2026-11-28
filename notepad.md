@@ -17,7 +17,7 @@
 - **Shellie** (Shellos ♀, #160, Lv. 8, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 31, Atk 13, Def 14, SpA 15, SpD 16, Spe 11 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
 - **Caspian** (Mishimizu ♂, #007, Lv. 10, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 32, Atk 18, Def 16, SpA 16, SpD 17, Spe 19 | Moves: Scratch, Growl, Assist, Water Gun.
 - **Orpheus** (Leonte ♂, #015, Lv. 8, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 28, Atk 14, Def 14, SpA 17, SpD 16, Spe 12 | Moves: Peck, Sand Attack, Foresight, Sing.
-- **Ariadne** (Spinarak ♀, #017, Lv. 8, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 25, Atk 16, Def 11, SpA 13, SpD 13, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
+- **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
 - **Helios** (Kernut ♂, #012, Lv. 9, Grass) — Nature: Daunting | Ability: Shell Armor | Stats: HP 26, Atk 8, Def 14, SpA 10, SpD 15, Spe 12 | Moves: GrassWhistle, Growth, Absorb, Ingrain.
 - **Electra** (Joltik ♀, #019, Lv. 7, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 24, Atk 13, Def 12, SpA 13, SpD 12, Spe 14 | Moves: Absorb, String Shot, ThunderShock, Fury Cutter.
 
@@ -116,7 +116,7 @@
 - **Litwick** (Fire/Ghost, #052, Candle Pokémon) — Lv. 6 (caught male blue-flame variant, nicknamed **Charon**, turn 558; sent to PC Box 1).
 - **Slugma** (Fire, #041) — Lv. 8 (caught female, nicknamed **Hestia**, turn 565 at `(2, 19)`; sent to PC Box 1).
 - **Whismur** (Normal) — Lv. 6 (seen turn 583 on eastern lower floor).
-- **Scraggy** (Dark/Fighting) — Lv. 6 (encountered turn 599 at `(27, 24)`).
+- **Scraggy** (Dark/Fighting) — Lv. 6 (caught male in Nest Ball, nicknamed **Ares**, turn 602 at `(27, 24)`; sent to PC Box 1).
 - **Flint & Steel** (Key Item — purple item ball at `(14, 15)`, collected turn 592 by descending eastern stairs `(29, 10..14)`, looping south of the furnace `(26..27, 21..23)`, and walking north underneath the red pipe bridge!).
 - Unexplored far-east section visible beyond wall at `x=35+` (giant fan at `(36, 15..16)`); no opening along `x=34|35` from the ground floor.
 
