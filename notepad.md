@@ -388,7 +388,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv7, Turn 437):** HP 24/24 | Atk 11 | Def 12 | SpA 13 | SpD 13 | Spe 14
+- **Stats (Lv8, Turn 523):** HP 26/26 | Atk 12 | Def 13 | SpA 14 | SpD 14 | Spe 15
 - **Current Moves (FULL 4 SLOTS):**
   - `Absorb` (Grass, Special, 25 PP)
   - `String Shot` (Bug, Status, 40 PP)
