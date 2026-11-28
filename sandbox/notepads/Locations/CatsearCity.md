@@ -8,6 +8,7 @@
 - `(23, 5)`: **Post Office** (`POST` building; contains a PC and the main hub for Friend Code multiplayer activities — requires a PokéNav).
 - **Pokémon Center:** `(29, 17)` (east side below stairs at `(32..34, 11)`).
   - **1F Fisherman NPC `(11, 13)`:** Says his buddy hangs around **Route 7** and might loan us a **fishing rod** if we make it out there.
+  - **1F West Side Counter `(1, 14..15)`:** **Name Rater** `(1, 14)` and **Move Relearner** `(1, 15)`!
   - **2F Mezzanine Poké Mart:** PokéBall (₽200), Heal Ball (₽300), Potion (₽300), Antidote (₽100), Paralyze Heal (₽250), Awakening (₽300), Escape Rope (₽550), Repel (₽350).
 - **Catsear Gym (Leader Bastion):** `(20, 17)` (just west of Pokémon Center; sign `(24, 17)`: *"Leader: Bastion — The Scorching Hot Craftsman!"* → Fire-type Gym! Doors currently locked until we find Bastion/Monty on Route 3).
 - **Payphone (Call Big Bro):** (Locating)
