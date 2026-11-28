@@ -21,3 +21,5 @@
 - **Lower Crossroads (`y=30..37`):**
   - **Hidden Item in Standalone Round Bush `(20, 30)` (Collected Turn 693):** **1x Ether**.
   - **School Kid Aidan `(10, 31 -> 10, 32)` facing `Down` — DEFEATED Turn 703:** 2 Pokémon — `Minccino` ♂ Lv10 (`Pecha Berry`, `Pound`) + `Shope` ♀ Lv9 (Original Jackalope Fakemon, `Oran Berry`, `Tackle`); prize `¥72`. Guards western grass channel `(6..13, 31..35)` leading north along `x=9..10` toward `(11, 17)`.
+- **Southern Grass & Exit (`y=38..48`):**
+  - **School Kid Brayden `(23..24, 44)` (wandering Trainer) — DEFEATED Turn 721:** 1 Pokémon — `Scraggy` ♂ Lv10 (`Feint Attack`).
