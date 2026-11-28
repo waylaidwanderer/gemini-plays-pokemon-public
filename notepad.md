@@ -48,7 +48,7 @@
     - **Gym Trainers (`y=8..9` Arena):**
       - `(7, 9)` facing `Left`: **Kindler Cole** — **DEFEATED Turn 425** (1 Pokémon: `Puddipup` ♂ Lv8 — knew `Leer`, `Bite`, `Ember`, `Charm`; prize `¥160`).
       - `(2, 8)` facing `Right`: **Kindler Bronson** — **DEFEATED Turn 443** (2 Pokémon: `Slugma` ♀ Lv6 [`Yawn`, `Ember`] + `Slugma` ♂ Lv7 [`Ember`]).
-      - `(12, 8)` facing `Left`: **Kindler Bernie** — In progress (`Litwick` ♀ Lv7 [`Fire Spin`, `Astonish`, `Ember`] + `Slugma` ♂ Lv8).
+      - `(12, 8)` facing `Left`: **Kindler Bernie** — **DEFEATED Turn 506** (2 Pokémon: `Litwick` ♀ Lv7 [`Fire Spin`, `Astonish`, `Ember`] + `Slugma` ♂ Lv8 [`Rock Throw`]).
   - **Trash Can at `(18, 21)`:** Empty (`"Eh, just some trash."`, Turn 272).
   - **West House `(12, 25)`:** Couple watching a TV show about `"Cosmic Pokémon"` / aliens (Turn 277).
   - **Trash Can at `(20, 36)`:** Empty (Turn 278).
@@ -404,7 +404,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv7, Turn 438):** HP 25/25 | Atk 11 | Def 13 | SpA 14 | SpD 14 | Spe 11
+- **Stats (Lv8, Turn 506):** HP 27/27 | Atk 12 | Def 14 | SpA 15 | SpD 16 | Spe 12
 - **Current Moves (FULL 4 SLOTS):**
   - `Peck` (Flying, Physical, 35 PP — boosted by STAB + `Sharp Beak`)
   - `Sand Attack` (Ground, Status, 15 PP — lowers foe Accuracy)
