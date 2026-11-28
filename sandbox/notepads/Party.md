@@ -30,17 +30,19 @@
   - `Poison Sting` (Poison, 35 PP — learned Lv3)
   - `Absorb` (Grass, 25 PP — learned Lv5 on Turn 175!)
 
-## 3. Psyche — Sleepillar (♀) — (#025, Original Fakemon)
+## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
-- **Type:** `Bug / Psychic` (Verified Turn 118 Summary)
+- **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
+- **Evolution Hint (Verified Turn 643 PokéDex):** *"Resting up is key to its evolution."* (Use `Rest` in battle / level up after `Rest`!)
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv10, Turn 639):** HP 29/29 | Atk 9 | Def 14 | SpA 18 | SpD 13 | Spe 13
-- **Current Moves:**
+- **Stats (Lv10 Evolved, Turn 645):** HP 32/32 | Atk 9 | Def 18 | SpA 20 | SpD 18 | Spe 13
+- **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
-  - `Rest` (Psychic, Status, learned Lv7 on Turn 313 — full HP heal bypassing the 4-item battle limit!)
+  - `Rest` (Psychic, Status, 10 PP — learned Lv7 on Turn 313; full HP heal & **key to evolving `Cozycoon`!**)
+  - `Harden` (Normal, Status, 30 PP — raises Defense; learned Lv10 upon evolving into `Cozycoon` on Turn 642!)
 
 ## 4. Demeter — Kernut (♀) — (#012, Original Fakemon)
 - **Nickname:** `Demeter` (Greek goddess of grain, seeds & harvest; caught Lv3 on East Route 1 on Turn 196–198)

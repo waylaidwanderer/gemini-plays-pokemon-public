@@ -26,6 +26,7 @@
       - `(12, 8)` facing `Left`: **Kindler Bernie** — **DEFEATED Turn 506** (2 Pokémon: `Litwick` ♀ Lv7 [`Fire Spin`, `Astonish`, `Ember`] + `Slugma` ♂ Lv8 [`Rock Throw`]; prize `¥160`).
     - **Gym Leader Bastion `(7, 3)` — DEFEATED Turn 607 (`Superhot Badge` + `¥1200` + `TM38 Incinerate` + `PokéNav` + `Woven Rug`, unlocks `Cut` outside battle; directs Iris toward `Edelweiss City` for `Edelweiss Labs`):**
       - 3 Pokémon: `Boomboom` Lv9 (`Fire / Steel`, moves: `Ember`, `Magnet Bomb`, `Supersonic`), `Numel` ♂ Lv12 (`Fire / Ground`, Ability: **`Simple`** [doubles stat stages!], Held: `Oran Berry`, moves: `Magnitude`, `Incinerate`, `Tackle`, `Focus Energy`), and `Slugma` ♀ Lv10 (`Fire`, moves: `Yawn`, etc.).
+    - **ANN Reporter Lisa Hatfield & Crew `(25, 18)-(26, 18)` (Post-Badge #1 Double Battle — DEFEATED Turn 640):** `Magnemite` Lv10 + `Pineco` ♂ Lv9 (`Sturdy`, Held: `Coba Berry`); prize `¥532`; prints interview in Poké Mart newspaper near clerk's counter.
   - **Trash Can at `(18, 21)`:** Empty (`"Eh, just some trash."`, Turn 272).
   - **West House `(12, 25)`:** Couple watching a TV show about `"Cosmic Pokémon"` / aliens (Turn 277).
   - **Trash Can at `(20, 36)`:** Empty (Turn 278).
