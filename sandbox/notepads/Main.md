@@ -23,6 +23,7 @@
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest. (Temporarily boxed for Bastion's Fire Gym.)
 - **Vulcan** (Puddipup ♂, #078, Lv. 6, Fire — Growlithe pre-evo) — Caught on Route 3 (turn 538).
 - **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame color variant) — Caught in Catsear Industrial Glassworks (turn 558).
+- **Hestia** (Slugma ♀, #041, Lv. 8, Fire) — Caught in Catsear Industrial Glassworks (turn 565).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
