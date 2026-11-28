@@ -63,10 +63,10 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv11, Turn 721):** HP 32/32 | Atk 15 | Def 16 | SpA 17 | SpD 18 | Spe 19
-- **Current Moves (FULL 4 SLOTS):**
+- **Stats (Lv12, Turn 773):** HP 34/34 | Atk 16 | Def 17 | SpA 19 | SpD 19 | Spe 21
+- **Current Moves (FULL 4 SLOTS — `String Shot` & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
-  - `String Shot` (Bug, Status, 40 PP)
+  - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)
   - `Fury Cutter` (Bug, Physical, learned Lv7 on Turn 438!)
 
