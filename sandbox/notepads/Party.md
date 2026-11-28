@@ -9,7 +9,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** None (`Oran Berry` consumed in Bastion boss fight)
+- **Held Item:** `Oran Berry` (re-equipped Turn 628)
 - **Stats (Lv12, Turn 600):** HP 35/35 | Atk 17 | Def 20 | SpA 21 | SpD 20 | Spe 24
 - **Current Moves (FULL 4 SLOTS — `Constrict` & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
@@ -47,7 +47,7 @@
 - **Type:** `Grass` (Verified Turn 197 PokéDex — "Kernel Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
-- **Held Item:** None (`Cheri Berry` currently in Bag; re-equip after Bastion)
+- **Held Item:** `Cheri Berry` (re-equipped Turn 628)
 - **Stats (Lv11, Turn 595):** HP 28/28 | Atk 8 | Def 17 | SpA 12 | SpD 17 | Spe 12
 - **Current Moves (FULL 4 SLOTS):**
   - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
