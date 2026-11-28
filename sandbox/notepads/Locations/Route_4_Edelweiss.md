@@ -27,3 +27,11 @@
   - **Red Apricorn Tree at `(16, 45)`:** Collected `1x Red Apricorn` on Turn 724.
   - **Southwest Pond `(8..11, 41..44)`:** Floating **Item Ball at `(9, 42)`** — **`Surf`-gated** (revisit once `HM Surf` is obtained!; bush `(12, 39)` empty).
   - **Rival Monty & Willow Cutscene `(15, 50)-(15, 51)` (Cleared Turns 725–732):** Willow robbed Monty (`¥500`) and stole `¥500` from Iris (`¥961 -> ¥461`) before running south toward Edelweiss City; Monty followed ahead to meet us in Edelweiss City.
+
+---
+
+# Route 5 — The Elder's Climb (Exploration In Progress)
+- **Northern Entrance (`(10..13, 0)`):** Seamless transition south from Route 4 `(14..17, 52)` (giant sunflowers like `(14, 6)` are solid decorative tiles).
+- **Northwest Fork (`x=4..11, y=10..18`):**
+  - **Black Apricorn Tree at `(4, 13)`:** Collected `1x Blk. Apricorn` on Turn 736.
+  - **Bug Catcher Isaac `(8, 17 -> 8, 15)` — DEFEATED Turn 744:** 3 Pokémon — `Combee` ♂ Lv8 + `Pineco` ♀ Lv9 (`Sturdy`, `Protect`, `Tackle`) + `Combee` ♀ Lv8.
