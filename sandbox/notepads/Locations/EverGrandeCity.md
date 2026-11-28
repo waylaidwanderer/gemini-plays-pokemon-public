@@ -94,13 +94,13 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 91 Sceptile ♂): 100% restored upon whiteout! Stats: Max HP 272, Atk 203, Def 147, SpA 221, SpD 198, Spe 267. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 
 ## Elite Four Attempt 19 (Active)
-- Status: Attempt 19 Active! Sidney & Phoebe DEFEATED! SAGE Lv 92 (137/274 HP revived, Freeze CURED!). Battling Glacia's Ace Walrein (~15% HP). Cash: ¥11,974. 5 Revives in Bag.
+- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! SAGE Lv 92 (71/274 HP, Overgrow ACTIVE!). Cash: ¥17,274. 5 Revives in Bag. Advancing to Room 4 Drake!
 - Immediate Plan:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 19!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥6,874)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Cash: ¥11,974)!
-  6. [ ] Defeat Glacia in Room 3 (Active!)
-  7. [ ] Defeat Drake in Room 4
+  6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Cash: ¥17,274, Turn 27653)!
+  7. [ ] Defeat Drake in Room 4 (Active Attempt 19!)
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!
