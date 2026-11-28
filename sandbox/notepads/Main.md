@@ -3,15 +3,15 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Lead Wailord Lv 57 (~30% HP). SAGE Revived to 137/274 HP! Guava sacrificed. Cash: ¥22,774. 2 Revives in Bag.
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Lead Wailord Lv 57 (~30% HP). Guava Lv 30 active on field! Navigating to SAGE (Row 5) with Revive. Cash: ¥22,774. 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (21/30). Status: OK (Revived to 137/274 HP!).
+1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 0/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (21/30). Status: FNT (Awaiting Sacrificial Revive vs Wailord).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificed to Walrein).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 0/41. Status: FNT (Sacrificed to Walrein).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificed to Altaria).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash (40/40), Charm (20/20), Encore (5/5). HP: 0/42. Status: FNT (Sacrificed to Salamence).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf (25/25), Stomp (20/20), Sweet Scent (20/20), Fly (15/15). HP: 0/101. Status: FNT (Sacrificed to Wailord).
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf (25/25), Stomp (20/20), Sweet Scent (20/20), Fly (15/15). HP: 101/101. Status: OK.
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x2 (5 consumed for Sacrificial Revives on SAGE, 2 remaining!)
+- Revive x3 (4 consumed for Sacrificial Revives on SAGE, 3 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥22,774 (won ¥5,500 from Drake)
