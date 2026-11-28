@@ -5175,5 +5175,6 @@ A large meteorological research institute located in northern Route 119 beside t
 - Phoebe Full Restore Depletion Proof: Elite Four Phoebe carries exactly 2 Full Restores. Full Restore #1 was used on Dusclops Lv 51 (Turn 27054); Full Restore #2 was used on Sableye Lv 50 (Turn 27065). Both Full Restores are officially depleted; her final Pokémon (Dusclops Lv 48) cannot be healed.
 - Party Medicine Targeting Grid Law: On the in-battle party medicine targeting screen, the active battler occupies the Left Box, while reserve party members fill the Right Column. The most recently fainted anchor occupies Row 1, while the original lead ace (SAGE) remains anchored in Row 2 (or Row 3 if two anchors have fainted). To target SAGE, press Right from the Left Box, then press Down to navigate to SAGE's row before confirming.
 - Absol Full Restore Threshold: In Room 1, Sidney triggers his Full Restore when Absol drops to critical red HP (~5%), forfeiting Absol's attack for that turn and depleting Sidney's healing items.
+- Shift Prompt Dismissal Safety Law (Turn 27643 Discovery): Using B to dismiss the 'Will [Player] change POKéMON?' prompt is strictly superior to 'Down + A'. B automatically selects NO, advances dialogue, and is completely inert on the main battle menu, preventing accidental party menu openings.
 
 <hr>
