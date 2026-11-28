@@ -103,4 +103,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Cash: ¥11,974)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Cash: ¥17,274, Turn 27653)!
   7. [ ] Defeat Drake in Room 4 (Active Attempt 19!)
+  - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi.
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!
