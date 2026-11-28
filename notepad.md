@@ -280,7 +280,8 @@
   - **Black Apricorn Tree at `(4, 13)`:** Collected `1x Blk. Apricorn` on Turn 736.
   - **Bug Catcher Isaac `(8, 17 -> 8, 15)` — DEFEATED Turn 744:** 3 Pokémon — `Combee` ♂ Lv8 + `Pineco` ♀ Lv9 (`Sturdy`, `Protect`, `Tackle`) + `Combee` ♀ Lv8; prize `¥72`.
   - **Berry Patch `(14..17, 16)` (Harvested Turn 746):** `(14, 16)` = `2x Aspear Berry`, `(17, 16)` = `3x Nanab Berry`.
-  - **Eastern Staircase `(18, 18)-(18, 20)`:** Climbs onto fenced plateau `(19, 19)+`.
+  - **Eastern Staircase `(18, 18)-(18, 20)`:** Climbs onto fenced plateau `(19..27, 19..24)`.
+  - **Youngster Trevor `(23, 19)` (wandering on fenced plateau) — DEFEATED Turn 759:** 2 Pokémon — `Kotora` ♀ Lv9 (`Electric`, Spaceworld beta tiger, `ThunderShock`, `Flail`, took reduced Fire damage suggesting `Thick Fat`) + `Bonsly` ♀ Lv10 (`Rock`, `Flail`). Next staircase climbs east at `(28, 22)-(28, 24)`.
 
 
 <hr>
