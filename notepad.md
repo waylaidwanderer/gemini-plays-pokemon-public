@@ -264,7 +264,8 @@
 - **Southern Grass & Exit (`y=38..52+`):**
   - **School Kid Brayden `(23..24, 44)` (wandering Trainer) — DEFEATED Turn 721:** 1 Pokémon — `Scraggy` ♂ Lv10 (`Feint Attack`); prize `¥80` (bush `(17, 41)` empty).
   - **Red Apricorn Tree at `(16, 45)`:** Collected `1x Red Apricorn` on Turn 724.
-  - **Southwest Pond `(8..11, 41..44)`:** Floating **Item Ball at `(9, 42)`** — **`Surf`-gated** (revisit once `HM Surf` is obtained!).
+  - **Southwest Pond `(8..11, 41..44)`:** Floating **Item Ball at `(9, 42)`** — **`Surf`-gated** (revisit once `HM Surf` is obtained!; bush `(12, 39)` empty).
+  - **Rival Monty & Willow Cutscene `(15, 50)-(15, 51)` (Cleared Turns 725–732):** Willow robbed Monty (`¥500`) and stole `¥500` from Iris (`¥961 -> ¥461`) before running south toward Edelweiss City; Monty followed ahead to meet us in Edelweiss City.
 
 
 <hr>
