@@ -5176,5 +5176,6 @@ A large meteorological research institute located in northern Route 119 beside t
 - Party Medicine Targeting Grid Law: On the in-battle party medicine targeting screen, the active battler occupies the Left Box, while reserve party members fill the Right Column. The most recently fainted anchor occupies Row 1, while the original lead ace (SAGE) remains anchored in Row 2 (or Row 3 if two anchors have fainted). To target SAGE, press Right from the Left Box, then press Down to navigate to SAGE's row before confirming.
 - Absol Full Restore Threshold: In Room 1, Sidney triggers his Full Restore when Absol drops to critical red HP (~5%), forfeiting Absol's attack for that turn and depleting Sidney's healing items.
 - Shift Prompt Dismissal Safety Law (Turn 27643 Discovery): Using B to dismiss the 'Will [Player] change POKéMON?' prompt is strictly superior to 'Down + A'. B automatically selects NO, advances dialogue, and is completely inert on the main battle menu, preventing accidental party menu openings.
+- Glacia Full Restore Depletion (Turn 27650 Discovery): Glacia used Full Restore on Glalie #2 Lv 52 when it dropped to ~25% HP, forfeiting Glalie's turn to heal.
 
 <hr>
