@@ -17,11 +17,11 @@
    - Stacking `-3 Accuracy` (`Sand Attack` x3) on `Numel` *while `Boomboom` Lv9 was still alive* allowed `Monomyth` AI to hard-switch `Numel` out on Round 13 and reset all 3 accuracy drops for free!
    - Additionally, `Boomboom`'s confusion caused 3 consecutive self-hits on `Seraph`, burning all 28 HP of healing.
 2. **Attempt #2 Winning Macro-Order — KO `Boomboom` Lv9 FIRST!**
-   - First, defeat the remaining **3rd Kindler at `(12, 8)`** in Catsear Gym (`+¥140–160` for `Potion`s + levels **`Athena` to Lv8**!).
-   - **Lead with `Psyche` Lv8** (NOT `Seraph`!) against Bastion:
-     - Because `Boomboom` Lv9 (`Fire / Steel`) sees `Bug / Psychic` `Psyche`, Bastion **stays in with `Boomboom` Lv9** on Turn 1!
-     - Turn 1: `Psyche` uses **`String Shot`** (`Boomboom` -> `-2 Speed`), eating `Ember` (`~20` dmg, surviving at ~`5/25` HP!).
-     - Turn 2: Pivot `Psyche` -> **`Seraph` Lv11** (equip **`Cheri Berry`** or swap briefly if confused!) and **KO `Boomboom` Lv9 FIRST** with STAB `Ember`!
+   - **Completed Prep:** Defeated **Kindler Bernie** at `(12, 8)` (`Anansi` -> Lv9, `Psyche` -> Lv9, `Demeter` -> Lv10, **`Athena` -> Lv8 [`27` HP, `16` SpD!]**), buying `2x Potion` (`+20` HP each) + `1x Oran Berry` in Bag!
+   - **Lead with `Electra` Lv7 (`14` Speed!)** (NOT `Seraph`, NOT `Psyche`!) against Bastion:
+     - `Boomboom` Lv9 (`Fire / Steel`) sees `Bug / Electric` `Electra` -> **stays in with `Boomboom` Lv9 on Turn 1**!
+     - Turn 1: `Electra` (`14` Spe) outspeeds `Boomboom` Lv9 and uses **`String Shot`** (`Boomboom` -> **`-2 Speed`**)!
+     - Turn 2: Pivot `Electra` -> **`Seraph` Lv11 (`33/33` HP)** (`Ember` = `3` dmg, `Magnet Bomb` = `4` dmg) and **KO `Boomboom` Lv9 FIRST** with STAB `Ember`!
    - **Phase 2 (`Numel` Lv12 Enters LAST — CANNOT SWITCH OUT EVER!):**
      - With `Boomboom` Lv9 already fainted, `Numel` Lv12 is **locked on the field permanently** and can NEVER clear stat drops!
      - Pivot `Seraph` -> **`Athena` Lv8** on `Magnitude` (`0` dmg!), stack **`Sand Attack` x2–3 (`-2` to `-3` Accuracy PERMANENTLY!)**, then use `Psyche` / `Electra` (`String Shot` `-2 Speed` PERMANENTLY!) + `Demeter` (`GrassWhistle` + `Ingrain` + `Absorb`) + `Anansi` (`Infestation` `1/8` HP/turn) + `Seraph` (`Constrict`) to sweep!
