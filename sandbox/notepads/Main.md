@@ -3,13 +3,13 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon & Flygon DEFEATED! Facing Altaria Lv 54. Cash: ¥17,274. 5 Revives in Bag. SAGE Lv 92 (0/274 HP, FNT). Cobalu active for Sacrificial Revive!
+- Status: Attempt 19 Active! Sidney, Phoebe & Glacia DEFEATED! Shelgon & Flygon DEFEATED! Facing Altaria Lv 54. Cash: ¥17,274. 4 Revives in Bag. SAGE Lv 92 (137/274 HP, Revived!). Cobalu sacrificed for clean entry!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 0/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (9/20), Facade (0/20), Quick Attack (30/30). Status: FNT (Awaiting Sacrificial Revive vs Altaria).
+1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (9/20), Facade (0/20), Quick Attack (30/30). Status: OK (Revived to 137/274 HP!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificed to Walrein).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 0/41. Status: FNT (Sacrificed to Walrein).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificed to Altaria).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash (40/40), Charm (20/20), Encore (5/5). HP: 42/42. Status: OK.
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf (25/25), Stomp (20/20), Sweet Scent (20/20), Fly (15/15). HP: 101/101. Status: OK.
 
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x5 (2 consumed for Sacrificial Revives on SAGE, 5 remaining!)
+- Revive x4 (3 consumed for Sacrificial Revives on SAGE, 4 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥17,274 (won ¥5,300 from Glacia)
