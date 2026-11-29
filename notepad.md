@@ -5088,10 +5088,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, Altaria DEFEATED! Shelgon, Flygon, Altaria, & Ace Salamence DEFEATED! Facing final Kingdra Lv 53. SAGE Lv 94 (~105/280 HP, full 210 Atk!). 3 Revives in Bag.
+- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, Altaria DEFEATED! Shelgon, Flygon, Altaria, & Ace Salamence DEFEATED! Facing final Kingdra Lv 53. SAGE Lv 94 (84/280 HP, Overgrow active!). 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 105/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (2/20), Quick Attack (26/30). Status: OK (Revived!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 84/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (2/20), Quick Attack (26/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5122,6 +5122,9 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Programmatic Party Navigation Law (Turn 27971-27973 Discovery): When navigating the party replacement screen, pressing Down while on Row 1 (top of right column) steps down vertically: Row 1 (Y=10-31) -> Row 2 (Y=34-55) -> Row 3 (Y=58-79) -> Row 4 (Y=82-103). Programmatically verifying the orange bounding box Y range (Y=75-100 for Row 4, SAGE) before confirming selection guarantees 100% targeting accuracy.
+- Drake Dual Full Restore Depletion Proof (Turn 27950 & 27964 Discovery): Drake carries exactly 2 Full Restores in Pokémon Emerald. Full Restore #1 was used on Altaria Lv 54 (Turn 27950); Full Restore #2 was used on Salamence Lv 55 (Turn 27964). Both Full Restores are 100% depleted; his Ace Salamence and final Kingdra have zero healing reserves remaining.
+- Sacrificial Anchor Entry HP Preservation (Turn 27965-27968 Discovery): Letting a low-level conscious anchor (Guava Lv 30 / Mochi Lv 11) absorb an attack after the ace is revived in the party allows the ace to enter for free via forced replacement with 100% unmitigated HP (140/280 HP) and all stat drops reset to 0, completely avoiding switch-in damage.
 - Drake 2nd Full Restore on Salamence (Turn 27964 Discovery): Drake used his second Full Restore on Salamence Lv 55 when it dropped to critical HP (~10%), depleting ALL of Drake's healing items. Drake has 0 Full Restores remaining for the rest of the battle.
 - Drake Full Restore on Altaria (Turn 27950 Discovery): Drake used Full Restore on Altaria Lv 54 when it dropped to critical HP (~10%), forfeiting Altaria's attack for the turn and burning Drake's healing reserve.
 - Level 94 SAGE Stat Verification (Turn 27923 Discovery): SAGE reached Level 94! Max HP 280 (+3), Atk 210 (+3), Def 151 (+1), SpA 229 (+3), SpD 205 (+2), Spe 276 (+3). Overgrow threshold is <= 93 HP.
