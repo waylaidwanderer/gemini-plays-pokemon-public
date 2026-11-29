@@ -424,8 +424,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
-  3. [ ] Enter Gate (9, 1) and launch Attempt 21!
-  4. [ ] Sidney DEFEATED
+  3. [x] Entered Gate (9, 1) and launched Attempt 21!
+  4. [ ] Sidney (Challenging now!)
   5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
@@ -5101,7 +5101,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Purchased 7 Revives (Total: 9 Revives in Bag!). SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Heading to Gate (9, 1) to launch Championship sweep!
+- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Entered Room 1, challenging Elite Four Sidney!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).

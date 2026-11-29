@@ -114,8 +114,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
-  3. [ ] Enter Gate (9, 1) and launch Attempt 21!
-  4. [ ] Sidney DEFEATED
+  3. [x] Entered Gate (9, 1) and launched Attempt 21!
+  4. [ ] Sidney (Challenging now!)
   5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
