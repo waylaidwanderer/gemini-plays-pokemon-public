@@ -37,7 +37,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv13, Turn 880):** HP 39/39 (currently `SLP`, `2` cumulative `Rest` uses) | Atk 11 | Def 23 | SpA 24 | SpD 22 | Spe 16
+- **Stats (Lv13, Turn 915):** HP 33/39 (currently `SLP`, `3` cumulative `Rest` uses) | Atk 11 | Def 23 | SpA 24 | SpD 22 | Spe 16
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
