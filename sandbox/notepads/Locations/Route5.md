@@ -5,6 +5,7 @@
 
 ## Landmarks & Items
 - Sunflower field aesthetic (sunflower banner).
+- `(4, 13)`: **Blk. Apricorn Tree** (harvested turn 908).
 
 ## Trainers
 - (Exploring)
