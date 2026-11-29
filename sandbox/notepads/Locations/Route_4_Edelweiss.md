@@ -69,3 +69,6 @@
 - **West Return Shortcut (`(0, 57..59) -> Route 4 (42, 10..12)`, Verified Turns 869–870):** Seamless west border transitions onto eastern Route 4 `(42, 10..12)` right behind a **westbound one-way ledge `(40, 10..13)`** (shortcut back toward northern Route 4 / Catsear City — do NOT jump unless backtracking!).
 - **Lower Stairs `(9..10, 50)`:**
   - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
+- **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
+  - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — IN PROGRESS / DEFEATING Turn 882:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`).
+  - **Secret Base Vine Tree `(19, 38)`:** Spotted northeast of `(15, 38)` trainer.
