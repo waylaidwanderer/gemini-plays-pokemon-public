@@ -18,3 +18,4 @@
 ## Wild Encounters Observed
 - **Gulpin** (Lv. 9, observed turn 1133).
 - **Ayotoglo** (#073, Electric/Ground, Static, Lv. 9, Pylon Pokémon; caught & nicknamed **Iris**, turn 1161).
+- **Kotora** (#064, Electric, Lv. 10, Rotund Pokémon; caught & nicknamed **Raijin**, turn 1193).

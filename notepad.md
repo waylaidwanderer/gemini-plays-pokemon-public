@@ -32,6 +32,7 @@
 - **Cronus** (Gulpin ♂, #069, Lv. 8, Poison, pale pastel-green variant) — Caught on Route 5 (turn 1033).
 - **Clotho** (Dolleep ♀, #066, Lv. 10, Psychic — Cloned Pokémon) — Caught on Route 5 (turn 1067).
 - **Iris** (Ayotoglo ♀, #073, Lv. 9, Electric/Ground, Static — Pylon Pokémon) — Caught on Route 6 (turn 1161).
+- **Raijin** (Kotora ♂, #064, Lv. 10, Electric — Rotund Pokémon) — Caught on Route 6 (turn 1193).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -257,6 +258,7 @@
 ## Wild Encounters Observed
 - **Gulpin** (Lv. 9, observed turn 1133).
 - **Ayotoglo** (#073, Electric/Ground, Static, Lv. 9, Pylon Pokémon; caught & nicknamed **Iris**, turn 1161).
+- **Kotora** (#064, Electric, Lv. 10, Rotund Pokémon; caught & nicknamed **Raijin**, turn 1193).
 
 
 <hr>
