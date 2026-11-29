@@ -12,11 +12,11 @@
 - Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
 
 ## Party
-- **Caspian** (Mishimizu ♂, #007, Lv. 12, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 36, Atk 20, Def 19, SpA 18, SpD 19, Spe 22 | Moves: Scratch, Growl, Metal Claw, Water Gun.
+- **Caspian** (Mishimizu ♂, #007, Lv. 13, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 38, Atk 22, Def 20, SpA 20, SpD 20, Spe 23 | Moves: Scratch, Growl, Metal Claw, Water Gun.
 - **Shellie** (Shellos ♀, #160, Lv. 12, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 41, Atk 18, Def 18, SpA 20, SpD 21, Spe 14 | Moves: Water Pulse, Mud-Slap, Mud Sport, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 11, Flying/Ground, holding Oran Berry) — Nature: Conniving | Ability: Quick Feet | Stats: HP 35, Atk 18, Def 18, SpA 21, SpD 20, Spe 15 | Moves: Mud-Slap, Sand Attack, Peck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 10, Dark/Fighting) — Ability: Moxie | Stats: HP 30, Atk 22, Def 20, SpA 14, SpD 19, Spe 15 | Moves: Feint Attack, Low Kick, Sand Attack, Incinerate.
-- **Vulcan** (Puddipup ♂, #078, Lv. 9, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 30, Atk 18, Def 12, SpA 18, SpD 14, Spe 16 | Moves: Incinerate, Leer, Charm, Bite.
+- **Vulcan** (Puddipup ♂, #078, Lv. 10, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 32, Atk 20, Def 13, SpA 20, SpD 15, Spe 18 | Moves: Incinerate, Leer, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 9, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 28, Atk 15, Def 14, SpA 16, SpD 14, Spe 17 | Moves: Absorb, String Shot, ThunderShock, Fury Cutter.
 
 ## PC Box 1
