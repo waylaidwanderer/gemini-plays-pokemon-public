@@ -4,10 +4,10 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4**, **Route 5** (`Otto's Rest Camp (68, 10)`), and **Route 6** (`The Elder's Climb`, defeated Gangsters Corozzo & Ricco outside the `(2, 1)` Abandoned Factory), and currently exploring **Abandoned Factory B2F** to retrieve Mafia boss **Luciano**'s package (Badge #2 soft level cap verified **`>= Lv18`** on Turn 1069!).
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Route 4**, **Route 5** (`Otto's Rest Camp (68, 10)`), **Route 6**, and **Route 6 Abandoned Factory** (`Totem Loudred` Lv16 + `Briefcase` on B2F, `Turn 1109`), earning **`HM01 Cut`** + waived Edelweiss gate fee from **Luciano** (`Turn 1119`; Badge #2 soft level cap verified **`>= Lv18`** on Turn 1069!). Next: cut Route 6 bushes and traverse **Route 7** to **Edelweiss City**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
-  - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`; Route 6 `(4, 3)` guarding summit eastern ledge `(5..17, 0..3)`.
+  - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`; Route 6 `(4, 3)` guarding Route 7 path.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.

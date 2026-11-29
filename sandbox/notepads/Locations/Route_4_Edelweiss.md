@@ -90,7 +90,7 @@
     - **Mobster Ambush at `(2, 3)` (outside rundown brick building `(2, 1)`):** Stepping onto `(2, 3)` triggers a **back-to-back 2-trainer gauntlet** with no overworld pause between battles:
       1. **Gangster Corozzo:** 2 Pokémon — `Tagling` ♂ Lv13 (`Poison / Dark`, `Payback`) + `Scraggy` ♂ Lv14 (`Dark / Fighting`, `Feint Attack`, `Headbutt`); prize `¥392`.
       2. **Gangster Ricco:** 2 Pokémon — `Mankey` ♀ Lv13 (`Fighting`, `Karate Chop`, `Fury Swipes`) + **`Gooslett` ♂ Lv14** (Original rat/mongoose mobster Fakemon; weak to `Bug` [`Bug Bite` super-effective!], knows `Pursuit` & `Quick Attack`); prize `¥392`.
-    - **Mafia Boss Luciano & Abandoned Factory Quest `(2, 1)` (Turns 1011–1017):** After defeating Corozzo & Ricco, boss **Luciano** arrives, heals our party (`"As a sign of good faith, I'll heal your Poképals here."`), and hires us to retrieve an important package from the infested **basement of the Route 6 factory `(2, 1)`** in exchange for helping us clear the prickly `Cut` bushes (`(4, 3)`) blocking the path east to **Route 7**!
+    - **Mafia Boss Luciano & Abandoned Factory Quest `(2, 1)` (Cleared Turns 1011–1120):** After defeating Corozzo & Ricco, boss **Luciano** healed our party and hired us to retrieve his `Briefcase` from the factory basement (`B2F (23, 30)`). Delivering the `Briefcase` at `(6, 12)` rewarded **`HM01 Cut`** AND Luciano called ahead to the **Edelweiss City** gate bagman to waive our visitor's fee (`"Most of my business is in the North side of Edelweiss... If you ever find yourself in a bind in Edelweiss, just call Uncle Luciano"`).
 
 ---
 
