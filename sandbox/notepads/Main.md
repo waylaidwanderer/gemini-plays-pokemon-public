@@ -33,7 +33,7 @@
     - [ ] Elite Four Member #1 Sidney (Battling! 3/5 defeated)
     - [ ] Elite Four Member #2 Phoebe
     - [ ] Elite Four Member #3 Glacia
-    - [x] Elite Four Member #4 Drake DEFEATED (Turn 27746, Attempt 19)!
+    - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace (Active Attempt 19!)
 
 ## Engine / Harness Mechanics Verified
