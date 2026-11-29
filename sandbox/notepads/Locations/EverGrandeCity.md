@@ -105,3 +105,15 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Cash: ¥22,774, Turn 27746)!
   - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi. Drake Full Restore consumed on Kingdra Lv 53 at critical red HP (Turn 27736).
   8. [ ] Defeat Champion Wallace and enter the Hall of Fame!
+
+## Elite Four Attempt 20 (Active)
+- Status: Attempt 20 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Phoebe (Room 2). SAGE Lv 93 (277/277 HP). Cash: ¥7,287. 6 Revives in Bag.
+- Progression:
+  1. [x] Re-entered Pokémon League Lobby.
+  2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 6 Revives in Bag!
+  3. [x] Entered Gate (9, 1) and launched Attempt 20!
+  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥7,287, Turn 27853)!
+  5. [ ] Elite Four Member #2 Phoebe (Battling lead Dusclops Lv 48!)
+  6. [ ] Elite Four Member #3 Glacia
+  7. [ ] Elite Four Member #4 Drake
+  8. [ ] Champion Wallace -> Hall of Fame!
