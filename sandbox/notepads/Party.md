@@ -50,11 +50,11 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv16, Turn 982):** HP 37/37 | Atk 9 | Def 24 | SpA 16 | SpD 22 | Spe 16
-- **Current Moves (FULL 4 SLOTS — `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+- **Stats (Lv17, Turn 1356):** HP 39/39 | Atk ~9 | Def ~25 | SpA ~17 | SpD ~23 | Spe ~17
+- **Current Moves (FULL 4 SLOTS — `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
   - `Razor Leaf` (Grass, Physical, 55 BP STAB, 25 PP — high crit ratio + hits both foes in Double Battles; learned Lv13 on Turn 744 over `Growth`!)
-  - `Absorb` (Grass, Special, learned Lv4 on Turn 208!)
+  - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
 ## 5. Electra — Joltik (♀) — (#019)
@@ -63,8 +63,8 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv16, Turn 1136):** HP 43/43 | Atk 20 | Def 22 | SpA 23 | SpD 24 | Spe 26
-- **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv17, Turn 1362):** HP 45/45 | Atk 21 | Def 23 | SpA 25 | SpD 25 | Spe 27
+- **Current Moves (FULL 4 SLOTS — `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)

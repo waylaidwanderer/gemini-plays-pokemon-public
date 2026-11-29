@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), and arrived in **South Edelweiss City** (`Turn 1293`), where Luciano's bagman waived our visitor's fee AND gifted Key Item **`Bicycle`** (`Turn 1297`; note **North Edelweiss / Edelweiss Labs** is accessible from the Eastern gate via **Mandrake City** if South-North stairs are blocked!). Next: heal at **South Edelweiss Pokémon Center**, rename `Litwick` -> `Hecate`, restock, and explore South Edelweiss.
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Turns 1293–1345`: received Key Item **`Bicycle`** [`Acro Bike`], rested at `¥100` **South Edelweiss Inn `(35, 20)`**, registered **Monty & Willow** in `PokéNav`, restocked PokéBalls/Super Potions, and triggered **Monty** to wait inside **Southeast Gatehouse `(66, 49)`** for the road to **Mandrake City** -> Eastern gate of **North Edelweiss / Edelweiss Labs**). Currently finishing final **Route 7** eastern pickups (`3x Berry Trees (56..58, 36)`, `Gold TM Ball (53, 38)`, wild `Anolite` -> `Helios`) before joining Monty at `(66, 49)`.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
@@ -476,7 +476,8 @@
 
 ## UI & Controls Verified Mechanics
 - **Safe Wait Input (`"L"`, Verified Turns 697, 701–703) & Trainer PokéBall Tray Slide-In (`Turns 695, 979–983`):** Because standalone `sleep` is disallowed in `press_buttons`, pair waits with `"L"` (`["sleep <ms>", "L"]`) when `Button Mode: Normal` — `"L"` is a pure no-op on battle menus, dialogue, move-replacement, and evolution animations (never cancels evolution!). Also note that opponent PokéBall count icons slide in from left to right during `"<Trainer> would like to battle!"`, so always inspect the *completed* PokéBall tray frame (`e.g. #64/#70`) before sending post-KO `A` presses—sending 3 `A` presses when a 2nd Pokémon (`Scraggy` Lv14, `Turn 983`) remained clicked `Fight -> Slot 0`!
-- **Secret Base Indents & Acro Bike Rails (`Turns 609, 709, 713`):** Cliff indents (`"There's a small indent in the wall."`, e.g. Route 4 `(11, 17)`) and vine trees (e.g. Route 4 `(18, 29)`) are `Secret Power` base spots (pairs with decorations like Bastion's `Woven Rug`). Narrow white rail bridges over water (e.g. Route 4 `(37..43, 32..33)`) require the Acro Bike (or `Surf`).
+- **Secret Base Indents, Walkable Shallow Puddles, & Acro Bike Rails (`Turns 609, 709, 713, 1249, 1286, 1313`):** Cliff indents (`"There's a small indent in the wall."`, e.g. Route 4 `(11, 17)`) and vine trees (e.g. Route 4 `(18, 29)`) are `Secret Power` base spots (pairs with decorations like Bastion's `Woven Rug`). 2x2 mud-rimmed light-blue pools on Route 7 (`(24..25, 19..20)`, `(74..75, 18..19)`) are walkable shallow puddles (no `Surf` needed). Key Item **`Bicycle`** (`"A folding bicycle capable of jumps and wheelies"`, received at South Edelweiss West Gate `Turn 1297`) functions as an **Acro Bike** for narrow white rail bridges over water (e.g. Route 4 `(37..43, 32..33)`).
+- **Move-Replacement Text Cadence (`Verified Turns 1356–1357`):** Selecting a move to delete on the 5-row move list prints `"Just... like... that! ▼"` -> `"<X> forgot <OldMove>."` (`~4.0s` sound effect) -> `"And... ▼"` -> `"<X> learned <NewMove>! ▼"` (`~4.5s` fanfare); cancelling with `B` opens `"Stop learning <NewMove>? > Yes / No"` starting on `> Yes` (`Turn 1364`).
 - **Safe Dialogue Advance (`B` button, Verified Turns 11, 32):** Pressing `B` with `~1400ms` sleep advances standard dialogue boxes and stops safely without confirming choice prompts (e.g. Rock-Paper-Scissors, Starter Choice). **Caveat (Turn 32):** If a Naming Screen opens with a pre-filled default name (e.g. `Monty`, `Willow`), trailing `B` presses act as Backspace and erase letters from the default name. Keep `B` batches moderate when approaching potential character/Pokemon naming screens.
 - **`Yes/No` Initial Cursor Position (Verified Turn 27):** Not all `Yes/No` boxes start with the cursor on `Yes` (e.g., the bedroom clock prompt starts on `No`). Always check the cursor arrow visually before confirming.
 - **Original Fakemon Dex (Verified Turn 41):** Pokémon Monomyth features original Fakemon species! Never assume types, stats, abilities, or learnsets—always verify via the in-game Summary screen and battle text.
@@ -565,11 +566,11 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv16, Turn 982):** HP 37/37 | Atk 9 | Def 24 | SpA 16 | SpD 22 | Spe 16
-- **Current Moves (FULL 4 SLOTS — `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+- **Stats (Lv17, Turn 1356):** HP 39/39 | Atk ~9 | Def ~25 | SpA ~17 | SpD ~23 | Spe ~17
+- **Current Moves (FULL 4 SLOTS — `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
   - `Razor Leaf` (Grass, Physical, 55 BP STAB, 25 PP — high crit ratio + hits both foes in Double Battles; learned Lv13 on Turn 744 over `Growth`!)
-  - `Absorb` (Grass, Special, learned Lv4 on Turn 208!)
+  - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
 ## 5. Electra — Joltik (♀) — (#019)
@@ -578,8 +579,8 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv16, Turn 1136):** HP 43/43 | Atk 20 | Def 22 | SpA 23 | SpD 24 | Spe 26
-- **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv17, Turn 1362):** HP 45/45 | Atk 21 | Def 23 | SpA 25 | SpD 25 | Spe 27
+- **Current Moves (FULL 4 SLOTS — `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)
