@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Facing Whiscash Lv 56 (4x weak!). SAGE Lv 94 on field (140/280 HP, full 210 Atk!). 2 Revives in Bag.
+- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Wailord, Milotic, Tentacruel, Ludicolo, & Whiscash DEFEATED (5/6 down!). Facing FINAL Pokémon Gyarados Lv 56. SAGE Lv 94 (140/280 HP). 2 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (14/20), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).

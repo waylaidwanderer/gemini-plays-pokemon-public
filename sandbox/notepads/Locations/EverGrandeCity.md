@@ -107,4 +107,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, +¥5,300, Turn 27924)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 27979)!
-  8. [ ] Champion Wallace (4/6 DEFEATED! SAGE active vs Whiscash Lv 56) -> Hall of Fame!
+  8. [ ] Champion Wallace (5/6 DEFEATED! Facing final Gyarados Lv 56!) -> Hall of Fame!
