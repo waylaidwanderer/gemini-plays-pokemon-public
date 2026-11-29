@@ -51,6 +51,7 @@
 
 ## Glassworks Basement B2F
 - Entered at `(1, 14)` -> walk east to main arena (`(9..21, 10..19)`).
-- **Items:** **Escape Rope** at `(21, 10)` (turn 1376), **Stardust** (blue ball) at `(1, 21)` (turn 1397).
+- **Items:** **Escape Rope** at `(21, 10)` (turn 1376), **Stardust** (blue ball) at `(1, 21)` (turn 1397), **Briefcase** (Key Item for Luciano) at `(23, 30)` (turn 1430).
+- **Boss Encounter (`(23, 33)` trigger):** **Boss Loudred♂ Lv. 16** (Totem-style aura +1 Def, `Stomp`, guarding Briefcase with 2 Whismur) — defeated turn 1421 with zero faints (Ares `Low Kick` + Shellie `X Defend` [+2 Def] + `Water Pulse`); Loudred & Whismur fled back to their nest.
 - **Wild Encounters:** Boomboom Lv. 11, Litwick Lv. 13 (pink-flame variant).
 - Red ladder at `(18, 20+)` descends south to deeper B2F tier.
