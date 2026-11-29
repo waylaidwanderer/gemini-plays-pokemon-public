@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, Altaria, & Salamence DEFEATED! Facing final Kingdra Lv 53 (Turn 1). SAGE Lv 94 (84/280 HP, Overgrow active!). 3 Revives in Bag.
+- Status: Attempt 20 Active! Elite Four Drake DEFEATED! All 4 Elite Four members conquered! SAGE Lv 94 (84/280 HP, Overgrow active!). Advancing to Champion Wallace! Cash: ¥23,187. 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 84/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (1/20), Quick Attack (26/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 84/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (0/20), Quick Attack (26/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -22,7 +22,7 @@
 - Revive x3 (1 consumed in Room 2, 2 consumed vs Drake, 3 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥17,687 (won ¥5,300 from Glacia)
+- Money: ¥23,187 (won ¥5,500 from Drake)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -33,7 +33,7 @@
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27922, Attempt 20)!
-    - [ ] Elite Four Member #4 Drake
+    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
