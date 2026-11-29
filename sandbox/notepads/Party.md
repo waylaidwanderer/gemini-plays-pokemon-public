@@ -24,11 +24,11 @@
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
 - **Stats (Lv15, Turn 924):** HP 38/38 | Atk 25 | Def 19 | SpA 21 | SpD 21 | Spe 18
-- **Current Moves (FULL 4 SLOTS — `Constrict` & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `String Shot` (Bug, 40 PP)
   - `Poison Sting` (Poison, 35 PP — learned Lv3)
-  - `Absorb` (Grass, 25 PP — learned Lv5 on Turn 175!)
+  - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
