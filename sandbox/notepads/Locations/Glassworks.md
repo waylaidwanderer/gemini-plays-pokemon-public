@@ -35,6 +35,7 @@
 - Elevated horizontal red pipe walkways: `(8, 5)` -> `(18, 5)` -> middle upper platform (`(18..32, 4..6)`, giant fan at `(25..26, 5..6)` with arrows `(23, 3)` `->` and `(28, 3)` `<-` — check behind fan on return!) -> second pipe `(33..40, 5)` (`Sand Bandits RULE!!` graffiti) -> northeast upper platform (`(41..50, 4..6)`).
 - **Items Found in Basement:**
   - **Revive** tucked behind the northeast giant fan at `(45, 5)` (grabbed from `(45, 4)` facing Down, turn 1311; pointed to by arrows `(43, 3)` & `(48, 6)`).
-  - Uncollected Item Ball visible on lower floor at `(9, 9)`.
+  - **Super Potion** at `(9, 9)` (collected turn 1321).
+  - Uncollected Item Ball hiding in weeds at `(31, 17)` (pointed to by arrows `(33, 15)` & `(32, 17)`).
 - **Basement Wild Encounters:**
   - **Boomboom** (#081, **Fire/Steel**, Bomb Pokémon — knows `Ember`, `Magnet Bomb`) — Lv. 10, genderless (caught in Poké Ball after Paralyze, nicknamed **Talos**, turn 1300; sent to PC Box 1 — **19 species caught**).
