@@ -22,7 +22,7 @@
 - Revive x2 (1 in Room 2, 2 vs Drake, 1 vs Wallace, 2 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥34,787 (won ¥11,600 from Champion Wallace)
+- Money: ¥23,187 (won ¥5,500 from Drake)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -34,9 +34,10 @@
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27922, Attempt 20)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [x] Champion Wallace DEFEATED (Attempt 20, Turn 28010)! HOENN LEAGUE CHAMPION!
+    - [ ] Champion Wallace (5/6 DEFEATED! Battling final Gyarados Lv 56!)
 
 ## Engine / Harness Mechanics Verified
+- Champion Wallace Full Restore on Gyarados (Turn 28010 Discovery): Wallace used Full Restore on his final Pokémon Gyarados Lv 56 when it dropped to critical HP (~10%), forfeiting Gyarados's attack for the turn and burning Wallace's healing reserve.
 - Champion Wallace Ace Milotic Early Deployment (Turn 27988 Discovery): In Pokémon Emerald, Champion Wallace sends out his Ace Milotic Lv 58 second (immediately after Wailord Lv 57). SAGE's Overgrow-boosted Bullet Seed 2HKO'd Milotic Lv 58 cleanly (Turn 27989-27992), completely dismantling Wallace's strongest defensive core.
 - Wallace Team Order in Emerald: Wallace roster: #1 Wailord Lv 57 (DEFEATED Turn 27987), #2 Milotic Lv 58 (DEFEATED Turn 27992), #3 Tentacruel Lv 55 (active at ~35% HP), with Ludicolo Lv 56, Whiscash Lv 56, and Gyarados Lv 56 in reserve.
 - Programmatic Party Navigation Law (Turn 27971-27973 Discovery): When navigating the party replacement screen, pressing Down while on Row 1 (top of right column) steps down vertically: Row 1 (Y=10-31) -> Row 2 (Y=34-55) -> Row 3 (Y=58-79) -> Row 4 (Y=82-103). Programmatically verifying the orange bounding box Y range (Y=75-100 for Row 4, SAGE) before confirming selection guarantees 100% targeting accuracy.
