@@ -22,5 +22,6 @@
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
 - [Route 3 & Catsear Industrial Glassworks](Locations/Route_3_Glass_Factory.md) — Route 3 wild encounters, trainers, items, `Surf`-gated upper ridge, and Glassworks quest.
 - [Routes 4–7 & Abandoned Factory](Locations/Route_4_Edelweiss.md) — Wilderness climb, Otto's Camp, Abandoned Factory, and Route 7.
-- [Edelweiss City](Locations/Edelweiss_City.md) — South & North Edelweiss City layout, NPCs, Edelweiss Labs, and Gym #2.
+- [Edelweiss City](Locations/Edelweiss_City.md) — South & North Edelweiss City layout, NPCs, Willow Multi-Battle, and Edelweiss Labs hooks.
+- [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.

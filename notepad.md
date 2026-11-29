@@ -24,7 +24,8 @@
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
 - [Route 3 & Catsear Industrial Glassworks](Locations/Route_3_Glass_Factory.md) — Route 3 wild encounters, trainers, items, `Surf`-gated upper ridge, and Glassworks quest.
 - [Routes 4–7 & Abandoned Factory](Locations/Route_4_Edelweiss.md) — Wilderness climb, Otto's Camp, Abandoned Factory, and Route 7.
-- [Edelweiss City](Locations/Edelweiss_City.md) — South & North Edelweiss City layout, NPCs, Edelweiss Labs, and Gym #2.
+- [Edelweiss City](Locations/Edelweiss_City.md) — South & North Edelweiss City layout, NPCs, Willow Multi-Battle, and Edelweiss Labs hooks.
+- [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -419,6 +420,19 @@
     - **Super Nerd Melvin `(83, 17)` (rotating Trainer) — DEFEATED Turn 1365:** 2 Pokémon — `Boomboom` Lv14 (`Fire / Steel`, `Ember`, `Magnet Bomb`) + `Pineco` ♀ Lv15 (`Bug`, `Protect`, 85%-acc move); prize `¥300` + registered in **PokéNav Match Call** (`Turn 1367`).
     - **White Apricorn Tree `(84, 14)`:** Collected `1x Wht. Apricorn` on Turn 1285.
     - **East Gatehouse `(88, 18)` (`Verified Turns 1289–1293`):** Warps to Gatehouse `(1, 6) -> (20, 6) -> South Edelweiss City (10, 23)`.
+
+
+<hr>
+
+<h1><code>Locations/Route_8_9_Speedwell</code></h1>
+
+# Route 8, Route 9 Desert, & Speedwell
+
+## Route 8 — Overview & Connections
+- **North Gatehouse Entrance (`(30, 6) -> (30, 7)`, Verified Turn 1435):** Exits south from **South Edelweiss Southeast Gatehouse `(4, 18)`**. Clear sunny weather.
+- **Northwest Seamless Border (`Route 7 (48..49, 45) <-> Route 8 (1..2, 0)`, Verified Turns 1235–1238):** Western canyon/stairs connect up to southern Route 7 waterfall trail.
+- **Landmarks, Trainers, Items, & Wild Encounters (Exploration In Progress):**
+  - **Entrance Signpost `(32, 7)`:** Reading on Turn 1436.
 
 
 <hr>
