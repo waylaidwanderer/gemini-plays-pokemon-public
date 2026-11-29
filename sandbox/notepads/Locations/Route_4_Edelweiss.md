@@ -55,5 +55,6 @@
       - **White Apricorn Tree `(56, 13)`:** Collected `1x Wht. Apricorn` on Turn 829.
       - **Bird Punk Adrian `(54, 10)` (rotating in tall grass) — DEFEATED Turn 818:** 1 Pokémon — `Ravond` ♀ Lv9 (`Peck`); prize `¥180`.
       - **Secret Base Vine Tree `(48, 9)` & Southbound Ledge `(42..46, 9)` (Verified Turn 827):** Upper northern ledge `(y <= 8)` + **Item Ball `(56, 5)`** are gated above southbound ledge `(42..46, 9)` (likely reached via Route 4's `Acro Bike` rail bridge `(37..43, 32..33)`), while `(44, 14)` is the top of the `(44, 17)` `Rock Climb` cliff.
-  - **Northern Canyon Path `(74..75, 7)`:** Martial Artist / Monk NPC spotted north of camp stairs.
+  - **Northern Canyon Path `(74..77, 5..9)`:**
+    - **Spelunker Jasper `(75, 7)` facing `Right` — DEFEATED Turn 846:** 2 Pokémon — `Roggenrola` ♀ Lv10 (`Sturdy`, `Tackle`, `Headbutt`, `Sand Attack`) + **`Ayotoglo` ♂ Lv11** (Original armadillo/lantern Fakemon; weak to `Ground` [`Mud-Slap` super-effective], resists `Flying` [`Peck` not very effective], spams `Sand Attack`).
   - **Eastern Canyon Stairs `(77, 18..20)`:** Leads to **Expert `(78, 25)`**, **Item Ball `(78, 28)`**, and onward route toward **Route 6**.
