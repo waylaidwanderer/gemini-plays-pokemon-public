@@ -32,4 +32,6 @@
 ## Glassworks Basement
 - Return ladder back up to Far-East Wing at `(6, 5)` (below `META` Ditto graffiti at `(3..4, 2)`).
 - West red ladder at `(1, 7+)` with painted arrows pointing Left `(4, 6)` and Down `(2, 8)`.
-- Elevated horizontal red pipe walkway heading east from `(8, 5)` -> `(9, 5)+`; lower-floor Item Ball visible at `(9, 9)`.
+- Elevated horizontal red pipe walkways: `(8, 5)` -> `(18, 5)` -> eastern upper platform (`(18..32, 4..6)`, giant fan at `(25..26, 5..6)`, arrows at `(23, 3)` `->` and `(28, 3)` `<-`) -> second pipe `(33, 5)+` (wall graffiti `Sand Bandits`). Lower-floor Item Ball visible at `(9, 9)`.
+- **Basement Wild Encounters:**
+  - **Boomboom** (#081, **Fire/Steel**, Bomb Pokémon — knows `Ember`, `Magnet Bomb`) — Lv. 10, genderless (caught in Poké Ball after Paralyze, nicknamed **Talos**, turn 1300; sent to PC Box 1 — **19 species caught**).
