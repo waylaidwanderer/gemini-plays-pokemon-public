@@ -82,12 +82,16 @@
 
 ## South Edelweiss Landmarks & NPCs (Exploration In Progress)
 - **West Gate Exit:** `(10, 23)` (onto **Bagman Drive**, intersecting **Wiseguy Way** at `(24, 23)`, street sign `(26, 25)`).
-- **Street Vendor Stall `(20, 21)` (`Verified Turn 1320`):** South Edelweiss outdoor Poké Mart (`PokéBall ¥200`, `Nest Ball ¥1000`, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Repel ¥350`).
+- **Street Vendor Stalls `(20, 21)` & `(51, 33)` (`Verified Turns 1320, 1329`):** South Edelweiss outdoor Poké Marts (`PokéBall ¥200`, `Nest Ball ¥1000`, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Repel ¥350`).
 - **Post Office:** `(18..19, 32)` on Wiseguy Way.
 - **South Edelweiss Inn `(35, 20)` (`Verified Turns 1304–1310`):** Replaces a corporate Pokémon Center in working-class South Edelweiss!
   - **Innkeeper `(3, 2)` (from `(3, 4)`):** Full party revive/HP/PP rest for **`¥100`** a night (wakes up outside bedroom door `(0, 3)`).
   - **PC Terminal `(6, 2)` (from `(6, 3)`):** Full PC Box access.
   - **Monty `(33, 21)` & Willow `(32, 21)` (`Cleared Turns 1314–1318`):** Both registered in **PokéNav**! Confirm that **Edelweiss Labs** is blocked off across the South-North border and requires taking the long way around via **Mandrake City** (`"The Lab isn't for another hundred miles. Gotta go the longest way around."`).
+- **CASH4GOLD Pawnshop `(57, 32)` (`Verified Turn 1331`):** Pawnshop clerk asks for gold (`"Find me some gold. Anything yellow and shiny... hell, I'll take a raw nugget"` — bring any `Nugget` / gold items here!).
+- **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
+- **El Desperado Casino `(31, 44)` (`Verified Turn 1343`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
+- **Southeast Gatehouse Exit `(66, 49)` (`Monty Cutscene Cleared Turns 1338–1340`):** After registering Monty & Willow in PokéNav outside the Inn, stepping to `(63, 46)` triggers **Monty**, who heads inside the Southeast Gatehouse `(66, 49)` to travel together out of South Edelweiss toward **Mandrake City**!
 
 
 <hr>
