@@ -30,8 +30,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Phoebe (Ghost): Dusclops Lv 48 (Curse), Banette Lv 49 (Grudge), Dusclops Lv 51, Sableye Lv 50, Banette Lv 49. Normal moves immune! STAB Bullet Seed & Aerial Ace optimal. Prize: ¥5,100.
 - Glacia (Ice): Sealeo Lv 50, Sealeo Lv 52, Walrein Lv 53 (Sheer Cold 0% acc vs Lv 81+ SAGE!), Glalie Lv 50, Glalie Lv 52. Physical Facade bypasses Light Screen. Prize: ¥5,300.
 - Drake (Dragon):
-  1. Shelgon Lv 52 (Protect, Rock Tomb, Double-Edge) - DEFEATED!
-  2. Flygon Lv 53 (Flamethrower, Earthquake, DragonBreath) - ~10% HP remaining.
+  1. Shelgon Lv 52 (Protect, Rock Tomb, Double-Edge) - DEFEATED Turn 27934!
+  2. Flygon Lv 53 (Flamethrower, Earthquake, DragonBreath) - Entering battle!
   3. Altaria Lv 54 (Dragon Dance, Double-Edge, Aerial Ace) - SAGE 253 Spe naturally outspeeds even at +2 Dragon Dance!
   4. Salamence Lv 55 (Ace, Intimidate, Dragon Claw, Flamethrower) - Facade sweep; Sacrificial Revive if needed.
   5. Kingdra Lv 53 (Hydro Pump, Body Slam, Smokescreen) - Facade / Overgrow Bullet Seed. Prize: ¥5,500.
