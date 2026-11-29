@@ -435,6 +435,7 @@
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
   - **Upper Berry Patch `(18..20, 17)` (`Harvested Turn 1441`):** `(20, 17)` = **`2x Mago Berries`**, `(19, 17)` = **`1x Shuca Berry`** (Ground-resist Berry!), `(18, 17)` = **`3x Wepear Berries`**.
   - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!).
+  - **Gangster Richard `(17, 24)` facing `Down` — DEFEATED Turn 1466:** 2 Pokémon — `Gooslett` ♂ Lv15 (`Pursuit`, `Quick Attack`) + `Venipede` ♂ Lv15 (`Poison Tail`, `Rollout`).
 
 
 <hr>
@@ -581,7 +582,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv16, Turn 1223):** HP 46/46 (awake, `3` cumulative `Rest` uses) | Atk 13 | Def 27 | SpA 29 | SpD 26 | Spe 19
+- **Stats (Lv16, Turn 1460):** HP 46/46 (**`SLP` from `Rest`**, `4` cumulative `Rest` uses — ~95% to Lv17!) | Atk 13 | Def 27 | SpA 29 | SpD 26 | Spe 19
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
