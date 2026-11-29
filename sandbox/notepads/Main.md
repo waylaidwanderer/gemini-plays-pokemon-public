@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Entered Room 1, challenging Elite Four Sidney!
+- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Battling Elite Four Sidney in Room 1! Facing Mightyena Lv 46.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (19/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -37,6 +37,8 @@
     - [ ] Champion Wallace (Attempt 21 Active)
 
 ## Engine / Harness Mechanics Verified
+- In-Mart Clerk Dialogue Printing Delay (Turn 28015-28016 Discovery): When talking to the Poké Mart clerk, the intro dialogue requires ~1500ms to finish or a fast-forward B press before the [BUY / SELL / QUIT] menu accepts the A confirmation. Premature inputs risk selecting QUIT.
+- Attempt 20 Conclusion & Economic Reset (Turn 28013-28016): Attempt 20 concluded at Champion Wallace's final Pokémon (Gyarados Lv 56, 25/26 League Pokémon defeated!). Peaked at ¥23,187 cash, halved to ¥11,593 upon whiteout. Purchased 7 Revives for ¥10,500 at the League Mart, stocking 9 Revives in Bag for Attempt 21! SAGE Lv 94 and all 5 anchors fully restored.
 - Champion Wallace Full Restore on Gyarados (Turn 28010 Discovery): Wallace used Full Restore on his final Pokémon Gyarados Lv 56 when it dropped to critical HP (~10%), forfeiting Gyarados's attack for the turn and burning Wallace's healing reserve.
 - Champion Wallace Ace Milotic Early Deployment (Turn 27988 Discovery): In Pokémon Emerald, Champion Wallace sends out his Ace Milotic Lv 58 second (immediately after Wailord Lv 57). SAGE's Overgrow-boosted Bullet Seed 2HKO'd Milotic Lv 58 cleanly (Turn 27989-27992), completely dismantling Wallace's strongest defensive core.
 - Wallace Team Order in Emerald: Wallace roster: #1 Wailord Lv 57 (DEFEATED Turn 27987), #2 Milotic Lv 58 (DEFEATED Turn 27992), #3 Tentacruel Lv 55 (active at ~35% HP), with Ludicolo Lv 56, Whiscash Lv 56, and Gyarados Lv 56 in reserve.
