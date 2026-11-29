@@ -113,7 +113,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Status: Attempt 21 Active! Re-entered League Lobby. Purchasing 7 Revives (9 Revives total in Bag). SAGE Lv 94 (280/280 HP, full PP). Ready for the final Championship sweep!
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
-  2. [ ] Purchase 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
+  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [ ] Enter Gate (9, 1) and launch Attempt 21!
   4. [ ] Sidney DEFEATED
   5. [ ] Phoebe DEFEATED

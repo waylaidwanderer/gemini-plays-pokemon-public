@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Attempt 20 reached Wallace's final Gyarados (25/26 League Pokémon defeated!). Purchasing 7 Revives at League Mart (Total: 9 Revives!). SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored!
+- Status: Attempt 21 Active! Purchased 7 Revives (Total: 9 Revives in Bag!). SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Heading to Gate (9, 1) to launch Championship sweep!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (9/20), Facade (0/20), Quick Attack (24/30). Status: OK (Revived!).
@@ -19,10 +19,10 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x2 (1 in Room 2, 2 vs Drake, 1 vs Wallace, 2 remaining!)
+- Revive x9 (2 retained from Attempt 20 + 7 purchased, 9 total!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥11,593 (halved from ¥23,187 upon whiteout)
+- Money: ¥1,093 (¥10,500 spent on 7 Revives)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
