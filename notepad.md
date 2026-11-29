@@ -135,7 +135,17 @@
 - **Whismur** (Normal) — Lv. 6 (seen turn 583 on eastern lower floor).
 - **Scraggy** (Dark/Fighting) — Lv. 6 (caught male in Nest Ball, nicknamed **Ares**, turn 602 at `(27, 24)`; sent to PC Box 1).
 - **Flint & Steel** (Key Item — purple item ball at `(14, 15)`, collected turn 592 by descending eastern stairs `(29, 10..14)`, looping south of the furnace `(26..27, 21..23)`, and walking north underneath the red pipe bridge!).
-- Unexplored far-east section visible beyond wall at `x=35+` (giant fan at `(36, 15..16)`); no opening along `x=34|35` from the ground floor.
+
+## Far-East Wing (`x=35+`, Entered from Route 6 `(2, 1)`)
+- Entry mat at `(38..39, 24)`. North end features `RATO` mural `(39..40, 5..6)` and old furnace `(43..44, 6..8)`.
+- Southeast red ladder `(46, 17..21)` leads to an empty lower floor `(42..47, 21..24)` (verified turn 1272).
+- **Basement Stairwell `(45..46, 14)`:** Sideways right-to-left stairwell; can ONLY be entered from the open right side `(47, 14)` walking `Left` onto `(46, 14)` (south `(46, 15)` and north `(45, 13)` are blocked, verified turns 1275–1279). Warps to **Glassworks Basement `(6, 5)`**.
+- Indoor wild encounter seen on far-east wing: **Whismur♀ Lv. 8** (turn 1277 at `(46, 13)`).
+
+## Glassworks Basement
+- Return ladder back up to Far-East Wing at `(6, 5)` (below `META` Ditto graffiti at `(3..4, 2)`).
+- West red ladder at `(1, 7+)` with painted arrows pointing Left `(4, 6)` and Down `(2, 8)`.
+- Elevated horizontal red pipe walkway heading east from `(8, 5)` -> `(9, 5)+`; lower-floor Item Ball visible at `(9, 9)`.
 
 
 <hr>
