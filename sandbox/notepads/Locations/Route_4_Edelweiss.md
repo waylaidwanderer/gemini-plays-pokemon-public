@@ -114,7 +114,10 @@
 
 ---
 
-# Route 7 (Exploration In Progress)
+# Route 7 — The Long Road (Exploration In Progress)
 - **Southern Entrance (`(13, 45)` from Route 6 `(13, 0)` past `Cut` bush `(4, 3)`, Verified Turn 1140):**
   - Permanent **Rain** weather (`1.5x` Water moves, `0.5x` Fire moves!).
-  - **Signpost `(11, 38)` & Blonde Rival/Trainer `(12, 38)` facing `Down` (`Spotted Turn 1141`):** Likely **Monty** (`Mishimizu` Water starter!) or a Trainer standing right at `(12, 38)` — prepare **`Demeter` (`Grass`)** / **`Electra` (`Bug / Electric`)** at 100% HP before stepping onto `(12, 39)`!
+  - **Signpost `(11, 38)` (`Verified Turn 1167`):** `"-Route 7- The Long Road ... The sign is covered in the etched-in names of a decade's worth of Trainers and their Pokémon partners."`
+  - **Blonde Explorer NPC `(12, 38)` (`Verified Turn 1168`):** Explains that `Scraggy` and `Tagling` paint fake guide arrows inside the old Glass Factory to disorient explorers.
+  - **Lower Riverbank (`(21..26, 36..40)` via descending stairs `(21..22, 38)`):**
+    - **Fisherman Finley `(25, 40)` (`Turns 1171–1176`):** 2 Pokémon — **`Kokunai` ♂ Lv13** + **`Kokunai` ♀ Lv13** (Original kunai-blade fish Fakemon, weak to `Electric`).
