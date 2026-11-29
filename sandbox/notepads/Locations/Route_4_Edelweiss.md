@@ -103,3 +103,4 @@
   - **Upper Loop & Items:**
     - **Shortcut West Stairs `(1, 7..12)` <-> Stairs `(14, 11..15)` <-> Stairs `(16, 17..21)`:** Fast route between entrance `(6, 5)` and lower-west junction `(16, 23)`; **Item Ball `(9, 9)` = `1x Super Potion`** (Collected Turn 1048).
     - **Overhead Pipe Loop:** Pipe #1 `(8..18, 5)` -> middle platform `(18..32, 4..6)` -> Pipe #2 `(32..42, 5)` -> far-east platform `(42..50, 4..6)` (**Item Ball `(45, 5)` behind fan = `1x Revive`**, Collected Turn 1037) -> east stairs `(47, 7..13)` -> Pipe #3 `(36..28, 13)` -> middle stairs `(21, 15..21)` -> `(16, 23)`.
+  - **Lower Hall (`y=21..35`):** Stairs `(12, 21..24)` -> `(6, 26..31)` descend to bottom hall: **Blue Item Ball `(2, 29)` = `1x White Flute`** (Collected Turn 1051).
