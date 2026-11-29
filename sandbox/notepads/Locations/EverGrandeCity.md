@@ -115,7 +115,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
-  4. [ ] Sidney - Mightyena Lv 46 fainted! Facing Absol Lv 49.
+  4. [ ] Sidney - Mightyena Lv 46 DEFEATED! Facade striking Absol Lv 49.
   5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
