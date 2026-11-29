@@ -397,7 +397,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv14, Turn 719):** HP 39/39 | Atk 19 | Def 22 | SpA 23 | SpD 22 | Spe 28
+- **Stats (Lv15, Turn 785):** HP 41/41 | Atk 20 | Def 23 | SpA 25 | SpD 23 | Spe 30
 - **Current Moves (FULL 4 SLOTS — `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445)
@@ -410,7 +410,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv12, Turn 698):** HP 32/32 | Atk 21 | Def 16 | SpA 17 | SpD 18 | Spe 15
+- **Stats (Lv13, Turn 785):** HP 34/34 | Atk 22 | Def 17 | SpA 18 | SpD 19 | Spe 16
 - **Current Moves (FULL 4 SLOTS — `Constrict` & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `String Shot` (Bug, 40 PP)
