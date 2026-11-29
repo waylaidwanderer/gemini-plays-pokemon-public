@@ -12,6 +12,7 @@
 - `(3, 24)` & `(4, 24)`: **Berry Soil Plot** (`(3, 24)` = 2 Cheri Berries, `(4, 24)` = 2 Chesto Berries, harvested turns 1181–1182).
 - `(20, 4)`: **Blk. Apricorn Tree** (north cliff shelf, harvested turn 1206).
 - `(15, 3)`: **Secret Base** cliff indent (needs Secret Power).
+- `(4, 3)`: **Cuttable Bush** blocking tall-grass path east toward `(5..11, 3)` (revisit with HM01 Cut).
 
 ## Trainers
 - **Boy Scout Ned `(15, 42)` & Girl Scout Sabrina `(15, 38)` (Double Battle):** Ned = Dolleep♀ Lv. 10 (Hypnosis), Joltik♀ Lv. 10; Sabrina = Exeggcute♀ Lv. 12 (Leech Seed), Stalkern♂ Lv. 14 (Kernut evolution — weak to Fire & Dark = Grass/Psychic or Grass/Ghost!) — Sabrina registers on **PokéNav Match Call** (defeated turn 1121; 6 level-ups across the party!).
