@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 93, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 DEFEATED! Milotic Lv 58 (~5% HP). Cash: ¥22,774. 0 Revives in Bag. SAGE Lv 93 (62/277 HP, PSN) delivering winning Quick Attack!
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord & Milotic DEFEATED! Cash: ¥22,774. 0 Revives in Bag. SAGE Lv 93 (62/277 HP, PSN). Awaiting Wallace's 3rd Pokémon.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 93) - Lead! HP: 79/277. Max HP: 277. Atk 207, Def 150, SpA 226, SpD 203, Spe 273. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (13/30). Status: OK (Overgrow Active!).
