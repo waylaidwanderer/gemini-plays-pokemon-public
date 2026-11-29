@@ -125,7 +125,7 @@
     - **Berry Patch `(16..18, 29)`:** Picked **`2x Figy Berries`** from `(18, 29)` on Turn 1181 (`(16, 29)` & `(17, 29)` require `Surf` across pond `(16..17, 30)`).
     - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; gated behind `Rock Climb` cliff `(36, 22)`, `Verified Turn 1245`).
   - **Upper Western Ascent (`x=19..33, y=12..26` via stairs `(32..33, 23)`, `(21..22, 21)`, `(23..24, 17)`, & `(20..21, 13)`):**
-    - **Wild Encounters (`Route 7` Tall Grass):** **`Anolite` ♂ Lv9** (Original green anole/chameleon Fakemon; **`Normal`-type** [immune to `Night Shade`!], knows `Focus Energy`, `Lick` — `Verified Turns 1268–1275`; catch right after Edelweiss restock!).
+    - **Wild Encounters (`Route 7` Tall Grass):** **`Anolite` ♂ Lv9** (Original green anole/chameleon Fakemon; **`Normal`-type** [immune to `Night Shade`!], knows `Focus Energy`, `Lick` — `Verified Turns 1268–1275`), **`Sweeshell` ♂ Lv10** (`#091` Sweet Tooth Pokémon, **`Bug / Fairy`**, Ability: `Sweet Veil`, moves: `Withdraw`, `Struggle Bug` — caught & nicknamed **`Nectar`** at `(70, 15)` on Turn 1384!).
     - **Spelunker Stoney `(25, 19)` (standing in shallow puddle `(24..25, 19..20)`) — DEFEATED Turn 1266:** 2 Pokémon — `Roggenrola` ♂ Lv14 (`Weak Armor`, `Rock Blast`, `Headbutt`) + `Roggenrola` ♂ Lv16 (`Weak Armor`, `Rock Blast`, `Headbutt`); prize `¥320`.
   - **Eastern Waterfall Ledge (`(40..44, 31..36)` via descending side-stairs `(39, 32..34)`):**
     - **Pokémaniac Edward `(41, 31 -> 41, 33)` — DEFEATED Turn 1196:** 2 Pokémon — `Kotora` ♂ Lv13 (`Leer`, `Quick Attack`) + `Puddipup` ♂ Lv15 (`Bite`).
