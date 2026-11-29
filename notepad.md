@@ -345,8 +345,10 @@
   - Overgrown stone factory floor; wild encounters on 1F only trigger on green moss/grass tiles (`Whismur` ♀ Lv6, `Turn 1020`).
   - **Descending Basement Stairs `(46, 14)`:** Entered from `(47, 14)` moving `Left` into `(46, 14)` -> warps to **B1F `(6, 5)`** (`Turn 1022`).
 - **B1F (`(6, 5)` from 1F `(46, 14)`, Verified Turns 1022–1034):**
-  - Cave-style wild encounters trigger across the entire B1F floor: `Whismur` ♀ Lv12 (holding `Chesto Berry`, `Turns 1024–1025`), **`Boomboom` Lv10** (`#081` Bomb Pokémon, `Fire / Steel`, `Magnet Bomb` — caught & nicknamed **`Vulcan`** on Turns 1033–1035!).
-  - **Landmarks:** `META` Ditto graffiti `(3..4, 2)`, west descending iron stairs `(1, 7..9)` (with Item Ball visible below at `(9, 9)`), **walkable overhead copper pipe #1 `(8..18, 5)`** to middle platform `(18..32, 4..6)` (furnaces `"full of hardened scrap glass"`), and **`"SAND BANDITS RULE!!"` pipe #2 `(32..42, 5)`** to far-east platform `(42..50, 4..6)` with **Item Ball `(45, 5)` hidden behind fan blades (`1x Revive`, Collected Turn 1037)** and descending iron stairs `(47, 7..10)`!
+  - Cave-style wild encounters trigger across the entire B1F floor: `Whismur` ♀ Lv12 (holding `Chesto Berry`, `Turns 1024–1025`), **`Boomboom` Lv10** (`#081` Bomb Pokémon, `Fire / Steel`, `Magnet Bomb` — caught & nicknamed **`Vulcan`** on Turns 1033–1036!), `Tagling` ♂ Lv12 (`Turn 1042`; `Seraph` hit Lv17 on Turn 1044 and did not evolve yet).
+  - **Upper Loop & Items:**
+    - **Shortcut West Stairs `(1, 7..12)` <-> Stairs `(14, 11..15)` <-> Stairs `(16, 17..21)`:** Fast route between entrance `(6, 5)` and lower-west junction `(16, 23)`; **Item Ball `(9, 9)` = `1x Super Potion`** (Collected Turn 1048).
+    - **Overhead Pipe Loop:** Pipe #1 `(8..18, 5)` -> middle platform `(18..32, 4..6)` -> Pipe #2 `(32..42, 5)` -> far-east platform `(42..50, 4..6)` (**Item Ball `(45, 5)` behind fan = `1x Revive`**, Collected Turn 1037) -> east stairs `(47, 7..13)` -> Pipe #3 `(36..28, 13)` -> middle stairs `(21, 15..21)` -> `(16, 23)`.
 
 
 <hr>
