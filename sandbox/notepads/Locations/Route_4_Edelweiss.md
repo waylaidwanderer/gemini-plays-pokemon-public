@@ -72,3 +72,6 @@
 - **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
   - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — DEFEATED Turn 883:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`, `Fury Cutter`); prize `¥120`.
   - **Secret Base Vine Tree `(19, 38)` & Cliff Indent `(10, 36)`:** Spotted along middle terrace.
+  - **Western Terrace `(x=5..10, y=31..41)` (via stairs `(11, 38)`):**
+    - **Boy Scout Ted `(6, 32 -> 6, 36)` — DEFEATED Turn 899:** 1 Pokémon — `Gulpin` ♀ Lv12 (`Poison`, `Yawn`, `Amnesia`, `Poison Gas`, `Sludge`).
+    - **Item Ball `(12, 33)`:** Visible northeast across upper ridge.

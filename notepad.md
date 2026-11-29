@@ -318,6 +318,9 @@
 - **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
   - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — DEFEATED Turn 883:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`, `Fury Cutter`); prize `¥120`.
   - **Secret Base Vine Tree `(19, 38)` & Cliff Indent `(10, 36)`:** Spotted along middle terrace.
+  - **Western Terrace `(x=5..10, y=31..41)` (via stairs `(11, 38)`):**
+    - **Boy Scout Ted `(6, 32 -> 6, 36)` — DEFEATED Turn 899:** 1 Pokémon — `Gulpin` ♀ Lv12 (`Poison`, `Yawn`, `Amnesia`, `Poison Gas`, `Sludge`).
+    - **Item Ball `(12, 33)`:** Visible northeast across upper ridge.
 
 
 <hr>
@@ -502,7 +505,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv13, Turn 818):** HP 38/38 | Atk 17 | Def 21 | SpA 22 | SpD 23 | Spe 17
+- **Stats (Lv14, Turn 899):** HP 41/41 | Atk 18 | Def 22 | SpA 24 | SpD 24 | Spe 18
 - **Current Moves (FULL 4 SLOTS — `Sand Attack` & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Fury Cutter` (Bug, Physical, 40->80->160 BP, 20 PP — snowballing Bug coverage; learned Lv12 on Turn 756 over `Sand Attack`!)
