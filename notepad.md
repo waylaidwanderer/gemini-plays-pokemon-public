@@ -407,6 +407,12 @@
     - **Fisherman Marlin `(51, 22)` — DEFEATED Turn 1227:** 1 Pokémon — **`Bellarva` ♂ Lv15** (`Bug / Water` diving-bell larva Fakemon; knows `Struggle Bug`, `Bubble`); prize `¥240`.
     - **`Rock Climb` Cliff `(58, 24..26)`:** Guards elevated Item Ball at `(58, 22)`.
     - **Southern Border Connection (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`, Verified Turns 1235–1238):** Seamless south exit along dirt trail `(48..49, 38..45)` leads to a rainy southern sub-route with stone stairs `(11..12, 10)`, small 2x2 water pool `(12..13, 13..14)`, Apricorn Tree `(4, 16)`, and arid tan canyon rock `(12..18, 13..16)` bordering eastern Route 5 (`revisit after Edelweiss City heal`).
+  - **Upper Suspension Bridge & Eastern Approach to South Edelweiss (`x=32..88, y=14..21`):**
+    - **Suspension Bridge `(32..64, 18)` (`Verified Turn 1281`):** Crosses east above waterfall basin; two NPCs/Trainers face each other at `(57, 17)` & `(59, 17)` (south lane `y=18` bypasses cleanly).
+    - **Walkable Shallow Puddle `(74..75, 18..19)` (`Verified Turn 1286`):** 2x2 mud-rimmed shallow pool on main path; stairs `(72..73, 20..21)` descend south to eastern basin (`3x Berry Trees (56..58, 36)` + `Gold TM Ball (53, 38)`).
+    - **Super Nerd Melvin `(83, 17)` (rotating Trainer) — DEFEATED Turn 1365:** 2 Pokémon — `Boomboom` Lv14 (`Fire / Steel`, `Ember`, `Magnet Bomb`) + `Pineco` ♀ Lv15 (`Bug`, `Protect`, 85%-acc move); prize `¥300`.
+    - **White Apricorn Tree `(84, 14)`:** Collected `1x Wht. Apricorn` on Turn 1285.
+    - **East Gatehouse `(88, 18)` (`Verified Turns 1289–1293`):** Warps to Gatehouse `(1, 6) -> (20, 6) -> South Edelweiss City (10, 23)`.
 
 
 <hr>
