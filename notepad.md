@@ -5126,7 +5126,7 @@ A large meteorological research institute located in northern Route 119 beside t
 4. [ ] Challenge the Elite Four (Attempt 20 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
-    - [ ] Elite Four Member #3 Glacia
+    - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27922, Attempt 20)!
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
