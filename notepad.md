@@ -304,7 +304,9 @@
       - **Secret Base Vine Tree `(48, 9)` & Southbound Ledge `(42..46, 9)` (Verified Turn 827):** Upper northern ledge `(y <= 8)` + **Item Ball `(56, 5)`** are gated above southbound ledge `(42..46, 9)` (likely reached via Route 4's `Acro Bike` rail bridge `(37..43, 32..33)`), while `(44, 14)` is the top of the `(44, 17)` `Rock Climb` cliff.
   - **Northern Canyon Path `(74..77, 5..9)`:**
     - **Spelunker Jasper `(75, 7)` facing `Right` — DEFEATED Turn 846:** 2 Pokémon — `Roggenrola` ♀ Lv10 (`Sturdy`, `Tackle`, `Headbutt`, `Sand Attack`) + **`Ayotoglo` ♂ Lv11** (Original armadillo/lantern Fakemon; weak to `Ground` [`Mud-Slap` super-effective], resists `Flying` [`Peck` not very effective], spams `Sand Attack`).
-  - **Eastern Canyon Stairs `(77, 18..20)`:** Leads to **Expert `(78, 25)`**, **Item Ball `(78, 28)`**, and onward route toward **Route 6**.
+  - **Eastern Canyon Stairs `(77, 18..20)`:** Leads onto arid canyon plateau (`x=77..82, y=18..28`):
+    - **Kindler Flint `(77..79, 25)` (pacing horizontally) — DEFEATED Turn 862:** 2 Pokémon — `Puddipup` ♂ Lv10 (`Fire`, Spaceworld beta Growlithe baby, `Bite`) + `Litwick` ♀ Lv12 (`Ghost / Fire`, `Fire Spin`).
+    - **Item Ball `(78, 28)`:** Guarded at southern tip of plateau.
 
 
 <hr>
@@ -473,7 +475,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv12, Turn 773):** HP 34/34 | Atk 16 | Def 17 | SpA 19 | SpD 19 | Spe 21
+- **Stats (Lv13, Turn 862):** HP 36/36 | Atk 17 | Def 18 | SpA 20 | SpD 20 | Spe 22
 - **Current Moves (FULL 4 SLOTS — `String Shot` & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
