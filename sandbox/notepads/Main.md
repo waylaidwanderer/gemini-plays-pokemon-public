@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Ace Milotic, & Tentacruel DEFEATED! Wailord, Ace Milotic, Tentacruel, & Ludicolo DEFEATED! SAGE Lv 94 on field (140/280 HP, full 210 Atk!). Facing Wallace's #5 Pokémon. 2 Revives in Bag.
+- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Facing Whiscash Lv 56 (4x weak!). SAGE Lv 94 on field (140/280 HP, full 210 Atk!). 2 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (10/30), Aerial Ace (14/20), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (14/20), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
