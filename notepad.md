@@ -16,7 +16,7 @@
 ## Party
 - **Caspian** (Mishimizu ♂, #007, Lv. 16, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 45, Atk 26, Def 24, SpA 23, SpD 24, Spe 28 | Moves: Scratch, Aqua Jet, Metal Claw, Water Gun.
 - **Shellie** (Shellos ♀, #160, Lv. 16, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 52, Atk 22, Def 24, SpA 26, SpD 27, Spe 18 | Moves: Water Pulse, Mud-Slap, Mud Bomb, Harden.
-- **Orpheus** (Leonte ♂, #015, Lv. 14, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 42, Atk 22, Def 22, SpA 26, SpD 25, Spe 18 | Moves: Mud-Slap, Double Kick, Peck, Sing.
+- **Orpheus** (Leonte ♂, #015, Lv. 15, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 45, Atk 23, Def 23, SpA 28, SpD 26, Spe 20 | Moves: Mud-Slap, Double Kick, Peck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 15, Dark/Fighting) — Ability: Moxie | Stats: HP 40, Atk 31, Def 27, SpA 19, SpD 26, Spe 20 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
 - **Vulcan** (Puddipup ♂, #078, Lv. 14, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 41, Atk 26, Def 16, SpA 26, SpD 19, Spe 23 | Moves: Incinerate, Leer, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 14, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 38, Atk 22, Def 19, SpA 22, SpD 20, Spe 24 | Moves: Absorb, Thunder Wave, ThunderShock, Fury Cutter.
@@ -257,6 +257,7 @@
 ## Trainers
 - **Boy Scout Ned `(15, 42)` & Girl Scout Sabrina `(15, 38)` (Double Battle):** Ned = Dolleep♀ Lv. 10 (Hypnosis), Joltik♀ Lv. 10; Sabrina = Exeggcute♀ Lv. 12 (Leech Seed), Stalkern♂ Lv. 14 (Kernut evolution — weak to Fire & Dark = Grass/Psychic or Grass/Ghost!) — Sabrina registers on **PokéNav Match Call** (defeated turn 1121; 6 level-ups across the party!).
 - **Boy Scout Fred `(27, 61)`:** Sleepillar♂ Lv. 8 (Struggle Bug), Bonsly♀ Lv. 10 (Flail), Mankey♂ Lv. 9 — on southeastern Route 6 loop, heading to Route 7 to camp at the falls (defeated turn 1147).
+- **Gangster Corozzo `(3, 3)`:** Tagling♂ Lv. 13 (Payback — graffiti lizard!), Scraggy♂ Lv. 14 (Feint Attack) — outside abandoned brick building at `(2, 1)` (defeated turn 1228).
 
 ## Wild Encounters Observed
 - **Gulpin** (Lv. 9, observed turn 1133).
