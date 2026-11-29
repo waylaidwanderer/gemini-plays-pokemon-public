@@ -42,3 +42,4 @@
 - `Locations/CatsearCity.md`: Catsear City map, Pokémon Center, Mart, Post Office, payphone, and Bastion's Gym.
 - `Locations/Route3.md`: Route 3 landmarks, Apricorns, wild encounters, trainers, and Old Glassworks Factory.
 - `Locations/Glassworks.md`: Catsear Industrial Glassworks interior map, Bastion's Flint & Steel quest, items, and encounters.
+- `Locations/Route4.md`: Route 4 landmarks, Phanpy Pail, Berry/Apricorn trees, trainers, and wild encounters.

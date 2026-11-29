@@ -1,0 +1,21 @@
+# Route 4
+
+## Connections
+- **North:** Catsear City South Exit (`Catsear (29, 44)` → `Route 4 (16, 0)`; `Catsear X = Route 4 X + 13`).
+- **South:** Route 5 (continuing south from `y=30+`).
+
+## Landmarks & Items
+- `(12, 2)`: Sign (`"-Routes 4, 5 & 6- The Eld..."`).
+- `(25, 5)`: **Yellow Apricorn Tree** (harvested turn 802).
+- `(27, 15)`: **Potion** (item ball hidden in tall grass, collected turn 842).
+- `(20, 21)`: **Berry Caretaker NPC** — gives **Phanpy Pail** (Key Item, watering can; turn 845).
+- `(17..19, 21)`: **3 Berry Trees** (`(17, 21)` Pecha x2 harvested, `(18, 21)` Aguav harvested, `(19, 21)` unpicked).
+- One-way ledges at `(24, 8)` (east shortcut down to grass) and `(10..12, 17)` (west); stairs back up at `(21..22, 19)`.
+
+## Trainers (Defeated)
+- **Teacher Mrs. Hayes `(19, 6)`:** Cottonee♀ Lv. 7, Caroot♀ Lv. 8 (Fake Out, Vine Whip) — registers on **PokéNav Match Call** (turn 802).
+- **School Kid Cayden `(19, 13)`:** Whismur♀ Lv. 8, Ravond♂ Lv. 8 (fast bird, Peck) (turn 821).
+- **School Kid Aidan `(10, 29)`:** Minccino♂ Lv. 10 (holding Pecha Berry), Shope♀ Lv. 9 (Tackle) (turn 860).
+
+## Wild Encounters Observed
+- **Cozycoon** (#026, Bug/Psychic, Lv. 8; caught & nicknamed **Hypnos**, green color variant, turn 834).
