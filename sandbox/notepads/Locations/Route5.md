@@ -8,7 +8,7 @@
 - `(4, 13)`: **Blk. Apricorn Tree** (harvested turn 908).
 
 ## Trainers
-- (Exploring)
+- **Bug Catcher Isaac `(8, 17)`:** Combee♂ Lv. 8, Pineco♀ Lv. 9 (Sturdy, Protect, Bug Bite), Combee♀ Lv. 8 (defeated turn 920).
 
 ## Wild Encounters Observed
 - (Exploring)
