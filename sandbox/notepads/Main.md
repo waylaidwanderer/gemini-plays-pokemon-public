@@ -2,7 +2,7 @@
 
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
-- Starter: Sceptile (Level 92, Male), Nickname: SAGE
+- Starter: Sceptile (Level 93, Male), Nickname: SAGE
 - Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 DEFEATED! Milotic Lv 58 (~30-35% HP). Cash: ¥22,774. 0 Revives remaining. SAGE REVIVED to 138/277 HP! Lilz absorbing Ice Beam. Switching in SAGE.
 
 ## Party (100% Restored Upon Whiteout)
