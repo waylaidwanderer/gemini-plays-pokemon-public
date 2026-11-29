@@ -6,13 +6,14 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and entered **Route 5** (`The Elder's Climb`) heading toward **Edelweiss City** & **Edelweiss Labs** (Badge #2 soft level cap verified `>= Lv15`).
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and reached **Otto's Rest Camp `(68, 10)`** on eastern **Route 5** (`The Elder's Climb`, Badge #2 soft level cap verified `>= Lv16`).
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
-- **HM / Bike Backtrack Registry:**
+- **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)`.
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
+  - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
@@ -286,7 +287,17 @@
   - **Pink Apricorn Tree at `(36, 24)`:** Collected `1x Pnk. Apricorn` on Turn 762 (past descending stairs `(28, 23) -> (29, 24)`).
   - **Rock Climb Wall at `(44, 17)`:** Above fence gap `(44, 18)`.
   - **Bird Punk Archie `(45, 19)` — DEFEATED Turn 785:** 2 Pokémon — `Leonte` ♂ Lv10 (`Mud-Slap`, `Sand Attack`, `Sing`) + `Spritzee` ♀ Lv11 (`Fairy`, `Fairy Wind`, `Sweet Kiss`, `Sweet Scent`); prize `¥220` + registered in **PokéNav Match Call**.
-  - **Spelunker Sterling `(51, 21)` (wandering on eastern ridge) — DEFEATED Turn 792:** 1 Pokémon — `Roggenrola` ♀ Lv8 (`Rock`, `Tackle`).
+  - **Spelunker Sterling `(51, 21)` (wandering on eastern ridge) — DEFEATED Turn 792:** 1 Pokémon — `Roggenrola` ♀ Lv8 (`Rock`, `Tackle`); prize `¥32`.
+- **Eastern Canyon Fork & Otto's Rest Camp (`x=64..78, y=7..28`):**
+  - **Otto's Mountain Rest Camp `(65..70, 8..12)` (Verified Turns 798–810):** Accessible via stairs `(71, 11..12)` west from `(72..73, 12..13)`:
+    - **Otto `(68, 10)`:** Custom-portrait hippie camper with 4 menu options:
+      - **`Rest`:** Free full-party HP/PP/status heal!
+      - **`Holistics` (Herbal & Competitive Shop):** `Energy Powder` (`¥900`, 60 HP), `Energy Root` (`¥1700`, 120 HP), `Heal Powder` (`¥1000`), **`Mental Herb` (`¥100`)**, **`White Herb` (`¥100`)**, **`Power Herb` (`¥200`)**, `Stick` (`¥200`), `Kelpsy Berry` (`¥500`), `Qualot Berry` (`¥500`), `Rabuta Berry` (`¥500`).
+      - **`Advice`:** Hints at a hidden underground crystal-clear ice-cold water cave below **Route 7** (`"How am I supposed to get underground...?"`).
+    - **Outdoor PC Terminal `(70, 8)-(70, 9)`:** Full PC Box access right on Route 5!
+    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau `(60..63, 8..10)+`.
+  - **Northern Canyon Path `(74..75, 7)`:** Martial Artist / Monk NPC spotted north of camp stairs.
+  - **Eastern Canyon Stairs `(77, 18..20)`:** Leads to **Expert `(78, 25)`**, **Item Ball `(78, 28)`**, and onward route toward **Route 6**.
 
 
 <hr>
@@ -426,7 +437,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv12, Turn 772):** HP 36/36 (currently `SLP`) | Atk 10 | Def 21 | SpA 23 | SpD 20 | Spe 15
+- **Stats (Lv12, Turn 772):** HP 36/36 | Atk 10 | Def 21 | SpA 23 | SpD 20 | Spe 15
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)

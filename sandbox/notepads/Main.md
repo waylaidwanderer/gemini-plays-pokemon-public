@@ -4,13 +4,14 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and entered **Route 5** (`The Elder's Climb`) heading toward **Edelweiss City** & **Edelweiss Labs** (Badge #2 soft level cap verified `>= Lv15`).
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and reached **Otto's Rest Camp `(68, 10)`** on eastern **Route 5** (`The Elder's Climb`, Badge #2 soft level cap verified `>= Lv16`).
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
-- **HM / Bike Backtrack Registry:**
+- **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)`.
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
+  - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
