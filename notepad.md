@@ -176,7 +176,9 @@
 - `(27, 15)`: **Potion** (item ball hidden in tall grass, collected turn 842).
 - `(20, 21)`: **Berry Caretaker NPC** — gives **Phanpy Pail** (Key Item, watering can; turn 845).
 - `(17..19, 21)`: **3 Berry Trees** (`(17, 21)` Pecha x2 harvested, `(18, 21)` Aguav harvested, `(19, 21)` unpicked).
-- One-way ledges at `(24, 8)` (east shortcut down to grass) and `(10..12, 17)` (west); stairs back up at `(21..22, 19)`.
+- `(16, 45)`: **Red Apricorn Tree** (harvested turn 892).
+- `(9, 42)`: **Pond** with item ball visible on/in water (needs Surf? Revisit later).
+- One-way ledges at `(24, 8)` (east shortcut down to grass), `(10..12, 17)` (west), and `(24..27, 29..31)`; stairs back up at `(21..22, 19)`.
 
 ## Trainers (Defeated)
 - **Teacher Mrs. Hayes `(19, 6)`:** Cottonee♀ Lv. 7, Caroot♀ Lv. 8 (Fake Out, Vine Whip) — registers on **PokéNav Match Call** (turn 802).
