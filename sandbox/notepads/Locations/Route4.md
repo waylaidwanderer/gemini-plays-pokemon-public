@@ -19,3 +19,4 @@
 
 ## Wild Encounters Observed
 - **Cozycoon** (#026, Bug/Psychic, Lv. 8; caught & nicknamed **Hypnos**, green color variant, turn 834).
+- **Pineco** (Bug, Lv. 8; caught & nicknamed **Aegis**, purple color variant, turn 863).

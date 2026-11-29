@@ -14,7 +14,7 @@
 ## Party
 - **Caspian** (Mishimizu ♂, #007, Lv. 13, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 38, Atk 22, Def 20, SpA 20, SpD 20, Spe 23 | Moves: Scratch, Growl, Metal Claw, Water Gun.
 - **Shellie** (Shellos ♀, #160, Lv. 12, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 41, Atk 18, Def 18, SpA 20, SpD 21, Spe 14 | Moves: Water Pulse, Mud-Slap, Mud Sport, Harden.
-- **Orpheus** (Leonte ♂, #015, Lv. 11, Flying/Ground, holding Oran Berry) — Nature: Conniving | Ability: Quick Feet | Stats: HP 35, Atk 18, Def 18, SpA 21, SpD 20, Spe 15 | Moves: Mud-Slap, Sand Attack, Peck, Sing.
+- **Orpheus** (Leonte ♂, #015, Lv. 11, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 35, Atk 18, Def 18, SpA 21, SpD 20, Spe 15 | Moves: Mud-Slap, Sand Attack, Peck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 10, Dark/Fighting) — Ability: Moxie | Stats: HP 30, Atk 22, Def 20, SpA 14, SpD 19, Spe 15 | Moves: Feint Attack, Low Kick, Sand Attack, Incinerate.
 - **Vulcan** (Puddipup ♂, #078, Lv. 10, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 32, Atk 20, Def 13, SpA 20, SpD 15, Spe 18 | Moves: Incinerate, Leer, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 10, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 30, Atk 17, Def 15, SpA 17, SpD 15, Spe 18 | Moves: Absorb, String Shot, ThunderShock, Fury Cutter.
@@ -26,6 +26,7 @@
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest.
 - **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame variant) — Ability: Flame Body | Stats: HP 22, Atk 8, Def 12, SpA 13, SpD 12, Spe 8 | Moves: Ember, Astonish, Smog.
 - **Hypnos** (Cozycoon ♂, #026, Lv. 8, Bug/Psychic, green color variant) — Caught on Route 4 (turn 834).
+- **Aegis** (Pineco ♂, Lv. 8, Bug, purple color variant) — Caught on Route 4 (turn 863).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
