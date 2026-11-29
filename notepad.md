@@ -417,7 +417,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, +¥5,300, Turn 27924)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 27979)!
-  8. [ ] Champion Wallace (Wailord & Milotic DEFEATED! Battling Tentacruel Lv 55) -> Hall of Fame!
+  8. [ ] Champion Wallace (Wailord & Milotic DEFEATED! Tentacruel at ~35% HP) -> Hall of Fame!
 
 <hr>
 
@@ -5088,13 +5088,13 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Champion Wallace! Wailord & Ace Milotic DEFEATED! Tentacruel Lv 55 at ~35% HP. Sacrificial Revive active via Cobalu Lv 18. 3 Revives in Bag.
+- Status: Attempt 20 Active! Battling Champion Wallace! Wailord & Ace Milotic DEFEATED! Tentacruel Lv 55 at ~35% HP. Sacrificial Revive executed via Cobalu Lv 18 (SAGE restored to 140 HP!). 2 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 0/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (10/30), Aerial Ace (15/20), Facade (0/20), Quick Attack (26/30). Status: FNT (Awaiting Revive).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (10/30), Aerial Ace (15/20), Facade (0/20), Quick Attack (26/30). Status: OK (Revived!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 0/101. Status: FNT (Sacrificial Anchor absorbed hit).
 
@@ -5104,7 +5104,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x3 (1 consumed in Room 2, 2 consumed vs Drake, 3 remaining!)
+- Revive x2 (1 in Room 2, 2 vs Drake, 1 vs Wallace, 2 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥23,187 (won ¥5,500 from Drake)
@@ -5122,6 +5122,8 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Champion Wallace Ace Milotic Early Deployment (Turn 27988 Discovery): In Pokémon Emerald, Champion Wallace sends out his Ace Milotic Lv 58 second (immediately after Wailord Lv 57). SAGE's Overgrow-boosted Bullet Seed 2HKO'd Milotic Lv 58 cleanly (Turn 27989-27992), completely dismantling Wallace's strongest defensive core.
+- Wallace Team Order in Emerald: Wallace roster: #1 Wailord Lv 57 (DEFEATED Turn 27987), #2 Milotic Lv 58 (DEFEATED Turn 27992), #3 Tentacruel Lv 55 (active at ~35% HP), with Ludicolo Lv 56, Whiscash Lv 56, and Gyarados Lv 56 in reserve.
 - Programmatic Party Navigation Law (Turn 27971-27973 Discovery): When navigating the party replacement screen, pressing Down while on Row 1 (top of right column) steps down vertically: Row 1 (Y=10-31) -> Row 2 (Y=34-55) -> Row 3 (Y=58-79) -> Row 4 (Y=82-103). Programmatically verifying the orange bounding box Y range (Y=75-100 for Row 4, SAGE) before confirming selection guarantees 100% targeting accuracy.
 - Drake Dual Full Restore Depletion Proof (Turn 27950 & 27964 Discovery): Drake carries exactly 2 Full Restores in Pokémon Emerald. Full Restore #1 was used on Altaria Lv 54 (Turn 27950); Full Restore #2 was used on Salamence Lv 55 (Turn 27964). Both Full Restores are 100% depleted; his Ace Salamence and final Kingdra have zero healing reserves remaining.
 - Sacrificial Anchor Entry HP Preservation (Turn 27965-27968 Discovery): Letting a low-level conscious anchor (Guava Lv 30 / Mochi Lv 11) absorb an attack after the ace is revived in the party allows the ace to enter for free via forced replacement with 100% unmitigated HP (140/280 HP) and all stat drops reset to 0, completely avoiding switch-in damage.
