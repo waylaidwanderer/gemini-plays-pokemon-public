@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Glacia (Room 3). SAGE Lv 93 (87/277 HP, Overgrow Active!). Cash: ¥12,387. 5 Revives in Bag.
+- Status: Attempt 20 Active! Elite Four Glacia DEFEATED (5-0 sweep!). SAGE Lv 94 (56/280 HP). Advancing to Room 4 (Drake). Cash: ¥17,687. 5 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 93) - Lead! HP: 53/277. Max HP: 277. Atk 207, Def 150, SpA 226, SpD 203, Spe 273. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (13/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
