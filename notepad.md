@@ -333,7 +333,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
     - [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, Turn 27924, Attempt 20)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace (Battle active! Wailord OHKO'd Turn 27987, battling Ace Milotic Lv 58!)
+    - [x] Champion Wallace DEFEATED (Attempt 20, Turn 28010)! HOENN LEAGUE CHAMPION!
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -417,7 +417,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, +¥5,300, Turn 27924)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 27979)!
-  8. [ ] Champion Wallace (5/6 DEFEATED! Final blow on Gyarados Lv 56!) -> Hall of Fame!
+  8. [x] Champion Wallace DEFEATED (All 6 Pokémon conquered!) -> HOENN LEAGUE CHAMPION! Entering Hall of Fame!
 
 <hr>
 
@@ -5091,7 +5091,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Wailord, Milotic, Tentacruel, Ludicolo, & Whiscash DEFEATED (5/6 down!). Facing FINAL Pokémon Gyarados Lv 56 (~35% HP). SAGE Lv 94 (140/280 HP). Aerial Ace delivering final blow! 2 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (11/20), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (11/20), Facade (0/20), Quick Attack (24/30). Status: OK (Revived!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
@@ -5107,7 +5107,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x2 (1 in Room 2, 2 vs Drake, 1 vs Wallace, 2 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥23,187 (won ¥5,500 from Drake)
+- Money: ¥34,787 (won ¥11,600 from Champion Wallace)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5119,7 +5119,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27922, Attempt 20)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace
+    - [x] Champion Wallace DEFEATED (Attempt 20, Turn 28010)! HOENN LEAGUE CHAMPION!
 
 ## Engine / Harness Mechanics Verified
 - Champion Wallace Ace Milotic Early Deployment (Turn 27988 Discovery): In Pokémon Emerald, Champion Wallace sends out his Ace Milotic Lv 58 second (immediately after Wailord Lv 57). SAGE's Overgrow-boosted Bullet Seed 2HKO'd Milotic Lv 58 cleanly (Turn 27989-27992), completely dismantling Wallace's strongest defensive core.
