@@ -385,8 +385,9 @@
 - **Map Transition Detection & `latest_grid.png` Availability (Verified Turns 154–155, 167):**
   - Detect east/south warps by checking for a coordinate drop (`npos["x"] < pos["x"]`), never `pos["x"] == 9` alone.
   - `screenshots/latest_grid.png` is ONLY written when the settled screen is in the overworld; omit batch-reading `latest_grid.png` whenever a script might stop inside a battle or menu.
-- **Gen 6+ Critical Hit Multiplier (`1.5x`), `2.5x` Double-Weakness Multiplier, & Active Battle Slot-0 Reordering (Verified Turns 141, 144–145, 406):**
+- **Gen 6+ Critical Hit Multiplier (`1.5x`), `2.5x` Double-Weakness Multiplier, `Night Shade` Green-Bar Catch Rule, & Active Battle Slot-0 Reordering (Verified Turns 141, 144–145, 406, 1131–1132):**
   - Critical hits (`"Bullseye! Critical hit!"`) deal **1.5x** damage.
+  - **Safe Wild Capture Math with `Night Shade` (`Turns 1131–1132`):** Because HP bars turn yellow at `<= 50.0%` HP (`23/46` is yellow), if a full-HP wild Pokémon's HP bar stays **green** (`> 50.0%`) after taking `L` flat damage from `Night Shade`, then `MaxHP - L > 0.5 * MaxHP => MaxHP > 2*L`, which mathematically **guarantees** a second `Night Shade` leaves the foe alive on a red sliver (`>= 1` HP) with `0%` crit/KO risk!
   - **Custom Type-Chart Multiplier (`Turn 406`, Catsear Gym Guide):** Moves super-effective against **both** of a dual-type Pokémon's types deal **`2.5x` damage** (NOT `4x`!).
   - Inside battle, manually switching (`Shift`) or replacing a fainted Pokémon **swaps** Slot 0 `(0, 0)` with the selected slot `(r, c)` for the remainder of that battle (Verified Turn 454), while overworld Party order resets afterward. Note also that partial-trapping moves (`Infestation`, `Wrap`, `Fire Spin`) immediately end if the trapping user switches out (`Verified Turn 890`).
 - **Item Ball, Blue Item Ball, Hidden Bush, & Apricorn Tree Pickups (Verified Turns 125, 209, 212, 223):**
