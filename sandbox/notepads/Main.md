@@ -17,7 +17,7 @@
 - **Orpheus** (Leonte ♂, #015, Lv. 10, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 33, Atk 17, Def 17, SpA 20, SpD 19, Spe 14 | Moves: Mud-Slap, Sand Attack, Peck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 8, Dark/Fighting) — Ability: Moxie | Stats: HP 26, Atk 18, Def 17, SpA 12, SpD 16, Spe 13 | Moves: Leer, Low Kick, Sand Attack, Incinerate.
 - **Hestia** (Slugma ♀, #041, Lv. 9, Fire) — Ability: Flame Body | Stats: HP 28, Atk 13, Def 13, SpA 19, SpD 13, Spe 9 | Moves: Yawn, Smog, Ember, Rock Throw.
-- **Vulcan** (Puddipup ♂, #078, Lv. 8, Fire, holding Rawst Berry) — Nature: Knavish | Ability: Flash Fire | Stats: HP 28, Atk 17, Def 11, SpA 17, SpD 13, Spe 15 | Moves: Ember, Leer, Charm, Bite.
+- **Vulcan** (Puddipup ♂, #078, Lv. 8, Fire, holding Rawst Berry) — Nature: Knavish | Ability: Flash Fire | Stats: HP 28, Atk 17, Def 11, SpA 17, SpD 13, Spe 15 | Moves: Incinerate, Leer, Charm, Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
