@@ -434,7 +434,7 @@
 - **Landmarks, Trainers, Items, & Wild Encounters (Exploration In Progress):**
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
   - **Upper Berry Patch `(18..20, 17)` (`Harvested Turn 1441`):** `(20, 17)` = **`2x Mago Berries`**, `(19, 17)` = **`1x Shuca Berry`** (Ground-resist Berry!), `(18, 17)` = **`3x Wepear Berries`**.
-  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`).
+  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!).
 
 
 <hr>
@@ -640,6 +640,7 @@
 - **Raiju — Kotora (♂, Lv10, `#064` Rotund Pokémon):** **`Electric`** (Spaceworld '97 beta tiger cub; caught on Route 6 summit `(10, 2)` on Turn 1134; observed move: `ThunderShock`).
 - **Nectar — Sweeshell (♂, Lv10, `#091` Sweet Tooth Pokémon):** **`Bug / Fairy`** (Original waffle-cone snail Fakemon; caught on Route 7 `(70, 15)` on Turn 1384; Ability: **`Sweet Veil`** [Sleep immunity]; observed moves: `Withdraw`, `Struggle Bug`).
 - **Aurora — Anolite (♀, Lv11, `#085` Anole Pokémon):** **`Normal`** (Original curly-tailed anole Fakemon in Dragon/Monster egg groups — PokéDex hints at `Shed Tail`!; caught on Route 7 `(73, 14)` on Turn 1391; observed moves: `Pound`, `Focus Energy`, `Lick`).
+- **Morrigan — Ravond (♀, Lv12, `#028` Cloaked Pokémon):** **`Dark / Flying`** (Original hooded raven Fakemon; immune to Ground & Psychic; caught on Route 8 `(23, 19)` on Turn 1445; observed moves: `Pay Day`, `Covet`, `Peck`).
 
 
 
