@@ -6,13 +6,13 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Route 4**, **Route 5** (`Otto's Rest Camp (68, 10)`), **Route 6**, and **Route 6 Abandoned Factory** (`Totem Loudred` Lv16 + `Briefcase` on B2F, `Turn 1109`), earning **`HM01 Cut`** + waived Edelweiss gate fee from **Luciano** (`Turn 1119`; Badge #2 soft level cap verified **`>= Lv18`** on Turn 1069!). Next: cut Route 6 bushes and traverse **Route 7** to **Edelweiss City**.
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Route 4**, **Route 5** (`Otto's Rest Camp (68, 10)`), **Route 6** (100% cleared, caught `Kotora` `Raiju`), and **Route 6 Abandoned Factory** (`Totem Loudred` Lv16 + `Briefcase` on B2F, `Turn 1109`), earning **`HM01 Cut`** + waived Edelweiss gate fee from **Luciano** (`Turn 1119`), and obtained **`Old Rod`** at **Route 7 `(51, 27)`** (`Turn 1207`; `Seraph` hit **Lv18** without evolving yet on `Turn 1227`). Next: finish **Route 7** and enter **Edelweiss City**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
-  - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
+  - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`; Route 6 north summit lake `(19..28, 0..1)`; Route 7 middle pond Berries `(16..17, 29)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
-  - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
+  - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 eastern waterfall cliff `(58, 24..26)` guarding Item Ball `(58, 22)`.
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
 ## Notepad Index
@@ -372,6 +372,10 @@
     - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; `(35..37, 29)` is a cliff wall, so approach from north `y <= 24`).
   - **Eastern Waterfall Ledge (`(40..44, 31..36)` via descending side-stairs `(39, 32..34)`):**
     - **Pokémaniac Edward `(41, 31 -> 41, 33)` — DEFEATED Turn 1196:** 2 Pokémon — `Kotora` ♂ Lv13 (`Leer`, `Quick Attack`) + `Puddipup` ♂ Lv15 (`Bite`).
+  - **Eastern Waterfall Basin (`(46..58, 22..39)` via descending side-stairs `(45, 34..36)`):**
+    - **Sleepy Fisherman NPC `(51, 27)` (`Verified Turns 1205–1208`):** First interaction says `"Zzz..."`; upon dismissing `"Zzz..."`, he wakes up (`[!]`) and gifts Key Item **`Old Rod`**!
+    - **Fisherman Marlin `(51, 22)` — DEFEATED Turn 1227:** 1 Pokémon — **`Bellarva` ♂ Lv15** (`Bug / Water` diving-bell larva Fakemon; knows `Struggle Bug`, `Bubble`); prize `¥240`.
+    - **`Rock Climb` Cliff `(58, 24..26)`:** Guards elevated Item Ball at `(58, 22)`.
 
 
 <hr>
@@ -490,11 +494,11 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv17, Turn 1044):** HP 46/46 | Atk 22 | Def 26 | SpA 28 | SpD 26 | Spe 33
-- **Current Moves (FULL 4 SLOTS — `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv18, Turn 1224 — verified `Crackliss` does NOT evolve at Lv18 yet!):** HP 48/48 | Atk 23 | Def 27 | SpA 29 | SpD 27 | Spe 35
+- **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
-  - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445)
-  - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground-types!** Learned Lv16 on Turn 898 over `Wrap`!)
+  - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
+  - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Flame Wheel` (Fire, Physical, 60 BP STAB, 25 PP — learned Lv14 on Turn 720 over `Ember`; strong Physical Fire STAB!)
 
 ## 2. Anansi — Spinarak (♂) — (#017)

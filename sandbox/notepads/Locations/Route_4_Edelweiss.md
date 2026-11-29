@@ -126,3 +126,7 @@
     - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; `(35..37, 29)` is a cliff wall, so approach from north `y <= 24`).
   - **Eastern Waterfall Ledge (`(40..44, 31..36)` via descending side-stairs `(39, 32..34)`):**
     - **Pokémaniac Edward `(41, 31 -> 41, 33)` — DEFEATED Turn 1196:** 2 Pokémon — `Kotora` ♂ Lv13 (`Leer`, `Quick Attack`) + `Puddipup` ♂ Lv15 (`Bite`).
+  - **Eastern Waterfall Basin (`(46..58, 22..39)` via descending side-stairs `(45, 34..36)`):**
+    - **Sleepy Fisherman NPC `(51, 27)` (`Verified Turns 1205–1208`):** First interaction says `"Zzz..."`; upon dismissing `"Zzz..."`, he wakes up (`[!]`) and gifts Key Item **`Old Rod`**!
+    - **Fisherman Marlin `(51, 22)` — DEFEATED Turn 1227:** 1 Pokémon — **`Bellarva` ♂ Lv15** (`Bug / Water` diving-bell larva Fakemon; knows `Struggle Bug`, `Bubble`); prize `¥240`.
+    - **`Rock Climb` Cliff `(58, 24..26)`:** Guards elevated Item Ball at `(58, 22)`.

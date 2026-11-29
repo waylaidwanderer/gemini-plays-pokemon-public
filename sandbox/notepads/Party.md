@@ -10,11 +10,11 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv17, Turn 1044):** HP 46/46 | Atk 22 | Def 26 | SpA 28 | SpD 26 | Spe 33
-- **Current Moves (FULL 4 SLOTS — `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv18, Turn 1224 — verified `Crackliss` does NOT evolve at Lv18 yet!):** HP 48/48 | Atk 23 | Def 27 | SpA 29 | SpD 27 | Spe 35
+- **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
-  - `Acid` (Poison, Special, 40 BP STAB, 30 PP — lowers foe Sp. Def; learned Lv11 on Turn 445)
-  - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground-types!** Learned Lv16 on Turn 898 over `Wrap`!)
+  - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
+  - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Flame Wheel` (Fire, Physical, 60 BP STAB, 25 PP — learned Lv14 on Turn 720 over `Ember`; strong Physical Fire STAB!)
 
 ## 2. Anansi — Spinarak (♂) — (#017)
