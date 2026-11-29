@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, Altaria DEFEATED! Salamence Lv 55 at ~10% HP. Mochi absorbing attack. SAGE ready (140/280 HP, full 210 Atk!). 3 Revives in Bag.
+- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, Altaria DEFEATED! Drake burned 2nd Full Restore on Salamence! Mochi absorbing attack. SAGE ready (140/280 HP, full 210 Atk!). 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (4/20), Quick Attack (26/30). Status: OK (Revived!).
@@ -37,6 +37,7 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Drake 2nd Full Restore on Salamence (Turn 27964 Discovery): Drake used his second Full Restore on Salamence Lv 55 when it dropped to critical HP (~10%), depleting ALL of Drake's healing items. Drake has 0 Full Restores remaining for the rest of the battle.
 - Drake Full Restore on Altaria (Turn 27950 Discovery): Drake used Full Restore on Altaria Lv 54 when it dropped to critical HP (~10%), forfeiting Altaria's attack for the turn and burning Drake's healing reserve.
 - Level 94 SAGE Stat Verification (Turn 27923 Discovery): SAGE reached Level 94! Max HP 280 (+3), Atk 210 (+3), Def 151 (+1), SpA 229 (+3), SpD 205 (+2), Spe 276 (+3). Overgrow threshold is <= 93 HP.
 - Shelgon Turn 1 Protect Confirmed (Turn 27932 Discovery): Shelgon Lv 52 opened with Protect on Turn 1, blocking initial attack. Protect cannot be safely chained by AI on Turn 2.
