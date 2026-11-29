@@ -338,6 +338,16 @@
       2. **Gangster Ricco:** 2 Pokémon — `Mankey` ♀ Lv13 (`Fighting`, `Karate Chop`, `Fury Swipes`) + **`Gooslett` ♂ Lv14** (Original rat/mongoose mobster Fakemon; weak to `Bug` [`Bug Bite` super-effective!], knows `Pursuit` & `Quick Attack`); prize `¥392`.
     - **Mafia Boss Luciano & Abandoned Factory Quest `(2, 1)` (Turns 1011–1017):** After defeating Corozzo & Ricco, boss **Luciano** arrives, heals our party (`"As a sign of good faith, I'll heal your Poképals here."`), and hires us to retrieve an important package from the infested **basement of the Route 6 factory `(2, 1)`** in exchange for helping us clear the prickly `Cut` bushes (`(4, 3)`) blocking the path east to **Route 7**!
 
+---
+
+# Route 6 Abandoned Factory (Exploration In Progress)
+- **1F (`(39, 24)` entrance from Route 6 `(2, 1)`, Verified Turns 1018–1022):**
+  - Overgrown stone factory floor; wild encounters on 1F only trigger on green moss/grass tiles (`Whismur` ♀ Lv6, `Turn 1020`).
+  - **Descending Basement Stairs `(46, 14)`:** Entered from `(47, 14)` moving `Left` into `(46, 14)` -> warps to **B1F `(6, 5)`** (`Turn 1022`).
+- **B1F (`(6, 5)` from 1F `(46, 14)`, Verified Turns 1022–1027):**
+  - Cave-style wild encounters trigger across the entire B1F floor (`Whismur` ♀ Lv12 holding `Chesto Berry`, `Turns 1024–1025`).
+  - **Landmarks:** `META` Ditto graffiti `(3..4, 2)`, west descending iron stairs `(1, 7..9)` (with Item Ball visible below at `(9, 9)`), and **walkable overhead copper pipe catwalk `(8..18, 5)`** leading to upper-east platform `(18..28+, 4..6)`.
+
 
 <hr>
 
