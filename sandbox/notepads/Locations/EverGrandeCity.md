@@ -94,7 +94,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 91 Sceptile ♂): 100% restored upon whiteout! Stats: Max HP 272, Atk 203, Def 147, SpA 221, SpD 198, Spe 267. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 
 ## Elite Four Attempt 19 (Archived Turn 27826)
-- Status: Attempt 19 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia & Drake CONQUERED! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (137/274 HP). Advancing to CHAMPION WALLACE!
+- Status: Concluded at Wallace (Wailord Lv 57 & Milotic Ace Lv 58 defeated!). SAGE reached Lv 93. Halved cash to ¥11,387.
 - Immediate Plan:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
