@@ -209,7 +209,7 @@
 - `(36, 24)`: **Pnk. Apricorn Tree** (harvested turn 942).
 - `(44, 17)`: **Rock Climb** cliff wall north through fence gap `(44, 18)` (revisit later with Rock Climb).
 - `(67, 16)`: **Secret Base** cliff indent (needs Secret Power).
-- `(68, 10)`: **Otto's Camp** — free full-party **Rest** (heal), **Holistics**, and **Advice**; also has an orange kiosk/payphone at `(70, 9)` and Togepi/Pokémon at `(66, 9)` (reached via stairs `(71, 12)`).
+- `(68, 10)`: **Otto's Camp** — free full-party **Rest** (heal), **Holistics** shop (Energy Powder ₽900, Energy Root ₽1700, Heal Powder ₽1000, Mental Herb ₽100, White Herb ₽100, Power Herb ₽200, Stick ₽200, Kelpsy Berry ₽500+), and **Advice**; also has an orange kiosk/payphone at `(70, 9)` and Togepi/Pokémon at `(66, 9)` (reached via stairs `(71, 12)`).
 - `(78, 28)`: **X Defend** (item ball south of Kindler Flint, collected turn 996).
 
 ## Trainers
