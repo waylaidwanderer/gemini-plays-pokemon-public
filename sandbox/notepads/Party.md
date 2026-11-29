@@ -23,10 +23,10 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv16, Turn 1107):** HP 40/40 | Atk 26 | Def 20 | SpA 22 | SpD 23 | Spe 19
-- **Current Moves (FULL 4 SLOTS — `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
+- **Stats (Lv17, Turn 1253):** HP 42/42 | Atk 28 | Def 21 | SpA 23 | SpD 24 | Spe 20
+- **Current Moves (FULL 4 SLOTS — `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
-  - `String Shot` (Bug, 40 PP)
+  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Cut` (Normal, Physical, **65 BP, 100% Acc**, 20 PP — buffed HM01 taught on Turn 1127 over `Poison Sting`; permanently remembered for field `Cut`!)
   - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 

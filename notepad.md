@@ -369,7 +369,9 @@
     - **Fisherman Finley `(25, 40)` — DEFEATED Turn 1178:** 2 Pokémon — **`Kokunai` ♂ Lv13** (`Water Gun`, `Swift Swim`) + **`Kokunai` ♀ Lv13** (`Water Gun`, `Swift Swim`); registered in PokéNav (`Turn 1179`).
   - **Middle Terrace (`y=27..34` via stairs `(18..19, 33)`):**
     - **Berry Patch `(16..18, 29)`:** Picked **`2x Figy Berries`** from `(18, 29)` on Turn 1181 (`(16, 29)` & `(17, 29)` require `Surf` across pond `(16..17, 30)`).
-    - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; `(35..37, 29)` is a cliff wall, so approach from north `y <= 24`).
+    - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; gated behind `Rock Climb` cliff `(36, 22)`, `Verified Turn 1245`).
+  - **Upper Western Ascent (`x=19..33, y=14..26` via stairs `(32..33, 23)`, `(21..22, 21)`, & `(23..24, 17)`):**
+    - **Spelunker Stoney `(25, 19)` (standing in shallow puddle `(24..25, 19..20)`) — DEFEATED Turn 1266:** 2 Pokémon — `Roggenrola` ♂ Lv14 (`Weak Armor`, `Rock Blast`, `Headbutt`) + `Roggenrola` ♂ Lv16 (`Weak Armor`, `Rock Blast`, `Headbutt`).
   - **Eastern Waterfall Ledge (`(40..44, 31..36)` via descending side-stairs `(39, 32..34)`):**
     - **Pokémaniac Edward `(41, 31 -> 41, 33)` — DEFEATED Turn 1196:** 2 Pokémon — `Kotora` ♂ Lv13 (`Leer`, `Quick Attack`) + `Puddipup` ♂ Lv15 (`Bite`).
   - **Eastern Waterfall Basin (`(46..58, 22..39)` via descending side-stairs `(45, 34..36)`):**
@@ -420,7 +422,7 @@
 - **Forest Tree Collision Footprint (Verified Turn 123):** Large forest trees occupy a 2-row collision base; always route along clear grass/dirt channels in `latest_grid.png` rather than stepping into tree-trunk shadow tiles.
 - **Wilderness, Attrition, Reusable TMs, & Permanent HM Field Memory (`Turns 609, 1119, 1128`):** Wilderness between settlements is much wider than in mainline games, testing both battle skill and attrition (HP/PP endurance). TMs are **reusable**, though teaching a TM in the field **does not restore spent PP** (`"teaching a TM in the field won't restore spent PP"`, Bastion `Turn 609`). Furthermore, Pokémon **do NOT need to keep an HM in their active 4-move set** to use it in the field (`"As long as they've known it once before, they'll always remember it"`, Luciano `Turn 1119`), and interacting with a `Cut` bush in the overworld slices it down **instantly on a single `A` press** (`["A", "sleep 3200"]` before stepping forward, zero dialogue prompts, `Turns 1128, 1151`; `HM01 Cut` is also buffed to **65 BP / 100% Acc**)!
 - **Economy & Blackout Rule (Verified Turns 6–7, 146, 488):** **Blacking out in a wild/trainer battle deducts 50% of current cash** (`¥150 -> lost ¥75` on Turn 146; `¥491 -> lost ¥245` on Turn 488) and respawns you with full HP/PP outside your **last-visited healing spot** (e.g. Catsear Pokémon Center `(29, 18)` on Turn 488). Money already spent on items is 100% safe—always spend spare cash before major fights or leaving civilization.
-- **Soft Level Caps / Staged EXP (Verified Turns 6–7, 107, 484, 718, 792, 896, 919, 1069):** Experience gain slows down in stages based on progression (`"Some received less than others!"` replaces `"Everybody got their fair share!"` once a party member hits the current badge's soft cap: **`Lv11` for Badge #1**; **`>= Lv18` for Badge #2 [even with `Seraph` already at Lv17 on Turn 1069, EXP still said `"Everybody got their fair share!"`, and `Crackliss` did not evolve at Lv17 on Turn 1044]**). Build a full balanced team and use strategy/synergy rather than solo-grinding.
+- **Soft Level Caps / Staged EXP (Verified Turns 6–7, 107, 484, 718, 792, 896, 919, 1069, 1252):** Experience gain slows down in stages based on progression (`"Some received less than others!"` replaces `"Everybody got their fair share!"` once a party member hits the current badge's soft cap: **`Lv11` for Badge #1**; **`>= Lv19` for Badge #2 [even with `Seraph` at Lv18 on Turn 1252, EXP still said `"Everybody got their fair share!"`, and `Crackliss` did not evolve at Lv18 on Turn 1227]**). Build a full balanced team and use strategy/synergy rather than solo-grinding.
   - **`Glare` Hits Ghost-Types (`Verified Turn 1064`):** Monomyth uses Gen 6+ move immunities where Normal-type **`Glare`** (`100%` Acc) successfully paralyzes Ghost-types (`Litwick` ♀ Lv13)!
   - **Built-in Party-Wide EXP Share & Capture EXP (Verified Turn 107):** Every battle and wild capture awards EXP to all non-fainted party members automatically, including catching wild Pokémon!
 - **`Monomyth` AI Combat Laws & `Incinerate` Berry Counterplay (Verified Turns 462, 470, 487, 490):**
@@ -508,10 +510,10 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv16, Turn 1107):** HP 40/40 | Atk 26 | Def 20 | SpA 22 | SpD 23 | Spe 19
-- **Current Moves (FULL 4 SLOTS — `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
+- **Stats (Lv17, Turn 1253):** HP 42/42 | Atk 28 | Def 21 | SpA 23 | SpD 24 | Spe 20
+- **Current Moves (FULL 4 SLOTS — `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
-  - `String Shot` (Bug, 40 PP)
+  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Cut` (Normal, Physical, **65 BP, 100% Acc**, 20 PP — buffed HM01 taught on Turn 1127 over `Poison Sting`; permanently remembered for field `Cut`!)
   - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 

@@ -123,7 +123,9 @@
     - **Fisherman Finley `(25, 40)` — DEFEATED Turn 1178:** 2 Pokémon — **`Kokunai` ♂ Lv13** (`Water Gun`, `Swift Swim`) + **`Kokunai` ♀ Lv13** (`Water Gun`, `Swift Swim`); registered in PokéNav (`Turn 1179`).
   - **Middle Terrace (`y=27..34` via stairs `(18..19, 33)`):**
     - **Berry Patch `(16..18, 29)`:** Picked **`2x Figy Berries`** from `(18, 29)` on Turn 1181 (`(16, 29)` & `(17, 29)` require `Surf` across pond `(16..17, 30)`).
-    - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; `(35..37, 29)` is a cliff wall, so approach from north `y <= 24`).
+    - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; gated behind `Rock Climb` cliff `(36, 22)`, `Verified Turn 1245`).
+  - **Upper Western Ascent (`x=19..33, y=14..26` via stairs `(32..33, 23)`, `(21..22, 21)`, & `(23..24, 17)`):**
+    - **Spelunker Stoney `(25, 19)` (standing in shallow puddle `(24..25, 19..20)`) — DEFEATED Turn 1266:** 2 Pokémon — `Roggenrola` ♂ Lv14 (`Weak Armor`, `Rock Blast`, `Headbutt`) + `Roggenrola` ♂ Lv16 (`Weak Armor`, `Rock Blast`, `Headbutt`).
   - **Eastern Waterfall Ledge (`(40..44, 31..36)` via descending side-stairs `(39, 32..34)`):**
     - **Pokémaniac Edward `(41, 31 -> 41, 33)` — DEFEATED Turn 1196:** 2 Pokémon — `Kotora` ♂ Lv13 (`Leer`, `Quick Attack`) + `Puddipup` ♂ Lv15 (`Bite`).
   - **Eastern Waterfall Basin (`(46..58, 22..39)` via descending side-stairs `(45, 34..36)`):**
