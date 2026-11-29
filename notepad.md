@@ -417,7 +417,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, +¥5,300, Turn 27924)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 27979)!
-  8. [ ] Champion Wallace (5/6 DEFEATED! Battling final Gyarados Lv 56!) -> Hall of Fame!
+  8. [ ] Champion Wallace (5/6 DEFEATED! Final blow on Gyarados Lv 56!) -> Hall of Fame!
 
 <hr>
 
@@ -5088,10 +5088,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Wailord, Milotic, Tentacruel, Ludicolo, & Whiscash DEFEATED (5/6 down!). Facing FINAL Pokémon Gyarados Lv 56. SAGE Lv 94 (140/280 HP). 2 Revives in Bag.
+- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Wailord, Milotic, Tentacruel, Ludicolo, & Whiscash DEFEATED (5/6 down!). Facing FINAL Pokémon Gyarados Lv 56 (~35% HP). SAGE Lv 94 (140/280 HP). Aerial Ace delivering final blow! 2 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (12/20), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (11/20), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
