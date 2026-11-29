@@ -50,9 +50,10 @@
       - **`Advice`:** Hints at a hidden underground crystal-clear ice-cold water cave below **Route 7** (`"How am I supposed to get underground...?"`).
     - **Otto's `Togepi` `(66, 9)`:** Overworld companion beside tent (`"Togepi seems tired from travel."`, Verified Turn 812).
     - **Outdoor PC Terminal `(70, 8)-(70, 9)`:** Full PC Box access right on Route 5!
-    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau:
-      - **Berry Patch `(54..55, 6)`:** `(54, 6)` = `2x Persim Berry` (harvested Turn 814), `(55, 6)` = `2x Oran Berry`.
-      - **Item Ball `(56, 5)`:** Tucked northeast of `(55, 6)`.
-      - **Bird Punk Adrian `(54, 10)` (rotating in tall grass) — DEFEATED Turn 818:** 1 Pokémon — `Ravond` ♀ Lv9 (`Peck`).
+    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau (`x=42..63, y=8..13`):
+      - **Berry Patch `(54..55, 6)`:** `(54, 6)` = `2x Persim Berry` (harvested Turn 814), `(55, 6)` = `2x Oran Berry` (harvested Turn 821).
+      - **White Apricorn Tree `(56, 13)`:** Collected `1x Wht. Apricorn` on Turn 829.
+      - **Bird Punk Adrian `(54, 10)` (rotating in tall grass) — DEFEATED Turn 818:** 1 Pokémon — `Ravond` ♀ Lv9 (`Peck`); prize `¥180`.
+      - **Secret Base Vine Tree `(48, 9)` & Southbound Ledge `(42..46, 9)` (Verified Turn 827):** Upper northern ledge `(y <= 8)` + **Item Ball `(56, 5)`** are gated above southbound ledge `(42..46, 9)` (likely reached via Route 4's `Acro Bike` rail bridge `(37..43, 32..33)`), while `(44, 14)` is the top of the `(44, 17)` `Rock Climb` cliff.
   - **Northern Canyon Path `(74..75, 7)`:** Martial Artist / Monk NPC spotted north of camp stairs.
   - **Eastern Canyon Stairs `(77, 18..20)`:** Leads to **Expert `(78, 25)`**, **Item Ball `(78, 28)`**, and onward route toward **Route 6**.
