@@ -7,7 +7,7 @@
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 93) - Lead! HP: 277/277. Max HP: 277. Atk 207, Def 150, SpA 226, SpD 203, Spe 273. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
-2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Ice Beam to revive SAGE).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Moves: Teleport (20/20), Confusion (25/25). HP: 0/41. Status: FNT (Sacrificed to Walrein).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificed to Altaria).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash (40/40), Charm (20/20), Encore (5/5). HP: 0/42. Status: FNT (Sacrificed to Salamence).
