@@ -39,3 +39,10 @@
   - Uncollected Item Ball hiding in weeds at `(31, 17)` (pointed to by arrows `(33, 15)` & `(32, 17)`).
 - **Basement Wild Encounters:**
   - **Boomboom** (#081, **Fire/Steel**, Bomb Pokémon — knows `Ember`, `Magnet Bomb`) — Lv. 10, genderless (caught in Poké Ball after Paralyze, nicknamed **Talos**, turn 1300; sent to PC Box 1 — **19 species caught**).
+  - **Tagling** (#044, **Poison/Dark**, Infraction Pokémon — ability `Shed Skin`, knows `Camouflage`, `Payback`) — Lv. 12, male red/cyan color variant (caught in final Premier Ball after Sing, nicknamed **Loki**, turn 1344; sent to PC Box 1 — **20 species caught**).
+- **Basement Navigation Map:**
+  - Upper tier (`y=4..6`): `(6, 5)` return ladder -> pipe east `(9..17, 5)` -> middle platform `(18..32, 4..6)` -> pipe east `(33..40, 5)` (`Sand Bandits RULE!!`) -> NE platform `(41..50, 4..6)` (Revive behind fan at `(45, 5)`).
+  - East ladder `(47, 7..13)` -> middle-east tier `(36..50, 11..14)` -> pipe west `(29..35, 13)` -> central platform `(20..28, 12..14)`.
+  - Central ladder `(21, 15..20)` -> lower hall `(13..25, 20..24)`.
+  - Upper-west shortcut loop: ladder `(16, 20..17)` -> `(14, 15..11)` -> `(9, 9)` Super Potion -> far-west corridor `(0..13, 12..14)` -> west ladder `(1, 12..7)` back up to entrance `(6, 5)`!
+  - Deepest tier: ladder `(12, 21..24)` -> SW ledge `(5..12, 23..25)` -> ladder `(6, 26+)` heading down toward the giant sunburst mural `(13..20, 27..29+)`.
