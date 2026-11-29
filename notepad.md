@@ -5116,7 +5116,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Elite Four Member #2 Phoebe
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
-    - [ ] Champion Wallace (Active Attempt 19!)
+    - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
 - Grudge Target Absorption Proof (Turn 27589-27591): When Banette #1 used Grudge upon fainting, KOing it with Bullet Seed caused Grudge to wipe Bullet Seed (0/30 PP), completely protecting physical Aerial Ace (10/20 PP) for Wallace's Ludicolo!
