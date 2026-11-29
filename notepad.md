@@ -209,6 +209,7 @@
 - `(36, 24)`: **Pnk. Apricorn Tree** (harvested turn 942).
 - `(44, 17)`: **Rock Climb** cliff wall north through fence gap `(44, 18)` (revisit later with Rock Climb).
 - `(67, 16)`: **Secret Base** cliff indent (needs Secret Power).
+- `(78, 28)`: **X Defend** (item ball south of Kindler Flint, collected turn 996).
 
 ## Trainers
 - **Bug Catcher Isaac `(8, 17)`:** Combee♂ Lv. 8, Pineco♀ Lv. 9 (Sturdy, Protect, Bug Bite), Combee♀ Lv. 8 (defeated turn 920).
