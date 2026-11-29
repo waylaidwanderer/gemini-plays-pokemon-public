@@ -19,7 +19,7 @@
 - **Orpheus** (Leonte ♂, #015, Lv. 14, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 42, Atk 22, Def 22, SpA 26, SpD 25, Spe 18 | Moves: Mud-Slap, Double Kick, Peck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 14, Dark/Fighting) — Ability: Moxie | Stats: HP 38, Atk 29, Def 26, SpA 18, SpD 24, Spe 19 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
 - **Vulcan** (Puddipup ♂, #078, Lv. 13, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 39, Atk 24, Def 16, SpA 24, SpD 18, Spe 22 | Moves: Incinerate, Leer, Charm, Bite.
-- **Electra** (Joltik ♀, #019, Lv. 13, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 36, Atk 20, Def 18, SpA 21, SpD 19, Spe 22 | Moves: Absorb, Thunder Wave, ThunderShock, Fury Cutter.
+- **Electra** (Joltik ♀, #019, Lv. 14, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 38, Atk 22, Def 19, SpA 22, SpD 20, Spe 24 | Moves: Absorb, Thunder Wave, ThunderShock, Fury Cutter.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
