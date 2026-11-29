@@ -205,7 +205,8 @@
 - Sunflower field aesthetic (sunflower banner).
 - `(4, 13)`: **Blk. Apricorn Tree** (harvested turn 908).
 - `(14, 16)` & `(17, 16)`: **Berry Soil Plot** (`(14, 16)` = 2 Aspear Berries harvested turn 923; `(17, 16)` = 3 Nanab Berries harvested turn 924).
-- `(18, 19)`: **Outdoor Stairs** leading east up onto the fenced hill plateau.
+- `(18, 19)` & `(28, 23)`: **Outdoor Stairs** climbing east up the terraced hill plateaus.
+- `(36, 24)`: **Pnk. Apricorn Tree** (harvested turn 942).
 
 ## Trainers
 - **Bug Catcher Isaac `(8, 17)`:** Combee♂ Lv. 8, Pineco♀ Lv. 9 (Sturdy, Protect, Bug Bite), Combee♀ Lv. 8 (defeated turn 920).
