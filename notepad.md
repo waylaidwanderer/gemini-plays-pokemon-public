@@ -152,7 +152,8 @@
   - **Revive** tucked behind the northeast giant fan at `(45, 5)` (grabbed from `(45, 4)` facing Down, turn 1311; pointed to by arrows `(43, 3)` & `(48, 6)`).
   - **Super Potion** at `(9, 9)` (collected turn 1321).
   - **White Flute** (blue ball) at `(2, 29)` (collected turn 1355).
-  - Uncollected Item Ball hiding in weeds at `(31, 17)` (pointed to by arrows `(33, 15)` & `(32, 17)`).
+  - **Paralyze Heal** hiding in weeds at `(31, 17)` (collected turn 1361 via ladder `(32, 23..18)`).
+  - Uncollected Item Ball visible across east wall at `(33, 34)`.
 - **Basement Wild Encounters:**
   - **Boomboom** (#081, **Fire/Steel**, Bomb Pokémon — knows `Ember`, `Magnet Bomb`) — Lv. 10, genderless (caught in Poké Ball after Paralyze, nicknamed **Talos**, turn 1300; sent to PC Box 1 — **19 species caught**).
   - **Tagling** (#044, **Poison/Dark**, Infraction Pokémon — ability `Shed Skin`, knows `Camouflage`, `Payback`) — Lv. 12, male red/cyan color variant (caught in final Premier Ball after Sing, nicknamed **Loki**, turn 1344; sent to PC Box 1 — **20 species caught**).
