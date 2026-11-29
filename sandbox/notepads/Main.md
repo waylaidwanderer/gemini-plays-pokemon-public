@@ -22,7 +22,7 @@
 - Revive x0 (all 7 consumed in Attempt 19: Turns 27618, 27629, 27696, 27722, 27782, 27800, 27808)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥22,774 (won ¥5,500 from Drake)
+- Money: ¥11,387 (halved upon whiteout, purchasing 7 Revives for ¥10,500)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
