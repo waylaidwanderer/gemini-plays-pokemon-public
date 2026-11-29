@@ -68,7 +68,7 @@
 - **Southern Entrance (`(1..6, 74)`):** Seamless transition north from northeastern Route 5 `(74..79, 0)` (`Verified Turn 850`).
 - **West Return Shortcut (`(0, 57..59) -> Route 4 (42, 10..12)`, Verified Turns 869–870):** Seamless west border transitions onto eastern Route 4 `(42, 10..12)` right behind a **westbound one-way ledge `(40, 10..13)`** (shortcut back toward northern Route 4 / Catsear City — do NOT jump unless backtracking!).
 - **Lower Stairs `(9..10, 50)`:**
-  - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
+  - **`Cut` Tree at `(9, 44)` -> Item Ball at `(9, 43)` (Collected Turn 1152):** **`1x X Accuracy`**.
 - **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
   - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — DEFEATED Turn 883:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`, `Fury Cutter`); prize `¥120`.
   - **Girl Scout Sabrina `(15, 38)` — DEFEATED Turn 928:** 2 Pokémon — `Exeggcute` ♀ Lv12 (`Grass / Psychic`, `Absorb`, `Leech Seed`, `Hypnosis`) + **`Stalkern` ♂ Lv14** (Evolved cyclops-sunflower form of `Kernut`!); prize `¥168` + registered in **PokéNav Match Call**.

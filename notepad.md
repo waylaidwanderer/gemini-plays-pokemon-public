@@ -9,7 +9,7 @@
 - **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Route 4**, **Route 5** (`Otto's Rest Camp (68, 10)`), **Route 6**, and **Route 6 Abandoned Factory** (`Totem Loudred` Lv16 + `Briefcase` on B2F, `Turn 1109`), earning **`HM01 Cut`** + waived Edelweiss gate fee from **Luciano** (`Turn 1119`; Badge #2 soft level cap verified **`>= Lv18`** on Turn 1069!). Next: cut Route 6 bushes and traverse **Route 7** to **Edelweiss City**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
-  - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`; Route 6 `(4, 3)` guarding Route 7 path.
+  - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
@@ -314,7 +314,7 @@
 - **Southern Entrance (`(1..6, 74)`):** Seamless transition north from northeastern Route 5 `(74..79, 0)` (`Verified Turn 850`).
 - **West Return Shortcut (`(0, 57..59) -> Route 4 (42, 10..12)`, Verified Turns 869–870):** Seamless west border transitions onto eastern Route 4 `(42, 10..12)` right behind a **westbound one-way ledge `(40, 10..13)`** (shortcut back toward northern Route 4 / Catsear City — do NOT jump unless backtracking!).
 - **Lower Stairs `(9..10, 50)`:**
-  - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
+  - **`Cut` Tree at `(9, 44)` -> Item Ball at `(9, 43)` (Collected Turn 1152):** **`1x X Accuracy`**.
 - **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
   - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — DEFEATED Turn 883:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`, `Fury Cutter`); prize `¥120`.
   - **Girl Scout Sabrina `(15, 38)` — DEFEATED Turn 928:** 2 Pokémon — `Exeggcute` ♀ Lv12 (`Grass / Psychic`, `Absorb`, `Leech Seed`, `Hypnosis`) + **`Stalkern` ♂ Lv14** (Evolved cyclops-sunflower form of `Kernut`!); prize `¥168` + registered in **PokéNav Match Call**.
