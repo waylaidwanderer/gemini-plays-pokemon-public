@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. SAGE Lv 94 (56/280 HP, Overgrow ready!). Cash: ¥17,687. 5 Revives in Bag.
+- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Facing Shelgon Lv 52 (Turn 2). SAGE Lv 94 (56/280 HP, Overgrow ready!). Cash: ¥17,687. 5 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 93) - Lead! HP: 53/277. Max HP: 277. Atk 207, Def 150, SpA 226, SpD 203, Spe 273. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (13/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 56/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (12/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -37,6 +37,8 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Level 94 SAGE Stat Verification (Turn 27923 Discovery): SAGE reached Level 94! Max HP 280 (+3), Atk 210 (+3), Def 151 (+1), SpA 229 (+3), SpD 205 (+2), Spe 276 (+3). Overgrow threshold is <= 93 HP.
+- Shelgon Turn 1 Protect Confirmed (Turn 27932 Discovery): Shelgon Lv 52 opened with Protect on Turn 1, blocking initial attack. Protect cannot be safely chained by AI on Turn 2.
 - Grudge Target Absorption Proof (Turn 27589-27591): When Banette #1 used Grudge upon fainting, KOing it with Bullet Seed caused Grudge to wipe Bullet Seed (0/30 PP), completely protecting physical Aerial Ace (10/20 PP) for Wallace's Ludicolo!
 - Minimal Test Protocol for Move Selection (Turn 27569-27572 Discovery): Chaining trailing B presses immediately after confirming a move can cancel move selection back to the main battle menu. To confirm moves cleanly without accidental cancellation, omit trailing B presses after the final confirmation A press.
 - Level 92 SAGE Stat Verification (Turn 27580 Discovery): SAGE reached Level 92! Max HP 274, Atk 205, Def 149, SpA 223, SpD 200, Spe 270.
