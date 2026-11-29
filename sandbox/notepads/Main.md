@@ -4,7 +4,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and **Route 5** (`Otto's Rest Camp (68, 10)`, upper-west ridge, northern canyon, eastern canyon) and now ascending **Route 6** (`The Elder's Climb`, Badge #2 soft level cap verified `>= Lv17`).
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4**, **Route 5** (`Otto's Rest Camp (68, 10)`), and **Route 6** (`The Elder's Climb`, defeated Gangsters Corozzo & Ricco outside the `(2, 1)` Abandoned Factory), and currently exploring **Abandoned Factory B2F** to retrieve Mafia boss **Luciano**'s package (Badge #2 soft level cap verified **`>= Lv18`** on Turn 1069!).
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`; Route 6 `(4, 3)` guarding summit eastern ledge `(5..17, 0..3)`.
