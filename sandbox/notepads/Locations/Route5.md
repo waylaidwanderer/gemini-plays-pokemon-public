@@ -22,6 +22,7 @@
 - **Spelunker Sterling `(47, 21)`:** Roggenrola♀ Lv. 8 (Tackle) (defeated turn 950).
 - **Bird Punk Archie `(48, 19)`:** Leonte♂ Lv. 10 (Sing, Sand Attack), Spritzee♀ Lv. 11 (Fairy Wind, Sweet Kiss) — registers on **PokéNav Match Call** (defeated turn 969).
 - **Kindler Flint `(80, 25)`:** Puddipup♂ Lv. 10 (Bite), Litwick♀ Lv. 12 — registers on **PokéNav Match Call** (defeated turn 993).
+- **Bird Punk Adrian `(54, 8)`:** Ravond♀ Lv. 9 (Peck) — on upper western terrace above Otto's Camp (defeated turn 1045).
 
 ## Wild Encounters Observed
 - **Gulpin** (#069, Poison, Lv. 8; caught & nicknamed **Cronus**, pale pastel-green variant, held Oran Berry, turn 1033).
