@@ -79,7 +79,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv12, Turn 755):** HP 36/36 | Atk 16 | Def 19 | SpA 21 | SpD 21 | Spe 16
+- **Stats (Lv13, Turn 818):** HP 38/38 | Atk 17 | Def 21 | SpA 22 | SpD 23 | Spe 17
 - **Current Moves (FULL 4 SLOTS — `Sand Attack` & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Fury Cutter` (Bug, Physical, 40->80->160 BP, 20 PP — snowballing Bug coverage; learned Lv12 on Turn 756 over `Sand Attack`!)

@@ -48,7 +48,11 @@
       - **`Rest`:** Free full-party HP/PP/status heal!
       - **`Holistics` (Herbal & Competitive Shop):** `Energy Powder` (`¥900`, 60 HP), `Energy Root` (`¥1700`, 120 HP), `Heal Powder` (`¥1000`), **`Mental Herb` (`¥100`)**, **`White Herb` (`¥100`)**, **`Power Herb` (`¥200`)**, `Stick` (`¥200`), `Kelpsy Berry` (`¥500`), `Qualot Berry` (`¥500`), `Rabuta Berry` (`¥500`).
       - **`Advice`:** Hints at a hidden underground crystal-clear ice-cold water cave below **Route 7** (`"How am I supposed to get underground...?"`).
+    - **Otto's `Togepi` `(66, 9)`:** Overworld companion beside tent (`"Togepi seems tired from travel."`, Verified Turn 812).
     - **Outdoor PC Terminal `(70, 8)-(70, 9)`:** Full PC Box access right on Route 5!
-    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau `(60..63, 8..10)+`.
+    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau:
+      - **Berry Patch `(54..55, 6)`:** `(54, 6)` = `2x Persim Berry` (harvested Turn 814), `(55, 6)` = `2x Oran Berry`.
+      - **Item Ball `(56, 5)`:** Tucked northeast of `(55, 6)`.
+      - **Bird Punk Adrian `(54, 10)` (rotating in tall grass) — DEFEATED Turn 818:** 1 Pokémon — `Ravond` ♀ Lv9 (`Peck`).
   - **Northern Canyon Path `(74..75, 7)`:** Martial Artist / Monk NPC spotted north of camp stairs.
   - **Eastern Canyon Stairs `(77, 18..20)`:** Leads to **Expert `(78, 25)`**, **Item Ball `(78, 28)`**, and onward route toward **Route 6**.

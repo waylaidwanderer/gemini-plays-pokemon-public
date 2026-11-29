@@ -294,8 +294,12 @@
       - **`Rest`:** Free full-party HP/PP/status heal!
       - **`Holistics` (Herbal & Competitive Shop):** `Energy Powder` (`¥900`, 60 HP), `Energy Root` (`¥1700`, 120 HP), `Heal Powder` (`¥1000`), **`Mental Herb` (`¥100`)**, **`White Herb` (`¥100`)**, **`Power Herb` (`¥200`)**, `Stick` (`¥200`), `Kelpsy Berry` (`¥500`), `Qualot Berry` (`¥500`), `Rabuta Berry` (`¥500`).
       - **`Advice`:** Hints at a hidden underground crystal-clear ice-cold water cave below **Route 7** (`"How am I supposed to get underground...?"`).
+    - **Otto's `Togepi` `(66, 9)`:** Overworld companion beside tent (`"Togepi seems tired from travel."`, Verified Turn 812).
     - **Outdoor PC Terminal `(70, 8)-(70, 9)`:** Full PC Box access right on Route 5!
-    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau `(60..63, 8..10)+`.
+    - **Western Stairs `(64, 11)-(64, 12)`:** Climbs onto high upper-west plateau:
+      - **Berry Patch `(54..55, 6)`:** `(54, 6)` = `2x Persim Berry` (harvested Turn 814), `(55, 6)` = `2x Oran Berry`.
+      - **Item Ball `(56, 5)`:** Tucked northeast of `(55, 6)`.
+      - **Bird Punk Adrian `(54, 10)` (rotating in tall grass) — DEFEATED Turn 818:** 1 Pokémon — `Ravond` ♀ Lv9 (`Peck`).
   - **Northern Canyon Path `(74..75, 7)`:** Martial Artist / Monk NPC spotted north of camp stairs.
   - **Eastern Canyon Stairs `(77, 18..20)`:** Leads to **Expert `(78, 25)`**, **Item Ball `(78, 28)`**, and onward route toward **Route 6**.
 
@@ -332,8 +336,10 @@
 - **Item Ball, Blue Item Ball, Hidden Bush, & Apricorn Tree Pickups (Verified Turns 125, 209, 212, 223):**
   - Ground **Item Balls** display **2** text boxes (`"<Player> found one <Item>!"` -> `"<Player> put away..."`). **Blue-capped Item Balls** hold Battle/Held Items (e.g. `Silver Powder` at Secret Webbed Woods `(32, 21)`, Turn 223), and **Purple-capped Item Balls** hold Key Items (e.g. `Flint & Steel` at Catsear Industrial Glassworks `(14, 15)`, Turn 371).
   - Standalone **round green bushes** can hold hidden items when interacted with `A` (e.g. `1x Repel` at Route 2 `(10, 19)`, Turn 212).
-  - **Apricorn Trees** display **4** text boxes (`"It's an Apricorn Tree..."` -> `"Hey! There's an Apricorn growing!"` -> `"<Player> found one <Apricorn>!"` -> `"<Player> put away..."`).
-  - **Berry Trees (Verified Turns 319, 690):** Require **3 `A` presses** followed by **`"sleep 4500"`** (for the ~4.0s pickup fanfare!) and **3 `B` presses** (`["A", "sleep 2000", "A", "sleep 1800", "A", "sleep 4500", "B", "sleep 1800", "B", "sleep 1800", "B", "sleep 1200"]`), because box 2 is `"Do you want to pick the <X> Berries? > Yes / No"` (pressing `B` declines picking!) and box 5 is `"The soil returned to its soft and loamy state."` Empty loamy Berry soil remains impassable after picking; Key Item **`Phanpy Pail`** (Route 4 `(20, 21)`, Turn 689) waters planted Berries. Never run a multi-step `["B", "<Dir>"]` dismissal loop onto a **tall grass** tile, since a wild encounter keeps coordinates unchanged.
+  - **Apricorn Trees vs Berry Trees Visual Tell & Pickups (Verified Turns 125, 319, 690, 814):**
+    - **Apricorn Trees** grow directly out of green grass with **no dark soil mound underneath** and display **4** text boxes (`["A", "sleep 600", "A", "sleep 3000", "B", "sleep 600", "B", "sleep 600"]`).
+    - **Berry Trees** always sit inside a dark brown **loamy soil patch** (even blue-berried brown bushes like `Oran Berry` at Route 5 `(55, 6)`, `Turn 814`!) and require **3 `A` presses** followed by **`"sleep 4500"`** (for the ~4.0s pickup fanfare!) and **3 `B` presses** (`["A", "sleep 600", "A", "sleep 600", "A", "sleep 4500", "B", "sleep 700", "B", "sleep 600", "B", "sleep 500"]`), because box 2 is `"Do you want to pick the <X> Berries? > Yes / No"` (pressing `B` declines picking!) and box 5 is `"The soil returned to its soft and loamy state."` Empty loamy Berry soil remains impassable after picking; Key Item **`Phanpy Pail`** (Route 4 `(20, 21)`, Turn 689) waters planted Berries. Never run a multi-step `["B", "<Dir>"]` dismissal loop onto a **tall grass** tile, since a wild encounter keeps coordinates unchanged.
+  - **Field Camp Rest Duration (`Turn 802`):** Outdoor rest healers (e.g. Otto at Route 5 `(68, 10)`) play a ~7.5s screen-fade + healing jingle (`"sleep 8000"`), longer than Nurse Joy's counter heal.
 - **Forest Tree Collision Footprint (Verified Turn 123):** Large forest trees occupy a 2-row collision base; always route along clear grass/dirt channels in `latest_grid.png` rather than stepping into tree-trunk shadow tiles.
 - **Wilderness, Attrition, & Reusable TMs (`Turn 609`):** Wilderness between settlements is much wider than in mainline games, testing both battle skill and attrition (HP/PP endurance). TMs are **reusable**, though teaching a TM in the field **does not restore spent PP** (`"teaching a TM in the field won't restore spent PP"`, Bastion `Turn 609`).
 - **Economy & Blackout Rule (Verified Turns 6–7, 146, 488):** **Blacking out in a wild/trainer battle deducts 50% of current cash** (`¥150 -> lost ¥75` on Turn 146; `¥491 -> lost ¥245` on Turn 488) and respawns you with full HP/PP outside your **last-visited healing spot** (e.g. Catsear Pokémon Center `(29, 18)` on Turn 488). Money already spent on items is 100% safe—always spend spare cash before major fights or leaving civilization.
@@ -479,7 +485,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv12, Turn 755):** HP 36/36 | Atk 16 | Def 19 | SpA 21 | SpD 21 | Spe 16
+- **Stats (Lv13, Turn 818):** HP 38/38 | Atk 17 | Def 21 | SpA 22 | SpD 23 | Spe 17
 - **Current Moves (FULL 4 SLOTS — `Sand Attack` & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Fury Cutter` (Bug, Physical, 40->80->160 BP, 20 PP — snowballing Bug coverage; learned Lv12 on Turn 756 over `Sand Attack`!)
