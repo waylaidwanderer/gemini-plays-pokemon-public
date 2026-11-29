@@ -2,7 +2,7 @@
 
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
-- Starter: Sceptile (Level 93, Male), Nickname: SAGE
+- Starter: Sceptile (Level 94, Male), Nickname: SAGE
 - Status: Attempt 20 Active! Battling Elite Four Glacia (Room 3). SAGE Lv 93 (87/277 HP, Overgrow Active!). Cash: ¥12,387. 5 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
