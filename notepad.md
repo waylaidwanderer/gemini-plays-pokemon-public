@@ -9,7 +9,7 @@
 - **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and reached **Otto's Rest Camp `(68, 10)`** on eastern **Route 5** (`The Elder's Climb`, Badge #2 soft level cap verified `>= Lv16`).
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
-  - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond.
+  - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
@@ -313,6 +313,8 @@
 # Route 6 — The Elder's Climb (Final Leg to Edelweiss City)
 - **Southern Entrance (`(1..6, 74)`):** Seamless transition north from northeastern Route 5 `(74..79, 0)` (`Verified Turn 850`).
 - **West Return Shortcut (`(0, 57..59) -> Route 4 (42, 10..12)`, Verified Turns 869–870):** Seamless west border transitions onto eastern Route 4 `(42, 10..12)` right behind a **westbound one-way ledge `(40, 10..13)`** (shortcut back toward northern Route 4 / Catsear City — do NOT jump unless backtracking!).
+- **Lower Stairs `(9..10, 50)`:**
+  - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
 
 
 <hr>

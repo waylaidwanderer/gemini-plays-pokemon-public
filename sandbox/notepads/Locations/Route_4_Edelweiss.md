@@ -67,3 +67,5 @@
 # Route 6 — The Elder's Climb (Final Leg to Edelweiss City)
 - **Southern Entrance (`(1..6, 74)`):** Seamless transition north from northeastern Route 5 `(74..79, 0)` (`Verified Turn 850`).
 - **West Return Shortcut (`(0, 57..59) -> Route 4 (42, 10..12)`, Verified Turns 869–870):** Seamless west border transitions onto eastern Route 4 `(42, 10..12)` right behind a **westbound one-way ledge `(40, 10..13)`** (shortcut back toward northern Route 4 / Catsear City — do NOT jump unless backtracking!).
+- **Lower Stairs `(9..10, 50)`:**
+  - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
