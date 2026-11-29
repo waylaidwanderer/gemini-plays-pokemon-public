@@ -6,11 +6,11 @@
 - Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, Altaria DEFEATED! Salamence Lv 55 at ~10% HP. Sacrificial Revive active via Mochi Lv 11. 4 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 0/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (4/20), Quick Attack (26/30). Status: FNT (Awaiting Revive).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (4/20), Quick Attack (26/30). Status: OK (Revived!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
-5. MOCHI (Wynaut ♂, Level 11) - Active Sacrificial Anchor! Moves: Splash, Charm, Encore. HP: 42/42. Status: OK.
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf (25/25), Stomp (20/20), Sweet Scent (20/20), Fly (15/15). HP: 101/101. Status: OK (100% Restored!).
 
 ## Bag Highlights
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x4 (1 consumed in Room 2, 1 consumed vs Drake, 4 remaining!)
+- Revive x3 (1 consumed in Room 2, 2 consumed vs Drake, 3 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥17,687 (won ¥5,300 from Glacia)
