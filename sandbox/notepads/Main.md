@@ -103,3 +103,5 @@
 - Wallace Full Restore Depletion (Turn 27770 Discovery): Champion Wallace used Full Restore on lead Wailord Lv 57 when it dropped to ~10-15% HP, forfeiting Wailord's turn to heal.
 - Party Medicine Targeting with 4 Fainted Anchors (Turn 27779 Discovery): When 4 anchors have fainted (Lilz, Cipher, Cobalu, Mochi), SAGE is located at Row 5 in the right column beneath Mochi (Row 4). Reaching SAGE from the Left Box requires Right then Down x4.
 - Sacrificial Revive Execution vs Champion Wallace: Sacrificing Guava Lv 30 guarantees a damage-free, turn-start +6 priority Revive on SAGE, restoring SAGE to 137/274 HP with full 270 Speed to finish off weakened opponents.
+- Level 93 SAGE Stat Verification (Turn 27791 Discovery): SAGE reached Level 93! Max HP 277 (+3), Atk 207 (+2), Def 150 (+1), SpA 226 (+3), SpD 203 (+3), Spe 273 (+3).
+- Wallace Ace Milotic Defeated (Turn 27823 Discovery): Milotic Lv 58 defeated after Sacrificial Revive sequence restored SAGE to 138 HP, proving Sacrificial Revive protocol functions flawlessly against Champion-level aces.
