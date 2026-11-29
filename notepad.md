@@ -209,6 +209,7 @@
 - `(18, 19)` & `(28, 23)`: **Outdoor Stairs** climbing east up the terraced hill plateaus.
 - `(36, 24)`: **Pnk. Apricorn Tree** (harvested turn 942).
 - `(56, 13)`: **Wht. Apricorn Tree** (on upper western terrace above Otto's Camp, harvested turn 1026).
+- `(54, 6)` & `(55, 6)`: **Berry Soil Plot** on upper western terrace (`(55, 6)` = 2 Oran Berries, `(54, 6)` = 2 Persim Berries, harvested turn 1038); Item Ball nearby at `(56, 5)`.
 - `(44, 17)`: **Rock Climb** cliff wall north through fence gap `(44, 18)` (revisit later with Rock Climb).
 - `(67, 16)`: **Secret Base** cliff indent (needs Secret Power).
 - `(68, 10)`: **Otto's Camp** — free full-party **Rest** (heal), **Holistics** shop (Energy Powder ₽900, Energy Root ₽1700, Heal Powder ₽1000, Mental Herb ₽100, White Herb ₽100, Power Herb ₽200, Stick ₽200, Kelpsy Berry ₽500+), and **Advice** (rumor of an ice-cold crystal-clear water cave below Route 7); also has an orange kiosk/payphone at `(70, 9)` and Togepi/Pokémon at `(66, 9)` (reached via stairs `(71, 12)`).
