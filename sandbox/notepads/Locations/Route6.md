@@ -9,7 +9,7 @@
 - `(9, 44)`: **Cuttable Bush** blocking an **Item Ball at `(9, 43)`** (revisit with HM01 Cut).
 
 ## Trainers
-- **Boy Scout Ned `(15, 42)` & Girl Scout Sabrina `(15, 38)` (Double Battle):** Ned = Dolleep♀ Lv. 10 (Hypnosis), Joltik♀ Lv. 10; Sabrina = Exeggcute♀ Lv. 12 (Leech Seed), Stalkern♂ Lv. 14 (Kernut evolution — weak to Fire & Dark = Grass/Psychic or Grass/Ghost!) (defeated turn 1121; 6 level-ups across the party!).
+- **Boy Scout Ned `(15, 42)` & Girl Scout Sabrina `(15, 38)` (Double Battle):** Ned = Dolleep♀ Lv. 10 (Hypnosis), Joltik♀ Lv. 10; Sabrina = Exeggcute♀ Lv. 12 (Leech Seed), Stalkern♂ Lv. 14 (Kernut evolution — weak to Fire & Dark = Grass/Psychic or Grass/Ghost!) — Sabrina registers on **PokéNav Match Call** (defeated turn 1121; 6 level-ups across the party!).
 
 ## Wild Encounters Observed
 - (None observed yet)
