@@ -9,7 +9,7 @@
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
-  - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)`.
+  - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 

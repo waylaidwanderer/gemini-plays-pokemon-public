@@ -11,7 +11,7 @@
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
-  - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)`.
+  - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
@@ -439,15 +439,15 @@
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
 - **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786):** *"Resting up is key to its evolution."* Ending a battle `SLP` from `Rest` at Lv10 (`Turn 661`) and leveling up while `SLP` from `Rest` at Lv11 (`Turn 703`) and Lv12 (`Turn 786`, 0 `B` presses) did NOT evolve `Cozycoon` into `Serenight` yet; likely requires either a higher level threshold (`>= Lv14–16`) while `SLP` or multiple cumulative `Rest` uses (`1` use so far).
+- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` (`1` use) at Lv11 (`Turn 703`) and Lv12 (`Turn 786`, 0 `B` presses) did NOT evolve `Cozycoon` yet; cast **Rest #2** on Turn 825 (currently `SLP` at `36/36` HP heading into Lv13!).
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv12, Turn 772):** HP 36/36 | Atk 10 | Def 21 | SpA 23 | SpD 20 | Spe 15
+- **Stats (Lv12, Turn 825):** HP 36/36 (currently `SLP`, `2` cumulative `Rest` uses) | Atk 10 | Def 21 | SpA 23 | SpD 20 | Spe 15
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
-  - `Rest` (Psychic, Status, 10 PP — learned Lv7 on Turn 313; full HP heal & **key to evolving `Cozycoon`!**)
+  - `Rest` (Psychic, Status, **5 PP** — learned Lv7 on Turn 313; full HP heal & **key to evolving `Cozycoon`!**)
   - `Harden` (Normal, Status, 30 PP — raises Defense; learned Lv10 upon evolving into `Cozycoon` on Turn 642!)
 
 ## 4. Demeter — Kernut (♀) — (#012, Original Fakemon)
