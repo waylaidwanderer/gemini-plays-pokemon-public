@@ -204,6 +204,8 @@
 ## Landmarks & Items
 - Sunflower field aesthetic (sunflower banner).
 - `(4, 13)`: **Blk. Apricorn Tree** (harvested turn 908).
+- `(14, 16)` & `(17, 16)`: **Berry Soil Plot** (`(14, 16)` = 2 Aspear Berries harvested turn 923; `(17, 16)` = harvesting turn 924).
+- `(18, 19)`: **Outdoor Stairs** leading east up onto the fenced hill plateau.
 
 ## Trainers
 - **Bug Catcher Isaac `(8, 17)`:** Combee♂ Lv. 8, Pineco♀ Lv. 9 (Sturdy, Protect, Bug Bite), Combee♀ Lv. 8 (defeated turn 920).
@@ -327,6 +329,7 @@
 - **Battle Move-Learn & Switch Cursor (verified turns 685, 690):** Switching a Pokémon into battle resets its move cursor to top-left (Slot 0). When a 4-move Pokémon tries to learn a new move, Monomyth skips `"can't learn more than four moves"` — pressing `A` once goes directly to `"Delete a move to make room?"` (`▶Yes/No`), and a 2nd `A` immediately opens the move-delete screen (so stop after 2 `A`s!).
 - **PC Box Cursor & Exit (verified turns 614-617):** Pressing `BACK` from the `PARTY PKMN` panel while holding a Pokémon returns the cursor directly to Box slot `(0, 0)`. Exiting the PC Box with `B` prompts `"Continue Box operations?"` (`▶Yes / No`) — press `Down, A` for `No`.
 - **Infinite-Use TMs & Move Relearner UI (verified turns 717-734):** TMs are infinite-use (no quantity number; teaching a TM in the field does NOT restore spent PP per Bastion). The Free Move Relearner inside Pokémon Centers opens a direct window with `◀ Species ▶` (use `Left`/`Right` to cycle party members) and relearnable moves on the right; 2 `A` presses on a move open the move-delete screen.
+- **Berry & Apricorn Tree Harvesting (verified turns 848, 908, 923):** Ripe Berry trees need `A` x 3 (`You found X` -> `Pick? ▶Yes` -> pick + `sleep 2500`) then `B` x 3 (`put away` -> `soft soil` -> close). Apricorn trees need `A`, `sleep 1000`, `B`, `sleep 2500`, `B`, `sleep 800`, `B` (3 boxes: found -> got/jingle -> put away).
 
 
 <hr>
