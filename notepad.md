@@ -114,7 +114,8 @@
 # Catsear Industrial Glassworks
 
 ## Location & Entry
-- Entered from Route 3 `(41, 26)` → Glassworks `(1, 24)`.
+- Entered from Route 3 `(41, 26)` → Glassworks `(1, 24)` (west/front wing).
+- Rear entrance from Route 6 `(2, 1)` → Glassworks `(38..39, 24)` (far-east wing `x=35+`, discovered turn 1265 for mob boss **Luciano**'s basement package quest!).
 
 ## Quest & NPCs
 - **Gym Leader Bastion `(1, 19)`:** Old friend of Big Bro from Chamomile Town. Lost his **Flint and Steel** during an expedition through the Glassworks; returned to Catsear Gym to reopen it after we delivered the Flint & Steel (turn 608)!
