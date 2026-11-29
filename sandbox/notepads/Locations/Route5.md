@@ -9,6 +9,7 @@
 - `(14, 16)` & `(17, 16)`: **Berry Soil Plot** (`(14, 16)` = 2 Aspear Berries harvested turn 923; `(17, 16)` = 3 Nanab Berries harvested turn 924).
 - `(18, 19)` & `(28, 23)`: **Outdoor Stairs** climbing east up the terraced hill plateaus.
 - `(36, 24)`: **Pnk. Apricorn Tree** (harvested turn 942).
+- `(44, 17)`: **Rock Climb** cliff wall north through fence gap `(44, 18)` (revisit later with Rock Climb).
 
 ## Trainers
 - **Bug Catcher Isaac `(8, 17)`:** Combee♂ Lv. 8, Pineco♀ Lv. 9 (Sturdy, Protect, Bug Bite), Combee♀ Lv. 8 (defeated turn 920).
