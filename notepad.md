@@ -398,7 +398,7 @@
 - **Party EXP Share & Capture EXP:** Party EXP Share is active by default ("Everybody got their fair share!", verified turn 83) and catching wild Pokémon also grants EXP (verified turn 196).
 - **Battle Item Limit:** Trainer Tips sign in Webbed Woods `(34, 19)` states it is against the rules to use more than **4 items** during a battle (verified turn 207).
 - **Set Battle Style:** Trainer battles use Set mode (no free switch prompt between opponent Pokémon; verified turn 255).
-- **Modern Move Mechanics:** String Shot lowers Speed harshly (-2 stages) and hits both foes in double battles (verified turn 80). Overworld poison stops at 1 HP (`"X survived the poisoning. The poison faded away!"`, verified turn 606).
+- **Modern Move Mechanics:** String Shot lowers Speed harshly (-2 stages) and hits both foes in double battles (verified turn 80). Overworld poison stops at 1 HP (`"X survived the poisoning. The poison faded away!"`, verified turn 606). X Items use modern +2 stage boosts (`X Defend` sharply raises Defense, verified turn 1411). Overworld **Boss Pokémon** (e.g., Boss Loudred Lv. 16 in Glassworks B2F) flare up with a Totem-style aura granting Turn 1 stat boosts and custom battle prompts (verified turn 1406).
 - **Custom Dual-Weakness Multiplier (verified turn 625, Catsear Gym Guide):** Moves super-effective against **both** types of a dual-type Pokémon deal **2.5x** damage (instead of 4x in mainline games!).
 - **Bedroom PC:** Contains 1 free Potion (withdrawn turn 39).
 - **Wall Clock:** Must be set in bedroom before going downstairs (defaults to No on confirmation prompt; verified turns 40-45).
