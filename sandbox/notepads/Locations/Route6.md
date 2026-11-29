@@ -6,6 +6,7 @@
 ## Landmarks & Items
 - Sunflower banner aesthetic.
 - Big Bro clue (payphone, turn 1017): Rare baby Growlithe/Arcanine encounter can be found on Route 6.
+- `(9, 44)`: **Cuttable Bush** blocking a narrow north alcove (revisit with HM01 Cut).
 
 ## Trainers
 - (None defeated yet)
