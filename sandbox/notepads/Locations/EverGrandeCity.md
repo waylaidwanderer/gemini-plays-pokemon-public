@@ -18,12 +18,12 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
 4. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 20 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, Turn 27924, Attempt 20)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace (Attempt 21 Active: 9 Revives in Bag, SAGE Lv 94 100% restored!)
+6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 21 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
+    - [ ] Champion Wallace
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.

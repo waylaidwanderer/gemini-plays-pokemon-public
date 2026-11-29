@@ -328,12 +328,12 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
 4. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 20 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, Turn 27924, Attempt 20)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace (Attempt 21 Active: 9 Revives in Bag, SAGE Lv 94 100% restored!)
+6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 21 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
+    - [ ] Champion Wallace
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -5104,7 +5104,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Battling Elite Four Sidney in Room 1! Facing Mightyena Lv 46.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (19/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5127,12 +5127,12 @@ A large meteorological research institute located in northern Route 119 beside t
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
 2. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-4. [ ] Challenge the Elite Four (Attempt 20 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27922, Attempt 20)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace (Attempt 21 Active)
+4. [ ] Challenge the Elite Four (Attempt 21 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
+    - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
 - In-Mart Clerk Dialogue Printing Delay (Turn 28015-28016 Discovery): When talking to the Poké Mart clerk, the intro dialogue requires ~1500ms to finish or a fast-forward B press before the [BUY / SELL / QUIT] menu accepts the A confirmation. Premature inputs risk selecting QUIT.
