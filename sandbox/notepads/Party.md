@@ -51,11 +51,11 @@
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
 - **Stats (Lv15, Turn 919):** HP 35/35 | Atk 9 | Def 22 | SpA 15 | SpD 21 | Spe 15
-- **Current Moves (FULL 4 SLOTS — `Growth` & `Bide` available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
   - `Razor Leaf` (Grass, Physical, 55 BP STAB, 25 PP — high crit ratio + hits both foes in Double Battles; learned Lv13 on Turn 744 over `Growth`!)
   - `Absorb` (Grass, Special, learned Lv4 on Turn 208!)
-  - `Ingrain` (Grass, Status, learned Lv6 on Turn 296 — passive HP recovery every turn!)
+  - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
 ## 5. Electra — Joltik (♀) — (#019)
 - **Nickname:** `Electra` (Greek myth *Ēlektra* = "shining/amber", root of electricity; caught Lv3 in Secret Webbed Woods Sub-Map on Turn 230–232)

@@ -364,7 +364,7 @@
 - **Forest Tree Collision Footprint (Verified Turn 123):** Large forest trees occupy a 2-row collision base; always route along clear grass/dirt channels in `latest_grid.png` rather than stepping into tree-trunk shadow tiles.
 - **Wilderness, Attrition, & Reusable TMs (`Turn 609`):** Wilderness between settlements is much wider than in mainline games, testing both battle skill and attrition (HP/PP endurance). TMs are **reusable**, though teaching a TM in the field **does not restore spent PP** (`"teaching a TM in the field won't restore spent PP"`, Bastion `Turn 609`).
 - **Economy & Blackout Rule (Verified Turns 6–7, 146, 488):** **Blacking out in a wild/trainer battle deducts 50% of current cash** (`¥150 -> lost ¥75` on Turn 146; `¥491 -> lost ¥245` on Turn 488) and respawns you with full HP/PP outside your **last-visited healing spot** (e.g. Catsear Pokémon Center `(29, 18)` on Turn 488). Money already spent on items is 100% safe—always spend spare cash before major fights or leaving civilization.
-- **Soft Level Caps / Staged EXP (Verified Turns 6–7, 107, 484, 718, 792, 896):** Experience gain slows down in stages based on progression (`"Some received less than others!"` replaces `"Everybody got their fair share!"` once a party member hits the current badge's soft cap: **`Lv11` for Badge #1**; **`>= Lv17` for Badge #2**, since `Seraph` hitting Lv16 on Turn 896 still yielded `"Everybody got their fair share!"`, and `Crackliss` did not evolve at Lv16 on Turn 902). Build a full balanced team and use strategy/synergy rather than solo-grinding.
+- **Soft Level Caps / Staged EXP (Verified Turns 6–7, 107, 484, 718, 792, 896, 919):** Experience gain slows down in stages based on progression (`"Some received less than others!"` replaces `"Everybody got their fair share!"` once a party member hits the current badge's soft cap: **`Lv11` for Badge #1**; **`>= Lv17` [even with `Seraph` already at Lv16 on Turn 919, EXP still said `"Everybody got their fair share!"`, so Badge #2 soft cap is `>= Lv17`]**). Build a full balanced team and use strategy/synergy rather than solo-grinding.
   - **Built-in Party-Wide EXP Share & Capture EXP (Verified Turn 107):** Every battle and wild capture awards EXP to all non-fainted party members automatically, including catching wild Pokémon!
 - **`Monomyth` AI Combat Laws & `Incinerate` Berry Counterplay (Verified Turns 462, 470, 487, 490):**
   - **`-3 Accuracy` Auto-Switch & Type-Matchup Pivot (`Turns 470, 581`):** At `-3` or worse Accuracy, `Monomyth` AI immediately hard-switches out to clear accuracy drops if a bench Pokémon is alive; similarly, if all of its active Pokémon's damaging moves are `0.5x` resisted (e.g. `Boomboom` vs `Seraph`, `Turn 581`) while a healthy `2.5x` check sits on the bench, it may hard-switch to that check. Counterplay: either KO secondary Pokémon first, OR cap accuracy drops at **`-2 Accuracy`** (strictly above the `-3` switch trigger!) while stacking `-Speed` / `-SpA` / `-Def` to KO the boss's ace right on the field!
@@ -478,11 +478,11 @@
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
 - **Stats (Lv15, Turn 919):** HP 35/35 | Atk 9 | Def 22 | SpA 15 | SpD 21 | Spe 15
-- **Current Moves (FULL 4 SLOTS — `Growth` & `Bide` available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
   - `Razor Leaf` (Grass, Physical, 55 BP STAB, 25 PP — high crit ratio + hits both foes in Double Battles; learned Lv13 on Turn 744 over `Growth`!)
   - `Absorb` (Grass, Special, learned Lv4 on Turn 208!)
-  - `Ingrain` (Grass, Status, learned Lv6 on Turn 296 — passive HP recovery every turn!)
+  - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
 ## 5. Electra — Joltik (♀) — (#019)
 - **Nickname:** `Electra` (Greek myth *Ēlektra* = "shining/amber", root of electricity; caught Lv3 in Secret Webbed Woods Sub-Map on Turn 230–232)
