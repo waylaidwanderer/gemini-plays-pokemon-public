@@ -322,6 +322,10 @@
   - **Western Terrace `(x=5..10, y=31..41)` (via stairs `(11, 38)`):**
     - **Boy Scout Ted `(6, 32 -> 6, 36)` — DEFEATED Turn 902:** 1 Pokémon — `Gulpin` ♀ Lv12 (`Poison`, `Yawn`, `Amnesia`, `Poison Gas`, `Sludge`); prize `¥144`.
   - **Item Ball `(12, 33)` (north of `(12, 38)` below stairs, Collected Turn 907):** **1x Great Ball**.
+- **Eastern Parallel Fork (`x=17..33, y=38..63`):**
+  - **Green Apricorn Tree at `(28, 40)`:** Collected `1x Grn. Apricorn` on Turn 932.
+  - **Descending Staircases `(29..30, 43)` & `(30..31, 49)`:** Connect middle terrace east grass `(17..25, 39)` down to lower-east clearing `(19..33, 53..63)`; **Secret Base Cliff Indent `(29, 49)`** and **Vine Tree `(19, 57)`** along path.
+  - **Boy Scout Fred `(21..24, 61)` — DEFEATED Turn 955:** 3 Pokémon — `Sleepillar` ♂ Lv8 (`Struggle Bug`) + `Bonsly` ♀ Lv10 (`Flail`, `Low Kick`) + `Mankey` ♂ Lv9 (`Karate Chop`); prize `¥108` (`"We're hiking through to Route 7 to camp at the falls!"`).
 
 
 <hr>
