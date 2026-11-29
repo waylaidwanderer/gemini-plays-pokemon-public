@@ -23,6 +23,7 @@
 - **Bird Punk Archie `(48, 19)`:** Leonte♂ Lv. 10 (Sing, Sand Attack), Spritzee♀ Lv. 11 (Fairy Wind, Sweet Kiss) — registers on **PokéNav Match Call** (defeated turn 969).
 - **Kindler Flint `(80, 25)`:** Puddipup♂ Lv. 10 (Bite), Litwick♀ Lv. 12 — registers on **PokéNav Match Call** (defeated turn 993).
 - **Bird Punk Adrian `(54, 8)`:** Ravond♀ Lv. 9 (Peck) — on upper western terrace above Otto's Camp (defeated turn 1045).
+- **Spelunker Jasper `(75, 7)`:** Roggenrola♀ Lv. 10, Ayotoglo♂ Lv. 11 (weak to Water — glowing Fire/Ground/Rock armadillo!) — guarding north exit past Otto's Camp (defeated turn 1081).
 
 ## Wild Encounters Observed
 - **Gulpin** (#069, Poison, Lv. 8; caught & nicknamed **Cronus**, pale pastel-green variant, held Oran Berry, turn 1033).
