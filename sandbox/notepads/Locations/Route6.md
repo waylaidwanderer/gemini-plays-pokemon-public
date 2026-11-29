@@ -18,6 +18,7 @@
 - **Boy Scout Ned `(15, 42)` & Girl Scout Sabrina `(15, 38)` (Double Battle):** Ned = Dolleep♀ Lv. 10 (Hypnosis), Joltik♀ Lv. 10; Sabrina = Exeggcute♀ Lv. 12 (Leech Seed), Stalkern♂ Lv. 14 (Kernut evolution — weak to Fire & Dark = Grass/Psychic or Grass/Ghost!) — Sabrina registers on **PokéNav Match Call** (defeated turn 1121; 6 level-ups across the party!).
 - **Boy Scout Fred `(27, 61)`:** Sleepillar♂ Lv. 8 (Struggle Bug), Bonsly♀ Lv. 10 (Flail), Mankey♂ Lv. 9 — on southeastern Route 6 loop, heading to Route 7 to camp at the falls (defeated turn 1147).
 - **Gangster Corozzo `(3, 3)`:** Tagling♂ Lv. 13 (Payback — graffiti lizard!), Scraggy♂ Lv. 14 (Feint Attack) — outside abandoned brick building at `(2, 1)` (defeated turn 1228).
+- **Gangster Ricco `(1, 3)`:** Mankey♀ Lv. 13 (Karate Chop), Gooslett♂ Lv. 14 (grinning purple-ruffed mongoose!) — back-to-back ambush outside abandoned brick building at `(2, 1)` (defeated turn 1243).
 
 ## Wild Encounters Observed
 - **Gulpin** (Lv. 9, observed turn 1133).
