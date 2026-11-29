@@ -25,5 +25,6 @@
   - `(12, 25)`: Cosmic Pokémon TV show couple (flavor).
   - `(22, 35)`: Retired owner of the **old glassworks on the edge of town** — says **Bastion** was his apprentice back in the day!
   - `(29, 35)`: Ditto house (PokéManiac + girlfriend).
-- **South Exit `(28..30, 41)`:** Currently blocked by two workers with a crate.
+- **South Exit `(28..30, 41)`:** Opens after earning the Superhot Badge → leads south to **Route 4**.
+- **ANN Interview Crew `(25..26, 18)` (post-Superhot Badge):** **Lisa Hatfield & crew** (Double Battle: Pineco Lv. 9 w/ Coba Berry & Protect, Magnemite Lv. 10 w/ Shuca Berry; defeated turn 778, ₽532). Mentioned rumors of a **Gym to the South** and print reports available at Poké Marts near the counter.
 - **East Exit `(37+, 19..20)`:** Leads east past the Pokémon Center toward **Route 3** (where Monty went to find Bastion).
