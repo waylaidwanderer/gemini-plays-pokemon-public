@@ -413,7 +413,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   - Phoebe DEFEATED (+¥5,100).
   - Glacia DEFEATED (+¥5,300).
   - League Battles: Sidney, Phoebe, Glacia, Drake defeated.
-  - Drake Battle Progression (Attempt 19): Shelgon Lv 52 OHKO'd by Facade (Turn 27675); Flygon Lv 53 2HKO'd by Facade + Aerial Ace (Turn 27682); Altaria Lv 54 2HKO'd by Facade + Aerial Ace (Turn 27702); Ace Salamence dropped to ~12% HP by Aerial Ace x2 (Turn 27715). Sacrificial Revives executed via Cobalu and Mochi. Drake Full Restore consumed on Kingdra Lv 53 at critical red HP (Turn 27736).
+  - Drake Progression: Shelgon, Flygon, Altaria, Salamence, Kingdra defeated.
   - Outcome: Concluded at Wallace.
 
 ## Elite Four Attempt 20 (Active)
