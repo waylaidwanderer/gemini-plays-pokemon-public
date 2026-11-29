@@ -333,7 +333,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
     - [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, Turn 27924, Attempt 20)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace (Battle active! Facing Wailord Lv 57)
+    - [ ] Champion Wallace (Battle active! Wailord OHKO'd Turn 27987, battling Ace Milotic Lv 58!)
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -408,16 +408,16 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Archived Run Summary: Sidney, Phoebe, Glacia, and Drake defeated; Wallace's Wailord & Milotic defeated.
 
 ## Elite Four Attempt 20 (Active)
-- Status: Attempt 20 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Phoebe (Room 2). SAGE Lv 93 (277/277 HP). Cash: ¥7,287. 6 Revives in Bag.
+- Status: Attempt 20 Active! Sidney, Phoebe, Glacia, and Drake DEFEATED! Battling Champion Wallace in Champion's Chamber! Cash: ¥23,187. 3 Revives in Bag.
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 6 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 20!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥7,287, Turn 27853)!
-  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894, Attempt 20)!
-  6. [ ] Elite Four Member #3 Glacia (4/5 defeated, facing final Glalie #2!)
-  7. [ ] Elite Four Member #4 Drake
-  8. [ ] Champion Wallace -> Hall of Fame!
+  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 27853)!
+  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894)!
+  6. [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, +¥5,300, Turn 27924)!
+  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 27979)!
+  8. [ ] Champion Wallace (Wailord OHKO'd Turn 27987, battling Ace Milotic Lv 58!) -> Hall of Fame!
 
 <hr>
 
@@ -5088,10 +5088,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Elite Four Drake DEFEATED! Battling Champion Wallace! Wailord Lv 57 DEFEATED (OHKO Turn 27987)! Facing Ace Milotic Lv 58. SAGE Lv 94 (84/280 HP, Overgrow active!). Cash: ¥23,187. 3 Revives in Bag.
+- Status: Attempt 20 Active! Elite Four Drake DEFEATED! Battling Champion Wallace! Wailord Lv 57 DEFEATED (OHKO Turn 27987)! Facing Ace Milotic Lv 58 (~35% HP). SAGE Lv 94 (24/280 HP, Overgrow active!). Cash: ¥23,187. 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 84/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (11/30), Aerial Ace (16/20), Facade (0/20), Quick Attack (26/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 24/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (10/30), Aerial Ace (16/20), Facade (0/20), Quick Attack (26/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
