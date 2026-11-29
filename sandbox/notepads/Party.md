@@ -33,7 +33,7 @@
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
 - **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` (`1` use) at Lv11 (`Turn 703`) and Lv12 (`Turn 786`, 0 `B` presses) did NOT evolve `Cozycoon` yet; cast **Rest #2** on Turn 825 (currently `SLP` at `36/36` HP heading into Lv13!).
+- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11 (`1x Rest`), Lv12 (`1x Rest`), Lv13 (`2x Rest`), and Lv14 (`3x Rest`, `Turn 928`) did NOT evolve `Cozycoon` yet — likely requires **Lv15–16 while `SLP`** OR **`5` cumulative `Rest` uses** (all 5 PP!).
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
