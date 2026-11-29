@@ -93,7 +93,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Economy: Peaked at ¥21,948 -> halved to ¥10,974 upon whiteout (funds 7 Revives at lobby Mart!). 1 Revive intact in Bag -> 8 Revives for Attempt 19!
 - SAGE (Level 91 Sceptile ♂): 100% restored upon whiteout! Stats: Max HP 272, Atk 203, Def 147, SpA 221, SpD 198, Spe 267. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 
-## Elite Four Attempt 19 (Active)
+## Elite Four Attempt 19 (Archived Turn 27826)
 - Status: Attempt 19 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia & Drake CONQUERED! Cash: ¥22,774. 3 Revives in Bag. SAGE Lv 92 (137/274 HP). Advancing to CHAMPION WALLACE!
 - Immediate Plan:
   1. [x] Re-entered Pokémon League Lobby.
