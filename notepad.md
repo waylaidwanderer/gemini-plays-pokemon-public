@@ -317,7 +317,7 @@
   - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
 - **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
   - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — DEFEATED Turn 883:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`, `Fury Cutter`); prize `¥120`.
-  - **Girl Scout Sabrina `(15, 38)` — DEFEATED Turn 922:** 2 Pokémon — `Exeggcute` ♀ Lv12 (`Grass / Psychic`, `Absorb`, `Leech Seed`, `Hypnosis`) + **`Stalkern` ♂ Lv14** (Evolved form of `Kernut`!).
+  - **Girl Scout Sabrina `(15, 38)` — DEFEATED Turn 928:** 2 Pokémon — `Exeggcute` ♀ Lv12 (`Grass / Psychic`, `Absorb`, `Leech Seed`, `Hypnosis`) + **`Stalkern` ♂ Lv14** (Evolved cyclops-sunflower form of `Kernut`!); prize `¥168` + registered in **PokéNav Match Call**.
   - **Secret Base Vine Tree `(19, 38)` & Cliff Indent `(10, 36)`:** Spotted along middle terrace.
   - **Western Terrace `(x=5..10, y=31..41)` (via stairs `(11, 38)`):**
     - **Boy Scout Ted `(6, 32 -> 6, 36)` — DEFEATED Turn 902:** 1 Pokémon — `Gulpin` ♀ Lv12 (`Poison`, `Yawn`, `Amnesia`, `Poison Gas`, `Sludge`); prize `¥144`.
