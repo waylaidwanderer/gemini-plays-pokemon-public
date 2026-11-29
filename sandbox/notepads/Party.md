@@ -93,6 +93,7 @@
 - **Aegis — Pineco (♂, Lv8, `#062` Bagworm Pokémon):** **`Bug`** (caught at Route 4 `(19, 7)` on Turn 669; Ability: **`Sturdy`**; observed moves: `Protect`, `Tackle`; evolves into `Forretress` `Bug / Steel`).
 - **Vulcan — Boomboom (Genderless, Lv10, `#081` Bomb Pokémon):** **`Fire / Steel`** (caught at Route 6 Abandoned Factory B1F `(44, 5)` on Turn 1033; Spaceworld beta bomb Pokémon; observed move: `Magnet Bomb`).
 - **HÚÍÁÄÚ [rename -> Hecate at Edelweiss Name Rater `(1, 14)`] — Litwick (♀, Lv13, `#052` Candle Pokémon):** **`Fire / Ghost`** (caught at Route 6 Abandoned Factory B2F `(19, 12)` on Turn 1068; observed move: `Fire Spin`; accidentally pressed `Select` after letter 1 on Turn 1073).
+- **Raiju — Kotora (♂, Lv10, `#064` Rotund Pokémon):** **`Electric`** (Spaceworld '97 beta tiger cub; caught on Route 6 summit `(10, 2)` on Turn 1134; observed move: `ThunderShock`).
 
 
 

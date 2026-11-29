@@ -329,7 +329,7 @@
 - **Upper Ascent (`y <= 31`):**
   - **Berry Patch `(3..4, 24)` (Harvested Turn 964):** `(4, 24)` = **`2x Chesto Berry`**, `(3, 24)` = **`2x Cheri Berry`**.
   - **Upper Staircase `(11..12, 25)` & Eastern Stairs `(22..23, 15)`:** Climb past eastern pond `(15, 28)` and loop around `(28..31, 16 -> 7)` to the summit clearing `(11..20, 4..8)`.
-  - **Wild Encounters (`Route 6` Tall Grass):** `Gulpin` ♀ Lv10 (`Verified Turn 970`).
+  - **Wild Encounters (`Route 6` Tall Grass):** `Gulpin` ♀ Lv10 (`Verified Turn 970`), **`Kotora` ♂ Lv10** (`#064` Rotund Pokémon, `Electric`, `ThunderShock` — caught & nicknamed **`Raiju`** on Turn 1134–1138!).
   - **Blue Apricorn Tree at `(20, 4)`:** Collected `1x Blu. Apricorn` on Turn 972 (beside **Secret Base Cliff Indent `(15, 3)`**, `Surf` lake `(19..28, 0..1)`, and alpine blue Edelweiss flowers `(14, 5)`).
   - **Northwest Summit Stairs `(2, 5)`, `Cut` Bush `(4, 3)`, & Back-to-Back Mobster Ambush `(2, 3)` (Cleared Turns 975–1009):**
     - **`Cut` Bush `(4, 3)`:** `"This bush looks like it can be cut down!"` — guards upper-east summit ledge `(5..17, 0..3)`.
@@ -558,6 +558,7 @@
 - **Aegis — Pineco (♂, Lv8, `#062` Bagworm Pokémon):** **`Bug`** (caught at Route 4 `(19, 7)` on Turn 669; Ability: **`Sturdy`**; observed moves: `Protect`, `Tackle`; evolves into `Forretress` `Bug / Steel`).
 - **Vulcan — Boomboom (Genderless, Lv10, `#081` Bomb Pokémon):** **`Fire / Steel`** (caught at Route 6 Abandoned Factory B1F `(44, 5)` on Turn 1033; Spaceworld beta bomb Pokémon; observed move: `Magnet Bomb`).
 - **HÚÍÁÄÚ [rename -> Hecate at Edelweiss Name Rater `(1, 14)`] — Litwick (♀, Lv13, `#052` Candle Pokémon):** **`Fire / Ghost`** (caught at Route 6 Abandoned Factory B2F `(19, 12)` on Turn 1068; observed move: `Fire Spin`; accidentally pressed `Select` after letter 1 on Turn 1073).
+- **Raiju — Kotora (♂, Lv10, `#064` Rotund Pokémon):** **`Electric`** (Spaceworld '97 beta tiger cub; caught on Route 6 summit `(10, 2)` on Turn 1134; observed move: `ThunderShock`).
 
 
 
