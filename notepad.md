@@ -304,9 +304,14 @@
       - **Secret Base Vine Tree `(48, 9)` & Southbound Ledge `(42..46, 9)` (Verified Turn 827):** Upper northern ledge `(y <= 8)` + **Item Ball `(56, 5)`** are gated above southbound ledge `(42..46, 9)` (likely reached via Route 4's `Acro Bike` rail bridge `(37..43, 32..33)`), while `(44, 14)` is the top of the `(44, 17)` `Rock Climb` cliff.
   - **Northern Canyon Path `(74..77, 5..9)`:**
     - **Spelunker Jasper `(75, 7)` facing `Right` — DEFEATED Turn 846:** 2 Pokémon — `Roggenrola` ♀ Lv10 (`Sturdy`, `Tackle`, `Headbutt`, `Sand Attack`) + **`Ayotoglo` ♂ Lv11** (Original armadillo/lantern Fakemon; weak to `Ground` [`Mud-Slap` super-effective], resists `Flying` [`Peck` not very effective], spams `Sand Attack`).
-  - **Eastern Canyon Stairs `(77, 18..20)`:** Leads onto arid canyon plateau (`x=77..82, y=18..28`):
-    - **Kindler Flint `(77..79, 25)` (pacing horizontally) — DEFEATED Turn 862:** 2 Pokémon — `Puddipup` ♂ Lv10 (`Fire`, Spaceworld beta Growlithe baby, `Bite`) + `Litwick` ♀ Lv12 (`Ghost / Fire`, `Fire Spin`).
-    - **Item Ball `(78, 28)`:** Guarded at southern tip of plateau.
+  - **Eastern Canyon Stairs `(77, 18..20)`:** Leads onto arid canyon plateau (`x=77..82, y=18..28`; eastern desert `x >= 84` / `x=80..81, y >= 29` lies across impassable cliffs/boulders as part of adjacent Route 7):
+    - **Kindler Flint `(77..80, 25)` (pacing horizontally) — DEFEATED Turn 862:** 2 Pokémon — `Puddipup` ♂ Lv10 (`Fire`, Spaceworld beta Growlithe baby, `Bite`) + `Litwick` ♀ Lv12 (`Ghost / Fire`, `Fire Spin`).
+    - **Item Ball `(78, 28)` (Collected Turn 864):** **1x X Defend**.
+
+---
+
+# Route 6 — The Elder's Climb (Final Leg to Edelweiss City)
+- **Southern Entrance (`(1..6, 74)`):** Seamless transition north from northeastern Route 5 `(74..79, 0)` (`Verified Turn 850`).
 
 
 <hr>
