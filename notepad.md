@@ -92,6 +92,7 @@
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
 - **El Desperado Casino `(31, 44)` (`Verified Turn 1343`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **Southeast Gatehouse Exit `(66, 49)` (`Monty Cutscene Cleared Turns 1338–1340`):** After registering Monty & Willow in PokéNav outside the Inn, stepping to `(63, 46)` triggers **Monty**, who heads inside the Southeast Gatehouse `(66, 49)` to travel together out of South Edelweiss toward **Mandrake City**!
+  - **Verified Fast Street Route (`West Gate (10, 23) -> Inn (35, 20) -> SE Gate (66, 49)`, Turns 1396–1402):** East on Bagman Drive `y=23` (`x=10..47`), south on `x=47` (`y=23..35`), east on `y=34` (`x=47..58`), south on `x=58` (`y=34..47`), east on `y=47` (`x=58..66`), south into `(66, 49)`.
 
 
 <hr>
