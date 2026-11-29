@@ -51,6 +51,6 @@
 
 ## Glassworks Basement B2F
 - Entered at `(1, 14)` -> walk east to main arena (`(9..21, 10..19)`).
-- **Items:** **Escape Rope** at `(21, 10)` (collected turn 1376).
+- **Items:** **Escape Rope** at `(21, 10)` (turn 1376), **Stardust** (blue ball) at `(1, 21)` (turn 1397).
 - **Wild Encounters:** Boomboom Lv. 11, Litwick Lv. 13 (pink-flame variant).
 - Red ladder at `(18, 20+)` descends south to deeper B2F tier.
