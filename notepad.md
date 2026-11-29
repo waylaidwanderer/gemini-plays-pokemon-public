@@ -5085,7 +5085,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 DEFEATED! Milotic Lv 58 (~70% HP). Cash: ¥22,774. 1 Revive remaining. Lilz REVIVED (42/85 HP) as reserve anchor. SAGE Lv 93 (27/277 HP) connecting Quick Attack.
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 DEFEATED! Milotic Lv 58 (~30-35% HP). Cash: ¥22,774. 1 Revive remaining. SAGE fainted after dropping Milotic to red/yellow HP! Sending in Lilz (42/85 HP) to execute Sacrificial Revive on SAGE.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (20/30). Status: OK (Revived to 137/274 HP!).
