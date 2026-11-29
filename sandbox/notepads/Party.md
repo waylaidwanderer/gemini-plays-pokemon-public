@@ -63,12 +63,12 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv14, Turn 927):** HP 38/38 | Atk 18 | Def 19 | SpA 21 | SpD 21 | Spe 23
-- **Current Moves (FULL 4 SLOTS — `String Shot` & `Absorb` available at Move Relearner):**
+- **Stats (Lv15, Turn 992):** HP 41/41 | Atk 19 | Def 21 | SpA 22 | SpD 23 | Spe 25
+- **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)
-  - `Fury Cutter` (Bug, Physical, learned Lv7 on Turn 438!)
+  - `Bug Bite` (Bug, Physical, 60 BP STAB, 20 PP — **steals & eats foe's held Berry, pairing with `Unnerve` + `Screech`!** Learned Lv15 on Turn 994 over `Fury Cutter`!)
 
 ## 6. Athena — Leonte (♀) — (#015, Original Fakemon)
 - **Nickname:** `Athena` (Greek goddess of wisdom & tactical warfare; caught Lv4 on Route 3 outside Catsear Industrial Glassworks on Turn 329–331)
