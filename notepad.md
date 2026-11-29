@@ -332,7 +332,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
     - [ ] Elite Four Member #2 Phoebe
     - [ ] Elite Four Member #3 Glacia
-    - [x] Elite Four Member #4 Drake DEFEATED (Turn 27746, Attempt 19)!
+    - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace (Active Attempt 19!)
 
 ## Elite Four & Champion Scouting & Strategy
