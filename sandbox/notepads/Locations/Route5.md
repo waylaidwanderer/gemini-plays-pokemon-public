@@ -26,3 +26,4 @@
 
 ## Wild Encounters Observed
 - **Gulpin** (#069, Poison, Lv. 8; caught & nicknamed **Cronus**, pale pastel-green variant, held Oran Berry, turn 1033).
+- **Dolleep** (#066, Psychic, Lv. 10, Cloned Pokémon; caught & nicknamed **Clotho**, turn 1067).

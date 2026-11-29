@@ -30,6 +30,7 @@
 - **Hypnos** (Cozycoon ♂, #026, Lv. 8, Bug/Psychic, green color variant) — Caught on Route 4 (turn 834).
 - **Aegis** (Pineco ♂, Lv. 8, Bug, purple color variant) — Caught on Route 4 (turn 863).
 - **Cronus** (Gulpin ♂, #069, Lv. 8, Poison, pale pastel-green variant) — Caught on Route 5 (turn 1033).
+- **Clotho** (Dolleep ♀, #066, Lv. 10, Psychic — Cloned Pokémon) — Caught on Route 5 (turn 1067).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -225,6 +226,7 @@
 
 ## Wild Encounters Observed
 - **Gulpin** (#069, Poison, Lv. 8; caught & nicknamed **Cronus**, pale pastel-green variant, held Oran Berry, turn 1033).
+- **Dolleep** (#066, Psychic, Lv. 10, Cloned Pokémon; caught & nicknamed **Clotho**, turn 1067).
 
 
 <hr>
