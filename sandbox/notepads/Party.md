@@ -95,6 +95,7 @@
 - **HÚÍÁÄÚ [rename -> Hecate at Edelweiss Name Rater `(1, 14)`] — Litwick (♀, Lv13, `#052` Candle Pokémon):** **`Fire / Ghost`** (caught at Route 6 Abandoned Factory B2F `(19, 12)` on Turn 1068; observed move: `Fire Spin`; accidentally pressed `Select` after letter 1 on Turn 1073).
 - **Raiju — Kotora (♂, Lv10, `#064` Rotund Pokémon):** **`Electric`** (Spaceworld '97 beta tiger cub; caught on Route 6 summit `(10, 2)` on Turn 1134; observed move: `ThunderShock`).
 - **Nectar — Sweeshell (♂, Lv10, `#091` Sweet Tooth Pokémon):** **`Bug / Fairy`** (Original waffle-cone snail Fakemon; caught on Route 7 `(70, 15)` on Turn 1384; Ability: **`Sweet Veil`** [Sleep immunity]; observed moves: `Withdraw`, `Struggle Bug`).
+- **Aurora — Anolite (♀, Lv11, `#085` Anole Pokémon):** **`Normal`** (Original curly-tailed anole Fakemon in Dragon/Monster egg groups — PokéDex hints at `Shed Tail`!; caught on Route 7 `(73, 14)` on Turn 1391; observed moves: `Pound`, `Focus Energy`, `Lick`).
 
 
 

@@ -6,14 +6,14 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Turns 1293–1345`: received Key Item **`Bicycle`** [`Acro Bike`], rested at `¥100` **South Edelweiss Inn `(35, 20)`**, registered **Monty & Willow** in `PokéNav`, restocked PokéBalls/Super Potions, and triggered **Monty** to wait inside **Southeast Gatehouse `(66, 49)`** for the road to **Mandrake City** -> Eastern gate of **North Edelweiss / Edelweiss Labs**). Currently finishing final **Route 7** eastern pickups (`3x Berry Trees (56..58, 36)`, `Gold TM Ball (53, 38)`, wild `Anolite` -> `Helios`) before joining Monty at `(66, 49)`.
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Turns 1293–1345`: received Key Item **`Bicycle`** [`Acro Bike`], rested at `¥100` **South Edelweiss Inn `(35, 20)`**, registered **Monty & Willow** in `PokéNav`, and triggered **Monty** to wait inside **Southeast Gatehouse `(66, 49)`** for the road to **Mandrake City** -> Eastern gate of **North Edelweiss / Edelweiss Labs**), and finished sweeping **Route 7** (`TM49 Snatch`, 3 Berry Trees, `Sweeshell` -> `Nectar`, `Anolite` -> `Aurora`). Next: rest at South Edelweiss Inn `(35, 20)` and join **Monty** at **Southeast Gatehouse `(66, 49)`**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`; Route 6 north summit lake `(19..28, 0..1)`; Route 7 middle pond Berries `(16..17, 29)`.
-  - `Bicycle` (**`Bicycle` UNLOCKED Turn 1297!** Verify if `R` shifts Acro gear for white rail bridges!): Route 4 eastern narrow rail bridge `(37..43, 32..33)` -> Route 5 Item Ball `(56, 5)`.
+  - `Bicycle` (**`Bicycle` UNLOCKED Turn 1297!**): Route 4 eastern narrow rail bridge `(37..43, 32..33)` -> Route 5 Item Ball `(56, 5)`.
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`.
-  - **Route 7 Remaining Pickups (Right Outside West Gate):** Wild `Anolite` (`Normal`, tall grass `(67..73, 15..16)`) -> nickname `Helios` (`TM49 Snatch` + 3 Berry Trees `(56..58, 36)` + `Super Nerd Melvin (83, 17)` cleared Turns 1365–1372!).
+  - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
 ## Notepad Index
@@ -398,7 +398,7 @@
     - **Berry Patch `(16..18, 29)`:** Picked **`2x Figy Berries`** from `(18, 29)` on Turn 1181 (`(16, 29)` & `(17, 29)` require `Surf` across pond `(16..17, 30)`).
     - **Item Ball `(37, 25)`:** Spotted on eastern cliff shelf (`Turn 1184`; gated behind `Rock Climb` cliff `(36, 22)`, `Verified Turn 1245`).
   - **Upper Western Ascent (`x=19..33, y=12..26` via stairs `(32..33, 23)`, `(21..22, 21)`, `(23..24, 17)`, & `(20..21, 13)`):**
-    - **Wild Encounters (`Route 7` Tall Grass):** **`Anolite` ♂ Lv9** (Original green anole/chameleon Fakemon; **`Normal`-type** [immune to `Night Shade`!], knows `Focus Energy`, `Lick` — `Verified Turns 1268–1275`), **`Sweeshell` ♂ Lv10** (`#091` Sweet Tooth Pokémon, **`Bug / Fairy`**, Ability: `Sweet Veil`, moves: `Withdraw`, `Struggle Bug` — caught & nicknamed **`Nectar`** at `(70, 15)` on Turn 1384!).
+    - **Wild Encounters (`Route 7` Tall Grass):** **`Anolite` ♀ Lv11** (`#085` Anole Pokémon, **`Normal`** [Dragon/Monster egg groups; PokéDex hints at `Shed Tail`!], moves: `Pound`, `Focus Energy`, `Lick` — caught & nicknamed **`Aurora`** at `(73, 14)` on Turn 1391!), **`Sweeshell` ♂ Lv10** (`#091` Sweet Tooth Pokémon, **`Bug / Fairy`**, Ability: `Sweet Veil`, moves: `Withdraw`, `Struggle Bug` — caught & nicknamed **`Nectar`** at `(70, 15)` on Turn 1384!).
     - **Spelunker Stoney `(25, 19)` (standing in shallow puddle `(24..25, 19..20)`) — DEFEATED Turn 1266:** 2 Pokémon — `Roggenrola` ♂ Lv14 (`Weak Armor`, `Rock Blast`, `Headbutt`) + `Roggenrola` ♂ Lv16 (`Weak Armor`, `Rock Blast`, `Headbutt`); prize `¥320`.
   - **Eastern Waterfall Ledge (`(40..44, 31..36)` via descending side-stairs `(39, 32..34)`):**
     - **Pokémaniac Edward `(41, 31 -> 41, 33)` — DEFEATED Turn 1196:** 2 Pokémon — `Kotora` ♂ Lv13 (`Leer`, `Quick Attack`) + `Puddipup` ♂ Lv15 (`Bite`).
@@ -619,6 +619,7 @@
 - **HÚÍÁÄÚ [rename -> Hecate at Edelweiss Name Rater `(1, 14)`] — Litwick (♀, Lv13, `#052` Candle Pokémon):** **`Fire / Ghost`** (caught at Route 6 Abandoned Factory B2F `(19, 12)` on Turn 1068; observed move: `Fire Spin`; accidentally pressed `Select` after letter 1 on Turn 1073).
 - **Raiju — Kotora (♂, Lv10, `#064` Rotund Pokémon):** **`Electric`** (Spaceworld '97 beta tiger cub; caught on Route 6 summit `(10, 2)` on Turn 1134; observed move: `ThunderShock`).
 - **Nectar — Sweeshell (♂, Lv10, `#091` Sweet Tooth Pokémon):** **`Bug / Fairy`** (Original waffle-cone snail Fakemon; caught on Route 7 `(70, 15)` on Turn 1384; Ability: **`Sweet Veil`** [Sleep immunity]; observed moves: `Withdraw`, `Struggle Bug`).
+- **Aurora — Anolite (♀, Lv11, `#085` Anole Pokémon):** **`Normal`** (Original curly-tailed anole Fakemon in Dragon/Monster egg groups — PokéDex hints at `Shed Tail`!; caught on Route 7 `(73, 14)` on Turn 1391; observed moves: `Pound`, `Focus Energy`, `Lick`).
 
 
 
