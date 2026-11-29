@@ -17,6 +17,7 @@
 - **Youngster Trevor `(23, 19)`:** Kotora♀ Lv. 9 (Electric, likely Thick Fat — resisted Fire neutral; ThunderShock, Charge), Bonsly♀ Lv. 10 (Rock; Flail) (defeated turn 936).
 - **Spelunker Sterling `(47, 21)`:** Roggenrola♀ Lv. 8 (Tackle) (defeated turn 950).
 - **Bird Punk Archie `(48, 19)`:** Leonte♂ Lv. 10 (Sing, Sand Attack), Spritzee♀ Lv. 11 (Fairy Wind, Sweet Kiss) — registers on **PokéNav Match Call** (defeated turn 969).
+- **Kindler Flint `(80, 25)`:** Puddipup♂ Lv. 10 (Bite), Litwick♀ Lv. 12 (defeated turn 993).
 
 ## Wild Encounters Observed
 - (Exploring)
