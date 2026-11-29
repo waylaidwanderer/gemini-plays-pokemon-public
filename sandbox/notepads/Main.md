@@ -22,7 +22,7 @@
 - Revive x6 (purchased at League Mart for Attempt 20)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥11,387 (halved upon whiteout, purchasing 7 Revives for ¥10,500)
+- Money: ¥2,387 (purchased 6 Revives for ¥9,000)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
