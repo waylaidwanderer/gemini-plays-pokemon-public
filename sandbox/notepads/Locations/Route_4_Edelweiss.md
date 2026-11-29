@@ -82,4 +82,6 @@
   - **Boy Scout Fred `(21..24, 61)` — DEFEATED Turn 955:** 3 Pokémon — `Sleepillar` ♂ Lv8 (`Struggle Bug`) + `Bonsly` ♀ Lv10 (`Flail`, `Low Kick`) + `Mankey` ♂ Lv9 (`Karate Chop`); prize `¥108` (`"We're hiking through to Route 7 to camp at the falls!"`).
 - **Upper Ascent (`y <= 31`):**
   - **Berry Patch `(3..4, 24)` (Harvested Turn 964):** `(4, 24)` = **`2x Chesto Berry`**, `(3, 24)` = **`2x Cheri Berry`**.
-  - **Upper Staircase `(11..12, 25)`:** Climbs north past eastern pond `(15, 28)` toward `y <= 20`.
+  - **Upper Staircase `(11..12, 25)` & Eastern Stairs `(22..23, 15)`:** Climb past eastern pond `(15, 28)` and loop around `(28..31, 16 -> 7)` to the summit clearing `(11..20, 4..8)`.
+  - **Wild Encounters (`Route 6` Tall Grass):** `Gulpin` ♀ Lv10 (`Verified Turn 970`).
+  - **Blue Apricorn Tree at `(20, 4)`:** Collected `1x Blu. Apricorn` on Turn 972 (beside **Secret Base Cliff Indent `(15, 3)`** and alpine blue Edelweiss flowers `(14, 5)`).
