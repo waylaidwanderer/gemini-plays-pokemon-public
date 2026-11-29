@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon, Flygon, & Altaria DEFEATED! Facing Ace Salamence Lv 55. SAGE Lv 94 (140/280 HP). 4 Revives in Bag.
+- Status: Attempt 20 Active! Battling Elite Four Drake in Room 4. Shelgon & Flygon DEFEATED! Drake burned Full Restore on Altaria! SAGE Lv 94 (140/280 HP). 4 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (13/30), Aerial Ace (16/20), Facade (7/20), Quick Attack (28/30). Status: OK (Revived!).
@@ -37,6 +37,7 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Drake Full Restore on Altaria (Turn 27950 Discovery): Drake used Full Restore on Altaria Lv 54 when it dropped to critical HP (~10%), forfeiting Altaria's attack for the turn and burning Drake's healing reserve.
 - Level 94 SAGE Stat Verification (Turn 27923 Discovery): SAGE reached Level 94! Max HP 280 (+3), Atk 210 (+3), Def 151 (+1), SpA 229 (+3), SpD 205 (+2), Spe 276 (+3). Overgrow threshold is <= 93 HP.
 - Shelgon Turn 1 Protect Confirmed (Turn 27932 Discovery): Shelgon Lv 52 opened with Protect on Turn 1, blocking initial attack. Protect cannot be safely chained by AI on Turn 2.
 - Grudge Target Absorption Proof (Turn 27589-27591): When Banette #1 used Grudge upon fainting, KOing it with Bullet Seed caused Grudge to wipe Bullet Seed (0/30 PP), completely protecting physical Aerial Ace (10/20 PP) for Wallace's Ludicolo!

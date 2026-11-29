@@ -32,8 +32,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Drake (Dragon):
   1. Shelgon Lv 52 (Protect, Rock Tomb, Double-Edge) - DEFEATED Turn 27934!
   2. Flygon Lv 53 (Flamethrower, Earthquake, DragonBreath) - DEFEATED Turn 27940!
-  3. Altaria Lv 54 (Dragon Dance, Double-Edge, Aerial Ace) - DEFEATED Turn 27950!
-  4. Salamence Lv 55 (Ace, Intimidate, Dragon Claw, Flamethrower) - Entering battle!
+  3. Altaria Lv 54 (Dragon Dance, Double-Edge, Aerial Ace) - Drake burned Full Restore! SAGE Quick Attack landing.
+  4. Salamence Lv 55 (Ace, Intimidate, Dragon Claw, Flamethrower) - In reserve.
   5. Kingdra Lv 53 (Hydro Pump, Body Slam, Smokescreen) - Facade / Overgrow Bullet Seed. Prize: ¥5,500.
 - Champion Wallace (Water): SAGE enters with Bullet Seed (0/30 PP) and Facade (0/20 PP) exhausted. Strategy: Quick Attack (26/30 PP) handles Wailord, Tentacruel, Whiscash, and Gyarados. Reserve Aerial Ace (1/20 PP) exclusively for Ludicolo (Water/Grass, 2x Super Effective, ignores Double Team!). SAGE (270 Spe, 200 SpD) outspeeds whole team and easily survives Milotic/Wailord non-STAB Ice Beams (~34 dmg). Use Guava Lv 30 for Sacrificial Revives (3 Revives intact) to reset Intimidate and restore SAGE to 137 HP.
 
