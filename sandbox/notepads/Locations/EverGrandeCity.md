@@ -99,7 +99,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 19!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥6,874)!
+  - Sidney DEFEATED (+¥4,900).
   - Phoebe DEFEATED (+¥5,100).
   - Glacia DEFEATED (+¥5,300).
   - League Battles: Sidney, Phoebe, Glacia, Drake defeated.
