@@ -25,6 +25,7 @@
 - **Hestia** (Slugma ♀, #041, Lv. 9, Fire, holding Oran Berry) — Ability: Flame Body | Stats: HP 28, Atk 13, Def 13, SpA 19, SpD 13, Spe 9 | Moves: Yawn, Smog, Ember, Rock Throw.
 - **Selene** (Sleepillar ♀, #025, Lv. 7, Bug/Psychic) — Nature: Zesty | Ability: Early Bird | Moves: Struggle Bug, String Shot, Rest.
 - **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame variant) — Ability: Flame Body | Stats: HP 22, Atk 8, Def 12, SpA 13, SpD 12, Spe 8 | Moves: Ember, Astonish, Smog.
+- **Hypnos** (Cozycoon ♂, #026, Lv. 8, Bug/Psychic, green color variant) — Caught on Route 4 (turn 834).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
