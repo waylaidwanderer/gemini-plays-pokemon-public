@@ -101,7 +101,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   - Entered League Gate (9, 1).
   - Sidney DEFEATED (+¥4,900).
   - Phoebe DEFEATED (+¥5,100).
-  - Glacia DEFEATED (+¥5,300).
+  - Glacia DEFEATED.
   - League Battles: Sidney, Phoebe, Glacia, Drake defeated.
   - Drake Progression: Shelgon, Flygon, Altaria, Salamence, Kingdra defeated.
   - Outcome: Concluded at Wallace.
