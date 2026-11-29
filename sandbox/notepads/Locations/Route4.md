@@ -2,7 +2,7 @@
 
 ## Connections
 - **North:** Catsear City South Exit (`Catsear (29, 44)` → `Route 4 (16, 0)`; `Catsear X = Route 4 X + 13`).
-- **South:** Route 5 (continuing south from `y=30+`).
+- **South:** Route 5 (`Route 4 (15, 53)` → `Route 5 (11, 0)`; triggered Monty & Willow cutscene at `(15, 50..51)` where Willow shook down Monty and stole ₽500 from us, turns 893–905).
 
 ## Landmarks & Items
 - `(12, 2)`: Sign (`"-Routes 4, 5 & 6- The Eld..."`).

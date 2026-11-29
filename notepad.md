@@ -46,6 +46,7 @@
 - `Locations/Route3.md`: Route 3 landmarks, Apricorns, wild encounters, trainers, and Old Glassworks Factory.
 - `Locations/Glassworks.md`: Catsear Industrial Glassworks interior map, Bastion's Flint & Steel quest, items, and encounters.
 - `Locations/Route4.md`: Route 4 landmarks, Phanpy Pail, Berry/Apricorn trees, trainers, and wild encounters.
+- `Locations/Route5.md`: Route 5 sunflower fields, landmarks, items, trainers, and wild encounters.
 
 
 <hr>
@@ -168,7 +169,7 @@
 
 ## Connections
 - **North:** Catsear City South Exit (`Catsear (29, 44)` → `Route 4 (16, 0)`; `Catsear X = Route 4 X + 13`).
-- **South:** Route 5 (continuing south from `y=30+`).
+- **South:** Route 5 (`Route 4 (15, 53)` → `Route 5 (11, 0)`; triggered Monty & Willow cutscene at `(15, 50..51)` where Willow shook down Monty and stole ₽500 from us, turns 893–905).
 
 ## Landmarks & Items
 - `(12, 2)`: Sign (`"-Routes 4, 5 & 6- The Eld..."`).
@@ -189,6 +190,25 @@
 ## Wild Encounters Observed
 - **Cozycoon** (#026, Bug/Psychic, Lv. 8; caught & nicknamed **Hypnos**, green color variant, turn 834).
 - **Pineco** (Bug, Lv. 8; caught & nicknamed **Aegis**, purple color variant, turn 863).
+
+
+<hr>
+
+<h1><code>Locations/Route5</code></h1>
+
+# Route 5
+
+## Connections
+- **North:** Route 4 (`Route 4 (15, 53)` → `Route 5 (11, 0)`; `Route 4 X = Route 5 X + 4`).
+
+## Landmarks & Items
+- Sunflower field aesthetic (sunflower banner).
+
+## Trainers
+- (Exploring)
+
+## Wild Encounters Observed
+- (Exploring)
 
 
 <hr>
