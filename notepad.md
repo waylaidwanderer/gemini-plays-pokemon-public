@@ -316,8 +316,8 @@
 - **Lower Stairs `(9..10, 50)`:**
   - **`Cut` Tree at `(9, 44)`:** Guards **Item Ball at `(9, 43)`** (`Cut`-gated — revisit once `HM Cut` is obtained!).
 - **Middle Terrace `(x=11..20, y=38..45)` (via stairs `(13..14, 45)`):**
-  - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — IN PROGRESS / DEFEATING Turn 882:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`).
-  - **Secret Base Vine Tree `(19, 38)`:** Spotted northeast of `(15, 38)` trainer.
+  - **Boy Scout Ned `(15, 43)` (hiding behind pine tree) — DEFEATED Turn 883:** 2 Pokémon — **`Dolleep` ♀ Lv10** (`Psychic`-type plush sheep Fakemon; knows `Confusion` + sleep move) + `Joltik` ♀ Lv10 (`Bug / Electric`, `Fury Cutter`); prize `¥120`.
+  - **Secret Base Vine Tree `(19, 38)` & Cliff Indent `(10, 36)`:** Spotted along middle terrace.
 
 
 <hr>
