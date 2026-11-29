@@ -407,7 +407,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Status: Concluded at Wallace (Wailord Lv 57 & Milotic Ace Lv 58 defeated!). SAGE reached Lv 93. Halved cash to ¥11,387.
 - Archived Run Summary: Defeated Sidney, Phoebe, Glacia, Drake, and Wallace's Wailord & Milotic.
   1. [x] Re-entered Pokémon League Lobby.
-  - Purchased 6 Revives for Attempt 19.
+  - Revives purchased: 6.
   - Entered League Gate (9, 1).
   - Sidney DEFEATED (+¥4,900).
   - Phoebe DEFEATED (+¥5,100).
