@@ -11,7 +11,7 @@
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`; Route 6 north summit lake `(19..28, 0..1)`; Route 7 middle pond Berries `(16..17, 29)`.
   - `Bicycle` (**`Bicycle` UNLOCKED Turn 1297!** Verify if `R` shifts Acro gear for white rail bridges!): Route 4 eastern narrow rail bridge `(37..43, 32..33)` -> Route 5 Item Ball `(56, 5)`.
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`.
-  - **Route 7 Remaining Pickups (Right Outside West Gate):** Eastern ridge stairs `(72..73, 20..21)` -> 3 Berry Trees `(56..58, 36)` + Gold TM Ball `(53, 38)`; wild `Anolite` (`Normal`); rotating Trainer `(83, 17)`.
+  - **Route 7 Remaining Pickups (Right Outside West Gate):** Wild `Anolite` (`Normal`, tall grass `(67..73, 15..16)`) -> nickname `Helios` (`TM49 Snatch` + 3 Berry Trees `(56..58, 36)` + `Super Nerd Melvin (83, 17)` cleared Turns 1365–1372!).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
 ## Notepad Index

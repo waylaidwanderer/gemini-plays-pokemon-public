@@ -13,7 +13,7 @@
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`; Route 6 north summit lake `(19..28, 0..1)`; Route 7 middle pond Berries `(16..17, 29)`.
   - `Bicycle` (**`Bicycle` UNLOCKED Turn 1297!** Verify if `R` shifts Acro gear for white rail bridges!): Route 4 eastern narrow rail bridge `(37..43, 32..33)` -> Route 5 Item Ball `(56, 5)`.
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`.
-  - **Route 7 Remaining Pickups (Right Outside West Gate):** Eastern ridge stairs `(72..73, 20..21)` -> 3 Berry Trees `(56..58, 36)` + Gold TM Ball `(53, 38)`; wild `Anolite` (`Normal`); rotating Trainer `(83, 17)`.
+  - **Route 7 Remaining Pickups (Right Outside West Gate):** Wild `Anolite` (`Normal`, tall grass `(67..73, 15..16)`) -> nickname `Helios` (`TM49 Snatch` + 3 Berry Trees `(56..58, 36)` + `Super Nerd Melvin (83, 17)` cleared Turns 1365–1372!).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
 ## Notepad Index
@@ -409,8 +409,10 @@
     - **Southern Border Connection (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`, Verified Turns 1235–1238):** Seamless south exit along dirt trail `(48..49, 38..45)` leads to a rainy southern sub-route with stone stairs `(11..12, 10)`, small 2x2 water pool `(12..13, 13..14)`, Apricorn Tree `(4, 16)`, and arid tan canyon rock `(12..18, 13..16)` bordering eastern Route 5 (`revisit after Edelweiss City heal`).
   - **Upper Suspension Bridge & Eastern Approach to South Edelweiss (`x=32..88, y=14..21`):**
     - **Suspension Bridge `(32..64, 18)` (`Verified Turn 1281`):** Crosses east above waterfall basin; two NPCs/Trainers face each other at `(57, 17)` & `(59, 17)` (south lane `y=18` bypasses cleanly).
-    - **Walkable Shallow Puddle `(74..75, 18..19)` (`Verified Turn 1286`):** 2x2 mud-rimmed shallow pool on main path; stairs `(72..73, 20..21)` descend south to eastern basin (`3x Berry Trees (56..58, 36)` + `Gold TM Ball (53, 38)`).
-    - **Super Nerd Melvin `(83, 17)` (rotating Trainer) — DEFEATED Turn 1365:** 2 Pokémon — `Boomboom` Lv14 (`Fire / Steel`, `Ember`, `Magnet Bomb`) + `Pineco` ♀ Lv15 (`Bug`, `Protect`, 85%-acc move); prize `¥300`.
+    - **Walkable Shallow Puddle `(74..75, 18..19)` (`Verified Turn 1286`):** 2x2 mud-rimmed shallow pool on main path (checked with `A`, empty); stairs `(72..73, 20..21)` descend south to eastern basin (`x=53..73, y=22..39`, Secret Base Cliff Indent `(77, 24)`, Vine Tree `(59, 31)`, `Rock Climb` wall `(78, 23..24)`):
+      - **Eastern Basin Berry Patch `(56..58, 36)` (`Harvested Turn 1372`):** `(58, 36)` = **`2x Iapapa Berries`**, `(57, 36)` = **`2x Persim Berries`**, `(56, 36)` = **`2x Leppa Berries`** (+10 PP restore!); shallow puddle `(61..62, 37..38)` checked empty.
+      - **Gold TM Ball `(53, 38)` (`Collected Turn 1372`):** **`TM49 Snatch`** (above westbound one-way ledge `(52, 37..39)` onto southern exit path `(48..49, 38..45)`).
+    - **Super Nerd Melvin `(83, 17)` (rotating Trainer) — DEFEATED Turn 1365:** 2 Pokémon — `Boomboom` Lv14 (`Fire / Steel`, `Ember`, `Magnet Bomb`) + `Pineco` ♀ Lv15 (`Bug`, `Protect`, 85%-acc move); prize `¥300` + registered in **PokéNav Match Call** (`Turn 1367`).
     - **White Apricorn Tree `(84, 14)`:** Collected `1x Wht. Apricorn` on Turn 1285.
     - **East Gatehouse `(88, 18)` (`Verified Turns 1289–1293`):** Warps to Gatehouse `(1, 6) -> (20, 6) -> South Edelweiss City (10, 23)`.
 
