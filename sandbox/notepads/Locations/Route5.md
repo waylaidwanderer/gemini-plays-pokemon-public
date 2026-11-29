@@ -11,6 +11,7 @@
 
 ## Trainers
 - **Bug Catcher Isaac `(8, 17)`:** Combee♂ Lv. 8, Pineco♀ Lv. 9 (Sturdy, Protect, Bug Bite), Combee♀ Lv. 8 (defeated turn 920).
+- **Youngster Trevor `(23, 19)`:** Kotora♀ Lv. 9 (Electric, likely Thick Fat — resisted Fire neutral; ThunderShock, Charge), Bonsly♀ Lv. 10 (Rock; Flail) (defeated turn 936).
 
 ## Wild Encounters Observed
 - (Exploring)
