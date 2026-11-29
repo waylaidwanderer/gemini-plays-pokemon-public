@@ -5112,7 +5112,7 @@ A large meteorological research institute located in northern Route 119 beside t
 2. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
 4. [ ] Challenge the Elite Four (Attempt 20 Active):
-    - [ ] Elite Four Member #1 Sidney (Battling! 3/5 defeated)
+    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 27853, Attempt 20)!
     - [ ] Elite Four Member #2 Phoebe
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
