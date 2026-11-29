@@ -7,4 +7,8 @@
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
   - **Upper Berry Patch `(18..20, 17)` (`Harvested Turn 1441`):** `(20, 17)` = **`2x Mago Berries`**, `(19, 17)` = **`1x Shuca Berry`** (Ground-resist Berry!), `(18, 17)` = **`3x Wepear Berries`**.
   - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!).
-  - **Gangster Richard `(17, 24)` facing `Down` — DEFEATED Turn 1466:** 2 Pokémon — `Gooslett` ♂ Lv15 (`Pursuit`, `Quick Attack`) + `Venipede` ♂ Lv15 (`Poison Tail`, `Rollout`).
+  - **Gangster Richard `(17, 24)` facing `Down` — DEFEATED Turn 1466:** 2 Pokémon — `Gooslett` ♂ Lv15 (`Pursuit`, `Quick Attack`) + `Venipede` ♂ Lv15 (`Poison Tail`, `Rollout`); prize `¥420` + registered in **PokéNav Match Call** (`Turn 1468`).
+  - **Optional `Bicycle` Shortcuts & Items (`Turns 1468–1472`):**
+    - Rocky cliff shortcuts `(31, 21..23)` & `(18, 27..29)` -> **Blue Item Ball `(13, 31)`** (above eastbound ledge `(19, 30..31)`).
+    - **Trainer Tips Sign `(36, 23)`:** Explains **Trick Hopping** (`hold B` on bike to hop rocky cliff shortcuts; simultaneous `B + Up/Down` switches between adjacent elevated pond rails `(37..43+, 23..26)`).
+  - **Lower Caravan Trail Stairs `(31..32, 29)`:** Main path continuing south toward Route 9 desert.
