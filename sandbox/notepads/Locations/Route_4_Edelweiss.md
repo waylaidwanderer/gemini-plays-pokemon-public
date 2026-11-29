@@ -110,3 +110,4 @@
   - **Hidden Item `(29, 30)` (center of 4-moss diamond, Collected Turn 1082):** **`1x Revival Herb`**.
   - **Blue Item Ball `(1, 21)` (Collected Turn 1086):** **`1x Stardust`**.
   - **Item Ball `(0, 27)` (under southwest copper pipe, Collected Turn 1089):** **`1x Carbos`**.
+  - **Boss Den `(23, 30..33)` (Cleared Turns 1090–1109):** Crossing `x=19` (`(19, 34)`) triggers **`Totem Loudred` ♂ Lv16** (`+1 Defense` Totem Aura, ~56 Max HP, `Stomp`, `Bite`; defeated via `Seraph` `Glare` + `Demeter` `Leech Seed` + `Psyche` `Harden`/`Struggle Bug`). Opening the lockbox at **`(23, 30)`** yields Key Item **`Briefcase`** (`Turn 1109`).
