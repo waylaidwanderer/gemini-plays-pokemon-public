@@ -6,7 +6,7 @@
 ## Landmarks & Items
 - Sunflower field aesthetic (sunflower banner).
 - `(4, 13)`: **Blk. Apricorn Tree** (harvested turn 908).
-- `(14, 16)` & `(17, 16)`: **Berry Soil Plot** (`(14, 16)` = 2 Aspear Berries harvested turn 923; `(17, 16)` = harvesting turn 924).
+- `(14, 16)` & `(17, 16)`: **Berry Soil Plot** (`(14, 16)` = 2 Aspear Berries harvested turn 923; `(17, 16)` = 3 Nanab Berries harvested turn 924).
 - `(18, 19)`: **Outdoor Stairs** leading east up onto the fenced hill plateau.
 
 ## Trainers
