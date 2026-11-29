@@ -15,7 +15,7 @@
 - **Caspian** (Mishimizu ♂, #007, Lv. 14, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 40, Atk 23, Def 21, SpA 21, SpD 22, Spe 25 | Moves: Scratch, Aqua Jet, Metal Claw, Water Gun.
 - **Shellie** (Shellos ♀, #160, Lv. 15, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 49, Atk 21, Def 22, SpA 25, SpD 26, Spe 17 | Moves: Water Pulse, Mud-Slap, Mud Bomb, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 13, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 40, Atk 20, Def 21, SpA 24, SpD 23, Spe 17 | Moves: Mud-Slap, Fury Cutter, Peck, Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 12, Dark/Fighting) — Ability: Moxie | Stats: HP 34, Atk 25, Def 23, SpA 16, SpD 22, Spe 17 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
+- **Ares** (Scraggy ♂, #050, Lv. 13, Dark/Fighting) — Ability: Moxie | Stats: HP 36, Atk 27, Def 24, SpA 17, SpD 23, Spe 18 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
 - **Vulcan** (Puddipup ♂, #078, Lv. 12, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 37, Atk 23, Def 15, SpA 23, SpD 17, Spe 20 | Moves: Incinerate, Leer, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 13, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 36, Atk 20, Def 18, SpA 21, SpD 19, Spe 22 | Moves: Absorb, Thunder Wave, ThunderShock, Fury Cutter.
 
