@@ -408,7 +408,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Archived Run Summary: Defeated Sidney, Phoebe, Glacia, Drake, and Wallace's Wailord & Milotic.
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 7 Revives in Bag!
-  3. [x] Entered Gate (9, 1) and launched Attempt 19!
+  - Entered League Gate (9, 1).
   - Sidney DEFEATED (+¥4,900).
   - Phoebe DEFEATED (+¥5,100).
   - Glacia DEFEATED (+¥5,300).
