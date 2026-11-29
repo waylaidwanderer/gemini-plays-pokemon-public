@@ -27,6 +27,7 @@
 - **Charon** (Litwick ♂, #052, Lv. 6, Fire/Ghost, blue-flame variant) — Ability: Flame Body | Stats: HP 22, Atk 8, Def 12, SpA 13, SpD 12, Spe 8 | Moves: Ember, Astonish, Smog.
 - **Hypnos** (Cozycoon ♂, #026, Lv. 8, Bug/Psychic, green color variant) — Caught on Route 4 (turn 834).
 - **Aegis** (Pineco ♂, Lv. 8, Bug, purple color variant) — Caught on Route 4 (turn 863).
+- **Cronus** (Gulpin ♂, #069, Lv. 8, Poison, pale pastel-green variant) — Caught on Route 5 (turn 1033).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

@@ -23,4 +23,4 @@
 - **Kindler Flint `(80, 25)`:** Puddipup♂ Lv. 10 (Bite), Litwick♀ Lv. 12 — registers on **PokéNav Match Call** (defeated turn 993).
 
 ## Wild Encounters Observed
-- (Exploring)
+- **Gulpin** (#069, Poison, Lv. 8; caught & nicknamed **Cronus**, pale pastel-green variant, held Oran Berry, turn 1033).
