@@ -10,16 +10,16 @@
 
 ## Current Progression
 - Chose starter Caspian (Mishimizu) from the forest crate in Webbed Woods; Monty got Marmroot, Willow took Crackliss. Defeated two wild Spinarak alongside Monty.
-- Big Bro discovered the PokéBall belongs to **Edelweiss Labs** (Edelweiss City). Received **Pokédex**, **Potions**, and **PokéBalls** from Mom & Big Bro, and permission to journey.
-- Big Bro suggested visiting his friend **Bastion**, Gym Leader of **Catsear City**, first (and calling Big Bro via **payphone** to update Pokédex progress!).
+- Big Bro discovered the PokéBall belongs to **Edelweiss Labs** (Edelweiss City). Received **Pokédex**, **Potions**, and **PokéBalls** from Mom & Big Bro.
+- Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
 
-## Party (Anti-Fire Lineup for Catsear Gym)
+## Party
 - **Caspian** (Mishimizu ♂, #007, Lv. 11, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 34, Atk 19, Def 17, SpA 17, SpD 18, Spe 20 | Moves: Scratch, Growl, Metal Claw, Water Gun.
-- **Shellie** (Shellos ♀, #160, Lv. 9, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 33, Atk 14, Def 15, SpA 16, SpD 17, Spe 12 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
-- **Orpheus** (Leonte ♂, #015, Lv. 9, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 30, Atk 15, Def 16, SpA 18, SpD 18, Spe 13 | Moves: Peck, Sand Attack, Foresight, Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 7, Dark/Fighting) — Ability: Moxie | Stats: HP 24, Atk 17, Def 15, SpA 11, SpD 14, Spe 12 | Moves: Leer, Low Kick, Sand Attack.
-- **Hestia** (Slugma ♀, #041, Lv. 8, Fire) — Ability: Flame Body | Stats: HP 26, Atk 12, Def 12, SpA 18, SpD 12, Spe 8 | Moves: Yawn, Smog, Ember, Rock Throw.
-- **Vulcan** (Puddipup ♂, #078, Lv. 7, Fire, holding Rawst Berry) — Nature: Knavish | Ability: Flash Fire | Stats: HP 25, Atk 15, Def 10, SpA 15, SpD 12, Spe 14 | Moves: Ember, Leer, Charm.
+- **Shellie** (Shellos ♀, #160, Lv. 10, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 36, Atk 16, Def 16, SpA 18, SpD 19, Spe 13 | Moves: Water Gun, Mud-Slap, Mud Sport, Harden.
+- **Orpheus** (Leonte ♂, #015, Lv. 10, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 33, Atk 17, Def 17, SpA 20, SpD 19, Spe 14 | Moves: Mud-Slap, Sand Attack, Foresight, Sing *(re-teach Peck over Foresight at Free Move Relearner!)*.
+- **Ares** (Scraggy ♂, #050, Lv. 8, Dark/Fighting) — Ability: Moxie | Stats: HP 26, Atk 18, Def 17, SpA 12, SpD 16, Spe 13 | Moves: Leer, Low Kick, Sand Attack.
+- **Hestia** (Slugma ♀, #041, Lv. 9, Fire) — Ability: Flame Body | Stats: HP 28, Atk 13, Def 13, SpA 19, SpD 13, Spe 9 | Moves: Yawn, Smog, Ember, Rock Throw.
+- **Vulcan** (Puddipup ♂, #078, Lv. 8, Fire, holding Rawst Berry) — Nature: Knavish | Ability: Flash Fire | Stats: HP 28, Atk 17, Def 11, SpA 17, SpD 13, Spe 15 | Moves: Ember, Leer, Charm, Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
@@ -33,7 +33,7 @@
 - **Willow:** Crackliss (Crackling Pokémon)
 
 ## Badges / Milestones
-- (None yet)
+- **Badge #1 — Superhot Badge** (Catsear City Gym Leader Bastion, turn 702; unlocks HM **Cut** outside battle; also received **TM38 Incinerate** and **PokéNav**).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
@@ -61,9 +61,11 @@
   - **1F Fisherman NPC `(11, 13)`:** Says his buddy hangs around **Route 7** and might loan us a **fishing rod** if we make it out there.
   - **1F West Side Counter `(1, 14..15)`:** **Name Rater** `(1, 14)` and **FREE Move Relearner** `(1, 15)` (no Heart Scale needed!).
   - **2F Mezzanine Poké Mart:** PokéBall (₽200), Heal Ball (₽300), Potion (₽300), Antidote (₽100), Paralyze Heal (₽250), Awakening (₽300), Escape Rope (₽550), Repel (₽350).
-- **Catsear Gym (Leader Bastion):** `(20, 17)` (just west of Pokémon Center; sign `(24, 17)`: *"Leader: Bastion — The Scorching Hot Craftsman!"* → Fire-type Gym! **UNLOCKED turn 608** after returning Bastion's Flint & Steel in the Glassworks!).
+- **Catsear Gym (Leader Bastion):** `(20, 17)` (just west of Pokémon Center; sign `(24, 17)`: *"Leader: Bastion — The Scorching Hot Craftsman!"* → Fire-type Gym! **CLEARED turn 702**!).
   - **Gym Guide `(6, 18)`:** Gives free **Fresh Water**; explains dual-weakness moves deal **2.5x** damage in Monomyth.
   - **Glass Flute Shop `(7, 16)`:** Red Flute (₽5000), Blue Flute (₽8000), Yellow Flute (₽8000), Black Flute (₽2000), White Flute (₽3000).
+  - **Leader Bastion Team (defeated turn 702):** Boomboom Lv. 9 (Supersonic, Ember), Numel♂ Lv. 12 (holding Oran Berry; Magnitude, Incinerate), Slugma♀ Lv. 10 (Smog) + 2 Potions.
+  - **Rewards:** **Superhot Badge** (enables HM Cut outside battle), ₽1200, **TM38 (Incinerate — burns target's held Berry)**, **PokéNav** (Region Map + Match Call w/ Bastion registered). Bastion directed us toward **Edelweiss City** to look for Edelweiss Labs.
 - **Payphone (Call Big Bro):** (Locating)
 
 ## NPCs & Notes
