@@ -326,6 +326,9 @@
   - **Green Apricorn Tree at `(28, 40)`:** Collected `1x Grn. Apricorn` on Turn 932.
   - **Descending Staircases `(29..30, 43)` & `(30..31, 49)`:** Connect middle terrace east grass `(17..25, 39)` down to lower-east clearing `(19..33, 53..63)`; **Secret Base Cliff Indent `(29, 49)`** and **Vine Tree `(19, 57)`** along path.
   - **Boy Scout Fred `(21..24, 61)` — DEFEATED Turn 955:** 3 Pokémon — `Sleepillar` ♂ Lv8 (`Struggle Bug`) + `Bonsly` ♀ Lv10 (`Flail`, `Low Kick`) + `Mankey` ♂ Lv9 (`Karate Chop`); prize `¥108` (`"We're hiking through to Route 7 to camp at the falls!"`).
+- **Upper Ascent (`y <= 31`):**
+  - **Berry Patch `(3..4, 24)` (Harvested Turn 964):** `(4, 24)` = **`2x Chesto Berry`**, `(3, 24)` = **`2x Cheri Berry`**.
+  - **Upper Staircase `(11..12, 25)`:** Climbs north past eastern pond `(15, 28)` toward `y <= 20`.
 
 
 <hr>
