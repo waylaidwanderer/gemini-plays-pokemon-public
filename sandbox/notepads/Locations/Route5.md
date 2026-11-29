@@ -2,6 +2,7 @@
 
 ## Connections
 - **North:** Route 4 (`Route 4 (15, 53)` → `Route 5 (11, 0)`; `Route 4 X = Route 5 X + 4`).
+- **Northeast:** Route 6 (`Route 5 (77, 0)` → `Route 6 (4, 74)`).
 
 ## Landmarks & Items
 - Sunflower field aesthetic (sunflower banner).

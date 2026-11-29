@@ -49,6 +49,7 @@
 - `Locations/Glassworks.md`: Catsear Industrial Glassworks interior map, Bastion's Flint & Steel quest, items, and encounters.
 - `Locations/Route4.md`: Route 4 landmarks, Phanpy Pail, Berry/Apricorn trees, trainers, and wild encounters.
 - `Locations/Route5.md`: Route 5 sunflower fields, landmarks, items, trainers, and wild encounters.
+- `Locations/Route6.md`: Route 6 landmarks, items, trainers, and wild encounters.
 
 
 <hr>
@@ -202,6 +203,7 @@
 
 ## Connections
 - **North:** Route 4 (`Route 4 (15, 53)` → `Route 5 (11, 0)`; `Route 4 X = Route 5 X + 4`).
+- **Northeast:** Route 6 (`Route 5 (77, 0)` → `Route 6 (4, 74)`).
 
 ## Landmarks & Items
 - Sunflower field aesthetic (sunflower banner).
@@ -228,6 +230,26 @@
 ## Wild Encounters Observed
 - **Gulpin** (#069, Poison, Lv. 8; caught & nicknamed **Cronus**, pale pastel-green variant, held Oran Berry, turn 1033).
 - **Dolleep** (#066, Psychic, Lv. 10, Cloned Pokémon; caught & nicknamed **Clotho**, turn 1067).
+
+
+<hr>
+
+<h1><code>Locations/Route6</code></h1>
+
+# Route 6
+
+## Connections
+- **South:** Route 5 (`Route 5 (77, 0)` → `Route 6 (4, 74)`; Otto's Camp free heal is just south on Route 5 at `(68, 10)`).
+
+## Landmarks & Items
+- Sunflower banner aesthetic.
+- Big Bro clue (payphone, turn 1017): Rare baby Growlithe/Arcanine encounter can be found on Route 6.
+
+## Trainers
+- (None defeated yet)
+
+## Wild Encounters Observed
+- (None observed yet)
 
 
 <hr>
