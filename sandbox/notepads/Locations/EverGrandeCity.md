@@ -113,7 +113,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 6 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 20!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥7,287, Turn 27853)!
-  5. [ ] Elite Four Member #2 Phoebe (Dusclops #1 & #2 defeated, facing Banette #1!)
+  5. [ ] Elite Four Member #2 Phoebe (3/5 defeated, facing Sableye Lv 50!)
   6. [ ] Elite Four Member #3 Glacia
   7. [ ] Elite Four Member #4 Drake
   8. [ ] Champion Wallace -> Hall of Fame!
