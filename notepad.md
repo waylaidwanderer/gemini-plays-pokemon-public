@@ -5097,7 +5097,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 93, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Elite Four Phoebe (Room 2). SAGE Lv 93 (112/277 HP). Cash: ¥7,287. 6 Revives in Bag.
+- Status: Attempt 20 Active! Battling Elite Four Phoebe (Room 2). SAGE Lv 93 (43/277 HP, Overgrow Active!). Cash: ¥7,287. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 93) - Lead! HP: 112/277. Max HP: 277. Atk 207, Def 150, SpA 226, SpD 203, Spe 273. Moves: Bullet Seed (20/30), Aerial Ace (18/20), Facade (16/20), Quick Attack (30/30). Status: OK.
