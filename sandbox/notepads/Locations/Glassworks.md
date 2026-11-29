@@ -47,4 +47,4 @@
   - East ladder `(47, 7..13)` -> middle-east tier `(36..50, 11..14)` -> pipe west `(29..35, 13)` -> central platform `(20..28, 12..14)`.
   - Central ladder `(21, 15..20)` -> lower hall `(13..25, 20..24)`.
   - Upper-west shortcut loop: ladder `(16, 20..17)` -> `(14, 15..11)` -> `(9, 9)` Super Potion -> far-west corridor `(0..13, 12..14)` -> west ladder `(1, 12..7)` back up to entrance `(6, 5)`!
-  - Deepest tier: ladder `(12, 21..24)` -> SW ledge `(5..12, 23..25)` -> ladder `(6, 26+)` heading down toward the giant sunburst mural `(13..20, 27..29+)`.
+  - Deepest B1F path: ladder `(12, 21..24)` -> SW ledge `(5..12, 23..25)` -> ladder `(6, 26..30)` -> SW pocket `(2, 29)` White Flute -> south corridor past carrot mural `(13..20, 27..31)` -> north at `x=26..32` -> east past `BOOM` mural `(37..39, 22..23)` -> SE ladder `(45, 26..30)` -> **B2F stairwell `(47..48, 31)`** (enter walking `Left` from `(49, 31)`!) and SE dead-end west to `(33, 34)` Item Ball.

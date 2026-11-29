@@ -162,7 +162,7 @@
   - East ladder `(47, 7..13)` -> middle-east tier `(36..50, 11..14)` -> pipe west `(29..35, 13)` -> central platform `(20..28, 12..14)`.
   - Central ladder `(21, 15..20)` -> lower hall `(13..25, 20..24)`.
   - Upper-west shortcut loop: ladder `(16, 20..17)` -> `(14, 15..11)` -> `(9, 9)` Super Potion -> far-west corridor `(0..13, 12..14)` -> west ladder `(1, 12..7)` back up to entrance `(6, 5)`!
-  - Deepest tier: ladder `(12, 21..24)` -> SW ledge `(5..12, 23..25)` -> ladder `(6, 26+)` heading down toward the giant sunburst mural `(13..20, 27..29+)`.
+  - Deepest B1F path: ladder `(12, 21..24)` -> SW ledge `(5..12, 23..25)` -> ladder `(6, 26..30)` -> SW pocket `(2, 29)` White Flute -> south corridor past carrot mural `(13..20, 27..31)` -> north at `x=26..32` -> east past `BOOM` mural `(37..39, 22..23)` -> SE ladder `(45, 26..30)` -> **B2F stairwell `(47..48, 31)`** (enter walking `Left` from `(49, 31)`!) and SE dead-end west to `(33, 34)` Item Ball.
 
 
 <hr>
@@ -400,7 +400,7 @@
 - **Pokémon Center Services (verified turns 94-110):**
   - 1F: Nurse Joy, PC, Name Rater + Move Relearner (bottom-left counter; Move Relearner did not request Heart Scales).
   - Mezzanine (up left stairs): Integrated Poké Mart (Poké Ball ₽200, Potion ₽300, Antidote ₽100, Paralyze Heal ₽250, Awakening ₽300) and Link counter (requires Pokédex).
-- **Stairs & Ladders (verified turns 131, 150-151, 981, 999, 1073, 1174-1175, 1272, 1275-1279):** Vertical (north/south) outdoor staircases AND indoor red ladders move at half speed (2 directional presses per tile/rung). Horizontal diagonal (east/west) outdoor staircases take 1 press per tile in X and shift Y by ±1 following the visual slope. Sideways indoor stairwells (e.g., Glassworks `(45..46, 14)`) can ONLY be entered by walking from their open side (not from above/below).
+- **Stairs & Ladders (verified turns 131, 150-151, 981, 999, 1073, 1174-1175, 1272, 1275-1279, 1353-1355):** Vertical (north/south) outdoor staircases AND indoor red ladders move at half speed (2 directional presses per tile/rung); at the bottom of an indoor red ladder you must step 1 tile `Down` off the ladder-base rail tile before moving Left/Right. Horizontal diagonal (east/west) outdoor staircases take 1 press per tile in X and shift Y by ±1 following the visual slope. Sideways indoor stairwells (e.g., Glassworks `(45..46, 14)`, Basement `(47..48, 31)`) can ONLY be entered by walking from their open side (not from above/below).
 - **Poké Mart Menu Timing (verified turns 154-155):** Each Mart prompt ("How many?", "That will be ₽X", "Here you go!") takes ~700-800ms to type out; wait `sleep 1000` after each `A` confirmation before pressing `Up`/`Down`/`A`.
 - **Nurse Joy Healing (verified turns 173-174, 270, 397):** Nurse Joy has 3 text boxes before her Yes/No prompt (pressing `B` on the 3rd box declines healing). Use 4x `A` with `sleep 1000` between presses, followed by `sleep 5500` (4–5 Pokémon) or `sleep 6500` (full 6 Pokémon) for the healing jingle, then `B` x 4 (`sleep 1000` between) to close cleanly.
 - **PokéBall Catch Timing (verified turn 236):** Throwing a PokéBall from `Use` through 3 shakes + click + jingle takes ~`sleep 8500` to land directly on `"Yeehaw! X was caught!"`.
