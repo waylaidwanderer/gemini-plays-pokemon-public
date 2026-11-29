@@ -33,7 +33,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   1. Shelgon Lv 52 (Protect, Rock Tomb, Double-Edge) - DEFEATED Turn 27934!
   2. Flygon Lv 53 (Flamethrower, Earthquake, DragonBreath) - DEFEATED Turn 27940!
   3. Altaria Lv 54 (Dragon Dance, Double-Edge, Aerial Ace) - DEFEATED Turn 27953!
-  4. Salamence Lv 55 (Ace, Intimidate, Dragon Claw, Flamethrower) - ~50% HP! Facade Turn 2 in progress.
+  4. Salamence Lv 55 (Ace, Intimidate, Dragon Claw, Flamethrower) - ~10% HP remaining! Sacrificial Revive active.
   5. Kingdra Lv 53 (Hydro Pump, Body Slam, Smokescreen) - Facade / Overgrow Bullet Seed. Prize: ¥5,500.
 - Champion Wallace (Water): SAGE enters with Bullet Seed (0/30 PP) and Facade (0/20 PP) exhausted. Strategy: Quick Attack (26/30 PP) handles Wailord, Tentacruel, Whiscash, and Gyarados. Reserve Aerial Ace (1/20 PP) exclusively for Ludicolo (Water/Grass, 2x Super Effective, ignores Double Team!). SAGE (270 Spe, 200 SpD) outspeeds whole team and easily survives Milotic/Wailord non-STAB Ice Beams (~34 dmg). Use Guava Lv 30 for Sacrificial Revives (3 Revives intact) to reset Intimidate and restore SAGE to 137 HP.
 
@@ -95,16 +95,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 
 ## Elite Four Attempt 19 (Archived Turn 27826)
 - Status: Concluded at Wallace (Wailord Lv 57 & Milotic Ace Lv 58 defeated!). SAGE reached Lv 93. Halved cash to ¥11,387.
-- Archived Run Summary: Defeated Sidney, Phoebe, Glacia, Drake, and Wallace's Wailord & Milotic.
-  1. [x] Re-entered Pokémon League Lobby.
-  - Revives purchased: 6.
-  - Entered League Gate (9, 1).
-  - Sidney DEFEATED (+¥4,900).
-  - Phoebe DEFEATED (+¥5,100).
-  - Glacia DEFEATED.
-  - League Battles: Sidney, Phoebe, Glacia, Drake defeated.
-  - Drake Progression: Shelgon, Flygon, Altaria, Salamence, Kingdra defeated.
-  - Outcome: Concluded at Wallace.
+- Archived Run Summary: Sidney, Phoebe, Glacia, and Drake defeated; Wallace's Wailord & Milotic defeated.
 
 ## Elite Four Attempt 20 (Active)
 - Status: Attempt 20 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Phoebe (Room 2). SAGE Lv 93 (277/277 HP). Cash: ¥7,287. 6 Revives in Bag.
