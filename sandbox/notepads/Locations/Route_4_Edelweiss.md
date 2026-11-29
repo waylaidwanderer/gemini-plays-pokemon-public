@@ -40,3 +40,4 @@
   - **Youngster Trevor `(23, 19)` (wandering on fenced plateau) — DEFEATED Turn 759:** 2 Pokémon — `Kotora` ♀ Lv9 (`Electric`, Spaceworld beta tiger, `ThunderShock`, `Flail`, took reduced Fire damage suggesting `Thick Fat`) + `Bonsly` ♀ Lv10 (`Rock`, `Flail`); prize `¥80`.
   - **Pink Apricorn Tree at `(36, 24)`:** Collected `1x Pnk. Apricorn` on Turn 762 (past descending stairs `(28, 23) -> (29, 24)`).
   - **Rock Climb Wall at `(44, 17)`:** Above fence gap `(44, 18)`.
+  - **Bird Punk Archie `(45, 19)` — DEFEATED Turn 785:** 2 Pokémon — `Leonte` ♂ Lv10 (`Mud-Slap`, `Sand Attack`, `Sing`) + `Spritzee` ♀ Lv11 (`Fairy`, `Fairy Wind`, `Sweet Kiss`, `Sweet Scent`); prize `¥220` + registered in **PokéNav Match Call**.
