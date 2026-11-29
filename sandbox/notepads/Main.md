@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Elite Four Drake DEFEATED! Battling Champion Wallace! Wailord Lv 57 DEFEATED (OHKO Turn 27987)! Wailord & Ace Milotic DEFEATED! Wailord & Ace Milotic DEFEATED! Tentacruel Lv 55 at ~35% HP. Sacrificial Revive active via Cobalu Lv 18. 3 Revives in Bag.
+- Status: Attempt 20 Active! Battling Champion Wallace! Wailord & Ace Milotic DEFEATED! Tentacruel Lv 55 at ~35% HP. Sacrificial Revive active via Cobalu Lv 18. 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 0/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (10/30), Aerial Ace (15/20), Facade (0/20), Quick Attack (26/30). Status: FNT (Awaiting Revive).
