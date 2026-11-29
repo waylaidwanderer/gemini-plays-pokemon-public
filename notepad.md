@@ -376,6 +376,7 @@
     - **Sleepy Fisherman NPC `(51, 27)` (`Verified Turns 1205–1208`):** First interaction says `"Zzz..."`; upon dismissing `"Zzz..."`, he wakes up (`[!]`) and gifts Key Item **`Old Rod`**!
     - **Fisherman Marlin `(51, 22)` — DEFEATED Turn 1227:** 1 Pokémon — **`Bellarva` ♂ Lv15** (`Bug / Water` diving-bell larva Fakemon; knows `Struggle Bug`, `Bubble`); prize `¥240`.
     - **`Rock Climb` Cliff `(58, 24..26)`:** Guards elevated Item Ball at `(58, 22)`.
+    - **Southern Border Connection (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`, Verified Turns 1235–1238):** Seamless south exit along dirt trail `(48..49, 38..45)` leads to a rainy southern sub-route with stone stairs `(11..12, 10)`, small 2x2 water pool `(12..13, 13..14)`, Apricorn Tree `(4, 16)`, and arid tan canyon rock `(12..18, 13..16)` bordering eastern Route 5 (`revisit after Edelweiss City heal`).
 
 
 <hr>
