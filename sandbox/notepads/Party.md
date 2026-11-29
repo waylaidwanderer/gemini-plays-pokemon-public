@@ -33,11 +33,11 @@
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
 - **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11 (`1x Rest`), Lv12 (`1x Rest`), Lv13 (`2x Rest`), and Lv14 (`3x Rest`, `Turn 928`), or awake at Lv15 (`Turn 1070`), did NOT evolve `Cozycoon` yet — test leveling to **Lv16+ while `SLP`** (and/or `5` cumulative `Rest` uses)!
+- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11 (`1x Rest`), Lv12 (`1x Rest`), Lv13 (`2x Rest`), and Lv14 (`3x Rest`, `Turn 928`), or awake at Lv15 (`Turn 1070`) and Lv16 (`Turn 1223`), did NOT evolve `Cozycoon` yet — test leveling to **Lv17+ while `SLP`** (and/or `5` cumulative `Rest` uses)!
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv15, Turn 1070):** HP 43/43 (awake after Luciano heal, `3` cumulative `Rest` uses) | Atk 12 | Def 25 | SpA 28 | SpD 24 | Spe 18
+- **Stats (Lv16, Turn 1223):** HP 46/46 (awake, `3` cumulative `Rest` uses) | Atk 13 | Def 27 | SpA 29 | SpD 26 | Spe 19
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
@@ -79,11 +79,11 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv15, Turn 995):** HP 43/43 | Atk 19 | Def 23 | SpA 25 | SpD 25 | Spe 19
-- **Current Moves (FULL 4 SLOTS — `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
+- **Stats (Lv16, Turn 1219):** HP 45/45 | Atk 20 | Def 25 | SpA 27 | SpD 27 | Spe 20
+- **Current Moves (FULL 4 SLOTS — `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Fury Cutter` (Bug, Physical, 40->80->160 BP, 20 PP — snowballing Bug coverage; learned Lv12 on Turn 756 over `Sand Attack`!)
-  - `Peck` (Flying, Physical, 35 BP, 35 PP — STAB + `Sharp Beak`; retaught over `Foresight` at Move Relearner on Turn 615)
+  - `Pluck` (Flying, Physical, 60 BP, 100% Acc, 20 PP — STAB + `Sharp Beak` & **steals/eats foe's held Berry!** Learned Lv16 on Turn 1221 over `Peck`!)
   - `Double Kick` (Fighting, Physical, 30x2 = 60 BP, 30 PP, 100% Acc — **breaks `Sturdy` & covers Rock/Ice/Normal/Dark/Steel!** Learned Lv14 on Turn 901 over `Sing`!)
 
 ---
