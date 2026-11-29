@@ -23,7 +23,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [ ] Elite Four Member #2 Phoebe
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
-    - [ ] Champion Wallace (Active Attempt 19!)
+    - [ ] Champion Wallace
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
