@@ -16,6 +16,7 @@
 - **Teacher Mrs. Hayes `(19, 6)`:** Cottonee♀ Lv. 7, Caroot♀ Lv. 8 (Fake Out, Vine Whip) — registers on **PokéNav Match Call** (turn 802).
 - **School Kid Cayden `(19, 13)`:** Whismur♀ Lv. 8, Ravond♂ Lv. 8 (fast bird, Peck) (turn 821).
 - **School Kid Aidan `(10, 29)`:** Minccino♂ Lv. 10 (holding Pecha Berry), Shope♀ Lv. 9 (Tackle) (turn 860).
+- **School Kid Brayden `(24, 44)`:** Scraggy♂ Lv. 10 (orange variant; Low Kick, Feint Attack) (turn 882).
 
 ## Wild Encounters Observed
 - **Cozycoon** (#026, Bug/Psychic, Lv. 8; caught & nicknamed **Hypnos**, green color variant, turn 834).
