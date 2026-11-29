@@ -3,15 +3,15 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 20 Active! Battling Champion Wallace! Wailord, Milotic, Tentacruel, & Ludicolo DEFEATED! Wailord, Milotic, Tentacruel, Ludicolo, & Whiscash DEFEATED (5/6 down!). Facing FINAL Pokémon Gyarados Lv 56 (~35% HP). SAGE Lv 94 (140/280 HP). Aerial Ace delivering final blow! 2 Revives in Bag.
+- Status: Attempt 21 Active! Attempt 20 reached Wallace's final Gyarados (25/26 League Pokémon defeated!). Purchasing 7 Revives at League Mart (Total: 9 Revives!). SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 140/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (9/30), Aerial Ace (9/20), Facade (0/20), Quick Attack (24/30). Status: OK (Revived!).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
-3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Absorbed hit to revive SAGE).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 0/101. Status: FNT (Sacrificial Anchor absorbed hit).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
+3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK (100% Restored!).
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -22,7 +22,7 @@
 - Revive x2 (1 in Room 2, 2 vs Drake, 1 vs Wallace, 2 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥23,187 (won ¥5,500 from Drake)
+- Money: ¥11,593 (halved from ¥23,187 upon whiteout)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -34,7 +34,7 @@
     - [x] Elite Four Member #2 Phoebe DEFEATED (Turn 27894, Attempt 20)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 27922, Attempt 20)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 20, Turn 27979)!
-    - [ ] Champion Wallace (5/6 DEFEATED! Battling final Gyarados Lv 56!)
+    - [ ] Champion Wallace (Attempt 21 Active)
 
 ## Engine / Harness Mechanics Verified
 - Champion Wallace Full Restore on Gyarados (Turn 28010 Discovery): Wallace used Full Restore on his final Pokémon Gyarados Lv 56 when it dropped to critical HP (~10%), forfeiting Gyarados's attack for the turn and burning Wallace's healing reserve.

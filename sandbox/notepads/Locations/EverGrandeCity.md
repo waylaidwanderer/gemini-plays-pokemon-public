@@ -97,14 +97,26 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Status: Concluded at Wallace (Wailord Lv 57 & Milotic Ace Lv 58 defeated!). SAGE reached Lv 93. Halved cash to ¥11,387.
 - Archived Run Summary: Sidney, Phoebe, Glacia, and Drake defeated; Wallace's Wailord & Milotic defeated.
 
-## Elite Four Attempt 20 (Active)
-- Status: Attempt 20 Active! Sidney, Phoebe, Glacia, and Drake DEFEATED! Battling Champion Wallace in Champion's Chamber! Cash: ¥23,187. 3 Revives in Bag.
+## Elite Four Attempt 20 (Archived Turn 28013)
+- Status: Concluded at Champion Wallace (25 of 26 League Pokémon defeated!). Gyarados Lv 56 was the final survivor.
+- Milestone Progress:
+  - Sidney DEFEATED (5-0 clean sweep, Turn 27853)! Earned ¥4,900.
+  - Phoebe DEFEATED (Turn 27894)! Earned ¥5,100.
+  - Glacia DEFEATED (5-0 clean sweep, Turn 27924)! Earned ¥5,300.
+  - Drake DEFEATED (Turn 27979)! Earned ¥5,500. ALL 4 ELITE FOUR MEMBERS CONQUERED!
+  - Wallace: Wailord Lv 57 (OHKO Turn 27987!), Milotic Lv 58 Ace (DEFEATED Turn 27992!), Tentacruel Lv 55 (DEFEATED Turn 28001!), Ludicolo Lv 56 (OHKO Turn 28004!), Whiscash Lv 56 (OHKO Turn 28006!), Gyarados Lv 56 (reduced to ~35% HP, Wallace burned Full Restore!).
+- Economy: Peaked at ¥23,187 -> halved to ¥11,593 upon whiteout (funds 7 Revives at lobby Mart!). 2 Revives intact in Bag -> 9 Revives for Attempt 21!
+- SAGE (Level 94 Sceptile ♂): 100% restored upon whiteout! Max HP 280, Atk 210, Def 151, SpA 229, SpD 205, Spe 276. ALL PP fully restored!
+- All 5 sacrificial anchors 100% restored!
+
+## Elite Four Attempt 21 (Active)
+- Status: Attempt 21 Active! Re-entered League Lobby. Purchasing 7 Revives (9 Revives total in Bag). SAGE Lv 94 (280/280 HP, full PP). Ready for the final Championship sweep!
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
-  2. [x] Purchased 6 Revives for ¥9,000 at Mart counter (16, 4) -> 6 Revives in Bag!
-  3. [x] Entered Gate (9, 1) and launched Attempt 20!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 27853)!
-  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 27894)!
-  6. [x] Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep, +¥5,300, Turn 27924)!
-  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 27979)!
-  8. [ ] Champion Wallace (5/6 DEFEATED! Battling final Gyarados Lv 56!) -> Hall of Fame!
+  2. [ ] Purchase 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
+  3. [ ] Enter Gate (9, 1) and launch Attempt 21!
+  4. [ ] Sidney DEFEATED
+  5. [ ] Phoebe DEFEATED
+  6. [ ] Glacia DEFEATED
+  7. [ ] Drake DEFEATED
+  8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
