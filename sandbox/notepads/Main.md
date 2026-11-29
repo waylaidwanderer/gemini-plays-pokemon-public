@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 92, Male), Nickname: SAGE
-- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 DEFEATED! Milotic Lv 58 (~30-35% HP). Cash: ¥22,774. 0 Revives remaining. SAGE REVIVED to 138/277 HP! Lilz sacrificing to absorb Milotic attack.
+- Status: Attempt 19 Active! Battling CHAMPION WALLACE! Wailord Lv 57 DEFEATED! Milotic Lv 58 (~30-35% HP). Cash: ¥22,774. 0 Revives remaining. SAGE REVIVED to 138/277 HP! Lilz absorbing Ice Beam. Switching in SAGE.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 92) - Lead! HP: 137/274. Max HP: 274. Atk 205, Def 149, SpA 223, SpD 200, Spe 270. Moves: Bullet Seed (0/30), Aerial Ace (1/20), Facade (0/20), Quick Attack (20/30). Status: OK (Revived to 137/274 HP!).
