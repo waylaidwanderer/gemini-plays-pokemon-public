@@ -5101,7 +5101,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x2 (5 consumed for Sacrificial Revives on SAGE, 2 remaining!)
+- Revive x0 (all 7 consumed in Attempt 19: Turns 27618, 27629, 27696, 27722, 27782, 27800, 27808)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥22,774 (won ¥5,500 from Drake)
