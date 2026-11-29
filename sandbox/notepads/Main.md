@@ -7,7 +7,7 @@
 - **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Boomboom` Lv9, `Numel` Lv12, `Slugma` Lv10) on Turn 607 (`0/4` items), earning the **Superhot Badge** (Badge #1, unlocks `Cut` outside battle), **TM38 Incinerate**, **PokéNav**, and **Woven Rug**! Cleared **Route 4** (`Phanpy Pail`, Monty/Willow cutscene) and **Route 5** (`Otto's Rest Camp (68, 10)`, upper-west ridge, northern canyon, eastern canyon) and now ascending **Route 6** (`The Elder's Climb`, Badge #2 soft level cap verified `>= Lv17`).
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
-  - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`.
+  - `Cut` (Badge #1 earned; awaiting `HM Cut`): Secret Webbed Woods `(8, 30)` west pond; Route 6 `(9, 44)` guarding Item Ball `(9, 43)`; Route 6 `(4, 3)` guarding summit eastern ledge `(5..17, 0..3)`.
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`.
   - `Acro Bike` / `Surf`: Route 4 eastern narrow rail bridge `(37..43, 32..33)` (likely connects south into northern Route 5 above southbound ledge `(42..46, 9)` to reach Route 5 Item Ball `(56, 5)`, Verified Turn 827).
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`.

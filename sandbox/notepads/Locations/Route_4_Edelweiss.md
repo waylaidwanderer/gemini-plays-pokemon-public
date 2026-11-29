@@ -84,4 +84,5 @@
   - **Berry Patch `(3..4, 24)` (Harvested Turn 964):** `(4, 24)` = **`2x Chesto Berry`**, `(3, 24)` = **`2x Cheri Berry`**.
   - **Upper Staircase `(11..12, 25)` & Eastern Stairs `(22..23, 15)`:** Climb past eastern pond `(15, 28)` and loop around `(28..31, 16 -> 7)` to the summit clearing `(11..20, 4..8)`.
   - **Wild Encounters (`Route 6` Tall Grass):** `Gulpin` ♀ Lv10 (`Verified Turn 970`).
-  - **Blue Apricorn Tree at `(20, 4)`:** Collected `1x Blu. Apricorn` on Turn 972 (beside **Secret Base Cliff Indent `(15, 3)`** and alpine blue Edelweiss flowers `(14, 5)`).
+  - **Blue Apricorn Tree at `(20, 4)`:** Collected `1x Blu. Apricorn` on Turn 972 (beside **Secret Base Cliff Indent `(15, 3)`**, `Surf` lake `(19..28, 0..1)`, and alpine blue Edelweiss flowers `(14, 5)`).
+  - **Northwest Summit Stairs `(2, 5)`, `Cut` Bush `(4, 3)`, & Gatehouse Door `(2, 1)` (Verified Turn 975):** Stairs `(2, 5)` climb to the northern gatehouse entrance `(2, 1)` into **Edelweiss City**, while **`Cut` Bush `(4, 3)`** (`"This bush looks like it can be cut down!"`) guards the upper-east ledge `(5..17, 0..3)`.
