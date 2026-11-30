@@ -120,4 +120,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Wailord at ~20% HP; executing Quick Attack to finish Wailord (Turn 28145) -> Hall of Fame!
+  8. [ ] Champion Wallace - Active! Wailord KO'd (1/6); executing Overgrow Bullet Seed vs Ace Milotic Lv 58 (Turn 28146) -> Hall of Fame!
