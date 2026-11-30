@@ -654,7 +654,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv20 `Stalkern`, Verified Turn 1907):** HP 54/54 | Atk 25 | Def 31 | SpA 43 | SpD 39 | Spe 26
+- **Stats (Lv21 `Stalkern`, Verified Turn 1986):** HP 57/57 | Atk 26 | Def 32 | SpA 45 | SpD 41 | Spe 27
 - **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
