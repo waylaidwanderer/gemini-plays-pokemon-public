@@ -586,7 +586,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
+- **Held Item:** `Shuca Berry` (Halves super-effective Ground move damage; equipped Turn 1712 before `Totem Ontomb` and preserved!)
 - **Stats (Lv21 `Mokaboom`, Verified Turn 1690):** HP 59/59 | Atk 31 | Def 38 | SpA 44 | SpD 37 | Spe 47
 - **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
