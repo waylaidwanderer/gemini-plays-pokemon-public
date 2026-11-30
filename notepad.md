@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`), and teamed up with **Monty** to defeat **Rival Willow** inside **Southeast Gatehouse `(66, 49)`** (`Turns 1405–1425`). Currently crossing **Route 8 Caravan Trail** -> **Route 9 desert** -> **Speedwell** (secretive **Badge #2** Gym Leader, no standard Gym building) -> **Mandrake City** -> Eastern gate of **North Edelweiss / Edelweiss Labs**.
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`), teamed up with **Monty** to defeat **Rival Willow** (`Turns 1405–1425`), and crossed **Routes 8 & 9** (defeating **Totem Boss Ontomb** Lv20 on `Turn 1725`) to arrive in **Speedwell** (`Turn 1729`)! Next: heal & prep in Speedwell, locate its secretive **Badge #2** Gym Leader, then continue to **Mandrake City** -> Eastern gate of **North Edelweiss / Edelweiss Labs**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
@@ -468,6 +468,9 @@
   - **Sand Bandit César `(47, 31 -> 47, 29)` spinner — DEFEATED Turn 1672:** 2 Pokémon — `Cacnea` ♂ Lv17 + **`Scaypalm` ♀ Lv18** (Original Fakemon cannon-tailed desert scorpion; `Bug` + Fire-resisting secondary type [`1x` from `Incinerate`], high Def, used `Struggle Bug`); prize `¥360` + registered in **PokéNav Match Call** (`Turn 1677`; `Electra` hit Lv19 & learned `Electroweb`).
   - **Secret Base Indent `(42, 29)`** (on rock cliff north of Wrecked Wagon).
   - **Red Item Ball `(38, 32)` (`Collected Turn 1679`, south of Wrecked Wagon):** **`1x Nugget`** (`¥5,000` value! Note Wrecked Wagon + rocks form a continuous wall separating `(38, 32)` from western Route 9 `(31, 28)`).
+
+## Speedwell — Overview & Exploration
+- **West Seamless Border (`Route 9 (75, y) <-> Speedwell (0, y - 24)`, Verified Turn 1729):** Enters western **Speedwell** `(0, 25)` directly east of the cleared `Totem Ontomb` pass.
 
 
 <hr>
