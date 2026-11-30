@@ -429,7 +429,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
-  7. [ ] Elite Four Member #4 Drake - Active! SAGE active (141 HP, unmitigated Atk); executing Facade vs Salamence (~45% HP) (Turn 28122).
+  7. [ ] Elite Four Member #4 Drake - Active! Salamence in critical red HP; executing Facade to finish Salamence (Turn 28123).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
 <hr>
@@ -5101,10 +5101,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney, Phoebe, & Glacia DEFEATED! SAGE active (141 HP, full Atk); striking Ace Salamence with Facade! Cash: ¥16,393. 6 Revives in Bag.
+- Status: Attempt 21 Active! Sidney, Phoebe, & Glacia DEFEATED! Ace Salamence dropped to ~10% red HP! SAGE Lv 95 (84/283 HP, Overgrow active). Cash: ¥16,393. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 141/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (6/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20), Quick Attack (30/30). Status: OK (Active, 141 HP!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 84/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (6/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (30/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
