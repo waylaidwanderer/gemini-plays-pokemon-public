@@ -426,7 +426,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
-  5. [ ] Phoebe - Dusclops Lv 48 DEFEATED! Dusclops Lv 51 at ~25% HP. Guava fainted, SAGE ready to enter with 141 HP (Curse purged!).
+  5. [ ] Phoebe - Dusclops Lv 48 DEFEATED! Dusclops Lv 51 at ~25% HP. SAGE active on field with 141 HP (Curse purged!).
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
@@ -5101,7 +5101,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. Guava fainted absorbing Ice Beam. SAGE ready to enter (141/283 HP, 0 Curse!). 8 Revives in Bag.
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. SAGE Lv 95 active on field (141/283 HP, 0 Curse!). 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 141/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (19/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).

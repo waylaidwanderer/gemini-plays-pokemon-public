@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. Guava fainted absorbing Ice Beam. SAGE ready to enter (141/283 HP, 0 Curse!). 8 Revives in Bag.
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. SAGE Lv 95 active on field (141/283 HP, 0 Curse!). 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 141/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (19/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).
