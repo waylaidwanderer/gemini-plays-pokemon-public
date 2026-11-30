@@ -3,15 +3,15 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Overgrow Bullet Seed striking Dusclops Lv 51 (#2). SAGE Lv 95 (73/283 HP, Overgrow active!). Cash: ¥5,993. 9 Revives in Bag.
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. Sacrificial Revive active via Guava Lv 30. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 73/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (19/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (Overgrow Active, Cursed!).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (Overgrow Active, Cursed!).
-3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (Overgrow Active, Cursed!).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (Overgrow Active, Cursed!).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (Overgrow Active, Cursed!).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK (Overgrow Active, Cursed!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 0/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (19/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: FNT (Awaiting Revive, Curse Purged!).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: FNT (Awaiting Revive, Curse Purged!).
+3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Awaiting Revive, Curse Purged!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: FNT (Awaiting Revive, Curse Purged!).
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: FNT (Awaiting Revive, Curse Purged!).
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: FNT (Awaiting Revive, Curse Purged!).
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
