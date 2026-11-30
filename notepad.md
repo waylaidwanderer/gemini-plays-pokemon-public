@@ -660,7 +660,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** None (`Cheri Berry` consumed curing `Ayotoglo`'s `Thunder Wave` at `La Casa de Lucha` on Turn 1991!)
-- **Stats (Lv21 `Stalkern`, Verified Turn 1986):** HP 57/57 | Atk 26 | Def 32 | SpA 45 | SpD 41 | Spe 27
+- **Stats (Lv22 `Stalkern`, Verified Turn 2054):** HP 59/59 | Atk 27 | Def 33 | SpA 47 | SpD 42 | Spe 28
 - **Current Moves (FULL 4 SLOTS — `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
@@ -715,6 +715,7 @@
 - **Catrina — Regional Duskull (♀, Lv15, `#176` Requiem Pokémon):** **`Ghost`** (Calavera / Día de los Muertos sugar-skull variant! Summoned & caught in a `Level Ball` at Speedwell Boot Hill Graveyard `(24, 54)` via the 7-grave `Z`-cadence puzzle on Turns 1848–1856; observed move: `Astonish`).
 - **Pazuzu — Gligar (♂, Lv18, `#117` Flyscorpion Pokémon):** **`Ground / Flying`** (Ability: **`Sand Veil`**; caught in a `Level Ball` on Route 10 `(10, 5)` on Turns 1865–1885; observed moves: `Knock Off`, `Fury Cutter`, `Quick Attack`).
 - **Simoom — Trapinch (♂, Lv16, `#112` Ant Pit Pokémon):** **`Ground`** (Species can have **`Arena Trap`**; caught in a `PokéBall` after `GrassWhistle` on Route 10 `(12, 8)` on Turns 1890–1902; observed moves on species: `Mud-Slap`, `Bulldoze`).
+- **Vostok — Pupnik (♂, Lv16, `#123` Starlight Pokémon):** **`Fairy`** (Original cosmonaut space-pup Fakemon, evolves into `Laikosmo`; caught in a `Moon Ball` on Stardust Dunes `(19, 25)` on Turns 2048–2056; observed move: `Swift`).
 
 
 
