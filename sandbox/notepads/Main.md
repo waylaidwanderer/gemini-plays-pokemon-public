@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Battling Elite Four Sidney in Room 1! Mightyena, Absol, Shiftry, & Cacturne DEFEATED! Facing final Crawdaunt Lv 48.
+- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP). All 5 anchors restored. Battling Elite Four Sidney in Room 1! Mightyena, Absol, & Shiftry DEFEATED! Aerial Ace striking Cacturne Lv 46.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
