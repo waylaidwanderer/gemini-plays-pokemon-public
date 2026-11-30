@@ -16,7 +16,7 @@
 - **Shellie** (Shellos ♀, #160, Lv. 18, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 57, Atk 25, Def 26, SpA 29, SpD 30, Spe 20 | Moves: Water Pulse, Mud-Slap, Mud Bomb, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 16, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 47, Atk 24, Def 25, SpA 29, SpD 28, Spe 21 | Moves: Mud-Slap, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 16, Dark/Fighting) — Ability: Moxie | Stats: HP 42, Atk 32, Def 29, SpA 20, SpD 27, Spe 21 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
-- **Vulcan** (Puddipup ♂, #078, Lv. 15, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 44, Atk 27, Def 17, SpA 27, SpD 20, Spe 24 | Moves: Incinerate, Howl, Charm, Bite.
+- **Vulcan** (Puddipup ♂, #078, Lv. 16, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 46, Atk 29, Def 18, SpA 29, SpD 21, Spe 26 | Moves: Incinerate, Howl, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 16, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 42, Atk 24, Def 22, SpA 25, SpD 22, Spe 27 | Moves: Absorb, Thunder Wave, ThunderShock, Bug Bite.
 
 ## PC Box 1

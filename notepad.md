@@ -18,7 +18,7 @@
 - **Shellie** (Shellos ♀, #160, Lv. 18, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 57, Atk 25, Def 26, SpA 29, SpD 30, Spe 20 | Moves: Water Pulse, Mud-Slap, Mud Bomb, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 16, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 47, Atk 24, Def 25, SpA 29, SpD 28, Spe 21 | Moves: Mud-Slap, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 16, Dark/Fighting) — Ability: Moxie | Stats: HP 42, Atk 32, Def 29, SpA 20, SpD 27, Spe 21 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
-- **Vulcan** (Puddipup ♂, #078, Lv. 15, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 44, Atk 27, Def 17, SpA 27, SpD 20, Spe 24 | Moves: Incinerate, Howl, Charm, Bite.
+- **Vulcan** (Puddipup ♂, #078, Lv. 16, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 46, Atk 29, Def 18, SpA 29, SpD 21, Spe 26 | Moves: Incinerate, Howl, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 16, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 42, Atk 24, Def 22, SpA 25, SpD 22, Spe 27 | Moves: Absorb, Thunder Wave, ThunderShock, Bug Bite.
 
 ## PC Box 1
@@ -335,6 +335,7 @@
 - **Bird Punk Jay `(13, 27..28)`:** Leonte♀ Lv. 12, **Ravond♀ Lv. 14** (new hooded purple raven Pokémon!), Leonte♀ Lv. 12 — defeated turn 1534 (₽240).
 - **Spelunker Stoney `(25, 20)`:** Roggenrola♂ Lv. 14, Roggenrola♂ Lv. 16 — defeated turn 1654 (₽320); mentions settlers long ago panned for gold nuggets washed downriver here, and there is a gold buyer in **South Edelweiss** on the east side past the ball court.
 - **Gangster Scarpelli `(57, 17)` (on Route 7 Falls bridge, Rain Shadow begins here!):** **Gooslett♂ Lv. 13** (new grey/purple mongoose Pokémon, `Quick Attack`), Tagling♀ Lv. 14 (`Payback`) — defeated turn 1695 (₽392).
+- **Teacher Maria `(59, 17)` (on Route 7 Falls bridge):** Minccino♀ Lv. 13 (`Double Slap`), **Sweeshell♂ Lv. 13** (new strawberry-vanilla cone snail Fairy-type, `Fairy Wind`) — defeated turn 1713 (₽312).
 
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
