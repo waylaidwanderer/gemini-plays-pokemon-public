@@ -330,7 +330,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
 6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 21 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
-    - [ ] Elite Four Member #2 Phoebe
+    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
@@ -426,7 +426,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
-  5. [ ] Phoebe - Dusclops #1, #2, Banette #1, & Sableye DEFEATED! Bullet Seed striking final Banette Lv 49 (#2).
+  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
+  6. [ ] Glacia (Advancing to Room 3)
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
@@ -5101,7 +5102,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Dusclops #1, #2, Banette #1, & Sableye DEFEATED! Bullet Seed striking final Banette Lv 49 (#2). SAGE Lv 95 (111/283 HP). Cash: ¥5,993. 8 Revives in Bag.
+- Status: Attempt 21 Active! Sidney & Phoebe DEFEATED! SAGE Lv 95 (111/283 HP). Advancing to Room 3 (Glacia). Cash: ¥11,093. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 111/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (10/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).
@@ -5120,7 +5121,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x8 (1 in Room 2, 8 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥5,993 (won ¥4,900 from Sidney)
+- Money: ¥11,093 (won ¥5,100 from Phoebe)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5129,7 +5130,7 @@ A large meteorological research institute located in northern Route 119 beside t
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
 4. [ ] Challenge the Elite Four (Attempt 21 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
-    - [ ] Elite Four Member #2 Phoebe
+    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
