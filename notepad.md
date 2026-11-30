@@ -668,6 +668,7 @@
 - **Thalia — Fluffingo (♀, Lv12, `#100` Stream Pokémon):** **`Normal / Flying`** (Original fluffy pink flamingo chick Fakemon; caught on Route 8 `(35, 50)` on Turn 1500; observed moves: `Peck` + Attack-lowering/status move).
 - **Atlas — Pelagecko (♂, Lv13, `#093` Shrubbery Pokémon):** **`Rock / Grass`** (Original mossy stone-backed gecko Fakemon; caught on Route 8 `(18, 51)` on Turn 1528; observed moves: `Withdraw`, `Sand Attack`).
 - **Apophis — Slithoom (♂, Lv14, `#107` Potdweller Pokémon):** **`Ground`** (Original desert sand-serpent Fakemon in a protective tail pot; species can have `Desert Curse` [summons Sandstorm on hit]; caught on Route 9 `(31, 28)` on Turn 1577; observed move: `Headbutt`).
+- **Saguaro — Cacnea (♂, Lv13, `#109` Cactus Pokémon):** **`Grass`** (PokéDex hints at desert wind speed momentum: *"build up speed for hours before crashing into prey"*; caught on Route 9 `(60, 50)` on Turn 1631; observed move: `Sand Attack`).
 
 
 
