@@ -426,7 +426,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
-  5. [ ] Phoebe - Dusclops Lv 48 DEFEATED! Facing Banette Lv 49 (#1).
+  5. [ ] Phoebe - Phoebe burned Full Restore #1 on Dusclops Lv 48! Bullet Seed finishing Dusclops.
   5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
@@ -5102,10 +5102,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Dusclops Lv 48 DEFEATED! Facing Banette Lv 49 (#1). SAGE Lv 95 (213/283 HP). Cash: ¥5,993. 9 Revives in Bag.
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Phoebe burned Full Restore #1 on Dusclops Lv 48. SAGE Lv 95 (213/283 HP) striking to KO Dusclops. Cash: ¥5,993. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 213/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (23/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 213/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (21/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5136,6 +5136,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Phoebe Full Restore #1 on Dusclops (Turn 28043 Discovery): Phoebe used Full Restore #1 on lead Dusclops Lv 48 when it dropped to critical HP (~20%), forfeiting Dusclops's attack for the turn and burning her first healing reserve.
 - Level 95 SAGE Stat Verification (Turn 28031 Discovery): SAGE reached Level 95! Max HP 283 (+3), Atk 212 (+2), Def 153 (+1), SpA 231 (+3), SpD 207 (+2), Spe 279 (+3). Overgrow threshold is <= 94 HP.
 - In-Mart Clerk Dialogue Printing Delay (Turn 28015-28016 Discovery): When talking to the Poké Mart clerk, the intro dialogue requires ~1500ms to finish or a fast-forward B press before the [BUY / SELL / QUIT] menu accepts the A confirmation. Premature inputs risk selecting QUIT.
 - Attempt 20 Conclusion & Economic Reset (Turn 28013-28016): Attempt 20 concluded at Champion Wallace's final Pokémon (Gyarados Lv 56, 25/26 League Pokémon defeated!). Peaked at ¥23,187 cash, halved to ¥11,593 upon whiteout. Purchased 7 Revives for ¥10,500 at the League Mart, stocking 9 Revives in Bag for Attempt 21! SAGE Lv 94 and all 5 anchors fully restored.
