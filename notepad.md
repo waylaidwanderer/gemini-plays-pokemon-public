@@ -5241,5 +5241,6 @@ A large meteorological research institute located in northern Route 119 beside t
 - Sacrificial Revive Execution vs Champion Wallace: Sacrificing Guava Lv 30 guarantees a damage-free, turn-start +6 priority Revive on SAGE, restoring SAGE to 137/274 HP with full 270 Speed to finish off weakened opponents.
 - Level 93 SAGE Stat Verification (Turn 27791 Discovery): SAGE reached Level 93! Max HP 277 (+3), Atk 207 (+2), Def 150 (+1), SpA 226 (+3), SpD 203 (+3), Spe 273 (+3).
 - Wallace Ace Milotic Defeated (Turn 27823 Discovery): Milotic Lv 58 defeated after Sacrificial Revive sequence restored SAGE to 138 HP, proving Sacrificial Revive protocol functions flawlessly against Champion-level aces.
+- Sacrificial Revive In-Battle Targeting Protocol (Turns 28243-28248 Proof): When active ace faints and anchor is sent in, active anchor occupies Left Box. The fainted ace (SAGE) occupies Row 1 of the Right Column. Pressing Right from Left Box moves cursor directly to Row 1 (SAGE). Revive restores 50% max HP (144/289 HP) with +6 priority. Anchor absorbs incoming attack and faints, granting SAGE a damage-free forced replacement entry with all stat drops reset to 0 and full base Speed restored.
 
 <hr>
