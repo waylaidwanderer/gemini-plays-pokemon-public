@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Room 4 (Drake): SAGE fainted vs Salamence (~35% HP). Cobalu Lv 18 active, applying Revive on SAGE! 9 Revives in Bag.
+- Status: Attempt 22 Active! Room 4 (Drake): SAGE revived to 144/289 HP! Cobalu absorbing Salamence's attack. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 0/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (3/20), Quick Attack (26/30). Status: FNT (Sacrificial Revive target).
