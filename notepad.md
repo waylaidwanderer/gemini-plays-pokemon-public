@@ -39,6 +39,7 @@
 - **Triton** (Poliwag ♂, Lv. 10, Water, teal color variant) — Caught on Route 7 in Poké Ball (turn 1621).
 - **Daphne** (Anolite ♀, #085, Lv. 9, Normal — Anole Pokémon) — Caught on Route 7 in Poké Ball (turn 1670).
 - **Eros** (Fluffingo ♂, #100, Lv. 14, Normal/Flying — Stream Pokémon) — Caught on Route 8 in Poké Ball (turn 2129).
+- **Argus** (Exeggcute ♂, #088, Lv. 13, Grass/Psychic — Egg Pokémon) — Caught on Route 8 in Poké Ball (turn 2185).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -384,6 +385,7 @@
 
 ## Wild Encounters
 - **Fluffingo** (#100, Normal/Flying — Stream Pokémon, Lv. 14; caught **Eros**♂ on turn 2129 in southern tall grass near `(20, 40)`).
+- **Exeggcute** (#088, Grass/Psychic — Egg Pokémon, Lv. 13; caught **Argus**♂ on turn 2185 in southern tall grass at `(29, 40)`).
 
 
 <hr>
