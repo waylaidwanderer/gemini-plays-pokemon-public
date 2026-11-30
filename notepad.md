@@ -613,7 +613,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv18, Turn 1485):** HP 41/41 | Atk 10 | Def 26 | SpA 17 | SpD 25 | Spe 18
+- **Stats (Lv19, Turn 1566):** HP 42/42 | Atk 10 | Def 27 | SpA 18 | SpD 26 | Spe 19
 - **Current Moves (FULL 4 SLOTS — `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
   - `Razor Leaf` (Grass, Physical, 55 BP STAB, 25 PP — high crit ratio + hits both foes in Double Battles; learned Lv13 on Turn 744 over `Growth`!)
