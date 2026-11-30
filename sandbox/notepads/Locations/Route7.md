@@ -25,6 +25,7 @@
 - **Spelunker Stoney `(25, 20)`:** Roggenrola♂ Lv. 14, Roggenrola♂ Lv. 16 — defeated turn 1654 (₽320); mentions settlers long ago panned for gold nuggets washed downriver here, and there is a gold buyer in **South Edelweiss** on the east side past the ball court.
 - **Gangster Scarpelli `(57, 17)` (on Route 7 Falls bridge, Rain Shadow begins here!):** **Gooslett♂ Lv. 13** (new grey/purple mongoose Pokémon, `Quick Attack`), Tagling♀ Lv. 14 (`Payback`) — defeated turn 1695 (₽392).
 - **Teacher Maria `(59, 17)` (on Route 7 Falls bridge):** Minccino♀ Lv. 13 (`Double Slap`), **Sweeshell♂ Lv. 13** (new strawberry-vanilla cone snail Fairy-type, `Fairy Wind`) — defeated turn 1713 (₽312).
+- **Fisherman Marlin `(51, 22)` (Route 7 Falls basin east bank):** **Bellarva♂ Lv. 15** (new diving-bell bubble larva, weak to Electric!) — defeated turn 1782 (Electra & Ares → Lv. 17).
 
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
