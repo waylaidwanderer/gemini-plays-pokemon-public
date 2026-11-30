@@ -3,13 +3,13 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Wailord in critical red HP; resolving Turn 1 counterattack. SAGE Lv 96 (4/286 HP, Overgrow active). Cash: ¥21,893. 6 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Lead Wailord in critical red HP. SAGE FNT -> sending anchor Cobalu for Sacrificial Revive! Cash: ¥21,893. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 4/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (3/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 0/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (3/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: FNT (Sacrificial Revive queued).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (Active in battle!).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 0/101. Status: FNT (Sacrificial Anchor absorbed hit).
 
