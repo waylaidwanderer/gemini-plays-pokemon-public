@@ -471,6 +471,11 @@
 
 ## Speedwell — Overview & Exploration
 - **West Seamless Border (`Route 9 (75, y) <-> Speedwell (0, y - 24)`, Verified Turn 1729):** Enters western **Speedwell** `(0, 25)` directly east of the cleared `Totem Ontomb` pass.
+- **Arrival Cutscene (`(11, 25) -> (19, 27)`, Turns 1730–1734):** Two Sand Bandits pitch a fake `"miracle tonic, devised by the great minds of the overseas Pokémon HQ Lab"` by swapping a grey Pokémon for a brown color-variant while picking the crowd's pockets (`watch, wallet, necklace, pants!`) before fleeing. Crowd mentions **`Santana`** (`"Does Santana know about this?"` — key Speedwell authority / Gym Leader candidate!).
+- **Terraced Town Landmarks (In Progress):**
+  - **Upper Terrace (`y=23..29`):** Caravan wagon `(17..20, 23..24)`, **Staircase `(25..27, 30..33)`** descending to Middle Terrace.
+  - **Middle Terrace (`y=34..41`):** Western cottages `(22, 35)` & `(29, 35)`, blue-front house `(35, 35)`, adobe building `(17, 39)` (NPC outside at `(17, 40)`), Stone Well `(25, 41)`, Windmill/Water Tower `(28..29, 40..49)`, east stairs `(40..41, 38..39)`, and central **Staircase `(34..36, 42..45)`** descending to Lower Terrace.
+  - **Lower Terrace (`y=46..61+`):** Blue-front houses `(31, 49)` & `(32, 56)`, adobe building `(40, 48)`, **Speedwell `BANK` `(44, 55)`**, west red-awning building `(x <= 30, y = 53+)`, and south cobblestone road `(43, 58+)`.
 
 
 <hr>
