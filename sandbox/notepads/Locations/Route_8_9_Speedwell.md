@@ -71,3 +71,14 @@
   - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
   - **West off Route 10:** **`Desert Bypass`**.
   - **East of Route 10:** **`Route 11`** -> **`Oasis Cave`** -> **`The Farmstead`** -> **Mandrake City**.
+
+## Stardust Dunes & Glittering Grotto (`Turns 2043+`)
+- **West Seamless Border (`Route 10 (40, 31) <-> Stardust Dunes (0, 34)`, Verified Turn 2043):** Clear weather (no Sandstorm!). Matches Big Bro's fallen-star pink Stardust valley rumor (`Turn 1643`).
+- **Terrain Distinction (`Verified Turns 2044, 2047–2048`):**
+  - **Light-Pink Stardust Sand (`e.g. (1..3, 36..38), (22..26, 26..28)`):** Non-encounter walkable ground (`0` encounters).
+  - **Darker Deep-Pink Dithered Stardust Patches (`e.g. (15..21, 24..27)`):** Active wild-encounter terrain!
+- **Verified Wild Pokémon:**
+  - **`Pupnik`** (`#123` Starlight Pokémon, **`Fairy`**, evolves into `Laikosmo`, Moon Ball `4x` candidate; caught ♂ Lv16 at `(19, 25)` on Turns 2048–2056 -> **`Vostok`**; observed move: `Swift`).
+- **Landmarks & Interactables:**
+  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)` & `(21, 24)` (`Verified Turn 2047`).
+  - **Secret Base Wall Indent:** `(20, 23)`.
