@@ -338,6 +338,7 @@
 - `(58, 22)`: **Red Item Ball** on middle cliff shelf above **Rock Climb wall `(58, 24..26)`** (revisit with Rock Climb!).
 - `(37, 25)`: **Red Item Ball** on western waterfall cliff strip behind **horizontal Rock Climb wall `(36, 22)`** (confirmed `"The cliff is steep. A Pokémon may be able to climb it."` turn 1808; revisit with Rock Climb!).
 - `(42, 22)`: **Waterfall Cave Entrance** on northern edge of the Route 7 Falls water pool (Otto's rumor: cave full of ice-cold crystal-clear water; **Surf-gated** across the falls pool — revisit with HM Surf!).
+- `(84, 14)`: **Wht. Apricorn Tree** (upper-east cliff alcove above Edelweiss Gatehouse, harvested turn 1828).
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
