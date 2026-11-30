@@ -83,7 +83,8 @@
   - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, & `(19, 12)` (`Verified Turns 2047–2068`).
   - **Secret Base Wall Indent:** `(20, 23)`.
   - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
-  - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turn 2069):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green`) and crystal wall sparkles!
+  - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turns 2069–2099):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green, purple`)!
+    - **Dark Cave Visual Landmarks:** Tiny single-pixel multicolor dust (`e.g. (33, 45), (31, 42), (33, 39), (29, 37), (26, 34)`) marks **walkable cave floor**, whereas thicker diagonal gem chunks (`e.g. (35, 46), (37, 42), (29, 34)`) sit inside **impassable cave walls**!
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
