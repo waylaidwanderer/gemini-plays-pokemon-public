@@ -129,6 +129,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
-  6. [ ] Elite Four Member #3 Glacia - Active! Sealeo #1, #2, & Walrein KO'd (3/5); striking Glalie #1 Lv 50 with Facade (Turn 28208).
+  6. [ ] Elite Four Member #3 Glacia - Active! Glalie #1 in red HP; executing Sacrificial Revive on SAGE (Turn 28209).
   7. [ ] Elite Four Member #4 Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
