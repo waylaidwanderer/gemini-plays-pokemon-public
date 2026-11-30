@@ -18,3 +18,4 @@
 
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
+- **Pelagecko** (Lv. 11, tall grass, turn 1550).
