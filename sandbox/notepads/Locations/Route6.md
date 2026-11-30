@@ -13,7 +13,7 @@
 - `(20, 4)`: **Blk. Apricorn Tree** (north cliff shelf, harvested turn 1206).
 - `(15, 3)`: **Secret Base** cliff indent (needs Secret Power).
 - `(4, 3)`: **Cuttable Bush** blocking tall-grass path east toward **Route 7** (Luciano offered to help us clear these bushes if we retrieve his package from the factory basement).
-- `(2, 1)`: **Abandoned Factory Back Entrance** — ambushed by **Gangster Corozzo** & **Gangster Ricco** (back-to-back), then met mob boss **Luciano** (turn 1254), who healed our team and tasked us with grabbing a "hot ticket item" / package from the infested factory basement.
+- `(2, 1)`: **Abandoned Factory Back Entrance** — ambushed by **Gangster Corozzo** & **Gangster Ricco** (back-to-back), then met mob boss **Luciano** (turn 1254), who healed our team and tasked us with retrieving his **Briefcase** from the infested factory basement (B2F Boss Loudred Lv. 16). Delivered Briefcase at `(6, 12)` (turn 1440) -> received **HM01 (Cut)** (turn 1449); Luciano also promised to tell the **Edelweiss gate bagman** to waive the visitor's fee (says most of his business is in North Edelweiss).
 
 ## Trainers
 - **Boy Scout Ned `(15, 42)` & Girl Scout Sabrina `(15, 38)` (Double Battle):** Ned = Dolleep♀ Lv. 10 (Hypnosis), Joltik♀ Lv. 10; Sabrina = Exeggcute♀ Lv. 12 (Leech Seed), Stalkern♂ Lv. 14 (Kernut evolution — weak to Fire & Dark = Grass/Psychic or Grass/Ghost!) — Sabrina registers on **PokéNav Match Call** (defeated turn 1121; 6 level-ups across the party!).
