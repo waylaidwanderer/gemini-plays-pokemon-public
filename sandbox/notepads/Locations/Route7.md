@@ -18,6 +18,7 @@
 - `(53, 38)`: **TM49 Snatch** (gold TM ball just east of one-way west jump ledge `(52, 38..39)` into Route 7 Falls basin, collected turn 1724, verified in Bag turn 1734).
 - `(56..58, 36)`: Basin-Lip Berry Soil Plot — `(56, 36)` = 2 **Leppa Berries** (turn 1727), `(57, 36)` = 2 **Persim Berries** (turn 1729), `(58, 36)` = 2 **Iapapa Berries** (turn 1731).
 - `(51, 27)`: **Snoozing Fisherman** on the east bank of Route 7 Falls — wake him up to receive the **Old Rod** (Key Item, obtained turn 1763!).
+- `(58, 22)`: **Red Item Ball** on middle cliff shelf above **Rock Climb wall `(58, 24..26)`** (revisit with Rock Climb!).
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
