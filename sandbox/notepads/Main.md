@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Dusclops #1, #2, Banette #1, & Sableye DEFEATED (4/5 down!). Facing final Banette Lv 49 (#2). SAGE Lv 95 (111/283 HP). Cash: ¥5,993. 8 Revives in Bag.
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Dusclops #1, #2, & Banette #1 DEFEATED! Phoebe burned 2nd Full Restore on Sableye (all heals depleted!). SAGE Lv 95 (111/283 HP) striking Sableye with Bullet Seed. Cash: ¥5,993. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 111/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (13/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 111/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (12/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -37,6 +37,7 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Phoebe Full Restore #2 on Sableye (Turn 28064 Discovery): Phoebe used her second Full Restore on Sableye Lv 50 when it dropped to critical HP (~25%), completely depleting all of Phoebe's healing items. Phoebe has 0 Full Restores remaining for the rest of Room 2.
 - Grudge Target Absorption Proof in Attempt 21 (Turn 28060-28061): When Banette #1 used Grudge upon fainting, KOing it with Aerial Ace caused Grudge to specifically wipe Aerial Ace (15 -> 0 PP), leaving vital STAB Bullet Seed (14/30 PP), Quick Attack (30/30 PP), and Facade (18/20 PP) 100% intact and protected for Wallace!
 - Phoebe Full Restore #1 on Dusclops (Turn 28043 Discovery): Phoebe used Full Restore #1 on lead Dusclops Lv 48 when it dropped to critical HP (~20%), forfeiting Dusclops's attack for the turn and burning her first healing reserve.
 - Level 95 SAGE Stat Verification (Turn 28031 Discovery): SAGE reached Level 95! Max HP 283 (+3), Atk 212 (+2), Def 153 (+1), SpA 231 (+3), SpD 207 (+2), Spe 279 (+3). Overgrow threshold is <= 94 HP.
