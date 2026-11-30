@@ -439,7 +439,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
-  6. [ ] Elite Four Member #3 Glacia - Active! Sealeo #1 & #2 KO'd (2/5); facing Ace Walrein Lv 53 (Turn 28202).
+  6. [ ] Elite Four Member #3 Glacia - Active! Sealeo #1 & #2 KO'd (2/5); Glacia Full Restore #1 burned; facing Ace Walrein (Turn 28203).
   7. [ ] Elite Four Member #4 Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
@@ -5116,7 +5116,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 22 Active! Sealeo #1 & #2 DEFEATED (2/5)! Facing Ace Walrein Lv 53. SAGE Lv 96 (~90-150 HP). Cash: ¥10,446. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: ~90-150/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (29/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: ~116/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (13/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (29/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
