@@ -331,7 +331,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 22 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28171)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
-    - [ ] Elite Four Member #3 Glacia
+    - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 22, Turn 28216)!
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
@@ -5116,7 +5116,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 22 Active! SAGE active (143 HP, 282 Spe); executing Facade to KO Glalie #1 (4/5)! Final Glalie #2 incoming. Cash: ¥10,446. 10 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 103/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20), Quick Attack (30/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 86/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5132,7 +5132,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x10 (10 remaining for Attempt 22!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥10,446 (won ¥5,100 from Phoebe)
+- Money: ¥15,746 (won ¥5,300 from Glacia)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5142,7 +5142,7 @@ A large meteorological research institute located in northern Route 119 beside t
 4. [ ] Challenge the Elite Four (Attempt 22 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Attempt 22, Turn 28171)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
-    - [ ] Elite Four Member #3 Glacia
+    - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 22, Turn 28216)!
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
