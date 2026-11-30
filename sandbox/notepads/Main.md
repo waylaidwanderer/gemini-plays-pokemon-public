@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! OHKOing lead Wailord Lv 57 with Overgrow Bullet Seed; Ace Milotic incoming! SAGE Lv 96 (4/286 HP, Overgrow active). Cash: ¥21,893. 6 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Wailord in critical red HP; resolving Turn 1 counterattack. SAGE Lv 96 (4/286 HP, Overgrow active). Cash: ¥21,893. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 4/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (3/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Overgrow Active!).
