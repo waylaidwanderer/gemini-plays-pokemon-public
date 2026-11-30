@@ -23,7 +23,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv19, Turn 1633):** HP 46/46 | Atk 31 | Def 23 | SpA 25 | SpD 26 | Spe 22
+- **Stats (Lv20, Turn 1954):** HP 48/48 | Atk 32 | Def 24 | SpA 27 | SpD 27 | Spe 23
 - **Current Moves (FULL 4 SLOTS — `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
