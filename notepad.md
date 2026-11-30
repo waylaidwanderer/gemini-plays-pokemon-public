@@ -461,6 +461,11 @@
   - **Luchador El Gato `(57, 49)` facing `Down` — DEFEATED Turn 1605:** Flanked from `(56, 49)` (`1v1`, avoiding 2-Trainer crossfire with `(57, 54)`!). 1 Pokémon — `Kotora` ♂ Lv18 (`Charge`, `Quick Attack`); prize `¥504`.
   - **Luchador El Ratto `(57, 54)` facing `Up` — DEFEATED Turn 1620:** 1 Pokémon — `Gooslett` ♂ Lv18 (`Bite` [high flinch rate — likely `Serene Grace`!]); prize `~¥504`.
   - **Desert Payphone `(60, 49)` (`Called Home Turn 1642–1644, ¥50`):** Calls **Big Bro** (PokéDex check: `49 seen / 21 caught`, optional Save, and secret rumor: *"I heard there's a valley way deep in the desert where a star once fell, and all the sand is pink with Stardust"*) and **Mom**.
+- **Upper Eastern Caravan Trail (`Stairs (64..65, 49)` -> `Mileposts (63, 46), (67, 41), (62, 37), (49, 30)`):**
+  - **Old Man NPC `(62, 38)`** (facing `Down` below milepost `(62, 37)`).
+  - **Apricorn Tree `(60, 31)` (`Harvested Turn 1653`):** **`1x Red Apricorn`**.
+  - **Sand Bandit César `(47, 31 -> 47, 29)` spinner — DEFEATED Turn 1672:** 2 Pokémon — `Cacnea` ♂ Lv17 + **`Scaypalm` ♀ Lv18** (Original Fakemon cannon-tailed desert scorpion; `Bug` + Fire-resisting secondary type [`1x` from `Incinerate`], high Def, used `Struggle Bug`; `Electra` hit Lv19 & learned `Electroweb`).
+  - **Secret Base Indent `(42, 29)`** (on rock cliff north of Wrecked Wagon).
 
 
 <hr>
@@ -633,11 +638,11 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv18, Turn 1516):** HP 47/47 | Atk 22 | Def 24 | SpA 26 | SpD 26 | Spe 29
-- **Current Moves (FULL 4 SLOTS — `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv19, Turn 1674):** HP 49/49 | Atk 24 | Def 25 | SpA 27 | SpD 27 | Spe 31
+- **Current Moves (FULL 4 SLOTS — `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
-  - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)
+  - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
   - `Bug Bite` (Bug, Physical, 60 BP STAB, 20 PP — **steals & eats foe's held Berry, pairing with `Unnerve` + `Screech`!** Learned Lv15 on Turn 994 over `Fury Cutter`!)
 
 ## 6. Athena — Leonte (♀) — (#015, Original Fakemon)

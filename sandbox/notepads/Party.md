@@ -63,11 +63,11 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv18, Turn 1516):** HP 47/47 | Atk 22 | Def 24 | SpA 26 | SpD 26 | Spe 29
-- **Current Moves (FULL 4 SLOTS — `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv19, Turn 1674):** HP 49/49 | Atk 24 | Def 25 | SpA 27 | SpD 27 | Spe 31
+- **Current Moves (FULL 4 SLOTS — `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
-  - `ThunderShock` (Electric, Special, learned Lv5 on Turn 315!)
+  - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
   - `Bug Bite` (Bug, Physical, 60 BP STAB, 20 PP — **steals & eats foe's held Berry, pairing with `Unnerve` + `Screech`!** Learned Lv15 on Turn 994 over `Fury Cutter`!)
 
 ## 6. Athena — Leonte (♀) — (#015, Original Fakemon)
