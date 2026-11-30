@@ -14,7 +14,7 @@
 - Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 20, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
+- **Caspian** (Coppeshu ♂, #008, Lv. 20, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 58, Atk 39, Def 33, SpA 32, SpD 35, Spe 44 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
 - **Shellie** (Shellos ♀, #160, Lv. 19, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 60, Atk 26, Def 27, SpA 30, SpD 31, Spe 21 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 18, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 52, Atk 27, Def 28, SpA 32, SpD 31, Spe 23 | Moves: Mud-Slap, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 18, Dark/Fighting) — Ability: Moxie | Stats: HP 46, Atk 36, Def 32, SpA 22, SpD 30, Spe 24 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
