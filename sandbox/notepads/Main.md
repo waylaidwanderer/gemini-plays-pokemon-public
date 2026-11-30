@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney, Phoebe, & Glacia DEFEATED! Kingdra in red HP; executing Quick Attack to conquer Drake! Cash: ¥16,393 (+¥5,500 pending). 6 Revives in Bag.
+- Status: Attempt 21 Active! Sidney, Phoebe, & Glacia DEFEATED! Drake's Full Restores 100% DEPLETED! Kingdra at ~60% HP; striking with Quick Attack. SAGE Lv 95 (41 HP, Overgrow active). Cash: ¥16,393 (+¥5,500 pending). 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 84/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (4/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 41/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (4/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -37,6 +37,8 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Drake Dual Full Restore Depletion Proof in Attempt 21 (Turn 28123 & 28127 Discovery): Drake used Full Restore #1 on Ace Salamence Lv 55 (Turn 28123) and Full Restore #2 on Kingdra Lv 53 (Turn 28127). Both of Drake's Full Restores are 100% depleted; his final Pokémon has zero healing reserves remaining.
+- Intimidate Reset via Sacrificial Revive vs Salamence (Turn 28120-28122 Proof): SAGE was revived to 141 HP via anchor Cipher. Cipher absorbed Rock Slide, providing SAGE a free forced replacement entry with the -1 Attack Intimidate debuff completely reset to 0, regaining full 212 Attack to destroy Salamence with critical Facade.
 - Sacrificial Revive Clean Switch & Stat Reset vs Glacia (Turn 28095-28097 Proof): SAGE revived to 141/283 HP (+6 priority) via anchor Lilz. Lilz absorbed Shadow Ball, providing SAGE a free switch-in via forced replacement with 100% of prior Speed drops (-1 from Icy Wind) wiped clean, regaining full 279 Speed to finish Glalie #2.
 - Glacia Dual Full Restore Depletion Proof (Turn 28088 & 28095 Discovery): Glacia carries exactly 2 Full Restores. Full Restore #1 was used on Glalie #1 Lv 50 (Turn 28088); Full Restore #2 was used on Glalie #2 Lv 52 (Turn 28095). Both Full Restores are 100% depleted; her final Pokémon has zero healing reserves remaining.
 - Phoebe Full Restore #2 on Sableye (Turn 28064 Discovery): Phoebe used her second Full Restore on Sableye Lv 50 when it dropped to critical HP (~25%), completely depleting all of Phoebe's healing items. Phoebe has 0 Full Restores remaining for the rest of Room 2.
