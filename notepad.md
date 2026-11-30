@@ -488,8 +488,8 @@
     - **La Casa de Lucha `(40, 48)` (`Verified Turns 1822–1829`):** Luchador Dojo ring! Center Boss Luchador `(5, 4)` challenges you to defeat **3 Luchadores in a row** to join the lucha clan.
     - **Speedwell `BANK` / Post Office `(44, 55)` (`Verified Turns 1831–1835`):** Houses a **PC `(6, 4)`** and **Post Office / Mystery Code counter `(4, 3)`**.
     - **South Exit Road `(47, 66..77) <-> Route 10 (10, 0)` (`Verified Turns 1859–1918`):** Connects seamlessly south into **Route 10** (permanent **Sandstorm** weather; Signpost `(8, 10)`: **`-Routes 10 & 11- Deep Canyon`**; wild **`Gligar` ♂ Lv18** [`Sand Veil`, `Knock Off`, `Fury Cutter`, `Quick Attack` — caught as `Pazuzu`], **`Trapinch` ♂ Lv16** [caught as `Simoom`], **`Scorpel` ♀ Lv17** [`Bug Bite`], & **`Cacnea` ♂ Lv17** [`Sand Veil`, `Growth`, `Leech Seed`] in deep sand `(8..13, 4..10)`!).
-- **Surrounding `PokéNav` Region Map Landmarks (`Verified Turns 1862–1864`):**
-  - **North of Speedwell (`(51, 13+)`):** **`Hollow Canyon`** (1-tile northern canyon spur directly off Speedwell!).
+- **Surrounding `PokéNav` Region Map Landmarks (`Verified Turns 1862–1864, 1942–1946`):**
+  - **North of Speedwell (`(50..51, 2)` via road `(50, 27..2)`):** **`Hollow Canyon` — Speedwell's Open-Air Gym Gate!** Currently blocked at `(51, 1)` between concrete plinths `(50, 1)` & `(52, 1)` by a Sand Bandit guard (`"Gym? ... Closest you could get is up through here. But Santana's out. Sorry. See you next week."`, `Turn 1944`). Note fast eastern staircase shortcut `(40..41, 31..39)` connects Upper Terrace `(41, 30)` directly down to Middle Terrace `(41, 40)`.
   - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
   - **West off Route 10:** **`Desert Bypass`**.
   - **East of Route 10:** **`Route 11`** -> **`Oasis Cave`** -> **`The Farmstead`** -> **Mandrake City**.
