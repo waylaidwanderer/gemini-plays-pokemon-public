@@ -6,7 +6,7 @@
 - Status: Attempt 22 Active! Room 4 (Drake): Shelgon, Flygon, Altaria DEFEATED. Drake used Full Restore #1 on Ace Salamence Lv 55 (~90% HP). SAGE (28/289 HP, Overgrow Active!). Cash: ¥15,746. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 28/289 (Overgrow Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (4/20), Quick Attack (26/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 28/289 (Overgrow Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (3/20), Quick Attack (26/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
