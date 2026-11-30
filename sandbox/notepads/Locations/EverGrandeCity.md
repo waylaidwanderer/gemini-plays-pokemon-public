@@ -120,4 +120,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! SAGE revived to 143 HP; Sacrificial Revive resolving vs red-HP Wailord (Turn 28141) -> Hall of Fame!
+  8. [ ] Champion Wallace - Active! Cobalu fainted; sending SAGE (143 HP, 282 Spe) vs Wailord (Turn 28143) -> Hall of Fame!
