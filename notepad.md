@@ -319,7 +319,7 @@
 ## Landmarks & Items
 - `(11, 38)`: Etched Trainer signpost — `"Monty and Buddy were here!"` (Monty's Marmroot is named **Buddy**!).
 - `(12, 38)`: Blonde NPC explains that Scraggy and Tagling paint fake guide arrows in the Glassworks to disorient urban explorers.
-- `(16..18, 29)`: Berry Soil Plot — `(18, 29)` = 2 **Figy Berries** (harvested turn 1490).
+- `(16..18, 29)`: Berry Soil Plot — `(18, 29)` = 2 **Figy Berries** (turn 1490), `(17, 29)` = 2 **Chesto Berries** (turn 1493), `(16, 29)` = 2 **Figy Berries** (turn 1495).
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
