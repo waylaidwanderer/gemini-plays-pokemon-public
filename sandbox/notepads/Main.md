@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Room 4 (Drake): Shelgon & Flygon DEFEATED, Altaria (~30% HP). Sacrificial Revive in progress via Lilz! Cash: ¥15,746. 10 Revives in Bag.
+- Status: Attempt 22 Active! Room 4 (Drake): Shelgon & Flygon DEFEATED, Altaria (~30% HP). SAGE active at 144/289 HP! Cash: ¥15,746. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (7/20), Quick Attack (27/30). Status: OK (Reserve, ready to enter!).
