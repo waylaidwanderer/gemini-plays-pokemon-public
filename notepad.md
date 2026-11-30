@@ -5104,7 +5104,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 & Dusclops #2 DEFEATED! Facing Banette Lv 49 (#1). SAGE Lv 95 (141/283 HP). Cash: ¥5,993. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 141/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (17/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 103/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (15/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (Revived, Curse Purged!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
