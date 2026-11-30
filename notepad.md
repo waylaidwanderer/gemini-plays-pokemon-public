@@ -430,7 +430,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Cobalu fainted; sending SAGE (143 HP, 282 Spe) vs Wailord (Turn 28143) -> Hall of Fame!
+  8. [ ] Champion Wallace - Active! SAGE active (143 HP, 282 Spe); striking lead Wailord with Bullet Seed (Turn 28144) -> Hall of Fame!
 
 
 <hr>
@@ -5102,10 +5102,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Cobalu absorbed Water Spout; sending in SAGE (143 HP, 282 Spe) to strike Wailord! Cash: ¥21,893. 5 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! SAGE active (143 HP, 282 Spe); striking lead Wailord with Bullet Seed! Cash: ¥21,893. 5 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 143/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (3/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Revived!).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 143/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (2/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Active, 143 HP!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
