@@ -326,6 +326,7 @@
 - `(12, 38)`: Blonde NPC explains that Scraggy and Tagling paint fake guide arrows in the Glassworks to disorient urban explorers.
 - `(16..18, 29)`: Berry Soil Plot — `(18, 29)` = 2 **Figy Berries** (turn 1490), `(17, 29)` = 2 **Chesto Berries** (turn 1493), `(16, 29)` = 2 **Figy Berries** (turn 1495). *(Planted 1 Oran Berry at `(16, 29)` on turn 1500.)*
 - `(5, 23)`: **Blue Apricorn Tree** (reached via north path past Bird Punk Jay & diagonal stairs `(10, 21)`, harvested turn 1546).
+- `(31, 29)`: **Repel** (item ball tucked behind pine tree in upper-east tall grass, collected turn 1629).
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
