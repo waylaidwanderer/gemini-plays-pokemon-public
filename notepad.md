@@ -427,7 +427,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
-  6. [ ] Glacia - Active! SAGE revived to 141 HP; Sacrificial Revive resolving vs Glalie #2 (Turn 28095).
+  6. [ ] Glacia - Active! Glacia Full Restores 100% depleted; Lilz active, SAGE revived at 141 HP (Turn 28096).
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
@@ -5135,6 +5135,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Glacia Dual Full Restore Depletion Proof (Turn 28088 & 28095 Discovery): Glacia carries exactly 2 Full Restores. Full Restore #1 was used on Glalie #1 Lv 50 (Turn 28088); Full Restore #2 was used on Glalie #2 Lv 52 (Turn 28095). Both Full Restores are 100% depleted; her final Pokémon has zero healing reserves remaining.
 - Phoebe Full Restore #2 on Sableye (Turn 28064 Discovery): Phoebe used her second Full Restore on Sableye Lv 50 when it dropped to critical HP (~25%), completely depleting all of Phoebe's healing items. Phoebe has 0 Full Restores remaining for the rest of Room 2.
 - Grudge Target Absorption Proof in Attempt 21 (Turn 28060-28061): When Banette #1 used Grudge upon fainting, KOing it with Aerial Ace caused Grudge to specifically wipe Aerial Ace (15 -> 0 PP), leaving vital STAB Bullet Seed (14/30 PP), Quick Attack (30/30 PP), and Facade (18/20 PP) 100% intact and protected for Wallace!
 - Phoebe Full Restore #1 on Dusclops (Turn 28043 Discovery): Phoebe used Full Restore #1 on lead Dusclops Lv 48 when it dropped to critical HP (~20%), forfeiting Dusclops's attack for the turn and burning her first healing reserve.

@@ -37,6 +37,7 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Glacia Dual Full Restore Depletion Proof (Turn 28088 & 28095 Discovery): Glacia carries exactly 2 Full Restores. Full Restore #1 was used on Glalie #1 Lv 50 (Turn 28088); Full Restore #2 was used on Glalie #2 Lv 52 (Turn 28095). Both Full Restores are 100% depleted; her final Pokémon has zero healing reserves remaining.
 - Phoebe Full Restore #2 on Sableye (Turn 28064 Discovery): Phoebe used her second Full Restore on Sableye Lv 50 when it dropped to critical HP (~25%), completely depleting all of Phoebe's healing items. Phoebe has 0 Full Restores remaining for the rest of Room 2.
 - Grudge Target Absorption Proof in Attempt 21 (Turn 28060-28061): When Banette #1 used Grudge upon fainting, KOing it with Aerial Ace caused Grudge to specifically wipe Aerial Ace (15 -> 0 PP), leaving vital STAB Bullet Seed (14/30 PP), Quick Attack (30/30 PP), and Facade (18/20 PP) 100% intact and protected for Wallace!
 - Phoebe Full Restore #1 on Dusclops (Turn 28043 Discovery): Phoebe used Full Restore #1 on lead Dusclops Lv 48 when it dropped to critical HP (~20%), forfeiting Dusclops's attack for the turn and burning her first healing reserve.
