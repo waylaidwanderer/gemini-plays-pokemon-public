@@ -19,7 +19,7 @@
 - **Orpheus** (Leonte ♂, #015, Lv. 18, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 52, Atk 27, Def 28, SpA 32, SpD 31, Spe 23 | Moves: Mud-Slap, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 18, Dark/Fighting) — Ability: Moxie | Stats: HP 46, Atk 36, Def 32, SpA 22, SpD 30, Spe 24 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
 - **Vulcan** (Puddipup ♂, #078, Lv. 17, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 48, Atk 30, Def 19, SpA 31, SpD 22, Spe 28 | Moves: Incinerate, Flame Wheel, Charm, Bite.
-- **Electra** (Joltik ♀, #019, Lv. 17, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 45, Atk 26, Def 23, SpA 26, SpD 23, Spe 28 | Moves: Absorb, Thunder Wave, ThunderShock, Bug Bite.
+- **Electra** (Joltik ♀, #019, Lv. 18, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 47, Atk 27, Def 24, SpA 28, SpD 24, Spe 30 | Moves: Absorb, Thunder Wave, ThunderShock, Bug Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
@@ -383,6 +383,7 @@
 ## Trainers
 - **Gangster Richard `(17, 24)`** (defeated turn 2103, ₽420, registered on **PokéNav Match Call**): Gooslett♂ Lv. 15 (`Quick Attack`), Venipede♂ Lv. 15 (`Protect`). Mentioned *"running information to the Bandits"*.
 - **Pokémaniac Antoine `(25, 41)`** (defeated turn 2164, ₽280): Anolite♀ Lv. 14, Anolite♀ Lv. 14 (`Lick`, `Focus Energy`), Anolite♂ Lv. 14 (3 distinct color variants!).
+- **Girl Scout Jill `(24, 54)`** (defeated turn 2208): Cottonee♂ Lv. 15, Sweeshell♀ Lv. 15 (weak to Steel!).
 
 ## Wild Encounters
 - **Fluffingo** (#100, Normal/Flying — Stream Pokémon, Lv. 14; caught **Eros**♂ on turn 2129 in southern tall grass near `(20, 40)`).
