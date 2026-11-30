@@ -514,7 +514,10 @@
   - **Secret Base Wall Indent:** `(20, 23)`.
   - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
   - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turns 2069–2099):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green, purple`)!
-    - **Dark Cave Visual Landmarks:** Tiny single-pixel multicolor dust (`e.g. (33, 45), (31, 42), (33, 39), (29, 37), (26, 34)`) marks **walkable cave floor**, whereas thicker diagonal gem chunks (`e.g. (35, 46), (37, 42), (29, 34)`) sit inside **impassable cave walls**!
+    - **Dark Cave Visual Landmarks (`Refined Turn 2113`):** Thicker diagonal gem chunks (`e.g. (35, 46), (37, 42), (29, 34)`) always sit inside walls, while tiny single-pixel multicolor dust appears on **both** walkable floor (`e.g. (33, 45), (33, 39), (29, 37), (18, 27), (12, 28), (7, 31)`) AND raised vertical cliff faces (`e.g. (13, 26), (8, 26), (20, 25)` — never attach wild-encounter settle macros to tiles outside the 2.5-tile spotlight circle!).
+    - **Interior Routing & Trainers (`Turns 2080–2120`):**
+      - Entrance `(28, 48)` -> east/north around central pillars `(30, 45) -> (33, 42) -> (32, 37) -> (27, 36) -> (29, 30) -> (25, 25) -> (24, 23)` (one-way south-facing shortcut ledge `(24..25, 22)`!) -> west along `(24, 26) -> (22, 27) -> (18, 27) -> (12, 28) -> (7, 27) -> (5, 30)`.
+      - **Sand Bandit Sergio `(5, 29)` (`DEFEATED Turn 2120`):** 1 Pokémon — `Scorpel` ♀ Lv17 (`Bug Bite`, `Metal Claw`).
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
