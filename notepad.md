@@ -47,6 +47,7 @@
 - **Badge #1 — Superhot Badge** (Catsear City Gym Leader Bastion, turn 702; unlocks HM **Cut** outside battle; also received **TM38 Incinerate** and **PokéNav**).
 - **HM01 Cut** (Luciano on Route 6 after Glassworks basement Briefcase quest, turn 1449; also waived Edelweiss gate visitor's fee).
 - **Old Rod** (Snoozing Fisherman at Route 7 Falls `(51, 27)`, turn 1763).
+- **Bicycle** (Luciano's bagman at South Edelweiss west gate `(10, 23)`, turn 1884).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
@@ -60,6 +61,7 @@
 - `Locations/Route5.md`: Route 5 sunflower fields, landmarks, items, trainers, and wild encounters.
 - `Locations/Route6.md`: Route 6 landmarks, items, trainers, and wild encounters.
 - `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.
+- `Locations/SouthEdelweiss.md`: South Edelweiss landmarks, Inn, Bicycle, and North Edelweiss / Mandrake City leads.
 
 
 <hr>
@@ -391,6 +393,22 @@
 - **PKMN Trainer Willow** (Route 1 west, defeated turn 167): Crackliss ♀ Lv. 5 (₽100).
 - **Lass Jane** (Route 2 `(20, 11)`, defeated turn 349–354): Caroot ♀ Lv. 4 (Grass, Vine Whip), Shope ♀ Lv. 4 (Tackle); prize ₽48.
 - **Youngster Sonny** (Route 2 `(16, 22)`, defeated turn 386–388): Leonte ♀ Lv. 5 (Flying/Ground, Peck); prize ₽40.
+
+
+<hr>
+
+<h1><code>Locations/SouthEdelweiss</code></h1>
+
+# South Edelweiss
+
+## Connections
+- **West:** Route 7 via Edelweiss Gatehouse (`Route 7 (88, 18)` → Gatehouse → `South Edelweiss (10, 23)`).
+- **North:** Blocked from **North Edelweiss** by heavily supervised stairs due to a centuries-old blood feud & strict no-travel policy. **Edelweiss Labs** is in North Edelweiss; bagman says rich tourists from **Mandrake City** can walk into North Edelweiss through the **Eastern gate**.
+
+## Landmarks & Story Events
+- **Edelweiss Gatehouse:** Clerk mentions there is an **Inn** not far inside South Edelweiss to rest Pokémon, and warns to be careful walking the streets. Mobster inside explains the centuries-old blood feud between North Edelweiss and South Edelweiss.
+- `(10, 23)` Gate Exit: **Luciano's Bagman** waives the visitor's fee (calls Astra one of Boss Luciano's nieces), tells us Edelweiss Labs is in North Edelweiss (reachable via **Mandrake City**'s Eastern gate), and gifts us the **Bicycle** (Key Item, turn 1884!).
+- **Rumored POI (Spelunker Stoney, Route 7):** Gold buyer located on the **east side of South Edelweiss past the ball court**.
 
 
 <hr>

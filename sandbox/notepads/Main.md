@@ -45,6 +45,7 @@
 - **Badge #1 — Superhot Badge** (Catsear City Gym Leader Bastion, turn 702; unlocks HM **Cut** outside battle; also received **TM38 Incinerate** and **PokéNav**).
 - **HM01 Cut** (Luciano on Route 6 after Glassworks basement Briefcase quest, turn 1449; also waived Edelweiss gate visitor's fee).
 - **Old Rod** (Snoozing Fisherman at Route 7 Falls `(51, 27)`, turn 1763).
+- **Bicycle** (Luciano's bagman at South Edelweiss west gate `(10, 23)`, turn 1884).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
@@ -58,3 +59,4 @@
 - `Locations/Route5.md`: Route 5 sunflower fields, landmarks, items, trainers, and wild encounters.
 - `Locations/Route6.md`: Route 6 landmarks, items, trainers, and wild encounters.
 - `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.
+- `Locations/SouthEdelweiss.md`: South Edelweiss landmarks, Inn, Bicycle, and North Edelweiss / Mandrake City leads.
