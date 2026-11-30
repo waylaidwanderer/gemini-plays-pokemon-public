@@ -18,7 +18,8 @@
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
 - **Bird Punk Jay `(13, 27..28)`:** Leonte♀ Lv. 12, **Ravond♀ Lv. 14** (new hooded purple raven Pokémon!), Leonte♀ Lv. 12 — defeated turn 1534 (₽240).
-- **Spelunker Stoney `(25, 20)`:** Roggenrola♂ Lv. 14, Roggenrola♂ Lv. 16 — defeated turn 1654 (₽320); mentions settlers long ago panned for gold nuggets washed downriver here.
+- **Spelunker Stoney `(25, 20)`:** Roggenrola♂ Lv. 14, Roggenrola♂ Lv. 16 — defeated turn 1654 (₽320); mentions settlers long ago panned for gold nuggets washed downriver here, and there is a gold buyer in **South Edelweiss** on the east side past the ball court.
+- **Gangster Scarpelli `(57, 17)` (on Route 7 Falls bridge, Rain Shadow begins here!):** **Gooslett♂ Lv. 13** (new grey/purple mongoose Pokémon, `Quick Attack`), Tagling♀ Lv. 14 (`Payback`) — defeated turn 1695 (₽392).
 
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
