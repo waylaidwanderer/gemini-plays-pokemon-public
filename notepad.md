@@ -277,6 +277,7 @@
 
 ## Connections
 - **South:** Route 5 (`Route 5 (77, 0)` → `Route 6 (4, 74)`; Otto's Camp free heal is just south on Route 5 at `(68, 10)`).
+- **North (requires HM01 Cut at `(4, 3)`):** Route 7 (`Route 6 (13, 0)` → `Route 7 (13, 46)`).
 
 ## Landmarks & Items
 - Sunflower banner aesthetic.
