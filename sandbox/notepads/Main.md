@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 95 (283/283 HP). Sidney 4/5 defeated, striking final Crawdaunt Lv 48 with Bullet Seed. Advancing to Room 2 (Phoebe)! Cash: ¥1,093.
+- Status: Attempt 21 Active! Elite Four Sidney DEFEATED (5-0 clean sweep!). SAGE Lv 95 (283/283 HP). Advancing to Room 2 (Phoebe). Cash: ¥5,993. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 283/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (29/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
