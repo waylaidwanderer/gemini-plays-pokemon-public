@@ -439,8 +439,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
-  6. [ ] Elite Four Member #3 Glacia - Active! Sealeo #1 KO'd (1/5); Glacia #2 incoming (Turn 28198).
-  6. [ ] Elite Four Member #3 Glacia DEFEATED
+  6. [ ] Elite Four Member #3 Glacia - Active! Sealeo #1 KO'd (1/5); in battle vs Sealeo #2 Lv 52 (Turn 28201).
   7. [ ] Elite Four Member #4 Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
@@ -5114,7 +5113,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Sealeo #1 KO'd with Bullet Seed (1/5)! Glacia #2 incoming. SAGE Lv 96 (150/286 HP). Cash: ¥10,446. 11 Revives in Bag.
+- Status: Attempt 22 Active! In battle vs Glacia #2 Sealeo Lv 52. SAGE Lv 96 (150/286 HP). Cash: ¥10,446. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 150/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (15/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
@@ -5148,6 +5147,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Phoebe Dual Full Restore Depletion in Attempt 22 (Turn 28188 & 28190 Discovery): Phoebe used Full Restore #1 on Banette Lv 49 (Turn 28188) and Full Restore #2 on Sableye Lv 50 (Turn 28190), completely exhausting all of Phoebe's healing items in Room 2.
 - League Mart Clerk Welcome Heart Delimitation (Turn 28158-28159 Discovery): The Poké Mart clerk greeting consists of two text boxes: 'Welcome! [red heart]' followed by 'How may I serve you?'. Dismissing 'Welcome! [red heart]' with B is required before pressing A on BUY to prevent premature inputs selecting QUIT.
 - In-Battle Poison End-of-Turn Whiteout Prevention (Turn 28156 Discovery): Poison damage applies at the end of the turn (1/8 max HP). If the lead ace is poisoned with all reserve anchors fainted, poison damage triggers an immediate whiteout before turn-start priority items can execute. Reserve anchors must be revived proactively while HP remains above the 1/8 threshold.
 - Level 96 SAGE Stat Verification (Turn 28130 Discovery): SAGE reached Level 96 upon defeating Drake's Kingdra! Max HP 286 (+3), Atk 214 (+2), Def 155 (+2), SpA 233 (+2), SpD 209 (+2), Spe 282 (+3). Overgrow threshold is <= 95 HP (SAGE currently at 4/286 HP, Overgrow actively maximized).
