@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney, Phoebe, & Glacia DEFEATED! Drake #1-3 DEFEATED! Facing Ace Salamence Lv 55. SAGE Lv 95 (38/283 HP). Cash: ¥16,393. 7 Revives in Bag.
+- Status: Attempt 21 Active! Sidney, Phoebe, & Glacia DEFEATED! Drake #1-3 DEFEATED; Salamence Lv 55 chunked to ~45% HP. SAGE FNT -> sending anchor Cipher for Sacrificial Revive! Cash: ¥16,393. 7 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 38/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (6/30), Aerial Ace (0/20 - Grudge absorbed), Facade (3/20), Quick Attack (30/30). Status: OK (Active, 38 HP!).
+1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 0/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (6/30), Aerial Ace (0/20 - Grudge absorbed), Facade (2/20), Quick Attack (30/30). Status: FNT (Sacrificial Revive queued).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).

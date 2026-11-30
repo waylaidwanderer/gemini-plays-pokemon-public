@@ -119,5 +119,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
-  7. [ ] Elite Four Member #4 Drake - Active! Facade striking Ace Salamence Lv 55 (Turn 28115).
+  7. [ ] Elite Four Member #4 Drake - Active! Salamence at ~45% HP; executing Sacrificial Revive via Cipher (Turn 28117).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
