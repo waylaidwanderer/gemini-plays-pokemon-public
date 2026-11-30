@@ -119,5 +119,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
-  7. [ ] Elite Four Member #4 Drake - Active! Shelgon & Flygon KO'd; striking Altaria Lv 54 (Turn 28113).
+  7. [ ] Elite Four Member #4 Drake - Active! Shelgon, Flygon, & Altaria DEFEATED; facing Ace Salamence Lv 55 (Turn 28114).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
