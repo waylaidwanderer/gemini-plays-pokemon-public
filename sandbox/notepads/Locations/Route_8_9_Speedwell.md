@@ -16,3 +16,4 @@
   - **Red Item Ball `(31, 45)` (`Collected Turn 1489`):** **`1x Super Potion`** (tucked in pocket south of pine trees `(28..31, 43..44)`).
   - **Girl Scout Jill `(24, 54)` facing `Right` — DEFEATED Turn 1520:** Flanked from `(24, 53)` to avoid 2-Trainer crossfire with `(28, 54)`. 2 Pokémon — `Cottonee` ♂ Lv15 (`Growth`) + `Sweeshell` ♀ Lv15 (`Fairy Wind`); prize `¥180` (`Athena`, `Electra`, & `Anansi` all hit Lv18).
   - **Red Item Ball `(18, 53)` (`Collected Turn 1522`):** **`1x PokéBall`** (hidden inside western tall grass patch).
+  - **Boy Scout Jack `(28, 54)` facing `Left` — DEFEATED Turn 1542:** Flanked from `(28, 53)` (`1v1`). 2 Pokémon — `Caroot` ♀ Lv15 (`Growth` `+2 Atk/+2 SpA`) + `Scraggy` ♂ Lv15 (`Feint Attack`); prize `¥180` + registered in **PokéNav Match Call** (`Turn 1543`).
