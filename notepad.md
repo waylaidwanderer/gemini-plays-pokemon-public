@@ -348,7 +348,8 @@
 - **Gangster Scarpelli `(57, 17)` (on Route 7 Falls bridge, Rain Shadow begins here!):** **Gooslett♂ Lv. 13** (new grey/purple mongoose Pokémon, `Quick Attack`), Tagling♀ Lv. 14 (`Payback`) — defeated turn 1695 (₽392).
 - **Teacher Maria `(59, 17)` (on Route 7 Falls bridge):** Minccino♀ Lv. 13 (`Double Slap`), **Sweeshell♂ Lv. 13** (new strawberry-vanilla cone snail Fairy-type, `Fairy Wind`) — defeated turn 1713 (₽312).
 - **Fisherman Marlin `(51, 22)` (Route 7 Falls basin east bank):** **Bellarva♂ Lv. 15** (new diving-bell bubble larva, weak to Electric!) — defeated turn 1782 (Electra & Ares → Lv. 17).
-- **Pokémaniac Edward `(41, 31)` (Route 7 Falls basin west bank):** Kotora♂ Lv. 13 (`Quick Attack`), Puddipup♂ Lv. 15 (`Bite`) — defeated turn 1800 (Orpheus → Lv. 17).
+- **Pokémaniac Edward `(41, 31)` (Route 7 Falls basin west bank):** Kotora♂ Lv. 13 (`Quick Attack`), Puddipup♂ Lv. 15 (`Bite`) — defeated turn 1800 (Orpheus → Lv. 17; registered on PokéNav Match Call).
+- **Super Nerd Melvin `(83, 17)` (outside Edelweiss City Gatehouse):** Boomboom Lv. 14 (`Will-o-Wisp`), Pineco♀ Lv. 15 (`Protect`, `Take Down`, `Bug Bite`) — defeated turn 1864 (Shellie → Lv. 19 learned `Hidden Power [Ghost]` over `Mud-Slap`; Caspian → Lv. 19).
 
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
