@@ -430,7 +430,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Tentacruel in critical red HP; executing Quick Attack KO (3/6) (Turn 28155) -> Hall of Fame!
+  8. [ ] Champion Wallace - Active! Revived Lilz to prevent whiteout; Sacrificial Revive cycle active vs Tentacruel (Turn 28156) -> Hall of Fame!
 
 
 <hr>
@@ -5102,11 +5102,11 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Tentacruel in critical red HP; executing Quick Attack for the KO (3/6)! SAGE Lv 96 (70/286 HP, Overgrow active). Cash: ¥21,893. 4 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Reviving Lilz (+6 priority) to prevent whiteout; Sacrificial Revive cycle active! Cash: ¥21,893. 3 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 70/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Overgrow Active!).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 0/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (24/30). Status: FNT (Sacrificial Revive queued).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 42/85. Status: OK (Revived anchor!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
@@ -5118,7 +5118,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x4 (1 in Room 2, 1 in Room 3, 1 in Room 4, 2 vs Wallace, 4 remaining!)
+- Revive x3 (1 in Room 2, 1 in Room 3, 1 in Room 4, 3 vs Wallace, 3 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥21,893 (won ¥5,500 from Drake)
