@@ -2,7 +2,7 @@
 
 ## Connections
 - **South:** Route 6 (`Route 6 (13, 0)` → `Route 7 (13, 46)`, requires HM01 Cut at `Route 6 (4, 3)`).
-- **West Shortcut:** Route 3 (`Route 7 (0, 29)` → `Route 3 (47, 8)`, completely open express trail back to Route 3 / Catsear City Pokémon Center & Mart!).
+- **West Shortcut:** Route 3 (`Route 7 (0, 29)` → `Route 3 (47, 8)`, requires HM01 Cut at `Route 3 (40, 7)` — express link back to Catsear City Pokémon Center & Mart!).
 
 ## Atmosphere & Mechanics
 - **Permanent Rain:** Overworld rain is active across Route 7 (boosts Water moves 1.5x, halves Fire moves, activates Swift Swim!).
