@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`), teamed up with **Monty** to defeat **Rival Willow** (`Turns 1405–1425`), and crossed **Routes 8 & 9** (defeating **Totem Boss Ontomb** Lv20 on `Turn 1725`) to arrive in **Speedwell** (`Turn 1729`)! Next: heal & prep in Speedwell, locate its secretive **Badge #2** Gym Leader, then continue to **Mandrake City** -> Eastern gate of **North Edelweiss / Edelweiss Labs**.
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), and explored **Speedwell** (`Hecate` renamed, `15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`** Lv20 on `Turn 1919`)! Next: heal in Speedwell Saloon, explore **Hollow Canyon** / challenge **La Casa de Lucha** & **Gym Leader Santana** (`Badge #2`), then cross **Routes 10–11 -> Oasis Cave -> The Farmstead -> Mandrake City**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
@@ -509,7 +509,7 @@
 - **Stair Movement Timing & Diagonal Shift (Verified Turns 76, 79, 747):** Stair tiles animate slower than flat ground, causing rapid unspaced button lists (`["Up"] * N`) to drop steps on staircases, and side staircases (e.g. Route 5 `(18, 19) -> (19, 20)`) can shift the perpendicular coordinate by `±1`. Always use a bounded loop checking `mgba.get_coordinates()` along the travel axis when climbing/descending stairs.
 - **Menu/Dialogue Dismissal Guard & Bounded Loops in `run_code` (Verified Turns 78–79, 83, 94–95):**
   - **NEVER write unbounded `while` loops** in `run_code` (caused a 120s timeout on Turn 94 when Nurse Joy's closing box stayed open at `(7, 12)`). Always use bounded `for _ in range(N):` loops and break immediately when `npos == pos` (which also cleanly halts on wild encounters!).
-  - **NERD NOTE — Animated Scenery / Weather, Multi-Step Tall-Grass Encounter Batching, & Short-Grass Exit Verification (`Turns 935, 958–966, 1141, 1375–1376, 1595, 1888–1889`):** Swaying overworld flora (such as giant sunflowers like Route 6 `(22, 56)`), **Rain weather** (e.g. Route 7), and **Sandstorm weather** (e.g. Route 10) extend per-call `[SETTLE]` duration to `~4–6s`, so batch verified terrain stretches and spaced staircases (`"sleep 250"` between stair steps, `Turn 1373`) into single 5–7-step `press_buttons` lists rather than 20+ single-step calls. Similarly, when crossing encounter terrain (`Turn 1376`), send 5–7-step zero-`A`/`B` directional batches across **visually verified walkable tiles** and check `mgba.get_coordinates() != expected_tile`: when an encounter triggers, settle to Turn 1 with `["sleep 4800", "B", "sleep 3200", "Up", "Left"]` (clamping the 2x2 battle menu back to `(0, 0) > Fight`). Only attach that `8s` settle macro to tiles already verified walkable on `latest_grid.png` (`never to off-screen exploratory steps that might simply bump a wall, Turn 1595`)! Stepping out of encounter terrain onto an adjacent non-encounter tile and checking `mgba.get_coordinates() == expected_tile` deterministically proves `0` wild encounters occurred before continuing!
+  - **NERD NOTE — Animated Scenery / Weather, Multi-Step Tall-Grass Encounter Batching, & Short-Grass Exit Verification (`Turns 935, 958–966, 1141, 1375–1376, 1595, 1888–1889, 1903`):** Swaying overworld flora (such as giant sunflowers like Route 6 `(22, 56)`), **Rain weather** (e.g. Route 7), and **Sandstorm weather** (e.g. Route 10) extend per-call `[SETTLE]` duration to `~4–6s`, so batch verified terrain stretches and spaced staircases (`"sleep 250"` between stair steps, `Turn 1373`) into single 5–7-step `press_buttons` lists rather than 20+ single-step calls. Similarly, when crossing or farming encounter terrain (`Turns 1376, 1903`), send 5–7-step zero-`A`/`B` directional batches across **visually verified walkable tiles** with **distinct start and end coordinates** (`never round-trip back to the starting tile in 1 batch!`) and check `mgba.get_coordinates() != expected_tile`: when an encounter triggers, settle to Turn 1 with `["sleep 5500", "B", "sleep 4000", "Up", "Left"]` (clamping the 2x2 battle menu back to `(0, 0) > Fight`). Only attach that settle macro to tiles already verified walkable on `latest_grid.png` (`never to off-screen exploratory steps that might simply bump a wall, Turn 1595`)! Stepping out of encounter terrain onto an adjacent non-encounter tile and checking `mgba.get_coordinates() == expected_tile` deterministically proves `0` wild encounters occurred before continuing!
 - **Pause Menu Cursor Memory & 2-Column Layout (Verified Turns 93, 116–118):**
   - `PAUSE` remembers the last selected icon rather than resetting to top-left `(0,0)`. Always check `PAUSE` visually before pressing `A`.
   - Left column (4 items once `PokéNav` is obtained after Badge #1, `Turn 621`): `(0,0) PokéDex`, `(1,0) Pokémon`, `(2,0) Bag`, `(3,0) PokéNav`.
@@ -536,7 +536,7 @@
 - **Forest Tree Collision Footprint (Verified Turn 123):** Large forest trees occupy a 2-row collision base; always route along clear grass/dirt channels in `latest_grid.png` rather than stepping into tree-trunk shadow tiles.
 - **Wilderness, Attrition, Reusable TMs, & Permanent HM Field Memory (`Turns 609, 1119, 1128, 1635`):** Wilderness between settlements is much wider than in mainline games, testing both battle skill and attrition (HP/PP endurance). TMs are **reusable**, though teaching a TM in the field **does not restore spent PP** (`"teaching a TM in the field won't restore spent PP"`, Bastion `Turn 609`). Furthermore, Pokémon **do NOT need to keep an HM in their active 4-move set** to use it in the field (`"As long as they've known it once before, they'll always remember it"`, Luciano `Turn 1119`), **HMs can be forgotten directly on the normal level-up move-replacement screen without a Move Deleter** (`Anansi forgot Cut.` for `Shadow Sneak` at Lv19, `Turn 1635`), and interacting with a `Cut` bush in the overworld slices it down **instantly on a single `A` press** (`["A", "sleep 3200"]` before stepping forward, zero dialogue prompts, `Turns 1128, 1151`; `HM01 Cut` is also buffed to **65 BP / 100% Acc**)!
 - **Economy & Blackout Rule (Verified Turns 6–7, 146, 488):** **Blacking out in a wild/trainer battle deducts 50% of current cash** (`¥150 -> lost ¥75` on Turn 146; `¥491 -> lost ¥245` on Turn 488) and respawns you with full HP/PP outside your **last-visited healing spot** (e.g. Catsear Pokémon Center `(29, 18)` on Turn 488). Money already spent on items is 100% safe—always spend spare cash before major fights or leaving civilization.
-- **Soft Level Caps / Staged EXP (Verified Turns 6–7, 107, 484, 718, 792, 896, 919, 1069, 1252, 1420, 1540, 1693):** Experience gain slows down in stages based on progression (`"Some received less than others!"` replaces `"Everybody got their fair share!"` once a party member hits the current badge's soft cap: **`Lv11` for Badge #1**; **`>= Lv22` for Badge #2 [even with `Seraph` at Lv21 on Turn 1693, EXP still said `"Everybody got their fair share!"`]**). Build a full balanced team and use strategy/synergy rather than solo-grinding.
+- **Soft Level Caps / Staged EXP (Verified Turns 6–7, 107, 484, 718, 792, 896, 919, 1069, 1252, 1420, 1540, 1693, 1918):** Experience gain slows down in stages based on progression (`"Some received less than others!"` replaces `"Everybody got their fair share!"` once a party member hits the current badge's soft cap: **`Lv11` for Badge #1**; **`>= Lv23` for Badge #2 [even with `Seraph` at Lv22 on Turn 1918, EXP still said `"Everybody got their fair share!"`]**). Build a full balanced team and use strategy/synergy rather than solo-grinding.
   - **`Glare` Hits Ghost-Types (`Verified Turn 1064`):** Monomyth uses Gen 6+ move immunities where Normal-type **`Glare`** (`100%` Acc) successfully paralyzes Ghost-types (`Litwick` ♀ Lv13)!
   - **Built-in Party-Wide EXP Share & Capture EXP (Verified Turn 107):** Every battle and wild capture awards EXP to all non-fainted party members automatically, including catching wild Pokémon!
 - **`Monomyth` AI Combat Laws & `Incinerate` Berry Counterplay (Verified Turns 462, 470, 487, 490):**
@@ -612,12 +612,12 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Shuca Berry` safely unequipped back to Bag on Turn 1764 for Gym Leader Santana!)
-- **Stats (Lv21 `Mokaboom`, Verified Turn 1690):** HP 59/59 | Atk 31 | Def 38 | SpA 44 | SpD 37 | Spe 47
-- **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv22 `Mokaboom`, Verified Turn 1908):** HP 61/61 | Atk 32 | Def 40 | SpA 46 | SpD 39 | Spe 49
+- **Current Moves (FULL 4 SLOTS — `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
-  - `Flame Wheel` (Fire, Physical, 60 BP STAB, 25 PP — learned Lv14 on Turn 720 over `Ember`; strong Physical Fire STAB!)
+  - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
 
 ## 2. Anansi — Spinarak (♂) — (#017)
 - **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
@@ -632,19 +632,19 @@
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
   - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 
-## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
-- **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
-- **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223, 1504, 1727):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11–14, Lv17–18, and **Lv19 (`6x cumulative Rest + SLP`, `Turn 1727`)** did NOT evolve `Cozycoon` yet — test **Lv20 while `SLP`** (or `0/5` `Rest` PP in a single cycle) next!
+## 3. Psyche — Serenight (♀) — (#027, Original Fakemon — evolved from `Cozycoon` `#026` at Lv20 while `SLP` from `Rest` on Turn 1919!)
+- **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 as `Sleepillar` `#025` in Webbed Woods on Turn 114–116)
+- **Type:** `Bug / Psychic` (Verified Turn 1926 PokéDex — "Wide Awake Pokémon": *"Serenight no longer needs sleep. Its night vision and heightened senses allow it to be aware at all times, daylight or in pitch darkness."*)
+- **Verified Evolution Method (`Turn 1919`):** `Sleepillar` -> Lv10 `Cozycoon` -> **level up to `Lv20+` while `SLP` (asleep from `Rest`)** -> **`Serenight`**!
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
-- **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
+- **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv19, Turn 1727; healed Turn 1762):** HP 52/52 (`6` cumulative `Rest` uses; `546` EXP to Lv20) | Atk 14 | Def 31 | SpA 34 | SpD 30 | Spe 22
-- **Current Moves (FULL 4 SLOTS):**
-  - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
-  - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
-  - `Rest` (Psychic, Status, **5 PP** — learned Lv7 on Turn 313; full HP heal & **key to evolving `Cozycoon`!**)
-  - `Harden` (Normal, Status, 30 PP — raises Defense; learned Lv10 upon evolving into `Cozycoon` on Turn 642!)
+- **Stats (Lv20 `Serenight`, Verified Turn 1929 Summary):** HP 61/61 | Atk 25 | Def 37 | SpA 52 | SpD 37 | Spe 37
+- **Current Moves (FULL 4 SLOTS — `String Shot` & `Harden` available at Move Relearner):**
+  - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — damages & lowers foe Sp. Atk `-1`)
+  - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
+  - `Rest` (Psychic, Status, **5 PP** — full HP & status self-heal; learned Lv7 on Turn 313)
+  - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Serenight` on Turn 1922 over `Harden`!)
 
 ## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
 - **Nickname:** `Demeter` (Greek goddess of grain, seeds & harvest; caught Lv3 on East Route 1 on Turn 196–198)
@@ -652,7 +652,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv19 `Stalkern`, Verified Turn 1764 Summary):** HP 52/52 | Atk 24 | Def 29 | SpA 41 | SpD 37 | Spe 24 (`428` EXP to Lv20)
+- **Stats (Lv20 `Stalkern`, Verified Turn 1907):** HP 54/54 | Atk 25 | Def 31 | SpA 43 | SpD 39 | Spe 26
 - **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)

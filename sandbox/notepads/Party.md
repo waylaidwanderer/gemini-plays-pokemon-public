@@ -10,12 +10,12 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Shuca Berry` safely unequipped back to Bag on Turn 1764 for Gym Leader Santana!)
-- **Stats (Lv21 `Mokaboom`, Verified Turn 1690):** HP 59/59 | Atk 31 | Def 38 | SpA 44 | SpD 37 | Spe 47
-- **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv22 `Mokaboom`, Verified Turn 1908):** HP 61/61 | Atk 32 | Def 40 | SpA 46 | SpD 39 | Spe 49
+- **Current Moves (FULL 4 SLOTS — `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
-  - `Flame Wheel` (Fire, Physical, 60 BP STAB, 25 PP — learned Lv14 on Turn 720 over `Ember`; strong Physical Fire STAB!)
+  - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
 
 ## 2. Anansi — Spinarak (♂) — (#017)
 - **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
@@ -30,19 +30,19 @@
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
   - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 
-## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
-- **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
-- **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223, 1504, 1727):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11–14, Lv17–18, and **Lv19 (`6x cumulative Rest + SLP`, `Turn 1727`)** did NOT evolve `Cozycoon` yet — test **Lv20 while `SLP`** (or `0/5` `Rest` PP in a single cycle) next!
+## 3. Psyche — Serenight (♀) — (#027, Original Fakemon — evolved from `Cozycoon` `#026` at Lv20 while `SLP` from `Rest` on Turn 1919!)
+- **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 as `Sleepillar` `#025` in Webbed Woods on Turn 114–116)
+- **Type:** `Bug / Psychic` (Verified Turn 1926 PokéDex — "Wide Awake Pokémon": *"Serenight no longer needs sleep. Its night vision and heightened senses allow it to be aware at all times, daylight or in pitch darkness."*)
+- **Verified Evolution Method (`Turn 1919`):** `Sleepillar` -> Lv10 `Cozycoon` -> **level up to `Lv20+` while `SLP` (asleep from `Rest`)** -> **`Serenight`**!
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
-- **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
+- **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv19, Turn 1727; healed Turn 1762):** HP 52/52 (`6` cumulative `Rest` uses; `546` EXP to Lv20) | Atk 14 | Def 31 | SpA 34 | SpD 30 | Spe 22
-- **Current Moves (FULL 4 SLOTS):**
-  - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
-  - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
-  - `Rest` (Psychic, Status, **5 PP** — learned Lv7 on Turn 313; full HP heal & **key to evolving `Cozycoon`!**)
-  - `Harden` (Normal, Status, 30 PP — raises Defense; learned Lv10 upon evolving into `Cozycoon` on Turn 642!)
+- **Stats (Lv20 `Serenight`, Verified Turn 1929 Summary):** HP 61/61 | Atk 25 | Def 37 | SpA 52 | SpD 37 | Spe 37
+- **Current Moves (FULL 4 SLOTS — `String Shot` & `Harden` available at Move Relearner):**
+  - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — damages & lowers foe Sp. Atk `-1`)
+  - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
+  - `Rest` (Psychic, Status, **5 PP** — full HP & status self-heal; learned Lv7 on Turn 313)
+  - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Serenight` on Turn 1922 over `Harden`!)
 
 ## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
 - **Nickname:** `Demeter` (Greek goddess of grain, seeds & harvest; caught Lv3 on East Route 1 on Turn 196–198)
@@ -50,7 +50,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv19 `Stalkern`, Verified Turn 1764 Summary):** HP 52/52 | Atk 24 | Def 29 | SpA 41 | SpD 37 | Spe 24 (`428` EXP to Lv20)
+- **Stats (Lv20 `Stalkern`, Verified Turn 1907):** HP 54/54 | Atk 25 | Def 31 | SpA 43 | SpD 39 | Spe 26
 - **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
