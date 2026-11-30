@@ -37,7 +37,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv19, Turn 1727):** HP 52/52 (**`SLP` from `Rest`**, `6` cumulative `Rest` uses) | Atk 14 | Def 31 | SpA 34 | SpD 30 | Spe 22
+- **Stats (Lv19, Turn 1727; healed Turn 1762):** HP 52/52 (`6` cumulative `Rest` uses; `546` EXP to Lv20) | Atk 14 | Def 31 | SpA 34 | SpD 30 | Spe 22
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
@@ -48,9 +48,9 @@
 - **Nickname:** `Demeter` (Greek goddess of grain, seeds & harvest; caught Lv3 on East Route 1 on Turn 196–198)
 - **Type:** `Grass / Psychic` (Verified Turn 1571 PokéDex — "Eyestalk Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
-- **Ability:** `Chlorophyll` (verify if retained or updated in Summary)
+- **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv19 `Stalkern`, Verified HP Turn 1573):** HP 52 | Atk 10+ | Def 27+ | SpA 18+ | SpD 26+ | Spe 19+
+- **Stats (Lv19 `Stalkern`, Verified Turn 1764 Summary):** HP 52/52 | Atk 24 | Def 29 | SpA 41 | SpD 37 | Spe 24 (`428` EXP to Lv20)
 - **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
