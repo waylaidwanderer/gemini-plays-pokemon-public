@@ -120,5 +120,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Entering Champion's Chamber!
+  8. [ ] Champion Wallace - Active! In battle vs Champion Wallace (Turn 28134).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!

@@ -430,7 +430,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Entering Champion's Chamber!
+  8. [ ] Champion Wallace - Active! In battle vs Champion Wallace (Turn 28134).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
 <hr>
@@ -5102,7 +5102,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia, & Drake CONQUERED! Advancing to Champion Wallace! SAGE Lv 95 (1/283 HP, Overgrow active). Cash: ¥21,893. 6 Revives in Bag.
+- Status: Attempt 21 Active! In the Champion's Chamber challenging CHAMPION WALLACE! SAGE Lv 96 (4/286 HP, Overgrow active, 282 Spe). Cash: ¥21,893. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 4/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (4/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Overgrow Active!).
