@@ -120,4 +120,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Tentacruel at ~55% HP; sending Mochi for Sacrificial Revive (Turn 28150) -> Hall of Fame!
+  8. [ ] Champion Wallace - Active! SAGE revived to 143 HP; Sacrificial Revive resolving vs Tentacruel (Turn 28152) -> Hall of Fame!

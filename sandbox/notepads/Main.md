@@ -3,14 +3,14 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Tentacruel at ~55% HP. SAGE FNT -> sending anchor Mochi for Sacrificial Revive! Cash: ¥21,893. 5 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! SAGE revived to 143/286 HP! Mochi sacrificing vs Tentacruel (~55% HP). Cash: ¥21,893. 4 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 0/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (25/30). Status: FNT (Sacrificial Revive queued).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 143/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (Active in battle!).
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 0/101. Status: FNT (Sacrificial Anchor absorbed hit).
 
 ## Bag Highlights
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x5 (1 in Room 2, 1 in Room 3, 1 in Room 4, 1 vs Wallace, 5 remaining!)
+- Revive x4 (1 in Room 2, 1 in Room 3, 1 in Room 4, 2 vs Wallace, 4 remaining!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥21,893 (won ¥5,500 from Drake)
