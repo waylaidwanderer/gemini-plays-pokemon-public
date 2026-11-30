@@ -18,7 +18,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -447,7 +447,8 @@
   - **Boy Scout Jack `(28, 54)` facing `Left` — DEFEATED Turn 1542:** Flanked from `(28, 53)` (`1v1`). 2 Pokémon — `Caroot` ♀ Lv15 (`Growth` `+2 Atk/+2 SpA`) + `Scraggy` ♂ Lv15 (`Feint Attack`); prize `¥180` + registered in **PokéNav Match Call** (`Turn 1543`).
 
 ## Route 9 Desert — Overview & Exploration
-- **West Seamless Border (`Route 8 (44, y) <-> Route 9 (0, y - 38)`, Verified Turn 1548):** Caravan Trail crosses from grassy Route 8 `(44, 58..67)` directly into the **Route 9** desert `(0, 20..29)`. Deep footprint sand acts as desert wild-encounter terrain.
+- **West Seamless Border (`Route 8 (44, y) <-> Route 9 (0, y - 38)`, Verified Turn 1548):** Caravan Trail crosses from grassy Route 8 `(44, 58..67)` directly into the **Route 9** desert `(0, 20..29)`. Deep footprint sand acts as low-rate (`~5%`) desert wild-encounter terrain (`Verified Turn 1573`).
+  - **Wild Encounters (`Route 9` Deep Sand):** **`Slithoom` ♂ Lv14** (`#107` Potdweller Pokémon, **`Ground`**, moves: `Headbutt` — caught & nicknamed **`Apophis`** at `(31, 28)` on Turn 1577!).
 - **Northern `Cut` Treasure Spur (`Stairs (5..6, 20)` -> `Stairs (24..25, 18)` -> `Cut Bushes (22, 16) / (23, 15)`, Cleared Turns 1549–1553):**
   - **Red Item Ball `(9, 13)` (`Collected Turn 1553`):** **`1x Great Ball`**.
   - **Secret Base Indent `(12, 12)`** (on upper cliff wall).
@@ -574,7 +575,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv20 pre-evo `Crackliss`, Turn 1530 — post-evo `Mokaboom` stats boosted!):** HP 52+ | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
+- **Stats (Lv20 `Mokaboom`, Verified HP Turn 1538):** HP 56 | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
 - **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -614,7 +615,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (verify if retained or updated in Summary)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv19 pre-evo `Kernut`, Turn 1566 — post-evo `Stalkern` stats boosted!):** HP 42+ | Atk 10+ | Def 27+ | SpA 18+ | SpD 26+ | Spe 19+
+- **Stats (Lv19 `Stalkern`, Verified HP Turn 1573):** HP 52 | Atk 10+ | Def 27+ | SpA 18+ | SpD 26+ | Spe 19+
 - **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
@@ -663,6 +664,7 @@
 - **Morrigan — Ravond (♀, Lv12, `#028` Cloaked Pokémon):** **`Dark / Flying`** (Original hooded raven Fakemon; immune to Ground & Psychic; caught on Route 8 `(23, 19)` on Turn 1445; observed moves: `Pay Day`, `Covet`, `Peck`).
 - **Thalia — Fluffingo (♀, Lv12, `#100` Stream Pokémon):** **`Normal / Flying`** (Original fluffy pink flamingo chick Fakemon; caught on Route 8 `(35, 50)` on Turn 1500; observed moves: `Peck` + Attack-lowering/status move).
 - **Atlas — Pelagecko (♂, Lv13, `#093` Shrubbery Pokémon):** **`Rock / Grass`** (Original mossy stone-backed gecko Fakemon; caught on Route 8 `(18, 51)` on Turn 1528; observed moves: `Withdraw`, `Sand Attack`).
+- **Apophis — Slithoom (♂, Lv14, `#107` Potdweller Pokémon):** **`Ground`** (Original desert sand-serpent Fakemon in a protective tail pot; species can have `Desert Curse` [summons Sandstorm on hit]; caught on Route 9 `(31, 28)` on Turn 1577; observed move: `Headbutt`).
 
 
 

@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv20 pre-evo `Crackliss`, Turn 1530 — post-evo `Mokaboom` stats boosted!):** HP 52+ | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
+- **Stats (Lv20 `Mokaboom`, Verified HP Turn 1538):** HP 56 | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
 - **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -50,7 +50,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (verify if retained or updated in Summary)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv19 pre-evo `Kernut`, Turn 1566 — post-evo `Stalkern` stats boosted!):** HP 42+ | Atk 10+ | Def 27+ | SpA 18+ | SpD 26+ | Spe 19+
+- **Stats (Lv19 `Stalkern`, Verified HP Turn 1573):** HP 52 | Atk 10+ | Def 27+ | SpA 18+ | SpD 26+ | Spe 19+
 - **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
@@ -99,6 +99,7 @@
 - **Morrigan — Ravond (♀, Lv12, `#028` Cloaked Pokémon):** **`Dark / Flying`** (Original hooded raven Fakemon; immune to Ground & Psychic; caught on Route 8 `(23, 19)` on Turn 1445; observed moves: `Pay Day`, `Covet`, `Peck`).
 - **Thalia — Fluffingo (♀, Lv12, `#100` Stream Pokémon):** **`Normal / Flying`** (Original fluffy pink flamingo chick Fakemon; caught on Route 8 `(35, 50)` on Turn 1500; observed moves: `Peck` + Attack-lowering/status move).
 - **Atlas — Pelagecko (♂, Lv13, `#093` Shrubbery Pokémon):** **`Rock / Grass`** (Original mossy stone-backed gecko Fakemon; caught on Route 8 `(18, 51)` on Turn 1528; observed moves: `Withdraw`, `Sand Attack`).
+- **Apophis — Slithoom (♂, Lv14, `#107` Potdweller Pokémon):** **`Ground`** (Original desert sand-serpent Fakemon in a protective tail pot; species can have `Desert Curse` [summons Sandstorm on hit]; caught on Route 9 `(31, 28)` on Turn 1577; observed move: `Headbutt`).
 
 
 
