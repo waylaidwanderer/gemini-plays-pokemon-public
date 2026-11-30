@@ -16,4 +16,4 @@
 - **Bird Punk Jay `(13, 27..28)`:** Leonte♀ Lv. 12, **Ravond♀ Lv. 14** (new hooded purple raven Pokémon!), Leonte♀ Lv. 12 — defeated turn 1534 (₽240).
 
 ## Wild Encounters Observed
-- *(TBD)*
+- **Exeggcute** (Lv. 10, tall grass, turn 1539).
