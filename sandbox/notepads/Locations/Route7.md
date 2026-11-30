@@ -19,6 +19,8 @@
 - `(56..58, 36)`: Basin-Lip Berry Soil Plot — `(56, 36)` = 2 **Leppa Berries** (turn 1727), `(57, 36)` = 2 **Persim Berries** (turn 1729), `(58, 36)` = 2 **Iapapa Berries** (turn 1731).
 - `(51, 27)`: **Snoozing Fisherman** on the east bank of Route 7 Falls — wake him up to receive the **Old Rod** (Key Item, obtained turn 1763!).
 - `(58, 22)`: **Red Item Ball** on middle cliff shelf above **Rock Climb wall `(58, 24..26)`** (revisit with Rock Climb!).
+- `(37, 25)`: **Red Item Ball** on western waterfall cliff strip behind **horizontal Rock Climb wall `(36, 22)`** (confirmed `"The cliff is steep. A Pokémon may be able to climb it."` turn 1808; revisit with Rock Climb!).
+- `(42, 22)`: **Waterfall Cave Entrance** on northern edge of the Route 7 Falls water pool (Otto's rumor: cave full of ice-cold crystal-clear water; **Surf-gated** across the falls pool — revisit with HM Surf!).
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
