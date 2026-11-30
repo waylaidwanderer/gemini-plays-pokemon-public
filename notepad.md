@@ -18,7 +18,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -434,7 +434,7 @@
 - **Landmarks, Trainers, Items, & Wild Encounters (Exploration In Progress):**
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
   - **Upper Berry Patch `(18..20, 17)` (`Harvested Turn 1441`):** `(20, 17)` = **`2x Mago Berries`**, `(19, 17)` = **`1x Shuca Berry`** (Ground-resist Berry!), `(18, 17)` = **`3x Wepear Berries`**.
-  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!).
+  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!), **`Fluffingo` ♀ Lv12** (`#100` Stream Pokémon, **`Normal / Flying`**, moves: `Peck` — caught & nicknamed **`Thalia`** at `(35, 50)` on Turn 1500!).
   - **Gangster Richard `(17, 24)` facing `Down` — DEFEATED Turn 1466:** 2 Pokémon — `Gooslett` ♂ Lv15 (`Pursuit`, `Quick Attack`) + `Venipede` ♂ Lv15 (`Poison Tail`, `Rollout`); prize `¥420` + registered in **PokéNav Match Call** (`Turn 1468`).
   - **Optional `Bicycle` Shortcuts & Items (`Turns 1468–1472`):**
     - Rocky cliff shortcuts `(31, 21..23)` & `(18, 27..29)` -> **Blue Item Ball `(13, 31)`** (above eastbound ledge `(19, 30..31)`).
@@ -584,11 +584,11 @@
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
 - **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11 (`1x Rest`), Lv12 (`1x Rest`), Lv13 (`2x Rest`), and Lv14 (`3x Rest`, `Turn 928`), or awake at Lv15 (`Turn 1070`) and Lv16 (`Turn 1223`), did NOT evolve `Cozycoon` yet — test leveling to **Lv17+ while `SLP`** (and/or `5` cumulative `Rest` uses)!
+- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223, 1504):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11 (`1x Rest`), Lv12 (`1x Rest`), Lv13 (`2x Rest`), Lv14 (`3x Rest`, `Turn 928`), and **Lv17 (`4x Rest`, `Turn 1504`)**, or awake at Lv15 (`Turn 1070`) and Lv16 (`Turn 1223`), did NOT evolve `Cozycoon` yet — test **`5` cumulative `Rest` uses** (or `0/5` `Rest` PP) and higher levels (`Lv18–20`) while `SLP`!
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv16, Turn 1460):** HP 46/46 (**`SLP` from `Rest`**, `4` cumulative `Rest` uses — ~95% to Lv17!) | Atk 13 | Def 27 | SpA 29 | SpD 26 | Spe 19
+- **Stats (Lv17, Turn 1502):** HP 48/48 (**`SLP` from `Rest`**, `4` cumulative `Rest` uses) | Atk 13 | Def 28 | SpA 31 | SpD 27 | Spe 20
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
@@ -648,6 +648,7 @@
 - **Nectar — Sweeshell (♂, Lv10, `#091` Sweet Tooth Pokémon):** **`Bug / Fairy`** (Original waffle-cone snail Fakemon; caught on Route 7 `(70, 15)` on Turn 1384; Ability: **`Sweet Veil`** [Sleep immunity]; observed moves: `Withdraw`, `Struggle Bug`).
 - **Aurora — Anolite (♀, Lv11, `#085` Anole Pokémon):** **`Normal`** (Original curly-tailed anole Fakemon in Dragon/Monster egg groups — PokéDex hints at `Shed Tail`!; caught on Route 7 `(73, 14)` on Turn 1391; observed moves: `Pound`, `Focus Energy`, `Lick`).
 - **Morrigan — Ravond (♀, Lv12, `#028` Cloaked Pokémon):** **`Dark / Flying`** (Original hooded raven Fakemon; immune to Ground & Psychic; caught on Route 8 `(23, 19)` on Turn 1445; observed moves: `Pay Day`, `Covet`, `Peck`).
+- **Thalia — Fluffingo (♀, Lv12, `#100` Stream Pokémon):** **`Normal / Flying`** (Original fluffy pink flamingo chick Fakemon; caught on Route 8 `(35, 50)` on Turn 1500; observed moves: `Peck` + Attack-lowering/status move).
 
 
 
