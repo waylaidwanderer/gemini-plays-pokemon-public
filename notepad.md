@@ -481,7 +481,13 @@
     - **West Cottage `(22, 35)` (`Verified Turn 1803`):** Bandit mentions `Xatu` fortunes in the dunes (`"Try to predict the rain? Die in a mudslide."`).
     - **Karl's Apricorn Craftshop `(17, 39)` (`Unlocked Turn 1806, Crafted Turns 1810–1819`):** Bearded **Apricorn Ball Craftsman Karl** (initially outside at `(17, 40)`) smells Apricorns in the player's Bag and crafts Apricorn Balls **instantly & free** inside `(17, 39)` (`crafted 15 specialty Balls: 1x Lure, 3x Heavy, 2x Love, 3x Moon, 2x Friend, 2x Level, 2x Fast`)!
     - Also Stone Well `(25, 41)`, Windmill/Water Tower `(28..29, 40..49)`, east stairs `(40..41, 38..39)`, and central **Staircase `(34..36, 42..45)`** descending to Lower Terrace.
-  - **Lower Terrace (`y=46..68+`):** Boot Hill Graveyard `(21..26, 47..55)` (two `Duskull`s at `(24..26, 45)` + Secret Base indent `(22, 46)`), blue-front houses `(31, 49)` & `(32, 56)`, **Luchador Dojo / Ring `(40, 48)`** (`7 Luchadores around green mat`), **Speedwell `BANK` `(44, 55)`**, and south exit road `(47, 65+)`.
+  - **Lower Terrace (`y=46..68+`):**
+    - **Boot Hill Graveyard `(18..26, 47..55)` (`Verified Turns 1842–1847`):** Mourner `(18, 52)` gifts **`TM32 Curse`**! Nine wooden grave crosses form a 3x3 grid (`x = 18, 21, 24`; `y = 48, 51, 54`), plus `Rock Smash` boulder `(25, 48)` & `Duskull`s `(19, 55)`, `(24..26, 45)`. At night, touching graves in a **`Z` sequence** (`(18, 48) -> (21, 48) -> (24, 48) -> (21, 51) -> (18, 54) -> ...`) displays `"The grave moved..."` at each step (`testing (21, 54) -> (24, 54) for Nicto!`).
+    - **Blue-Front House `(31, 49)` (`Verified Turn 1841`):** Apron woman offers an **In-Game Trade: player's `Cacnea` for her Spaceworld baby `Tangtrip`**!
+    - **Blue-Front House `(32, 56)` (`Verified Turn 1836`):** Family discusses the Speedwell-to-Edelweiss jewel & mineral supply line.
+    - **La Casa de Lucha `(40, 48)` (`Verified Turns 1822–1829`):** Luchador Dojo ring! Center Boss Luchador `(5, 4)` challenges you to defeat **3 Luchadores in a row** to join the lucha clan.
+    - **Speedwell `BANK` / Post Office `(44, 55)` (`Verified Turns 1831–1835`):** Houses a **PC `(6, 4)`** and **Post Office / Mystery Code counter `(4, 3)`**.
+    - **South Exit Road `(47, 65+)`:** Leads southwise toward the crypt / Stardust Dunes.
 
 
 <hr>
