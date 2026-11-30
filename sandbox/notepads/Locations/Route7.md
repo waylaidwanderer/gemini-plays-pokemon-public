@@ -13,6 +13,7 @@
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
+- **Bird Punk Jay `(13, 27..28)`:** Leonte♀ Lv. 12, **Ravond♀ Lv. 14** (new hooded purple raven Pokémon!), Leonte♀ Lv. 12 — defeated turn 1534 (₽240).
 
 ## Wild Encounters Observed
 - *(TBD)*
