@@ -32,7 +32,7 @@
 4. [ ] Challenge the Elite Four (Attempt 21 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
-    - [ ] Elite Four Member #3 Glacia
+    - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 21, Turn 28100)!
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
