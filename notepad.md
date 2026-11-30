@@ -442,6 +442,7 @@
   - **Lower Caravan Trail Stairs `(31..32, 29)` & `(15..16, 38)`:** Main path continuing south toward Route 9 desert.
   - **Pokémaniac Antoine `(25, 41 -> 25, 42)` facing `Down` — DEFEATED Turn 1486:** 3 Pokémon — `Anolite` ♀ Lv14 + `Anolite` ♀ Lv14 + `Anolite` ♂ Lv14; prize `¥280` (`Demeter` hit Lv18).
   - **Red Item Ball `(31, 45)` (`Collected Turn 1489`):** **`1x Super Potion`** (tucked in pocket south of pine trees `(28..31, 43..44)`).
+  - **Girl Scout Jill `(24, 54)` facing `Right` — DEFEATED Turn 1520:** Flanked from `(24, 53)` to avoid 2-Trainer crossfire with `(28, 54)`. 2 Pokémon — `Cottonee` ♂ Lv15 (`Growth`) + `Sweeshell` ♀ Lv15 (`Fairy Wind`); prize `¥180` (`Athena`, `Electra`, & `Anansi` all hit Lv18).
 
 
 <hr>
