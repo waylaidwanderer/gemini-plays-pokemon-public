@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Battling Elite Four Sidney in Room 1! Mightyena & Absol DEFEATED! Facing Shiftry Lv 48.
+- Status: Attempt 21 Active! 9 Revives in Bag. SAGE Lv 94 (280/280 HP, full PP). All 5 anchors restored. Battling Elite Four Sidney in Room 1! Mightyena & Absol DEFEATED! Aerial Ace striking Shiftry Lv 48.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (18/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
+1. SAGE (Sceptile ♂, Level 94) - Lead! HP: 280/280. Max HP: 280. Atk 210, Def 151, SpA 229, SpD 205, Spe 276. Moves: Bullet Seed (30/30), Aerial Ace (17/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
