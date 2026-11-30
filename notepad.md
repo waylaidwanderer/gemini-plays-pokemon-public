@@ -435,7 +435,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Status: Attempt 22 Active! Re-entered League Lobby. Purchasing 7 Revives (13 Revives total in Bag). SAGE Lv 96 (286/286 HP, full PP). Ready for the final Championship sweep!
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
-  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 13 Revives in Bag!
+  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 11 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [ ] Elite Four Member #1 Sidney - Active! (Room 1)
   4. [ ] Elite Four Member #1 Sidney DEFEATED
@@ -5114,7 +5114,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Purchased 7 Revives (13 Revives in Bag!). SAGE Lv 96 (286/286 HP, full PP). Walking to Gate (9, 1) to launch Attempt 22!
+- Status: Attempt 22 Active! 11 Revives in Bag. SAGE Lv 96 (286/286 HP, full PP). Facing Elite Four #1 Sidney in Room 1!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 286/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
@@ -5130,7 +5130,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x13 (6 carried over + 7 purchased for Attempt 22!)
+- Revive x11 (4 carried over + 7 purchased for Attempt 22!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥446 (purchased 7 Revives for ¥10,500)
