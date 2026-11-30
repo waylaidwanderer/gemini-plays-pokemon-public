@@ -441,6 +441,7 @@
     - **Trainer Tips Sign `(36, 23)`:** Explains **Trick Hopping** (`hold B` on bike to hop rocky cliff shortcuts; simultaneous `B + Up/Down` switches between adjacent elevated pond rails `(37..43+, 23..26)`).
   - **Lower Caravan Trail Stairs `(31..32, 29)` & `(15..16, 38)`:** Main path continuing south toward Route 9 desert.
   - **Pokémaniac Antoine `(25, 41 -> 25, 42)` facing `Down` — DEFEATED Turn 1486:** 3 Pokémon — `Anolite` ♀ Lv14 + `Anolite` ♀ Lv14 + `Anolite` ♂ Lv14; prize `¥280` (`Demeter` hit Lv18).
+  - **Red Item Ball `(31, 45)` (`Collected Turn 1489`):** **`1x Super Potion`** (tucked in pocket south of pine trees `(28..31, 43..44)`).
 
 
 <hr>
