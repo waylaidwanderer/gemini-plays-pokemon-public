@@ -487,7 +487,12 @@
     - **Blue-Front House `(32, 56)` (`Verified Turn 1836`):** Family discusses the Speedwell-to-Edelweiss jewel & mineral supply line.
     - **La Casa de Lucha `(40, 48)` (`Verified Turns 1822–1829`):** Luchador Dojo ring! Center Boss Luchador `(5, 4)` challenges you to defeat **3 Luchadores in a row** to join the lucha clan.
     - **Speedwell `BANK` / Post Office `(44, 55)` (`Verified Turns 1831–1835`):** Houses a **PC `(6, 4)`** and **Post Office / Mystery Code counter `(4, 3)`**.
-    - **South Exit Road `(47, 65+)`:** Leads southwise toward the crypt / Stardust Dunes.
+    - **South Exit Road `(47, 66..77) <-> Route 10 (10, 0)` (`Verified Turns 1859–1865`):** Connects seamlessly south into **Route 10** (permanent **Sandstorm** weather; wild **`Gligar` ♂ Lv18** [`Knock Off`] in deep sand `(10, 5)`!).
+- **Surrounding `PokéNav` Region Map Landmarks (`Verified Turns 1862–1864`):**
+  - **North of Speedwell (`(51, 13+)`):** **`Hollow Canyon`** (1-tile northern canyon spur directly off Speedwell!).
+  - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
+  - **West off Route 10:** **`Desert Bypass`**.
+  - **East of Route 10:** **`Route 11`** -> **`Oasis Cave`** -> **`The Farmstead`** -> **Mandrake City**.
 
 
 <hr>
