@@ -16,9 +16,9 @@
 - `(18..20, 32)`: **South Edelweiss Post Office (`POST`)** — multiplayer friend-code / record-sharing center (`Outgoing Code / Register Friends / Information`, verified turn 1981; has PC at `(16, 6)`).
 - `(57, 32)`: **`CASH4GOLD`** pawnshop — shady clerk buys gold items (**Nugget** etc., *"Find me some gold... I'll take a raw nugget"*, verified turn 1988; save Nuggets for him!).
 - `(31, 44)`: **`EL DESPERADO` Casino** (currently blocked by bandana NPC at `(31, 45)` — *"currently under repairs"*).
-- `(67, 13)`: Guitarist in NE courtyard (north of eastern avenue `x=66..68`).
+- `(67, 13)`: **Banjo Guitarist** in NE courtyard — sidequest hook: *"Can you find me some friends to play music with?"* (verified turn 1996; watch for lonely musicians across Athanto!).
 - `(63, 46)` Cutscene (turns 1911–1917): Monty caught up, mentioned trying to slip past Willow since arriving, then headed into the SE Gatehouse `(65..66, 49)` to wait while we finish business in South Edelweiss.
 - Apartment Unit Doors spotted (red letter plaques):
   - `J` `(14, 20)`: Explored turns 1930–1946 (1F joke postboard; 2F apartment residents confirm **no Gym in South Edelweiss** — North Edelweiss has a swanky Gym reached via **Route 8** onward; also lore that League sign-ups aren't publicized in Athanto).
   - Unvisited unit doors: `H` `(25, 8)`, `G` `(31, 8)`, `D` `(47, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
-- **Still To Check:** Visit `POST` `(18..20, 32)`, `CASH4GOLD` `(57, 32)`, NE courtyard north of Guitarist `(67, 13)`, stock up at the street stall, then meet Monty at SE Gatehouse `(65..66, 49)` → Route 8!
+- **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
