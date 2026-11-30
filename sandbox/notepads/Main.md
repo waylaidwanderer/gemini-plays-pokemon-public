@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney & Phoebe DEFEATED! In combat with Elite Four Glacia (Room 3) - 4/5 DEFEATED! Final Glalie #2 in red HP. Lilz active; executing Sacrificial Revive on SAGE! Cash: ¥11,093. 8 Revives in Bag.
+- Status: Attempt 21 Active! Sidney & Phoebe DEFEATED! In combat with Elite Four Glacia (Room 3) - 4/5 DEFEATED! Final Glalie #2 in red HP. SAGE revived to 141/283 HP! Cash: ¥11,093. 7 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 45/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (6/30), Aerial Ace (0/20 - Grudge absorbed), Facade (14/20), Quick Attack (30/30). Status: OK (Overgrow Active!).
