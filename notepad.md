@@ -461,7 +461,7 @@
   - **Luchador El Gato `(57, 49)` facing `Down` — DEFEATED Turn 1605:** Flanked from `(56, 49)` (`1v1`, avoiding 2-Trainer crossfire with `(57, 54)`!). 1 Pokémon — `Kotora` ♂ Lv18 (`Charge`, `Quick Attack`); prize `¥504`.
   - **Luchador El Ratto `(57, 54)` facing `Up` — DEFEATED Turn 1620:** 1 Pokémon — `Gooslett` ♂ Lv18 (`Bite` [high flinch rate — likely `Serene Grace`!]); prize `~¥504`.
   - **Desert Payphone `(60, 49)` (`Called Home Turn 1642–1644, ¥50`):** Calls **Big Bro** (PokéDex check: `49 seen / 21 caught`, optional Save, and secret rumor: *"I heard there's a valley way deep in the desert where a star once fell, and all the sand is pink with Stardust"*) and **Mom**.
-  - **Rumbling Sands Gate `(66, 50)` (`Discovered Turn 1702–1704`, just east of stairs `(64..65, 49)`):** Stepping onto `(66, 50)` triggers: *"The ground underneath your feet is rumbling fiercely. As the wind quiets, you hear a faint hum beneath the sands. -> Are you sure you want to continue? > Yes / No"* (`No` steps back to `(65, 50)` with *"Better prepare for the journey ahead, first."* — return here with full healed party after Speedwell Pokémon Center!).
+  - **Mandatory Totem Boss Gate `(66, 50..53)` — TOTEM ONTOMB LV20 (`DEFEATED FIRST TRY Turn 1725`):** Stepping onto `(66, 50)` prompts `"Are you sure you want to continue? > Yes / No"`; confirming spawns giant walking pyramid Fakemon **`The Boss Ontomb`** (`Lv20`, **`Ground / Psychic`**, summons **Sandstorm** + **`+2 Sp. Def`** Totem Aura on entry; moves: `Extrasensory`, `Sand Tomb` + inaccurate Ground/Rock move). Paralyzed with `Seraph`'s `Glare`, dropped SpA with `Psyche`'s `2x` SE `Struggle Bug`, dropped Def `-2` with `Electra`'s `Screech` + `2x` SE `Bug Bite`, and finished with `Blaze` `Seraph`'s `Flame Wheel` (`620` EXP; `Ontomb` marched east, clearing the road to Speedwell!).
 - **Upper Eastern Caravan Trail (`Stairs (64..65, 49)` -> `Mileposts (63, 46), (67, 41), (62, 37), (49, 30)`):**
   - **Spelunker Medalo `(62, 38)` facing `Down` — DEFEATED Turn 1692:** 2 Pokémon — **`Ayotoglo` ♀ Lv17** (Original Fakemon lantern-tailed armadillo, **`Ground / Electric`**, moves: `Thunder Wave`, `Defense Curl`, `Rollout`) + `Roggenrola` ♀ Lv17 (`Rock Blast`); `Seraph` hit Lv21 (`59/31/38/44/37/47`) and `Psyche` logged her 5th `Rest`.
   - **Apricorn Tree `(60, 31)` (`Harvested Turn 1653`):** **`1x Red Apricorn`**.
@@ -610,11 +610,11 @@
 ## 3. Psyche — Cozycoon (♀) — (#026, Original Fakemon — evolved from `Sleepillar` `#025` at Lv10 on Turn 641!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 in Webbed Woods on Turn 114–116)
 - **Type:** `Bug / Psychic` (Verified Turn 643 PokéDex — "Dozing Pokémon")
-- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223, 1504):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11 (`1x Rest`), Lv12 (`1x Rest`), Lv13 (`2x Rest`), Lv14 (`3x Rest`, `Turn 928`), and **Lv17 (`4x Rest`, `Turn 1504`)**, or awake at Lv15 (`Turn 1070`) and Lv16 (`Turn 1223`), did NOT evolve `Cozycoon` yet — test **`5` cumulative `Rest` uses** (or `0/5` `Rest` PP) and higher levels (`Lv18–20`) while `SLP`!
+- **Evolution Hint (Verified Turn 643 PokéDex, Tested Turns 661, 703, 786, 825, 883, 915, 928, 1070, 1223, 1504, 1727):** *"Resting up is key to its evolution."* Note `Rest` has **5 Max PP** in Monomyth (`Turn 825`). Leveling up while `SLP` from `Rest` at Lv11–14, Lv17–18, and **Lv19 (`6x cumulative Rest + SLP`, `Turn 1727`)** did NOT evolve `Cozycoon` yet — test **Lv20 while `SLP`** (or `0/5` `Rest` PP in a single cycle) next!
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv18, Turn 1683):** HP 50/50 (**`SLP` from `Rest`**, **`5` cumulative `Rest` uses**!) | Atk 14 | Def 30 | SpA 32 | SpD 28 | Spe 21
+- **Stats (Lv19, Turn 1727):** HP 52/52 (**`SLP` from `Rest`**, `6` cumulative `Rest` uses) | Atk 14 | Def 31 | SpA 34 | SpD 30 | Spe 22
 - **Current Moves (FULL 4 SLOTS):**
   - `Struggle Bug` (Bug, Special, 20 PP — damages & lowers foe Sp. Atk)
   - `String Shot` (Bug, Status, 40 PP — lowers foe Speed)
