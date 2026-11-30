@@ -404,7 +404,9 @@
 ## Connections
 - **West:** Route 7 via Edelweiss Gatehouse (`Route 7 (88, 18)` → Gatehouse → `South Edelweiss (10, 23)`).
 - **North:** Blocked from **North Edelweiss** by heavily supervised stairs due to a centuries-old blood feud & strict no-travel policy. **Edelweiss Labs** is in North Edelweiss; bagman says rich tourists from **Mandrake City** can walk into North Edelweiss through the **Eastern gate**.
-- **Southeast:** Gatehouse at `(65..66, 49)` (blue roof) — Monty is waiting for us inside/at the gate (`turn 1917`: *"I'll wait for you at the gate in case there's anything you want to take care of in the city before we get a move on."*).
+- **Southeast:** Gatehouse at `(65..66, 49)` (blue roof) → **Route 8 / Athantoan Desert**.
+  - **Willow Tag Battle (turns 2009–2066):** Teamed up 2v2 with Monty (Marmroot Lv. 16, Kotora Lv. 15, Whismur Lv. 17) against **PKMN Trainer Willow** (Tagling♂ Lv. 16, Scraggy♀ Lv. 15 [Moxie + Oran Berry], Crackliss♀ Lv. 18, Shope♂ Lv. 14, Leonte♂ Lv. 15) — won ₽720, **Ares → Lv. 18**! Both Willow and Monty headed south into Route 8 toward the desert & Edelweiss Labs.
+  - **SE Gatehouse Clerk `(0, 9)`:** Warns Route 8 leads to the **Athantoan Desert** and gifts **1 Fresh Water** (turn 2069).
 
 ## Landmarks & Story Events
 - **Edelweiss Gatehouse:** Clerk mentions there is an **Inn** not far inside South Edelweiss to rest Pokémon, and warns to be careful walking the streets. Mobster inside explains the centuries-old blood feud between North Edelweiss and South Edelweiss.
