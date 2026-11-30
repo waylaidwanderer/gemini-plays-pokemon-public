@@ -5149,6 +5149,8 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- League Mart Clerk Welcome Heart Delimitation (Turn 28158-28159 Discovery): The Poké Mart clerk greeting consists of two text boxes: 'Welcome! [red heart]' followed by 'How may I serve you?'. Dismissing 'Welcome! [red heart]' with B is required before pressing A on BUY to prevent premature inputs selecting QUIT.
+- In-Battle Poison End-of-Turn Whiteout Prevention (Turn 28156 Discovery): Poison damage applies at the end of the turn (1/8 max HP). If the lead ace is poisoned with all reserve anchors fainted, poison damage triggers an immediate whiteout before turn-start priority items can execute. Reserve anchors must be revived proactively while HP remains above the 1/8 threshold.
 - Level 96 SAGE Stat Verification (Turn 28130 Discovery): SAGE reached Level 96 upon defeating Drake's Kingdra! Max HP 286 (+3), Atk 214 (+2), Def 155 (+2), SpA 233 (+2), SpD 209 (+2), Spe 282 (+3). Overgrow threshold is <= 95 HP (SAGE currently at 4/286 HP, Overgrow actively maximized).
 - Drake Dual Full Restore Depletion Proof in Attempt 21 (Turn 28123 & 28127 Discovery): Drake used Full Restore #1 on Ace Salamence Lv 55 (Turn 28123) and Full Restore #2 on Kingdra Lv 53 (Turn 28127). Both of Drake's Full Restores are 100% depleted; his final Pokémon has zero healing reserves remaining.
 - Intimidate Reset via Sacrificial Revive vs Salamence (Turn 28120-28122 Proof): SAGE was revived to 141 HP via anchor Cipher. Cipher absorbed Rock Slide, providing SAGE a free forced replacement entry with the -1 Attack Intimidate debuff completely reset to 0, regaining full 212 Attack to destroy Salamence with critical Facade.
