@@ -328,11 +328,11 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
 4. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 21 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (Turn 28100)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 21, Turn 28129)!
+6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 22 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
 ## Elite Four & Champion Scouting & Strategy
@@ -419,18 +419,29 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 94 Sceptile ♂): 100% restored upon whiteout! Max HP 280, Atk 210, Def 151, SpA 229, SpD 205, Spe 276. ALL PP fully restored!
 - All 5 sacrificial anchors 100% restored!
 
-## Elite Four Attempt 21 (Active)
-- Status: Attempt 21 Active! Re-entered League Lobby. Purchasing 7 Revives (9 Revives total in Bag). SAGE Lv 94 (280/280 HP, full PP). Ready for the final Championship sweep!
+## Elite Four Attempt 21 (Archived Turn 28156)
+- Status: Concluded at Champion Wallace (22 of 26 League Pokémon defeated!). SAGE reached Lv 96. Halved cash to ¥10,946.
+- Milestone Progress:
+  - Sidney DEFEATED (5-0 clean sweep, Turn 28033)! Earned ¥4,900.
+  - Phoebe DEFEATED (Turn 28070)! Earned ¥5,100.
+  - Glacia DEFEATED (Turn 28100)! Earned ¥5,300.
+  - Drake DEFEATED (Turn 28129)! Earned ¥5,500. ALL 4 ELITE FOUR MEMBERS CONQUERED!
+  - Wallace: Wailord Lv 57 (DEFEATED Turn 28145!), Ace Milotic Lv 58 (DEFEATED Turn 28148!), Tentacruel Lv 55 (~55% HP).
+- SAGE (Level 96 Sceptile ♂): Max HP 286, Atk 214, Def 155, SpA 233, SpD 209, Spe 282. 100% restored upon whiteout!
+- Economy: Peaked at ¥21,893 -> halved to ¥10,946 upon whiteout (funds 7 Revives!). 6 Revives intact in Bag -> 13 Revives for Attempt 22!
+- All 5 sacrificial anchors 100% restored!
+
+## Elite Four Attempt 22 (Active)
+- Status: Attempt 22 Active! Re-entered League Lobby. Purchasing 7 Revives (13 Revives total in Bag). SAGE Lv 96 (286/286 HP, full PP). Ready for the final Championship sweep!
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
-  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
-  3. [x] Entered Gate (9, 1) and launched Attempt 21!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
-  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
-  6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
-
-  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Revived Lilz to prevent whiteout; Sacrificial Revive cycle active vs Tentacruel (Turn 28156) -> Hall of Fame!
+  2. [ ] Purchase 7 Revives at Mart counter (16, 4) -> 13 Revives in Bag!
+  3. [ ] Enter Gate (9, 1) and launch Attempt 22!
+  4. [ ] Elite Four Member #1 Sidney DEFEATED
+  5. [ ] Elite Four Member #2 Phoebe DEFEATED
+  6. [ ] Elite Four Member #3 Glacia DEFEATED
+  7. [ ] Elite Four Member #4 Drake DEFEATED
+  8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
 
 <hr>
@@ -5102,15 +5113,15 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Reviving Lilz (+6 priority) to prevent whiteout; Sacrificial Revive cycle active! Cash: ¥21,893. 3 Revives in Bag.
+- Status: Attempt 22 Active! Whited out at Champion Wallace in Attempt 21 (22/26 League Pokémon defeated!). SAGE reached Lv 96 (286/286 HP, full PP). Restocked to ¥10,946. Purchasing 7 Revives (13 total) for the final Championship sweep!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 0/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (24/30). Status: FNT (Sacrificial Revive queued).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 42/85. Status: OK (Revived anchor!).
-3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 0/101. Status: FNT (Sacrificial Anchor absorbed hit).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 286/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
+3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK (100% Restored!).
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -5118,21 +5129,21 @@ A large meteorological research institute located in northern Route 119 beside t
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x3 (1 in Room 2, 1 in Room 3, 1 in Room 4, 3 vs Wallace, 3 remaining!)
+- Revive x6 (6 intact in Bag; purchasing 7 more -> 13 Revives!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥21,893 (won ¥5,500 from Drake)
+- Money: ¥10,946 (halved from ¥21,893 upon whiteout)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
 2. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-4. [ ] Challenge the Elite Four (Attempt 21 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 21, Turn 28100)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 21, Turn 28129)!
+4. [ ] Challenge the Elite Four (Attempt 22 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified

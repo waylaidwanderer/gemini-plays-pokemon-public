@@ -18,11 +18,11 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
 4. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 21 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (Turn 28100)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 21, Turn 28129)!
+6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 22 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
 ## Elite Four & Champion Scouting & Strategy
@@ -109,15 +109,26 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 94 Sceptile ♂): 100% restored upon whiteout! Max HP 280, Atk 210, Def 151, SpA 229, SpD 205, Spe 276. ALL PP fully restored!
 - All 5 sacrificial anchors 100% restored!
 
-## Elite Four Attempt 21 (Active)
-- Status: Attempt 21 Active! Re-entered League Lobby. Purchasing 7 Revives (9 Revives total in Bag). SAGE Lv 94 (280/280 HP, full PP). Ready for the final Championship sweep!
+## Elite Four Attempt 21 (Archived Turn 28156)
+- Status: Concluded at Champion Wallace (22 of 26 League Pokémon defeated!). SAGE reached Lv 96. Halved cash to ¥10,946.
+- Milestone Progress:
+  - Sidney DEFEATED (5-0 clean sweep, Turn 28033)! Earned ¥4,900.
+  - Phoebe DEFEATED (Turn 28070)! Earned ¥5,100.
+  - Glacia DEFEATED (Turn 28100)! Earned ¥5,300.
+  - Drake DEFEATED (Turn 28129)! Earned ¥5,500. ALL 4 ELITE FOUR MEMBERS CONQUERED!
+  - Wallace: Wailord Lv 57 (DEFEATED Turn 28145!), Ace Milotic Lv 58 (DEFEATED Turn 28148!), Tentacruel Lv 55 (~55% HP).
+- SAGE (Level 96 Sceptile ♂): Max HP 286, Atk 214, Def 155, SpA 233, SpD 209, Spe 282. 100% restored upon whiteout!
+- Economy: Peaked at ¥21,893 -> halved to ¥10,946 upon whiteout (funds 7 Revives!). 6 Revives intact in Bag -> 13 Revives for Attempt 22!
+- All 5 sacrificial anchors 100% restored!
+
+## Elite Four Attempt 22 (Active)
+- Status: Attempt 22 Active! Re-entered League Lobby. Purchasing 7 Revives (13 Revives total in Bag). SAGE Lv 96 (286/286 HP, full PP). Ready for the final Championship sweep!
 - Progression:
   1. [x] Re-entered Pokémon League Lobby.
-  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
-  3. [x] Entered Gate (9, 1) and launched Attempt 21!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
-  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
-  6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
-
-  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! Revived Lilz to prevent whiteout; Sacrificial Revive cycle active vs Tentacruel (Turn 28156) -> Hall of Fame!
+  2. [ ] Purchase 7 Revives at Mart counter (16, 4) -> 13 Revives in Bag!
+  3. [ ] Enter Gate (9, 1) and launch Attempt 22!
+  4. [ ] Elite Four Member #1 Sidney DEFEATED
+  5. [ ] Elite Four Member #2 Phoebe DEFEATED
+  6. [ ] Elite Four Member #3 Glacia DEFEATED
+  7. [ ] Elite Four Member #4 Drake DEFEATED
+  8. [ ] Champion Wallace DEFEATED -> Hall of Fame!

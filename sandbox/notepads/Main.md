@@ -3,15 +3,15 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Reviving Lilz (+6 priority) to prevent whiteout; Sacrificial Revive cycle active! Cash: ¥21,893. 3 Revives in Bag.
+- Status: Attempt 22 Active! Whited out at Champion Wallace in Attempt 21 (22/26 League Pokémon defeated!). SAGE reached Lv 96 (286/286 HP, full PP). Restocked to ¥10,946. Purchasing 7 Revives (13 total) for the final Championship sweep!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 0/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (24/30). Status: FNT (Sacrificial Revive queued).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 42/85. Status: OK (Revived anchor!).
-3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 0/49. Status: FNT (Sacrificial Anchor absorbed hit).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Sacrificial Anchor absorbed hit).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 0/101. Status: FNT (Sacrificial Anchor absorbed hit).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 286/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
+3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK (100% Restored!).
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -19,21 +19,21 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x3 (1 in Room 2, 1 in Room 3, 1 in Room 4, 3 vs Wallace, 3 remaining!)
+- Revive x6 (6 intact in Bag; purchasing 7 more -> 13 Revives!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥21,893 (won ¥5,500 from Drake)
+- Money: ¥10,946 (halved from ¥21,893 upon whiteout)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
 2. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-4. [ ] Challenge the Elite Four (Attempt 21 Active):
-    - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28031, Attempt 21)!
-    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 21, Turn 28070)!
-    - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 21, Turn 28100)!
-    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 21, Turn 28129)!
+4. [ ] Challenge the Elite Four (Attempt 22 Active):
+    - [ ] Elite Four Member #1 Sidney
+    - [ ] Elite Four Member #2 Phoebe
+    - [ ] Elite Four Member #3 Glacia
+    - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
