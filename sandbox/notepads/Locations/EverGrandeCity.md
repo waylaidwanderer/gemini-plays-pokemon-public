@@ -115,8 +115,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   1. [x] Re-entered Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28031)!
-  5. [ ] Phoebe (Advancing to Room 2)
+  4. [ ] Sidney - 4/5 DEFEATED! Bullet Seed striking final Crawdaunt Lv 48.
   5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
