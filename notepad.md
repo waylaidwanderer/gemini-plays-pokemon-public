@@ -681,10 +681,10 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv18, Turn 1515):** HP 50/50 | Atk 22 | Def 27 | SpA 30 | SpD 30 | Spe 22
-- **Current Moves (FULL 4 SLOTS — `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
+- **Stats (Lv19, Turn 1894):** HP 52/52 | Atk 23 | Def 29 | SpA 31 | SpD 31 | Spe 23
+- **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
-  - `Fury Cutter` (Bug, Physical, 40->80->160 BP, 20 PP — snowballing Bug coverage; learned Lv12 on Turn 756 over `Sand Attack`!)
+  - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
   - `Pluck` (Flying, Physical, 60 BP, 100% Acc, 20 PP — STAB + `Sharp Beak` & **steals/eats foe's held Berry!** Learned Lv16 on Turn 1221 over `Peck`!)
   - `Double Kick` (Fighting, Physical, 30x2 = 60 BP, 30 PP, 100% Acc — **breaks `Sturdy` & covers Rock/Ice/Normal/Dark/Steel!** Learned Lv14 on Turn 901 over `Sing`!)
 
