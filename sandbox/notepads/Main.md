@@ -35,6 +35,7 @@
 - **Loki** (Tagling ♂, #044, Lv. 12, Poison/Dark, Shed Skin, red/cyan variant — Infraction Pokémon) — Caught in Glassworks Basement in Premier Ball (turn 1344).
 - **Gaia** (Pelagecko ♀, #093, Lv. 11, Rock/Grass, Rain Dish — Shrubbery Pokémon) — Caught on Route 7 in Great Ball (turn 1571).
 - **Triton** (Poliwag ♂, Lv. 10, Water, teal color variant) — Caught on Route 7 in Poké Ball (turn 1621).
+- **Daphne** (Anolite ♀, #085, Lv. 9, Normal — Anole Pokémon) — Caught on Route 7 in Poké Ball (turn 1670).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
