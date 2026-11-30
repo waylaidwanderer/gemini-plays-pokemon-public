@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! 3/5 Phoebe DEFEATED (Dusclops #1, #2, Banette #1)! SAGE Lv 96 (189/286 HP). Striking Phoebe #4 with Aerial Ace. Cash: ¥5,346. 11 Revives in Bag.
+- Status: Attempt 22 Active! 3/5 Phoebe DEFEATED! Striking Sableye Lv 50 with Aerial Ace. SAGE Lv 96 (189/286 HP). Cash: ¥5,346. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 189/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (18/30), Aerial Ace (13/20), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
