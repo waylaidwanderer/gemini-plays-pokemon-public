@@ -378,6 +378,7 @@
 - `(18..20, 17)` Berry Soil Plot (harvested turns 2088–2089): **3 Wepear Berries** `(18, 17)`, **1 Shuca Berry** `(19, 17)`, **2 Mago Berries** `(20, 17)`.
 - `(36, 23)` Metallic Bike Sign: Explains **Trick Hopping** — hold `B` on the Bicycle to scale round tan cliff stones (`(31, 21..23)`, `(18, 27..29)`, `(31, 35..36)`), and press `B + Up/Down` simultaneously to switch adjacent elevated white bike rails over water (`(37+, 24..25)`).
 - `(13, 31)` **Blue TM Ball** (uncollected — sits on raised ledge reached via Bike Bunny-Hop stones at `(18, 27..29)`).
+- `(31, 45)` **Super Potion** (collected turn 2196 behind southern pine trees via tall grass corridor at `x = 27`).
 
 ## Trainers
 - **Gangster Richard `(17, 24)`** (defeated turn 2103, ₽420, registered on **PokéNav Match Call**): Gooslett♂ Lv. 15 (`Quick Attack`), Venipede♂ Lv. 15 (`Protect`). Mentioned *"running information to the Bandits"*.
