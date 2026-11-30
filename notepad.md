@@ -443,6 +443,7 @@
   - **Pokémaniac Antoine `(25, 41 -> 25, 42)` facing `Down` — DEFEATED Turn 1486:** 3 Pokémon — `Anolite` ♀ Lv14 + `Anolite` ♀ Lv14 + `Anolite` ♂ Lv14; prize `¥280` (`Demeter` hit Lv18).
   - **Red Item Ball `(31, 45)` (`Collected Turn 1489`):** **`1x Super Potion`** (tucked in pocket south of pine trees `(28..31, 43..44)`).
   - **Girl Scout Jill `(24, 54)` facing `Right` — DEFEATED Turn 1520:** Flanked from `(24, 53)` to avoid 2-Trainer crossfire with `(28, 54)`. 2 Pokémon — `Cottonee` ♂ Lv15 (`Growth`) + `Sweeshell` ♀ Lv15 (`Fairy Wind`); prize `¥180` (`Athena`, `Electra`, & `Anansi` all hit Lv18).
+  - **Red Item Ball `(18, 53)` (`Collected Turn 1522`):** **`1x PokéBall`** (hidden inside western tall grass patch).
 
 
 <hr>
@@ -477,7 +478,7 @@
   - **Custom Type-Chart Multiplier (`Turn 406`, Catsear Gym Guide):** Moves super-effective against **both** of a dual-type Pokémon's types deal **`2.5x` damage** (NOT `4x`!).
   - Inside battle, manually switching (`Shift`) or replacing a fainted Pokémon **swaps** Slot 0 `(0, 0)` with the selected slot `(r, c)` for the remainder of that battle (Verified Turn 454), while overworld Party order resets afterward. Note also that partial-trapping moves (`Infestation`, `Wrap`, `Fire Spin`) immediately end if the trapping user switches out (`Verified Turn 890`).
 - **Item Ball, Blue Item Ball, Hidden Bush, & Apricorn Tree Pickups (Verified Turns 125, 209, 212, 223):**
-  - Ground **Item Balls** display **2** text boxes (`"<Player> found one <Item>!"` -> `"<Player> put away..."`). **Blue-capped Item Balls** hold Battle/Held/Valuable Items (e.g. `Silver Powder` at Secret Webbed Woods `(32, 21)`, `White Flute` at Factory B1F `(2, 29)`, `Stardust` at Factory B2F `(1, 21)`), and **Purple-capped Item Balls** hold Key Items (e.g. `Flint & Steel` at Catsear Industrial Glassworks `(14, 15)`, Turn 371).
+  - Ground **Item Balls** display **2** text boxes (`"<Player> found one <Item>!"` -> `"<Player> put away..."`) with a **`~2.8s` pickup fanfare** on box 1, so use `["A", "sleep 3000", "B", "sleep 1200", "B", "sleep 600"]` (`Turn 1522`; `"sleep 1500"` after `A` drops `B #1` mid-fanfare and leaves box 2 open!). **Blue-capped Item Balls** hold Battle/Held/Valuable Items (e.g. `Silver Powder` at Secret Webbed Woods `(32, 21)`, `White Flute` at Factory B1F `(2, 29)`, `Stardust` at Factory B2F `(1, 21)`), and **Purple-capped Item Balls** hold Key Items (e.g. `Flint & Steel` at Catsear Industrial Glassworks `(14, 15)`, Turn 371).
   - Standalone **round green bushes** can hold hidden items when interacted with `A` (e.g. `1x Repel` at Route 2 `(10, 19)`, Turn 212), and **4-moss diamonds** (`(x±1, y)` + `(x, y±1)`) mark a hidden item on the empty center tile `(x, y)` (e.g. `Revival Herb` at Factory B2F `(29, 30)`, Turn 1082).
   - **Apricorn Trees vs Berry Trees Visual Tell & Pickups (Verified Turns 125, 319, 690, 814):**
     - **Apricorn Trees** grow directly out of green grass with **no dark soil mound underneath** and display **4** text boxes; use **`"sleep 4500"`** for the pickup jingle followed by **3 `B` presses** so the final `"<Player> put away the <X> Apricorn in the PokéBalls Pocket."` box clears cleanly (`["A", "sleep 600", "A", "sleep 4500", "B", "sleep 800", "B", "sleep 800", "B", "sleep 600"]`, Verified Turns 932, 1285).
