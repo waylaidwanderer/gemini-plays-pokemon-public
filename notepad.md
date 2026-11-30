@@ -427,11 +427,10 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
-  6. [ ] Glacia - Active! Facing in Room 3.
+  6. [ ] Glacia - Active! In battle vs Sealeo Lv 50 (Turn 28079).
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
-
 
 <hr>
 
@@ -5102,7 +5101,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 95, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney & Phoebe DEFEATED! SAGE Lv 95 (75/283 HP, Overgrow active!). Advancing to Room 3 (Glacia). Cash: ¥11,093. 8 Revives in Bag.
+- Status: Attempt 21 Active! Sidney & Phoebe DEFEATED! In combat with Elite Four Glacia (Room 3) - Lead Sealeo Lv 50 active! SAGE Lv 95 (75/283 HP, Overgrow active). Cash: ¥11,093. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 75/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: OK (Overgrow Active!).
