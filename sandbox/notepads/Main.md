@@ -43,6 +43,8 @@
 
 ## Badges / Milestones
 - **Badge #1 — Superhot Badge** (Catsear City Gym Leader Bastion, turn 702; unlocks HM **Cut** outside battle; also received **TM38 Incinerate** and **PokéNav**).
+- **HM01 Cut** (Luciano on Route 6 after Glassworks basement Briefcase quest, turn 1449; also waived Edelweiss gate visitor's fee).
+- **Old Rod** (Snoozing Fisherman at Route 7 Falls `(51, 27)`, turn 1763).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
