@@ -20,3 +20,7 @@
 
 ## Route 9 Desert — Overview & Exploration
 - **West Seamless Border (`Route 8 (44, y) <-> Route 9 (0, y - 38)`, Verified Turn 1548):** Caravan Trail crosses from grassy Route 8 `(44, 58..67)` directly into the **Route 9** desert `(0, 20..29)`. Deep footprint sand acts as desert wild-encounter terrain.
+- **Northern `Cut` Treasure Spur (`Stairs (5..6, 20)` -> `Stairs (24..25, 18)` -> `Cut Bushes (22, 16) / (23, 15)`, Cleared Turns 1549–1553):**
+  - **Red Item Ball `(9, 13)` (`Collected Turn 1553`):** **`1x Great Ball`**.
+  - **Secret Base Indent `(12, 12)`** (on upper cliff wall).
+  - Note `Rock Smash` boulder on lower desert floor at `(9, 22)`.
