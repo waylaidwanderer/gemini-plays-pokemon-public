@@ -12,8 +12,8 @@
 - Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
 
 ## Party
-- **Caspian** (Mishimizu ♂, #007, Lv. 17, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 47, Atk 27, Def 25, SpA 24, SpD 26, Spe 29 | Moves: Cut, Aqua Jet, Metal Claw, Water Gun.
-- **Shellie** (Shellos ♀, #160, Lv. 17, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 55, Atk 24, Def 25, SpA 27, SpD 28, Spe 19 | Moves: Water Pulse, Mud-Slap, Mud Bomb, Harden.
+- **Caspian** (Mishimizu ♂, #007, Lv. 18, Water) — Nature: Adventurous | Ability: Torrent | Stats: HP 49, Atk 28, Def 27, SpA 26, SpD 27, Spe 31 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw, Hone Claws.
+- **Shellie** (Shellos ♀, #160, Lv. 18, Water, OT Shelly — traded for Lyra) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 57, Atk 25, Def 26, SpA 29, SpD 30, Spe 20 | Moves: Water Pulse, Mud-Slap, Mud Bomb, Harden.
 - **Orpheus** (Leonte ♂, #015, Lv. 16, Flying/Ground) — Nature: Conniving | Ability: Quick Feet | Stats: HP 47, Atk 24, Def 25, SpA 29, SpD 28, Spe 21 | Moves: Mud-Slap, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 16, Dark/Fighting) — Ability: Moxie | Stats: HP 42, Atk 32, Def 29, SpA 20, SpD 27, Spe 21 | Moves: Feint Attack, Low Kick, Headbutt, Incinerate.
 - **Vulcan** (Puddipup ♂, #078, Lv. 15, Fire) — Nature: Knavish | Ability: Flash Fire | Stats: HP 44, Atk 27, Def 17, SpA 27, SpD 20, Spe 24 | Moves: Incinerate, Howl, Charm, Bite.
