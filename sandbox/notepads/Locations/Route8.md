@@ -12,3 +12,6 @@
 
 ## Trainers
 - **Gangster Richard `(17, 24)`** (defeated turn 2103, ₽420, registered on **PokéNav Match Call**): Gooslett♂ Lv. 15 (`Quick Attack`), Venipede♂ Lv. 15 (`Protect`). Mentioned *"running information to the Bandits"*.
+
+## Wild Encounters
+- **Fluffingo** (#100, Normal/Flying — Stream Pokémon, Lv. 14; caught **Eros**♂ on turn 2129 in southern tall grass near `(20, 40)`).

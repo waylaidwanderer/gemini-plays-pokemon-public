@@ -38,6 +38,7 @@
 - **Gaia** (Pelagecko ♀, #093, Lv. 11, Rock/Grass, Rain Dish — Shrubbery Pokémon) — Caught on Route 7 in Great Ball (turn 1571).
 - **Triton** (Poliwag ♂, Lv. 10, Water, teal color variant) — Caught on Route 7 in Poké Ball (turn 1621).
 - **Daphne** (Anolite ♀, #085, Lv. 9, Normal — Anole Pokémon) — Caught on Route 7 in Poké Ball (turn 1670).
+- **Eros** (Fluffingo ♂, #100, Lv. 14, Normal/Flying — Stream Pokémon) — Caught on Route 8 in Poké Ball (turn 2129).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -62,6 +63,7 @@
 - `Locations/Route6.md`: Route 6 landmarks, items, trainers, and wild encounters.
 - `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.
 - `Locations/SouthEdelweiss.md`: South Edelweiss landmarks, Inn, Bicycle, and North Edelweiss / Mandrake City leads.
+- `Locations/Route8.md`: Route 8 (Caravan Trail) landmarks, Berries, Trick Hopping Bike sign, trainers, and wild encounters.
 
 
 <hr>
@@ -378,6 +380,9 @@
 
 ## Trainers
 - **Gangster Richard `(17, 24)`** (defeated turn 2103, ₽420, registered on **PokéNav Match Call**): Gooslett♂ Lv. 15 (`Quick Attack`), Venipede♂ Lv. 15 (`Protect`). Mentioned *"running information to the Bandits"*.
+
+## Wild Encounters
+- **Fluffingo** (#100, Normal/Flying — Stream Pokémon, Lv. 14; caught **Eros**♂ on turn 2129 in southern tall grass near `(20, 40)`).
 
 
 <hr>
