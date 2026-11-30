@@ -9,7 +9,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** None (`Shuca Berry` safely unequipped back to Bag on Turn 1764 for Gym Leader Santana!)
+- **Held Item:** `SafetyGoggles` (immunity to Sandstorm/Hail damage & powder/spore moves; won at `La Casa de Lucha` & equipped Turn 2000!)
 - **Stats (Lv22 `Mokaboom`, Verified Turn 1908):** HP 61/61 | Atk 32 | Def 40 | SpA 46 | SpD 39 | Spe 49
 - **Current Moves (FULL 4 SLOTS — `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
@@ -49,7 +49,7 @@
 - **Type:** `Grass / Psychic` (Verified Turn 1571 PokéDex — "Eyestalk Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
-- **Held Item:** `Cheri Berry` (re-equipped Turn 628)
+- **Held Item:** None (`Cheri Berry` consumed curing `Ayotoglo`'s `Thunder Wave` at `La Casa de Lucha` on Turn 1991!)
 - **Stats (Lv21 `Stalkern`, Verified Turn 1986):** HP 57/57 | Atk 26 | Def 32 | SpA 45 | SpD 41 | Spe 27
 - **Current Moves (FULL 4 SLOTS — `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
