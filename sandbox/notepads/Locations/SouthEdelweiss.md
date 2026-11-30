@@ -12,9 +12,9 @@
 - `(34..35, 6..8)` North Edelweiss Stairs: Blocked by two mob guards enforcing the no-travel policy.
 - `(26, 25)` Street Sign: `-Bagman Drive- / -Wiseguy Way-` (just NW of the Basketball Court `(27..43, 26..32)`).
 - `(35, 20)`: **South Edelweiss Inn (`INN`)** (north side of the Basketball Court street, straight east from the West Gate — **₽100/night** for full HP/PP/status heal + respawn point; PC at `(6, 2)`).
-- `(30, 29)` Basketball Court: **Optoad** trainer runs an ability check (*"superior aim"*). Showing **Electra (`CompoundEyes`)** won **Repeat Ball(s)** (turn 1974).
-- `(18..20, 32)`: **South Edelweiss Post Office (`POST`)** (visit inside!).
-- `(57, 32)`: **`CASH4GOLD`** pawnshop (Spelunker Stoney's gold buyer east of the ball court — visit inside!).
+- `(30, 29)` Basketball Court: **Optoad** trainer runs an ability check (*"superior aim"*). Showing **Electra (`CompoundEyes`)** won **Repeat Ball(s)** + **Basketball Rug** Secret Base decoration (turns 1974–1975).
+- `(18..20, 32)`: **South Edelweiss Post Office (`POST`)** — multiplayer friend-code / record-sharing center (`Outgoing Code / Register Friends / Information`, verified turn 1981; has PC at `(16, 6)`).
+- `(57, 32)`: **`CASH4GOLD`** pawnshop — shady clerk buys gold items (**Nugget** etc., *"Find me some gold... I'll take a raw nugget"*, verified turn 1988; save Nuggets for him!).
 - `(31, 44)`: **`EL DESPERADO` Casino** (currently blocked by bandana NPC at `(31, 45)` — *"currently under repairs"*).
 - `(67, 13)`: Guitarist in NE courtyard (north of eastern avenue `x=66..68`).
 - `(63, 46)` Cutscene (turns 1911–1917): Monty caught up, mentioned trying to slip past Willow since arriving, then headed into the SE Gatehouse `(65..66, 49)` to wait while we finish business in South Edelweiss.
