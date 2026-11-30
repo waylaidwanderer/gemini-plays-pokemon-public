@@ -614,7 +614,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv17, Turn 1362):** HP 45/45 | Atk 21 | Def 23 | SpA 25 | SpD 25 | Spe 27
+- **Stats (Lv18, Turn 1516):** HP 47/47 | Atk 22 | Def 24 | SpA 26 | SpD 26 | Spe 29
 - **Current Moves (FULL 4 SLOTS — `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
@@ -630,7 +630,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv17, Turn 1412):** HP 47/47 | Atk 21 | Def 26 | SpA 28 | SpD 28 | Spe 21
+- **Stats (Lv18, Turn 1515):** HP 50/50 | Atk 22 | Def 27 | SpA 30 | SpD 30 | Spe 22
 - **Current Moves (FULL 4 SLOTS — `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Fury Cutter` (Bug, Physical, 40->80->160 BP, 20 PP — snowballing Bug coverage; learned Lv12 on Turn 756 over `Sand Attack`!)
