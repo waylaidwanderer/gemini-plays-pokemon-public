@@ -1,8 +1,8 @@
 # Active Party Roster — Pokémon Monomyth
 
-## 1. Seraph — Crackliss (♂) — Starter (#004)
+## 1. Seraph — Mokaboom (♂) — Starter (#005, Whistling Pokémon — evolved from `Crackliss` `#004` at Lv20 on Turn 1533!)
 - **Nickname:** `Seraph` (Hebrew *śārāf* = "burning serpent"; nicknamed at Chamomile Town Name Rater on Turn 58)
-- **Type:** `Fire / Poison` (Verified Turn 53 Summary)
+- **Type:** `Fire / Poison` (Verified Turn 1535 PokéDex)
   - **Immunities:** Burn, Poison / Badly Poisoned, Poison Powder
   - **4x / Double Resistances:** Grass, Bug, Fairy
   - **2x Resistances:** Fire, Ice, Fighting, Poison, Steel
@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv19, Turn 1420):** HP 50/50 | Atk 24 | Def 29 | SpA 30 | SpD 28 | Spe 37
+- **Stats (Lv20 pre-evo `Crackliss`, Turn 1530 — post-evo `Mokaboom` stats boosted!):** HP 52+ | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
 - **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -98,6 +98,7 @@
 - **Aurora — Anolite (♀, Lv11, `#085` Anole Pokémon):** **`Normal`** (Original curly-tailed anole Fakemon in Dragon/Monster egg groups — PokéDex hints at `Shed Tail`!; caught on Route 7 `(73, 14)` on Turn 1391; observed moves: `Pound`, `Focus Energy`, `Lick`).
 - **Morrigan — Ravond (♀, Lv12, `#028` Cloaked Pokémon):** **`Dark / Flying`** (Original hooded raven Fakemon; immune to Ground & Psychic; caught on Route 8 `(23, 19)` on Turn 1445; observed moves: `Pay Day`, `Covet`, `Peck`).
 - **Thalia — Fluffingo (♀, Lv12, `#100` Stream Pokémon):** **`Normal / Flying`** (Original fluffy pink flamingo chick Fakemon; caught on Route 8 `(35, 50)` on Turn 1500; observed moves: `Peck` + Attack-lowering/status move).
+- **Atlas — Pelagecko (♂, Lv13, `#093` Shrubbery Pokémon):** **`Rock / Grass`** (Original mossy stone-backed gecko Fakemon; caught on Route 8 `(18, 51)` on Turn 1528; observed moves: `Withdraw`, `Sand Attack`).
 
 
 

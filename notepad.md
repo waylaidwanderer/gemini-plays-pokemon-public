@@ -18,7 +18,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -434,7 +434,7 @@
 - **Landmarks, Trainers, Items, & Wild Encounters (Exploration In Progress):**
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
   - **Upper Berry Patch `(18..20, 17)` (`Harvested Turn 1441`):** `(20, 17)` = **`2x Mago Berries`**, `(19, 17)` = **`1x Shuca Berry`** (Ground-resist Berry!), `(18, 17)` = **`3x Wepear Berries`**.
-  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!), **`Fluffingo` ♀ Lv12** (`#100` Stream Pokémon, **`Normal / Flying`**, moves: `Peck` — caught & nicknamed **`Thalia`** at `(35, 50)` on Turn 1500!).
+  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!), **`Fluffingo` ♀ Lv12** (`#100` Stream Pokémon, **`Normal / Flying`**, moves: `Peck` — caught & nicknamed **`Thalia`** at `(35, 50)` on Turn 1500!), **`Pelagecko` ♂ Lv13** (`#093` Shrubbery Pokémon, **`Rock / Grass`**, moves: `Withdraw`, `Sand Attack` — caught & nicknamed **`Atlas`** at `(18, 51)` on Turn 1528!).
   - **Gangster Richard `(17, 24)` facing `Down` — DEFEATED Turn 1466:** 2 Pokémon — `Gooslett` ♂ Lv15 (`Pursuit`, `Quick Attack`) + `Venipede` ♂ Lv15 (`Poison Tail`, `Rollout`); prize `¥420` + registered in **PokéNav Match Call** (`Turn 1468`).
   - **Optional `Bicycle` Shortcuts & Items (`Turns 1468–1472`):**
     - Rocky cliff shortcuts `(31, 21..23)` & `(18, 27..29)` -> **Blue Item Ball `(13, 31)`** (above eastbound ledge `(19, 30..31)`).
@@ -553,9 +553,9 @@
 
 # Active Party Roster — Pokémon Monomyth
 
-## 1. Seraph — Crackliss (♂) — Starter (#004)
+## 1. Seraph — Mokaboom (♂) — Starter (#005, Whistling Pokémon — evolved from `Crackliss` `#004` at Lv20 on Turn 1533!)
 - **Nickname:** `Seraph` (Hebrew *śārāf* = "burning serpent"; nicknamed at Chamomile Town Name Rater on Turn 58)
-- **Type:** `Fire / Poison` (Verified Turn 53 Summary)
+- **Type:** `Fire / Poison` (Verified Turn 1535 PokéDex)
   - **Immunities:** Burn, Poison / Badly Poisoned, Poison Powder
   - **4x / Double Resistances:** Grass, Bug, Fairy
   - **2x Resistances:** Fire, Ice, Fighting, Poison, Steel
@@ -563,7 +563,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv19, Turn 1420):** HP 50/50 | Atk 24 | Def 29 | SpA 30 | SpD 28 | Spe 37
+- **Stats (Lv20 pre-evo `Crackliss`, Turn 1530 — post-evo `Mokaboom` stats boosted!):** HP 52+ | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
 - **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -651,6 +651,7 @@
 - **Aurora — Anolite (♀, Lv11, `#085` Anole Pokémon):** **`Normal`** (Original curly-tailed anole Fakemon in Dragon/Monster egg groups — PokéDex hints at `Shed Tail`!; caught on Route 7 `(73, 14)` on Turn 1391; observed moves: `Pound`, `Focus Energy`, `Lick`).
 - **Morrigan — Ravond (♀, Lv12, `#028` Cloaked Pokémon):** **`Dark / Flying`** (Original hooded raven Fakemon; immune to Ground & Psychic; caught on Route 8 `(23, 19)` on Turn 1445; observed moves: `Pay Day`, `Covet`, `Peck`).
 - **Thalia — Fluffingo (♀, Lv12, `#100` Stream Pokémon):** **`Normal / Flying`** (Original fluffy pink flamingo chick Fakemon; caught on Route 8 `(35, 50)` on Turn 1500; observed moves: `Peck` + Attack-lowering/status move).
+- **Atlas — Pelagecko (♂, Lv13, `#093` Shrubbery Pokémon):** **`Rock / Grass`** (Original mossy stone-backed gecko Fakemon; caught on Route 8 `(18, 51)` on Turn 1528; observed moves: `Withdraw`, `Sand Attack`).
 
 
 

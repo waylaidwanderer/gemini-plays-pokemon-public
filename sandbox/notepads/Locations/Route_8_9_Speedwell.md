@@ -6,7 +6,7 @@
 - **Landmarks, Trainers, Items, & Wild Encounters (Exploration In Progress):**
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
   - **Upper Berry Patch `(18..20, 17)` (`Harvested Turn 1441`):** `(20, 17)` = **`2x Mago Berries`**, `(19, 17)` = **`1x Shuca Berry`** (Ground-resist Berry!), `(18, 17)` = **`3x Wepear Berries`**.
-  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!), **`Fluffingo` ♀ Lv12** (`#100` Stream Pokémon, **`Normal / Flying`**, moves: `Peck` — caught & nicknamed **`Thalia`** at `(35, 50)` on Turn 1500!).
+  - **Wild Encounters (`Route 8` Tall Grass):** `Anolite` ♂ Lv11 (`Turn 1440`), **`Ravond` ♀ Lv12** (`#028` Cloaked Pokémon, **`Dark / Flying`**, moves: `Pay Day`, `Covet`, `Peck` — caught & nicknamed **`Morrigan`** at `(23, 19)` on Turn 1445!), **`Fluffingo` ♀ Lv12** (`#100` Stream Pokémon, **`Normal / Flying`**, moves: `Peck` — caught & nicknamed **`Thalia`** at `(35, 50)` on Turn 1500!), **`Pelagecko` ♂ Lv13** (`#093` Shrubbery Pokémon, **`Rock / Grass`**, moves: `Withdraw`, `Sand Attack` — caught & nicknamed **`Atlas`** at `(18, 51)` on Turn 1528!).
   - **Gangster Richard `(17, 24)` facing `Down` — DEFEATED Turn 1466:** 2 Pokémon — `Gooslett` ♂ Lv15 (`Pursuit`, `Quick Attack`) + `Venipede` ♂ Lv15 (`Poison Tail`, `Rollout`); prize `¥420` + registered in **PokéNav Match Call** (`Turn 1468`).
   - **Optional `Bicycle` Shortcuts & Items (`Turns 1468–1472`):**
     - Rocky cliff shortcuts `(31, 21..23)` & `(18, 27..29)` -> **Blue Item Ball `(13, 31)`** (above eastbound ledge `(19, 30..31)`).
