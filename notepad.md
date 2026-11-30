@@ -464,8 +464,9 @@
 - **Upper Eastern Caravan Trail (`Stairs (64..65, 49)` -> `Mileposts (63, 46), (67, 41), (62, 37), (49, 30)`):**
   - **Old Man NPC `(62, 38)`** (facing `Down` below milepost `(62, 37)`).
   - **Apricorn Tree `(60, 31)` (`Harvested Turn 1653`):** **`1x Red Apricorn`**.
-  - **Sand Bandit César `(47, 31 -> 47, 29)` spinner — DEFEATED Turn 1672:** 2 Pokémon — `Cacnea` ♂ Lv17 + **`Scaypalm` ♀ Lv18** (Original Fakemon cannon-tailed desert scorpion; `Bug` + Fire-resisting secondary type [`1x` from `Incinerate`], high Def, used `Struggle Bug`; `Electra` hit Lv19 & learned `Electroweb`).
+  - **Sand Bandit César `(47, 31 -> 47, 29)` spinner — DEFEATED Turn 1672:** 2 Pokémon — `Cacnea` ♂ Lv17 + **`Scaypalm` ♀ Lv18** (Original Fakemon cannon-tailed desert scorpion; `Bug` + Fire-resisting secondary type [`1x` from `Incinerate`], high Def, used `Struggle Bug`); prize `¥360` + registered in **PokéNav Match Call** (`Turn 1677`; `Electra` hit Lv19 & learned `Electroweb`).
   - **Secret Base Indent `(42, 29)`** (on rock cliff north of Wrecked Wagon).
+  - **Red Item Ball `(38, 32)` (`Collected Turn 1679`, south of Wrecked Wagon):** **`1x Nugget`** (`¥5,000` value! Note Wrecked Wagon + rocks form a continuous wall separating `(38, 32)` from western Route 9 `(31, 28)`).
 
 
 <hr>
