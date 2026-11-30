@@ -102,6 +102,7 @@
 - **Apophis — Slithoom (♂, Lv14, `#107` Potdweller Pokémon):** **`Ground`** (Original desert sand-serpent Fakemon in a protective tail pot; species can have `Desert Curse` [summons Sandstorm on hit]; caught on Route 9 `(31, 28)` on Turn 1577; observed move: `Headbutt`).
 - **Saguaro — Cacnea (♂, Lv13, `#109` Cactus Pokémon):** **`Grass`** (PokéDex hints at desert wind speed momentum: *"build up speed for hours before crashing into prey"*; caught on Route 9 `(60, 50)` on Turn 1631; observed move: `Sand Attack`).
 - **Serket — Scorpel (♀, Lv14, `#119` Razor Pokémon):** **`Bug`** (Original scalpel-bladed scorpion Fakemon: *"its stinger has no venomous properties. It drags its blade through the dunes until it is sharp enough to kill"*; caught on Route 9 `(62, 43)` on Turn 1699).
+- **Catrina — Regional Duskull (♀, Lv15, `#176` Requiem Pokémon):** **`Ghost`** (Calavera / Día de los Muertos sugar-skull variant! Summoned & caught in a `Level Ball` at Speedwell Boot Hill Graveyard `(24, 54)` via the 7-grave `Z`-cadence puzzle on Turns 1848–1856; observed move: `Astonish`).
 
 
 
