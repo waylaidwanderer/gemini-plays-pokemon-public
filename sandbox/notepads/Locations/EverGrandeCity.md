@@ -117,7 +117,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
-  6. [ ] Glacia - Active! SAGE active (141 HP), executing Facade vs final Glalie #2 (Turn 28098).
+  6. [ ] Glacia - Active! Executing final Facade KO on Glalie #2 to conquer Room 3 (Turn 28099).
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
