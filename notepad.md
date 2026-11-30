@@ -457,6 +457,7 @@
 - **Lower Desert Caravan Trail (In Progress):**
   - **Half-Buried Red Item Ball `(10, 25)` (`Collected Turn 1555`):** **`1x Soft Sand`** (+20% Ground move power!).
   - **SnakeCharmer Raj `(21, 26..30 -> 21, 28)` — DEFEATED Turn 1566:** 1 Pokémon — `Slithoom` ♀ Lv18 (Ability: **`Desert Curse`** [summons Sandstorm when hit!], immune to Sandstorm & `1x` from Grass, used `Headbutt`); prize `¥432` (`Demeter` hit Lv19 & evolved into `Stalkern`!).
+  - **Luchador El Gato `(57, 49)` facing `Down` — DEFEATED Turn 1605:** Flanked from `(56, 49)` (`1v1`, avoiding 2-Trainer crossfire with `(57, 54)`!). 1 Pokémon — `Kotora` ♂ Lv18 (`Charge`, `Quick Attack`); prize `¥504`.
 
 
 <hr>
