@@ -20,7 +20,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -514,7 +514,9 @@
   - **Secret Base Wall Indent:** `(20, 23)`.
   - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
   - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turn 2069):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green`) and crystal wall sparkles!
-    - **Wild Pokémon (`Glittering Grotto`):** **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
+    - **Wild Pokémon (`Glittering Grotto`):**
+      - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
+      - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
 
 
 <hr>
@@ -732,6 +734,7 @@
 - **Simoom — Trapinch (♂, Lv16, `#112` Ant Pit Pokémon):** **`Ground`** (Species can have **`Arena Trap`**; caught in a `PokéBall` after `GrassWhistle` on Route 10 `(12, 8)` on Turns 1890–1902; observed moves on species: `Mud-Slap`, `Bulldoze`).
 - **Vostok — Pupnik (♂, Lv16, `#123` Starlight Pokémon):** **`Fairy`** (Original cosmonaut space-pup Fakemon, evolves into `Laikosmo`; caught in a `Moon Ball` on Stardust Dunes `(19, 25)` on Turns 2048–2056; observed move: `Swift`).
 - **Geode — Roggenrola (♀, Lv15, `#130` Mantle Pokémon):** **`Rock`** (Caught in a `PokéBall` in Glittering Grotto `(30, 45)` on Turns 2072–2080; observed move: `Rock Blast`).
+- **Klaatu — Barada (♀, Lv18, `#135` Robed Pokémon):** **`Dark / Psychic`** (Original Fakemon controlled by `Nicto`; fast [>34 Spe at Lv18]; caught in a `Fast Ball` in Glittering Grotto `(32, 39)` on Turns 2084–2099; observed moves: `Psywave`, **`Instruct`**).
 
 
 

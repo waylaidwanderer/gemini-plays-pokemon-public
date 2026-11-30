@@ -84,4 +84,6 @@
   - **Secret Base Wall Indent:** `(20, 23)`.
   - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
   - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turn 2069):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green`) and crystal wall sparkles!
-    - **Wild Pokémon (`Glittering Grotto`):** **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
+    - **Wild Pokémon (`Glittering Grotto`):**
+      - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
+      - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).

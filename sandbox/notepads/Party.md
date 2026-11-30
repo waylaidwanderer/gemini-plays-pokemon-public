@@ -107,6 +107,7 @@
 - **Simoom — Trapinch (♂, Lv16, `#112` Ant Pit Pokémon):** **`Ground`** (Species can have **`Arena Trap`**; caught in a `PokéBall` after `GrassWhistle` on Route 10 `(12, 8)` on Turns 1890–1902; observed moves on species: `Mud-Slap`, `Bulldoze`).
 - **Vostok — Pupnik (♂, Lv16, `#123` Starlight Pokémon):** **`Fairy`** (Original cosmonaut space-pup Fakemon, evolves into `Laikosmo`; caught in a `Moon Ball` on Stardust Dunes `(19, 25)` on Turns 2048–2056; observed move: `Swift`).
 - **Geode — Roggenrola (♀, Lv15, `#130` Mantle Pokémon):** **`Rock`** (Caught in a `PokéBall` in Glittering Grotto `(30, 45)` on Turns 2072–2080; observed move: `Rock Blast`).
+- **Klaatu — Barada (♀, Lv18, `#135` Robed Pokémon):** **`Dark / Psychic`** (Original Fakemon controlled by `Nicto`; fast [>34 Spe at Lv18]; caught in a `Fast Ball` in Glittering Grotto `(32, 39)` on Turns 2084–2099; observed moves: `Psywave`, **`Instruct`**).
 
 
 
