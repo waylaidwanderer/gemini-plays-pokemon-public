@@ -51,8 +51,8 @@
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
 - **Stats (Lv21 `Stalkern`, Verified Turn 1986):** HP 57/57 | Atk 26 | Def 32 | SpA 45 | SpD 41 | Spe 27
-- **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
-  - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
+- **Current Moves (FULL 4 SLOTS — `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+  - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
   - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
@@ -79,7 +79,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv19, Turn 1894):** HP 52/52 | Atk 23 | Def 29 | SpA 31 | SpD 31 | Spe 23
+- **Stats (Lv20, Turn 1989):** HP 54/54 | Atk 24 | Def 30 | SpA 32 | SpD 33 | Spe 24
 - **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
