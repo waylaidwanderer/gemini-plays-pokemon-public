@@ -93,3 +93,4 @@
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
+      - **`Woobat`** (`#133` Bat Pokémon, `Psychic / Flying`, caught ♂ Lv17 in `Friend Ball` at `(3, 11)` on Turns 2141–2149 -> **`Cupid`**).
