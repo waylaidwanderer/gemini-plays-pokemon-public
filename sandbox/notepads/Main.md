@@ -6,7 +6,7 @@
 - Status: Attempt 22 Active! Sealeo #1, #2, & Ace Walrein DEFEATED (3/5)! Facing Glalie #1 Lv 50 with Facade. SAGE Lv 96 (Overgrow active). Cash: ¥10,446. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 14/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (12/30), Aerial Ace (0/20 - Grudge absorbed), Facade (17/20), Quick Attack (30/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 14/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (12/30), Aerial Ace (0/20 - Grudge absorbed), Facade (16/20), Quick Attack (30/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
