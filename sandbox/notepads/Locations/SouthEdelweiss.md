@@ -11,7 +11,8 @@
 - `(20, 21)` & `(51, 33)` Street Market Stalls: Sell `PokéBall ₽200`, `Nest Ball ₽1000`, `Potion ₽300`, `Super Potion ₽700`, `Antidote ₽100`, `Paralyze Heal ₽250`, `Awakening ₽300`, `Repel ₽350` (verified turns 1888, 1900).
 - `(34..35, 6..8)` North Edelweiss Stairs: Blocked by two mob guards enforcing the no-travel policy.
 - `(26, 25)` Street Sign: `-Bagman Drive- / -Wiseguy Way-` (just NW of the Basketball Court `(27..43, 26..32)`).
-- `(35, 20)`: **South Edelweiss Inn (`INN`)** (north side of the Basketball Court street, straight east from the West Gate — reception desk + PC at `(6, 2)` + door at `(0, 2)`).
+- `(35, 20)`: **South Edelweiss Inn (`INN`)** (north side of the Basketball Court street, straight east from the West Gate — **₽100/night** for full HP/PP/status heal + respawn point; PC at `(6, 2)`).
+- `(30, 29)` Basketball Court: **Optoad** trainer runs an ability check (*"superior aim"*). Showing **Electra (`CompoundEyes`)** won **Repeat Ball(s)** (turn 1974).
 - `(18..20, 32)`: **South Edelweiss Post Office (`POST`)** (visit inside!).
 - `(57, 32)`: **`CASH4GOLD`** pawnshop (Spelunker Stoney's gold buyer east of the ball court — visit inside!).
 - `(31, 44)`: **`EL DESPERADO` Casino** (currently blocked by bandana NPC at `(31, 45)` — *"currently under repairs"*).
@@ -20,4 +21,4 @@
 - Apartment Unit Doors spotted (red letter plaques):
   - `J` `(14, 20)`: Explored turns 1930–1946 (1F joke postboard; 2F apartment residents confirm **no Gym in South Edelweiss** — North Edelweiss has a swanky Gym reached via **Route 8** onward; also lore that League sign-ups aren't publicized in Athanto).
   - Unvisited unit doors: `H` `(25, 8)`, `G` `(31, 8)`, `D` `(47, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
-- **Still To Check:** Heal at the Inn `(35, 20)`, check the Inn guests & room `(0, 2)`, visit `POST` `(18..20, 32)` and `CASH4GOLD` `(57, 32)`, check Basketball Court & NE courtyard north of Guitarist `(67, 13)`, then restock & meet Monty at SE Gatehouse `(65..66, 49)` → Route 8!
+- **Still To Check:** Visit `POST` `(18..20, 32)`, `CASH4GOLD` `(57, 32)`, NE courtyard north of Guitarist `(67, 13)`, stock up at the street stall, then meet Monty at SE Gatehouse `(65..66, 49)` → Route 8!
