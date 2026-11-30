@@ -11,4 +11,5 @@
   - **Optional `Bicycle` Shortcuts & Items (`Turns 1468–1472`):**
     - Rocky cliff shortcuts `(31, 21..23)` & `(18, 27..29)` -> **Blue Item Ball `(13, 31)`** (above eastbound ledge `(19, 30..31)`).
     - **Trainer Tips Sign `(36, 23)`:** Explains **Trick Hopping** (`hold B` on bike to hop rocky cliff shortcuts; simultaneous `B + Up/Down` switches between adjacent elevated pond rails `(37..43+, 23..26)`).
-  - **Lower Caravan Trail Stairs `(31..32, 29)`:** Main path continuing south toward Route 9 desert.
+  - **Lower Caravan Trail Stairs `(31..32, 29)` & `(15..16, 38)`:** Main path continuing south toward Route 9 desert.
+  - **Pokémaniac Antoine `(25, 41 -> 25, 42)` facing `Down` — DEFEATED Turn 1486:** 3 Pokémon — `Anolite` ♀ Lv14 + `Anolite` ♀ Lv14 + `Anolite` ♂ Lv14; prize `¥280` (`Demeter` hit Lv18).
