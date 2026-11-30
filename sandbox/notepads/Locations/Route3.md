@@ -2,6 +2,8 @@
 
 ## Connections
 - **West:** Catsear City (`Route 3 (0, 18)` going Left → `Catsear City (41, 19)`; `Catsear X = Route 3 X + 42`, `Catsear Y = Route 3 Y + 1`).
+- **East Shortcut to Route 7:** `Route 3 (47, 8)` → `Route 7 (0, 29)` (two-way open forest trail; connects down via Route 3 stairs at `(38..39, 11)`).
+- **North Pass (Strength-gated):** `Route 3 (36, 0)` → `(19, 35)` leads to a hidden Berry patch (`(13, 31)` = 2 **Rawst Berries**, `(12, 31)` = 1 **Occa Berry**, harvested turns 1585–1587) and **2 Strength boulders** at `(20, 29..30)` blocking a northern plateau (revisit with HM Strength!).
 
 ## Landmarks & Items
 - `(5, 17)`: Route 3 sign: `"-Route 3- Catsear Industrial Glassworks ahead"`.
