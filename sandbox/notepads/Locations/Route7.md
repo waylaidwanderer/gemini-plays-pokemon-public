@@ -18,4 +18,4 @@
 
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
-- **Pelagecko** (Lv. 11, tall grass, turn 1550).
+- **Pelagecko** (#093, Rock/Grass, `Rain Dish`, Shrubbery Pokémon — Lv. 11, tall grass; caught & nicknamed **Gaia** in Great Ball, turn 1571).
