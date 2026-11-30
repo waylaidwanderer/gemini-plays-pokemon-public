@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! SAGE active (143 HP, 282 Spe); executing Facade to KO Glalie #1 (4/5)! Final Glalie #2 incoming. Cash: ¥10,446. 10 Revives in Bag.
+- Status: Attempt 22 Active! Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep)! Advancing to Room 4 (Drake). SAGE Lv 96 (126/286 HP). Cash: ¥15,746. 10 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 86/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
@@ -37,6 +37,7 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Glacia Dual Full Restore Depletion in Attempt 22 (Turn 28202 & 28216 Discovery): Glacia used Full Restore #1 on Sealeo #2 Lv 52 (Turn 28202) and Full Restore #2 on Glalie #2 Lv 52 (Turn 28216), completely exhausting all of Glacia's healing items in Room 3.
 - Phoebe Dual Full Restore Depletion in Attempt 22 (Turn 28188 & 28190 Discovery): Phoebe used Full Restore #1 on Banette Lv 49 (Turn 28188) and Full Restore #2 on Sableye Lv 50 (Turn 28190), completely exhausting all of Phoebe's healing items in Room 2.
 - League Mart Clerk Welcome Heart Delimitation (Turn 28158-28159 Discovery): The Poké Mart clerk greeting consists of two text boxes: 'Welcome! [red heart]' followed by 'How may I serve you?'. Dismissing 'Welcome! [red heart]' with B is required before pressing A on BUY to prevent premature inputs selecting QUIT.
 - In-Battle Poison End-of-Turn Whiteout Prevention (Turn 28156 Discovery): Poison damage applies at the end of the turn (1/8 max HP). If the lead ace is poisoned with all reserve anchors fainted, poison damage triggers an immediate whiteout before turn-start priority items can execute. Reserve anchors must be revived proactively while HP remains above the 1/8 threshold.
