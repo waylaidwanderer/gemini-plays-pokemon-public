@@ -16,6 +16,7 @@
   - `Rock Smash` (awaiting `HM Rock Smash` + Badge): Route 9 desert Item Ball `(16, 36)` & shortcut boulders (`(9, 22)`, `(43, 25)`, `(35, 37)`).
   - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
+  - **Desert Fallen-Star Valley Rumor (Big Bro via Route 9 Payphone `(60, 49)`, Turn 1643–1644):** Hidden valley deep in the desert where a star once fell and all the sand is pink with Stardust (rare Pokémon!).
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
@@ -459,6 +460,7 @@
   - **SnakeCharmer Raj `(21, 26..30 -> 21, 28)` — DEFEATED Turn 1566:** 1 Pokémon — `Slithoom` ♀ Lv18 (Ability: **`Desert Curse`** [summons Sandstorm when hit!], immune to Sandstorm & `1x` from Grass, used `Headbutt`); prize `¥432` (`Demeter` hit Lv19 & evolved into `Stalkern`!).
   - **Luchador El Gato `(57, 49)` facing `Down` — DEFEATED Turn 1605:** Flanked from `(56, 49)` (`1v1`, avoiding 2-Trainer crossfire with `(57, 54)`!). 1 Pokémon — `Kotora` ♂ Lv18 (`Charge`, `Quick Attack`); prize `¥504`.
   - **Luchador El Ratto `(57, 54)` facing `Up` — DEFEATED Turn 1620:** 1 Pokémon — `Gooslett` ♂ Lv18 (`Bite` [high flinch rate — likely `Serene Grace`!]); prize `~¥504`.
+  - **Desert Payphone `(60, 49)` (`Called Home Turn 1642–1644, ¥50`):** Calls **Big Bro** (PokéDex check: `49 seen / 21 caught`, optional Save, and secret rumor: *"I heard there's a valley way deep in the desert where a star once fell, and all the sand is pink with Stardust"*) and **Mom**.
 
 
 <hr>

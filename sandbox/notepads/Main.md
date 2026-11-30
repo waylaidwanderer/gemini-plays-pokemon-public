@@ -14,6 +14,7 @@
   - `Rock Smash` (awaiting `HM Rock Smash` + Badge): Route 9 desert Item Ball `(16, 36)` & shortcut boulders (`(9, 22)`, `(43, 25)`, `(35, 37)`).
   - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
+  - **Desert Fallen-Star Valley Rumor (Big Bro via Route 9 Payphone `(60, 49)`, Turn 1643–1644):** Hidden valley deep in the desert where a star once fell and all the sand is pink with Stardust (rare Pokémon!).
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
