@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! SAGE revived to 143/286 HP! Mochi sacrificing vs Tentacruel (~55% HP). Cash: ¥21,893. 4 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Mochi absorbed Hydro Pump; sending in SAGE (143 HP, 282 Spe) to finish Tentacruel! Cash: ¥21,893. 4 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 143/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).

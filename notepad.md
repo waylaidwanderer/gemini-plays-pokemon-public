@@ -430,7 +430,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28129)!
-  8. [ ] Champion Wallace - Active! SAGE revived to 143 HP; Sacrificial Revive resolving vs Tentacruel (Turn 28152) -> Hall of Fame!
+  8. [ ] Champion Wallace - Active! Mochi fainted; sending SAGE (143 HP, 282 Spe) vs Tentacruel (Turn 28153) -> Hall of Fame!
 
 
 <hr>
@@ -5102,7 +5102,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! SAGE revived to 143/286 HP! Mochi sacrificing vs Tentacruel (~55% HP). Cash: ¥21,893. 4 Revives in Bag.
+- Status: Attempt 21 Active! In combat with CHAMPION WALLACE! Mochi absorbed Hydro Pump; sending in SAGE (143 HP, 282 Spe) to finish Tentacruel! Cash: ¥21,893. 4 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 143/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (0/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (25/30). Status: OK (Revived!).
