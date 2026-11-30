@@ -438,7 +438,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 11 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
-  5. [ ] Elite Four Member #2 Phoebe - Active! Dusclops Turn 1 Protect scouted; attacking with Bullet Seed (Turn 28180).
+  5. [ ] Elite Four Member #2 Phoebe - Active! Dusclops #1 KO'd (1/5); striking Dusclops #2 Lv 51 with Bullet Seed (Turn 28182).
   6. [ ] Elite Four Member #3 Glacia DEFEATED
   7. [ ] Elite Four Member #4 Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
@@ -5113,7 +5113,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! In battle with Elite Four Member #2 Phoebe (Room 2)! Lead Dusclops Lv 48 active. SAGE Lv 96 (246/286 HP). Cash: ¥5,346. 11 Revives in Bag.
+- Status: Attempt 22 Active! Phoebe #1 Dusclops Lv 48 DEFEATED (1/5)! In battle vs Dusclops #2 Lv 51. SAGE Lv 96 (246/286 HP). Cash: ¥5,346. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 246/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (27/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (29/30). Status: OK (Active in battle!).
