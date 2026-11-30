@@ -439,7 +439,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
-  6. [ ] Elite Four Member #3 Glacia - Active! SAGE revived to 143 HP; Sacrificial Revive resolving vs Glalie #1 (Turn 28212).
+  6. [ ] Elite Four Member #3 Glacia - Active! Cipher fainted; sending SAGE (143 HP, 282 Spe) vs Glalie #1 (Turn 28213).
   7. [ ] Elite Four Member #4 Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
@@ -5113,7 +5113,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! SAGE revived to 143/286 HP! Cipher sacrificing vs red-HP Glalie #1. Cash: ¥10,446. 10 Revives in Bag.
+- Status: Attempt 22 Active! Cipher absorbed Ice Beam; sending in SAGE (143 HP, 282 Spe) to finish Glalie #1! Cash: ¥10,446. 10 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 143/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (12/30), Aerial Ace (0/20 - Grudge absorbed), Facade (16/20), Quick Attack (30/30). Status: OK (Revived!).
