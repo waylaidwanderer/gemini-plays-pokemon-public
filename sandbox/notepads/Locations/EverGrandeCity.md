@@ -119,5 +119,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
-  7. [ ] Elite Four Member #4 Drake - Active! SAGE revived to 141 HP; Sacrificial Revive resolving vs Salamence (Turn 28120).
+  7. [ ] Elite Four Member #4 Drake - Active! Cipher fainted; sending SAGE (141 HP, unmitigated Atk) vs Salamence (~45% HP) (Turn 28121).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
