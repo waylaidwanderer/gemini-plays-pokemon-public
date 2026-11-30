@@ -119,5 +119,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
 
-  7. [ ] Elite Four Member #4 Drake - Active! Kingdra at ~50% HP; executing Overgrow Bullet Seed to defeat Drake (Turn 28126).
+  7. [ ] Elite Four Member #4 Drake - Active! Kingdra in critical red HP; executing Quick Attack to conquer Drake (Turn 28127).
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
