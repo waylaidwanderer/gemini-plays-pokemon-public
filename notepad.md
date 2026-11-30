@@ -426,7 +426,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 9 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
-  5. [ ] Phoebe (Advancing to Room 2)
+  5. [ ] Phoebe - Active! Facing in Room 2.
   5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
@@ -5102,7 +5102,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Elite Four Sidney DEFEATED (5-0 clean sweep!). SAGE Lv 95 (283/283 HP). Advancing to Room 2 (Phoebe). Cash: ¥5,993. 9 Revives in Bag.
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Facing Elite Four Phoebe in Room 2. SAGE Lv 95 (283/283 HP). Cash: ¥5,993. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 283/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (29/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: OK (100% Restored!).
