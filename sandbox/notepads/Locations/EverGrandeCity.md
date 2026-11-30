@@ -118,6 +118,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
-  6. [ ] Glacia DEFEATED
+  - Room 3 Cleared (+¥5,300, Turn 28100)
   7. [ ] Elite Four Member #4 Drake - Active! (Room 4)
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!

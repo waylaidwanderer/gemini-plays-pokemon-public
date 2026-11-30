@@ -428,7 +428,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28070)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28100)!
-  6. [ ] Glacia DEFEATED
+  - Room 3 Cleared (+¥5,300, Turn 28100)
   7. [ ] Elite Four Member #4 Drake - Active! (Room 4)
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
 
@@ -5135,6 +5135,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Sacrificial Revive Clean Switch & Stat Reset vs Glacia (Turn 28095-28097 Proof): SAGE revived to 141/283 HP (+6 priority) via anchor Lilz. Lilz absorbed Shadow Ball, providing SAGE a free switch-in via forced replacement with 100% of prior Speed drops (-1 from Icy Wind) wiped clean, regaining full 279 Speed to finish Glalie #2.
 - Glacia Dual Full Restore Depletion Proof (Turn 28088 & 28095 Discovery): Glacia carries exactly 2 Full Restores. Full Restore #1 was used on Glalie #1 Lv 50 (Turn 28088); Full Restore #2 was used on Glalie #2 Lv 52 (Turn 28095). Both Full Restores are 100% depleted; her final Pokémon has zero healing reserves remaining.
 - Phoebe Full Restore #2 on Sableye (Turn 28064 Discovery): Phoebe used her second Full Restore on Sableye Lv 50 when it dropped to critical HP (~25%), completely depleting all of Phoebe's healing items. Phoebe has 0 Full Restores remaining for the rest of Room 2.
 - Grudge Target Absorption Proof in Attempt 21 (Turn 28060-28061): When Banette #1 used Grudge upon fainting, KOing it with Aerial Ace caused Grudge to specifically wipe Aerial Ace (15 -> 0 PP), leaving vital STAB Bullet Seed (14/30 PP), Quick Attack (30/30 PP), and Facade (18/20 PP) 100% intact and protected for Wallace!
