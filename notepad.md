@@ -5112,11 +5112,11 @@ A large meteorological research institute located in northern Route 119 beside t
 
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
-- Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep)! Advancing to Room 4 (Drake). SAGE Lv 96 (126/286 HP). Cash: ¥15,746. 10 Revives in Bag.
+- Starter: Sceptile (Level 97, Male), Nickname: SAGE
+- Status: Attempt 22 Active! Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep)! SAGE reached Lv 97 (112/289 HP). Advancing to Room 4 (Drake). Cash: ¥15,746. 10 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 86/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20), Quick Attack (29/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 112/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20), Quick Attack (27/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5147,6 +5147,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP (SAGE currently at 112/289 HP).
 - Glacia Dual Full Restore Depletion in Attempt 22 (Turn 28202 & 28216 Discovery): Glacia used Full Restore #1 on Sealeo #2 Lv 52 (Turn 28202) and Full Restore #2 on Glalie #2 Lv 52 (Turn 28216), completely exhausting all of Glacia's healing items in Room 3.
 - Phoebe Dual Full Restore Depletion in Attempt 22 (Turn 28188 & 28190 Discovery): Phoebe used Full Restore #1 on Banette Lv 49 (Turn 28188) and Full Restore #2 on Sableye Lv 50 (Turn 28190), completely exhausting all of Phoebe's healing items in Room 2.
 - League Mart Clerk Welcome Heart Delimitation (Turn 28158-28159 Discovery): The Poké Mart clerk greeting consists of two text boxes: 'Welcome! [red heart]' followed by 'How may I serve you?'. Dismissing 'Welcome! [red heart]' with B is required before pressing A on BUY to prevent premature inputs selecting QUIT.
