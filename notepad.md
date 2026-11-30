@@ -5101,11 +5101,11 @@ A large meteorological research institute located in northern Route 119 beside t
 
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
-- Starter: Sceptile (Level 95, Male), Nickname: SAGE
+- Starter: Sceptile (Level 96, Male), Nickname: SAGE
 - Status: Attempt 21 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Sidney, Phoebe, Glacia, & Drake CONQUERED! Advancing to Champion Wallace! SAGE Lv 95 (1/283 HP, Overgrow active). Cash: ¥21,893. 6 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 1/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (4/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (27/30). Status: OK (Overgrow Active!).
+1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 4/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (4/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (28/30). Status: OK (Overgrow Active!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 0/85. Status: FNT (Sacrificial Anchor absorbed hit).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5136,6 +5136,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Level 96 SAGE Stat Verification (Turn 28130 Discovery): SAGE reached Level 96 upon defeating Drake's Kingdra! Max HP 286 (+3), Atk 214 (+2), Def 155 (+2), SpA 233 (+2), SpD 209 (+2), Spe 282 (+3). Overgrow threshold is <= 95 HP (SAGE currently at 4/286 HP, Overgrow actively maximized).
 - Drake Dual Full Restore Depletion Proof in Attempt 21 (Turn 28123 & 28127 Discovery): Drake used Full Restore #1 on Ace Salamence Lv 55 (Turn 28123) and Full Restore #2 on Kingdra Lv 53 (Turn 28127). Both of Drake's Full Restores are 100% depleted; his final Pokémon has zero healing reserves remaining.
 - Intimidate Reset via Sacrificial Revive vs Salamence (Turn 28120-28122 Proof): SAGE was revived to 141 HP via anchor Cipher. Cipher absorbed Rock Slide, providing SAGE a free forced replacement entry with the -1 Attack Intimidate debuff completely reset to 0, regaining full 212 Attack to destroy Salamence with critical Facade.
 - Sacrificial Revive Clean Switch & Stat Reset vs Glacia (Turn 28095-28097 Proof): SAGE revived to 141/283 HP (+6 priority) via anchor Lilz. Lilz absorbed Shadow Ball, providing SAGE a free switch-in via forced replacement with 100% of prior Speed drops (-1 from Icy Wind) wiped clean, regaining full 279 Speed to finish Glalie #2.
