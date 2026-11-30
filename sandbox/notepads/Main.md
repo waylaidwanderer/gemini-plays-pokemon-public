@@ -11,6 +11,7 @@
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`; Route 6 north summit lake `(19..28, 0..1)`; Route 7 middle pond Berries `(16..17, 29)`.
   - `Bicycle` (**`Bicycle` UNLOCKED Turn 1297, Registered to `Select` Turn 1453!**): Route 4 eastern narrow rail bridge `(37..43, 32..33)` -> Route 5 Item Ball `(56, 5)`; Route 8 elevated pond rails `(37+, 23..26)` & rocky cliff shortcuts `(31, 21..23)` / `(18, 27..29)` -> Blue Item Ball `(13, 31)`.
   - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`.
+  - `Rock Smash` (awaiting `HM Rock Smash` + Badge): Route 9 desert Item Ball `(16, 36)` & shortcut boulders (`(9, 22)`, `(43, 25)`, `(35, 37)`).
   - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
 
