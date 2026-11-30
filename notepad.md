@@ -36,6 +36,7 @@
 - **Talos** (Boomboom, #081, Lv. 10, Fire/Steel — Bomb Pokémon) — Caught in Glassworks Basement (turn 1300).
 - **Loki** (Tagling ♂, #044, Lv. 12, Poison/Dark, Shed Skin, red/cyan variant — Infraction Pokémon) — Caught in Glassworks Basement in Premier Ball (turn 1344).
 - **Gaia** (Pelagecko ♀, #093, Lv. 11, Rock/Grass, Rain Dish — Shrubbery Pokémon) — Caught on Route 7 in Great Ball (turn 1571).
+- **Triton** (Poliwag ♂, Lv. 10, Water, teal color variant) — Caught on Route 7 in Poké Ball (turn 1621).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -333,7 +334,7 @@
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
 - **Pelagecko** (#093, Rock/Grass, `Rain Dish`, Shrubbery Pokémon — Lv. 11, tall grass; caught & nicknamed **Gaia** in Great Ball, turn 1571).
-- **Poliwag** (Water, Lv. 10, tall grass, turn 1617).
+- **Poliwag** (Water, Lv. 10, teal color variant, tall grass; caught & nicknamed **Triton**, turn 1621).
 
 
 <hr>

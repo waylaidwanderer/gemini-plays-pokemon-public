@@ -20,4 +20,4 @@
 ## Wild Encounters Observed
 - **Exeggcute** (Lv. 10, tall grass, turn 1539).
 - **Pelagecko** (#093, Rock/Grass, `Rain Dish`, Shrubbery Pokémon — Lv. 11, tall grass; caught & nicknamed **Gaia** in Great Ball, turn 1571).
-- **Poliwag** (Water, Lv. 10, tall grass, turn 1617).
+- **Poliwag** (Water, Lv. 10, teal color variant, tall grass; caught & nicknamed **Triton**, turn 1621).
