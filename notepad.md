@@ -5116,7 +5116,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 22 Active! Elite Four Member #3 Glacia DEFEATED (5-0 clean sweep)! SAGE reached Lv 97 (112/289 HP). Advancing to Room 4 (Drake). Cash: ¥15,746. 10 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 112/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20), Quick Attack (27/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 36/289 (Overgrow Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (7/20), Quick Attack (27/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
