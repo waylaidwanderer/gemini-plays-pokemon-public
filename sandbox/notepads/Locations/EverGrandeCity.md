@@ -20,7 +20,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
 6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 22 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28171)!
-    - [ ] Elite Four Member #2 Phoebe
+    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace
@@ -128,7 +128,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 11 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
-  5. [ ] Elite Four Member #2 Phoebe - Active! 4/5 defeated (Dusclops #1, #2, Banette #1, Sableye); facing final Banette (Turn 28191).
+  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
+  6. [ ] Elite Four Member #3 Glacia - Active! (Room 3)
   6. [ ] Elite Four Member #3 Glacia DEFEATED
   7. [ ] Elite Four Member #4 Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
