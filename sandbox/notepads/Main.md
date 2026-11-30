@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Glalie #1 in critical red HP. SAGE FNT -> sending anchor for Sacrificial Revive! Cash: ¥10,446. 11 Revives in Bag.
+- Status: Attempt 22 Active! Cipher active vs red-HP Glalie #1; selecting Revive from Bag for SAGE! Cash: ¥10,446. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 0/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (12/30), Aerial Ace (0/20 - Grudge absorbed), Facade (16/20), Quick Attack (30/30). Status: FNT (Sacrificial Revive queued).
