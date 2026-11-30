@@ -454,6 +454,7 @@
   - Note `Rock Smash` boulder on lower desert floor at `(9, 22)`.
 - **Lower Desert Caravan Trail (In Progress):**
   - **Half-Buried Red Item Ball `(10, 25)` (`Collected Turn 1555`):** **`1x Soft Sand`** (+20% Ground move power!).
+  - **SnakeCharmer Raj `(21, 26..30 -> 21, 28)` — DEFEATED Turn 1566:** 1 Pokémon — `Slithoom` ♀ Lv18 (Ability: **`Desert Curse`** [summons Sandstorm when hit!], immune to Sandstorm & `1x` from Grass, used `Headbutt`); prize `¥432` (`Demeter` hit Lv19 & evolved into `Stalkern`!).
 
 
 <hr>
@@ -607,16 +608,16 @@
   - `Rest` (Psychic, Status, **5 PP** — learned Lv7 on Turn 313; full HP heal & **key to evolving `Cozycoon`!**)
   - `Harden` (Normal, Status, 30 PP — raises Defense; learned Lv10 upon evolving into `Cozycoon` on Turn 642!)
 
-## 4. Demeter — Kernut (♀) — (#012, Original Fakemon)
+## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
 - **Nickname:** `Demeter` (Greek goddess of grain, seeds & harvest; caught Lv3 on East Route 1 on Turn 196–198)
-- **Type:** `Grass` (Verified Turn 197 PokéDex — "Kernel Pokémon")
+- **Type:** `Grass / Psychic` (Verified Turn 1571 PokéDex — "Eyestalk Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
-- **Ability:** `Chlorophyll` (Doubles Speed in sunshine — great synergy with Fire-types!)
+- **Ability:** `Chlorophyll` (verify if retained or updated in Summary)
 - **Held Item:** `Cheri Berry` (re-equipped Turn 628)
-- **Stats (Lv19, Turn 1566):** HP 42/42 | Atk 10 | Def 27 | SpA 18 | SpD 26 | Spe 19
-- **Current Moves (FULL 4 SLOTS — `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
-  - `GrassWhistle` (Grass, Status, 15 PP — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`; great for wild captures!)
-  - `Razor Leaf` (Grass, Physical, 55 BP STAB, 25 PP — high crit ratio + hits both foes in Double Battles; learned Lv13 on Turn 744 over `Growth`!)
+- **Stats (Lv19 pre-evo `Kernut`, Turn 1566 — post-evo `Stalkern` stats boosted!):** HP 42+ | Atk 10+ | Def 27+ | SpA 18+ | SpD 26+ | Spe 19+
+- **Current Moves (FULL 4 SLOTS — `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+  - `GrassWhistle` (Grass, Status, 15 PP, 55% Acc — puts foe to Sleep! Learned Lv8 on Turn 314 over `Bide`)
+  - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
   - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 

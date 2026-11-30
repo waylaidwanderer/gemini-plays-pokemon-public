@@ -26,3 +26,4 @@
   - Note `Rock Smash` boulder on lower desert floor at `(9, 22)`.
 - **Lower Desert Caravan Trail (In Progress):**
   - **Half-Buried Red Item Ball `(10, 25)` (`Collected Turn 1555`):** **`1x Soft Sand`** (+20% Ground move power!).
+  - **SnakeCharmer Raj `(21, 26..30 -> 21, 28)` — DEFEATED Turn 1566:** 1 Pokémon — `Slithoom` ♀ Lv18 (Ability: **`Desert Curse`** [summons Sandstorm when hit!], immune to Sandstorm & `1x` from Grass, used `Headbutt`); prize `¥432` (`Demeter` hit Lv19 & evolved into `Stalkern`!).
