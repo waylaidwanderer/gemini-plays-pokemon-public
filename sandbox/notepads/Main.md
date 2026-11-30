@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 96, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep)! Advancing to Room 2 (Phoebe). SAGE Lv 96 (246/286 HP). Cash: ¥5,346. 11 Revives in Bag.
+- Status: Attempt 22 Active! In battle with Elite Four Member #2 Phoebe (Room 2)! Lead Dusclops Lv 51 active. SAGE Lv 96 (246/286 HP). Cash: ¥5,346. 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 96) - Lead! HP: 246/286. Max HP: 286. Atk 214, Def 155, SpA 233, SpD 209, Spe 282. Moves: Bullet Seed (27/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (29/30). Status: OK (Active in battle!).

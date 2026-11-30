@@ -128,7 +128,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 11 Revives in Bag!
   3. [x] Entered Gate (9, 1) and launched Attempt 22!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
-  5. [ ] Elite Four Member #2 Phoebe - Active! (Room 2)
+  5. [ ] Elite Four Member #2 Phoebe - Active! In battle vs lead Dusclops Lv 51 (Room 2).
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
   5. [ ] Elite Four Member #2 Phoebe - Active! (Room 2)
   6. [ ] Elite Four Member #3 Glacia DEFEATED
