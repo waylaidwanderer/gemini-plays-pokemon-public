@@ -15,6 +15,7 @@
 - **Gangster Richard `(17, 24)`** (defeated turn 2103, ₽420, registered on **PokéNav Match Call**): Gooslett♂ Lv. 15 (`Quick Attack`), Venipede♂ Lv. 15 (`Protect`). Mentioned *"running information to the Bandits"*.
 - **Pokémaniac Antoine `(25, 41)`** (defeated turn 2164, ₽280): Anolite♀ Lv. 14, Anolite♀ Lv. 14 (`Lick`, `Focus Energy`), Anolite♂ Lv. 14 (3 distinct color variants!).
 - **Girl Scout Jill `(24, 54)`** (defeated turn 2208): Cottonee♂ Lv. 15, Sweeshell♀ Lv. 15 (weak to Steel!).
+- **Boy Scout Jack `(28, 54)`** (defeated turn 2218): Caroot♀ Lv. 15, Scraggy♂ Lv. 15 (`Low Kick`, `Feint Attack`).
 
 ## Wild Encounters
 - **Fluffingo** (#100, Normal/Flying — Stream Pokémon, Lv. 14; caught **Eros**♂ on turn 2129 in southern tall grass near `(20, 40)`).
