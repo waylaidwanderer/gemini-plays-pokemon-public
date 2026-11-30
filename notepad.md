@@ -20,7 +20,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -510,8 +510,11 @@
 - **Verified Wild Pokémon:**
   - **`Pupnik`** (`#123` Starlight Pokémon, **`Fairy`**, evolves into `Laikosmo`, Moon Ball `4x` candidate; caught ♂ Lv16 at `(19, 25)` on Turns 2048–2056 -> **`Vostok`**; observed move: `Swift`).
 - **Landmarks & Interactables:**
-  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)` & `(21, 24)` (`Verified Turn 2047`).
+  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, & `(19, 12)` (`Verified Turns 2047–2068`).
   - **Secret Base Wall Indent:** `(20, 23)`.
+  - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
+  - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turn 2069):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green`) and crystal wall sparkles!
+    - **Wild Pokémon (`Glittering Grotto`):** **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
 
 
 <hr>
@@ -536,7 +539,8 @@
 - **Verified Wild Flee (`Run`) Timing Macro & Speed Dependence (Turns 182–184, 824, 826):** From overworld encounter trigger (`npos == pos`), use `["sleep 3500", "B", "sleep 2800", "Down", "Right", "sleep 250", "A", "sleep 1800", "B", "sleep 2200"]` (`"sleep 2200"` after the 1st `B` was too short for the send-out animation; `"sleep 2800"` reliably opens `What will <X> do?` before `Down, Right`). Note escape odds depend on the active Pokémon's Speed vs the wild foe's Speed (slow `Psyche` failed `"Run"` vs `Combee` Lv8 on Turn 824, whereas 30-Speed `Seraph` escaped 100% reliably on Turn 826).
 - **Single-Turn Trainer Battle Opener (`Turn 833`):** From a Trainer's overworld challenge box, `["A", "sleep 6500", "A", "sleep 4500", "L"]` captures the settled opponent PokéBall count tray in the filmstrip AND advances directly to Turn 1 `What will <Lead> do?` in a single turn.
   - Inside **Party Menu** (`Pokémon` or Bag `"Use on which Pokémon?"`), the 6 party plates form a **3x2 grid**: `(0,0) Slot 0 | (0,1) Slot 1`, `(1,0) Slot 2 | (1,1) Slot 3`, `(2,0) Slot 4 | (2,1) Slot 5` (`Down` from Slot 0 highlights Slot 2; `Right` highlights Slot 1 — Verified Turn 248); Overworld Party / Bag `"Use on which Pokémon?"` remembers the last selected party slot (even from level-up move menus, `Turn 904`!), whereas **Battle `Pokémon` (`Down, A`) ALWAYS starts on `(0,0)` Active Battler** (`Turn 751`) and cancelling `"Use on which Pokémon?"` resets the Party cursor to `(0,0)` (`Turns 710, 905`). Note also that when advancing `"<X> grew to Lv. N!"` *mid-battle* while bench foes remain, stop after **3 `A` presses** (`+stat -> total -> close`, `Turn 754`) so you don't click `Fight` on the next send-out! Selecting a party plate opens `Summary / Switch / Item / Cancel`: `Switch` (`Down, A -> <Target>, A, sleep 1600`, Verified Turns 515, 1165 — wait `~1.6s` for the plate-swap animation before pressing `B` to close Party!) swaps party order, and `Item` (`Down, Down, A`) opens `Give / Take / Cancel` (`Down, A` = `Take`, Verified Turn 432 — use this to unequip consumable Berries before non-boss Gym Trainers or `Incinerate` users!).
-  - Inside **Pokémon Summary**, `Left`/`Right` flips across 5 Summary pages (`1: Info`, `2: Stats & Ability`, `3: Battle Moves`, `4: Contest Moves`, `5: Ribbons`) and `Up`/`Down` switches between party Pokémon linearly (`0 -> 1 -> 2 -> 3 -> 4 -> 5`). Exiting from Summary all the way back to the overworld requires **4** `B` presses (`Summary -> Sub-menu -> Party -> PAUSE -> Overworld`), and exiting Overworld `Bag` after healing also requires **4** `B` presses (`Heal text -> Party target -> Bag -> PAUSE -> Overworld`).
+  - Inside **Pokémon Summary**, `Left`/`Right` flips across 5 Summary pages (`1: Info`, `2: Stats & Ability`, `3: Battle Moves`, `4: Contest Moves`, `5: Ribbons`) and `Up`/`Down` switches between party Pokémon linearly (`0 -> 1 -> 2 -> 3 -> 4 -> 5`). Exiting from Summary all the way back to the overworld requires **4** `B` presses (`Summary -> Sub-menu -> Party -> PAUSE -> Overworld`), and exiting Overworld `Bag` after healing requires **4** `B` presses when copies remain (`Heal text -> Party target -> Bag -> PAUSE -> Overworld`, because multi-item healing stays on `"Use on which Pokémon?"` when `>=1` copy remains, whereas using the last copy `x1 -> x0` returns straight to `Bag` and takes **3** `B` presses, `Verified Turns 2062–2063`!).
+  - **Final-Step Encounter Coordinate Update (`Verified Turn 2072`):** Stepping onto an encounter tile updates `mgba.get_coordinates()` to that tile *before* the wild battle starts, so `npos == pos` only triggers on subsequent steps blocked by the active battle (on the final step of a script, check `<GameState>` for absence of `<Player>`).
 - **Map Transition Detection, Gatehouse Doorway Step-Through, & `latest_grid.png` Availability (`Verified Turns 154–155, 167, 1394–1395`):**
   - Detect east/south warps by checking for a coordinate drop (`npos["x"] < pos["x"]`), never `pos["x"] == 9` alone. Note horizontal gatehouse doorways (e.g. Route 7 `(88, 18)` and Gatehouse `(20, 6)`) require stepping *onto* the doorway tile AND pressing one additional step in that direction (`+1` `"Right"`) to cross the red warp arrow (`Turns 1394–1395`).
   - `screenshots/latest_grid.png` is ONLY written when the settled screen is in the overworld; omit batch-reading `latest_grid.png` whenever a script might stop inside a battle or menu.
@@ -727,6 +731,7 @@
 - **Pazuzu — Gligar (♂, Lv18, `#117` Flyscorpion Pokémon):** **`Ground / Flying`** (Ability: **`Sand Veil`**; caught in a `Level Ball` on Route 10 `(10, 5)` on Turns 1865–1885; observed moves: `Knock Off`, `Fury Cutter`, `Quick Attack`).
 - **Simoom — Trapinch (♂, Lv16, `#112` Ant Pit Pokémon):** **`Ground`** (Species can have **`Arena Trap`**; caught in a `PokéBall` after `GrassWhistle` on Route 10 `(12, 8)` on Turns 1890–1902; observed moves on species: `Mud-Slap`, `Bulldoze`).
 - **Vostok — Pupnik (♂, Lv16, `#123` Starlight Pokémon):** **`Fairy`** (Original cosmonaut space-pup Fakemon, evolves into `Laikosmo`; caught in a `Moon Ball` on Stardust Dunes `(19, 25)` on Turns 2048–2056; observed move: `Swift`).
+- **Geode — Roggenrola (♀, Lv15, `#130` Mantle Pokémon):** **`Rock`** (Caught in a `PokéBall` in Glittering Grotto `(30, 45)` on Turns 2072–2080; observed move: `Rock Blast`).
 
 
 

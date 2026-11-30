@@ -80,5 +80,8 @@
 - **Verified Wild Pokémon:**
   - **`Pupnik`** (`#123` Starlight Pokémon, **`Fairy`**, evolves into `Laikosmo`, Moon Ball `4x` candidate; caught ♂ Lv16 at `(19, 25)` on Turns 2048–2056 -> **`Vostok`**; observed move: `Swift`).
 - **Landmarks & Interactables:**
-  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)` & `(21, 24)` (`Verified Turn 2047`).
+  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, & `(19, 12)` (`Verified Turns 2047–2068`).
   - **Secret Base Wall Indent:** `(20, 23)`.
+  - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
+  - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turn 2069):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green`) and crystal wall sparkles!
+    - **Wild Pokémon (`Glittering Grotto`):** **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
