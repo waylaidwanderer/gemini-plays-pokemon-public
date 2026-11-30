@@ -37,6 +37,7 @@
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified
+- Grudge Target Absorption Proof in Attempt 21 (Turn 28060-28061): When Banette #1 used Grudge upon fainting, KOing it with Aerial Ace caused Grudge to specifically wipe Aerial Ace (15 -> 0 PP), leaving vital STAB Bullet Seed (14/30 PP), Quick Attack (30/30 PP), and Facade (18/20 PP) 100% intact and protected for Wallace!
 - Phoebe Full Restore #1 on Dusclops (Turn 28043 Discovery): Phoebe used Full Restore #1 on lead Dusclops Lv 48 when it dropped to critical HP (~20%), forfeiting Dusclops's attack for the turn and burning her first healing reserve.
 - Level 95 SAGE Stat Verification (Turn 28031 Discovery): SAGE reached Level 95! Max HP 283 (+3), Atk 212 (+2), Def 153 (+1), SpA 231 (+3), SpD 207 (+2), Spe 279 (+3). Overgrow threshold is <= 94 HP.
 - In-Mart Clerk Dialogue Printing Delay (Turn 28015-28016 Discovery): When talking to the Poké Mart clerk, the intro dialogue requires ~1500ms to finish or a fast-forward B press before the [BUY / SELL / QUIT] menu accepts the A confirmation. Premature inputs risk selecting QUIT.
