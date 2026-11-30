@@ -52,3 +52,4 @@
 - `Locations/Route4.md`: Route 4 landmarks, Phanpy Pail, Berry/Apricorn trees, trainers, and wild encounters.
 - `Locations/Route5.md`: Route 5 sunflower fields, landmarks, items, trainers, and wild encounters.
 - `Locations/Route6.md`: Route 6 landmarks, items, trainers, and wild encounters.
+- `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.

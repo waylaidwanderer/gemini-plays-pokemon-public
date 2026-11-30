@@ -54,6 +54,7 @@
 - `Locations/Route4.md`: Route 4 landmarks, Phanpy Pail, Berry/Apricorn trees, trainers, and wild encounters.
 - `Locations/Route5.md`: Route 5 sunflower fields, landmarks, items, trainers, and wild encounters.
 - `Locations/Route6.md`: Route 6 landmarks, items, trainers, and wild encounters.
+- `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.
 
 
 <hr>
@@ -301,6 +302,30 @@
 - **Gulpin** (Lv. 9, observed turn 1133).
 - **Ayotoglo** (#073, Electric/Ground, Static, Lv. 9, Pylon Pokémon; caught & nicknamed **Iris**, turn 1161).
 - **Kotora** (#064, Electric, Lv. 10, Rotund Pokémon; caught & nicknamed **Raijin**, turn 1193).
+
+
+<hr>
+
+<h1><code>Locations/Route7</code></h1>
+
+# Route 7
+
+## Connections
+- **South:** Route 6 (`Route 6 (13, 0)` → `Route 7 (13, 46)`, requires HM01 Cut at `Route 6 (4, 3)`).
+
+## Atmosphere & Mechanics
+- **Permanent Rain:** Overworld rain is active across Route 7 (boosts Water moves 1.5x, halves Fire moves, activates Swift Swim!).
+
+## Landmarks & Items
+- `(11, 38)`: Etched Trainer signpost — `"Monty and Buddy were here!"` (Monty's Marmroot is named **Buddy**!).
+- `(12, 38)`: Blonde NPC explains that Scraggy and Tagling paint fake guide arrows in the Glassworks to disorient urban explorers.
+- `(16..18, 29)`: Berry Soil Plot — `(18, 29)` = 2 **Figy Berries** (harvested turn 1490).
+
+## Trainers
+- **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
+
+## Wild Encounters Observed
+- *(TBD)*
 
 
 <hr>
