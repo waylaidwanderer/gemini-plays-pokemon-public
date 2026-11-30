@@ -517,7 +517,7 @@
     - **Dark Cave Visual Landmarks (`Refined Turn 2113`):** Thicker diagonal gem chunks (`e.g. (35, 46), (37, 42), (29, 34)`) always sit inside walls, while tiny single-pixel multicolor dust appears on **both** walkable floor (`e.g. (33, 45), (33, 39), (29, 37), (18, 27), (12, 28), (7, 31)`) AND raised vertical cliff faces (`e.g. (13, 26), (8, 26), (20, 25)` — never attach wild-encounter settle macros to tiles outside the 2.5-tile spotlight circle!).
     - **Interior Routing & Trainers (`Turns 2080–2120`):**
       - Entrance `(28, 48)` -> east/north around central pillars `(30, 45) -> (33, 42) -> (32, 37) -> (27, 36) -> (29, 30) -> (25, 25) -> (24, 23)` (one-way south-facing shortcut ledge `(24..25, 22)`!) -> west along `(24, 26) -> (22, 27) -> (18, 27) -> (12, 28) -> (7, 27) -> (5, 30)`.
-      - **Sand Bandit Sergio `(5, 29)` (`DEFEATED Turn 2120`):** 1 Pokémon — `Scorpel` ♀ Lv17 (`Bug Bite`, `Metal Claw`).
+      - **Sand Bandit Sergio `(5, 29)` (`DEFEATED Turn 2124`):** 2 Pokémon — `Scorpel` ♀ Lv17 (`Bug Bite`, `Metal Claw`) + `Slithoom` ♂ Lv18 (`Desert Curse` [triggers on Special moves too!], `Feint Attack`, `Endure`).
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
@@ -710,7 +710,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv20, Turn 1989):** HP 54/54 | Atk 24 | Def 30 | SpA 32 | SpD 33 | Spe 24
+- **Stats (Lv21, Turn 2125):** HP 57/57 | Atk 25 | Def 32 | SpA 34 | SpD 34 | Spe 25
 - **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
