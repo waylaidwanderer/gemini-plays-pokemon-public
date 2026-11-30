@@ -427,7 +427,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Entered Gate (9, 1) and launched Attempt 21!
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28033)!
   5. [ ] Phoebe - Dusclops Lv 48 DEFEATED! Dusclops Lv 51 at ~25% HP. Sacrificial Revive via Guava active.
-  5. [ ] Phoebe DEFEATED
   6. [ ] Glacia DEFEATED
   7. [ ] Drake DEFEATED
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
@@ -5101,16 +5100,16 @@ A large meteorological research institute located in northern Route 119 beside t
 
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
-- Starter: Sceptile (Level 94, Male), Nickname: SAGE
-- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. Sacrificial Revive active via Guava Lv 30. 9 Revives in Bag.
+- Starter: Sceptile (Level 95, Male), Nickname: SAGE
+- Status: Attempt 21 Active! Sidney DEFEATED (5-0 clean sweep!). Battling Elite Four Phoebe in Room 2! Lead Dusclops Lv 48 DEFEATED (Phoebe burned Full Restore #1!). Dusclops #1 DEFEATED. Dusclops #2 Lv 51 at ~25% HP. Guava opening Bag to Revive SAGE to 142 HP. 9 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 95) - Lead! HP: 0/283. Max HP: 283. Atk 212, Def 153, SpA 231, SpD 207, Spe 279. Moves: Bullet Seed (19/30), Aerial Ace (16/20), Facade (18/20), Quick Attack (30/30). Status: FNT (Awaiting Revive, Curse Purged!).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: FNT (Awaiting Revive, Curse Purged!).
-3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Awaiting Revive, Curse Purged!).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: FNT (Awaiting Revive, Curse Purged!).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: FNT (Awaiting Revive, Curse Purged!).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: FNT (Awaiting Revive, Curse Purged!).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
+3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
+6. GUAVA (Tropius ♀, Level 30) - Active Sacrificial Anchor! Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK.
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
