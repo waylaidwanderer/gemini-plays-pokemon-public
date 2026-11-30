@@ -24,3 +24,5 @@
   - **Red Item Ball `(9, 13)` (`Collected Turn 1553`):** **`1x Great Ball`**.
   - **Secret Base Indent `(12, 12)`** (on upper cliff wall).
   - Note `Rock Smash` boulder on lower desert floor at `(9, 22)`.
+- **Lower Desert Caravan Trail (In Progress):**
+  - **Half-Buried Red Item Ball `(10, 25)` (`Collected Turn 1555`):** **`1x Soft Sand`** (+20% Ground move power!).
