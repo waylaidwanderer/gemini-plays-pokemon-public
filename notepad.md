@@ -20,7 +20,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -556,7 +556,7 @@
 - **Text Speed:** No Text Speed setting exists in Options (built-in fast/fixed speed).
 - **Animations & Audio:** Currently `Battle Anims: Off`, `Pokémon Anims: Off` (toggled Turn 448; single battle rounds resolve in ~3.5–5s!), `Bicycle Music: Off`, `Surf Music: Off`, `Dex Units: Imperial`, `Button Mode: Normal`.
 - **Notable Custom Move & Boss Presentation Changes:**
-  - `Constrict` is buffed to **40 BP** Physical Normal (100% Acc, 10% `-1 Speed`) instead of mainline's 10 BP (Verified Turn 427).
+  - `Constrict` is buffed to **40 BP** Physical Normal (100% Acc, 10% `-1 Speed`) instead of mainline's 10 BP (`Verified Turn 427`), and `Struggle Bug` is **50 BP** Special Bug (100% Acc, 100% `-1 Sp. Atk`, `Verified Turn 1921`).
   - Gym Leader and Dungeon **Totem Boss** battles (`"The Boss <X> approaches..."`, e.g. `Totem Loudred` Lv16 on Factory B2F, `Turn 1093`) grant Totem Aura stat boosts on entry (`"Wild Loudred flared up with power! Wild Loudred's Defense rose!"`) and display cycling atmospheric flavor prompts (e.g. `"Bastion smiles and flexes his chest!"`, `"Demeter's ears are ringing!"`, `"The Glass Factory walls are echoing!"`) in place of `"What will <Pokémon> do?"` without dealing field damage.
   - **`Escape Rope` Confirmation (`Turn 1112`):** Selecting `Escape Rope -> Use` returns to the overworld and pauses on `"<Player> used the Escape Rope."` requiring one `A`/`B` press (`["B", "sleep 5000"]`) to trigger the spin-out warp animation.
 
