@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` stolen & eaten by `Ravond`'s `Covet` on Turn 683)
-- **Stats (Lv20 `Mokaboom`, Verified HP Turn 1538):** HP 56 | Atk 25+ | Def 30+ | SpA 32+ | SpD 30+ | Spe 39+
+- **Stats (Lv21 `Mokaboom`, Verified Turn 1690):** HP 59/59 | Atk 31 | Def 38 | SpA 44 | SpD 37 | Spe 47
 - **Current Moves (FULL 4 SLOTS — `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)

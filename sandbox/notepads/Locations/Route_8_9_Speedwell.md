@@ -32,7 +32,7 @@
   - **Luchador El Ratto `(57, 54)` facing `Up` — DEFEATED Turn 1620:** 1 Pokémon — `Gooslett` ♂ Lv18 (`Bite` [high flinch rate — likely `Serene Grace`!]); prize `~¥504`.
   - **Desert Payphone `(60, 49)` (`Called Home Turn 1642–1644, ¥50`):** Calls **Big Bro** (PokéDex check: `49 seen / 21 caught`, optional Save, and secret rumor: *"I heard there's a valley way deep in the desert where a star once fell, and all the sand is pink with Stardust"*) and **Mom**.
 - **Upper Eastern Caravan Trail (`Stairs (64..65, 49)` -> `Mileposts (63, 46), (67, 41), (62, 37), (49, 30)`):**
-  - **Old Man NPC `(62, 38)`** (facing `Down` below milepost `(62, 37)`).
+  - **Spelunker Medalo `(62, 38)` facing `Down` — DEFEATED Turn 1692:** 2 Pokémon — **`Ayotoglo` ♀ Lv17** (Original Fakemon lantern-tailed armadillo, **`Ground / Electric`**, moves: `Thunder Wave`, `Defense Curl`, `Rollout`) + `Roggenrola` ♀ Lv17 (`Rock Blast`); `Seraph` hit Lv21 (`59/31/38/44/37/47`) and `Psyche` logged her 5th `Rest`.
   - **Apricorn Tree `(60, 31)` (`Harvested Turn 1653`):** **`1x Red Apricorn`**.
   - **Sand Bandit César `(47, 31 -> 47, 29)` spinner — DEFEATED Turn 1672:** 2 Pokémon — `Cacnea` ♂ Lv17 + **`Scaypalm` ♀ Lv18** (Original Fakemon cannon-tailed desert scorpion; `Bug` + Fire-resisting secondary type [`1x` from `Incinerate`], high Def, used `Struggle Bug`); prize `¥360` + registered in **PokéNav Match Call** (`Turn 1677`; `Electra` hit Lv19 & learned `Electroweb`).
   - **Secret Base Indent `(42, 29)`** (on rock cliff north of Wrecked Wagon).
