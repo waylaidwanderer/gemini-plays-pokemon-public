@@ -151,13 +151,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28371)! Clean sweep!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28459)! Clean sweep!
-  7. [ ] Defeat Elite Four Drake (Room 4) - ACTIVE!
-     - Shelgon Lv 52 KO'd by Facade + priority Quick Attack!
-     - Flygon Lv 53 reduced to ~25% HP by Overgrow Bullet Seed.
-     - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbed Earthquake.
-     - Flygon Lv 53 KO'd by priority Quick Attack! SAGE at 146/292 HP.
-     - Altaria Lv 54 KO'd by Facade (8/20 PP)! SAGE at 146/292 HP.
-     - Cobalu executed Sacrificial Revive on SAGE (146/292 HP, Intimidate reset). Cobalu absorbed attack.
-     - Ace Salamence Lv 55 OHKO'd from 100% HP by critical hit neutral Facade (3/20 PP)! SAGE took 0 damage, active at 146/292 HP.
-     - Kingdra Lv 53 engaged with Facade (2/20 PP). SAGE active at 146/292 HP.
+  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28525)! Clean sweep! All 4 Elite Four members conquered!
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
