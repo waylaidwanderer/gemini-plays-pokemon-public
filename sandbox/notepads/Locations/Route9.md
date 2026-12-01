@@ -15,3 +15,4 @@
 
 ## Wild Encounters
 - **Slithoom** (#107, Ground — Potdweller Pokémon, Lv. 14; caught **Djinn**♂ on turn 2244 in deep desert sand on upper terrace `~(14, 18)`).
+- **Cacnea** (Grass, Lv. 15; pink-flower color variant seen turn 2251 in deep desert sand on Route 9).
