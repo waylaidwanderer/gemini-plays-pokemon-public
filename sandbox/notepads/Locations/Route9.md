@@ -12,7 +12,7 @@
 - `(10, 25)` **Soft Sand** (collected turn 2268, half-buried in lower desert sand southeast of stairs `(5..6, 20)`).
 
 ## Trainers
-*(None encountered yet.)*
+- **SnakeCharmer Raj `(21, 26..29)`** (defeated turn 2276): Slithoom♀ Lv. 18 (pure Ground; OHKO'd by Shellie's Water Pulse).
 
 ## Wild Encounters
 - **Slithoom** (#107, Ground — Potdweller Pokémon, Lv. 14; caught **Djinn**♂ on turn 2244 in deep desert sand on upper terrace `~(14, 18)`).
