@@ -586,14 +586,15 @@
 - **No Sandstorm** inside Stardust Dunes (clear weather, pink stardust + cyan crystal battle background).
 - **Wild Encounters:**
   - **Natu** ♂ Lv. 14 (Psychic/Flying — verified turn 2953).
+  - **Phanpy** ♂ Lv. 14 (Ground — verified turns 2962, 2969).
   - Lore mentions **Xatu** (fortunes in the dunes) and **Laikosmo** (moonlight in the dunes).
 
 ## Landmarks & Items
-- **Rock Smash Boulder `(11, 28)`:** Blocks nothing, scenic/breakable once we earn Santana's Badge.
+- **Rock Smash Boulders:** Regular boulders at `(11, 28)`, `(19, 12)`, `(24, 16)`, `(29, 29)`, `(30, 11)`, `(34, 21)`, plus a **Crystal Rock Smash Boulder** at `(13, 17)` (verified turn 2974).
 - **Item Ball `(5, 16)`:** Gated behind Rock Smash boulder `(6, 16)` — return after defeating Santana!
-- **Glowing Cyan Dome `(13, 17)`:** Seen along southeast path from `(10, 20)` — not inspected yet.
+- **Secret Base Crack `(20, 23)`:** Wall indentation in central cliff near Rock Smash boulder `(21, 24)`.
 - **Glittering Grotto Entrance `(27, 9)`:** Northern cliff cave leading to dark crystal cavern **Glittering Grotto** (enters at `(28, 48)`, turn 2958).
-- **Unexplored Stardust Dunes:** South/east beyond `(6, 35)`, `(13, 17)`, and east beyond `(30, 11)`.
+- **Southern Rock Smash Rubble Wall `(18..22, 41..43)`:** Blocks the southern exit out of Stardust Dunes (this is the exact rubble Monty gave us **HM05 Rock Smash** to clear once we earn **Santana's Badge**!).
 
 ## Glittering Grotto
 - Dark crystal cavern entered from Stardust Dunes `(27, 9)` -> interior `(28, 48)` (turn 2958).
