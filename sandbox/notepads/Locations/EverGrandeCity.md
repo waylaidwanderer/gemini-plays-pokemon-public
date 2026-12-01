@@ -149,7 +149,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
   3. [x] Passed through Gate (9, 1) and launched Attempt 23!
   4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
-  5. [ ] Elite Four Member #2 Phoebe (Room 2) - ACTIVE! (3/5 defeated). SAGE Lv 98 (89/292 HP, Overgrow Active!) striking Sableye Lv 50.
+  5. [ ] Elite Four Member #2 Phoebe (Room 2) - ACTIVE! (4/5 defeated). Facing final Banette #2.
   6. [ ] Defeat Elite Four Glacia (Room 3).
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
