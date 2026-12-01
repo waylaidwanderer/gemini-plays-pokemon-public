@@ -528,7 +528,10 @@
   - **Wife:** Says her *"cariño"* keeps wandering off to the **grotto** (**Glittering Grotto**) at night to gaze into the **Kodaismos**, warning *"Trying to warp or erase such painful memories can only lead to trouble..."*
   - **Husband/Grandson:** Saw a spectral flash from the brush **Southwise** with his Phanpy last night; thought it was a phantom from the crypt shaming his old tío, *"But it's just a will-o-wisp from a pesky lil' Scaypalm!"* (Hint: wild **Scaypalm** in brush south of Speedwell, possibly at night!)
 - **Upper Northeast Blue Adobe House `(54, 25)`:** Visited (turns 2600–2605). Retired desk-worker turned Luchador + his pet **Puddipup** (flavor dialogue).
-- **Unexplored Adobe Houses / Spots:** `(22, 35)`, `(29, 35)`, `(35, 35)`, `(44, 34)`, `(31, 49)`, `(32, 56)`, plus the upper solar-panel buildings west of `(43, 18)` (likely Pokémon Center / Mart / Gym!) and **Interviewers Gabby & Ty** at `(37..38, 25)`.
+- **Middle Pink Adobe House West `(22, 35)`:** Luchador mentions people heading out to the dunes to see the **Xatu** for fortunes.
+- **Middle Pink Adobe House East `(29, 35)`:** Orange-masked Luchador loves **Laikosmo** (moonlight in the dunes); snake charmer tried charming **Slithoom** by the West gate.
+- **Middle Blue Adobe House `(35, 35)`:** **Rollout Move Tutor** (Donphan racer).
+- **Unexplored Adobe Houses / Spots:** `(44, 34)`, `(31, 49)`, `(32, 56)`, plus **Interviewers Gabby & Ty** at `(37..38, 25)`.
 - **Yellow Apricorn Tree:** Spotted peeking behind the Luchador Dojo roof around `(40, 44)`.
 
 ## Exits
