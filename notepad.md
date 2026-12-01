@@ -745,6 +745,7 @@
 - **Geode — Roggenrola (♀, Lv15, `#130` Mantle Pokémon):** **`Rock`** (Caught in a `PokéBall` in Glittering Grotto `(30, 45)` on Turns 2072–2080; observed move: `Rock Blast`).
 - **Klaatu — Barada (♀, Lv18, `#135` Robed Pokémon):** **`Dark / Psychic`** (Original Fakemon controlled by `Nicto`; fast [>34 Spe at Lv18]; caught in a `Fast Ball` in Glittering Grotto `(32, 39)` on Turns 2084–2099; observed moves: `Psywave`, **`Instruct`**).
 - **Cupid — Woobat (♂, Lv17, `#133` Bat Pokémon):** **`Psychic / Flying`** (Caught in a `Friend Ball` [200 initial friendship for `Swoobat` evolution!] in Glittering Grotto `(3, 11)` on Turns 2141–2149).
+- **Selene — Clefairy (♀, Lv16, `#140` Fairy Pokémon):** **`Fairy`** (Caught in a `Moon Ball` in Glittering Grotto `(20, 3)` on Turns 2165–2174; observed move: `Sing`).
 
 
 
