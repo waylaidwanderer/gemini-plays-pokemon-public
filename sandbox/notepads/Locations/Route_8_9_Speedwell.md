@@ -89,7 +89,8 @@
       - Entrance `(28, 48)` -> east/north around central pillars `(30, 45) -> (33, 42) -> (32, 37) -> (27, 36) -> (29, 30) -> (25, 25) -> (24, 23)` (one-way south-facing shortcut ledge `(24..25, 22)`!) -> west along `(24, 26) -> (22, 27) -> (18, 27) -> (12, 28) -> (7, 27) -> (5, 30)`.
       - **Sand Bandit Sergio `(5, 29)` (`DEFEATED Turn 2124`):** 2 Pokémon — `Scorpel` ♀ Lv17 (`Bug Bite`, `Metal Claw`) + `Slithoom` ♂ Lv18 (`Desert Curse` [triggers on Special moves too!], `Feint Attack`, `Endure`).
       - **Southwest Giant Green Crystal Shrine (`(3..7, 41..46)`, via stairs `(5, 40)`):** Symmetrical chamber around a 3-tile green crystal `(4..5, 44)` with a **one-way south-facing ledge `(3..7, 45)`** leading to a **southern cave exit warp mat at `(5, 47)`** (`saved for exit after clearing north Grotto!`).
-      - **West-North Shaft (`(4, 30) -> (4, 11)`):** Straight vertical corridor past boulder gap `(4, 15)` branching north `(3, 9..)` and east `(5..8, 11)`.
+      - **West-North Shaft & Top Gallery (`(4, 30) -> (4, 11) -> (3, 4) -> (6..9, 2) -> (18, 3)`):** Straight vertical corridor past boulder gap `(4, 15)` (east branch `(5..8, 11)` also visible) turning east behind rainbow crystal minecart `(7..8, 3)` via `y=2`.
+      - **Sand Bandit Salvador `(18, 3)` (`DEFEATED Turn 2162`):** 2 Pokémon — **`Khotel` ♂ Lv18** (`resists Grass 0.5x, neutral 1x Psychic; Pursuit`) + `Cacnea` ♀ Lv18 (`Needle Arm`).
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
