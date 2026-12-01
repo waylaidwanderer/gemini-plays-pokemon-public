@@ -40,6 +40,7 @@
 - **Argus** (Exeggcute ♂, #088, Lv. 13, Grass/Psychic — Egg Pokémon) — Caught on Route 8 in Poké Ball (turn 2185).
 - **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
 - **Serket** (Scorpel ♀, #119, Lv. 13, Bug — Razor Pokémon) — Caught on Route 9 in Poké Ball (turn 2303).
+- **Tiamat** (Trapinch ♀, #112, Lv. 12, Ground, Arena Trap — Ant Pit Pokémon) — Caught on Route 9 in Great Ball (turn 2465).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
