@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 3 Glacia DEFEATED (+¥5,300, Cash: ¥15,423)! SAGE Lv 98 (Overgrow active!). 13 Revives in Bag. Advancing to Room 4 (Drake)!
+- Status: Attempt 23 Active! Room 4 Drake in battle! Facing Shelgon Lv 52. SAGE Lv 98 (74/292 HP, Overgrow active!). 13 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 74/292 (Overgrow active!), Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (12/20, 70 BP), Quick Attack (29/30).
@@ -33,14 +33,14 @@
     - [x] Elite Four Member #1 Sidney DEFEATED (Attempt 23, Turn 28342)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 23, Turn 28371)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 23, Turn 28459)!
-    - [ ] Elite Four Member #4 Drake
+    - [ ] Elite Four Member #4 Drake - ACTIVE!
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
 - Glacia Clean Sweep in Attempt 23 (Turn 28383-28459 Proof): Sealeo #1 KO'd by Facade. Sealeo #2 damaged by Facade; SAGE revived to 146 HP via Cipher sacrificial anchor; Sealeo #2 KO'd by Bullet Seed. Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed. Glalie #1 KO'd by Facade after surviving Full Restore. Glalie #2 Lv 52 OHKO'd by critical hit Facade! Glacia defeated, earning ¥5,300 prize money.
 - Glacia Full Restore #1 Depletion (Turn 28415 Discovery): Glacia used Full Restore #1 on Sealeo #2 at critical red HP (~5%), restoring it to full HP and forfeiting its attack for the turn.
 - Glacia Full Restore #2 Depletion (Turn 28449 Discovery): Glacia used her second and FINAL Full Restore on Glalie #1 at critical red HP (~10%), restoring it to full HP and forfeiting its attack for the turn. Glacia has ZERO Full Restores remaining for the rest of the battle.
-- Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP.
+- Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 288 (+3). Overgrow threshold is <= 96 HP.
 - Wallace Full Restore #1 on Tentacruel in Attempt 22 (Turn 28308 Discovery): Wallace used Full Restore #1 on Tentacruel Lv 55 at critical red HP (~10%), restoring Tentacruel to full HP and forfeiting Tentacruel's attack for the turn. Wallace has only 1 Full Restore remaining in reserve.
 - Drake Defeat & Sacrificial Revive Intimidate Reset Proof in Attempt 22 (Turn 28222-28278): Shelgon, Flygon, Altaria, Salamence, and Kingdra defeated. Sacrificial Revives via Lilz and Cobalu allowed SAGE to re-enter twice with stat debuffs wiped. Salamence Intimidate reset to 0 Attack debuff, allowing 117+ damage Facade to destroy Salamence. Kingdra finished with Quick Attack priority. All 4 Elite Four members conquered!
 - Sacrificial Revive In-Battle Targeting Protocol (Turns 28243-28248 Proof): When active ace faints and anchor is sent in, active anchor occupies Left Box. The fainted ace (SAGE) occupies Row 1 of the Right Column. Pressing Right from Left Box moves cursor directly to Row 1 (SAGE). Revive restores 50% max HP (144/289 HP) with +6 priority. Anchor absorbs incoming attack and faints, granting SAGE a damage-free forced replacement entry with all stat drops reset to 0 and full base Speed restored.

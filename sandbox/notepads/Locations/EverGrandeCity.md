@@ -150,16 +150,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   3. [x] Passed through Gate (9, 1) and launched Attempt 23!
   4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28371)! Clean sweep!
-  6. [ ] Elite Four Member #3 Glacia (Room 3) - ACTIVE!
-     - Sealeo #1 KO'd by 140 BP Facade.
-     - SAGE fainted to Blizzard, clearing Burn status completely!
-     - Cipher Lv 17 deployed as sacrificial anchor, executed Revive on SAGE (restored to 146/292 HP).
-     - Cipher absorbed Double-Edge and fainted, granting SAGE clean re-entry.
-     - Sealeo #2 KO'd by critical STAB Bullet Seed!
-     - Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed!
-     - Glalie #1 reduced to ~10% red HP by Facade. SAGE at 74/292 HP (Overgrow active).
-     - Glacia burned Full Restore #2 on Glalie #1 (0 Full Restores remaining for Glacia!).
-     - Glalie #1 KO'd by Facade (13/20 PP)! SAGE at 74/292 HP (Overgrow active).
-     - Glalie #2 Lv 52 dropped to ~15% red HP by Facade (12/20 PP)! Glacia has 0 Full Restores.
-  7. [ ] Defeat Elite Four Drake (Room 4).
+  6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28459)! Clean sweep!
+  7. [ ] Defeat Elite Four Drake (Room 4) - ACTIVE!
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
