@@ -114,6 +114,7 @@
 - **Polaris — Nosepass (♀, Lv18, `#142` Compass Pokémon):** **`Rock`** (`3'03"`, `213.8 lbs.` — PokéDex hints at evolving near an industrial magnet; caught first ball in a `Love Ball` in Glittering Grotto B1F `(37, 29)` on Turns 2453–2464; observed move: `Rest`).
 - **Bodhi — Meditite (♂, Lv16, `#125` Meditate Pokémon):** **`Psychic / Fighting`** (`2'00"`, `24.7 lbs.`; caught in a `Fast Ball` on Stardust Dunes on Turns 2474–2486; observed move: `Confusion`).
 - **Ganesha — Phanpy (♂, Lv16, `#127` Long Nose Pokémon):** **`Ground`** (`1'08"`, `73.9 lbs.`, ~55 HP at Lv16; PokéDex hints at rolling down hills guiding evolution; caught first ball in a `Lure Ball` on Stardust Dunes on Turns 2493–2501).
+- **Gort — ★ Shiny / Emerald-Variant Barada (♂, Lv16, `#135` Robed Pokémon):** **`Dark / Psychic`** (Emerald-green hooded shiny/rare variant! Caught in our final `Heavy Ball` on Glittering Grotto 1F `(4, 3)` on Turns 2512–2524).
 
 
 
