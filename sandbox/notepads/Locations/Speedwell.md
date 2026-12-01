@@ -32,5 +32,5 @@
 
 ## Exits
 - **West `(1, 27)`:** Back to Route 9 (Athantoan Desert).
-- **North `(50, 17+)`:** Canyon road heading north (likely toward the northern orange-dot landmark on the Athanto Map).
-- **South `(43, 65) -> (47, 67+)`:** Cobblestone exit heading south into the Southern Desert Loop / Glittering Grotto.
+- **North `(51, 1)`:** Canyon road heading north to **Speedwell's Gym / Santana's stronghold**, currently blocked by a **Sand Bandit guard** between two barricades (`(50, 1)` & `(52, 1)`): *"Gym? ... Closest you could get is up through here. But Santana's out. Sorry. See you next week."* (Turn 2851–2853).
+- **South `(43, 65) -> (47, 67+)`:** Cobblestone exit heading south into the Southern Desert Loop / Glittering Grotto — primary lead for tracking down Santana!
