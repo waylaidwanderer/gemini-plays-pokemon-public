@@ -5113,7 +5113,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). Guava Lv 30 active anchor; SAGE (144/289 HP, 285 Spe) ready to enter for free! 7 Revives in Bag.
+- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). Guava absorbed attack and fainted; SAGE (144/289 HP, 285 Spe) entering for free via forced replacement! 7 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Active in battle!).
@@ -5247,6 +5247,5 @@ A large meteorological research institute located in northern Route 119 beside t
 - Champion Wallace Battle Progression in Attempt 22 (Turn 28285-28301): Wailord Lv 57 OHKO'd by Bullet Seed. Ace Milotic Lv 58 2HKO'd by Bullet Seed (Ice Beam dealt 54 dmg, triggering Overgrow). Tentacruel Lv 55 dropped to ~15% HP by Quick Attack. SAGE fainted to Sludge Bomb. Sacrificial Revive initiated via Mochi Lv 11.
 - Move PP Status at Wallace (Turn 28296 Discovery): Facade exhausted (0/20 PP), Aerial Ace (0/20 PP). Active moves: Bullet Seed (8/30 PP), Quick Attack (23/30 PP).
 - Wallace Full Restore #1 on Tentacruel in Attempt 22 (Turn 28308 Discovery): Wallace used Full Restore #1 on Tentacruel Lv 55 at critical red HP (~10%), restoring Tentacruel to full HP and forfeiting Tentacruel's attack for the turn. Wallace has only 1 Full Restore remaining in reserve.
-
 
 <hr>
