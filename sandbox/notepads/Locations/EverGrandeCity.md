@@ -152,6 +152,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28371)! Clean sweep!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28459)! Clean sweep!
   7. [ ] Defeat Elite Four Drake (Room 4) - ACTIVE!
-     - Shelgon Lv 52 KO'd by Facade + priority Quick Attack! SAGE at 39/292 HP (Overgrow active).
-     - Drake sending in Flygon Lv 53.
+     - Shelgon Lv 52 KO'd by Facade + priority Quick Attack!
+     - Flygon Lv 53 reduced to ~25% HP by Overgrow Bullet Seed.
+     - SAGE fainted; deploying Lilz to execute Sacrificial Revive on SAGE.
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
