@@ -464,7 +464,9 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   7. [ ] Defeat Elite Four Drake (Room 4) - ACTIVE!
      - Shelgon Lv 52 KO'd by Facade + priority Quick Attack!
      - Flygon Lv 53 reduced to ~25% HP by Overgrow Bullet Seed.
-     - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbs attack.
+     - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbed Earthquake.
+     - Flygon Lv 53 KO'd by priority Quick Attack! SAGE at 146/292 HP.
+     - Drake sending in Altaria Lv 54.
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
 
 
@@ -5137,11 +5139,11 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon KO'd, Flygon at ~25% HP. SAGE restored to 146/292 HP via Sacrificial Revive! 12 Revives in Bag.
+- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon & Flygon KO'd! Drake sending in Altaria Lv 54. SAGE active at 146/292 HP (clean status!). 12 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (10/20, 70 BP), Quick Attack (28/30).
-2. LILZ (Lombre ♀, Level 30) - Active Sacrificial Anchor on field! HP: 85/85. Status: OK.
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (10/20, 70 BP), Quick Attack (27/30).
+2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK.

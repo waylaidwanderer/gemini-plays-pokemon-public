@@ -154,5 +154,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   7. [ ] Defeat Elite Four Drake (Room 4) - ACTIVE!
      - Shelgon Lv 52 KO'd by Facade + priority Quick Attack!
      - Flygon Lv 53 reduced to ~25% HP by Overgrow Bullet Seed.
-     - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbs attack.
+     - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbed Earthquake.
+     - Flygon Lv 53 KO'd by priority Quick Attack! SAGE at 146/292 HP.
+     - Drake sending in Altaria Lv 54.
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
