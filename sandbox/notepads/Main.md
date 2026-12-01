@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). Guava absorbed attack and fainted; SAGE (144/289 HP, 285 Spe) entering for free via forced replacement! 7 Revives in Bag.
+- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). Guava at 57/101 HP; SAGE (144/289 HP, 285 Spe) in reserve ready to enter for free. 7 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Active in battle!).
