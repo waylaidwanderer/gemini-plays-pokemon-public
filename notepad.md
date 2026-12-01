@@ -521,7 +521,11 @@
   - **Luchador Bartender `(9, 13)`:** Sells **Cacnea Juice** (₽200, 20 HP), **Sugar Skull** (₽700, cures all status), and **Sarsaparilla** (₽700, 60 HP — strictly better value than Super Potion!).
 - **Wagon Merchant `(19, 23)`:** Confronting him about the scam (`Yes`) earns a bribe of an **Amulet Coin** (turn 2635)! Also acts as Speedwell's **Poké Mart** (`Buy/Sell/Quit` — PokéBall ₽200, Great Ball ₽600, **Dusk Ball ₽1000**, Potion ₽300, Super Potion ₽700, Antidote ₽100, Paralyze Heal ₽250, Awakening ₽300, Escape Rope ₽550, Repel ₽350) AND offers a **"special deal"**: **TM28 Dig** for ₽6,000.
 - **Karl's Apricorn Craftshop `(17, 39)`:** Karl crafts Apricorn Balls **INSTANTLY** in bulk (quantity picker, zero wait time). Gave a free demonstration **Level Ball** and crafted `Red Apricorn x3` -> `Level Ball x3` (turn 2555–2558). Confirmed Speedwell has a Gym Leader.
-- **Luchador Dojo `(40, 48)`:** Interior holds 6 Luchadores around a wrestling ring (unexplored — stepped back out to heal first).
+- **La Casa de Lucha (Luchador Dojo) `(40, 48)`:** Cleared 3-trainer ring gauntlet (turns 2685–2757):
+  1. **Luchador Loconzón:** Poliwag Lv. 16 (Rain Dance/Hypnosis/Water Pulse), **Geckgrande** Lv. 20 (weak to Fighting, knows Slam).
+  2. **Luchador Fuegogreste:** **Pogonuva** Lv. 18 (Fire/Dragon, neutral to Water, knows Fire Spin/Sand Attack), Meditite Lv. 19 (Fire Punch/Detect/Confusion).
+  3. **Luchador Remolarena:** Trapinch Lv. 18, Mankey Lv. 20 (Swagger/Seismic Toss), Ayotoglo Lv. 18.
+  - **Reward:** **SafetyGoggles** (Battle Items pocket) + welcomed into the lucha clan! (Vulcan evolved into **Growlithe** Lv. 20; Shellie Lv. 23 learned **AncientPower**!)
 - **Speedwell BANK `(44, 55)`:** Unexplored (waiting until healed).
 - **Upper Red-Roof Family House `(41, 24)`:** Visited (turns 2586–2597).
   - **Grandmother:** Talks about her fretful grandson (*"nieto"*) whose uncle was like a mentor; warns *"If he can't come to acceptance, a Nicto's gonna come and drive him mad."*
