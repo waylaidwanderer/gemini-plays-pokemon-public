@@ -1,0 +1,25 @@
+# Speedwell
+
+## Overview
+- Multi-tiered sandstone canyon town east of **Route 9 (Athantoan Desert)**, unlocked after defeating Overworld Boss **Ontomb** at Route 9 `(66, 50..51)` (turn 2534).
+- Features solar-powered upper buildings, adobe houses, a Luchador Dojo, a Bank, Karl's Apricorn Craftshop, and a Gym Leader (almost certainly **Santana**, referenced by locals).
+
+## Arrival Event
+- Around `(19, 27)`, two **Sand Bandits** with a wooden wagon distracted a crowd with a fake "miracle shiny-changing tonic" supposedly from the overseas Pokémon HQ Lab while pickpocketing valuables before one fled north. The wagon bandit remained near `(19, 23)`. Locals mentioned **Santana**.
+
+## Landmarks & Buildings
+- **Karl's Apricorn Craftshop `(17, 39)`:** Karl crafts Apricorn Balls **INSTANTLY** in bulk (quantity picker, zero wait time). Gave a free demonstration **Level Ball** and crafted `Red Apricorn x3` -> `Level Ball x3` (turn 2555–2558). Confirmed Speedwell has a Gym Leader.
+- **Luchador Dojo `(40, 48)`:** Interior holds 6 Luchadores around a wrestling ring (unexplored — stepped back out to heal first).
+- **Speedwell BANK `(44, 55)`:** Unexplored (waiting until healed).
+- **Upper Red-Roof Family House `(41, 24)`:** Visited (turns 2586–2597).
+  - **Grandmother:** Talks about her fretful grandson (*"nieto"*) whose uncle was like a mentor; warns *"If he can't come to acceptance, a Nicto's gonna come and drive him mad."*
+  - **Wife:** Says her *"cariño"* keeps wandering off to the **grotto** (**Glittering Grotto**) at night to gaze into the **Kodaismos**, warning *"Trying to warp or erase such painful memories can only lead to trouble..."*
+  - **Husband/Grandson:** Saw a spectral flash from the brush **Southwise** with his Phanpy last night; thought it was a phantom from the crypt shaming his old tío, *"But it's just a will-o-wisp from a pesky lil' Scaypalm!"* (Hint: wild **Scaypalm** in brush south of Speedwell, possibly at night!)
+- **Upper Northeast Blue Adobe House `(54, 25)`:** Visited (turns 2600–2605). Retired desk-worker turned Luchador + his pet **Puddipup** (flavor dialogue).
+- **Unexplored Adobe Houses / Spots:** `(22, 35)`, `(29, 35)`, `(35, 35)`, `(44, 34)`, `(31, 49)`, `(32, 56)`, plus the upper solar-panel buildings west of `(43, 18)` (likely Pokémon Center / Mart / Gym!) and **Interviewers Gabby & Ty** at `(37..38, 25)`.
+- **Yellow Apricorn Tree:** Spotted peeking behind the Luchador Dojo roof around `(40, 44)`.
+
+## Exits
+- **West `(1, 27)`:** Back to Route 9 (Athantoan Desert).
+- **North `(50, 17+)`:** Canyon road heading north (likely toward the northern orange-dot landmark on the Athanto Map).
+- **South `(43, 65) -> (47, 67+)`:** Cobblestone exit heading south into the Southern Desert Loop / Glittering Grotto.
