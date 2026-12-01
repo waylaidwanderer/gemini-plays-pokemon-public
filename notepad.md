@@ -526,11 +526,17 @@
   2. **Luchador Fuegogreste:** **Pogonuva** Lv. 18 (Fire/Dragon, neutral to Water, knows Fire Spin/Sand Attack), Meditite Lv. 19 (Fire Punch/Detect/Confusion).
   3. **Luchador Remolarena:** Trapinch Lv. 18, Mankey Lv. 20 (Swagger/Seismic Toss), Ayotoglo Lv. 18.
   - **Reward:** **SafetyGoggles** (Battle Items pocket) + welcomed into the lucha clan! (Vulcan evolved into **Growlithe** Lv. 20; Shellie Lv. 23 learned **AncientPower**!)
-- **Speedwell BANK `(44, 55)`:** Actually Speedwell's **Post Office** (trainer profile / shareable Secret Base code `AY?Ok1!A-t1ffEMPW-jMQKT!mA` set up on turn 2804; same clerk as Catsear Post Office).
+- **Speedwell BANK `(44, 55)`:** Actually Speedwell's **Post Office** (trainer profile / shareable Secret Base code `AY?Ok1!A-t1ffEMPW-jMQKT!mA` set up on turn 2804; same clerk as Catsear Post Office; back-right NPC explains inviting friends to Secret Bases).
 - **Reporters Gabby & Ty `(37..38, 25)`:** Story dialogue (not a battle yet) — Gabby says they came looking for Speedwell's rumored Gym Leader, found no structure resembling a Gym in town, and locals fought them off because they don't take kindly to media.
+- **Upper Red-Roof Family House `(41, 24)`:** Grandmother warns her fretful grandson (*"nieto"*) whose uncle passed away will be driven mad by a **`Nicto`** if he can't accept it; Wife says her *"cariño"* keeps visiting **Glittering Grotto** at night to gaze into the **`Kodaismos`** (*"Trying to warp or erase such painful memories can only lead to trouble..."*); Husband saw a spectral flash in the brush **Southwise** that turned out to be a will-o-wisp from a wild **`Scaypalm`**.
+- **Upper NE Blue House `(54, 25)`:** Retired desk worker turned Luchador + pet Puddipup.
+- **Middle Pink House West `(22, 35)`:** Luchador mentions people heading into the dunes to see **`Xatu`** for fortunes.
+- **Middle Pink House East `(29, 35)`:** Luchador loves **`Laikosmo`** (moonlight in the dunes); snake charmer tried charming Slithoom by West gate.
+- **Middle Blue House `(35, 35)`:** **Rollout Move Tutor** (Donphan racer — declined for now).
 - **Middle-East Blue Adobe House `(44, 34)`:** Wife mentions husband going to the Saloon on Saturdays bragging about his "six-shooter Donphan"; grandmother misses Donphan trumpeting in the mornings.
-- **Unexplored Adobe Houses / Spots:** `(31, 49)`, `(32, 56)`.
-- **Yellow Apricorn Tree:** Spotted peeking behind the Luchador Dojo roof around `(40, 44)`.
+- **Lower Blue Adobe House `(32, 56)`:** Wife met her purple-suited husband from **South Edelweiss** when he worked on the Speedwell–Edelweiss supply line. Husband explains Edelweiss imports jewels/minerals from **mines run in Speedwell** via **Sand Bandit caravans** in exchange for hard-to-source desert goods (medicines, fabric); tensions between the Sand Bandits and the gangsters running Edelweiss's jewel operation are high, *"but we need the trade to survive, so no one ever really says nothin'."*
+- **Unexplored Adobe Houses / Spots:** `(31, 49)`.
+- **Behind Luchador Dojo roof `(40, 44)`:** Verified overworld **Cacnea** (not a Yellow Apricorn tree).
 
 ## Exits
 - **West `(1, 27)`:** Back to Route 9 (Athantoan Desert).
