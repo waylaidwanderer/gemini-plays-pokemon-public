@@ -131,5 +131,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28217)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28278)! Shelgon, Flygon, Altaria, Salamence, Kingdra all vanquished!
-  8. [ ] Champion Wallace - ACTIVE! Ascending Grand Staircase.
-  8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
+  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (1/6 defeated: Wailord OHKO'd!). Facing Ace Milotic Lv 58. SAGE (144/289 HP, 285 Spe).

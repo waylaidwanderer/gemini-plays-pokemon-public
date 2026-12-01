@@ -441,8 +441,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28217)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28278)! Shelgon, Flygon, Altaria, Salamence, Kingdra all vanquished!
-  8. [ ] Champion Wallace - ACTIVE! Ascending Grand Staircase.
-  8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
+  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (1/6 defeated: Wailord OHKO'd!). Facing Ace Milotic Lv 58. SAGE (144/289 HP, 285 Spe).
 
 
 <hr>
@@ -5114,10 +5113,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Drake defeated (+¥5,500, Cash: ¥21,246). SAGE (144/289 HP, 285 Spe). 8 Revives in Bag. Advancing to Champion Wallace!
+- Status: Attempt 22 Active! Champion Wallace (1/6 defeated: Wailord OHKO'd!). SAGE (144/289 HP, 285 Spe) facing Ace Milotic Lv 58. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived, Full Atk/Spe!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (10/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20), Quick Attack (25/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived, Full Atk/Spe!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20), Quick Attack (25/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Sacrificial Anchor! HP: 0/49. Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). Status: FNT (Absorbed Dragon Claw for Sacrificial Revive).
@@ -5145,7 +5144,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 22, Turn 28216)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 22, Turn 28278)!
-    - [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (Attempt 22). SAGE Lv 97 (144/289 HP, 285 Spe), 8 Revives in Bag, 2 live anchors.
+    - [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (1/6 defeated: Wailord OHKO'd!). SAGE (144/289 HP) facing Ace Milotic Lv 58. 8 Revives in Bag.
 
 ## Engine / Harness Mechanics Verified
 - Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP (SAGE currently at 112/289 HP).
