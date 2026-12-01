@@ -428,6 +428,7 @@
 - **Cacnea** (Grass, Lv. 13–15; pink-flower color variant seen turns 2251, 2290 in deep desert sand on Route 9).
 - **Anolite** (Normal, Lv. 12; seen turn 2263 in upper desert sand).
 - **Scorpel** (#119, Bug — Razor Pokémon, Lv. 13; caught **Serket**♀ on turn 2303 in deep desert sand on Route 9).
+- **Trapinch** (#112, Ground — Ant Pit Pokémon, Lv. 12; caught **Tiamat**♀ [Arena Trap!] in Great Ball on turn 2465 in deep desert sand at `(54, 30)`).
 
 
 <hr>
