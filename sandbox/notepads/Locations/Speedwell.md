@@ -27,7 +27,7 @@
 - **Middle Blue House `(35, 35)`:** **Rollout Move Tutor** (Donphan racer — declined for now).
 - **Middle-East Blue Adobe House `(44, 34)`:** Wife mentions husband going to the Saloon on Saturdays bragging about his "six-shooter Donphan"; grandmother misses Donphan trumpeting in the mornings.
 - **Lower Blue Adobe House `(32, 56)`:** Wife met her purple-suited husband from **South Edelweiss** when he worked on the Speedwell–Edelweiss supply line. Husband explains Edelweiss imports jewels/minerals from **mines run in Speedwell** via **Sand Bandit caravans** in exchange for hard-to-source desert goods (medicines, fabric); tensions between the Sand Bandits and the gangsters running Edelweiss's jewel operation are high, *"but we need the trade to survive, so no one ever really says nothin'."*
-- **Unexplored Adobe Houses / Spots:** `(31, 49)`.
+- **Middle-West Blue Adobe House `(31, 49)`:** **In-Game Trade!** Young woman found a baby **`Tangtrip`** (beta baby Tangela!) growing in a shipped potted plant; it hates the desert sun, so she offers to trade **`Tangtrip`** for a **`Cacnea`**!
 - **Behind Luchador Dojo roof `(40, 44)`:** Verified overworld **Cacnea** (not a Yellow Apricorn tree).
 
 ## Exits
