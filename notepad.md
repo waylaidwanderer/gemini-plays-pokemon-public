@@ -470,7 +470,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Glalie #1 reduced to ~10% red HP by Facade. SAGE at 74/292 HP (Overgrow active).
      - Glacia burned Full Restore #2 on Glalie #1 (0 Full Restores remaining for Glacia!).
      - Glalie #1 KO'd by Facade (13/20 PP)! SAGE at 74/292 HP (Overgrow active).
-     - Glacia sending in her final Pokémon: Glalie #2 Lv 52!
+     - Glalie #2 Lv 52 dropped to ~15% red HP by Facade (12/20 PP)! Glacia has 0 Full Restores.
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
 
@@ -5147,7 +5147,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 23 Active! Room 3 Glacia in battle: 4 of 5 Pokémon DEFEATED (Sealeo #1, Sealeo #2, Walrein, Glalie #1)! Glacia sending in her final Pokémon: Glalie #2 Lv 52. SAGE Lv 98 active at 74/292 HP (Overgrow active!). 13 Revives remaining.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 74/292 (Overgrow active!), Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (13/20, 70 BP), Quick Attack (29/30).
+1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 74/292 (Overgrow active!), Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (12/20, 70 BP), Quick Attack (29/30).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK.
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.

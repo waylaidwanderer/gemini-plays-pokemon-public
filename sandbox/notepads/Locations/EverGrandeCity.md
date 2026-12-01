@@ -160,6 +160,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Glalie #1 reduced to ~10% red HP by Facade. SAGE at 74/292 HP (Overgrow active).
      - Glacia burned Full Restore #2 on Glalie #1 (0 Full Restores remaining for Glacia!).
      - Glalie #1 KO'd by Facade (13/20 PP)! SAGE at 74/292 HP (Overgrow active).
-     - Glacia sending in her final Pokémon: Glalie #2 Lv 52!
+     - Glalie #2 Lv 52 dropped to ~15% red HP by Facade (12/20 PP)! Glacia has 0 Full Restores.
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
