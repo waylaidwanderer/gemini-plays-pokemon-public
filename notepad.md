@@ -468,7 +468,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Sealeo #2 KO'd by critical STAB Bullet Seed!
      - Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed!
      - Glalie #1 reduced to ~10% red HP by Facade. SAGE at 74/292 HP (Overgrow active).
-     - Finishing Glalie #1 with priority Quick Attack.
+     - Glacia burned Full Restore #2 on Glalie #1 (0 Full Restores remaining for Glacia!). SAGE at 74/292 HP.
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
 
@@ -5176,7 +5176,8 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
-- Glacia Full Restore #1 Depletion (Turn 28415 Discovery): Glacia used Full Restore #1 on Sealeo #2 at critical red HP (~5%), restoring it to full HP and forfeiting its attack for the turn. Glacia has only 1 Full Restore remaining in reserve for her Glalies.
+- Glacia Full Restore #1 Depletion (Turn 28415 Discovery): Glacia used Full Restore #1 on Sealeo #2 at critical red HP (~5%), restoring it to full HP and forfeiting its attack for the turn.
+- Glacia Full Restore #2 Depletion (Turn 28449 Discovery): Glacia used her second and FINAL Full Restore on Glalie #1 at critical red HP (~10%), restoring it to full HP and forfeiting its attack for the turn. Glacia has ZERO Full Restores remaining for the rest of the battle.
 - Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP.
 - Wallace Full Restore #1 on Tentacruel in Attempt 22 (Turn 28308 Discovery): Wallace used Full Restore #1 on Tentacruel Lv 55 at critical red HP (~10%), restoring Tentacruel to full HP and forfeiting Tentacruel's attack for the turn. Wallace has only 1 Full Restore remaining in reserve.
 - Drake Defeat & Sacrificial Revive Intimidate Reset Proof in Attempt 22 (Turn 28222-28278): Shelgon, Flygon, Altaria, Salamence, and Kingdra defeated. Sacrificial Revives via Lilz and Cobalu allowed SAGE to re-enter twice with stat debuffs wiped. Salamence Intimidate reset to 0 Attack debuff, allowing 117+ damage Facade to destroy Salamence. Kingdra finished with Quick Attack priority. All 4 Elite Four members conquered!
