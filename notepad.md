@@ -423,6 +423,7 @@
 - **Luchador El Ratto `(57, 54)`** (defeated turn 2366, southern half of canyon double-gate): Gooslett♂ Lv. 18.
 - **Luchador El Gato `(57, 49)`** (defeated turn 2391, northern half of canyon double-gate): Kotora♂ Lv. 18.
 - **Spelunker Medalo `(62, 38)`** (defeated turn 2437, north of trail post `(63, 46)`): Ayotoglo♀ Lv. 17, Roggenrola♀ Lv. 17.
+- **Sand Bandit César `(47, 31)`** (defeated turn 2488, guarding path near wrecked wagon): Cacnea♂ Lv. 17, Scaypalm♀ Lv. 18 (Bug/Fire flamethrower-tail scorpion!).
 
 ## Wild Encounters
 - **Slithoom** (#107, Ground — Potdweller Pokémon, Lv. 14; caught **Djinn**♂ on turn 2244 in deep desert sand on upper terrace `~(14, 18)`).
