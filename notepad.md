@@ -5183,5 +5183,8 @@ A large meteorological research institute located in northern Route 119 beside t
 - League Mart 7-Revive Purchase Protocol (Turn 28325 Proof): Interacting across counter at (16, 4): A -> B (dismiss Welcome!) -> A (BUY). Navigate Down x5 to Revive (Row 6) -> A. Set quantity to 7 via Up x6 (from x01 to x07). A -> wait 1500ms -> A (confirm ¥10,500) -> B x3 to exit.
 - Phoebe Full Restore #1 on Dusclops in Attempt 23 (Turn 28360 Discovery): Phoebe used Full Restore #1 on Dusclops Lv 51 at critical red HP (~10%), restoring Dusclops to full HP and forfeiting Dusclops's attack for the turn. Phoebe has only 1 Full Restore remaining in reserve (for Sableye).
 - Level 98 SAGE Stat Verification (Turn 28366-28367 Discovery): SAGE reached Level 98 upon defeating Phoebe's Banette #1! Max HP 292 (+3), Atk 218 (+2), Def 158 (+2), SpA 238 (+3), SpD 213 (+2), Spe 288 (+3). Overgrow threshold is <= 97 HP.
+- Move Selection Clamping for Slot 3 (Facade) (Turn 28383-28385 Proof): Pressing Down then Left on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 3 (bottom-left, Facade) from any starting slot.
+- Forced Replacement Switch Menu Protocol (Turn 28388 Proof): On the forced switch screen ("Choose a POKéMON."), pressing Right from Left Box moves to Row 1 (Lilz), Down moves to Row 2 (Cipher). Pressing A opens the mini-menu with SEND OUT / SUMMARY / CANCEL (cursor on SEND OUT). Pressing A confirms SEND OUT.
+- Fainting Clears Status Conditions: SAGE fainted to Blizzard from Sealeo Lv 52, which completely removed SAGE's Burn status condition. Reviving SAGE restores SAGE to 146/292 HP (50%) with NO status debuff.
 
 <hr>
