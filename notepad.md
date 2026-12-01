@@ -5137,7 +5137,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 99) - 38/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (4/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
+1. SAGE (Sceptile ♂, Level 99) - 38/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (3/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
@@ -5208,6 +5208,8 @@ A large meteorological research institute located in northern Route 119 beside t
 
 - Ludicolo Defeat in Attempt 23 (Turn 28570 Proof): SAGE struck Ludicolo Lv 56 with priority Quick Attack, dealing fatal damage to its remaining ~5% HP and KOing it! SAGE took zero damage, remaining at 38/295 HP with Overgrow active! 4 of Wallace's 6 Pokémon are defeated!
 - Level 99 SAGE Stat Verification (Turn 28570 Discovery): SAGE reached Level 99 upon defeating Ludicolo! Max HP 295 (+3), Atk 221 (+3), Def 160 (+2), SpA 240 (+2), SpD 215 (+2), Spe 291 (+3). Overgrow threshold is <= 98 HP. SAGE has 38/295 HP, keeping Overgrow fully active!
+
+- Whiscash Quad Weakness OHKO Mechanics (Turn 28572 Proof): Whiscash Lv 56 (Water/Ground) has a 4.0x quadruple weakness to Grass. SAGE Lv 99 with 240 SpA, STAB (1.5x), and Overgrow (1.5x) delivers 9.0x total damage multiplier with Bullet Seed (~110-125 damage per seed), guaranteeing an instant 1-turn OHKO!
 
 
 <hr>
