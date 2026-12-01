@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Room 4 (Drake): Shelgon, Flygon, Altaria, Salamence DEFEATED! Facing final Kingdra Lv 53. SAGE (144/289 HP, 285 Spe, 216 Atk). 8 Revives in Bag.
+- Status: Attempt 22 Active! ALL 4 ELITE FOUR MEMBERS DEFEATED! Drake defeated (+¥5,500, Cash: ¥21,246). SAGE (144/289 HP, 285 Spe). 8 Revives in Bag. Advancing to Champion Wallace!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived, Full Atk/Spe!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20), Quick Attack (26/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived, Full Atk/Spe!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (11/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20), Quick Attack (25/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Sacrificial Anchor! HP: 0/49. Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). Status: FNT (Absorbed Dragon Claw for Sacrificial Revive).
@@ -22,7 +22,7 @@
 - Revive x8 (8 remaining for Attempt 22!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥15,746 (won ¥5,300 from Glacia)
+- Money: ¥21,246 (won ¥5,500 from Drake)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -33,7 +33,7 @@
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Attempt 22, Turn 28171)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 22, Turn 28216)!
-    - [ ] Elite Four Member #4 Drake
+    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 22, Turn 28278)!
     - [ ] Champion Wallace
 
 ## Engine / Harness Mechanics Verified

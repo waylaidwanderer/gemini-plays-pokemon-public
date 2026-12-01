@@ -130,5 +130,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28217)!
-  7. [ ] Elite Four Member #4 Drake - Active! (Room 4): Shelgon, Flygon, Altaria, Salamence DEFEATED. Final Kingdra Lv 53 active! SAGE striking with Facade.
+  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28278)! Shelgon, Flygon, Altaria, Salamence, Kingdra all vanquished!
+  8. [ ] Champion Wallace - ACTIVE! Ascending Grand Staircase.
   8. [ ] Champion Wallace DEFEATED -> Hall of Fame!
