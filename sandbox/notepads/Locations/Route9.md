@@ -13,7 +13,7 @@
 - `(38..41, 30..31)` Wrecked covered caravan wagon with a **Nugget** at `(38, 32)` (collected turn 2498; Secret Base hole at `(42, 29)`).
 - `(60, 31)` **Red Apricorn Tree** (harvested turn 2442; regrows daily at midnight).
 - `(60, 49)` **Desert Payphone** (costs ₽50 to call Big Bro — EarthBound-style call with story advice, Pokédex rating, and save prompt! Big Bro revealed a welcoming little community called **Speedwell** is very close to Route 9 to recuperate, AND mentioned a rumored secret **pink Stardust valley** deep in the desert where a star once fell with rare Pokémon!).
-- `(66, 50)` **Rumbling Eastern Desert Warning Trigger:** Walking east past the stairs `(64..65, 49)` triggers *"The ground underneath your feet is rumbling fiercely. As the wind quiets, you hear a faint hum beneath the sands. Are you sure you want to continue?"* — return here at full HP after healing in Speedwell!
+- `(66, 50..51)` **Boss Ontomb Lv. 20 (Overworld Desert Boss):** Walking east past stairs `(64..65, 49)` triggers *"The ground underneath your feet is rumbling fiercely..."*; confirming Yes causes colossal living pyramid **Boss Ontomb** (Ground/Ghost or Rock/Ghost — weak to Water & Ghost, summons Sandstorm, knows `Sand Tomb`) to erupt! Defeated turn 2525 by Shellie solo (clutch crit `Water Pulse`!); Ontomb retreated east, clearing the sandstorm and opening the road east to **Speedwell**.
 
 ## Trainers
 - **SnakeCharmer Raj `(21, 26..29)`** (defeated turn 2276): Slithoom♀ Lv. 18 (pure Ground; OHKO'd by Shellie's Water Pulse).
