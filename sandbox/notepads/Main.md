@@ -6,7 +6,7 @@
 - Status: Attempt 23 Active! Room 4 Drake in battle! Facing Shelgon Lv 52. SAGE Lv 98 (74/292 HP, Overgrow active!). 13 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 39/292 (Overgrow active!), Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (10/20, 70 BP), Quick Attack (28/30).
+1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 39/292 (Overgrow active!), Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (10/20, 70 BP), Quick Attack (28/30).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK.
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
@@ -37,6 +37,7 @@
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
+- Drake Shelgon Protect & Double-Edge Mechanics (Turn 28471-28474 Proof): Shelgon Lv 52 opens with Protect (+3 priority). On turn 2, Shelgon attacks with Double-Edge (deals ~35 physical damage to SAGE Lv 98 with 158 Def, taking 1/3 recoil damage). SAGE survives at 39/292 HP (Overgrow active) and finishes Shelgon with +1 priority Quick Attack.
 - Glacia Clean Sweep in Attempt 23 (Turn 28383-28459 Proof): Sealeo #1 KO'd by Facade. Sealeo #2 damaged by Facade; SAGE revived to 146 HP via Cipher sacrificial anchor; Sealeo #2 KO'd by Bullet Seed. Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed. Glalie #1 KO'd by Facade after surviving Full Restore. Glalie #2 Lv 52 OHKO'd by critical hit Facade! Glacia defeated, earning ¥5,300 prize money.
 - Glacia Full Restore #1 Depletion (Turn 28415 Discovery): Glacia used Full Restore #1 on Sealeo #2 at critical red HP (~5%), restoring it to full HP and forfeiting its attack for the turn.
 - Glacia Full Restore #2 Depletion (Turn 28449 Discovery): Glacia used her second and FINAL Full Restore on Glalie #1 at critical red HP (~10%), restoring it to full HP and forfeiting its attack for the turn. Glacia has ZERO Full Restores remaining for the rest of the battle.
