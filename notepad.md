@@ -5116,7 +5116,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 22 Active! Champion Wallace (2/6 defeated: Wailord & Ace Milotic DEFEATED!). SAGE (90/289 HP, Overgrow Active!). Facing #3 Tentacruel Lv 55. 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 90/289 (Overgrow Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (25/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 90/289 (Overgrow Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (24/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Sacrificial Anchor! HP: 0/49. Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). Status: FNT (Absorbed Dragon Claw for Sacrificial Revive).
