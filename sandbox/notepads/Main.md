@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Purchased 7 Revives (14 Revives in Bag!). SAGE Lv 97 (289/289 HP, full PP). Walking to Gate (9, 1) to launch Attempt 23!
+- Status: Attempt 23 Active! 14 Revives in Bag. SAGE Lv 97 (289/289 HP, full PP). Ascending Grand Staircase to Room 1 (Sidney)!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 289/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).

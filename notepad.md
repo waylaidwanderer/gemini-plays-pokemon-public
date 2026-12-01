@@ -457,8 +457,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Progression:
   1. [ ] Enter Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
-  3. [ ] Pass through Gate (9, 1) and launch Attempt 23!
-  4. [ ] Defeat Elite Four Sidney (Room 1).
+  3. [x] Passed through Gate (9, 1) and launched Attempt 23!
+  4. [ ] Elite Four Member #1 Sidney (Room 1) - ACTIVE!
   5. [ ] Defeat Elite Four Phoebe (Room 2).
   6. [ ] Defeat Elite Four Glacia (Room 3).
   7. [ ] Defeat Elite Four Drake (Room 4).
@@ -5134,7 +5134,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Purchased 7 Revives (14 Revives in Bag!). SAGE Lv 97 (289/289 HP, full PP). Walking to Gate (9, 1) to launch Attempt 23!
+- Status: Attempt 23 Active! 14 Revives in Bag. SAGE Lv 97 (289/289 HP, full PP). Ascending Grand Staircase to Room 1 (Sidney)!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 289/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).

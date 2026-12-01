@@ -147,8 +147,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Progression:
   1. [ ] Enter Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
-  3. [ ] Pass through Gate (9, 1) and launch Attempt 23!
-  4. [ ] Defeat Elite Four Sidney (Room 1).
+  3. [x] Passed through Gate (9, 1) and launched Attempt 23!
+  4. [ ] Elite Four Member #1 Sidney (Room 1) - ACTIVE!
   5. [ ] Defeat Elite Four Phoebe (Room 2).
   6. [ ] Defeat Elite Four Glacia (Room 3).
   7. [ ] Defeat Elite Four Drake (Room 4).
