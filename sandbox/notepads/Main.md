@@ -3,14 +3,14 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Champion Wallace (2/6 defeated: Wailord & Ace Milotic DEFEATED!). Tentacruel at ~15% HP. Mochi Lv 11 active for Sacrificial Revive! 8 Revives in Bag.
+- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). Wallace burned Full Restore #1 on Tentacruel. SAGE revived to 144 HP! Mochi absorbing attack. 7 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 0/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: FNT (Sacrificial Revive target).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Reserve, ready to enter!).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Sacrificial Anchor! HP: 0/49. Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). Status: FNT (Absorbed Dragon Claw for Sacrificial Revive).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
+5. MOCHI (Wynaut ♂, Level 11) - Sacrificial Anchor! Moves: Splash, Charm, Encore. HP: 0/42. Status: FNT (Absorbed Ice Beam for Sacrificial Revive).
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK (100% Restored!).
 
 ## Bag Highlights
@@ -136,3 +136,4 @@
 - Drake Post-Battle Dialogue Delimitation (Turn 28279-28280 Discovery): Drake's post-battle victory speech consists of 4 sequential text boxes before overworld control returns. Must be fully cleared with B before directional inputs execute.
 - Champion Wallace Battle Progression in Attempt 22 (Turn 28285-28301): Wailord Lv 57 OHKO'd by Bullet Seed. Ace Milotic Lv 58 2HKO'd by Bullet Seed (Ice Beam dealt 54 dmg, triggering Overgrow). Tentacruel Lv 55 dropped to ~15% HP by Quick Attack. SAGE fainted to Sludge Bomb. Sacrificial Revive initiated via Mochi Lv 11.
 - Move PP Status at Wallace (Turn 28296 Discovery): Facade exhausted (0/20 PP), Aerial Ace (0/20 PP). Active moves: Bullet Seed (8/30 PP), Quick Attack (23/30 PP).
+- Wallace Full Restore #1 on Tentacruel in Attempt 22 (Turn 28308 Discovery): Wallace used Full Restore #1 on Tentacruel Lv 55 at critical red HP (~10%), restoring Tentacruel to full HP and forfeiting Tentacruel's attack for the turn. Wallace has only 1 Full Restore remaining in reserve.
