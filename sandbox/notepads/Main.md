@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 2: Elite Four Phoebe (1/5 defeated: Dusclops Lv 48 OHKO'd). Dusclops Lv 51 at ~15% HP. SAGE (195/289 HP) striking with Bullet Seed to finish Dusclops! 14 Revives in Bag.
+- Status: Attempt 23 Active! Room 2: Elite Four Phoebe (2/5 defeated: both Dusclops DEFEATED!). SAGE (195/289 HP) facing Banette #1. 14 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 195/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (18/30), Aerial Ace (18/20), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
