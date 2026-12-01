@@ -79,8 +79,8 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv22, Turn 2461):** HP 59/59 | Atk 26 | Def 33 | SpA 35 | SpD 36 | Spe 26
-- **Current Moves (FULL 4 SLOTS — `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
+- **Stats (Lv23, Verified Turn 2899):** HP 61/61 | Atk 28 | Def 34 | SpA 37 | SpD 37 | Spe 28
+- **Current Moves (FULL 4 SLOTS — **`Chatter` [Flying, Special, 60 BP, 100% Acc, 20 PP, 50% Confuse — skipped Lv23, Turn 2901!]**, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Rock Smash` (Fighting, Physical, **50 BP** [buffed in Monomyth!], 100% Acc, 15 PP — may lower foe Defense `-1`; taught via `HM05` on Turn 2670 over `Mud-Slap`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
   - `Pluck` (Flying, Physical, 60 BP, 100% Acc, 20 PP — STAB + `Sharp Beak` & **steals/eats foe's held Berry!** Learned Lv16 on Turn 1221 over `Peck`!)
