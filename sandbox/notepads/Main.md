@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Concluded Attempt 22 at Champion Wallace (Tentacruel ~10% HP). SAGE Lv 97 & party 100% restored upon whiteout. Cash: ¥10,623. Purchasing 7 Revives at lobby Mart (14 Revives in Bag for Attempt 23!).
+- Status: Attempt 23 Active! Purchased 7 Revives (14 Revives in Bag!). SAGE Lv 97 (289/289 HP, full PP). Walking to Gate (9, 1) to launch Attempt 23!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 289/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
@@ -19,10 +19,10 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0
 - Ultra Ball x0
-- Revive x7 (purchasing 7 more -> 14 for Attempt 23!)
+- Revive x14 (14 Revives in Bag for Attempt 23!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥10,623 (funds 7 Revives at ¥1,500 each)
+- Money: ¥123 (spent ¥10,500 on 7 Revives)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)

@@ -146,7 +146,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Status: Attempt 23 Active! Respawned at Pokémon League. Purchasing 7 Revives at Mart counter (16, 4) -> 14 Revives total in Bag! SAGE Lv 97 (289/289 HP, full PP). Ready to sweep the League and enter the Hall of Fame!
 - Progression:
   1. [ ] Enter Pokémon League Lobby.
-  2. [ ] Purchase 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
+  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
   3. [ ] Pass through Gate (9, 1) and launch Attempt 23!
   4. [ ] Defeat Elite Four Sidney (Room 1).
   5. [ ] Defeat Elite Four Phoebe (Room 2).
