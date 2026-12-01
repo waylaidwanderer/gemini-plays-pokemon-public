@@ -6,7 +6,7 @@
 - Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 99) - 148/295 HP (restored via Revive). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (2/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
+1. SAGE (Sceptile ♂, Level 99) - 89/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (1/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
@@ -87,3 +87,5 @@
 - Gyarados Hyper Beam Recharge Opportunity (Turn 28576 Discovery): Gyarados Lv 56 used Hyper Beam to faint SAGE (38 HP). Because Hyper Beam requires a recharge turn, Gyarados is 100% immobilized and cannot act on the following turn! Sending in GUAVA (Tropius Lv 30, 101/101 HP) to execute a safe Revive on SAGE, resetting SAGE's Intimidate debuff and restoring SAGE to 148 clean HP!
 
 - Gyarados Recharge Revive Execution (Turn 28578 Proof): During Gyarados's Hyper Beam recharge turn, GUAVA opened Bag and used Revive on SAGE in Row 5. SAGE was restored to 148/295 HP (50% max HP) with all Intimidate stat drops wiped to zero! Gyarados executed its recharge turn, dealing 0 damage.
+
+- Champion Wallace Final Turn (Turn 28580 Discovery): SAGE switched in and tanked Gyarados's Hyper Beam at 89/295 HP, fully activating Overgrow (<= 98 HP) with clean status! Gyarados is locked in recharge on Turn 28580. SAGE outspeeds (291 Spe vs 110 Spe) and attacks with Overgrow STAB Bullet Seed for the Championship victory!
