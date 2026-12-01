@@ -3,12 +3,12 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 3 Glacia in battle: Sealeo #1 KO'd, Sealeo #2 at ~5% HP. SAGE Lv 98 restoring to 146/292 HP via Revive (Burn cleared!), Cipher Lv 17 active on field. 13 Revives remaining.
+- Status: Attempt 23 Active! Room 3 Glacia in battle: Sealeo #1 & #2 DEFEATED! Glacia sending in Glalie. SAGE Lv 98 active at 128/292 HP (clean status). 13 Revives remaining.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restoring via Revive), Status: OK (Burn cured!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (15/20, 70 BP), Quick Attack (30/30).
+1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 128/292, Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (10/30), Aerial Ace (0/20 - Grudge absorbed), Facade (15/20, 70 BP), Quick Attack (30/30).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK.
-3. CIPHER (Kadabra ♂, Level 17) - Active Sacrificial Anchor on field! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25).
+3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
 5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK.
 6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK.
