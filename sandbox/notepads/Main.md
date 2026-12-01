@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon KO'd, Flygon at ~25% HP. SAGE fainted; Lilz deployed as sacrificial anchor to execute Revive (13 Revives in Bag).
+- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon KO'd, Flygon at ~25% HP. SAGE restored to 146/292 HP via Sacrificial Revive! 12 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 0/292 HP (FNT). Ready for Sacrificial Revive! Status: FNT. Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (10/20, 70 BP), Quick Attack (28/30).
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (10/20, 70 BP), Quick Attack (28/30).
 2. LILZ (Lombre ♀, Level 30) - Active Sacrificial Anchor on field! HP: 85/85. Status: OK.
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0
 - Ultra Ball x0
-- Revive x13 (1 used to revive SAGE during Glacia)
+- Revive x12 (2 used: 1 Glacia, 1 Drake Flygon)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥15,423 (won ¥5,100 from Phoebe, ¥5,300 from Glacia)
