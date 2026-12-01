@@ -18,16 +18,10 @@
   2. **Luchador Fuegogreste:** **Pogonuva** Lv. 18 (Fire/Dragon, neutral to Water, knows Fire Spin/Sand Attack), Meditite Lv. 19 (Fire Punch/Detect/Confusion).
   3. **Luchador Remolarena:** Trapinch Lv. 18, Mankey Lv. 20 (Swagger/Seismic Toss), Ayotoglo Lv. 18.
   - **Reward:** **SafetyGoggles** (Battle Items pocket) + welcomed into the lucha clan! (Vulcan evolved into **Growlithe** Lv. 20; Shellie Lv. 23 learned **AncientPower**!)
-- **Speedwell BANK `(44, 55)`:** Unexplored (waiting until healed).
-- **Upper Red-Roof Family House `(41, 24)`:** Visited (turns 2586–2597).
-  - **Grandmother:** Talks about her fretful grandson (*"nieto"*) whose uncle was like a mentor; warns *"If he can't come to acceptance, a Nicto's gonna come and drive him mad."*
-  - **Wife:** Says her *"cariño"* keeps wandering off to the **grotto** (**Glittering Grotto**) at night to gaze into the **Kodaismos**, warning *"Trying to warp or erase such painful memories can only lead to trouble..."*
-  - **Husband/Grandson:** Saw a spectral flash from the brush **Southwise** with his Phanpy last night; thought it was a phantom from the crypt shaming his old tío, *"But it's just a will-o-wisp from a pesky lil' Scaypalm!"* (Hint: wild **Scaypalm** in brush south of Speedwell, possibly at night!)
-- **Upper Northeast Blue Adobe House `(54, 25)`:** Visited (turns 2600–2605). Retired desk-worker turned Luchador + his pet **Puddipup** (flavor dialogue).
-- **Middle Pink Adobe House West `(22, 35)`:** Luchador mentions people heading out to the dunes to see the **Xatu** for fortunes.
-- **Middle Pink Adobe House East `(29, 35)`:** Orange-masked Luchador loves **Laikosmo** (moonlight in the dunes); snake charmer tried charming **Slithoom** by the West gate.
-- **Middle Blue Adobe House `(35, 35)`:** **Rollout Move Tutor** (Donphan racer).
-- **Unexplored Adobe Houses / Spots:** `(44, 34)`, `(31, 49)`, `(32, 56)`, plus **Interviewers Gabby & Ty** at `(37..38, 25)`.
+- **Speedwell BANK `(44, 55)`:** Actually Speedwell's **Post Office** (trainer profile / shareable Secret Base code `AY?Ok1!A-t1ffEMPW-jMQKT!mA` set up on turn 2804; same clerk as Catsear Post Office).
+- **Reporters Gabby & Ty `(37..38, 25)`:** Story dialogue (not a battle yet) — Gabby says they came looking for Speedwell's rumored Gym Leader, found no structure resembling a Gym in town, and locals fought them off because they don't take kindly to media.
+- **Middle-East Blue Adobe House `(44, 34)`:** Wife mentions husband going to the Saloon on Saturdays bragging about his "six-shooter Donphan"; grandmother misses Donphan trumpeting in the mornings.
+- **Unexplored Adobe Houses / Spots:** `(31, 49)`, `(32, 56)`.
 - **Yellow Apricorn Tree:** Spotted peeking behind the Luchador Dojo roof around `(40, 44)`.
 
 ## Exits
