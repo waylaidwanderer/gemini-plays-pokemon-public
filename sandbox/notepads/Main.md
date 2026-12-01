@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 2: Elite Four Phoebe. SAGE Lv 97 (248/289 HP, 285 Spe). 14 Revives in Bag, 5 live anchors. Approaching Phoebe at (6, 5)!
+- Status: Attempt 23 Active! Room 2: Elite Four Phoebe - BATTLE INITIATED! SAGE Lv 97 (248/289 HP), 14 Revives in Bag, 5 live anchors.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 248/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (28/30), Aerial Ace (18/20), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
