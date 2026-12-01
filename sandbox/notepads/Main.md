@@ -6,12 +6,12 @@
 - Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean, Intimidate reset!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20, 70 BP), Quick Attack (27/30).
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Sacrificial Revive). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (4/30), Aerial Ace (0/20), Facade (1/20), Quick Attack (26/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK.
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK.
+5. MOCHI (Wynaut ♂, Level 11) - FNT (0/42 HP). Sacrificial anchor successfully absorbed Ice Beam!
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK. (LIVE ANCHOR!)
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0
 - Ultra Ball x0
-- Revive x11 (3 used: 1 Glacia, 1 Flygon, 1 Salamence)
+- Revive x10 (4 used: 1 Glacia, 1 Flygon, 1 Salamence, 1 Tentacruel)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥20,923 (won ¥5,100 from Phoebe, ¥5,300 from Glacia, ¥5,500 from Drake)
@@ -61,7 +61,7 @@
 - Level 98 SAGE Stat Verification (Turn 28366-28367 Discovery): SAGE reached Level 98 upon defeating Phoebe's Banette #1! Max HP 292 (+3), Atk 218 (+2), Def 158 (+2), SpA 238 (+3), SpD 213 (+2), Spe 288 (+3). Overgrow threshold is <= 97 HP.
 - Move Selection Clamping for Slot 3 (Facade) (Turn 28383-28385 Proof): Pressing Down then Left on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 3 (bottom-left, Facade) from any starting slot.
 - Fainting Clears Status Conditions: SAGE fainted to Blizzard from Sealeo Lv 52, which completely removed SAGE's Burn status condition. Reviving SAGE restores SAGE to 146/292 HP (50%) with NO status debuff.
-- In-Battle Bag Item Party Targeting Protocol (Turn 28406-28407 Proof): From active anchor in Left Box (Cipher), pressing Right moves cursor directly to Row 1 of Right Column (Lilz). From Row 1, pressing Down moves cursor directly to Row 2 (SAGE). Pressing A uses the Revive on SAGE.
+- In-Battle Bag Item Party Targeting: When active anchor uses Revive from Bag, fainted party members occupy relative order in right column; selecting the fainted ace restores 50% HP with clean status.
 - Wallace Full Restore #1 Depletion on Wailord in Attempt 23 (Turn 28539 Discovery): Wallace used Full Restore #1 on Wailord Lv 57 at critical red HP (~15%), restoring Wailord to full HP and forfeiting Wailord's attack for the turn. SAGE took zero damage (remains at 146/292 HP) and countered immediately with STAB Bullet Seed. Wallace has only ONE Full Restore remaining for the entire battle!
 - SAGE Overgrow Activation vs Champion Wallace (Turn 28543 Discovery): Milotic Lv 58 Ice Beam dealt 58 damage to SAGE Lv 98 with 213 SpD, reducing SAGE from 146 to 88/292 HP. Since 88 <= 97 HP, SAGE's Overgrow ability is fully active (1.5x power to STAB Grass moves), boosting Bullet Seed to 45 effective Base Power per seed against Water-types! Milotic consumed its Sitrus Berry (+30 HP, ~40% HP remaining). Overgrow Bullet Seed minimum 2-hit damage (~146+) guarantees a clean KO on Milotic.
 - Wallace Ace Milotic Defeat in Attempt 23 (Turn 28545 Proof): SAGE Lv 98 with Overgrow active struck first (288 Spe vs ~120 Spe) with STAB Bullet Seed. The attack landed a critical hit (Hit 2 times), completely draining Milotic's remaining ~40% HP to 0! SAGE took zero damage, remaining at 88/292 HP with Overgrow still active. Both of Champion Wallace's primary threats (Wailord Lv 57 and Ace Milotic Lv 58) are defeated! 4 Pokémon remain on Wallace's team.
