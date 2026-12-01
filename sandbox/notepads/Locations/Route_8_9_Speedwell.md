@@ -99,3 +99,4 @@
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
       - **`Woobat`** (`#133` Bat Pokémon, `Psychic / Flying`, caught ♂ Lv17 in `Friend Ball` at `(3, 11)` on Turns 2141–2149 -> **`Cupid`**).
       - **`Clefairy`** (`#140` Fairy Pokémon, `Fairy`, caught ♀ Lv16 in `Moon Ball` at `(20, 3)` on Turns 2165–2174 -> **`Selene`**; observed move: `Sing`).
+      - **`Hoshigaze`** (`#137` Celestial Pokémon, **`Rock / Fairy`**, `216.9 lbs.`, caught ♀ Lv18 in `Premier Ball` on B1F `(45, 11)` on Turns 2221–2228 -> **`Urania`**; observed move: `Rapid Spin`).

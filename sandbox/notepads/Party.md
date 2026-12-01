@@ -110,6 +110,7 @@
 - **Klaatu — Barada (♀, Lv18, `#135` Robed Pokémon):** **`Dark / Psychic`** (Original Fakemon controlled by `Nicto`; fast [>34 Spe at Lv18]; caught in a `Fast Ball` in Glittering Grotto `(32, 39)` on Turns 2084–2099; observed moves: `Psywave`, **`Instruct`**).
 - **Cupid — Woobat (♂, Lv17, `#133` Bat Pokémon):** **`Psychic / Flying`** (Caught in a `Friend Ball` [200 initial friendship for `Swoobat` evolution!] in Glittering Grotto `(3, 11)` on Turns 2141–2149).
 - **Selene — Clefairy (♀, Lv16, `#140` Fairy Pokémon):** **`Fairy`** (Caught in a `Moon Ball` in Glittering Grotto `(20, 3)` on Turns 2165–2174; observed move: `Sing`).
+- **Urania — Hoshigaze (♀, Lv18, `#137` Celestial Pokémon):** **`Rock / Fairy`** (`2'04"`, `216.9 lbs.` — Original crystal-carapace starlight tortoise Fakemon; caught first ball in a `Premier Ball` in Glittering Grotto B1F `(45, 11)` on Turns 2221–2228; observed move: `Rapid Spin`).
 
 
 

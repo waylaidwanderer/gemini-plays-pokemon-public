@@ -20,7 +20,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -529,6 +529,7 @@
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
       - **`Woobat`** (`#133` Bat Pokémon, `Psychic / Flying`, caught ♂ Lv17 in `Friend Ball` at `(3, 11)` on Turns 2141–2149 -> **`Cupid`**).
       - **`Clefairy`** (`#140` Fairy Pokémon, `Fairy`, caught ♀ Lv16 in `Moon Ball` at `(20, 3)` on Turns 2165–2174 -> **`Selene`**; observed move: `Sing`).
+      - **`Hoshigaze`** (`#137` Celestial Pokémon, **`Rock / Fairy`**, `216.9 lbs.`, caught ♀ Lv18 in `Premier Ball` on B1F `(45, 11)` on Turns 2221–2228 -> **`Urania`**; observed move: `Rapid Spin`).
 
 
 <hr>
@@ -749,6 +750,7 @@
 - **Klaatu — Barada (♀, Lv18, `#135` Robed Pokémon):** **`Dark / Psychic`** (Original Fakemon controlled by `Nicto`; fast [>34 Spe at Lv18]; caught in a `Fast Ball` in Glittering Grotto `(32, 39)` on Turns 2084–2099; observed moves: `Psywave`, **`Instruct`**).
 - **Cupid — Woobat (♂, Lv17, `#133` Bat Pokémon):** **`Psychic / Flying`** (Caught in a `Friend Ball` [200 initial friendship for `Swoobat` evolution!] in Glittering Grotto `(3, 11)` on Turns 2141–2149).
 - **Selene — Clefairy (♀, Lv16, `#140` Fairy Pokémon):** **`Fairy`** (Caught in a `Moon Ball` in Glittering Grotto `(20, 3)` on Turns 2165–2174; observed move: `Sing`).
+- **Urania — Hoshigaze (♀, Lv18, `#137` Celestial Pokémon):** **`Rock / Fairy`** (`2'04"`, `216.9 lbs.` — Original crystal-carapace starlight tortoise Fakemon; caught first ball in a `Premier Ball` in Glittering Grotto B1F `(45, 11)` on Turns 2221–2228; observed move: `Rapid Spin`).
 
 
 
