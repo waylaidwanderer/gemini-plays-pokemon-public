@@ -49,7 +49,7 @@
 - **Type:** `Grass / Psychic` (Verified Turn 1571 PokéDex — "Eyestalk Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
-- **Held Item:** None (`Cheri Berry` consumed curing `Ayotoglo`'s `Thunder Wave` at `La Casa de Lucha` on Turn 1991!)
+- **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
 - **Stats (Lv23 `Stalkern`, Verified Turn 2194):** HP 61/61 | Atk 28 | Def 35 | SpA 49 | SpD 44 | Spe 29
 - **Current Moves (FULL 4 SLOTS — `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
