@@ -516,6 +516,9 @@
 - Around `(19, 27)`, two **Sand Bandits** with a wooden wagon distracted a crowd with a fake "miracle shiny-changing tonic" supposedly from the overseas Pokémon HQ Lab while pickpocketing valuables before one fled north. The wagon bandit remained near `(19, 23)`. Locals mentioned **Santana**.
 
 ## Landmarks & Buildings
+- **Pokémon Saloon `(30, 25)`:** Speedwell's Pokémon Center/Inn + Drink Shop!
+  - **Upstairs Balcony (west stairs `(1, 12..8)`):** Free **Healing Beds** (interact from side of pillow tile, e.g. `(3, 4)` facing Right) + **PC** at `(2, 4)`.
+  - **Luchador Bartender `(9, 13)`:** Sells **Cacnea Juice** (₽200, 20 HP), **Sugar Skull** (₽700, cures all status), and **Sarsaparilla** (₽700, 60 HP — strictly better value than Super Potion!).
 - **Karl's Apricorn Craftshop `(17, 39)`:** Karl crafts Apricorn Balls **INSTANTLY** in bulk (quantity picker, zero wait time). Gave a free demonstration **Level Ball** and crafted `Red Apricorn x3` -> `Level Ball x3` (turn 2555–2558). Confirmed Speedwell has a Gym Leader.
 - **Luchador Dojo `(40, 48)`:** Interior holds 6 Luchadores around a wrestling ring (unexplored — stepped back out to heal first).
 - **Speedwell BANK `(44, 55)`:** Unexplored (waiting until healed).
