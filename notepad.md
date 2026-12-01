@@ -380,6 +380,7 @@
 - `(13, 31)` **Blue TM Ball** (uncollected — sits on raised ledge reached via Bike Bunny-Hop stones at `(18, 27..29)`).
 - `(31, 45)` **Super Potion** (collected turn 2196 behind southern pine trees via tall grass corridor at `x = 27`).
 - `(18, 53)` **PokéBall** (collected turn 2226, partially hidden in tall grass west of Girl Scout Jill).
+- `(16, 65)` **Guard Spec.** (collected turn 2232, reached by walking behind pine tree top at `(17, 65)` on the southwestern ridge overlooking the Athantoan Desert).
 
 ## Trainers
 - **Gangster Richard `(17, 24)`** (defeated turn 2103, ₽420, registered on **PokéNav Match Call**): Gooslett♂ Lv. 15 (`Quick Attack`), Venipede♂ Lv. 15 (`Protect`). Mentioned *"running information to the Bandits"*.
