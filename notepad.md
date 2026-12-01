@@ -467,7 +467,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbed Earthquake.
      - Flygon Lv 53 KO'd by priority Quick Attack! SAGE at 146/292 HP.
      - Altaria Lv 54 KO'd by Facade (8/20 PP)! SAGE at 146/292 HP.
-     - Drake sent out Ace Salamence Lv 55 (Intimidate active).
+     - Salamence Lv 55 chunked to ~60% HP by Facade. SAGE at 91/292 HP (Overgrow active).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
 
 
@@ -5140,10 +5140,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, and Altaria KO'd! Facing Ace Salamence Lv 55. SAGE active at 146/292 HP (-1 Atk from Intimidate). 12 Revives in Bag.
+- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria KO'd! Salamence at ~60% HP. SAGE active at 91/292 HP (Overgrow active!). 12 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (9/20, 70 BP), Quick Attack (27/30).
+1. SAGE (Sceptile ♂, Level 98) - 91/292 HP (Overgrow active!). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (9/20, 70 BP), Quick Attack (27/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
@@ -5174,6 +5174,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
+- Drake Salamence Flamethrower Damage (Turn 28501-28502 Discovery): Salamence Lv 55 Flamethrower deals exactly 55 damage to SAGE Lv 98 with 213 SpD (dropping SAGE from 146 to 91/292 HP, safely activating Overgrow <= 97 HP).
 - Drake Altaria Defeat Mechanics (Turn 28493-28496 Proof): Altaria opened with Dragon Dance (+1 Atk/Spe). SAGE (288 Spe) outspeeded even after Dragon Dance, cleanly 2HKOing Altaria with Facade (107 dmg on turn 1, ~58 dmg finishing blow on turn 2). SAGE took zero damage across both turns, remaining at 146/292 HP.
 - Drake Shelgon Protect & Double-Edge Mechanics (Turn 28471-28474 Proof): Shelgon Lv 52 opens with Protect (+3 priority). On turn 2, Shelgon attacks with Double-Edge (deals ~35 physical damage to SAGE Lv 98 with 158 Def, taking 1/3 recoil damage). SAGE survives at 39/292 HP (Overgrow active) and finishes Shelgon with +1 priority Quick Attack.
 - Glacia Clean Sweep in Attempt 23 (Turn 28383-28459 Proof): Sealeo #1 KO'd by Facade. Sealeo #2 damaged by Facade; SAGE revived to 146 HP via Cipher sacrificial anchor; Sealeo #2 KO'd by Bullet Seed. Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed. Glalie #1 KO'd by Facade after surviving Full Restore. Glalie #2 Lv 52 OHKO'd by critical hit Facade! Glacia defeated, earning ¥5,300 prize money.

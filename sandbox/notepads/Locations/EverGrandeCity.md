@@ -157,5 +157,5 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbed Earthquake.
      - Flygon Lv 53 KO'd by priority Quick Attack! SAGE at 146/292 HP.
      - Altaria Lv 54 KO'd by Facade (8/20 PP)! SAGE at 146/292 HP.
-     - Drake sent out Ace Salamence Lv 55 (Intimidate active).
+     - Salamence Lv 55 chunked to ~60% HP by Facade. SAGE at 91/292 HP (Overgrow active).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
