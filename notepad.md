@@ -413,7 +413,7 @@
 - `(9, 22)`, `(8, 26)`, `(15, 29)`, `(43, 25)`, & `(35, 37)` Grey cracked Rock Smash boulders (`(43, 25)` and `(35, 37)` both block eastern shortcuts beside solid dead tumbleweed bushes); also two Rock Smash boulders at `(16, 37)` & `(17, 36)` guarding an uncollected red Item Ball at `(16, 36)` just east of stairs `(10..11, 36)`.
 - `(10, 25)` **Soft Sand** (collected turn 2268, half-buried in lower desert sand southeast of stairs `(5..6, 20)`).
 - `(38..41, 30..31)` Wrecked covered caravan wagon with an uncollected red Item Ball at `(38, 32)` (and Secret Base hole at `(42, 29)`); approach from the east/south side past `(42, 35)` once we loop around!
-- `(60, 49)` **Desert Payphone** (costs ₽50 to call Big Bro — gives story progression advice & Pokédex evaluation! Big Bro revealed a welcoming little community called **Speedwell** is very close to Route 9 where we can recuperate before crossing the rest of the desert).
+- `(60, 49)` **Desert Payphone** (costs ₽50 to call Big Bro — EarthBound-style call with story advice, Pokédex rating, and save prompt! Big Bro revealed a welcoming little community called **Speedwell** is very close to Route 9 to recuperate, AND mentioned a rumored secret **pink Stardust valley** deep in the desert where a star once fell with rare Pokémon!).
 
 ## Trainers
 - **SnakeCharmer Raj `(21, 26..29)`** (defeated turn 2276): Slithoom♀ Lv. 18 (pure Ground; OHKO'd by Shellie's Water Pulse).
