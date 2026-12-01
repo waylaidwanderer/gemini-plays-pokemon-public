@@ -5153,7 +5153,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x9 (5 used: 1 Glacia, 1 Flygon, 1 Salamence, 1 Tentacruel, 1 Gyarados)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥20,923 (won ¥5,100 from Phoebe, ¥5,300 from Glacia, ¥5,500 from Drake)
+- Money: ¥32,523 (won ¥5,100 from Phoebe, ¥5,300 from Glacia, ¥5,500 from Drake, ¥11,600 from Champion Wallace!)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
