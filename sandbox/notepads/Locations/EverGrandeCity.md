@@ -148,8 +148,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   1. [ ] Enter Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
   3. [x] Passed through Gate (9, 1) and launched Attempt 23!
-  4. [ ] Elite Four Member #1 Sidney (Room 1) - ACTIVE!
-  5. [ ] Defeat Elite Four Phoebe (Room 2).
+  4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
+  5. [ ] Elite Four Member #2 Phoebe (Room 2) - ACTIVE!
   6. [ ] Defeat Elite Four Glacia (Room 3).
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!

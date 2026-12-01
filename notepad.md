@@ -458,8 +458,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   1. [ ] Enter Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
   3. [x] Passed through Gate (9, 1) and launched Attempt 23!
-  4. [ ] Elite Four Member #1 Sidney (Room 1) - ACTIVE!
-  5. [ ] Defeat Elite Four Phoebe (Room 2).
+  4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
+  5. [ ] Elite Four Member #2 Phoebe (Room 2) - ACTIVE!
   6. [ ] Defeat Elite Four Glacia (Room 3).
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
@@ -5134,10 +5134,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 1: Elite Four Sidney (4/5 defeated: Mightyena, Absol, Shiftry, Cacturne DEFEATED!). Facing final Crawdaunt Lv 48. SAGE (248/289 HP). 14 Revives in Bag.
+- Status: Attempt 23 Active! Room 1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Cash: ¥5,023)! SAGE Lv 97 (248/289 HP). 14 Revives in Bag. Advancing to Room 2 (Phoebe)!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 248/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (29/30), Aerial Ace (18/20), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 248/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (28/30), Aerial Ace (18/20), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5153,7 +5153,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x14 (14 Revives in Bag for Attempt 23!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥123 (spent ¥10,500 on 7 Revives)
+- Money: ¥5,023 (won ¥4,900 from Sidney)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5161,7 +5161,7 @@ A large meteorological research institute located in northern Route 119 beside t
 2. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
 4. [ ] Challenge the Elite Four (Attempt 23 Active):
-    - [ ] Elite Four Member #1 Sidney
+    - [x] Elite Four Member #1 Sidney DEFEATED (Attempt 23, Turn 28342)!
     - [ ] Elite Four Member #2 Phoebe
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
