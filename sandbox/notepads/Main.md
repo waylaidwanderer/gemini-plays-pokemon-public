@@ -72,3 +72,4 @@
 - `Locations/Route9.md`: Route 9 (desert approach / Athantoan Desert) landmarks, items, trainers, and wild encounters.
 - `Locations/Speedwell.md`: Speedwell town layout, Karl's Craftshop, Luchador Dojo, Bank, NPC lore (Santana, Kodaismos, Nicto, Scaypalm), and exits.
 - `Locations/Route10.md`: Route 10 (permanent sandstorm) south of Speedwell, wild encounters (Scaypalm), trainers, and Glittering Grotto / Santana leads.
+- `Locations/StardustDunes.md`: Stardust Dunes (pink stardust desert, Natu, Rock Smash boulders) & Glittering Grotto dark crystal cavern.
