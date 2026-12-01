@@ -661,7 +661,7 @@
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (immunity to Sandstorm/Hail damage & powder/spore moves; won at `La Casa de Lucha` & equipped Turn 2000!)
 - **Stats (Lv23 `Mokaboom`, Verified Turn 2026):** HP 64/64 | Atk 33 | Def 42 | SpA 48 | SpD 41 | Spe 51
-- **Current Moves (FULL 4 SLOTS — `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
@@ -674,7 +674,7 @@
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
 - **Stats (Lv23 `Ariados`, Verified Turn 2272):** HP 72/72 | Atk 55 | Def 45 | SpA 39 | SpD 49 | Spe 31
-- **Current Moves (FULL 4 SLOTS — `Infestation`, `Fury Swipes` [skipped Lv21], `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` + any `Ariados` Lv1 moves available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
+- **Current Moves (FULL 4 SLOTS — **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/resist Berries + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
