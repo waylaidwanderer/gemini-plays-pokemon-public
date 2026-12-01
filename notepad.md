@@ -5134,7 +5134,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! 14 Revives in Bag. SAGE Lv 97 (289/289 HP, full PP). Ascending Grand Staircase to Room 1 (Sidney)!
+- Status: Attempt 23 Active! Room 1: Elite Four Sidney. SAGE Lv 97 (289/289 HP, full PP), 14 Revives in Bag, 5 live anchors. Approaching Sidney at (6, 5)!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 289/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30). Status: OK (100% Restored!).
@@ -5179,6 +5179,5 @@ A large meteorological research institute located in northern Route 119 beside t
 - Move Menu Clamping for Slot 1 (Bullet Seed): Pressing Up then Left on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 1 (top-left, Bullet Seed).
 - Move Menu Clamping for Slot 4 (Quick Attack): Pressing Down then Right on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 4 (Quick Attack).
 - League Mart Counter Spatial Alignment: The Poké Mart clerk in the League Lobby stands at (16, 3) behind the counter at (16, 4). The player must stand at (16, 4) facing North to interact across the counter.
-
 
 <hr>
