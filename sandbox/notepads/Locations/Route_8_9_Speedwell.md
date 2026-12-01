@@ -97,6 +97,7 @@
     - **Glittering Grotto B1F (`Turns 2217+`):**
       - Ladder `(39, 13)` -> east `(41, 10) -> (45, 10)` -> south over mandatory one-way ledge `(45..47, 16) -> (45, 17)`.
       - **Sand Bandit Ramón `(43, 23)` (`DEFEATED Turn 2244`):** 2 Pokémon — `Pelagecko` ♀ Lv18 + `Phanpy` ♂ Lv18 (`Defense Curl`, `Rollout`); prize `¥360` (`Electra` hit Lv22).
+      - **Sand Bandit Raúl `(37, 48)` (`DEFEATED Turn 2278`):** South past Ramón `(44, 24..46) -> (45..38, 48)` beside Giant Purple Crystal `(34..35, 45..47)`. 3 Pokémon — `Trapinch` ♂ Lv15 + `Meditite` ♀ Lv15 (`Feint`) + `Cacnea` ♀ Lv15 (`Anansi` hit Lv23 & learned `Poison Fang`).
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**; wild `Barada` can hold **`Tanga Berry`**, `Verified Turn 2248` — multi-hit `Twineedle` weakens only Hit #1 and still OHKOs!).
