@@ -6,7 +6,7 @@
 - Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 35/292 HP (Overgrow active!). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (4/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (21/30).
+1. SAGE (Sceptile ♂, Level 99) - 38/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (4/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
@@ -74,3 +74,6 @@
 - Tentacruel Defeat in Attempt 23 (Turn 28564 Proof): SAGE Lv 98 with Overgrow active struck first (288 Spe vs ~140 Spe) with Facade (70 BP physical neutral), dealing fatal damage (~135+) to Tentacruel's base 65 Defense and OHKOing it from ~50% HP! SAGE took zero damage, remaining at 68/292 HP with Overgrow active. 3 of Wallace's 6 Pokémon are defeated!
 
 - Wallace Full Restore on Ludicolo in Attempt 23 (Turn 28568 Discovery): Wallace used a third Full Restore on Ludicolo Lv 56 at ~5% HP, restoring it to full HP and forfeiting its attack for the turn. SAGE took zero damage (remains at 52/292 HP with Overgrow active) and countered with Quick Attack dealing ~80 physical damage, reducing Ludicolo back to ~50% HP.
+
+- Ludicolo Defeat in Attempt 23 (Turn 28570 Proof): SAGE struck Ludicolo Lv 56 with priority Quick Attack, dealing fatal damage to its remaining ~5% HP and KOing it! SAGE took zero damage, remaining at 38/295 HP with Overgrow active! 4 of Wallace's 6 Pokémon are defeated!
+- Level 99 SAGE Stat Verification (Turn 28570 Discovery): SAGE reached Level 99 upon defeating Ludicolo! Max HP 295 (+3), Atk 221 (+3), Def 160 (+2), SpA 240 (+2), SpD 215 (+2), Spe 291 (+3). Overgrow threshold is <= 98 HP. SAGE has 38/295 HP, keeping Overgrow fully active!
