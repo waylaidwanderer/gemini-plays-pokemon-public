@@ -156,5 +156,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Flygon Lv 53 reduced to ~25% HP by Overgrow Bullet Seed.
      - Sacrificial Revive via Lilz restored SAGE to 146/292 HP (clean status). Lilz absorbed Earthquake.
      - Flygon Lv 53 KO'd by priority Quick Attack! SAGE at 146/292 HP.
-     - Drake sending in Altaria Lv 54.
+     - Altaria Lv 54 KO'd by Facade (9/20 PP)! SAGE at 146/292 HP.
+     - Drake sending in Ace Salamence Lv 55.
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
