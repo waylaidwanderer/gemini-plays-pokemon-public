@@ -23,7 +23,7 @@
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥32,523 (won ¥5,100 from Phoebe, ¥5,300 from Glacia, ¥5,500 from Drake, ¥11,600 from Champion Wallace!)
-- Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
+- Key Items: S.S. Ticket, Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
@@ -74,7 +74,7 @@
 
 ## Progression Checklist - Phase 15: Post-Game & Battle Frontier (Active)
 1. [x] Become Hoenn League Champion and enter the Hall of Fame (Turn 28584)!
-2. [ ] Walk downstairs to speak with Mom and receive the S.S. Ticket from Norman!
-3. [ ] Choose roaming Legendary color on TV broadcast (Latias / Latios)!
+2. [x] Received S.S. Ticket from Norman on 1F (Turn 28592)!
+3. [x] Selected BLUE on TV broadcast -> Roaming Legendary Latios awakened across Hoenn (Turn 28592)!
 4. [ ] Meet Professor Birch outside to receive the National Pokédex!
 5. [ ] Board S.S. Tidal to travel to the Battle Frontier!
