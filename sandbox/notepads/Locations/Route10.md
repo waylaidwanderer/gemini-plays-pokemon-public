@@ -18,3 +18,4 @@
 - **Rival Battle — PKMN Trainer Monty `(33, 32)` (defeated turn 2937, ₽570):**
   - Team: **Whismur♀ Lv. 18** (`Echoed Voice`), **Thistlepig♂ Lv. 19** (evolved Marmroot, Grass/Ground — immune to Sandstorm, `Razor Leaf, Dig`), **Kotora♂ Lv. 17**, **Fluffingo♂ Lv. 16** (holding Oran Berry).
   - **Reward:** **`HM05` (Rock Smash)** (got a spare from a kind Spelunker)! Confirmed Route 13 from **Mandrake** leads to **North Edelweiss** (and **Edelweiss Labs**), and we need **Speedwell's Gym Leader (Santana)**'s permission/Badge to use HM05 outside battle to clear the rubble blocking the path.
+- **Southern Banner Stairs `(19..20, 37..42)`:** Lead down to two **Rock Smash boulders** at `(19..20, 43)` sealing off the lower canyon floor (item ball visible to the west at `(16, 42)` — likely reachable from the southwest canyon branch at `(8..9, 13+)`!).
