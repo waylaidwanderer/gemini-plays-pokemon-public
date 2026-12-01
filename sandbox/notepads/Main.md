@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria KO'd! Salamence at ~60% HP. SAGE active at 36/292 HP (Overgrow active!). 12 Revives in Bag.
+- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria KO'd! Salamence at ~5% red HP. SAGE fainted; deploying sacrificial anchor to execute Revive (12 Revives in Bag).
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 36/292 HP (Overgrow active!). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (9/20, 70 BP), Quick Attack (27/30).
+1. SAGE (Sceptile ♂, Level 98) - 0/292 HP (FNT). Ready for Sacrificial Revive! Status: FNT. Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (9/20, 70 BP), Quick Attack (27/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
