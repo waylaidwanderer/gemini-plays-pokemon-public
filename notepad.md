@@ -333,7 +333,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #2 Phoebe DEFEATED (5-0 clean sweep, Turn 28371)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 28459)!
     - [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28525)! Clean sweep!
-    - [ ] Champion Wallace -> Hall of Fame!
+    - [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! -> Hall of Fame!
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -462,7 +462,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28371)! Clean sweep!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28459)! Clean sweep!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28525)! Clean sweep! All 4 Elite Four members conquered!
-  8. [ ] Defeat Champion Wallace -> HALL OF FAME!
+  8. [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! HALL OF FAME!
 
 
 <hr>
@@ -5134,7 +5134,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
+- Status: CHAMPION WALLACE DEFEATED IN ATTEMPT 23! HOENN LEAGUE CHAMPION! ADVANCING TO HALL OF FAME!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 99) - 89/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (1/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
@@ -5165,7 +5165,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 23, Turn 28371)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 23, Turn 28459)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 23, Turn 28525)!
-    - [ ] Champion Wallace -> Hall of Fame!
+    - [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
 - Drake Clean Sweep in Attempt 23 (Turn 28471-28525 Proof): Shelgon Lv 52 KO'd by Facade + Quick Attack. Flygon Lv 53 KO'd by Overgrow Bullet Seed + Quick Attack (via Lilz Sacrificial Revive). Altaria Lv 54 cleanly 2HKO'd by Facade (SAGE took 0 dmg). Ace Salamence Lv 55 OHKO'd from 100% HP by critical hit neutral Facade (via Cobalu Sacrificial Revive Intimidate reset). Kingdra Lv 53 cleanly 2HKO'd by Facade (took 0 dmg). Drake defeated, earning ¥5,500 prize money. All 4 Elite Four members conquered with 11 Revives remaining!
@@ -5220,6 +5220,8 @@ A large meteorological research institute located in northern Route 119 beside t
 - Gyarados Recharge Revive Execution (Turn 28578 Proof): During Gyarados's Hyper Beam recharge turn, GUAVA opened Bag and used Revive on SAGE in Row 5. SAGE was restored to 148/295 HP (50% max HP) with all Intimidate stat drops wiped to zero! Gyarados executed its recharge turn, dealing 0 damage.
 
 - Champion Wallace Final Turn (Turn 28580 Discovery): SAGE switched in and tanked Gyarados's Hyper Beam at 89/295 HP, fully activating Overgrow (<= 98 HP) with clean status! Gyarados is locked in recharge on Turn 28580. SAGE outspeeds (291 Spe vs 110 Spe) and attacks with Overgrow STAB Bullet Seed for the Championship victory!
+
+- Champion Wallace Complete Defeat (Turn 28580 Proof): SAGE Lv 99 with Overgrow active struck first (291 Spe vs 110 Spe) with STAB Bullet Seed, landing 3 hits for fatal damage and KOing Gyarados Lv 56! ALL 6 OF CHAMPION WALLACE'S POKÉMON ARE DEFEATED! SAGE Lv 99 survived the entire gauntlet at 89/295 HP. Attempt 23 is victorious! HOENN CHAMPION!
 
 
 <hr>

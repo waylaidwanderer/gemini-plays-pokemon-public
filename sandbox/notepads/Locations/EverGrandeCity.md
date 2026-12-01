@@ -23,7 +23,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
     - [x] Elite Four Member #2 Phoebe DEFEATED (5-0 clean sweep, Turn 28371)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 28459)!
     - [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28525)! Clean sweep!
-    - [ ] Champion Wallace -> Hall of Fame!
+    - [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! -> Hall of Fame!
 
 ## Elite Four & Champion Scouting & Strategy
 - Sidney (Dark): Mightyena Lv 46, Absol Lv 49, Shiftry Lv 48, Cacturne Lv 46, Crawdaunt Lv 48. Prize: ¥4,900.
@@ -152,4 +152,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28371)! Clean sweep!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28459)! Clean sweep!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28525)! Clean sweep! All 4 Elite Four members conquered!
-  8. [ ] Defeat Champion Wallace -> HALL OF FAME!
+  8. [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! HALL OF FAME!
