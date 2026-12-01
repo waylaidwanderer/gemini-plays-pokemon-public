@@ -113,6 +113,7 @@
 - **Urania — Hoshigaze (♀, Lv18, `#137` Celestial Pokémon):** **`Rock / Fairy`** (`2'04"`, `216.9 lbs.` — Original crystal-carapace starlight tortoise Fakemon; caught first ball in a `Premier Ball` in Glittering Grotto B1F `(45, 11)` on Turns 2221–2228; observed move: `Rapid Spin`).
 - **Polaris — Nosepass (♀, Lv18, `#142` Compass Pokémon):** **`Rock`** (`3'03"`, `213.8 lbs.` — PokéDex hints at evolving near an industrial magnet; caught first ball in a `Love Ball` in Glittering Grotto B1F `(37, 29)` on Turns 2453–2464; observed move: `Rest`).
 - **Bodhi — Meditite (♂, Lv16, `#125` Meditate Pokémon):** **`Psychic / Fighting`** (`2'00"`, `24.7 lbs.`; caught in a `Fast Ball` on Stardust Dunes on Turns 2474–2486; observed move: `Confusion`).
+- **Ganesha — Phanpy (♂, Lv16, `#127` Long Nose Pokémon):** **`Ground`** (`1'08"`, `73.9 lbs.`, ~55 HP at Lv16; PokéDex hints at rolling down hills guiding evolution; caught first ball in a `Lure Ball` on Stardust Dunes on Turns 2493–2501).
 
 
 

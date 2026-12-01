@@ -82,6 +82,8 @@
 - **Verified Wild Pokémon:**
   - **`Pupnik`** (`#123` Starlight Pokémon, **`Fairy`**, evolves into `Laikosmo`, Moon Ball `4x` candidate; caught ♂ Lv16 at `(19, 25)` on Turns 2048–2056 -> **`Vostok`**; observed move: `Swift`).
   - **`Meditite`** (`#125` Meditate Pokémon, `Psychic / Fighting`, caught ♂ Lv16 in `Fast Ball` on Turns 2474–2486 -> **`Bodhi`**; observed move: `Confusion`).
+  - **`Natu`** (`Psychic / Flying`, seen ♀ Lv16 on Turn 2491 — **knows `Teleport`!**).
+  - **`Phanpy`** (`#127` Long Nose Pokémon, `Ground`, caught ♂ Lv16 in `Lure Ball` on Turns 2493–2501 -> **`Ganesha`**).
 - **Landmarks & Interactables:**
   - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, `(19, 12)`, & **`(6, 16)` (guarding Red Item Ball `(5, 16)` in NW Stardust Dunes, `Verified Turn 2366`)**.
   - **Secret Base Wall Indent:** `(20, 23)`.
