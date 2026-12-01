@@ -24,9 +24,9 @@
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
 - **Stats (Lv23 `Ariados`, Verified Turn 2272):** HP 72/72 | Atk 55 | Def 45 | SpA 39 | SpD 49 | Spe 31
-- **Current Moves (FULL 4 SLOTS — `Fury Swipes` [skipped Lv21], `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` + any `Ariados` Lv1 moves available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
-  - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
-  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
+- **Current Moves (FULL 4 SLOTS — `Infestation`, `Fury Swipes` [skipped Lv21], `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` + any `Ariados` Lv1 moves available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
+  - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
+  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/resist Berries + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
   - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 
