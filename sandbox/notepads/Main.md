@@ -6,7 +6,7 @@
 - Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 52/292 HP (Overgrow active!). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (4/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (22/30).
+1. SAGE (Sceptile ♂, Level 98) - 35/292 HP (Overgrow active!). Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (4/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (21/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
