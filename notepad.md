@@ -5134,7 +5134,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: HOENN LEAGUE CHAMPION! HALL OF FAME INDUCTION COMPLETED & SAVED! CREDITS ROLLING!
+- Status: POST-GAME ACTIVE! Hoenn League Champion! At Littleroot Town player house.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 99) - 89/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (1/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
@@ -5226,6 +5226,13 @@ A large meteorological research institute located in northern Route 119 beside t
 - Hall of Fame Induction Completed (Turn 28584 Proof): JADE and Champion Wallace entered the Hall of Fame room. Game saved successfully to cartridge SRAM ("SAVING... DON'T TURN OFF THE POWER"). All six team members inducted: SAGE (Sceptile Lv 99), LILZ (Lombre Lv 30), CIPHER (Kadabra Lv 17), COBALU (Aron Lv 18), MOCHI (Wynaut Lv 11), and GUAVA (Tropius Lv 30)! Pokémon Emerald Version main quest successfully completed!
 
 - Official League Champion Induction Card (Turn 28586 Proof): Official Hall of Fame screen reached displaying "LEAGUE CHAMPION! CONGRATULATIONS!" with Trainer JADE (IDNo. 21832) alongside SAGE (Sceptile Lv 99), GUAVA (Tropius Lv 30), CIPHER (Kadabra Lv 17), LILZ (Lombre Lv 30), COBALU (Aron Lv 18), and MOCHI (Wynaut Lv 11)!
+
+## Progression Checklist - Phase 15: Post-Game & Battle Frontier (Active)
+1. [x] Become Hoenn League Champion and enter the Hall of Fame (Turn 28584)!
+2. [ ] Walk downstairs to speak with Mom and receive the S.S. Ticket from Norman!
+3. [ ] Choose roaming Legendary color on TV broadcast (Latias / Latios)!
+4. [ ] Meet Professor Birch outside to receive the National Pokédex!
+5. [ ] Board S.S. Tidal to travel to the Battle Frontier!
 
 
 <hr>
