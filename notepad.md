@@ -5137,7 +5137,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 23 Active! Room 2 Phoebe DEFEATED (+¥5,100, Cash: ¥10,123)! SAGE Lv 98 (Overgrow Active!). 14 Revives in Bag. Advancing to Room 3 (Glacia)!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 122/289 (BRN). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: BRN (Active in battle!).
+1. SAGE (Sceptile ♂, Level 98) - Lead! HP: 122/292 (BRN). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: BRN (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
@@ -5183,6 +5183,5 @@ A large meteorological research institute located in northern Route 119 beside t
 - League Mart 7-Revive Purchase Protocol (Turn 28325 Proof): Interacting across counter at (16, 4): A -> B (dismiss Welcome!) -> A (BUY). Navigate Down x5 to Revive (Row 6) -> A. Set quantity to 7 via Up x6 (from x01 to x07). A -> wait 1500ms -> A (confirm ¥10,500) -> B x3 to exit.
 - Phoebe Full Restore #1 on Dusclops in Attempt 23 (Turn 28360 Discovery): Phoebe used Full Restore #1 on Dusclops Lv 51 at critical red HP (~10%), restoring Dusclops to full HP and forfeiting Dusclops's attack for the turn. Phoebe has only 1 Full Restore remaining in reserve (for Sableye).
 - Level 98 SAGE Stat Verification (Turn 28366-28367 Discovery): SAGE reached Level 98 upon defeating Phoebe's Banette #1! Max HP 292 (+3), Atk 218 (+2), Def 158 (+2), SpA 238 (+3), SpD 213 (+2), Spe 288 (+3). Overgrow threshold is <= 97 HP.
-
 
 <hr>
