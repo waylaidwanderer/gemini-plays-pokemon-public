@@ -458,6 +458,8 @@
 - **Lower Desert Caravan Trail (In Progress):**
   - **Half-Buried Red Item Ball `(10, 25)` (`Collected Turn 1555`):** **`1x Soft Sand`** (+20% Ground move power!).
   - **SnakeCharmer Raj `(21, 26..30 -> 21, 28)` — DEFEATED Turn 1566:** 1 Pokémon — `Slithoom` ♀ Lv18 (Ability: **`Desert Curse`** [summons Sandstorm when hit!], immune to Sandstorm & `1x` from Grass, used `Headbutt`); prize `¥432` (`Demeter` hit Lv19 & evolved into `Stalkern`!).
+  - **SnakeCharmer Sanjay `(16, 46)` facing `Down` — DEFEATED Turn 2593:** 2 Pokémon — `Crackliss` ♂ Lv15 (`Fire / Poison`) + `Mokaboom` ♂ Lv17 (`Fire / Poison`); prize `¥408` (`Psyche` hit Lv23 `69/28/42/59/42/43`, skipped `Sleep Talk`).
+  - **Southern Boundary Verification (`Verified Turns 2574–2600` + `Athanto Map`):** `Route 9` is bounded along its entire south edge (`x=0..75, y=37..55`) by an unbroken cliff wall (only pass between west & east halves pre-`Rock Smash` `(35, 37)` is `(29, 48..49)`). Confirmed on `Athanto Map` (`Turn 2600`) that `Desert Bypass` is a west stub off `Route 10` only (no road from `Route 9`).
   - **Luchador El Gato `(57, 49)` facing `Down` — DEFEATED Turn 1605:** Flanked from `(56, 49)` (`1v1`, avoiding 2-Trainer crossfire with `(57, 54)`!). 1 Pokémon — `Kotora` ♂ Lv18 (`Charge`, `Quick Attack`); prize `¥504`.
   - **Luchador El Ratto `(57, 54)` facing `Up` — DEFEATED Turn 1620:** 1 Pokémon — `Gooslett` ♂ Lv18 (`Bite` [high flinch rate — likely `Serene Grace`!]); prize `~¥504`.
   - **Desert Payphone `(60, 49)` (`Called Home Turn 1642–1644, ¥50`):** Calls **Big Bro** (PokéDex check: `49 seen / 21 caught`, optional Save, and secret rumor: *"I heard there's a valley way deep in the desert where a star once fell, and all the sand is pink with Stardust"*) and **Mom**.
