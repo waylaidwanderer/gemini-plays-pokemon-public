@@ -523,7 +523,10 @@
       - **Sand Bandit Salvador `(18, 3)` (`DEFEATED Turn 2162`):** 2 Pokémon — **`Khotel` ♂ Lv18** (`resists Grass 0.5x, neutral 1x Psychic; Pursuit`) + `Cacnea` ♀ Lv18 (`Needle Arm`).
       - **East Descent & One-Way Ledges (`Turns 2177–2200`):** `(19, 3) -> (24, 3)` -> south over one-way ledge `(24, 7)` to `(24, 9)` (note south ledge `(24..27, 14)` returns toward entrance; west cliff hides a Giant Golden Crystal `(16..17, 9..11)` reachable via `(4, 11) -> east`!) -> east over one-way ledge `(28, 10) -> (29, 10) -> (35, 8) -> (39, 9)`.
       - **Sand Bandit Santiago `(39, 8)` (`DEFEATED Turn 2199`):** 1 Pokémon — `Gligar` ♂ Lv19; prize `¥380` (`Demeter` hit Lv23, `Psyche` hit Lv22).
-      - **Upper-East Stairs `(41, 10)` & Descending Ladder `(39, 13)` (`Reached Turn 2200`):** Stairs `(41, 10)` descend from `(41, 9)` (where an upper-east pocket branches east toward `x=43..46`) to `(41, 11)`, directly beside a **descending ladder to B1F at `(39, 13)`**.
+      - **Upper-East Stairs `(41, 10)` & Descending Ladder `(39, 13)` (`Reached Turn 2200`):** Stairs `(41, 10)` descend from `(41, 9)` (where an eastern loop passes a Giant Pink Crystal `(44..45, 17..19)` to a dead-end wall `(39, 18)`) to `(41, 11)`, directly beside a **descending ladder to B1F at `(39, 13)`**.
+    - **Glittering Grotto B1F (`Turns 2217+`):**
+      - Ladder `(39, 13)` -> east `(41, 10) -> (45, 10)` -> south over mandatory one-way ledge `(45..47, 16) -> (45, 17)`.
+      - **Sand Bandit Ramón `(43, 23)` (`DEFEATED Turn 2244`):** 2 Pokémon — `Pelagecko` ♀ Lv18 + `Phanpy` ♂ Lv18 (`Defense Curl`, `Rollout`); prize `¥360` (`Electra` hit Lv22).
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**).
@@ -703,8 +706,8 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv21, Turn 2033):** HP 53/53 | Atk 26 | Def 28 | SpA 30 | SpD 30 | Spe 34
-- **Current Moves (FULL 4 SLOTS — `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv22, Turn 2241):** HP 56/56 | Atk 27 | Def 29 | SpA 31 | SpD 31 | Spe 35
+- **Current Moves (FULL 4 SLOTS — `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
