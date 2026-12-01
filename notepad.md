@@ -41,6 +41,7 @@
 - **Eros** (Fluffingo ♂, #100, Lv. 14, Normal/Flying — Stream Pokémon) — Caught on Route 8 in Poké Ball (turn 2129).
 - **Argus** (Exeggcute ♂, #088, Lv. 13, Grass/Psychic — Egg Pokémon) — Caught on Route 8 in Poké Ball (turn 2185).
 - **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
+- **Serket** (Scorpel ♀, #119, Lv. 13, Bug — Razor Pokémon) — Caught on Route 9 in Poké Ball (turn 2303).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -418,7 +419,9 @@
 
 ## Wild Encounters
 - **Slithoom** (#107, Ground — Potdweller Pokémon, Lv. 14; caught **Djinn**♂ on turn 2244 in deep desert sand on upper terrace `~(14, 18)`).
-- **Cacnea** (Grass, Lv. 15; pink-flower color variant seen turn 2251 in deep desert sand on Route 9).
+- **Cacnea** (Grass, Lv. 13–15; pink-flower color variant seen turns 2251, 2290 in deep desert sand on Route 9).
+- **Anolite** (Normal, Lv. 12; seen turn 2263 in upper desert sand).
+- **Scorpel** (#119, Bug — Razor Pokémon, Lv. 13; caught **Serket**♀ on turn 2303 in deep desert sand on Route 9).
 
 
 <hr>
@@ -570,7 +573,7 @@
 - **PC Box Cursor & Exit (verified turns 614-617):** Pressing `BACK` from the `PARTY PKMN` panel while holding a Pokémon returns the cursor directly to Box slot `(0, 0)`. Exiting the PC Box with `B` prompts `"Continue Box operations?"` (`▶Yes / No`) — press `Down, A` for `No`.
 - **Infinite-Use TMs, HMs & Move Relearner UI (verified turns 717-734, 1450, 1580, 1615):** TMs are infinite-use (no quantity number; teaching a TM in the field does NOT restore spent PP per Bastion). **HMs in the field (per Luciano, turn 1450):** Pokémon do NOT need to keep an HM in their active 4-move set to use it in the field — as long as they've learned it once before, they'll always remember it! Furthermore, pressing `A` on a Cuttable bush cuts it immediately with no Yes/No dialog box (bushes regrow on map reload; verified turns 1580, 1615). The Free Move Relearner inside Pokémon Centers opens a direct window with `◀ Species ▶` (use `Left`/`Right` to cycle party members) and relearnable moves on the right; 2 `A` presses on a move open the move-delete screen.
 - **Berry & Apricorn Tree Harvesting (verified turns 848, 908, 923, 942, 1026, 1048-1049, 1729, 1828, 2088-2089):** Ripe Berry trees need **3 `A` presses** (`You found X Berries!` -> `Do you want to pick...? Yes/No` -> confirm `Yes`) before the ~5s jingle: `A, sleep 800, A, sleep 1200, A, sleep 5500, B, sleep 700, B, sleep 700, B` (pressing `B` on the 2nd prompt leaves berries unpicked!). Empty loamy berry soil tiles AND tall sunflower stem tiles are solid (unwalkable). Apricorn trees have 4 boxes (`It's an Apricorn Tree...` -> `Hey! There's an Apricorn growing!` -> `Astra found one X!` + `sleep 4500-5000` jingle -> `Astra put away...`).
-- **Overworld Terrain & Field Obstacles (verified turns 1750, 1808, 1837, 2108-2109, 2231):** Smooth-outlined blue rain puddles on Route 7 (e.g., `(24..25, 19..20)`, `(74..75, 18..19)`) are **walkable shallow puddles** (unlike rocky-edged deep water pools that require Surf). Upper leaf-tip tiles of thin tall pine trees are **walkable behind the canopy** (verified turn 2231 at Route 8 `(17, 65)`). Grey cracked boulders (`"It's a rugged rock, but a Pokémon may be able to smash it."`) are **Rock Smash** obstacles. Round tan stepping pebbles built into cliffs (e.g., Route 8 `(31, 21..23)`, `(18, 27..28)`) are **Acro Bike Bunny-Hopping shortcuts** (per Route 8 sign `(36, 23)`: hold `B` on the Bicycle to hop up/down them; elevated white bike rails over water use simultaneous `B + Direction` to hop between adjacent rails), distinct from Route 7's steep **Rock Climb** cliffs (`"The cliff is steep. A Pokémon may be able to climb it."`).
+- **Overworld Terrain & Field Obstacles (verified turns 1750, 1808, 1837, 2108-2109, 2231):** Smooth-outlined blue rain puddles on Route 7 (e.g., `(24..25, 19..20)`, `(74..75, 18..19)`) are **walkable shallow puddles** (unlike rocky-edged deep water pools that require Surf). Upper leaf-tip tiles of thin tall pine trees and desert palm frond canopy tiles are **walkable behind the canopy** (verified turns 2231, 2286–2287; palm trunks occupy 2 solid horizontal tiles at the base). Grey cracked boulders (`"It's a rugged rock, but a Pokémon may be able to smash it."`) are **Rock Smash** obstacles. Round tan stepping pebbles built into cliffs (e.g., Route 8 `(31, 21..23)`, `(18, 27..28)`) are **Acro Bike Bunny-Hopping shortcuts** (per Route 8 sign `(36, 23)`: hold `B` on the Bicycle to hop up/down them; elevated white bike rails over water use simultaneous `B + Direction` to hop between adjacent rails), distinct from Route 7's steep **Rock Climb** cliffs (`"The cliff is steep. A Pokémon may be able to climb it."`).
 
 
 <hr>

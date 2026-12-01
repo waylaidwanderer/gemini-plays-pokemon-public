@@ -39,6 +39,7 @@
 - **Eros** (Fluffingo ♂, #100, Lv. 14, Normal/Flying — Stream Pokémon) — Caught on Route 8 in Poké Ball (turn 2129).
 - **Argus** (Exeggcute ♂, #088, Lv. 13, Grass/Psychic — Egg Pokémon) — Caught on Route 8 in Poké Ball (turn 2185).
 - **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
+- **Serket** (Scorpel ♀, #119, Lv. 13, Bug — Razor Pokémon) — Caught on Route 9 in Poké Ball (turn 2303).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
