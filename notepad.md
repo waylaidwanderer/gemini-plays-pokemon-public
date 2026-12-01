@@ -511,6 +511,7 @@
   - **Darker Deep-Pink Dithered Stardust Patches (`e.g. (15..21, 24..27)`):** Active wild-encounter terrain!
 - **Verified Wild Pokémon:**
   - **`Pupnik`** (`#123` Starlight Pokémon, **`Fairy`**, evolves into `Laikosmo`, Moon Ball `4x` candidate; caught ♂ Lv16 at `(19, 25)` on Turns 2048–2056 -> **`Vostok`**; observed move: `Swift`).
+  - **`Meditite`** (`#125` Meditate Pokémon, `Psychic / Fighting`, caught ♂ Lv16 in `Fast Ball` on Turns 2474–2486 -> **`Bodhi`**; observed move: `Confusion`).
 - **Landmarks & Interactables:**
   - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, `(19, 12)`, & **`(6, 16)` (guarding Red Item Ball `(5, 16)` in NW Stardust Dunes, `Verified Turn 2366`)**.
   - **Secret Base Wall Indent:** `(20, 23)`.
@@ -764,6 +765,7 @@
 - **Selene — Clefairy (♀, Lv16, `#140` Fairy Pokémon):** **`Fairy`** (Caught in a `Moon Ball` in Glittering Grotto `(20, 3)` on Turns 2165–2174; observed move: `Sing`).
 - **Urania — Hoshigaze (♀, Lv18, `#137` Celestial Pokémon):** **`Rock / Fairy`** (`2'04"`, `216.9 lbs.` — Original crystal-carapace starlight tortoise Fakemon; caught first ball in a `Premier Ball` in Glittering Grotto B1F `(45, 11)` on Turns 2221–2228; observed move: `Rapid Spin`).
 - **Polaris — Nosepass (♀, Lv18, `#142` Compass Pokémon):** **`Rock`** (`3'03"`, `213.8 lbs.` — PokéDex hints at evolving near an industrial magnet; caught first ball in a `Love Ball` in Glittering Grotto B1F `(37, 29)` on Turns 2453–2464; observed move: `Rest`).
+- **Bodhi — Meditite (♂, Lv16, `#125` Meditate Pokémon):** **`Psychic / Fighting`** (`2'00"`, `24.7 lbs.`; caught in a `Fast Ball` on Stardust Dunes on Turns 2474–2486; observed move: `Confusion`).
 
 
 
