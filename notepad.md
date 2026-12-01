@@ -496,6 +496,7 @@
         - **Secret Base Indent `(14, 21)`** & **`Rock Smash` Boulder `(18, 22)`**.
         - **Light-Pink Stardust Patches `(20..23, 27..28)` & `(26..29, 30..32)` (`Verified Turn 2008`):** Non-encounter visual breadcrumb sand (`37 steps -> 0 encounters`) leading along glowing cyan crystals up side-stairs `(30..32, 31..34)` onto the upper Stardust plateau `(33, 31)`.
         - **Rival `PKMN Trainer Monty` `(34, 31)` (`DEFEATED FIRST TRY Turn 2037`):** 4 Pokémon — `Whismur` ♀ Lv18 + **`Coppeshu` ♂ Lv19** (`Mishimizu` evolution, **`Water / Steel`**, moves: `Water Pulse`, `Metal Claw`, `Aqua Jet`) + `Fluffingo` ♂ Lv16 (`Oran Berry`, `Peck`) + `Kotora` ♂ Lv17 (`ThunderShock`); prize `¥380` + **`HM05 Rock Smash`** (`requires Badge #2 from Speedwell's Gym Leader Santana to use in field`; Monty also notes `Mandrake City -> Route 13 -> North Edelweiss / Edelweiss Labs`). `Psyche`, `Anansi`, & `Electra` hit Lv21, `Seraph` hit Lv23 (`exact Badge #2 Soft Level Cap = Lv23`).
+        - **Main Route 10 Southern Staircase `(20, 37..38)` & Milepost `(21, 36)` (`Spotted Turn 2370`):** Continues deeper south/west along Route 10 toward `Desert Bypass` & `Route 11`.
 - **Surrounding `PokéNav` Region Map Landmarks (`Verified Turns 1862–1864, 1942–1946`):**
   - **North of Speedwell (`(50..51, 2)` via road `(50, 27..2)`):** **`Hollow Canyon` — Speedwell's Open-Air Gym Gate!** Currently blocked at `(51, 1)` between concrete plinths `(50, 1)` & `(52, 1)` by a Sand Bandit guard (`"Gym? ... Closest you could get is up through here. But Santana's out. Sorry. See you next week."`, `Turn 1944`). Note fast eastern staircase shortcut `(40..41, 31..39)` connects Upper Terrace `(41, 30)` directly down to Middle Terrace `(41, 40)`.
   - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
@@ -510,7 +511,7 @@
 - **Verified Wild Pokémon:**
   - **`Pupnik`** (`#123` Starlight Pokémon, **`Fairy`**, evolves into `Laikosmo`, Moon Ball `4x` candidate; caught ♂ Lv16 at `(19, 25)` on Turns 2048–2056 -> **`Vostok`**; observed move: `Swift`).
 - **Landmarks & Interactables:**
-  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, & `(19, 12)` (`Verified Turns 2047–2068`).
+  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, `(19, 12)`, & **`(6, 16)` (guarding Red Item Ball `(5, 16)` in NW Stardust Dunes, `Verified Turn 2366`)**.
   - **Secret Base Wall Indent:** `(20, 23)`.
   - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
   - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turns 2069–2099):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green, purple`)!
