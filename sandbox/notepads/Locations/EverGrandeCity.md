@@ -121,14 +121,35 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - Economy: Peaked at ¥21,893 -> halved to ¥10,946 upon whiteout (funds 7 Revives!). 6 Revives intact in Bag -> 13 Revives for Attempt 22!
 - All 5 sacrificial anchors 100% restored!
 
-## Elite Four Attempt 22 (Active)
-- Status: Attempt 22 Active! Re-entered League Lobby. Purchasing 7 Revives (13 Revives total in Bag). SAGE Lv 96 (286/286 HP, full PP). Ready for the final Championship sweep!
+## Elite Four Attempt 22 (Archived Turn 28321)
+- Status: Concluded at Champion Wallace (Tentacruel Lv 55 at ~10% HP, 22 of 26 League Pokémon defeated!). Cash peaked at ¥21,246 -> halved to ¥10,623 upon whiteout.
+- Milestone Progress:
+  - Sidney DEFEATED (5-0 clean sweep, Turn 28171)! Earned ¥4,900.
+  - Phoebe DEFEATED (Turn 28192)! Earned ¥5,100.
+  - Glacia DEFEATED (5-0 clean sweep, Turn 28216)! Earned ¥5,300.
+  - SAGE grew to Level 97 upon defeating Glacia's Glalie #2! Max HP 289, Atk 216, Def 156, SpA 235, SpD 211, Spe 285.
+  - Drake DEFEATED (Turn 28278)! Earned ¥5,500. ALL 4 ELITE FOUR MEMBERS CONQUERED!
+    - Shelgon Lv 52 (DEFEATED Turn 28230).
+    - Flygon Lv 53 (DEFEATED Turn 28235).
+    - Altaria Lv 54 (DEFEATED Turn 28250).
+    - Ace Salamence Lv 55 (DEFEATED Turn 28274).
+    - Kingdra Lv 53 (DEFEATED Turn 28278).
+  - Champion Wallace:
+    - Wailord Lv 57 OHKO'd by STAB Bullet Seed (Turn 28289).
+    - Ace Milotic Lv 58 2HKO'd by STAB Bullet Seed (Turn 28294).
+    - Tentacruel Lv 55 dropped to ~10% HP (Wallace burned Full Restore #1).
+- Economy: Peaked at ¥21,246 -> halved to ¥10,623 upon whiteout (funds 7 Revives at lobby Mart!). 7 Revives intact in Bag -> 14 Revives for Attempt 23!
+- SAGE (Level 97 Sceptile ♂): 100% restored upon whiteout! Max HP 289, Atk 216, Def 156, SpA 235, SpD 211, Spe 285. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
+- All 5 sacrificial anchors 100% restored!
+
+## Elite Four Attempt 23 (Active)
+- Status: Attempt 23 Active! Respawned at Pokémon League. Purchasing 7 Revives at Mart counter (16, 4) -> 14 Revives total in Bag! SAGE Lv 97 (289/289 HP, full PP). Ready to sweep the League and enter the Hall of Fame!
 - Progression:
-  1. [x] Re-entered Pokémon League Lobby.
-  2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 11 Revives in Bag!
-  3. [x] Entered Gate (9, 1) and launched Attempt 22!
-  4. [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, +¥4,900, Turn 28171)!
-  5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
-  6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28217)!
-  7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28278)! Shelgon, Flygon, Altaria, Salamence, Kingdra all vanquished!
-  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (2/6 defeated: Wailord & Ace Milotic DEFEATED!). Tentacruel at ~15% HP. Mochi Lv 11 active for Sacrificial Revive.
+  1. [ ] Enter Pokémon League Lobby.
+  2. [ ] Purchase 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
+  3. [ ] Pass through Gate (9, 1) and launch Attempt 23!
+  4. [ ] Defeat Elite Four Sidney (Room 1).
+  5. [ ] Defeat Elite Four Phoebe (Room 2).
+  6. [ ] Defeat Elite Four Glacia (Room 3).
+  7. [ ] Defeat Elite Four Drake (Room 4).
+  8. [ ] Defeat Champion Wallace -> HALL OF FAME!
