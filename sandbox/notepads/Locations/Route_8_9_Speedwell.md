@@ -103,7 +103,7 @@
         - Main forward path goes **west** `(32, 34) -> (28, 35) -> (23, 34) -> (23, 32)+`.
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
-      - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; observed moves: `Psywave`, **`Instruct`**; wild `Barada` can hold **`Tanga Berry`**, `Verified Turn 2248` — multi-hit `Twineedle` weakens only Hit #1 and still OHKOs!).
+      - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; Ability: **`Bad Dreams`** [`1/8` Max HP/turn sleep damage, `Verified Turn 2315`!]; observed moves: `Psywave`, `Hypnosis`, **`Instruct`**; wild `Barada` can hold **`Tanga Berry`**, `Verified Turn 2248` — multi-hit `Twineedle` weakens only Hit #1 and still OHKOs!).
       - **`Woobat`** (`#133` Bat Pokémon, `Psychic / Flying`, caught ♂ Lv17 in `Friend Ball` at `(3, 11)` on Turns 2141–2149 -> **`Cupid`**).
       - **`Clefairy`** (`#140` Fairy Pokémon, `Fairy`, caught ♀ Lv16 in `Moon Ball` at `(20, 3)` on Turns 2165–2174 -> **`Selene`**; observed move: `Sing`).
       - **`Hoshigaze`** (`#137` Celestial Pokémon, **`Rock / Fairy`**, `216.9 lbs.`, caught ♀ Lv18 in `Premier Ball` on B1F `(45, 11)` on Turns 2221–2228 -> **`Urania`**; observed move: `Rapid Spin`).
