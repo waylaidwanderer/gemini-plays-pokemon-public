@@ -5137,7 +5137,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 99) - 38/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (2/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
+1. SAGE (Sceptile ♂, Level 99) - FNT (0/295 HP). Status: FNT. Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (2/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
@@ -5214,6 +5214,8 @@ A large meteorological research institute located in northern Route 119 beside t
 - Whiscash Defeat in Attempt 23 (Turn 28573 Proof): SAGE Lv 99 with Overgrow active struck first (291 Spe vs ~90 Spe) with STAB Bullet Seed. The attack hit 2 times with 4x quadruple super-effective damage, completely OHKOing Whiscash Lv 56 from 100% full HP! SAGE took zero damage, remaining at 38/295 HP with Overgrow active. 5 of Wallace's 6 Pokémon are defeated!
 
 - Gyarados Final Battle Engagement (Turn 28575 Discovery): SAGE Lv 99 with Overgrow active struck first (291 Spe vs ~110 Spe) with STAB Bullet Seed (Special in Gen 3, ignoring Intimidate), hitting 2 times and dropping Gyarados Lv 56 from 100% to ~55% HP!
+
+- Gyarados Hyper Beam Recharge Opportunity (Turn 28576 Discovery): Gyarados Lv 56 used Hyper Beam to faint SAGE (38 HP). Because Hyper Beam requires a recharge turn, Gyarados is 100% immobilized and cannot act on the following turn! Sending in GUAVA (Tropius Lv 30, 101/101 HP) to execute a safe Revive on SAGE, resetting SAGE's Intimidate debuff and restoring SAGE to 148 clean HP!
 
 
 <hr>
