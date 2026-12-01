@@ -43,6 +43,7 @@
 - **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
 - **Serket** (Scorpel ♀, #119, Lv. 13, Bug — Razor Pokémon) — Caught on Route 9 in Poké Ball (turn 2303).
 - **Tiamat** (Trapinch ♀, #112, Lv. 12, Ground, Arena Trap — Ant Pit Pokémon) — Caught on Route 9 in Great Ball (turn 2465).
+- **Ifrit** (Scaypalm ♂, #115, Lv. 16, Bug/Fire — Napalm Pokémon) — Caught on Route 10 in Level Ball (turn 2878).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -186,6 +187,25 @@
 - **Boss Encounter (`(23, 33)` trigger):** **Boss Loudred♂ Lv. 16** (Totem-style aura +1 Def, `Stomp`, guarding Briefcase with 2 Whismur) — defeated turn 1421 with zero faints (Ares `Low Kick` + Shellie `X Defend` [+2 Def] + `Water Pulse`); Loudred & Whismur fled back to their nest.
 - **Wild Encounters:** Boomboom Lv. 11, Litwick Lv. 13 (pink-flame variant).
 - Red ladder at `(18, 20+)` descends south to deeper B2F tier.
+
+
+<hr>
+
+<h1><code>Locations/Route10</code></h1>
+
+# Route 10 (Southern Desert / Glittering Grotto Approach)
+
+## Overview
+- Sandy canyon route extending south from Speedwell's South Exit `(47, 67+)`.
+- Permanent **Sandstorm** weather in battle (verified turn 2868).
+- Leads toward the **Southern Desert Loop**, **Glittering Grotto** (Kodaismos), Xatu fortune dunes, and likely Gym Leader **Santana** (who is "out" from the northern Gym pass).
+
+## Wild Encounters
+- **Scaypalm** (#115, Bug/Fire — Napalm Pokémon): Lv. 16 (`Struggle Bug`, `Will-O-Wisp` per lore; caught **Ifrit** ♂ in Level Ball, turn 2878).
+- Watch for **Cacnea** (needed for Speedwell `(31, 49)` in-game trade -> **`Tangtrip`**!) and **Laikosmo** / **Pogonuva** / **Nicto**!
+
+## Trainers & Landmarks
+- (Exploring...)
 
 
 <hr>

@@ -41,6 +41,7 @@
 - **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
 - **Serket** (Scorpel ♀, #119, Lv. 13, Bug — Razor Pokémon) — Caught on Route 9 in Poké Ball (turn 2303).
 - **Tiamat** (Trapinch ♀, #112, Lv. 12, Ground, Arena Trap — Ant Pit Pokémon) — Caught on Route 9 in Great Ball (turn 2465).
+- **Ifrit** (Scaypalm ♂, #115, Lv. 16, Bug/Fire — Napalm Pokémon) — Caught on Route 10 in Level Ball (turn 2878).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
