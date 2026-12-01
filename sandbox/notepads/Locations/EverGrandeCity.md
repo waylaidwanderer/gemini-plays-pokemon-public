@@ -18,7 +18,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
 4. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 5. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
-6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 23 Active):
+6. [x] Challenge and defeat the Elite Four & Champion (Attempt 23 COMPLETED & WON):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28342)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (5-0 clean sweep, Turn 28371)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Turn 28459)!
@@ -142,10 +142,10 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 - SAGE (Level 97 Sceptile ♂): 100% restored upon whiteout! Max HP 289, Atk 216, Def 156, SpA 235, SpD 211, Spe 285. ALL PP fully restored: Bullet Seed 30/30, Aerial Ace 20/20, Facade 20/20, Quick Attack 30/30!
 - All 5 sacrificial anchors 100% restored!
 
-## Elite Four Attempt 23 (Active)
+## Elite Four Attempt 23 (Completed & Conquered Turn 28584)
 - Status: Attempt 23 Active! Respawned at Pokémon League. Purchasing 7 Revives at Mart counter (16, 4) -> 14 Revives total in Bag! SAGE Lv 97 (289/289 HP, full PP). Ready to sweep the League and enter the Hall of Fame!
 - Progression:
-  1. [ ] Enter Pokémon League Lobby.
+  1. [x] Enter Pokémon League Lobby.
   2. [x] Purchased 7 Revives at Mart counter (16, 4) -> 14 Revives in Bag!
   3. [x] Passed through Gate (9, 1) and launched Attempt 23!
   4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
