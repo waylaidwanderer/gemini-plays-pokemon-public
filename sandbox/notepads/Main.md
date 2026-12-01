@@ -3,10 +3,10 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). Wallace burned Full Restore #1 on Tentacruel. SAGE revived to 144 HP! Mochi absorbing attack. 7 Revives in Bag.
+- Status: Attempt 22 Active! Champion Wallace (2/6 defeated). SAGE re-entered at 144/289 HP (full 285 Spe, 216 Atk) to defeat Tentacruel! 7 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Revived!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Reserve, ready to enter!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 144/289 (Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Sacrificial Anchor! HP: 0/49. Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). Status: FNT (Absorbed Dragon Claw for Sacrificial Revive).
