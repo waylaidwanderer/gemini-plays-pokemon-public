@@ -469,7 +469,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Altaria Lv 54 KO'd by Facade (8/20 PP)! SAGE at 146/292 HP.
      - Cobalu executed Sacrificial Revive on SAGE (146/292 HP, Intimidate reset). Cobalu absorbed attack.
      - Ace Salamence Lv 55 OHKO'd from 100% HP by critical hit neutral Facade (3/20 PP)! SAGE took 0 damage, active at 146/292 HP.
-     - Drake sending in his 5th and final Pokémon: Kingdra Lv 53.
+     - Kingdra Lv 53 engaged with Facade (2/20 PP). SAGE active at 146/292 HP.
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
 
 
@@ -5142,10 +5142,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria, and Ace Salamence KO'd! Drake sending in Kingdra Lv 53. SAGE active at 146/292 HP (clean status!). 11 Revives in Bag.
+- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria, and Ace Salamence KO'd! Kingdra Lv 53 engaged. SAGE active at 146/292 HP (clean status!). 11 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean, Intimidate reset!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (3/20, 70 BP), Quick Attack (27/30).
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean, Intimidate reset!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (2/20, 70 BP), Quick Attack (27/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
