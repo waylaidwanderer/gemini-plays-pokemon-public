@@ -515,7 +515,8 @@
   - **`Natu`** (`Psychic / Flying`, seen ♀ Lv16 on Turn 2491 — **knows `Teleport`!**).
   - **`Phanpy`** (`#127` Long Nose Pokémon, `Ground`, caught ♂ Lv16 in `Lure Ball` on Turns 2493–2501 -> **`Ganesha`**).
 - **Landmarks & Interactables:**
-  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, `(19, 12)`, & **`(6, 16)` (guarding Red Item Ball `(5, 16)` in NW Stardust Dunes, `Verified Turn 2366`)**.
+  - **Dark Meteoric `Rock Smash` Boulders:** `(11, 28)`, `(21, 24)`, `(29, 29)`, `(34, 21)`, `(30, 11)`, `(19, 12)`, **`(6, 16)` (guarding Red Item Ball `(5, 16)` in NW Stardust Dunes, `Verified Turn 2366`)**, & **Southern `Route 11` Border Gate `(18..23, 41..43)` (`Verified Turn 2502` — complete boulder barricade blocking passage south into Route 11!)**.
+  - **Southeast Stepped Dune Grave Cross `(29, 33)` (`Spotted Turns 2489–2505`):** Wooden grave cross atop a south-facing stepped ridge (`bounded on north/west/east by cliffs; approached from Route 11 after Rock Smash`; note `Route 10` eastern plateau south `(35, 37)` is bounded by the same cliff ridge, `Verified Turn 2503`).
   - **Secret Base Wall Indent:** `(20, 23)`.
   - **Eastern Muddy Slopes (`x=36..42`):** Requires Mach-style slope climbing + `Strength` boulder `(37, 19)`.
   - **Glittering Grotto Cave Entrance (`Stardust Dunes (27, 9) <-> Glittering Grotto (28, 48)`, Verified Turns 2069–2099):** Pitch-dark cave illuminated by glowing rainbow crystals (`blue, pink, orange, yellow, green, purple`)!
