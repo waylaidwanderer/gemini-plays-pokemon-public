@@ -6,7 +6,7 @@
 - Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria KO'd! Salamence at ~5% red HP. SAGE fainted; deploying sacrificial anchor to execute Revive (12 Revives in Bag).
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 0/292 HP (FNT). Ready for Sacrificial Revive! Status: FNT. Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (9/20, 70 BP), Quick Attack (27/30).
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean, Intimidate reset!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (9/20, 70 BP), Quick Attack (27/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0
 - Ultra Ball x0
-- Revive x12 (2 used: 1 Glacia, 1 Drake Flygon)
+- Revive x11 (3 used: 1 Glacia, 1 Flygon, 1 Salamence)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥15,423 (won ¥5,100 from Phoebe, ¥5,300 from Glacia)
