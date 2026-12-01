@@ -102,8 +102,8 @@
       - **East Descent & One-Way Ledges (`Turns 2177–2200`):** `(19, 3) -> (24, 3)` -> south over one-way ledge `(24, 7)` to `(24, 9)` (note south ledge `(24..27, 14)` returns toward entrance; west cliff hides a Giant Golden Crystal `(16..17, 9..11)` reachable via `(4, 11) -> east`!) -> east over one-way ledge `(28, 10) -> (29, 10) -> (35, 8) -> (39, 9)`.
       - **Sand Bandit Santiago `(39, 8)` (`DEFEATED Turn 2199`):** 1 Pokémon — `Gligar` ♂ Lv19; prize `¥380` (`Demeter` hit Lv23, `Psyche` hit Lv22).
       - **Upper-East Stairs `(41, 10)` & Descending Ladder `(39, 13)` (`Reached Turn 2200`):** Stairs `(41, 10)` descend from `(41, 9)` (where an eastern loop passes a Giant Pink Crystal `(44..45, 17..19)` to a dead-end wall `(39, 18)`) to `(41, 11)`, directly beside a **descending ladder to B1F at `(39, 13)`**.
-    - **Glittering Grotto B1F (`Turns 2217+`):**
-      - Ladder `(39, 13)` -> east `(41, 10) -> (45, 10)` -> south over mandatory one-way ledge `(45..47, 16) -> (45, 17)`.
+    - **Glittering Grotto B1F (`Turns 2217+, 2526`):**
+      - Ladder `(39, 13)` -> north chamber `(40..45, 8..10)` ends at solid gem-studded north wall `y=7` (`Verified Turn 2526`); forward path goes east `(41, 10) -> (45, 10)` -> south over mandatory one-way ledge `(45..47, 16) -> (45, 17)`.
       - **Sand Bandit Ramón `(43, 23)` (`DEFEATED Turn 2244`):** 2 Pokémon — `Pelagecko` ♀ Lv18 + `Phanpy` ♂ Lv18 (`Defense Curl`, `Rollout`); prize `¥360` (`Electra` hit Lv22).
       - **Sand Bandit Raúl `(37, 48)` (`DEFEATED Turn 2278`):** South past Ramón `(44, 24..46) -> (45..38, 48)` beside Giant Purple Crystal `(34..35, 45..47)`. 3 Pokémon — `Trapinch` ♂ Lv15 + `Meditite` ♀ Lv15 (`Feint`) + `Cacnea` ♀ Lv15 (`Anansi` hit Lv23 & learned `Poison Fang`).
       - **Central B1F Junction `(32, 34)` (`Verified Turns 2288–2309`):**
