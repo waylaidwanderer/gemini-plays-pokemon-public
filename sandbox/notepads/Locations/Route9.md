@@ -16,6 +16,7 @@
 - **SnakeCharmer Raj `(21, 26..29)`** (defeated turn 2276): Slithoom♀ Lv. 18 (pure Ground; OHKO'd by Shellie's Water Pulse).
 - **SnakeCharmer Sanjay `(17..23, 44)`** (defeated turn 2331, patrols deep sand west of desert butte): Crackliss♂ Lv. 15, Mokaboom♂ Lv. 17 (`Glare` — Crackliss's Fire evolution!).
 - **Luchador El Ratto `(57, 54)`** (defeated turn 2366, southern half of canyon double-gate): Gooslett♂ Lv. 18.
+- **Luchador El Gato `(57, 49)`** (defeated turn 2391, northern half of canyon double-gate): Kotora♂ Lv. 18.
 
 ## Wild Encounters
 - **Slithoom** (#107, Ground — Potdweller Pokémon, Lv. 14; caught **Djinn**♂ on turn 2244 in deep desert sand on upper terrace `~(14, 18)`).
