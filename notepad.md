@@ -5142,10 +5142,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 4 Drake in battle: Shelgon, Flygon, Altaria, and Ace Salamence KO'd! Kingdra Lv 53 engaged. SAGE active at 146/292 HP (clean status!). 11 Revives in Bag.
+- Status: Attempt 23 Active! ALL 4 ELITE FOUR MEMBERS CONQUERED! Sidney, Phoebe, Glacia, and Drake DEFEATED (+¥5,500, Cash: ¥20,923)! SAGE Lv 98 (146/292 HP, clean status!). 11 Revives in Bag. Advancing to Champion's Chamber!
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean, Intimidate reset!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (2/20, 70 BP), Quick Attack (27/30).
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restored via Revive). Status: OK (clean, Intimidate reset!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (1/20, 70 BP), Quick Attack (27/30).
 2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
 3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
 4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
@@ -5161,7 +5161,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x11 (3 used: 1 Glacia, 1 Flygon, 1 Salamence)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥15,423 (won ¥5,100 from Phoebe, ¥5,300 from Glacia)
+- Money: ¥20,923 (won ¥5,100 from Phoebe, ¥5,300 from Glacia, ¥5,500 from Drake)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5172,10 +5172,11 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Elite Four Member #1 Sidney DEFEATED (Attempt 23, Turn 28342)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 23, Turn 28371)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 23, Turn 28459)!
-    - [ ] Elite Four Member #4 Drake - ACTIVE!
+    - [x] Elite Four Member #4 Drake DEFEATED (Attempt 23, Turn 28525)!
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
+- Drake Clean Sweep in Attempt 23 (Turn 28471-28525 Proof): Shelgon Lv 52 KO'd by Facade + Quick Attack. Flygon Lv 53 KO'd by Overgrow Bullet Seed + Quick Attack (via Lilz Sacrificial Revive). Altaria Lv 54 cleanly 2HKO'd by Facade (SAGE took 0 dmg). Ace Salamence Lv 55 OHKO'd from 100% HP by critical hit neutral Facade (via Cobalu Sacrificial Revive Intimidate reset). Kingdra Lv 53 cleanly 2HKO'd by Facade (took 0 dmg). Drake defeated, earning ¥5,500 prize money. All 4 Elite Four members conquered with 11 Revives remaining!
 - Drake Salamence Critical Facade OHKO (Turn 28519-28520 Proof): SAGE re-entered at 146 HP with Intimidate debuff reset to 0 (218 Attack). SAGE outspeeded Salamence (288 Spe vs ~135 Spe) and landed a critical hit Facade, OHKOing Drake's Ace Salamence from 100% full HP! SAGE took zero damage, remaining at 146/292 HP.
 - Drake Salamence Flamethrower Damage (Turn 28501-28502 Discovery): Salamence Lv 55 Flamethrower deals exactly 55 damage to SAGE Lv 98 with 213 SpD (dropping SAGE from 146 to 91/292 HP, safely activating Overgrow <= 97 HP).
 - Drake Altaria Defeat Mechanics (Turn 28493-28496 Proof): Altaria opened with Dragon Dance (+1 Atk/Spe). SAGE (288 Spe) outspeeded even after Dragon Dance, cleanly 2HKOing Altaria with Facade (107 dmg on turn 1, ~58 dmg finishing blow on turn 2). SAGE took zero damage across both turns, remaining at 146/292 HP.
