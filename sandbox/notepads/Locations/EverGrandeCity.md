@@ -131,4 +131,4 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28217)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28278)! Shelgon, Flygon, Altaria, Salamence, Kingdra all vanquished!
-  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (2/6 defeated: Wailord & Ace Milotic DEFEATED!). SAGE (90/289 HP, 285 Spe). Facing #3 Tentacruel Lv 55.
+  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (2/6 defeated: Wailord & Ace Milotic DEFEATED!). Tentacruel at ~15% HP. Mochi Lv 11 active for Sacrificial Revive.

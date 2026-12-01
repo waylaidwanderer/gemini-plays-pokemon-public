@@ -441,7 +441,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28192)!
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28217)!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28278)! Shelgon, Flygon, Altaria, Salamence, Kingdra all vanquished!
-  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (2/6 defeated: Wailord & Ace Milotic DEFEATED!). SAGE (90/289 HP, 285 Spe). Facing #3 Tentacruel Lv 55.
+  8. [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (2/6 defeated: Wailord & Ace Milotic DEFEATED!). Tentacruel at ~15% HP. Mochi Lv 11 active for Sacrificial Revive.
 
 
 <hr>
@@ -5113,10 +5113,10 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 22 Active! Champion Wallace (2/6 defeated: Wailord & Ace Milotic DEFEATED!). SAGE (18/289 HP, Overgrow Active!) striking Tentacruel with Quick Attack. 8 Revives in Bag.
+- Status: Attempt 22 Active! Champion Wallace (2/6 defeated: Wailord & Ace Milotic DEFEATED!). Tentacruel at ~15% HP. Mochi Lv 11 active for Sacrificial Revive! 8 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 18/289 (Overgrow Active!). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 0/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (8/30), Aerial Ace (0/20 - Grudge absorbed), Facade (0/20), Quick Attack (23/30). Status: FNT (Sacrificial Revive target).
 2. LILZ (Lombre ♀, Level 30) - Sacrificial Anchor! HP: 0/85. Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). Status: FNT (Absorbed Aerial Ace for Sacrificial Revive).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 0/41. Moves: Teleport (20/20), Confusion (25/25). Status: FNT (Sacrificial Anchor absorbed hit).
 4. COBALU (Aron ♂, Level 18) - Sacrificial Anchor! HP: 0/49. Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). Status: FNT (Absorbed Dragon Claw for Sacrificial Revive).
@@ -5244,5 +5244,8 @@ A large meteorological research institute located in northern Route 119 beside t
 - Sacrificial Revive In-Battle Targeting Protocol (Turns 28243-28248 Proof): When active ace faints and anchor is sent in, active anchor occupies Left Box. The fainted ace (SAGE) occupies Row 1 of the Right Column. Pressing Right from Left Box moves cursor directly to Row 1 (SAGE). Revive restores 50% max HP (144/289 HP) with +6 priority. Anchor absorbs incoming attack and faints, granting SAGE a damage-free forced replacement entry with all stat drops reset to 0 and full base Speed restored.
 - Drake Defeat & Sacrificial Revive Intimidate Reset Proof in Attempt 22 (Turn 28222-28278): Shelgon, Flygon, Altaria, Salamence, and Kingdra defeated. Sacrificial Revives via Lilz and Cobalu allowed SAGE to re-enter twice with stat debuffs wiped. Salamence Intimidate reset to 0 Attack debuff, allowing 117+ damage Facade to destroy Salamence. Kingdra finished with Quick Attack priority. All 4 Elite Four members conquered! Cash: ¥21,246. 8 Revives intact.
 - Drake Post-Battle Dialogue Delimitation (Turn 28279-28280 Discovery): Drake's post-battle victory speech consists of 4 sequential text boxes before overworld control returns. Must be fully cleared with B before directional inputs execute.
+- Champion Wallace Battle Progression in Attempt 22 (Turn 28285-28301): Wailord Lv 57 OHKO'd by Bullet Seed. Ace Milotic Lv 58 2HKO'd by Bullet Seed (Ice Beam dealt 54 dmg, triggering Overgrow). Tentacruel Lv 55 dropped to ~15% HP by Quick Attack. SAGE fainted to Sludge Bomb. Sacrificial Revive initiated via Mochi Lv 11.
+- Move PP Status at Wallace (Turn 28296 Discovery): Facade exhausted (0/20 PP), Aerial Ace (0/20 PP). Active moves: Bullet Seed (8/30 PP), Quick Attack (23/30 PP).
+
 
 <hr>
