@@ -11,6 +11,7 @@
 - **Pokémon Saloon `(30, 25)`:** Speedwell's Pokémon Center/Inn + Drink Shop!
   - **Upstairs Balcony (west stairs `(1, 12..8)`):** Free **Healing Beds** (interact from side of pillow tile, e.g. `(3, 4)` facing Right) + **PC** at `(2, 4)`.
   - **Luchador Bartender `(9, 13)`:** Sells **Cacnea Juice** (₽200, 20 HP), **Sugar Skull** (₽700, cures all status), and **Sarsaparilla** (₽700, 60 HP — strictly better value than Super Potion!).
+- **Wagon Merchant `(19, 23)`:** Confronting him about the scam (`Yes`) earns a bribe of an **Amulet Coin** (turn 2635)! Also acts as Speedwell's **Poké Mart** (`Buy/Sell/Quit` — PokéBall ₽200, Great Ball ₽600, **Dusk Ball ₽1000**, Potion ₽300, Super Potion ₽700, Antidote ₽100, Paralyze Heal ₽250, Awakening ₽300, Escape Rope ₽550, Repel ₽350) AND offers a **"special deal"** (checking now).
 - **Karl's Apricorn Craftshop `(17, 39)`:** Karl crafts Apricorn Balls **INSTANTLY** in bulk (quantity picker, zero wait time). Gave a free demonstration **Level Ball** and crafted `Red Apricorn x3` -> `Level Ball x3` (turn 2555–2558). Confirmed Speedwell has a Gym Leader.
 - **Luchador Dojo `(40, 48)`:** Interior holds 6 Luchadores around a wrestling ring (unexplored — stepped back out to heal first).
 - **Speedwell BANK `(44, 55)`:** Unexplored (waiting until healed).
