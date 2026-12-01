@@ -14,3 +14,7 @@
 - **Signpost `(8, 10)`:** `"-Routes 10 & 11- Deep Canyon"`.
 - **Glowing Cyan Crystal `(23, 18)`:** Non-interactive crystal landmark near the southeast banner trail (hinting at Glittering Grotto!).
 - **Item Ball `(27, 21)`:** **`Guard Spec.`** (collected turn 2892; reach by walking behind banner post `(25, 18)`).
+- **Pink Stardust Sand Valley `(20..34, 26..36)`:** Big Bro's rumored pink stardust sand! Diagonal staircases at `(30, 33..34)` & `(32, 32..33)` climb up to the eastern crystal plateau.
+- **Rival Battle — PKMN Trainer Monty `(33, 32)` (defeated turn 2937, ₽570):**
+  - Team: **Whismur♀ Lv. 18** (`Echoed Voice`), **Thistlepig♂ Lv. 19** (evolved Marmroot, Grass/Ground — immune to Sandstorm, `Razor Leaf, Dig`), **Kotora♂ Lv. 17**, **Fluffingo♂ Lv. 16** (holding Oran Berry).
+  - **Reward:** **`HM05` (Rock Smash)** (got a spare from a kind Spelunker)! Confirmed Route 13 from **Mandrake** leads to **North Edelweiss** (and **Edelweiss Labs**), and we need **Speedwell's Gym Leader (Santana)**'s permission/Badge to use HM05 outside battle to clear the rubble blocking the path.

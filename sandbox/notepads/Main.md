@@ -53,6 +53,7 @@
 - **HM01 Cut** (Luciano on Route 6 after Glassworks basement Briefcase quest, turn 1449; also waived Edelweiss gate visitor's fee).
 - **Old Rod** (Snoozing Fisherman at Route 7 Falls `(51, 27)`, turn 1763).
 - **Bicycle** (Luciano's bagman at South Edelweiss west gate `(10, 23)`, turn 1884).
+- **HM05 Rock Smash** (Monty on Route 10 eastern crystal plateau `(33, 32)` after defeating him, turn 2942; requires Speedwell's Gym Badge from **Santana** to use outside battle).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
