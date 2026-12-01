@@ -157,6 +157,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Cipher absorbed Double-Edge and fainted, granting SAGE clean re-entry.
      - Sealeo #2 KO'd by critical STAB Bullet Seed!
      - Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed!
-     - Glacia sending in Glalie #1. SAGE active at 110/292 HP.
+     - Glalie #1 reduced to ~10% red HP by Facade (14/20 PP). SAGE at 92/292 HP (Overgrow active).
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
