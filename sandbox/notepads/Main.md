@@ -3,7 +3,7 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 2: Elite Four Phoebe (4/5 defeated). SAGE Lv 98 (Overgrow Active!) striking final Banette #2 with 2.25x Bullet Seed. 14 Revives in Bag.
+- Status: Attempt 23 Active! Room 2 Phoebe DEFEATED (+¥5,100, Cash: ¥10,123)! SAGE Lv 98 (Overgrow Active!). 14 Revives in Bag. Advancing to Room 3 (Glacia)!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 122/289 (BRN). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: BRN (Active in battle!).
@@ -22,7 +22,7 @@
 - Revive x14 (14 Revives in Bag for Attempt 23!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥5,023 (won ¥4,900 from Sidney)
+- Money: ¥10,123 (won ¥5,100 from Phoebe)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -31,7 +31,7 @@
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
 4. [ ] Challenge the Elite Four (Attempt 23 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (Attempt 23, Turn 28342)!
-    - [ ] Elite Four Member #2 Phoebe
+    - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 23, Turn 28371)!
     - [ ] Elite Four Member #3 Glacia
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace -> Hall of Fame!
