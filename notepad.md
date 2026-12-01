@@ -410,7 +410,7 @@
 - `(5..6, 20)` White stairs ascending to middle sandy terrace (`y = 18..19`); `(24..25, 18)` White stairs ascending to upper terrace (`y = 14..16`), gated by **Cuttable shrubs** at `(22, 16)` and `(23, 15)`.
 - `(9, 13)` **Great Ball** (collected turn 2259 on upper terrace west of Cuttable shrubs).
 - `(12, 12)` Secret Base rock indent in northern cliff.
-- `(9, 22)`, `(8, 26)`, `(15, 29)`, & `(43, 25)` Grey cracked Rock Smash boulders (`(43, 25)` blocks the northeast pass around the cliff behind the wrecked caravan); also two Rock Smash boulders at `(16, 37)` & `(17, 36)` guarding an uncollected red Item Ball at `(16, 36)` just east of stairs `(10..11, 36)`.
+- `(9, 22)`, `(8, 26)`, `(15, 29)`, `(43, 25)`, & `(35, 37)` Grey cracked Rock Smash boulders (`(43, 25)` and `(35, 37)` both block eastern shortcuts beside solid dead tumbleweed bushes); also two Rock Smash boulders at `(16, 37)` & `(17, 36)` guarding an uncollected red Item Ball at `(16, 36)` just east of stairs `(10..11, 36)`.
 - `(10, 25)` **Soft Sand** (collected turn 2268, half-buried in lower desert sand southeast of stairs `(5..6, 20)`).
 - `(38..41, 30..31)` Wrecked covered caravan wagon with an uncollected red Item Ball at `(38, 32)` (and Secret Base hole at `(42, 29)`); approach from the east/south side past `(42, 35)` once we loop around!
 
