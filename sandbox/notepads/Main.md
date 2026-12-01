@@ -76,5 +76,5 @@
 1. [x] Become Hoenn League Champion and enter the Hall of Fame (Turn 28584)!
 2. [x] Received S.S. Ticket from Norman on 1F (Turn 28592)!
 3. [x] Selected BLUE on TV broadcast -> Roaming Legendary Latios awakened across Hoenn (Turn 28592)!
-4. [ ] Meet Professor Birch outside to receive the National Pokédex!
+4. [x] Met Professor Birch outside house and upgraded to the NATIONAL POKÉDEX (Turn 28598)!
 5. [ ] Board S.S. Tidal to travel to the Battle Frontier!
