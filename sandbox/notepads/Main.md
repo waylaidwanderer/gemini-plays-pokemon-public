@@ -34,7 +34,7 @@
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 22, Turn 28216)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 22, Turn 28278)!
-    - [ ] Champion Wallace
+    - [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (Attempt 22). SAGE Lv 97 (144/289 HP, 285 Spe), 8 Revives in Bag, 2 live anchors.
 
 ## Engine / Harness Mechanics Verified
 - Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP (SAGE currently at 112/289 HP).

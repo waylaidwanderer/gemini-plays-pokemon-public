@@ -5145,7 +5145,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 22, Turn 28192)!
     - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 22, Turn 28216)!
     - [x] Elite Four Member #4 Drake DEFEATED (Attempt 22, Turn 28278)!
-    - [ ] Champion Wallace
+    - [ ] Champion Wallace - ACTIVE CHAMPIONSHIP BATTLE! (Attempt 22). SAGE Lv 97 (144/289 HP, 285 Spe), 8 Revives in Bag, 2 live anchors.
 
 ## Engine / Harness Mechanics Verified
 - Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP (SAGE currently at 112/289 HP).
@@ -5245,6 +5245,5 @@ A large meteorological research institute located in northern Route 119 beside t
 - Sacrificial Revive In-Battle Targeting Protocol (Turns 28243-28248 Proof): When active ace faints and anchor is sent in, active anchor occupies Left Box. The fainted ace (SAGE) occupies Row 1 of the Right Column. Pressing Right from Left Box moves cursor directly to Row 1 (SAGE). Revive restores 50% max HP (144/289 HP) with +6 priority. Anchor absorbs incoming attack and faints, granting SAGE a damage-free forced replacement entry with all stat drops reset to 0 and full base Speed restored.
 - Drake Defeat & Sacrificial Revive Intimidate Reset Proof in Attempt 22 (Turn 28222-28278): Shelgon, Flygon, Altaria, Salamence, and Kingdra defeated. Sacrificial Revives via Lilz and Cobalu allowed SAGE to re-enter twice with stat debuffs wiped. Salamence Intimidate reset to 0 Attack debuff, allowing 117+ damage Facade to destroy Salamence. Kingdra finished with Quick Attack priority. All 4 Elite Four members conquered! Cash: ¥21,246. 8 Revives intact.
 - Drake Post-Battle Dialogue Delimitation (Turn 28279-28280 Discovery): Drake's post-battle victory speech consists of 4 sequential text boxes before overworld control returns. Must be fully cleared with B before directional inputs execute.
-
 
 <hr>
