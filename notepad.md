@@ -5129,7 +5129,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0 (1 consumed Turn 26456, 1 consumed Turn 26600, 1 consumed Turn 27034 to cure Freeze)
 - Ultra Ball x0 (sold for ¥600)
-- Revive x8 (8 remaining for Attempt 22!)
+- Revive x7 (7 remaining for Attempt 22!)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥21,246 (won ¥5,500 from Drake)
@@ -5246,6 +5246,5 @@ A large meteorological research institute located in northern Route 119 beside t
 - Drake Post-Battle Dialogue Delimitation (Turn 28279-28280 Discovery): Drake's post-battle victory speech consists of 4 sequential text boxes before overworld control returns. Must be fully cleared with B before directional inputs execute.
 - Champion Wallace Battle Progression in Attempt 22 (Turn 28285-28301): Wailord Lv 57 OHKO'd by Bullet Seed. Ace Milotic Lv 58 2HKO'd by Bullet Seed (Ice Beam dealt 54 dmg, triggering Overgrow). Tentacruel Lv 55 dropped to ~15% HP by Quick Attack. SAGE fainted to Sludge Bomb. Sacrificial Revive initiated via Mochi Lv 11.
 - Move PP Status at Wallace (Turn 28296 Discovery): Facade exhausted (0/20 PP), Aerial Ace (0/20 PP). Active moves: Bullet Seed (8/30 PP), Quick Attack (23/30 PP).
-
 
 <hr>
