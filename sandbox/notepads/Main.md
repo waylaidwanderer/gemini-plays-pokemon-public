@@ -93,3 +93,5 @@
 - Champion Wallace Complete Defeat (Turn 28580 Proof): SAGE Lv 99 with Overgrow active struck first (291 Spe vs 110 Spe) with STAB Bullet Seed, landing 3 hits for fatal damage and KOing Gyarados Lv 56! ALL 6 OF CHAMPION WALLACE'S POKÉMON ARE DEFEATED! SAGE Lv 99 survived the entire gauntlet at 89/295 HP. Attempt 23 is victorious! HOENN CHAMPION!
 
 - Hall of Fame Induction Completed (Turn 28584 Proof): JADE and Champion Wallace entered the Hall of Fame room. Game saved successfully to cartridge SRAM ("SAVING... DON'T TURN OFF THE POWER"). All six team members inducted: SAGE (Sceptile Lv 99), LILZ (Lombre Lv 30), CIPHER (Kadabra Lv 17), COBALU (Aron Lv 18), MOCHI (Wynaut Lv 11), and GUAVA (Tropius Lv 30)! Pokémon Emerald Version main quest successfully completed!
+
+- Official League Champion Induction Card (Turn 28586 Proof): Official Hall of Fame screen reached displaying "LEAGUE CHAMPION! CONGRATULATIONS!" with Trainer JADE (IDNo. 21832) alongside SAGE (Sceptile Lv 99), GUAVA (Tropius Lv 30), CIPHER (Kadabra Lv 17), LILZ (Lombre Lv 30), COBALU (Aron Lv 18), and MOCHI (Wynaut Lv 11)!

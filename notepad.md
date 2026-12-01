@@ -5225,5 +5225,7 @@ A large meteorological research institute located in northern Route 119 beside t
 
 - Hall of Fame Induction Completed (Turn 28584 Proof): JADE and Champion Wallace entered the Hall of Fame room. Game saved successfully to cartridge SRAM ("SAVING... DON'T TURN OFF THE POWER"). All six team members inducted: SAGE (Sceptile Lv 99), LILZ (Lombre Lv 30), CIPHER (Kadabra Lv 17), COBALU (Aron Lv 18), MOCHI (Wynaut Lv 11), and GUAVA (Tropius Lv 30)! Pokémon Emerald Version main quest successfully completed!
 
+- Official League Champion Induction Card (Turn 28586 Proof): Official Hall of Fame screen reached displaying "LEAGUE CHAMPION! CONGRATULATIONS!" with Trainer JADE (IDNo. 21832) alongside SAGE (Sceptile Lv 99), GUAVA (Tropius Lv 30), CIPHER (Kadabra Lv 17), LILZ (Lombre Lv 30), COBALU (Aron Lv 18), and MOCHI (Wynaut Lv 11)!
+
 
 <hr>
