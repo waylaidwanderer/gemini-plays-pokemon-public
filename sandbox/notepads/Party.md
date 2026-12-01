@@ -115,6 +115,7 @@
 - **Bodhi — Meditite (♂, Lv16, `#125` Meditate Pokémon):** **`Psychic / Fighting`** (`2'00"`, `24.7 lbs.`; caught in a `Fast Ball` on Stardust Dunes on Turns 2474–2486; observed move: `Confusion`).
 - **Ganesha — Phanpy (♂, Lv16, `#127` Long Nose Pokémon):** **`Ground`** (`1'08"`, `73.9 lbs.`, ~55 HP at Lv16; PokéDex hints at rolling down hills guiding evolution; caught first ball in a `Lure Ball` on Stardust Dunes on Turns 2493–2501).
 - **Gort — ★ Shiny / Emerald-Variant Barada (♂, Lv16, `#135` Robed Pokémon):** **`Dark / Psychic`** (Emerald-green hooded shiny/rare variant! Caught in our final `Heavy Ball` on Glittering Grotto 1F `(4, 3)` on Turns 2512–2524).
+- **Ishhara — Scaypalm (♀, Lv15, `#115` Napalm Pokémon):** **`Bug / Fire`** (`2'00"`, `9.3 lbs.` — Original Fakemon desert scorpion with a flame-dispensing tail nozzle; caught first ball in a `PokéBall` after `Sleep Powder` on Route 10 `(25, 31)` on Turns 2748–2756!).
 
 
 

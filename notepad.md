@@ -497,7 +497,7 @@
       - **Route 10 Eastern Crystal & Pink Stardust Trail (`Turns 2001–2015`):**
         - **Red Item Ball `(27, 21)` (`Collected Turn 2005`):** **`1x Guard Spec.`** (dead-end eastern alcove).
         - **Secret Base Indent `(14, 21)`** & **`Rock Smash` Boulder `(18, 22)`**.
-        - **Light-Pink Stardust Patches `(20..23, 27..28)` & `(26..29, 30..32)` (`Corrected Turn 2748`):** Low-rate active wild-encounter terrain! Spawned wild **`Scaypalm` ♀ Lv15** at `(25, 31)` on Turn 2748 (`buffeted by Sandstorm — Bug / Fire!`) along glowing cyan crystals leading up side-stairs `(30..32, 31..34)` onto the upper Stardust plateau `(33, 31)`.
+        - **Light-Pink Stardust Patches `(20..23, 27..28)` & `(26..29, 30..34)` (`Verified Turns 2008, 2756`):** Non-encounter visual breadcrumb sand (`note adjacent brown deep-sand patch (22..25, 31..35) spawns wild **`Scaypalm` ♀ Lv15** [`#115` Napalm Pokémon, `Bug / Fire` — caught as `Ishhara` on Turn 2752]!`) leading along glowing cyan crystals up side-stairs `(30..32, 32..34)` onto the upper Stardust plateau `(33, 31)`.
         - **Rival `PKMN Trainer Monty` `(34, 31)` (`DEFEATED FIRST TRY Turn 2037`):** 4 Pokémon — `Whismur` ♀ Lv18 + **`Coppeshu` ♂ Lv19** (`Mishimizu` evolution, **`Water / Steel`**, moves: `Water Pulse`, `Metal Claw`, `Aqua Jet`) + `Fluffingo` ♂ Lv16 (`Oran Berry`, `Peck`) + `Kotora` ♂ Lv17 (`ThunderShock`); prize `¥380` + **`HM05 Rock Smash`** (`requires Badge #2 from Speedwell's Gym Leader Santana to use in field`; Monty also notes `Mandrake City -> Route 13 -> North Edelweiss / Edelweiss Labs`). `Psyche`, `Anansi`, & `Electra` hit Lv21, `Seraph` hit Lv23 (`exact Badge #2 Soft Level Cap = Lv23`).
         - **Western Cliff Trail / `Desert Bypass` Gate (`Verified Turns 2402–2404`):** Gated by `Rock Smash` boulders at `(15, 34)` & `(5, 27)` plus a `Strength` boulder at `(13, 38)` (dead-end pocket at `(9, 32)`).
         - **Main Route 10 Southern Staircase `(19..20, 37..42)` & Mileposts `(18, 36)` / `(21, 36)` (`Verified Turns 2404–2408`):** Multi-tier canyon staircase (requires 2 manual presses per tier) **gated at the bottom by two dark `Rock Smash` boulders at `(19, 43)` & `(20, 43)`** (`"It's a rugged rock, but a Pokémon may be able to smash it."`, `Turn 2408`; Red Item Ball `(16, 42)` sits immediately west on the lower canyon floor).
@@ -774,6 +774,7 @@
 - **Bodhi — Meditite (♂, Lv16, `#125` Meditate Pokémon):** **`Psychic / Fighting`** (`2'00"`, `24.7 lbs.`; caught in a `Fast Ball` on Stardust Dunes on Turns 2474–2486; observed move: `Confusion`).
 - **Ganesha — Phanpy (♂, Lv16, `#127` Long Nose Pokémon):** **`Ground`** (`1'08"`, `73.9 lbs.`, ~55 HP at Lv16; PokéDex hints at rolling down hills guiding evolution; caught first ball in a `Lure Ball` on Stardust Dunes on Turns 2493–2501).
 - **Gort — ★ Shiny / Emerald-Variant Barada (♂, Lv16, `#135` Robed Pokémon):** **`Dark / Psychic`** (Emerald-green hooded shiny/rare variant! Caught in our final `Heavy Ball` on Glittering Grotto 1F `(4, 3)` on Turns 2512–2524).
+- **Ishhara — Scaypalm (♀, Lv15, `#115` Napalm Pokémon):** **`Bug / Fire`** (`2'00"`, `9.3 lbs.` — Original Fakemon desert scorpion with a flame-dispensing tail nozzle; caught first ball in a `PokéBall` after `Sleep Powder` on Route 10 `(25, 31)` on Turns 2748–2756!).
 
 
 
