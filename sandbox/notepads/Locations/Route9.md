@@ -8,8 +8,8 @@
 - `(5..6, 20)` White stairs ascending to middle sandy terrace (`y = 18..19`); `(24..25, 18)` White stairs ascending to upper terrace (`y = 14..16`), gated by **Cuttable shrubs** at `(22, 16)` and `(23, 15)`.
 - `(9, 13)` **Great Ball** (collected turn 2259 on upper terrace west of Cuttable shrubs).
 - `(12, 12)` Secret Base rock indent in northern cliff.
-- `(9, 22)` Grey cracked Rock Smash boulder south of middle terrace.
-- `~(10, 26)` Uncollected red Item Ball visible in lower desert sand southeast of stairs `(5..6, 20)` (spotted on turn 2235 filmstrip).
+- `(9, 22)` & `(8, 26)` Grey cracked Rock Smash boulders in lower desert sand.
+- `(10, 25)` **Soft Sand** (collected turn 2268, half-buried in lower desert sand southeast of stairs `(5..6, 20)`).
 
 ## Trainers
 *(None encountered yet.)*
