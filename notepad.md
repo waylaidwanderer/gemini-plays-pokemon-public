@@ -40,6 +40,7 @@
 - **Daphne** (Anolite ♀, #085, Lv. 9, Normal — Anole Pokémon) — Caught on Route 7 in Poké Ball (turn 1670).
 - **Eros** (Fluffingo ♂, #100, Lv. 14, Normal/Flying — Stream Pokémon) — Caught on Route 8 in Poké Ball (turn 2129).
 - **Argus** (Exeggcute ♂, #088, Lv. 13, Grass/Psychic — Egg Pokémon) — Caught on Route 8 in Poké Ball (turn 2185).
+- **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -65,6 +66,7 @@
 - `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.
 - `Locations/SouthEdelweiss.md`: South Edelweiss landmarks, Inn, Bicycle, and North Edelweiss / Mandrake City leads.
 - `Locations/Route8.md`: Route 8 (Caravan Trail) landmarks, Berries, Trick Hopping Bike sign, trainers, and wild encounters.
+- `Locations/Route9.md`: Route 9 (desert approach / Athantoan Desert) landmarks, items, trainers, and wild encounters.
 
 
 <hr>
@@ -395,6 +397,29 @@
 
 <hr>
 
+<h1><code>Locations/Route9</code></h1>
+
+# Route 9 (Caravan Trail / Desert Approach)
+
+## Connections
+- **West:** Seamless transition from **Route 8** around `(x = 0, y = 18..26)` (stairs at `(5..6, 20)` climb onto upper sandy terrace).
+- **East / South:** Continues into the **Athantoan Desert** toward Mandrake City and North Edelweiss.
+
+## Landmarks & Items
+- `(5..6, 20)` White stairs ascending to upper sandy terrace (`y = 18..19`).
+- `(9, 13)` Uncollected red Item Ball visible on upper northern cliff above `(5..11, 18)`.
+- `(9, 22)` Grey cracked Rock Smash boulder south of upper terrace.
+- `~(10, 26)` Uncollected red Item Ball visible in lower desert sand southeast of stairs `(5..6, 20)` (spotted on turn 2235 filmstrip).
+
+## Trainers
+*(None encountered yet.)*
+
+## Wild Encounters
+- **Slithoom** (#107, Ground — Potdweller Pokémon, Lv. 14; caught **Djinn**♂ on turn 2244 in deep desert sand on upper terrace `~(14, 18)`).
+
+
+<hr>
+
 <h1><code>Locations/Routes1and2</code></h1>
 
 # Routes 1 & 2 (Forest Stroll)
@@ -536,13 +561,13 @@
 - **PokéBall Catch Timing (verified turn 236):** Throwing a PokéBall from `Use` through 3 shakes + click + jingle takes ~`sleep 8500` to land directly on `"Yeehaw! X was caught!"`.
 - **Overworld Doors:** After stepping onto a door horizontally, entering may need an extra `Up` press; wait `sleep 800` after a door warp before moving inside.
 - **Pause & Summary Menu (verified turns 202-204, 225, 280, 292):** Pause menu is a 1D list (0: PokéDex, 1: Pokémon, 2: Bag, 3: Trainer Card, 4: Save, 5: Options, 6: Exit) split into two columns that does **NOT** wrap past Exit (press `Up` to move back up from Exit). Closing a Pokémon's Summary (`B`) returns to the `Summary/Switch/Item/Cancel` submenu inside Party, so exiting from Summary back to the overworld takes 3 `B` presses (`Summary -> Submenu -> Party -> Pause`) plus 1 `B` to close Pause. Party `Switch` slide animation takes ~700ms, so wait `sleep 1000` after confirming a swap before pressing `B`.
-- **Bag Battle Memory & Overworld Chain-Healing:** Bag has **8 pockets** (1=Items, 2=Medicine, 3=PokéBalls, ..., 5=TMs & HMs, 6=Berries, ...; verified turns 1497-1504) and remembers the last-used pocket across battle and overworld (verified turns 189-190, 229). Apricorns are stored in the PokéBalls pocket (turn 209). Using Medicine from Bag in the overworld stays on `"Use on which Pokémon?"` (2-column grid: Left col = slots 0, 2, 4; Right col = slots 1, 3, 5; wait `sleep 1200+` after `Use` fade before confirming target, and `sleep 2000-2500` per heal animation; verified turns 230, 872, 1378, 1505-1507). In Berries pocket, `A` opens a 2x3 grid (`Check Tag | Register`, `▶Use | Give`, `Toss | Cancel`), so `Right, A` selects `Give` (verified turn 620); **caution:** selecting `Use` on a Berry while facing empty loamy soil plants it instead of opening the party screen (step off soil first; verified turn 1500).
+- **Bag Battle Memory & Overworld Chain-Healing:** Bag has **8 pockets** (1=Items, 2=Medicine, 3=PokéBalls, ..., 5=TMs & HMs, 6=Berries, ...; verified turns 1497-1504) and remembers the last-used pocket across battle and overworld (verified turns 189-190, 229). Apricorns are stored in the PokéBalls pocket (turn 209). Using Medicine/Berries from Bag in the overworld stays on `"Use on which Pokémon?"` (2-column grid: Left col = slots 0, 2, 4; Right col = slots 1, 3, 5; wait `sleep 1200+` after `Use` fade before confirming target, and `sleep 2000-2500` per heal animation; **note:** cursor may start on the last active battle Pokémon instead of slot 0, so visually verify highlight before chaining heals; verified turns 230, 872, 1378, 1505-1507, 2192-2193). In Berries pocket, `A` opens a 2x3 grid (`Check Tag | Register`, `▶Use | Give`, `Toss | Cancel`), so `Right, A` selects `Give` (verified turn 620); **caution:** selecting `Use` on a Berry while facing empty loamy soil plants it instead of opening the party screen (step off soil first; verified turn 1500).
 - **TM/HM Teaching Prompt (verified turn 1456):** Selecting a 4-move Pokémon to teach a TM/HM from the Bag jumps directly to the move-delete screen on the 1st `A` (no `"Delete a move?"` Yes/No confirmation box).
 - **Battle Move-Learn & Switch Cursor (verified turns 685, 690, 965, 1098-1102):** Switching a Pokémon into battle resets its move cursor to top-left (Slot 0). Inside single-battle `Pokémon` screen, the currently active Pokémon always moves to top-left `(0, 0)` (swapping with the original lead) and the cursor starts at `(0, 0)`. In **Double Battles**, the `Pokémon` screen stacks the 2 active Pokémon on the Left column (top = active left, bottom = active right) and the 4 benched Pokémon on the Right column (rows 0–3); left slot's single-target moves default target to the right foe (`Left` switches to left foe), and spread moves (like `Incinerate`) flash both foes and require a 2nd `A` to confirm. When a 4-move Pokémon tries to learn a new move, Monomyth skips `"can't learn more than four moves"` — pressing `A` once goes directly to `"Delete a move to make room?"` (`▶Yes/No`), and a 2nd `A` immediately opens the move-delete screen (so stop after 2 `A`s!).
 - **PC Box Cursor & Exit (verified turns 614-617):** Pressing `BACK` from the `PARTY PKMN` panel while holding a Pokémon returns the cursor directly to Box slot `(0, 0)`. Exiting the PC Box with `B` prompts `"Continue Box operations?"` (`▶Yes / No`) — press `Down, A` for `No`.
 - **Infinite-Use TMs, HMs & Move Relearner UI (verified turns 717-734, 1450, 1580, 1615):** TMs are infinite-use (no quantity number; teaching a TM in the field does NOT restore spent PP per Bastion). **HMs in the field (per Luciano, turn 1450):** Pokémon do NOT need to keep an HM in their active 4-move set to use it in the field — as long as they've learned it once before, they'll always remember it! Furthermore, pressing `A` on a Cuttable bush cuts it immediately with no Yes/No dialog box (bushes regrow on map reload; verified turns 1580, 1615). The Free Move Relearner inside Pokémon Centers opens a direct window with `◀ Species ▶` (use `Left`/`Right` to cycle party members) and relearnable moves on the right; 2 `A` presses on a move open the move-delete screen.
 - **Berry & Apricorn Tree Harvesting (verified turns 848, 908, 923, 942, 1026, 1048-1049, 1729, 1828, 2088-2089):** Ripe Berry trees need **3 `A` presses** (`You found X Berries!` -> `Do you want to pick...? Yes/No` -> confirm `Yes`) before the ~5s jingle: `A, sleep 800, A, sleep 1200, A, sleep 5500, B, sleep 700, B, sleep 700, B` (pressing `B` on the 2nd prompt leaves berries unpicked!). Empty loamy berry soil tiles AND tall sunflower stem tiles are solid (unwalkable). Apricorn trees have 4 boxes (`It's an Apricorn Tree...` -> `Hey! There's an Apricorn growing!` -> `Astra found one X!` + `sleep 4500-5000` jingle -> `Astra put away...`).
-- **Overworld Terrain & Field Obstacles (verified turns 1750, 1808, 1837, 2108-2109):** Smooth-outlined blue rain puddles on Route 7 (e.g., `(24..25, 19..20)`, `(74..75, 18..19)`) are **walkable shallow puddles** (unlike rocky-edged deep water pools that require Surf). Grey cracked boulders (`"It's a rugged rock, but a Pokémon may be able to smash it."`) are **Rock Smash** obstacles. Round tan stepping pebbles built into cliffs (e.g., Route 8 `(31, 21..23)`, `(18, 27..28)`) are **Acro Bike Bunny-Hopping shortcuts** (per Route 8 sign `(36, 23)`: hold `B` on the Bicycle to hop up/down them; elevated white bike rails over water use simultaneous `B + Direction` to hop between adjacent rails), distinct from Route 7's steep **Rock Climb** cliffs (`"The cliff is steep. A Pokémon may be able to climb it."`).
+- **Overworld Terrain & Field Obstacles (verified turns 1750, 1808, 1837, 2108-2109, 2231):** Smooth-outlined blue rain puddles on Route 7 (e.g., `(24..25, 19..20)`, `(74..75, 18..19)`) are **walkable shallow puddles** (unlike rocky-edged deep water pools that require Surf). Upper leaf-tip tiles of thin tall pine trees are **walkable behind the canopy** (verified turn 2231 at Route 8 `(17, 65)`). Grey cracked boulders (`"It's a rugged rock, but a Pokémon may be able to smash it."`) are **Rock Smash** obstacles. Round tan stepping pebbles built into cliffs (e.g., Route 8 `(31, 21..23)`, `(18, 27..28)`) are **Acro Bike Bunny-Hopping shortcuts** (per Route 8 sign `(36, 23)`: hold `B` on the Bicycle to hop up/down them; elevated white bike rails over water use simultaneous `B + Direction` to hop between adjacent rails), distinct from Route 7's steep **Rock Climb** cliffs (`"The cliff is steep. A Pokémon may be able to climb it."`).
 
 
 <hr>

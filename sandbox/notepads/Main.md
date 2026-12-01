@@ -38,6 +38,7 @@
 - **Daphne** (Anolite ♀, #085, Lv. 9, Normal — Anole Pokémon) — Caught on Route 7 in Poké Ball (turn 1670).
 - **Eros** (Fluffingo ♂, #100, Lv. 14, Normal/Flying — Stream Pokémon) — Caught on Route 8 in Poké Ball (turn 2129).
 - **Argus** (Exeggcute ♂, #088, Lv. 13, Grass/Psychic — Egg Pokémon) — Caught on Route 8 in Poké Ball (turn 2185).
+- **Djinn** (Slithoom ♂, #107, Lv. 14, Ground — Potdweller Pokémon) — Caught on Route 9 in Poké Ball (turn 2244).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -63,3 +64,4 @@
 - `Locations/Route7.md`: Route 7 (permanent rain) landmarks, Berry trees, trainers, and wild encounters.
 - `Locations/SouthEdelweiss.md`: South Edelweiss landmarks, Inn, Bicycle, and North Edelweiss / Mandrake City leads.
 - `Locations/Route8.md`: Route 8 (Caravan Trail) landmarks, Berries, Trick Hopping Bike sign, trainers, and wild encounters.
+- `Locations/Route9.md`: Route 9 (desert approach / Athantoan Desert) landmarks, items, trainers, and wild encounters.
