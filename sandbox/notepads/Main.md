@@ -79,3 +79,5 @@
 - Level 99 SAGE Stat Verification (Turn 28570 Discovery): SAGE reached Level 99 upon defeating Ludicolo! Max HP 295 (+3), Atk 221 (+3), Def 160 (+2), SpA 240 (+2), SpD 215 (+2), Spe 291 (+3). Overgrow threshold is <= 98 HP. SAGE has 38/295 HP, keeping Overgrow fully active!
 
 - Whiscash Quad Weakness OHKO Mechanics (Turn 28572 Proof): Whiscash Lv 56 (Water/Ground) has a 4.0x quadruple weakness to Grass. SAGE Lv 99 with 240 SpA, STAB (1.5x), and Overgrow (1.5x) delivers 9.0x total damage multiplier with Bullet Seed (~110-125 damage per seed), guaranteeing an instant 1-turn OHKO!
+
+- Whiscash Defeat in Attempt 23 (Turn 28573 Proof): SAGE Lv 99 with Overgrow active struck first (291 Spe vs ~90 Spe) with STAB Bullet Seed. The attack hit 2 times with 4x quadruple super-effective damage, completely OHKOing Whiscash Lv 56 from 100% full HP! SAGE took zero damage, remaining at 38/295 HP with Overgrow active. 5 of Wallace's 6 Pokémon are defeated!
