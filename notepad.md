@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), explored **Speedwell** (`Hecate` renamed, `15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`** Lv20 on `Turn 1919`, swept **`La Casa de Lucha`** for `SafetyGoggles`), defeated **Rival Monty** on **Route 10** for **`HM05 Rock Smash`** (`Turn 2041`), and entered **Stardust Dunes** (`caught Fairy-type Pupnik Vostok`)! Next: explore **Stardust Dunes & Glittering Grotto** to find **Gym Leader Santana**, earn **Badge #2** in **Hollow Canyon**, then cross **Routes 10–11 -> Oasis Cave -> The Farmstead -> Mandrake City**.
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), explored **Speedwell** (`Hecate` renamed, `15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`** Lv20 on `Turn 1919`, swept **`La Casa de Lucha`** for `SafetyGoggles`), defeated **Rival Monty** on **Route 10** for **`HM05 Rock Smash`** (`Turn 2041`), and entered **Stardust Dunes & Glittering Grotto** (`caught Pupnik Vostok, Roggenrola Geode, Barada Klaatu, Woobat Cupid, Clefairy Selene; Anansi evolved into Ariados Lv22 on Turn 2174`)! Next: finish **Glittering Grotto** to find **Gym Leader Santana**, earn **Badge #2** in **Hollow Canyon**, then cross **Routes 10–11 -> Oasis Cave -> The Farmstead -> Mandrake City**.
 - **Badges:** 1 (`Superhot Badge` — Bastion, Catsear City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
@@ -653,14 +653,14 @@
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
 
-## 2. Anansi — Spinarak (♂) — (#017)
+## 2. Anansi — Ariados (♂) — (#018, Long Leg Pokémon — evolved from `Spinarak` `#017` at Lv22 on Turn 2174!)
 - **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
-- **Type:** `Bug / Poison` (Verified Turn 118 Summary)
+- **Type:** `Bug / Poison` (Verified Turn 2176 PokéDex)
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
-- **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
+- **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv21, Turn 2027):** HP 50/50 | Atk 33 | Def 25 | SpA 28 | SpD 28 | Spe 24
-- **Current Moves (FULL 4 SLOTS — `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
+- **Stats (Lv22 `Ariados`, Verified Turn 2179):** HP 70/70 | Atk 53 | Def 43 | SpA 38 | SpD 47 | Spe 30
+- **Current Moves (FULL 4 SLOTS — `Fury Swipes` [skipped Lv21], `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` + any `Ariados` Lv1 moves available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)

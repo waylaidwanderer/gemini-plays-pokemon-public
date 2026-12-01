@@ -17,14 +17,14 @@
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
 
-## 2. Anansi — Spinarak (♂) — (#017)
+## 2. Anansi — Ariados (♂) — (#018, Long Leg Pokémon — evolved from `Spinarak` `#017` at Lv22 on Turn 2174!)
 - **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
-- **Type:** `Bug / Poison` (Verified Turn 118 Summary)
+- **Type:** `Bug / Poison` (Verified Turn 2176 PokéDex)
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
-- **Ability:** `Swarm` (Ups Bug moves by 50% at or below 50%/33% HP)
+- **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv21, Turn 2027):** HP 50/50 | Atk 33 | Def 25 | SpA 28 | SpD 28 | Spe 24
-- **Current Moves (FULL 4 SLOTS — `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` [skipped Lv12, Turn 700] available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
+- **Stats (Lv22 `Ariados`, Verified Turn 2179):** HP 70/70 | Atk 53 | Def 43 | SpA 38 | SpD 47 | Spe 30
+- **Current Moves (FULL 4 SLOTS — `Fury Swipes` [skipped Lv21], `Cut`, `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` + any `Ariados` Lv1 moves available at Move Relearner; permanently unlocked `Cut` in field on Turn 1127!):**
   - `Infestation` (Bug, Special, 20 PP, 100% Acc — traps foe & deals 1/8 Max HP/turn for 4–5 turns! Learned Lv8 on Turn 426 over `Constrict`)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
