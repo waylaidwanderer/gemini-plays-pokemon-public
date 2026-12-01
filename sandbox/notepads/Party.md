@@ -79,7 +79,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv21, Turn 2125):** HP 57/57 | Atk 25 | Def 32 | SpA 34 | SpD 34 | Spe 25
+- **Stats (Lv22, Turn 2461):** HP 59/59 | Atk 26 | Def 33 | SpA 35 | SpD 36 | Spe 26
 - **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
@@ -111,6 +111,7 @@
 - **Cupid — Woobat (♂, Lv17, `#133` Bat Pokémon):** **`Psychic / Flying`** (Caught in a `Friend Ball` [200 initial friendship for `Swoobat` evolution!] in Glittering Grotto `(3, 11)` on Turns 2141–2149).
 - **Selene — Clefairy (♀, Lv16, `#140` Fairy Pokémon):** **`Fairy`** (Caught in a `Moon Ball` in Glittering Grotto `(20, 3)` on Turns 2165–2174; observed move: `Sing`).
 - **Urania — Hoshigaze (♀, Lv18, `#137` Celestial Pokémon):** **`Rock / Fairy`** (`2'04"`, `216.9 lbs.` — Original crystal-carapace starlight tortoise Fakemon; caught first ball in a `Premier Ball` in Glittering Grotto B1F `(45, 11)` on Turns 2221–2228; observed move: `Rapid Spin`).
+- **Polaris — Nosepass (♀, Lv18, `#142` Compass Pokémon):** **`Rock`** (`3'03"`, `213.8 lbs.` — PokéDex hints at evolving near an industrial magnet; caught first ball in a `Love Ball` in Glittering Grotto B1F `(37, 29)` on Turns 2453–2464; observed move: `Rest`).
 
 
 

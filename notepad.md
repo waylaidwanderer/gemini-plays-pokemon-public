@@ -534,13 +534,14 @@
       - **Sand Bandit Raúl `(37, 48)` (`DEFEATED Turn 2278`):** South past Ramón `(44, 24..46) -> (45..38, 48)` beside Giant Purple Crystal `(34..35, 45..47)`. 3 Pokémon — `Trapinch` ♂ Lv15 + `Meditite` ♀ Lv15 (`Feint`) + `Cacnea` ♀ Lv15 (`Anansi` hit Lv23 & learned `Poison Fang`).
       - **Central B1F Junction `(32, 34)` (`Verified Turns 2288–2309`):**
         - North loop `(31, 30) -> (29, 28)` leads either down stairs `(29, 29)` to east side of **Giant Ice-Blue Crystal `(24..25, 26..27)`** (`east-facing one-way return ledge at (25, 30..32)`), OR northeast `(32, 24) -> (36, 28)` to **ascending ladder `(38, 30)`** (`warps to 1F (38, 30) beside one-way west escape ledge (34, 30..31) back to 1F entrance trail!`; note `(43, 19) -> (37, 19)` on B1F is **gated northwest by two `Rock Smash` boulders at `(35, 18)` & `(36, 17)`**, `Verified Turn 2318`, and jumps south ledge `(34..36, 24)` onto `(35, 25)`!).
-        - Main forward path goes **west** `(32, 34) -> (28, 35) -> (23, 34) -> (23, 32)+`.
+        - Main west spur `(32, 34) -> (27, 35) -> (23, 33..35)` ends below south-facing one-way return ledge `(21..25, 32)` (wall `y=36` south, wall `x=21` west, and unbroken wall `y=22` north of `(26..34, 24..28)`, `Verified Turns 2445–2452` with `9.5`-tile light — confirming Western B1F `x=0..24` is strictly gated behind `Rock Smash` boulders `(35, 18)` & `(36, 17)`!).
     - **Wild Pokémon (`Glittering Grotto`):**
       - **`Roggenrola`** (`#130` Mantle Pokémon, `Rock`, caught ♀ Lv15 at `(30, 45)` on Turns 2072–2080 -> **`Geode`**; observed move: **`Rock Blast`** — keep `Demeter` or `Athena` in front rather than `2x` Rock-weak `Seraph`!).
       - **`Barada`** (`#135` Robed Pokémon, **`Dark / Psychic`**, evolves/relates to `Nicto`, caught ♀ Lv18 in `Fast Ball` at `(32, 39)` on Turns 2084–2099 -> **`Klaatu`**; Ability: **`Bad Dreams`** [`1/8` Max HP/turn sleep damage, `Verified Turn 2315`!]; observed moves: `Psywave`, `Hypnosis`, **`Instruct`**; wild `Barada` can hold **`Tanga Berry`**, `Verified Turn 2248` — multi-hit `Twineedle` weakens only Hit #1 and still OHKOs!).
       - **`Woobat`** (`#133` Bat Pokémon, `Psychic / Flying`, caught ♂ Lv17 in `Friend Ball` at `(3, 11)` on Turns 2141–2149 -> **`Cupid`**).
       - **`Clefairy`** (`#140` Fairy Pokémon, `Fairy`, caught ♀ Lv16 in `Moon Ball` at `(20, 3)` on Turns 2165–2174 -> **`Selene`**; observed move: `Sing`).
       - **`Hoshigaze`** (`#137` Celestial Pokémon, **`Rock / Fairy`**, `216.9 lbs.`, caught ♀ Lv18 in `Premier Ball` on B1F `(45, 11)` on Turns 2221–2228 -> **`Urania`**; observed move: `Rapid Spin`).
+      - **`Nosepass`** (`#142` Compass Pokémon, `Rock`, `213.8 lbs.`, caught ♀ Lv18 in `Love Ball` on B1F `(37, 29)` on Turns 2453–2464 -> **`Polaris`**; observed move: `Rest`).
 
 
 <hr>
@@ -730,7 +731,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv21, Turn 2125):** HP 57/57 | Atk 25 | Def 32 | SpA 34 | SpD 34 | Spe 25
+- **Stats (Lv22, Turn 2461):** HP 59/59 | Atk 26 | Def 33 | SpA 35 | SpD 36 | Spe 26
 - **Current Moves (FULL 4 SLOTS — `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner):**
   - `Mud-Slap` (Ground, Special, 20 BP, 10 PP — STAB + 100% `-1 Accuracy`; learned Lv10 on Turn 603)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
@@ -762,6 +763,7 @@
 - **Cupid — Woobat (♂, Lv17, `#133` Bat Pokémon):** **`Psychic / Flying`** (Caught in a `Friend Ball` [200 initial friendship for `Swoobat` evolution!] in Glittering Grotto `(3, 11)` on Turns 2141–2149).
 - **Selene — Clefairy (♀, Lv16, `#140` Fairy Pokémon):** **`Fairy`** (Caught in a `Moon Ball` in Glittering Grotto `(20, 3)` on Turns 2165–2174; observed move: `Sing`).
 - **Urania — Hoshigaze (♀, Lv18, `#137` Celestial Pokémon):** **`Rock / Fairy`** (`2'04"`, `216.9 lbs.` — Original crystal-carapace starlight tortoise Fakemon; caught first ball in a `Premier Ball` in Glittering Grotto B1F `(45, 11)` on Turns 2221–2228; observed move: `Rapid Spin`).
+- **Polaris — Nosepass (♀, Lv18, `#142` Compass Pokémon):** **`Rock`** (`3'03"`, `213.8 lbs.` — PokéDex hints at evolving near an industrial magnet; caught first ball in a `Love Ball` in Glittering Grotto B1F `(37, 29)` on Turns 2453–2464; observed move: `Rest`).
 
 
 
