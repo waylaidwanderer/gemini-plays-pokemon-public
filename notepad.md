@@ -5200,5 +5200,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Sacrificial Revive Row 4 SAGE Verification (Turn 28557 Proof): When anchor from Slot 5 (Mochi) is sent out via SHIFT after active Pokémon faints, the fainted ace (SAGE) swaps into Slot 5. On the in-battle Bag item party targeting screen, active Mochi occupies Left Box, and SAGE occupies Row 4 of the Right Column (Row 1 Lilz, Row 2 Cipher, Row 3 Cobalu, Row 4 SAGE, Row 5 Guava). Navigation from Left Box: Right, Down, Down, Down, A uses Revive on SAGE, restoring 146/292 HP with 100% clean status!
 - Tentacruel Engagement & Overgrow Re-Activation (Turn 28562 Discovery): SAGE re-entered cleanly at 146 HP via Sacrificial Revive. SAGE struck Tentacruel with priority Quick Attack, dropping it to ~5% HP (deep red). Tentacruel countered with Sludge Bomb dealing 78 damage, reducing SAGE to 68/292 HP. SAGE did NOT get poisoned (clean status!). Because 68 <= 97 HP, SAGE's Overgrow ability is re-activated for the remainder of the battle!
 
+- Wallace Full Restore #2 Depletion on Tentacruel in Attempt 23 (Turn 28563 Discovery): Wallace used his second and FINAL Full Restore on Tentacruel Lv 55 at ~5% HP, restoring it to full HP and forfeiting its attack for the turn. SAGE took zero damage (remains at 68/292 HP with Overgrow active) and countered with Quick Attack dealing ~80 physical damage, reducing Tentacruel back to ~50% HP. Champion Wallace now has ZERO Full Restores remaining for the entire battle!
+
 
 <hr>
