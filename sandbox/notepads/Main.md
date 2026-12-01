@@ -6,7 +6,7 @@
 - Status: Attempt 23 Active! Room 2: Elite Four Phoebe (3/5 defeated: both Dusclops & Banette #1 DEFEATED!). SAGE (158/289 HP) facing Sableye Lv 50. 14 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 158/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
+1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 122/289 (BRN). Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (14/30), Aerial Ace (17/20), Facade (18/20), Quick Attack (30/30). Status: BRN (Active in battle!).
 2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
 3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
 4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
