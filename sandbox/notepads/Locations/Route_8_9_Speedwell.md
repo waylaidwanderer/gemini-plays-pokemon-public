@@ -71,8 +71,8 @@
 - **Surrounding `PokéNav` Region Map Landmarks (`Verified Turns 1862–1864, 1942–1946`):**
   - **North of Speedwell (`(50..51, 2)` via road `(50, 27..2)`):** **`Hollow Canyon` — Speedwell's Open-Air Gym Gate!** Currently blocked at `(51, 1)` between concrete plinths `(50, 1)` & `(52, 1)` by a Sand Bandit guard (`"Gym? ... Closest you could get is up through here. But Santana's out. Sorry. See you next week."`, `Turn 1944`). Note fast eastern staircase shortcut `(40..41, 31..39)` connects Upper Terrace `(41, 30)` directly down to Middle Terrace `(41, 40)`.
   - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
-  - **West off Route 10:** **`Desert Bypass`**.
-  - **East of Route 10:** **`Route 11`** -> **`Oasis Cave`** -> **`The Farmstead`** -> **Mandrake City**.
+  - **West off Route 10:** **`Desert Bypass`** (gated by `Rock Smash` at `(15, 34)`/`(5, 27)` + `Strength` at `(13, 38)`).
+  - **East / Southeast Southern Desert Loop (`Verified Turns 2470–2472 PokéNav Map`):** **`Route 10`** -> **`Route 11`** (south of `Stardust Dunes`) -> **`Oasis Cave`** -> **`Overgrown Oasis`** -> **`Route 12`** -> **`Runaground`** (red landmark directly south of Mandrake City's eastern peninsula!).
 
 ## Stardust Dunes & Glittering Grotto (`Turns 2043+`)
 - **West Seamless Border (`Route 10 (40, 31) <-> Stardust Dunes (0, 34)`, Verified Turn 2043):** Clear weather (no Sandstorm!). Matches Big Bro's fallen-star pink Stardust valley rumor (`Turn 1643`).
