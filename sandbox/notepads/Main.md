@@ -3,15 +3,15 @@
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 2 Phoebe DEFEATED (+¥5,100, Cash: ¥10,123)! SAGE Lv 98 (Overgrow Active!). 14 Revives in Bag. Advancing to Room 3 (Glacia)!
+- Status: Attempt 23 Active! Room 3 Glacia in battle: Sealeo #1 KO'd, Sealeo #2 at ~5% HP. SAGE Lv 98 restoring to 146/292 HP via Revive (Burn cleared!), Cipher Lv 17 active on field. 13 Revives remaining.
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 98) - Lead! HP: 122/292 (BRN). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (18/20), Quick Attack (30/30). Status: BRN (Active in battle!).
-2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK (100% Restored!).
-3. CIPHER (Kadabra ♂, Level 17) - Sacrificial Anchor! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25). Status: OK (100% Restored!).
-4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK (100% Restored!).
-5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK (100% Restored!).
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK (100% Restored!).
+1. SAGE (Sceptile ♂, Level 98) - 146/292 HP (restoring via Revive), Status: OK (Burn cured!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (14/30), Aerial Ace (0/20 - Grudge absorbed), Facade (15/20, 70 BP), Quick Attack (30/30).
+2. LILZ (Lombre ♀, Level 30) - Moves: Dive (10/10), Waterfall (15/15), Surf (15/15), Flash (20/20). HP: 85/85. Status: OK.
+3. CIPHER (Kadabra ♂, Level 17) - Active Sacrificial Anchor on field! HP: 41/41. Moves: Teleport (20/20), Confusion (25/25).
+4. COBALU (Aron ♂, Level 18) - Moves: Cut (30/30), Rock Smash (15/15), Dig (10/10), Strength (15/15). HP: 49/49. Status: OK.
+5. MOCHI (Wynaut ♂, Level 11) - Moves: Splash, Charm, Encore. HP: 42/42. Status: OK.
+6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK.
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
@@ -19,7 +19,7 @@
 - Macho Brace (received from Victoria Winstrate)
 - Full Heal x0
 - Ultra Ball x0
-- Revive x14 (14 Revives in Bag for Attempt 23!)
+- Revive x13 (1 used to revive SAGE during Glacia)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
 - Money: ¥10,123 (won ¥5,100 from Phoebe)
@@ -49,10 +49,8 @@
 - Move Menu Clamping for Slot 4 (Quick Attack): Pressing Down then Right on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 4 (Quick Attack).
 - League Mart Counter Spatial Alignment: The Poké Mart clerk in the League Lobby stands at (16, 3) behind the counter at (16, 4). The player must stand at (16, 4) facing North to interact across the counter.
 - Sidney Clean 5-0 Sweep in Attempt 23 (Turn 28330-28342 Proof): Mightyena OHKO'd by STAB Bullet Seed off 235 SpA (bypassing Intimidate). Absol 2HKO'd by Facade (SAGE took 41 dmg, 248/289 HP). Shiftry OHKO'd by 2x Super Effective Aerial Ace (214+ dmg). Cacturne OHKO'd by Aerial Ace (243+ dmg). Crawdaunt OHKO'd by 3.0x STAB Super Effective Bullet Seed (156+ dmg). Room 1 conquered with 0 Revives used!
-- League Mart 7-Revive Purchase Protocol (Turn 28325 Proof): Interacting across counter at (16, 4): A -> B (dismiss Welcome!) -> A (BUY). Navigate Down x5 to Revive (Row 6) -> A. Set quantity to 7 via Up x6 (from x01 to x07). A -> wait 1500ms -> A (confirm ¥10,500) -> B x3 to exit.
 - Phoebe Full Restore #1 on Dusclops in Attempt 23 (Turn 28360 Discovery): Phoebe used Full Restore #1 on Dusclops Lv 51 at critical red HP (~10%), restoring Dusclops to full HP and forfeiting Dusclops's attack for the turn. Phoebe has only 1 Full Restore remaining in reserve (for Sableye).
 - Level 98 SAGE Stat Verification (Turn 28366-28367 Discovery): SAGE reached Level 98 upon defeating Phoebe's Banette #1! Max HP 292 (+3), Atk 218 (+2), Def 158 (+2), SpA 238 (+3), SpD 213 (+2), Spe 288 (+3). Overgrow threshold is <= 97 HP.
 - Move Selection Clamping for Slot 3 (Facade) (Turn 28383-28385 Proof): Pressing Down then Left on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 3 (bottom-left, Facade) from any starting slot.
-- Forced Replacement Switch Menu Protocol (Turn 28388 Proof): On the forced switch screen ("Choose a POKéMON."), pressing Right from Left Box moves to Row 1 (Lilz), Down moves to Row 2 (Cipher). Pressing A opens the mini-menu with SEND OUT / SUMMARY / CANCEL (cursor on SEND OUT). Pressing A confirms SEND OUT.
 - Fainting Clears Status Conditions: SAGE fainted to Blizzard from Sealeo Lv 52, which completely removed SAGE's Burn status condition. Reviving SAGE restores SAGE to 146/292 HP (50%) with NO status debuff.
 - In-Battle Bag Item Party Targeting Protocol (Turn 28406-28407 Proof): From active anchor in Left Box (Cipher), pressing Right moves cursor directly to Row 1 of Right Column (Lilz). From Row 1, pressing Down moves cursor directly to Row 2 (SAGE). Pressing A uses the Revive on SAGE.

@@ -151,5 +151,9 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   4. [x] Elite Four Member #1 Sidney DEFEATED (+¥4,900, Turn 28342)! Clean 5-0 sweep!
   5. [x] Elite Four Member #2 Phoebe DEFEATED (+¥5,100, Turn 28371)! Clean sweep!
   6. [ ] Elite Four Member #3 Glacia (Room 3) - ACTIVE!
+     - Sealeo #1 KO'd by 140 BP Facade.
+     - Sealeo #2 reduced to ~5% red HP.
+     - SAGE fainted to Blizzard, clearing Burn status completely!
+     - Cipher Lv 17 deployed as sacrificial anchor; executing Revive on SAGE (146/292 HP).
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
