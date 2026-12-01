@@ -44,6 +44,7 @@
 - **Serket** (Scorpel ♀, #119, Lv. 13, Bug — Razor Pokémon) — Caught on Route 9 in Poké Ball (turn 2303).
 - **Tiamat** (Trapinch ♀, #112, Lv. 12, Ground, Arena Trap — Ant Pit Pokémon) — Caught on Route 9 in Great Ball (turn 2465).
 - **Ifrit** (Scaypalm ♂, #115, Lv. 16, Bug/Fire — Napalm Pokémon) — Caught on Route 10 in Level Ball (turn 2878).
+- **Osiris** (Cacnea ♂, Lv. 15, Grass, teal-crowned variant) — Caught on Route 10 in Great Ball (turn 2896; tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -203,10 +204,13 @@
 
 ## Wild Encounters
 - **Scaypalm** (#115, Bug/Fire — Napalm Pokémon): Lv. 16 (`Struggle Bug`, `Will-O-Wisp` per lore; caught **Ifrit** ♂ in Level Ball, turn 2878).
-- Watch for **Cacnea** (needed for Speedwell `(31, 49)` in-game trade -> **`Tangtrip`**!) and **Laikosmo** / **Pogonuva** / **Nicto**!
+- **Cacnea** (Grass): Lv. 15 (caught **Osiris** ♂ teal-crowned variant in Great Ball, turn 2896 — tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
+- Watch for **Laikosmo** / **Pogonuva** / **Nicto**!
 
 ## Trainers & Landmarks
-- (Exploring...)
+- **Signpost `(8, 10)`:** `"-Routes 10 & 11- Deep Canyon"`.
+- **Glowing Cyan Crystal `(23, 18)`:** Non-interactive crystal landmark near the southeast banner trail (hinting at Glittering Grotto!).
+- **Item Ball `(27, 21)`:** **`Guard Spec.`** (collected turn 2892; reach by walking behind banner post `(25, 18)`).
 
 
 <hr>
@@ -638,7 +642,7 @@
 - **Stairs & Ladders (verified turns 131, 150-151, 981, 999, 1073, 1174-1175, 1272, 1275-1279, 1353-1355):** Vertical (north/south) outdoor staircases AND indoor red ladders move at half speed (2 directional presses per tile/rung); at the bottom of an indoor red ladder you must step 1 tile `Down` off the ladder-base rail tile before moving Left/Right. Horizontal diagonal (east/west) outdoor staircases take 1 press per tile in X and shift Y by ±1 following the visual slope. Sideways indoor stairwells (e.g., Glassworks `(45..46, 14)`, Basement `(47..48, 31)`) can ONLY be entered by walking from their open side (not from above/below).
 - **Poké Mart Menu Timing (verified turns 154-155):** Each Mart prompt ("How many?", "That will be ₽X", "Here you go!") takes ~700-800ms to type out; wait `sleep 1000` after each `A` confirmation before pressing `Up`/`Down`/`A`.
 - **Nurse Joy Healing (verified turns 173-174, 270, 397):** Nurse Joy has 3 text boxes before her Yes/No prompt (pressing `B` on the 3rd box declines healing). Use 4x `A` with `sleep 1000` between presses, followed by `sleep 5500` (4–5 Pokémon) or `sleep 6500` (full 6 Pokémon) for the healing jingle, then `B` x 4 (`sleep 1000` between) to close cleanly.
-- **PokéBall Catch Timing (verified turn 236):** Throwing a PokéBall from `Use` through 3 shakes + click + jingle takes ~`sleep 8500` to land directly on `"Yeehaw! X was caught!"`.
+- **PokéBall Catch Timing (verified turns 236, 2868, 2877–2878, 2896):** Throwing a PokéBall from `Use` through 3 shakes + click + jingle takes ~`sleep 8500` to land directly on `"Yeehaw! X was caught!"`. If a battle animation or ball shake is still mid-playback, `["L", "sleep 3000-4000"]` safely lets it finish without confirming or cancelling any prompts.
 - **Overworld Doors:** After stepping onto a door horizontally, entering may need an extra `Up` press; wait `sleep 800` after a door warp before moving inside.
 - **Pause & Summary Menu (verified turns 202-204, 225, 280, 292):** Pause menu is a 1D list (0: PokéDex, 1: Pokémon, 2: Bag, 3: Trainer Card, 4: Save, 5: Options, 6: Exit) split into two columns that does **NOT** wrap past Exit (press `Up` to move back up from Exit). Closing a Pokémon's Summary (`B`) returns to the `Summary/Switch/Item/Cancel` submenu inside Party, so exiting from Summary back to the overworld takes 3 `B` presses (`Summary -> Submenu -> Party -> Pause`) plus 1 `B` to close Pause. Party `Switch` slide animation takes ~700ms, so wait `sleep 1000` after confirming a swap before pressing `B`.
 - **Bag Battle Memory & Overworld Chain-Healing:** Bag has **8 pockets** (1=Items, 2=Medicine, 3=PokéBalls, 4=Battle Items, 5=TMs & HMs, 6=Berries, 7=Key Items, 8=Free Space; verified turns 1497-1504, 2268) and remembers the last-used pocket across battle and overworld (verified turns 189-190, 229). Apricorns are stored in the PokéBalls pocket (turn 209). Using Medicine/Berries from Bag in the overworld stays on `"Use on which Pokémon?"` (2-column grid: Left col = slots 0, 2, 4; Right col = slots 1, 3, 5; wait `sleep 1200+` after `Use` fade before confirming target, and `sleep 2000-2500` per heal animation; **note:** cursor may start on the last active battle Pokémon instead of slot 0, so visually verify highlight before chaining heals; verified turns 230, 872, 1378, 1505-1507, 2192-2193). In Berries pocket, `A` opens a 2x3 grid (`Check Tag | Register`, `▶Use | Give`, `Toss | Cancel`), so `Right, A` selects `Give` (verified turn 620); **caution:** selecting `Use` on a Berry while facing empty loamy soil plants it instead of opening the party screen (step off soil first; verified turn 1500).

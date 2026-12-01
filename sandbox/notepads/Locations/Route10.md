@@ -7,7 +7,10 @@
 
 ## Wild Encounters
 - **Scaypalm** (#115, Bug/Fire — Napalm Pokémon): Lv. 16 (`Struggle Bug`, `Will-O-Wisp` per lore; caught **Ifrit** ♂ in Level Ball, turn 2878).
-- Watch for **Cacnea** (needed for Speedwell `(31, 49)` in-game trade -> **`Tangtrip`**!) and **Laikosmo** / **Pogonuva** / **Nicto**!
+- **Cacnea** (Grass): Lv. 15 (caught **Osiris** ♂ teal-crowned variant in Great Ball, turn 2896 — tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
+- Watch for **Laikosmo** / **Pogonuva** / **Nicto**!
 
 ## Trainers & Landmarks
-- (Exploring...)
+- **Signpost `(8, 10)`:** `"-Routes 10 & 11- Deep Canyon"`.
+- **Glowing Cyan Crystal `(23, 18)`:** Non-interactive crystal landmark near the southeast banner trail (hinting at Glittering Grotto!).
+- **Item Ball `(27, 21)`:** **`Guard Spec.`** (collected turn 2892; reach by walking behind banner post `(25, 18)`).
