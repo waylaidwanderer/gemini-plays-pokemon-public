@@ -331,8 +331,8 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
 6. [ ] Challenge and defeat the Elite Four & Champion (Attempt 23 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (5-0 clean sweep, Turn 28342)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (5-0 clean sweep, Turn 28371)!
-    - [ ] Elite Four Member #3 Glacia - Active!
-    - [ ] Elite Four Member #4 Drake
+    - [x] Elite Four Member #3 Glacia DEFEATED (Turn 28459)!
+    - [ ] Elite Four Member #4 Drake - Active!
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Elite Four & Champion Scouting & Strategy
@@ -5144,7 +5144,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 3 Glacia in battle: 4 of 5 Pokémon DEFEATED (Sealeo #1, Sealeo #2, Walrein, Glalie #1)! Glacia sending in her final Pokémon: Glalie #2 Lv 52. SAGE Lv 98 active at 74/292 HP (Overgrow active!). 13 Revives remaining.
+- Status: Attempt 23 Active! Room 3 Glacia DEFEATED (+¥5,300, Cash: ¥15,423)! SAGE Lv 98 (Overgrow active!). 13 Revives in Bag. Advancing to Room 4 (Drake)!
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 74/292 (Overgrow active!), Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (9/30), Aerial Ace (0/20 - Grudge absorbed), Facade (12/20, 70 BP), Quick Attack (29/30).
@@ -5163,7 +5163,7 @@ A large meteorological research institute located in northern Route 119 beside t
 - Revive x13 (1 used to revive SAGE during Glacia)
 - Hyper Potion x0
 - Master Ball x1 (obtained in Team Aqua Hideout Archie's Office!)
-- Money: ¥10,123 (won ¥5,100 from Phoebe)
+- Money: ¥15,423 (won ¥5,100 from Phoebe, ¥5,300 from Glacia)
 - Key Items: Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
 ## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
@@ -5173,11 +5173,12 @@ A large meteorological research institute located in northern Route 119 beside t
 4. [ ] Challenge the Elite Four (Attempt 23 Active):
     - [x] Elite Four Member #1 Sidney DEFEATED (Attempt 23, Turn 28342)!
     - [x] Elite Four Member #2 Phoebe DEFEATED (Attempt 23, Turn 28371)!
-    - [ ] Elite Four Member #3 Glacia
+    - [x] Elite Four Member #3 Glacia DEFEATED (Attempt 23, Turn 28459)!
     - [ ] Elite Four Member #4 Drake
     - [ ] Champion Wallace -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
+- Glacia Clean Sweep in Attempt 23 (Turn 28383-28459 Proof): Sealeo #1 KO'd by Facade. Sealeo #2 damaged by Facade; SAGE revived to 146 HP via Cipher sacrificial anchor; Sealeo #2 KO'd by Bullet Seed. Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed. Glalie #1 KO'd by Facade after surviving Full Restore. Glalie #2 Lv 52 OHKO'd by critical hit Facade! Glacia defeated, earning ¥5,300 prize money.
 - Glacia Full Restore #1 Depletion (Turn 28415 Discovery): Glacia used Full Restore #1 on Sealeo #2 at critical red HP (~5%), restoring it to full HP and forfeiting its attack for the turn.
 - Glacia Full Restore #2 Depletion (Turn 28449 Discovery): Glacia used her second and FINAL Full Restore on Glalie #1 at critical red HP (~10%), restoring it to full HP and forfeiting its attack for the turn. Glacia has ZERO Full Restores remaining for the rest of the battle.
 - Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 285 (+3). Overgrow threshold is <= 96 HP.
