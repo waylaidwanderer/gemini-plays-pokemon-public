@@ -156,6 +156,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Cipher Lv 17 deployed as sacrificial anchor, executed Revive on SAGE (restored to 146/292 HP).
      - Cipher absorbed Double-Edge and fainted, granting SAGE clean re-entry.
      - Sealeo #2 KO'd by critical STAB Bullet Seed!
-     - Glacia sending in Glalie #1. SAGE active at 128/292 HP.
+     - Glacia sent out Ace Walrein Lv 53 (3rd Pokémon). SAGE active at 128/292 HP.
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!

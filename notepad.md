@@ -466,7 +466,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
      - Cipher Lv 17 deployed as sacrificial anchor, executed Revive on SAGE (restored to 146/292 HP).
      - Cipher absorbed Double-Edge and fainted, granting SAGE clean re-entry.
      - Sealeo #2 KO'd by critical STAB Bullet Seed!
-     - Glacia sending in Glalie #1. SAGE active at 128/292 HP.
+     - Glacia sent out Ace Walrein Lv 53 (3rd Pokémon). SAGE active at 128/292 HP.
   7. [ ] Defeat Elite Four Drake (Room 4).
   8. [ ] Defeat Champion Wallace -> HALL OF FAME!
 
@@ -5140,7 +5140,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 98, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 3 Glacia in battle: Sealeo #1 & #2 DEFEATED! Glacia sending in Glalie. SAGE Lv 98 active at 128/292 HP (clean status). 13 Revives remaining.
+- Status: Attempt 23 Active! Room 3 Glacia in battle: Sealeo #1 & #2 DEFEATED! Glacia sent out Ace Walrein Lv 53. SAGE Lv 98 active at 128/292 HP (clean status). 13 Revives remaining.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 98) - Active on field! HP: 128/292, Status: OK (clean!). Max HP: 292. Atk 218, Def 158, SpA 238, SpD 213, Spe 288. Moves: Bullet Seed (10/30), Aerial Ace (0/20 - Grudge absorbed), Facade (15/20, 70 BP), Quick Attack (30/30).
