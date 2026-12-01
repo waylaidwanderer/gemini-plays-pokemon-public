@@ -599,8 +599,9 @@
 
 ## Glittering Grotto
 - Dark crystal cavern entered from Stardust Dunes `(27, 9)` -> interior `(28, 48)` (turn 2958).
+- **Smoking-Gun Clue (Turn 2999–3000, Speedwell Saloon Sand Bandit `(7, 18)`):** *"Santana has me working hard in the Stardust Dunes mining site. Back hurts. Feet are sore. But, the crystal trade keeps our town alive."* — Confirms **Glittering Grotto** is Santana's crystal mining site and our primary destination for locating **Gym Leader Santana**!
 - Lore from Speedwell `(41, 24)`: Locals visit Glittering Grotto at night to gaze into the **`Kodaismos`** (*"Trying to warp or erase such painful memories can only lead to trouble..."*).
-- Testing whether glowing crystals `(26, 47)` light up the room or if Flash/another lead is nearby.
+- Verified glowing crystal `(26, 47)` is scenic (non-interactive); entrance chamber stretches west/east below the cliff wall at `y=44`.
 
 
 <hr>
