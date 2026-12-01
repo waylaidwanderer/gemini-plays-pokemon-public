@@ -5134,7 +5134,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 97, Male), Nickname: SAGE
-- Status: Attempt 23 Active! Room 2: Elite Four Phoebe (2/5 defeated: both Dusclops DEFEATED!). SAGE (158/289 HP) facing Banette #1. 14 Revives in Bag.
+- Status: Attempt 23 Active! Room 2: Elite Four Phoebe (2/5 defeated). SAGE (158/289 HP) striking Banette #1 with Aerial Ace (Grudge absorption active). 14 Revives in Bag.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 97) - Lead! HP: 158/289. Max HP: 289. Atk 216, Def 156, SpA 235, SpD 211, Spe 285. Moves: Bullet Seed (16/30), Aerial Ace (18/20), Facade (18/20), Quick Attack (30/30). Status: OK (Active in battle!).
@@ -5182,6 +5182,5 @@ A large meteorological research institute located in northern Route 119 beside t
 - Sidney Clean 5-0 Sweep in Attempt 23 (Turn 28330-28342 Proof): Mightyena OHKO'd by STAB Bullet Seed off 235 SpA (bypassing Intimidate). Absol 2HKO'd by Facade (SAGE took 41 dmg, 248/289 HP). Shiftry OHKO'd by 2x Super Effective Aerial Ace (214+ dmg). Cacturne OHKO'd by Aerial Ace (243+ dmg). Crawdaunt OHKO'd by 3.0x STAB Super Effective Bullet Seed (156+ dmg). Room 1 conquered with 0 Revives used!
 - League Mart 7-Revive Purchase Protocol (Turn 28325 Proof): Interacting across counter at (16, 4): A -> B (dismiss Welcome!) -> A (BUY). Navigate Down x5 to Revive (Row 6) -> A. Set quantity to 7 via Up x6 (from x01 to x07). A -> wait 1500ms -> A (confirm ¥10,500) -> B x3 to exit.
 - Phoebe Full Restore #1 on Dusclops in Attempt 23 (Turn 28360 Discovery): Phoebe used Full Restore #1 on Dusclops Lv 51 at critical red HP (~10%), restoring Dusclops to full HP and forfeiting Dusclops's attack for the turn. Phoebe has only 1 Full Restore remaining in reserve (for Sableye).
-
 
 <hr>
