@@ -19,3 +19,5 @@
   - **Lower Chasm East Ascent & Under-Bridge Corridor (`Turns 3253–3271`):**
     - `Rock Smash` boulder `(43, 35)` (`smashed Turn 3253 — spawned wild Roggenrola ♀ Lv12`) -> stairs `(48..49, 32)` -> Wooden Bridge `(45..52, 28)` -> stairs `(56..57, 23)` -> plateau `(49..58, 18..22)` (`branches east to Biker (58, 18) & lower canyon (53, 31), or west down ramp (48, 21) -> (47, 22)`).
     - **Biker Grimes `(42, 21 -> 42, 22)` — DEFEATED Turn 3270:** 2 Pokémon — `Barada` ♂ Lv23 (`Robed Pokémon`) + `Whirlipede` ♀ Lv20 (`Dusk Ball`, `Protect`, `Pursuit`); prize `¥720` w/ `Amulet Coin`.
+    - **Northern Under-Bridge Terminus (`via x=41, y=23..10 -> stairs (42..43, 8..9)`, `Turns 3273–3278`):** `Secret Power` cliff indent `(40, 9)` at base of stairs; **Gold TM Item Ball `(38, 5)` = `TM39 Cragalanche`** (`Collected Turn 3276` — custom Rock TM!); `Rock Smash` boulder `(44, 5)` (`smashed Turn 3277`).
+    - **Middle Overhead Bridge `(39..48, 18)` (`via stairs (37, 20..21)`):** Connects east plateau `(49+, 18)` to `(36..38, 16..19)` and one-way west ledge `(35, 18..19)` -> **Red Item Ball `(32, 18)`**.
