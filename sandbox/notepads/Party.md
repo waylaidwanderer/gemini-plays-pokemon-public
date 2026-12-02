@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (immunity to Sandstorm/Hail damage & powder/spore moves; won at `La Casa de Lucha` & equipped Turn 2000!)
-- **Stats (Lv24 `Mokaboom`, Verified Turn 2979):** HP 66/66 | Atk 35 | Def 43 | SpA 50 | SpD 42 | Spe 53
+- **Stats (Lv25 `Mokaboom`, Verified Turn 3107):** HP 69/69 | Atk 36 | Def 45 | SpA 52 | SpD 44 | Spe 56
 - **Current Moves (FULL 4 SLOTS — `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -23,7 +23,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv24 `Ariados`, Verified Turn 3028):** HP 75/75 | Atk 57 | Def 48 | SpA 41 | SpD 51 | Spe 33
+- **Stats (Lv25 `Ariados`, Verified Turn 3109, skipped `Spider Web`):** HP 78/78 | Atk 60 | Def 50 | SpA 43 | SpD 53 | Spe 34
 - **Current Moves (FULL 4 SLOTS — **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/resist Berries + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
@@ -50,7 +50,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv24 `Stalkern`, Verified Turn 3011):** HP 64/64 | Atk 29 | Def 36 | SpA 51 | SpD 46 | Spe 31
+- **Stats (Lv25 `Stalkern`, Verified Turn 3105):** HP 66/66 | Atk 31 | Def 38 | SpA 53 | SpD 48 | Spe 32
 - **Current Moves (FULL 4 SLOTS — `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
