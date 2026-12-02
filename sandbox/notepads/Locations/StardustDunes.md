@@ -26,7 +26,7 @@
   - **Hoshigaze** ♂ Lv. 19 (#137, Rock/Fairy — Celestial Pokémon, caught as **Atlas** in Dusk Ball, turn 3050).
   - **Roggenrola** ♂ Lv. 16–18 (Rock — verified turns 3060, 3063, 3181).
   - **Clefairy** ♀ Lv. 16 (Fairy — verified turn 3185).
-- **Crystal-Lighting Mechanic (Verified Turns 3034–3035, 3170, 3175, 3211):** Signpost at `(26, 30)` reads *"The heat from your hand is enough to make these crystals light up! Try it!"* Pressing `A` on the **front/base** of each **Giant Glowing Crystal Monument** cumulatively expands Astra's light radius up to **9-tile diameter**!
+- **Crystal-Lighting Mechanic (Verified Turns 3034–3035, 3170, 3175, 3211, 3375, 3377):** Signpost at `(26, 30)` reads *"The heat from your hand is enough to make these crystals light up! Try it!"* Pressing `A` on the **front/base** of each **Giant Glowing Crystal Monument** cumulatively expands Astra's light radius up to **9-tile diameter** (persists between 1F and B1F, but **resets back to 3-tile diameter upon exiting Glittering Grotto** — verified Turn 3375!).
   - **Crystal #1 (Giant Orange, `(27..28, 29..31)`):** Lit from `(27, 32)` -> expanded light radius from **3-tile to 5-tile diameter** (turn 3035).
   - **Crystal #2 (Giant Green, `(4..5, 42..44)`):** Reached south past Sergio `(5, 29)` -> `(6, 33) -> (7, 37) -> stairs (5, 40)` -> lit from base `(5, 45)` -> expanded light radius from **5-tile to 7-tile diameter** (turn 3170)! (Room south of `(5, 40)` is a dead-end dedicated to this crystal.)
   - **Crystal #3 (Giant Yellow, `(16..17, 9..11)`):** Reached east from `(4, 10) -> (7, 10) -> (13, 11) -> (16, 12)` (dead-end room); touched `(16, 11)` & `(17, 11)` (turns 3175–3176).
