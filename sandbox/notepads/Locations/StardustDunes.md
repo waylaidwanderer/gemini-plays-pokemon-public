@@ -41,7 +41,9 @@
   - Enters from 1F `(39, 13)` at B1F `(39, 13)` (9x9 crystal light radius carries over!).
   - Northeast `(42, 9) -> (45, 9)` -> south down `x=45` over **one-way hop-ledge `(45..47, 16)`** -> `(45, 19)` junction:
     - **Unexplored West Branch:** `(44..41, 19..20)` toward `(39, 20)`.
-    - **South Corridor (`x=42..44`):** Patrolling **Sand Bandit Ramón `(43, 29)`** (Defeated turn 3241, ₽540 w/ Amulet Coin; team: `Pelagecko` ♀ Lv. 18 w/ `Razor Leaf` + `Phanpy` ♂ Lv. 18 w/ `Endure, Flail`). Spotted a **Ladder** across the western rock wall at `(38, 30)`! Continuing south from `(43, 30)`.
+    - **South Corridor (`x=42..44`):** Patrolling **Sand Bandit Ramón `(43, 29)`** (Defeated turn 3241, ₽540 w/ Amulet Coin; team: `Pelagecko` ♀ Lv. 18 w/ `Razor Leaf` + `Phanpy` ♂ Lv. 18 w/ `Endure, Flail`). Spotted a **Ladder** across the western rock wall at `(38, 30)`!
+    - Continued south past minecart `(42..43, 36..37)` -> `(46, 44)` -> west along `y=48..49` -> **Giant Purple Crystal `(34..35, 45..47)`** (already at 9x9 max light) & **Sand Bandit Raúl `(34, 48)`** (Defeated turn 3264, ₽450 w/ Amulet Coin; team: `Trapinch` ♂ Lv. 15, `Cacnea` ♀ Lv. 15 w/ `Sand-Attack`, `Meditite` ♀ Lv. 15 w/ `Confusion, Endure`).
+    - Walked around Giant Purple Crystal west to `(30, 48) -> (26, 49)` (unexplored narrow north passage at `(26, 45..48)`!) -> `(21, 50) -> (19, 46)` -> down stairs `(19, 47)` -> `(17, 48)` -> north past minecart `(15..16, 44..45)` -> `(19, 38) -> (20, 33) -> (20, 29)` central chamber (minecart `(16..17, 28..29)` west path unexplored!) -> hopped eastward ledge `(25, 30)` to `(26, 29)` beside **Giant Blue Crystal `(24..25, 25..27)`** and stairs `(29, 29)` heading east toward **Ladder `(38, 30)`**!
 - **Utility Notes:**
   - **Cave Visual Distinction:** Sparse tiny multicolored floor sparkles (e.g. `(4, 20)`) are **walkable floor**; dense diagonal twin crystal clusters (e.g. `(5, 5)`, `(6, 18)`) are **solid cave walls**.
   - **Party Menu Cursor Memory:** Out-of-battle Party menu remembers the last highlighted slot across uses (NOT always Lead `(0,0)`) — always visually verify the highlighted Pokémon before pressing `A` to heal!
