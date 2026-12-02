@@ -9,3 +9,6 @@
 
 ## Route 11 — Overview & Exploration (`Turns 3164+`)
 - **West Seamless Border (`Route 10 (39, y) <-> Route 11 (0, y - 73)`, Verified Turn 3164):** Crosses east from `Route 10 (39, 78)` into **`Route 11 (0, 5)`** (active **Sandstorm** weather; note `Route 11 y=0` aligns with `Route 10 y=73`, leaving a `30`-tile vertical band `Route 10 y=41..72` between `Stardust Dunes (y=43)` and `Route 11 (y=0)` reachable via `Route 10` eastern side-ramp `(24..25, 56..58)` or northern `Route 11`!).
+- **Landmarks, Trainers, Items, & Wild Encounters:**
+  - **Entrance Trail (`(0..25, 4..14)`):** `Rock Smash` boulder `(10, 4)`, milepost `(15, 6)`.
+  - **Luchador El Tronco `(20, 11)` spinner — DEFEATED Turn 3182:** 3 Pokémon — `Mankey` ♂ Lv21 (`Level Ball`, `Swagger`) + `Sudowoodo` ♂ Lv20 (`Feint Attack`, `Tearful Look`, `Rock Throw`) + `Meditite` ♀ Lv20 (`Force Palm`, `Detect`, `Feint`); prize `¥840` w/ `Amulet Coin`.
