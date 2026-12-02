@@ -187,8 +187,13 @@
       - **Otto `(69, 11)` & `Togepi` `(71, 10)` (`Rest / Holistics / Advice / Bye`):** Free full-party HP/PP rest (`healed Turn 3323`); **`Holistics` shop (`Verified Turn 3328`):** `Energy Powder ¥900`, `Energy Root ¥1700`, `Heal Powder ¥1000`, `Mental Herb ¥100`, `White Herb ¥100` (`bought 3x`), `Power Herb ¥200`, `Stick ¥200`, `Kelpsy / Qualot / Rabuta Berry ¥500`; **`Advice` (`Turn 3326`):** *"I heard, on the outskirts of Route 12, a guy in Speedwell used to have a farm. Lived a real quiet rancher life... I wonder what happened?"*
       - **`Oasis Cave` South Entrance:** **`Route 11 (73, 9) <-> Oasis Cave (3, 13)`** (`southern rim `(67, 18) -> (74, 15)` is solid border wall, so `Route 11` is 100% cleared!).
 
-## Oasis Cave (`Entered Turn 3332`)
-- **South Entrance:** `(3, 13)` (exit mat `(3, 14) <-> Route 11 (73, 9)`; clear cave weather, underground pond at `(8..10, 12)`).
+## Oasis Cave (`Turns 3332–3338`)
+- **West Mouth:** `(3, 13)` (exit mat `(3, 14) <-> Route 11 (73, 9)`).
+- **East Mouth:** `(17, 13)` (exit mat `(17, 14) <-> Overgrown Oasis (7, 15)`).
+- **1F Chamber Details:** Underground water pools `(1..3, 7..8)`, `(8..10, 12)`, & `(18..19, 8)`; wild `Woobat` ♀ Lv19 observed (`Turn 3334`); elevated northern ledge `(14..17, 6..7)` above one-way south jump ledge `(14..17, 8)` holds **Ladder `(14, 6)`** + **Red Item Ball `(16, 7)`** (`reachable from upper cave level!`).
+
+## Overgrown Oasis (`Entered Turn 3338`)
+- **West Cave Entrance:** `(7, 15)` (`steps out to (7, 16) <-> Oasis Cave (17, 14)`; clear weather, no Sandstorm!).
 
 
 <hr>
