@@ -1248,6 +1248,15 @@ A vast, multi-level port city on the eastern coast of mainland Hoenn. Known as t
 ## Post-Game & Battle Frontier (Phase 15)
 - S.S. Tidal Ferry Access: With the S.S. Ticket in Bag, the ferry at Lilycove Harbor is fully operational for travel to the BATTLE FRONTIER and SLATEPORT CITY!
 
+- Pokémon Trainer Fan Club (Verified Turn 28677-28682):
+  - Located at cols 34..38, rows 21..24 on the southern terrace east of the Contest Hall.
+  - Front door at (36, 24), approached from (36, 25) facing North.
+  - White metal signpost at (33, 24).
+  - Southern Avenue: Paved horizontal boulevard at row 25 connecting Contest Hall (west) past Fan Club (cols 34..38) toward the southeast district.
+- Lilycove Terrace Spatial Layout (Turn 28672 Discovery):
+  - Upper terrace (row 8) east of col 43 is a dead end bordered by an elevated cliff ridge from cols 44..55 along row 9 above the blue-roof house.
+  - Grand Staircase at cols 31..32 (rows 9..14) connects row 8 down to middle avenue at row 15.
+  - Vertical corridor runs south from (32, 15) along cols 31..32 (rows 16..24) past Contest Hall directly to southern avenue at row 25.
 
 <hr>
 
