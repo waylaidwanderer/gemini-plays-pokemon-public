@@ -79,6 +79,13 @@
         1. **Round 1 — `Sand Bandit Esteban` (`Turns 2974–2981`):** Standard quick-draw; 1 Pokémon — `Pelagecko` ♂ Lv17; prize `¥510` (`Seraph` hit Lv24 `66/35/43/50/42/53`, skipped `SelfDestruct`).
         2. **Round 2 — `Sand Bandit Santos` (`Turns 2984–2991`):** Dances/sidesteps horizontally across `x=13..15` during standoff; 1 Pokémon — `Pogonuva` ♂ Lv17; prize `¥510`.
         3. **Round 3 — `Sand Bandit Diego` (`Turns 2992–2999`):** Long patience-test standoff (>8s delay before signal); 1 Pokémon — `Slithoom` ♂ Lv17 (`Desert Curse`, `Endure`); prize `¥510`.
+      - **Sad Hill Stone Grave Circle & Gym Leader `Santana` (`(14, 15)`, `DEFEATED FIRST TRY Turns 3004–3043`):** Stepping to `(14, 18)` initiates a 5-pace Wild West revolver draw cutscene followed by a 4-Pokémon `Set`-mode battle (`zero items used`):
+        1. **`Slithoom` ♀ Lv22** (`Ground`, Ability: **`Desert Curse`** [triggers 8-turn `Smooth Rock` Sandstorm even when OHKO'd!], move: `Glare`).
+        2. **`Cacturne` ♂ Lv22** (`Grass / Dark`, Ability: **`Sand Veil`**, Held: **`Quick Claw`**, moves: `Feint Attack`, `Needle Arm`).
+        3. **`Ontomb` Lv24** (`Ground / Psychic` Ace, Held: **`Sitrus Berry`**, moves: `Extrasensory`, `Tri Attack`).
+        4. **`Trapinch` ♀ Lv24** (`Ground`, Ability: `Arena Trap`, move: `Crunch`).
+        - **Rewards:** `¥3,600` (`¥1,800` base doubled by `Demeter`'s `Amulet Coin`), **Badge #2 (`Standoff Badge` — unlocks `HM05 Rock Smash` in field!)**, **`TM26 Bulldoze`** (`Ground, Physical, 60 BP, 100% -1 Spe`), **`Sand Sculpture`** decoration, and **PokéNav Match Call** registration! (`Demeter`, `Psyche`, & `Anansi` all grew to `Lv24`.)
+        - **Central Monument `(14, 12)` (`Verified Turn 3044`):** Grave of Santana's mentor uncle **`Jorge`** (*"- Jorge - He wanted to be a father..."*, watched over by a perched `Ravond` at `(14, 11)`).
   - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
   - **West off Route 10:** **`Desert Bypass`** (gated by `Rock Smash` at `(15, 34)`/`(5, 27)` + `Strength` at `(13, 38)`).
   - **East / Southeast Southern Desert Loop (`Verified Turns 2470–2472 PokéNav Map`):** **`Route 10`** -> **`Route 11`** (south of `Stardust Dunes`) -> **`Oasis Cave`** -> **`Overgrown Oasis`** -> **`Route 12`** -> **`Runaground`** (red landmark directly south of Mandrake City's eastern peninsula!).
