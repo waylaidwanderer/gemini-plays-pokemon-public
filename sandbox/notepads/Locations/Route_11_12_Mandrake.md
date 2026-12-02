@@ -40,4 +40,4 @@
   - **Wild Encounters (`Tall Grass`):** `Fluffingo` ♂ Lv19 observed (`Turn 3341`).
   - **Blue Apricorn Tree `(28, 14)`:** `1x Blu. Apricorn` (`Collected Turn 3344`).
   - **Snoozing Angler `(22, 11)` (`via diagonal ramp (25, 11) -> (23, 12)`, `Turn 3351`):** Wakes up after `"Zzz..."` / `"..."` boxes and gifts Key Item **`Good Rod`**!
-  - **Lakeside Berry Patch:** `(20, 9)`, `(21, 9)`, & `(22, 9)`.
+  - **Lakeside Berry Patch `(20, 9)`, `(21, 9)`, & `(22, 9)`:** **`3x Pamtre Berry`** (`Collected Turns 3352–3353`).
