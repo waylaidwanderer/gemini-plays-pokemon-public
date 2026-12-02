@@ -17,7 +17,7 @@
 - **Orpheus** (Leonte ♂, #015, Lv. 22, Flying/Ground, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: HP 62, Atk 32, Def 33, SpA 39, SpD 37, Spe 28 | Moves: Dig, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 22, Dark/Fighting) — Ability: Moxie | Stats: HP 54, Atk 43, Def 39, SpA 26, SpD 36, Spe 28 | Moves: Feint Attack, Brick Break, Headbutt, Beat Up.
 - **Vulcan** (Growlithe ♂, #079, Lv. 21, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 60, Atk 39, Def 26, SpA 39, SpD 28, Spe 38 | Moves: Incinerate, Fire Fang, Charm, Bite.
-- **Electra** (Joltik ♀, #019, Lv. 21, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 53, Atk 31, Def 28, SpA 32, SpD 28, Spe 35 | Moves: Absorb, Thunder Wave, Electroweb, Bug Bite.
+- **Electra** (Joltik ♀, #019, Lv. 22, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 55, Atk 32, Def 29, SpA 33, SpD 29, Spe 36 | Moves: Absorb, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
