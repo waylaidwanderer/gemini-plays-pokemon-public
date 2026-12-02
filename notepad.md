@@ -20,7 +20,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -168,6 +168,7 @@
 ## Route 11 — Overview & Exploration (`Turns 3164+`)
 - **West Seamless Border (`Route 10 (39, y) <-> Route 11 (0, y - 73)`, Verified Turn 3164):** Crosses east from `Route 10 (39, 78)` into **`Route 11 (0, 5)`** (active **Sandstorm** weather; note `Route 11 y=0` aligns with `Route 10 y=73`, leaving a `30`-tile vertical band `Route 10 y=41..72` between `Stardust Dunes (y=43)` and `Route 11 (y=0)` reachable via `Route 10` eastern side-ramp `(24..25, 56..58)` or northern `Route 11`!).
 - **Landmarks, Trainers, Items, & Wild Encounters:**
+  - **Wild Encounters (`Route 11` Deep Sand):** **`Numel` ♂ Lv20** (`#150` Numb Pokémon, **`Fire / Ground`**, `Simple`, moves: `Focus Energy`, `Flame Burst` — caught first ball in `PokéBall` & nicknamed **`Tambora`** at `(53, 9)` on Turns 3208–3215!).
   - **Entrance Trail (`(0..25, 4..14)`):** `Rock Smash` boulder `(10, 4)`, milepost `(15, 6)`.
   - **Luchador El Tronco `(20, 11)` spinner — DEFEATED Turn 3182:** 3 Pokémon — `Mankey` ♂ Lv21 (`Level Ball`, `Swagger`) + `Sudowoodo` ♂ Lv20 (`Feint Attack`, `Tearful Look`, `Rock Throw`) + `Meditite` ♀ Lv20 (`Force Palm`, `Detect`, `Feint`); prize `¥840` w/ `Amulet Coin`.
   - **Upper Twin Suspension Bridges Loop (`Turns 3184–3194`):** Ramp `(26, 11) -> (29, 10)` leads across **Southern Overhead Bridge `(33..49, 12)`** -> east landing `(50..54, 8..13)` -> stairs `(53, 6..7)` -> **Northern Overhead Bridge `(51..33, 3)`** -> northwest plateau `(20..32, 0..6)` (`bush (29, 1) empty`), connecting north at **`(20..22, 0) <-> Stardust Dunes (20..22, 77)`**!
@@ -822,6 +823,7 @@
 - **Gort — ★ Shiny / Emerald-Variant Barada (♂, Lv16, `#135` Robed Pokémon):** **`Dark / Psychic`** (Emerald-green hooded shiny/rare variant! Caught in our final `Heavy Ball` on Glittering Grotto 1F `(4, 3)` on Turns 2512–2524).
 - **Ishhara — Scaypalm (♀, Lv15, `#115` Napalm Pokémon):** **`Bug / Fire`** (`2'00"`, `9.3 lbs.` — Original Fakemon desert scorpion with a flame-dispensing tail nozzle; caught first ball in a `PokéBall` after `Sleep Powder` on Route 10 `(25, 31)` on Turns 2748–2756!).
 - **Thoth — Natu (♂, Lv16, `#121` Little Bird Pokémon):** **`Psychic / Flying`** (`0'08"`, `4.4 lbs.`; caught first ball in a `PokéBall` after `Sleep Powder` on Stardust Dunes `(19, 10)` on Turns 2771–2776!).
+- **Tambora — Numel (♂, Lv20, `#150` Numb Pokémon):** **`Fire / Ground`** (`2'04"`, `52.9 lbs.`, Ability: `Simple` [granted `100%` crit on `Focus Energy`]; caught first ball in a `PokéBall` after `Night Shade` on Route 11 `(53, 9)` on Turns 3208–3215; observed moves: `Focus Energy`, `Flame Burst`).
 
 
 
