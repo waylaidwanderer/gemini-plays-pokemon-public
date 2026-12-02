@@ -15,7 +15,7 @@
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 23, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 66, Atk 45, Def 38, SpA 36, SpD 40, Spe 51 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
-- **Shellie** (Shellos ♀, #160, Lv. 23, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 71, Atk 31, Def 33, SpA 36, SpD 37, Spe 25 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, AncientPower.
+- **Shellie** (Shellos ♀, #160, Lv. 24, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 74, Atk 32, Def 34, SpA 37, SpD 39, Spe 26 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, AncientPower.
 - **Orpheus** (Leonte ♂, #015, Lv. 22, Flying/Ground, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: HP 62, Atk 32, Def 33, SpA 39, SpD 37, Spe 28 | Moves: Dig, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 22, Dark/Fighting) — Ability: Moxie | Stats: HP 54, Atk 43, Def 39, SpA 26, SpD 36, Spe 28 | Moves: Feint Attack, Brick Break, Headbutt, Beat Up.
 - **Vulcan** (Growlithe ♂, #079, Lv. 21, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 60, Atk 39, Def 26, SpA 39, SpD 28, Spe 38 | Moves: Incinerate, Fire Fang, Charm, Bite.
