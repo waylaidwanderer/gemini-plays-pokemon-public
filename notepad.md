@@ -17,6 +17,7 @@
   - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
   - **Desert Fallen-Star Valley Rumor (`FOUND Turn 2043` — `Stardust Dunes` east of `Route 10 (40, 31)`!):** Pink Stardust valley where a star once fell (`caught #123 Pupnik Vostok`).
+  - **Route 12 Outskirts Abandoned Farm Rumor (Otto's Advice at `Route 11 (69, 11)`, `Turn 3326`):** A guy in Speedwell used to have a quiet rancher's farm on the outskirts of **Route 12**.
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
@@ -181,6 +182,10 @@
     - **Middle Overhead Bridge `(39..48, 18)` (`via stairs (37, 20..21)`):** Connects east plateau `(49+, 18)` to `(36..38, 16..19)` and one-way west ledge `(35, 18..19)` -> **Red Item Ball `(32, 18)` = `1x PP Up`** (`Collected Turn 3280`; `Rock Smash` boulder `(28, 20)` smashed `Turn 3281`; exit basin south across jump ledge `(25..27, 24)` — `(28, 24)` is a rocky post).
     - **Central Mound `(41..45, 24..29)` & Diagonal Ramp Entry Coordinates (`Verified Turns 3288–3296`):** Lower chasm stairs `(48..49, 32)` pass north under Wooden Bridge `(45..52, 28)` to lower diagonal ramp `(47, 27) -> (44, 25)` (`enter at y=27, NOT y=26!`), which climbs onto elevated mound `(41..45, 24..29)` (`walled off on the north from `(42, 23)`, leading directly onto **Wooden Bridge `(45..52, 28)`** -> east landing `(53, 28)`, where lower east trail `(53..60, 31)` is a dead-end pocket and stairs `(56..57, 23)` climb to `(51..58, 21..22)`). Because palm tree `(49..50, 20)` + rock ledge `(51..59, 20)` block `y=20`, main progression weaves down ramp `(48, 21) -> (46, 23)` -> west along `y=23` -> up stairs `(37, 21..20)` -> east across **Middle Overhead Bridge `(39..48, 18)`** onto `(50, 18)`!
     - **Biker Carmon `(54..58, 18 -> 51, 18)` horizontal patrol — DEFEATED Turn 3312:** 4 Pokémon — `Gulpin` ♂ Lv23 + `Sinisign` ♀ Lv22 (`Payback`, `Camouflage`, `Sludge`, `>40 Spe`) + `Duskull` ♀ Lv23 (`Dusk Ball`, `Shadow Sneak`) + `Scraggy` ♀ Lv23 (`Dusk Ball`, `Bulk Up`); prize `¥828` w/ `Amulet Coin` + registered in **PokéNav Match Call** (`Psyche` hit Lv26!).
+    - **Eastern Rim Ascent & Otto's Route 11 Camp (`(68..71, 10..12)`, `Reached Turn 3318`):**
+      - Bypass Carmon `(51, 18)` via `(50..52, 19)` (`walkable under palm leaves!`), climb first 2-row diagonal ramp `(60, 18..19) -> (63, 15..16)` (`Rock Smash` boulder `(63, 22)` smashed `Turn 3317`), and climb second 2-row diagonal ramp `(64, 17..18) -> (67, 15)`.
+      - **Otto `(69, 11)` & `Togepi` `(71, 10)` (`Rest / Holistics / Advice / Bye`):** Free full-party HP/PP rest (`healed Turn 3323`); warns about Mandrake City's rich snobs and being stung by `"a guy with a stinger the size of a baseball bat"`; **`Advice` (`Turn 3326`):** *"I heard, on the outskirts of Route 12, a guy in Speedwell used to have a farm. Lived a real quiet rancher life... I wonder what happened?"*
+      - **`Oasis Cave` South Entrance:** **`(73, 9)`** (`right behind Otto's tent!`), plus unchecked southern rim trail `(73..75, 15..25+)`.
 
 
 <hr>
