@@ -46,6 +46,7 @@
 - **Ifrit** (Scaypalm ♂, #115, Lv. 16, Bug/Fire — Napalm Pokémon) — Caught on Route 10 in Level Ball (turn 2878).
 - **Osiris** (Cacnea ♂, Lv. 15, Grass, teal-crowned variant) — Caught on Route 10 in Great Ball (turn 2896; tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
 - **Erebus** (Barada ♂, #135, Lv. 18, Dark/Psychic — Robed Pokémon, magenta color variant) — Caught in Glittering Grotto in Dusk Ball (turn 3030).
+- **Atlas** (Hoshigaze ♂, #137, Lv. 19, Rock/Fairy — Celestial Pokémon) — Caught in Glittering Grotto in Dusk Ball (turn 3050).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -606,6 +607,7 @@
 - **Wild Encounters (Glittering Grotto):**
   - **Woobat** ♀ Lv. 17 (Psychic/Flying — verified turn 3023).
   - **Barada** ♂ Lv. 18 (#135, Dark/Psychic — Robed Pokémon, magenta variant caught as **Erebus** in Dusk Ball, turn 3030; Pokédex says **Nicto** control them en masse!).
+  - **Hoshigaze** ♂ Lv. 19 (#137, Rock/Fairy — Celestial Pokémon, caught as **Atlas** in Dusk Ball, turn 3050).
 - **Crystal-Lighting Mechanic (Verified Turn 3034–3035):** Signpost at `(26, 30)` reads *"The heat from your hand is enough to make these crystals light up! Try it!"* Pressing `A` on the giant glowing orange crystal monument at `(27..28, 29..31)` **visibly expands Astra's light radius** (from ~3-tile to ~5-tile diameter)! Sparkling colored veins in the dark are always solid cave walls.
 - **Interior Map Notes:** Entrance `(28, 48)` -> East to `(31, 48)` -> North around purple boulder `(31, 44)` up `x=32` -> `(31, 31)` -> Giant orange crystal `(27..28, 29..31)` + signpost `(26, 30)` + crystal minecart `(22..23, 31)`. North pocket `(21..26, 23..26)` is a dead-end alcove. Exploring east/north from `(31, 31)` and south from `(25, 32)`.
 
