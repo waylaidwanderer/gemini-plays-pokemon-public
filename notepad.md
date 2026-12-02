@@ -713,11 +713,11 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv24 `Serenight`, Verified Turn 3026):** HP 71/71 | Atk 29 | Def 44 | SpA 61 | SpD 44 | Spe 44
-- **Current Moves (FULL 4 SLOTS — `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
-  - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — damages & lowers foe Sp. Atk `-1`)
+- **Stats (Lv25 `Serenight`, Verified Turn 3122):** HP 74/74 | Atk 31 | Def 46 | SpA 64 | SpD 46 | Spe 46
+- **Current Moves (FULL 4 SLOTS — `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
+  - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
-  - `Rest` (Psychic, Status, **5 PP** — full HP & status self-heal; learned Lv7 on Turn 313)
+  - `Signal Beam` (Bug, Special, **75 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — 10% Confusion; learned Lv25 on Turn 3125 over `Rest`!)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Serenight` on Turn 1922 over `Harden`!)
 
 ## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
