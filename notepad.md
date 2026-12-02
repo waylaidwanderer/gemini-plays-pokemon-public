@@ -322,7 +322,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   - Mart Counter (16, 4): Sells Revives (¥1,500), Hyper Potions (¥1,200), Full Heals (¥600).
   - Gate (9, 1): Leads to Grand Staircase and Elite Four chambers.
 
-## Progression Checklist - Ever Grande City
+## Progression Checklist - Ever Grande City (Conquered & Completed Turn 28580)
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
 2. [x] Arrive at Ever Grande City south plateau!
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
@@ -463,7 +463,6 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   6. [x] Elite Four Member #3 Glacia DEFEATED (+¥5,300, Turn 28459)! Clean sweep!
   7. [x] Elite Four Member #4 Drake DEFEATED (+¥5,500, Turn 28525)! Clean sweep! All 4 Elite Four members conquered!
   8. [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! HALL OF FAME!
-
 
 <hr>
 

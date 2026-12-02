@@ -12,7 +12,7 @@ The ultimate destination for Pokémon Trainers in the Hoenn region, located atop
   - Mart Counter (16, 4): Sells Revives (¥1,500), Hyper Potions (¥1,200), Full Heals (¥600).
   - Gate (9, 1): Leads to Grand Staircase and Elite Four chambers.
 
-## Progression Checklist - Ever Grande City
+## Progression Checklist - Ever Grande City (Conquered & Completed Turn 28580)
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
 2. [x] Arrive at Ever Grande City south plateau!
 3. [x] Enter Ever Grande City Pokémon Center to register permanent flight checkpoint!
