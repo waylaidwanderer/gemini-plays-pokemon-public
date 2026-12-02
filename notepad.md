@@ -14,11 +14,11 @@
 - Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 22, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 63, Atk 43, Def 37, SpA 35, SpD 38, Spe 49 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
+- **Caspian** (Coppeshu ♂, #008, Lv. 23, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 66, Atk 45, Def 38, SpA 36, SpD 40, Spe 51 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
 - **Shellie** (Shellos ♀, #160, Lv. 23, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 71, Atk 31, Def 33, SpA 36, SpD 37, Spe 25 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, AncientPower.
 - **Orpheus** (Leonte ♂, #015, Lv. 22, Flying/Ground, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: HP 62, Atk 32, Def 33, SpA 39, SpD 37, Spe 28 | Moves: Dig, Double Kick, Pluck, Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 21, Dark/Fighting) — Ability: Moxie | Stats: HP 52, Atk 42, Def 37, SpA 25, SpD 35, Spe 27 | Moves: Feint Attack, Brick Break, Headbutt, Incinerate.
-- **Vulcan** (Growlithe ♂, #079, Lv. 20, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 57, Atk 37, Def 25, SpA 37, SpD 27, Spe 36 | Moves: Incinerate, Flame Wheel, Charm, Bite.
+- **Vulcan** (Growlithe ♂, #079, Lv. 21, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 60, Atk 39, Def 26, SpA 39, SpD 28, Spe 38 | Moves: Incinerate, Fire Fang, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 21, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 53, Atk 31, Def 28, SpA 32, SpD 28, Spe 35 | Moves: Absorb, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
