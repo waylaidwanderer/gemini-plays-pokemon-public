@@ -5200,6 +5200,4 @@ A large meteorological research institute located in northern Route 119 beside t
 4. [x] Met Professor Birch outside house and upgraded to the NATIONAL POKÉDEX (Turn 28598)!
 5. [ ] Board S.S. Tidal to travel to the Battle Frontier!
 
-- Lilycove Terrace Spatial Layout (Turn 28672 Discovery): The upper terrace (row 8) east of col 43 is a dead end bordered by an elevated cliff ridge from col 44 to 55 along row 9, above the blue-roof house. The Grand Staircase at cols 31..32 (rows 9..14) connects row 8 down to the middle avenue at row 15. The middle avenue (rows 15..16) provides the unobstructed route east toward the eastern district and beach descent (cols 54..56, rows 19..21).
-
 <hr>
