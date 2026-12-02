@@ -764,29 +764,29 @@
   - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
-## 5. Electra — Joltik (♀) — (#019)
+## 5. Electra — Galvantula (♀) — (#020, EleSpider Pokémon — evolved from `Joltik` `#019` at Lv25 on Turn 3244!)
 - **Nickname:** `Electra` (Greek myth *Ēlektra* = "shining/amber", root of electricity; caught Lv3 in Secret Webbed Woods Sub-Map on Turn 230–232)
 - **Type:** `Bug / Electric` (Verified Turn 231 PokéDex & Turn 235 Summary)
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
-- **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
+- **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries! Re-verify on `Galvantula` Summary)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv25, Verified Turn 3237):** HP 62/62 | Atk 31 | Def 33 | SpA 35 | SpD 35 | Spe 40
-- **Current Moves (FULL 4 SLOTS — `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
-  - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
+- **Stats (Lv25 `Galvantula`, Evolved Turn 3244):** Inspect Summary (`pre-evolution Joltik Lv25 was 62/31/33/35/35/40`)
+- **Current Moves (FULL 4 SLOTS — `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+  - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
-  - `Bug Bite` (Bug, Physical, 60 BP STAB, 20 PP — **steals & eats foe's held Berry, pairing with `Unnerve` + `Screech`!** Learned Lv15 on Turn 994 over `Fury Cutter`!)
+  - `Bug Bite` (Bug, Physical, 60 BP STAB, 20 PP — **steals & eats foe's held Berry, pairing with `Unnerve`!** Learned Lv15 on Turn 994 over `Fury Cutter`!)
 
-## 6. Athena — Leonte (♀) — (#015, Original Fakemon)
+## 6. Athena — Acolith (♀) — (#016, Bellowing Pokémon — evolved from `Leonte` `#015` at Lv25 on Turn 3240!)
 - **Nickname:** `Athena` (Greek goddess of wisdom & tactical warfare; caught Lv4 on Route 3 outside Catsear Industrial Glassworks on Turn 329–331)
-- **Type:** `Flying / Ground` (Verified Turn 330 PokéDex "Thrasher Pokémon" & Turn 335 Summary)
+- **Type:** `Flying / Ground` (Verified Turn 3242 PokéDex "Bellowing Pokémon", `5'07"`, `123.5 lbs.`!)
   - **Immunities:** Ground (covers `Seraph`'s `2.5x` Ground weakness!), Electric
   - **Resistances:** Fighting, Poison, Bug
   - **Weaknesses:** **`2.5x` Ice** (Monomyth double-weakness cap!), 2x Water
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
-- **Ability:** `Quick Feet` (Boosts Speed by 50% if affected by a status condition; ignores Paralysis Speed drop!)
+- **Ability:** `Quick Feet` (Re-verify on `Acolith` Summary!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv25, Verified Turn 3234):** HP 66/66 | Atk 30 | Def 38 | SpA 40 | SpD 40 | Spe 30
+- **Stats (Lv25 `Acolith`, Evolved Turn 3240):** Inspect Summary (`pre-evolution Leonte Lv25 was 66/30/38/40/40/30`)
 - **Current Moves (FULL 4 SLOTS — `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `37 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
