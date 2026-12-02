@@ -22,7 +22,7 @@
 - Verified glowing crystal `(26, 47)` is scenic (non-interactive); entrance chamber stretches west/east below the cliff wall at `y=44`.
 - **Wild Encounters (Glittering Grotto):**
   - **Woobat** ♀ Lv. 17 (Psychic/Flying — verified turn 3023).
-  - **Barada** ♂ Lv. 18 (#135, Dark/Psychic — Robed Pokémon, magenta variant caught as **Erebus** in Dusk Ball, turn 3030; Pokédex says **Nicto** control them en masse!).
+  - **Barada** ♂/♀ Lv. 17–18 (#135, Dark/Psychic — Robed Pokémon, magenta/blue variants; caught as **Erebus** in Dusk Ball, turn 3030; Ability **`Bad Dreams`**, moves `Hypnosis, Miracle Eye, Dream Eater`; Pokédex says **Nicto** control them en masse!).
   - **Hoshigaze** ♂ Lv. 19 (#137, Rock/Fairy — Celestial Pokémon, caught as **Atlas** in Dusk Ball, turn 3050).
   - **Roggenrola** ♂ Lv. 16–18 (Rock — verified turns 3060, 3063, 3181).
   - **Clefairy** ♀ Lv. 16 (Fairy — verified turn 3185).
