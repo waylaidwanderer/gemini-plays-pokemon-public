@@ -43,6 +43,7 @@
 - **Tiamat** (Trapinch ♀, #112, Lv. 12, Ground, Arena Trap — Ant Pit Pokémon) — Caught on Route 9 in Great Ball (turn 2465).
 - **Ifrit** (Scaypalm ♂, #115, Lv. 16, Bug/Fire — Napalm Pokémon) — Caught on Route 10 in Level Ball (turn 2878).
 - **Osiris** (Cacnea ♂, Lv. 15, Grass, teal-crowned variant) — Caught on Route 10 in Great Ball (turn 2896; tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
+- **Erebus** (Barada ♂, #135, Lv. 18, Dark/Psychic — Robed Pokémon, magenta color variant) — Caught in Glittering Grotto in Dusk Ball (turn 3030).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

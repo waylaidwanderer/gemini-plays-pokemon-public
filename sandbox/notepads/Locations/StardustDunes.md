@@ -20,3 +20,7 @@
 - **Smoking-Gun Clue (Turn 2999–3000, Speedwell Saloon Sand Bandit `(7, 18)`):** *"Santana has me working hard in the Stardust Dunes mining site. Back hurts. Feet are sore. But, the crystal trade keeps our town alive."* — Confirms **Glittering Grotto** is Santana's crystal mining site and our primary destination for locating **Gym Leader Santana**!
 - Lore from Speedwell `(41, 24)`: Locals visit Glittering Grotto at night to gaze into the **`Kodaismos`** (*"Trying to warp or erase such painful memories can only lead to trouble..."*).
 - Verified glowing crystal `(26, 47)` is scenic (non-interactive); entrance chamber stretches west/east below the cliff wall at `y=44`.
+- **Wild Encounters (Glittering Grotto):**
+  - **Woobat** ♀ Lv. 17 (Psychic/Flying — verified turn 3023).
+  - **Barada** ♂ Lv. 18 (#135, Dark/Psychic — Robed Pokémon, magenta variant caught as **Erebus** in Dusk Ball, turn 3030; Pokédex says **Nicto** control them en masse!).
+- **Interior Map Notes:** Entrance `(28, 48)` -> East to `(31, 48)` -> North around purple boulder `(31, 44)` up `x=32` -> `(31, 31)` -> Giant glowing orange crystal monument `(27..28, 29..31)`.
