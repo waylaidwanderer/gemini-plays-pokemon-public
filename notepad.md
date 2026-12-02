@@ -27,7 +27,8 @@
 - [Route 3 & Catsear Industrial Glassworks](Locations/Route_3_Glass_Factory.md) — Route 3 wild encounters, trainers, items, `Surf`-gated upper ridge, and Glassworks quest.
 - [Routes 4–7 & Abandoned Factory](Locations/Route_4_Edelweiss.md) — Wilderness climb, Otto's Camp, Abandoned Factory, and Route 7.
 - [Edelweiss City](Locations/Edelweiss_City.md) — South & North Edelweiss City layout, NPCs, Willow Multi-Battle, and Edelweiss Labs hooks.
-- [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2).
+- [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2), Route 10, Stardust Dunes, & Glittering Grotto.
+- [Routes 11 & 12 / Oasis & Mandrake City](Locations/Route_11_12_Mandrake.md) — Southern Deep Canyon, Oasis Cave, Overgrown Oasis, Route 12, Runaground, & Mandrake City (Gym #3).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -149,6 +150,17 @@
   - Won Rock-Paper-Scissors with **Paper** (both Monty and Willow threw Rock!), earning first pick of the three custom Monomyth starters.
 
 
+
+
+<hr>
+
+<h1><code>Locations/Route_11_12_Mandrake</code></h1>
+
+# Route 11, Oasis Cave, Overgrown Oasis, Route 12, & Mandrake City
+
+## Route 10 Lower Canyon -> Route 11 Transition (`Turns 3147+`)
+- **North Entry (`Route 10 (19..20, 43)` `Rock Smash` Gate, Opened Turn 3147):**
+  - Smashing `(19, 43)` at the bottom of `Route 10`'s southern staircase `(19..20, 37..42)` unlocks **Red Item Ball `(16, 42)`** (`1x Super Potion`, `Collected Turn 3148`) and the lower `Deep Canyon` trail (`mileposts (13, 52) & (18, 60)`, eastern side-ramp `(24..25, 56..58)`).
 
 
 <hr>
@@ -501,7 +513,7 @@
         - **Light-Pink Stardust Patches `(20..23, 27..28)` & `(26..29, 30..34)` (`Verified Turns 2008, 2756, 3142–3143`):** Non-encounter visual breadcrumb sand (`note adjacent brown deep-sand patch (22..25, 31..35) spawns wild **`Scaypalm` ♀ Lv15** [`#115` Napalm Pokémon, `Bug / Fire` — caught as `Ishhara` on Turn 2752]!`) leading along glowing cyan crystals up side-stairs `(30, 33..34)` & `(32, 31..34)` (`enter at (29, 33) -> Right, as (30, 32) is top cliff corner!`) onto the upper Stardust plateau `(33, 31)`.
         - **Rival `PKMN Trainer Monty` `(34, 31)` (`DEFEATED FIRST TRY Turn 2037`):** 4 Pokémon — `Whismur` ♀ Lv18 + **`Coppeshu` ♂ Lv19** (`Mishimizu` evolution, **`Water / Steel`**, moves: `Water Pulse`, `Metal Claw`, `Aqua Jet`) + `Fluffingo` ♂ Lv16 (`Oran Berry`, `Peck`) + `Kotora` ♂ Lv17 (`ThunderShock`); prize `¥380` + **`HM05 Rock Smash`** (`requires Badge #2 from Speedwell's Gym Leader Santana to use in field`; Monty also notes `Mandrake City -> Route 13 -> North Edelweiss / Edelweiss Labs`). `Psyche`, `Anansi`, & `Electra` hit Lv21, `Seraph` hit Lv23 (`exact Badge #2 Soft Level Cap = Lv23`).
         - **Western Cliff Trail / `Desert Bypass` Gate (`Verified Turns 2402–2404`):** Gated by `Rock Smash` boulders at `(15, 34)` & `(5, 27)` plus a `Strength` boulder at `(13, 38)` (dead-end pocket at `(9, 32)`).
-        - **Main Route 10 Southern Staircase `(19..20, 37..42)` & Mileposts `(18, 36)` / `(21, 36)` (`Verified Turns 2404–2408`):** Multi-tier canyon staircase (requires 2 manual presses per tier) **gated at the bottom by two dark `Rock Smash` boulders at `(19, 43)` & `(20, 43)`** (`"It's a rugged rock, but a Pokémon may be able to smash it."`, `Turn 2408`; Red Item Ball `(16, 42)` sits immediately west on the lower canyon floor).
+        - **Main Route 10 Southern Staircase `(19..20, 37..42)` & Mileposts `(18, 36)` / `(21, 36)` (`Verified Turns 2404–2408, Smashed & Opened Turn 3147`):** Multi-tier canyon staircase **gated at the bottom by two dark `Rock Smash` boulders at `(19, 43)` & `(20, 43)`** (`(19, 43)` smashed `Turn 3147`; **Red Item Ball `(16, 42)` = `1x Super Potion`**, `Collected Turn 3148`). Lower canyon continues south past `Rock Smash` boulders `(18, 48)`/`(17, 50)` and mileposts `(13, 52)` & `(18, 60)` (`with eastern side-ramp at (24..25, 56..58)`).
 - **Surrounding `PokéNav` Region Map Landmarks (`Verified Turns 1862–1864, 1942–1946`):**
   - **North of Speedwell (`(50..51, 2) -> (51, 0) <-> Hollow Canyon (7, 24)`):** **`Hollow Canyon` — Speedwell's Open-Air Canyon Gym (`UNLOCKED Turn 2930, Entered Turn 2952`)!**
     - **Outer Hollow Canyon (`x=7..49, y=12..26`):** **Eyepatch Gym Guide `(8, 14)`** (`Verified Turns 2954–2956`) gifts **`1x Fresh Water`** and warns that **Santana** favors **Ground-type** Pokémon (*"carry in some Water or Grass-types. Maybe some birds, even"*), though Athanto's unregulated League means Gym Leaders carry off-type coverage too. Trail runs straight east along normal sand `y=12` (`between deep-sand patches (14..16, 9..10), (19..24, 14..15), (27..32, 9..11), (33..38, 14..15), (39..45, 8..10)`) across seamless border `(49, 12) <-> Inner Hollow Canyon (0, 43)` (`note optional southern Strength-boulder ridge at Outer (13, 19) & Inner (5, 48), Verified Turns 3049–3051`).
