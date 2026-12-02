@@ -62,3 +62,4 @@
 4. [x] Met Professor Birch outside house and upgraded to the NATIONAL POKÉDEX (Turn 28598)!
 5. [ ] Board S.S. Tidal to travel to the Battle Frontier!
 - Party Menu Navigation Clamping (Turn 28694 Discovery): In Pokémon Emerald, the party screen places Slot 1 in a large box on the left, while Slots 2 through 6 are stacked in the right column with CANCEL at the bottom. Pressing Up from Slot 1 does NOT wrap to Slot 6. To navigate from Slot 1 to Slot 6 reliably: press Right to enter the right column (Slot 2), then press Down 4 times to reach Slot 6 (GUAVA).
+- Tropius Field Moves Context Menu Layout (Turn 28698 Discovery): When GUAVA (Tropius Lv 30) is selected in the party menu, its context menu displays: 1. SUMMARY, 2. SWEET SCENT, 3. FLY, 4. SWITCH, 5. ITEM, 6. CANCEL. Field moves appear directly below SUMMARY. To select FLY, press Down twice from SUMMARY to highlight FLY, then press A.
