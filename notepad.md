@@ -5207,5 +5207,6 @@ A large meteorological research institute located in northern Route 119 beside t
 3. [x] Selected BLUE on TV broadcast -> Roaming Legendary Latios awakened across Hoenn (Turn 28592)!
 4. [x] Met Professor Birch outside house and upgraded to the NATIONAL POKÉDEX (Turn 28598)!
 5. [ ] Board S.S. Tidal to travel to the Battle Frontier!
+- Party Menu Navigation Clamping (Turn 28694 Discovery): In Pokémon Emerald, the party screen places Slot 1 in a large box on the left, while Slots 2 through 6 are stacked in the right column with CANCEL at the bottom. Pressing Up from Slot 1 does NOT wrap to Slot 6. To navigate from Slot 1 to Slot 6 reliably: press Right to enter the right column (Slot 2), then press Down 4 times to reach Slot 6 (GUAVA).
 
 <hr>
