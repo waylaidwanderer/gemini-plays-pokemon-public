@@ -12,3 +12,5 @@
 - **Landmarks, Trainers, Items, & Wild Encounters:**
   - **Entrance Trail (`(0..25, 4..14)`):** `Rock Smash` boulder `(10, 4)`, milepost `(15, 6)`.
   - **Luchador El Tronco `(20, 11)` spinner — DEFEATED Turn 3182:** 3 Pokémon — `Mankey` ♂ Lv21 (`Level Ball`, `Swagger`) + `Sudowoodo` ♂ Lv20 (`Feint Attack`, `Tearful Look`, `Rock Throw`) + `Meditite` ♀ Lv20 (`Force Palm`, `Detect`, `Feint`); prize `¥840` w/ `Amulet Coin`.
+  - **Upper Twin Suspension Bridges Loop (`Turns 3184–3194`):** Ramp `(26, 11) -> (29, 10)` leads across **Southern Overhead Bridge `(33..49, 12)`** -> east landing `(50..54, 8..13)` -> stairs `(53, 6..7)` -> **Northern Overhead Bridge `(51..33, 3)`** -> northwest plateau `(20..32, 0..6)` (`bush (29, 1) empty`), connecting north at **`(20..22, 0) <-> Stardust Dunes (20..22, 77)`**!
+  - **Main Lower Canyon Descent (`from (25, 12)`):** Stairs `(25..26, 15..16)` (`plus Trick-Hopping stones `(29, 14..16)`!`) descend into the palm-tree canyon passing **UNDER** the overhead bridges (`where Secret Base indent (40, 9), stairs (42..43, 8..9), and **Gold TM Item Ball `(38, 5)`** are visible from above!`).
