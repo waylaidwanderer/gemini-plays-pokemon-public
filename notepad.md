@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), explored **Speedwell** (`15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`**, swept **`La Casa de Lucha`** for `SafetyGoggles`, defeated **`Outlaw El Exiliado`** for `¥4,840`, obtained **`Amulet Coin`**), defeated **Monty** on **Route 10** (`HM05 Rock Smash`), unlocked & defeated **Gym Leader Santana** first try in **Hollow Canyon** (`Turns 3008–3042`) for **Badge #2 (`Standoff Badge`)**, **`TM26 Bulldoze`**, & **`Rock Smash`** field usage, defeated **`Lisa Hatfield`** & **Rival `Willow`** (`Turns 3061–3128`), mapped **Southern `Stardust Dunes`** (`Heat Rock` on lower Route 10), and entered **Route 11** (`caught Numel Tambora; Athena evolved into **`Acolith`** Lv25 & Electra evolved into **`Galvantula`** Lv25 w/ `Sticky Web` on Turns 3240–3248!`).
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), explored **Speedwell** (`15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`**, swept **`La Casa de Lucha`** for `SafetyGoggles`, defeated **`Outlaw El Exiliado`** for `¥4,840`, obtained **`Amulet Coin`**), defeated **Monty** on **Route 10** (`HM05 Rock Smash`), unlocked & defeated **Gym Leader Santana** first try in **Hollow Canyon** (`Turns 3008–3042`) for **Badge #2 (`Standoff Badge`)**, **`TM26 Bulldoze`**, & **`Rock Smash`** field usage, defeated **`Lisa Hatfield`** & **Rival `Willow`** (`Turns 3061–3128`), cleared **Route 11** (`TM39 Cragalanche`, `Numel Tambora`, `Athena -> Acolith` Lv25 & `Electra -> Galvantula` Lv25 w/ `Sticky Web`, rested at **Otto's Camp** `(69, 11)`), crossed **Oasis Cave**, and entered **Overgrown Oasis** (`obtained **`Good Rod`** at `(22, 11)` on Turn 3351!`).
 - **Badges:** 2 (`Superhot Badge` — Bastion, Catsear City; `Standoff Badge` — Santana, Speedwell / Hollow Canyon)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
@@ -194,6 +194,12 @@
 
 ## Overgrown Oasis (`Entered Turn 3338`)
 - **West Cave Entrance:** `(7, 15)` (`steps out to (7, 16) <-> Oasis Cave (17, 14)`; clear weather, no Sandstorm!).
+- **Key Items, Berries, Apricorns, & Wild Encounters:**
+  - **`Surf`-Gated Lakeside Item Ball:** `(14, 12)`.
+  - **Wild Encounters (`Tall Grass`):** `Fluffingo` ♂ Lv19 observed (`Turn 3341`).
+  - **Blue Apricorn Tree `(28, 14)`:** `1x Blu. Apricorn` (`Collected Turn 3344`).
+  - **Snoozing Angler `(22, 11)` (`via diagonal ramp (25, 11) -> (23, 12)`, `Turn 3351`):** Wakes up after `"Zzz..."` / `"..."` boxes and gifts Key Item **`Good Rod`**!
+  - **Lakeside Berry Patch:** `(20, 9)`, `(21, 9)`, & `(22, 9)`.
 
 
 <hr>
