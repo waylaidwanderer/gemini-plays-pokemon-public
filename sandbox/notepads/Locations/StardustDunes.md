@@ -37,6 +37,11 @@
   - **Main Progression Tunnel:** West from `(21, 28) -> (17, 28) -> (10, 27) -> (4, 28)` -> **Sand Bandit Sergio `(5, 29)`** (Defeated turn 3112, ₽540 w/ Amulet Coin; team: `Scorpel` ♀ Lv. 17 w/ `Bug Bite, Feint` + `Slithoom` ♂ Lv. 18 w/ `Desert Curse` [sets Sandstorm on hit], Ground move, `Headbutt, Endure`).
     - **Sergio's Post-Battle Clue (Turn 3113–3114):** *"Santana's in the bottom-most chamber of the mine. I'd heal up before carrying on. There are a lot more guards than just me."*
     - North corridor from `(5, 28)` -> `(4, 23)` -> `(5, 21)` -> `(4, 17)` -> `(4, 13)` -> `(4, 9)` -> `(3, 7)` -> `(3, 4)` -> walked **behind crystal minecart `(7..8, 2..3)`** via `y=2` -> east along `y=2..3` -> **Sand Bandit Salvador `(18, 2)`** (Defeated turn 3143, ₽540 w/ Amulet Coin; team: `Khotel` ♂ Lv. 18 + `Cacnea` ♀ Lv. 18 w/ `Needle Arm`) -> east to `(24, 3)` -> **one-way ledge `(24..25, 7)`** -> `(24, 8)` -> **Eastward one-way hop-ledge `(28, 10)` -> `(29, 10)`** (avoid falling off south trap ledge `(25..28, 14)`!) -> east across terrace `(31, 11) -> (35, 9)` -> **Sand Bandit Santiago `(39, 8)`** (Defeated turn 3202, ₽570 w/ Amulet Coin; 1 Pokémon: `Gligar` ♂ Lv. 19 w/ `Knock Off`), guarding stairs `(41, 10)` down to **Spiral Staircase `(39, 13)` -> B1F**!
+- **Glittering Grotto B1F Notes:**
+  - Enters from 1F `(39, 13)` at B1F `(39, 13)` (9x9 crystal light radius carries over!).
+  - Northeast `(42, 9) -> (45, 9)` -> south down `x=45` over **one-way hop-ledge `(45..47, 16)`** -> `(45, 19)` junction:
+    - **Unexplored West Branch:** `(44..41, 19..20)` toward `(39, 20)`.
+    - **South Corridor (`x=42..44`):** Patrolling **Sand Bandit Ramón `(43, 29)`** (Defeated turn 3241, ₽540 w/ Amulet Coin; team: `Pelagecko` ♀ Lv. 18 w/ `Razor Leaf` + `Phanpy` ♂ Lv. 18 w/ `Endure, Flail`). Spotted a **Ladder** across the western rock wall at `(38, 30)`! Continuing south from `(43, 30)`.
 - **Utility Notes:**
   - **Cave Visual Distinction:** Sparse tiny multicolored floor sparkles (e.g. `(4, 20)`) are **walkable floor**; dense diagonal twin crystal clusters (e.g. `(5, 5)`, `(6, 18)`) are **solid cave walls**.
   - **Party Menu Cursor Memory:** Out-of-battle Party menu remembers the last highlighted slot across uses (NOT always Lead `(0,0)`) — always visually verify the highlighted Pokémon before pressing `A` to heal!
