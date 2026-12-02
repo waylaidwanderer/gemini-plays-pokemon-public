@@ -610,7 +610,13 @@
   - **Hoshigaze** ♂ Lv. 19 (#137, Rock/Fairy — Celestial Pokémon, caught as **Atlas** in Dusk Ball, turn 3050).
   - **Roggenrola** ♂ Lv. 18 (Rock — verified turns 3060, 3063).
 - **Crystal-Lighting Mechanic (Verified Turn 3034–3035):** Signpost at `(26, 30)` reads *"The heat from your hand is enough to make these crystals light up! Try it!"* Pressing `A` on the giant glowing orange crystal monument at `(27..28, 29..31)` **visibly expands Astra's light radius** (from ~3-tile to ~5-tile diameter)! Sparkling colored veins in the dark are always solid cave walls.
-- **Interior Map Notes:** Entrance `(28, 48)` -> East to `(31, 48)` -> North around purple boulder `(31, 44)` up `x=32` -> `(31, 31)` -> Giant orange crystal `(27..28, 29..31)` + signpost `(26, 30)` + crystal minecart `(22..23, 31)`. North pocket `(21..26, 23..26)` and NE pocket `(31..33, 30..31)` are dead-ends; South from `(25, 32)` -> `(20, 40)` -> `(23, 46)` loops back to entrance `(28, 48)`. Now exploring the **eastern wing** from `(32, 40)` -> `(36, 40)`!
+- **Interior Map Notes:**
+  - Entrance `(28, 48)` -> East to `(31, 48)` -> North around purple boulder `(31, 44)` up `x=32` -> `(31, 31)` -> Giant orange crystal `(27..28, 29..31)` + signpost `(26, 30)` + crystal minecart `(22..23, 31)`.
+  - **Cleared Dead Ends:** North alcove `(21..26, 23..26)`, NE alcove `(31..33, 30..31)`, Eastern wing `(32..36, 36..42)`, Western loop `(25, 32) -> (20, 40) -> (23, 46) -> (28, 48)`.
+  - **Main Progression Tunnel:** West from `(21, 28) -> (17, 28) -> (10, 27) -> (4, 28)` -> **Sand Bandit Sergio `(5, 29)`** (2 Pokémon, leads with custom scorpion **`Scorpel`** ♀ Lv. 17 w/ `Bug Bite`). Unexplored paths immediately north `(4..5, 27..26+)` and south past Sergio `(4..5, 30+)`.
+- **Utility Notes:**
+  - **1-turn wild flee formula (when Shellie outspeeds):** `["A", "sleep 4500", "Right", "Down", "A", "sleep 2500", "A", "sleep 1200"]`. Fast wild Woobat can block slow Shellie from fleeing (OHKO with `AncientPower` instead).
+  - **Bag Items Pocket Warning:** Cursor opens on `Escape Rope` right below `Repel`; always visually verify cursor before pressing `A`!
 
 
 <hr>
