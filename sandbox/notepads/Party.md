@@ -23,7 +23,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv25 `Ariados`, Verified Turn 3109, skipped `Spider Web`):** HP 78/78 | Atk 60 | Def 50 | SpA 43 | SpD 53 | Spe 34
+- **Stats (Lv26 `Ariados`, Verified Turn 3236):** HP ~80/80 | grew to Lv26 (`Lv25` was `78/60/50/43/53/34`)
 - **Current Moves (FULL 4 SLOTS — **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/resist Berries + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
@@ -63,7 +63,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv24, Verified Turn 3098):** HP 60/60 | Atk 29 | Def 32 | SpA 34 | SpD 34 | Spe 39
+- **Stats (Lv25, Verified Turn 3237):** HP 62/62 | Atk 31 | Def 33 | SpA 35 | SpD 35 | Spe 40
 - **Current Moves (FULL 4 SLOTS — `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Screech` (Normal, Status, 40 PP — harshly lowers foe Defense `-2`; learned Lv8 on Turn 525 over `Absorb`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
