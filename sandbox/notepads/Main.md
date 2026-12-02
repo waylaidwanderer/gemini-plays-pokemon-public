@@ -25,7 +25,7 @@
 - Money: ¥32,523 (won ¥5,100 from Phoebe, ¥5,300 from Glacia, ¥5,500 from Drake, ¥11,600 from Champion Wallace!)
 - Key Items: S.S. Ticket, Magma Emblem, Pokéblock Case, Go-Goggles, Pokédex, Running Shoes, Wailmer Pail, PokéNav (Match Call), Old Rod, Good Rod, Itemfinder, Mach Bike, Soot Sack
 
-## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Active)
+## Progression Checklist - Phase 14: Ever Grande City & The Pokémon League (Completed Turn 28580)
 1. [x] Scale Ever Grande City waterfall using HM07 Waterfall!
 2. [x] Traverse Victory Road (COMPLETED Turn 23825)!
 3. [x] Enter Pokémon League HQ and register permanent flight checkpoint!
