@@ -50,7 +50,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv23 `Stalkern`, Verified Turn 2194):** HP 61/61 | Atk 28 | Def 35 | SpA 49 | SpD 44 | Spe 29
+- **Stats (Lv24 `Stalkern`, Verified Turn 3011):** HP 64/64 | Atk 29 | Def 36 | SpA 51 | SpD 46 | Spe 31
 - **Current Moves (FULL 4 SLOTS — `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
