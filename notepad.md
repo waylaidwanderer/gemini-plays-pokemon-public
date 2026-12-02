@@ -5141,15 +5141,15 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 99, Male), Nickname: SAGE
-- Status: POST-GAME ACTIVE! Hoenn League Champion! In Lilycove City healing at Pokémon Center.
+- Status: POST-GAME ACTIVE! Hoenn League Champion! In Lilycove City Pokémon Center (Party 100% Healed!).
 
 ## Party (100% Restored Upon Whiteout)
-1. SAGE (Sceptile ♂, Level 99) - 89/295 HP (Overgrow active!). Status: OK (clean!). Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (1/30), Aerial Ace (0/20), Facade (0/20), Quick Attack (20/30).
-2. LILZ (Lombre ♀, Level 30) - FNT (0/85 HP). Sacrificial anchor successfully absorbed Earthquake!
-3. CIPHER (Kadabra ♂, Level 17) - FNT (0/41 HP). Sacrificial anchor successfully absorbed Double-Edge!
-4. COBALU (Aron ♂, Level 18) - FNT (0/49 HP). Sacrificial anchor successfully absorbed Salamence attack!
-5. MOCHI (Wynaut ♂, Level 11) - FNT (0/42 HP). Sacrificial anchor successfully absorbed Ice Beam!
-6. GUAVA (Tropius ♀, Level 30) - Moves: Razor Leaf, Stomp, Sweet Scent, Fly. HP: 101/101. Status: OK. (LIVE ANCHOR!)
+1. SAGE (Sceptile ♂, Level 99) - 295/295 HP. Status: OK. Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30).
+2. LILZ (Lombre ♀, Level 30) - 85/85 HP. Status: OK.
+3. CIPHER (Kadabra ♂, Level 17) - 41/41 HP. Status: OK.
+4. COBALU (Aron ♂, Level 18) - 49/49 HP. Status: OK.
+5. MOCHI (Wynaut ♂, Level 11) - 42/42 HP. Status: OK.
+6. GUAVA (Tropius ♀, Level 30) - 101/101 HP. Status: OK. Moves: Razor Leaf, Stomp, Sweet Scent, Fly.
 
 ## Bag Highlights
 - Badges: Stone, Knuckle, Dynamo, Heat, Balance, Feather, Mind, Rain. ALL 8 HOENN BADGES COLLECTED!
