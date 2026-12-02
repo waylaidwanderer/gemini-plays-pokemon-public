@@ -100,3 +100,5 @@ A vast, multi-level port city on the eastern coast of mainland Hoenn. Known as t
   - Deep blue water boundary begins at col 69..70 along row 24.
   - Interacting with deep water facing East with 'A' triggers Surf prompt ('Would you like to SURF?', default YES).
   - Sea rock cluster blocks straight eastward advance at (75..76, 20..25). Clear bypass goes North along col 74 to row 16, where an unobstructed open water highway extends straight East into Route 124.
+## Post-Game & Battle Frontier (Phase 15)
+- S.S. Tidal Ferry Access: With the S.S. Ticket in Bag, the ferry at Lilycove Harbor is fully operational for travel to the BATTLE FRONTIER and SLATEPORT CITY!

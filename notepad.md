@@ -1245,6 +1245,9 @@ A vast, multi-level port city on the eastern coast of mainland Hoenn. Known as t
   - Deep blue water boundary begins at col 69..70 along row 24.
   - Interacting with deep water facing East with 'A' triggers Surf prompt ('Would you like to SURF?', default YES).
   - Sea rock cluster blocks straight eastward advance at (75..76, 20..25). Clear bypass goes North along col 74 to row 16, where an unobstructed open water highway extends straight East into Route 124.
+## Post-Game & Battle Frontier (Phase 15)
+- S.S. Tidal Ferry Access: With the S.S. Ticket in Bag, the ferry at Lilycove Harbor is fully operational for travel to the BATTLE FRONTIER and SLATEPORT CITY!
+
 
 <hr>
 
@@ -4405,6 +4408,10 @@ A bustling port city in southeastern Hoenn, home to the Oceanic Museum, Stern's 
   - Archie taunted May, confirming they are retreating to their HIDEOUT in LILYCOVE CITY to use the submarine to access the Seafloor Cavern.
   - Event resolved! Team Aqua Hideout in Lilycove City is now unblocked.
 
+## Post-Game & Battle Frontier (Phase 15)
+- S.S. Tidal Ferry Access: With the S.S. Ticket in Bag, the ferry at Slateport Harbor (rows 10..14, cols 25..30, entrance at 26, 12) is fully operational.
+- Service: Connects directly to the BATTLE FRONTIER and LILYCOVE CITY!
+
 
 <hr>
 
@@ -5168,17 +5175,7 @@ A large meteorological research institute located in northern Route 119 beside t
     - [x] Champion Wallace DEFEATED (Attempt 23, Turn 28580)! HOENN LEAGUE CHAMPION! -> Hall of Fame!
 
 ## Engine / Harness Mechanics Verified
-- Drake Clean Sweep in Attempt 23 (Turn 28471-28525 Proof): Shelgon Lv 52 KO'd by Facade + Quick Attack. Flygon Lv 53 KO'd by Overgrow Bullet Seed + Quick Attack (via Lilz Sacrificial Revive). Altaria Lv 54 cleanly 2HKO'd by Facade (SAGE took 0 dmg). Ace Salamence Lv 55 OHKO'd from 100% HP by critical hit neutral Facade (via Cobalu Sacrificial Revive Intimidate reset). Kingdra Lv 53 cleanly 2HKO'd by Facade (took 0 dmg). Drake defeated, earning ¥5,500 prize money. All 4 Elite Four members conquered with 11 Revives remaining!
-- Drake Salamence Critical Facade OHKO (Turn 28519-28520 Proof): SAGE re-entered at 146 HP with Intimidate debuff reset to 0 (218 Attack). SAGE outspeeded Salamence (288 Spe vs ~135 Spe) and landed a critical hit Facade, OHKOing Drake's Ace Salamence from 100% full HP! SAGE took zero damage, remaining at 146/292 HP.
-- Drake Salamence Flamethrower Damage (Turn 28501-28502 Discovery): Salamence Lv 55 Flamethrower deals exactly 55 damage to SAGE Lv 98 with 213 SpD (dropping SAGE from 146 to 91/292 HP, safely activating Overgrow <= 97 HP).
-- Drake Altaria Defeat Mechanics (Turn 28493-28496 Proof): Altaria opened with Dragon Dance (+1 Atk/Spe). SAGE (288 Spe) outspeeded even after Dragon Dance, cleanly 2HKOing Altaria with Facade (107 dmg on turn 1, ~58 dmg finishing blow on turn 2). SAGE took zero damage across both turns, remaining at 146/292 HP.
-- Drake Shelgon Protect & Double-Edge Mechanics (Turn 28471-28474 Proof): Shelgon Lv 52 opens with Protect (+3 priority). On turn 2, Shelgon attacks with Double-Edge (deals ~35 physical damage to SAGE Lv 98 with 158 Def, taking 1/3 recoil damage). SAGE survives at 39/292 HP (Overgrow active) and finishes Shelgon with +1 priority Quick Attack.
-- Glacia Clean Sweep in Attempt 23 (Turn 28383-28459 Proof): Sealeo #1 KO'd by Facade. Sealeo #2 damaged by Facade; SAGE revived to 146 HP via Cipher sacrificial anchor; Sealeo #2 KO'd by Bullet Seed. Ace Walrein Lv 53 KO'd by 4-hit STAB Bullet Seed. Glalie #1 KO'd by Facade after surviving Full Restore. Glalie #2 Lv 52 OHKO'd by critical hit Facade! Glacia defeated, earning ¥5,300 prize money.
-- Glacia Full Restore #1 Depletion (Turn 28415 Discovery): Glacia used Full Restore #1 on Sealeo #2 at critical red HP (~5%), restoring it to full HP and forfeiting its attack for the turn.
-- Glacia Full Restore #2 Depletion (Turn 28449 Discovery): Glacia used her second and FINAL Full Restore on Glalie #1 at critical red HP (~10%), restoring it to full HP and forfeiting its attack for the turn. Glacia has ZERO Full Restores remaining for the rest of the battle.
 - Level 97 SAGE Stat Verification (Turn 28218 Discovery): SAGE reached Level 97 upon defeating Glacia's Glalie #2! Max HP 289 (+3), Atk 216 (+2), Def 156 (+1), SpA 235 (+2), SpD 211 (+2), Spe 288 (+3). Overgrow threshold is <= 96 HP.
-- Wallace Full Restore #1 on Tentacruel in Attempt 22 (Turn 28308 Discovery): Wallace used Full Restore #1 on Tentacruel Lv 55 at critical red HP (~10%), restoring Tentacruel to full HP and forfeiting Tentacruel's attack for the turn. Wallace has only 1 Full Restore remaining in reserve.
-- Drake Defeat & Sacrificial Revive Intimidate Reset Proof in Attempt 22 (Turn 28222-28278): Shelgon, Flygon, Altaria, Salamence, and Kingdra defeated. Sacrificial Revives via Lilz and Cobalu allowed SAGE to re-enter twice with stat debuffs wiped. Salamence Intimidate reset to 0 Attack debuff, allowing 117+ damage Facade to destroy Salamence. Kingdra finished with Quick Attack priority. All 4 Elite Four members conquered!
 - Sacrificial Revive In-Battle Targeting Protocol (Turns 28243-28248 Proof): When active ace faints and anchor is sent in, active anchor occupies Left Box. The fainted ace (SAGE) occupies Row 1 of the Right Column. Pressing Right from Left Box moves cursor directly to Row 1 (SAGE). Revive restores 50% max HP (144/289 HP) with +6 priority. Anchor absorbs incoming attack and faints, granting SAGE a damage-free forced replacement entry with all stat drops reset to 0 and full base Speed restored.
 - Champion Wallace Ace Milotic Early Deployment: In Pokémon Emerald, Champion Wallace sends out his Ace Milotic Lv 58 second (immediately after Wailord Lv 57). SAGE's STAB Bullet Seed cleanly 2HKOs Milotic Lv 58.
 - Wallace Milotic Ice Beam Damage: SAGE Lv 97 (211 SpD) takes only 28-34 damage from Wallace's Ace Milotic Lv 58 Ice Beam, easily surviving multiple hits.
@@ -5187,8 +5184,6 @@ A large meteorological research institute located in northern Route 119 beside t
 - Move Menu Clamping for Slot 1 (Bullet Seed): Pressing Up then Left on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 1 (top-left, Bullet Seed).
 - Move Menu Clamping for Slot 4 (Quick Attack): Pressing Down then Right on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 4 (Quick Attack).
 - League Mart Counter Spatial Alignment: The Poké Mart clerk in the League Lobby stands at (16, 3) behind the counter at (16, 4). The player must stand at (16, 4) facing North to interact across the counter.
-- Sidney Clean 5-0 Sweep in Attempt 23 (Turn 28330-28342 Proof): Mightyena OHKO'd by STAB Bullet Seed off 235 SpA (bypassing Intimidate). Absol 2HKO'd by Facade (SAGE took 41 dmg, 248/289 HP). Shiftry OHKO'd by 2x Super Effective Aerial Ace (214+ dmg). Cacturne OHKO'd by Aerial Ace (243+ dmg). Crawdaunt OHKO'd by 3.0x STAB Super Effective Bullet Seed (156+ dmg). Room 1 conquered with 0 Revives used!
-- Phoebe Full Restore #1 on Dusclops in Attempt 23 (Turn 28360 Discovery): Phoebe used Full Restore #1 on Dusclops Lv 51 at critical red HP (~10%), restoring Dusclops to full HP and forfeiting Dusclops's attack for the turn. Phoebe has only 1 Full Restore remaining in reserve (for Sableye).
 - Level 98 SAGE Stat Verification (Turn 28366-28367 Discovery): SAGE reached Level 98 upon defeating Phoebe's Banette #1! Max HP 292 (+3), Atk 218 (+2), Def 158 (+2), SpA 238 (+3), SpD 213 (+2), Spe 288 (+3). Overgrow threshold is <= 97 HP.
 - Move Selection Clamping for Slot 3 (Facade) (Turn 28383-28385 Proof): Pressing Down then Left on the 2x2 move selection screen is 100% mathematically guaranteed to clamp cursor directly to Slot 3 (bottom-left, Facade) from any starting slot.
 - Fainting Clears Status Conditions: SAGE fainted to Blizzard from Sealeo Lv 52, which completely removed SAGE's Burn status condition. Reviving SAGE restores SAGE to 146/292 HP (50%) with NO status debuff.

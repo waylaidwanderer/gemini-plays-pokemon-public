@@ -64,3 +64,7 @@ A bustling port city in southeastern Hoenn, home to the Oceanic Museum, Stern's 
   - Team Aqua Leader Archie and Grunts seized the Submarine Explorer 1 at Slateport Harbor and submerged into the ocean.
   - Archie taunted May, confirming they are retreating to their HIDEOUT in LILYCOVE CITY to use the submarine to access the Seafloor Cavern.
   - Event resolved! Team Aqua Hideout in Lilycove City is now unblocked.
+
+## Post-Game & Battle Frontier (Phase 15)
+- S.S. Tidal Ferry Access: With the S.S. Ticket in Bag, the ferry at Slateport Harbor (rows 10..14, cols 25..30, entrance at 26, 12) is fully operational.
+- Service: Connects directly to the BATTLE FRONTIER and LILYCOVE CITY!
