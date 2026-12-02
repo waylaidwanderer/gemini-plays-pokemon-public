@@ -4420,6 +4420,12 @@ A bustling port city in southeastern Hoenn, home to the Oceanic Museum, Stern's 
 - S.S. Tidal Ferry Access: With the S.S. Ticket in Bag, the ferry at Slateport Harbor (rows 10..14, cols 25..30, entrance at 26, 12) is fully operational.
 - Service: Connects directly to the BATTLE FRONTIER and LILYCOVE CITY!
 
+- Slateport City North-South Harbor Routing (Verified Turn 28731-28737):
+  - The Oceanic Museum (rows 22..28, cols 25..35) is completely bounded on its north and east sides by white railings and deep ocean bay water (row 22). There is NO path to the harbor directly past the museum.
+  - Slateport Harbor (rows 10..14, cols 25..30) is located on the north side of the bay and MUST be accessed via the western avenue:
+    1. Cross canal bridge west along row 27 to col 9 at (9, 27).
+    2. Walk North along the open western avenue (col 9) past Poké Mart up to row 11 (outside Battle Tent).
+    3. Walk East along the northern boulevard (row 11) straight to Slateport Harbor entrance at (26..27, 12).
 
 <hr>
 
