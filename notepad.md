@@ -5141,7 +5141,7 @@ A large meteorological research institute located in northern Route 119 beside t
 ## Game: Pokémon Emerald Version
 - Protagonist: Female (May), Name: JADE
 - Starter: Sceptile (Level 99, Male), Nickname: SAGE
-- Status: POST-GAME ACTIVE! Hoenn League Champion! In Lilycove City Pokémon Center (Party 100% Healed!).
+- Status: POST-GAME ACTIVE! Hoenn League Champion! In Lilycove City walking toward Harbor for Battle Frontier.
 
 ## Party (100% Restored Upon Whiteout)
 1. SAGE (Sceptile ♂, Level 99) - 295/295 HP. Status: OK. Max HP: 295. Atk 221, Def 160, SpA 240, SpD 215, Spe 291. Moves: Bullet Seed (30/30), Aerial Ace (20/20), Facade (20/20), Quick Attack (30/30).
