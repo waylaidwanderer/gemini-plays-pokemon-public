@@ -808,11 +808,11 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv28 `Stalkern`, Verified Turn 3443):** HP 73/73 | Atk 34 | Def 43 | SpA 59 | SpD 53 | Spe 36
-- **Current Moves (FULL 4 SLOTS — `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+- **Stats (Lv29 `Stalkern`, Verified Turn 3528):** HP 75/75 | Atk 35 | Def 44 | SpA 61 | SpD 55 | Spe 37
+- **Current Moves (FULL 4 SLOTS — `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Extrasensory` (Psychic, Special, **80 BP STAB**, 100% Acc, 20 PP — 10% Flinch; learned Lv27 on Turn 3378 over `Confusion`!)
-  - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
+  - `Synthesis` (Grass, Status, 5 PP — **restores 50% Max HP [66% in Sun!], preserving our 4-item battle budget!** Learned Lv29 on Turn 3530 over `Mega Drain`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
 ## 5. Electra — Galvantula (♀) — (#020, EleSpider Pokémon — evolved from `Joltik` `#019` at Lv25 on Turn 3244!)
