@@ -306,6 +306,9 @@
 - **Guitarist Stacey (northern Route 12 Cactusless Canyon `(18, 82)`; defeated turn 4114, ₽936 w/ Amulet Coin):**
   - Team: `Pogonuva ♂ Lv. 24` (Fire lizard, `Fire Spin, Spikes`), `Magnemite Lv. 25` (`Magnet Rise, Mirror Shot`), `Tynamo ♀ Lv. 26` (`Spark, Vacuum Bolt` — custom Electric priority move!).
   - Caspian hit Lv. 26 (offered custom Normal move `Coin Hurl` scaling with money; declined to keep `Bulldoze / Aqua Jet / Smart Strike / Hone Claws`). Galvantula Electra won her battle debut!
+- **Guitarist Elektra (rock plateau `(22, 69)`; defeated turn 4142, ₽936 w/ Amulet Coin):**
+  - Team: `Ayotoglo ♀ Lv. 25` (`Mud Shot, Charge`), `Nosepass ♂ Lv. 25` (`Power Gem`), `Tynamo ♂ Lv. 26` (`Acid`).
+  - Solo-swept 3-0 by Orpheus (hit Lv. 27!).
 
 
 <hr>
