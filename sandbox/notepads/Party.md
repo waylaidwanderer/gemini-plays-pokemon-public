@@ -63,7 +63,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv25 `Galvantula`, Verified Turn 3252):** HP 72/72 | Atk 46 | Def 38 | SpA 55 | SpD 40 | Spe 62
+- **Stats (Lv26 `Galvantula`, Verified Turn 3388):** HP 75/75 | Atk 47 | Def 40 | SpA 57 | SpD 41 | Spe 64
 - **Current Moves (FULL 4 SLOTS — `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
