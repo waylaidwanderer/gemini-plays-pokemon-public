@@ -14,7 +14,7 @@
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 25, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 71, Atk 49, Def 42, SpA 40, SpD 43, Spe 56 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Smart Strike (70 BP STAB Steel, never misses!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Shellos ♀, #160, Lv. 27, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 82, Atk 36, Def 39, SpA 41, SpD 43, Spe 30 | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
+- **Shellie** (Shellos ♀, #160, Lv. 28, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 85, Atk 38, Def 40, SpA 43, SpD 44, Spe 31 | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 26, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 87, Atk 46, Def 55, SpA 56, SpD 59, Spe 43 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 25, Dark/Fighting) — Ability: Moxie | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 24, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 67, Atk 44, Def 29, SpA 44, SpD 32, Spe 43 | Moves: Incinerate, Fire Fang, Charm, Bite.
@@ -50,6 +50,7 @@
 - **Anubis** (Ontomb, #147, Lv. 24, Ground/Psychic — Sepulcher Pokémon, mossy-green/orange variant) — Caught on Route 12 in Repeat Ball (turn 3947).
 - **Khepri** (Khotel ♂, #148, Lv. 19, Normal/Bug — Bug Charmer Pokémon) — Caught in Overgrown Oasis tall grass in Repeat Ball (turn 4003).
 - **Cupid** (Woobat ♂, #133, Lv. 19, Psychic/Flying — Bat Pokémon) — Caught in Route 11/Oasis connecting cave in Dusk Ball (turn 4012).
+- **Rhea** (Roggenrola ♀, #130, Lv. 23, Rock — Mantle Pokémon) — Caught in Route 12 Cactus Canyon Cave in Dusk Ball (turn 4073).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

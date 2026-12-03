@@ -8,6 +8,10 @@
 - **`Ontomb`** (#147, Ground/Psychic — Sepulcher Pokémon, Lv. 24; knows `Extrasensory, Miracle Eye` — beware `Miracle Eye` removing Dark's Psychic immunity! Caught in Repeat Ball & nicknamed **Anubis**, turn 3947).
 - **`Khotel`** (#148, Normal/Bug — Bug Charmer Pokémon, Lv. 21; deep sand).
 - **`Numel`** (Fire/Ground, Lv. 22; deep sand near `(25, 114)`).
+- **`Roggenrola`** (#130, Rock, Lv. 23; Route 12 Cave entered at `(17, 104)` -> caught in Dusk Ball & nicknamed **Rhea**, turn 4073).
+
+## Landmarks
+- **Route 12 Canyon Cave (`(17, 104)` -> interior `(20, 52)`):** Underground cave with glowing blue subterranean pools; main corridor runs north `x=16..20, y=52 -> y=8`, then curves east! Unreachable Blue Item Ball spotted on SE elevated ledge near `(25, 47)` upon entry.
 
 ## Items
 - **`Cacnea Juice`** (Medicine Pocket) at `(40, 117)` on upper-east terrace above stairs `(38..39, 121)`.
