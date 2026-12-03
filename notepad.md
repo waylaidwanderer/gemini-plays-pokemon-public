@@ -247,6 +247,7 @@
     - **Salon (`Left Counter (4, 15)`):** Free Pokémon grooming (`raises friendship!`); tanning-bed girl `(5, 11)` gifts **`1x Burn Heal`** (`Turn 3763`); Chief Hairdresser `(11, 12)` reveals Leader **Augustus**'s Gym constantly orders flour, frying oil, & chocolate dipping, and offers **Choco-Mousse styling** if brought a `Swirlix` or `Slurpuff` (`Turn 3770`).
     - **Pogotropica Cafe (`Right Counter (8, 16)`, `Verified Turn 3772`):** Sells **`Coffee ¥600`** (`+20 HP & +1 Speed!`, bought `2x`), `Cacnea Juice ¥200` (`+20 HP`), `Fresh Water ¥500` (`+50 HP`), `Casteliacone ¥700` (`Full Heal`), **`WhippedDream ¥2000`**, `Burn Heal ¥200`.
   - **Landscapers' / Move Tutor House `(31, 24)` (`Visited Turns 3777–3785`):** Home of the city landscaping crew (`(3, 5)` & `(9, 5)`); boss at `(6, 3)` is a **repeatable free `Fury Cutter` Move Tutor** (`Verified Turn 3781`).
+  - **Camera Crew Gordon `(25, 22)` (`behind Landscapers' House!`) — DEFEATED Turn 3804:** 2 Pokémon — `Farfetch'd` ♀ Lv26 (`Knock Off`, `Slash`) + **`Whiplace` ♂ Lv25** (`Grass/Poison`, `Unnerve`, `Cross Poison`, `Leaf Tornado`); prize **`¥1,050`** w/ `Amulet Coin` (`Athena` & `Electra` hit Lv28, `Anansi` hit Lv29 — all 6 party Pokémon now `Lv28–29`!; hints the **Mandrake Gym** building is up on the terrace ahead: *"This battle footage will look great during the promo."*).
 
 
 <hr>
