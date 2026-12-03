@@ -248,6 +248,7 @@
     - **Pogotropica Cafe (`Right Counter (8, 16)`, `Verified Turn 3772`):** Sells **`Coffee ¥600`** (`+20 HP & +1 Speed!`, bought `2x`), `Cacnea Juice ¥200` (`+20 HP`), `Fresh Water ¥500` (`+50 HP`), `Casteliacone ¥700` (`Full Heal`), **`WhippedDream ¥2000`**, `Burn Heal ¥200`.
   - **Landscapers' / Move Tutor House `(31, 24)` (`Visited Turns 3777–3785`):** Home of the city landscaping crew (`(3, 5)` & `(9, 5)`); boss at `(6, 3)` is a **repeatable free `Fury Cutter` Move Tutor** (`Verified Turn 3781`).
   - **Camera Crew Gordon `(25, 22)` (`behind Landscapers' House!`) — DEFEATED Turn 3804 (`UNLOCKED MANDRAKE GYM Turn 3808!`):** 2 Pokémon — `Farfetch'd` ♀ Lv26 (`Knock Off`, `Slash`) + **`Whiplace` ♂ Lv25** (`Grass/Poison`, `Unnerve`, `Cross Poison`, `Leaf Tornado`); prize **`¥1,050`** w/ `Amulet Coin` (`Athena` & `Electra` hit Lv28, `Anansi` hit Lv29 — all 6 party Pokémon now `Lv28–29`!). Defeating all **3 hidden Camera Crew trainers** (`Guy (27, 39)`, `Bobby (52, 28)`, & `Gordon (25, 22)`) triggers **`"Aaaaand cut! That should be enough footage for the promos. Let's get everyone back to the Gym to continue filming!"`**, returning the crew and unlocking **Mandrake Gym**!
+  - **Touring Punk Girl's House `(42, 40)` (`Visited Turns 3817–3824`):** Offers an **In-Game Trade: `Phanpy` -> rare Ghost-type Fakemon `Obakid`** (`found disguised inside her vacuum cleaner`; we have `Ganesha` [`Phanpy` Lv16] in PC Box 1!).
 
 
 <hr>
