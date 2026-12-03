@@ -187,16 +187,20 @@
       - **Otto `(69, 11)` & `Togepi` `(71, 10)` (`Rest / Holistics / Advice / Bye`):** Free full-party HP/PP rest (`healed Turn 3323`); **`Holistics` shop (`Verified Turn 3328`):** `Energy Powder ¥900`, `Energy Root ¥1700`, `Heal Powder ¥1000`, `Mental Herb ¥100`, `White Herb ¥100` (`bought 3x`), `Power Herb ¥200`, `Stick ¥200`, `Kelpsy / Qualot / Rabuta Berry ¥500`; **`Advice` (`Turn 3326`):** *"I heard, on the outskirts of Route 12, a guy in Speedwell used to have a farm. Lived a real quiet rancher life... I wonder what happened?"*
       - **`Oasis Cave` South Entrance:** **`Route 11 (73, 9) <-> Oasis Cave (3, 13)`** (`southern rim `(67, 18) -> (74, 15)` is solid border wall, so `Route 11` is 100% cleared!).
 
-## Oasis Cave (`Turns 3332–3338`)
-- **West Mouth:** `(3, 13)` (exit mat `(3, 14) <-> Route 11 (73, 9)`).
-- **East Mouth:** `(17, 13)` (exit mat `(17, 14) <-> Overgrown Oasis (7, 15)`).
-- **1F Chamber Details:** Underground water pools `(1..3, 7..8)`, `(8..10, 12)`, & `(18..19, 8)`; wild `Woobat` ♀ Lv19 observed (`Turn 3334`); elevated northern ledge `(14..17, 6..7)` above one-way south jump ledge `(14..17, 8)` holds **Ladder `(14, 6)`** + **Red Item Ball `(16, 7)`** (`reachable from upper cave level!`).
+## Oasis Cave (`Turns 3332–3338`, Upper Chamber `Turns 3402+`)
+- **Lower Chamber (1F):**
+  - **West Mouth:** `(3, 13)` (exit mat `(3, 14) <-> Route 11 (73, 9)`).
+  - **East Mouth:** `(17, 13)` (exit mat `(17, 14) <-> Overgrown Oasis (7, 15)`).
+  - **Details:** Underground water pools `(1..3, 7..8)`, `(8..10, 12)`, & `(18..19, 8)`; wild `Woobat` ♀ Lv19 observed (`Turn 3334`); elevated northern ledge `(14..17, 6..7)` above one-way south jump ledge `(14..17, 8)` holds **Ladder `(14, 6)`** + **Red Item Ball `(16, 7)`** (`reachable from upper cave level!`).
+- **Upper Chamber (`Route 12` Central Ridge Tunnel, `Entered Turn 3402`):**
+  - **South Mouth:** `(20, 52)` (exit mat `(20, 53) <-> Route 12 (17, 104)`).
+  - **Layout & Treasures:** West side-passage `(11, 49..50)` off the entrance foyer; **Blue Item Ball `(25, 47)`** above south-facing jump ledge `(19..25, 48)` on an eastern elevated plateau (`whose north cliff rim runs along (19..27, 34)` above lower lake `(21..27, 30..33)`, so it must be reached from further north/east); central corridor `(15..17, 46..34)` opens onto lake causeway `(14..20, 29..33)` between west pool `(11..13, 30..31)` and east pool `(21..27, 29..33)`.
+  - **Wild Encounters (`Upper Chamber`):** **`Poliwag` ♂ Lv21** (`Turn 3413`).
 
 ## Overgrown Oasis (`Entered Turn 3338`)
 - **West Cave Entrance:** `(7, 15)` (`steps out to (7, 16) <-> Oasis Cave (17, 14)`; clear weather, no Sandstorm!).
 - **Key Items, Berries, Apricorns, & Wild Encounters:**
   - **`Surf`-Gated Lakeside Item Ball:** `(14, 12)`.
-  - **Wild Encounters (`Tall Grass`):** `Fluffingo` ♂ Lv19 observed (`Turn 3341`).
   - **Blue Apricorn Tree `(28, 14)`:** `1x Blu. Apricorn` (`Collected Turn 3344`).
   - **Snoozing Angler `(22, 11)` (`via diagonal ramp (25, 11) -> (23, 12)`, `Turn 3351`):** Wakes up after `"Zzz..."` / `"..."` boxes and gifts Key Item **`Good Rod`**!
   - **Lakeside Berry Patch `(20, 9)`, `(21, 9)`, & `(22, 9)`:** **`3x Pamtre Berry`** (`Collected Turns 3352–3353`).
@@ -206,6 +210,8 @@
 - **South Seamless Border (`Overgrown Oasis (x, 0) <-> Route 12 (x + 2, 143)`, Verified Turn 3366):** Clear sunny weather (no Sandstorm!); signpost `(18..19, 136)` reads **`-Route 12 - Speedwell Territory- Cactus Canyon`** (auto-reads when stepped up to).
 - **Trainers, Items, & Landmarks:**
   - **Spelunker Gerard `(24, 124 -> 24, 126)` & Ruin Maniac Horace `(24, 128)` Double Battle — DEFEATED Turn 3393:** 4 Pokémon total (`2 + 2`) — `Boldore` ♂ Lv25 + `Nosepass` ♂ Lv23 (`Thunder Wave`, `Rock Slide`) + `Hoshigaze` ♀ Lv23 (`Cursed Body`, `Rock Tomb`) + `Woobat` ♀ Lv24; prize **`¥1,698`** w/ `Amulet Coin` (`Demeter` learned `Extrasensory` at Lv27; `Seraph` & `Anansi` hit Lv27; `Athena` & `Electra` hit Lv26!).
+  - **Red Item Ball `(40, 117)` (`via stairs (38..39, 121)`, `Collected Turn 3399`):** **`1x Cacnea Juice`** (+20 HP).
+  - **Central Ridge Ascent (`Turns 3400–3402`):** West plateau `(34, 114)` (`passing Secret Power indent (30, 112)`) -> diagonal ramp `(26, 114) -> (25, 113)` -> double stairs `(16..18, 110)` & `(16..18, 107)` -> **`Route 12 (17, 104) <-> Upper Oasis Cave (20, 52)`** (bypasses solid cliff wall `x=10..24, y=101..104`).
 
 
 <hr>
