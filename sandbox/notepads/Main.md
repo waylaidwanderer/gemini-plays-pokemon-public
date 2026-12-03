@@ -16,9 +16,9 @@
 - **Caspian** (Coppeshu ♂, #008, Lv. 25, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 71, Atk 49, Def 42, SpA 40, SpD 43, Spe 56 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Smart Strike (70 BP STAB Steel, never misses!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Shellos ♀, #160, Lv. 27, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 82, Atk 36, Def 39, SpA 41, SpD 43, Spe 30 | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 26, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 87, Atk 46, Def 55, SpA 56, SpD 59, Spe 43 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 24, Dark/Fighting) — Ability: Moxie | Stats: HP 58, Atk 47, Def 43, SpA 28, SpD 39, Spe 31 | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
+- **Ares** (Scraggy ♂, #050, Lv. 25, Dark/Fighting) — Ability: Moxie | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 24, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 67, Atk 44, Def 29, SpA 44, SpD 32, Spe 43 | Moves: Incinerate, Fire Fang, Charm, Bite.
-- **Electra** (Joltik ♀, #019, Lv. 24, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 60, Atk 35, Def 32, SpA 36, SpD 31, Spe 40 | Moves: Slash, Thunder Wave, Electroweb, Bug Bite.
+- **Electra** (Galvantula ♀, #020, Lv. 25, Bug/Electric — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.

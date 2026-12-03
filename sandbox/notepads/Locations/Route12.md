@@ -11,6 +11,7 @@
 
 ## Items
 - **`Cacnea Juice`** (Medicine Pocket) at `(40, 117)` on upper-east terrace above stairs `(38..39, 121)`.
+- **`Silk Scarf`** (Blue Item Ball, Battle Items) at `(14, 117)` west of diagonal stairs `(26, 114..115)`.
 
 ## Trainers
 - **Spelunker Gerard & Ruin Maniac Horace (Double Battle at `(24, 124)` & `(24, 126)`; defeated turn 3992, ₽1,698 w/ Amulet Coin):**
