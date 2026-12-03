@@ -47,6 +47,7 @@
 - **Erebus** (Barada ♂, #135, Lv. 18, Dark/Psychic — Robed Pokémon, magenta color variant) — Caught in Glittering Grotto in Dusk Ball (turn 3030).
 - **Atlas** (Hoshigaze ♂, #137, Lv. 19, Rock/Fairy — Celestial Pokémon) — Caught in Glittering Grotto in Dusk Ball (turn 3050).
 - **Hermes** (Slizón ♂, #144, Lv. 12, Rock/Ghost — Snake Oil Pokémon) — Caught from Route 11 `(43, 35)` Rock Smash boulder in Great Ball (turn 3798).
+- **Anubis** (Ontomb, #147, Lv. 24, Ground/Psychic — Sepulcher Pokémon, mossy-green/orange variant) — Caught on Route 12 in Repeat Ball (turn 3947).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -79,4 +80,5 @@
 - `Locations/Speedwell.md`: Speedwell town layout, Karl's Craftshop, Luchador Dojo, Bank, NPC lore (Santana, Kodaismos, Nicto, Scaypalm), and exits.
 - `Locations/Route10.md`: Route 10 (permanent sandstorm) south of Speedwell, wild encounters (Scaypalm), trainers, and Glittering Grotto / Santana leads.
 - `Locations/StardustDunes.md`: Stardust Dunes (pink stardust desert, Natu, Rock Smash boulders) & Glittering Grotto dark crystal cavern.
-- `Locations/Route11.md`: Multi-tiered desert canyon bridges & Bikers south of Stardust Dunes leading toward Mandrake City.
+- `Locations/Route11.md`: Multi-tiered desert canyon bridges, Bikers, desert rest camper, hidden cave, and Overgrown Oasis (Good Rod).
+- `Locations/Route12.md`: Cactus Canyon heading north from Overgrown Oasis straight to Mandrake City.
