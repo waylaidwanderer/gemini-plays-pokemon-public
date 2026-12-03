@@ -17,7 +17,11 @@
   - Vertical stairs `(48..49, 32)` -> north under wooden bridge `(45..52, 28)` -> diagonal stairs `(46, 27) -> (45, 25)` -> east across wooden bridge `(45..52, 28)` -> eastern plateau (Rock Smash boulder `(57, 31)`) -> vertical stairs `(56..57, 23)` -> diagonal stairs `(48, 21) -> (46, 23)` down into Grimes's canyon floor -> vertical stairs `(37, 20..21)` -> east across elevated wooden bridge `(39..48, 18)` (passing behind palm canopy `(49..50, 18)`) onto Carmon's plateau (`(51..57, 17..19)` deep sand encounter patch: wild `Scaypalm Lv. 18`).
 - **Wandering Camper Desert Rest Stop `(69, 11)` (above diagonal stairs `(60..62, 16..18)` & `(64..66, 15..17)`):**
   - Free **Rest** (100% full party HP/PP heal, verified turn 3902!), **Holistics** shop, and **Advice**. Confirms **Mandrake City** is just ahead!
-  - **Cave Entrance `(73, 9)`:** Enters a hidden desert cave behind the camp (`(3, 13)`).
+  - **Cave Entrance `(73, 9)`:** Enters a desert tunnel (`(3, 13)` -> eastern exit `(17, 14)`). Inside is an unreachable upper ledge (`(14..17, 6..8)`) with Ladder `(14, 6)` and an Item Ball `(16, 7)` (one-way drop-down south ledge at `y=8`).
+- **Overgrown Oasis (via Cave eastern exit `(17, 14)` -> `(7, 16)`):**
+  - Lush no-sandstorm desert oasis with an oasis lake, tall grass `(18..27, 9..21)`, Surf-only Item Ball `(14, 12)`, **`Blu. Apricorn`** tree `(28, 14)`, and 3 **`Pamtre Berry`** trees `(20..22, 9)`.
+  - **Snoozing Fisherman `(22, 11)`** (down diagonal stairs `(24, 11)`): Wake him up to receive the **`Good Rod`** (turn 3923)!
+  - **Northern Exit `(15, 1)`:** Leads seamlessly north into **Route 12 (Cactus Canyon)** heading straight north to **Mandrake City**!
 
 ## Trainers
 - **Biker Bruce `(39, 34)` (defeated turn 3769, ₽756 w/ Amulet Coin):**
