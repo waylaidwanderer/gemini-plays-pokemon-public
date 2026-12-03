@@ -237,7 +237,8 @@
 - **Key Buildings, Hidden Camera Crew, & Services:**
   - **Pokémon Center `(32, 40)` (`Healed Turn 3557`):** Standard 1F/2F Mega-Hub (`Nurse Joy`, `PC`, free `Move Relearner` [confirmed `Athena` & `Electra` have no hidden Lv1 evo moves, `Turns 3560–3562`], `Name Rater`, 2F `Poké Mart`: `PokéBall ¥200`, `Great Ball ¥600`, **`Net Ball ¥1000`**, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Escape Rope ¥550`, `Super Repel ¥500`).
   - **Camera Crew Guy `(27, 39)` (`hiding behind Mandrake City sign!`) — DEFEATED Turn 3578:** 2 Pokémon — `Numel` ♀ Lv25 + `Slugma` ♀ Lv26; prize **`¥1,092`** w/ `Amulet Coin` (`"Now, that was some high quality footage! Good candid shots, too."`).
-  - **Battle Chalét `(29, 32)` (`Sign (32, 32)`):** *"Rental Swap challenge hosted here - try battling with Pokémon you've never seen before!"*
+  - **Battle Chalét `(29, 32)` (`Sign (32, 32)`, `Entered Turn 3611`):** Pop-up Battle Frontier **Rental Swap** facility — loans 3 `Lv30` rental Pokémon (`including rare Northern Athanto / Ice-type species`) for Single Battles (`trade 1 rental after each win; **3 wins in a row** earns a fine prize!`, `Verified Turn 3623`).
+  - **Central Street NPC (`(28..31, 35)`, `Turn 3611`):** Notes a man nearby has been on the phone ranting to his lawyer for almost an hour (`"never hear anyone around here having a pleasant phone call in public"`).
 
 
 <hr>
