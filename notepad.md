@@ -79,6 +79,7 @@
 - `Locations/Speedwell.md`: Speedwell town layout, Karl's Craftshop, Luchador Dojo, Bank, NPC lore (Santana, Kodaismos, Nicto, Scaypalm), and exits.
 - `Locations/Route10.md`: Route 10 (permanent sandstorm) south of Speedwell, wild encounters (Scaypalm), trainers, and Glittering Grotto / Santana leads.
 - `Locations/StardustDunes.md`: Stardust Dunes (pink stardust desert, Natu, Rock Smash boulders) & Glittering Grotto dark crystal cavern.
+- `Locations/Route11.md`: Multi-tiered desert canyon bridges & Bikers south of Stardust Dunes leading toward Mandrake City.
 
 
 <hr>
@@ -224,6 +225,31 @@
 - **Southern Banner Stairs `(19..20, 37..42)`:** Lead down to two **Rock Smash boulders** at `(19..20, 43)` (smashed turn 3703 with remembered HM05!) sealing off the lower canyon floor:
   - **Item Ball `(16, 42)`:** **`Super Potion`** (collected turn 3704).
   - **Lower Canyon Trail South (`(18..22, 45..63+)`):** Continues south with red banners; **Eastern Multi-Flight Diagonal Staircase `(24, 58) -> (34, 51)`** climbs east straight into **Southern Stardust Dunes `(7, 54)`** (south of the Stardust Dunes rubble wall!). Southern trail also continues past `(19, 63)` (unexplored south beyond `y=63`).
+
+
+<hr>
+
+<h1><code>Locations/Route11</code></h1>
+
+# Route 11
+
+## Overview
+- Multi-tiered desert canyon route south of **Stardust Dunes** (entered via Stardust Dunes southern stairs `(20..22, 69..75)` -> Route 11 `(21, 6)`, turn 3728).
+- Features elevated wooden suspension bridges, diagonal cliff staircases, and Biker turf heading east/southeast toward **Mandrake City**.
+
+## Landmarks & Items
+- **Upper Wooden Suspension Bridge `(33..51, 3)`:** Spans east across canyon to eastern stairs `(53, 6..7)`.
+  - **Spotted Below Bridge `(38, 5)`:** **Yellow Item Ball (TM!)** + Rock Smash boulder `(44, 5)` — reachable via lower canyon stairs `(42..43, 8..9)` (accessed from eastern stairs `(37, 20..21)` -> under lower bridge!).
+- **Lower Wooden Suspension Bridge `(33..49, 12)`:** Spans west from `(53, 12)` back to `(30, 12)` -> vertical stairs `(25..26, 15..16)` down to middle canyon floor.
+- **Middle Canyon Floor `(24..34, 17..23)`:**
+  - **Item Ball `(32, 18)`:** **`PP Up`** (collected turn 3742).
+  - **Rock Smash Boulder `(28, 20)`:** Smashed turn 3743 -> dropped **`Ghost Gem`**! (Confirms Monomyth Rock Smash boulders drop Type Gems/Shards!)
+  - **One-Way Southward Ledge `(25..28, 24)`:** Drops onto the main Route 11 banner road (`y=25..29`), with diagonal stairs `(32..34, 27..30)` descending southeast.
+
+## Trainers
+- **Biker Bruce `(39, 34)` (defeated turn 3769, ₽756 w/ Amulet Coin):**
+  - Team: `Ariados ♀ Lv. 22` (`Twineedle, Shadow Sneak`), **`Sinisign ♀ Lv. 21`** (evolved Tagling, Poison/Dark; `Payback`, 2x weak to Ground).
+  - Ares grew to Lv. 24 (learned **`Payback`** over `Beat Up`); Vulcan grew to Lv. 23 (declined `Take Down`).
 
 
 <hr>
