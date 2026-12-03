@@ -9,6 +9,7 @@
 - **`Khotel`** (#148, Normal/Bug — Bug Charmer Pokémon, Lv. 21; deep sand).
 - **`Numel`** (Fire/Ground, Lv. 22; deep sand near `(25, 114)`).
 - **`Roggenrola`** (#130, Rock, Lv. 23; Route 12 Cave entered at `(17, 104)` -> caught in Dusk Ball & nicknamed **Rhea**, turn 4073).
+- **`Gooslett`** (Lv. 22, uncaught mongoose Fakemon; northern Route 12 Cactusless Canyon tall grass near `(30, 27)` — return to catch after restocking Balls in Mandrake City!).
 
 ## Landmarks
 - **Route 12 Canyon Cave (`(17, 104)` -> interior `(20, 52)` -> exit `(33, 10)` -> northern Route 12 `(11, 79)`):** Underground cave with glowing blue subterranean pools; main corridor runs north `x=16..20, y=52 -> y=8`, then curves east to exit `(33, 10)`. Unreachable Blue Item Ball spotted on SE elevated ledge near `(25, 47)` upon entry (likely Surf or another entrance).
