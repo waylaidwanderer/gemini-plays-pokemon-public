@@ -256,6 +256,7 @@
     - **North Beach Vacation House `(61, 24)` & Pier `(70..79, 24..26)` (`Turns 3843–3857`):** Vacationing mountain family inside `(61, 24)`; pier holds Tuber kids `(74..75, 24)` & sunbathing `Geckgrande` `(79, 25)`.
     - **Pyukumuku Cleanup Old Man `(59, 25)` (`Started Turn 3849`):** Hires part-time workers to chuck all beach `Pyukumuku` back into the ocean (`must accept his job first before Pyukumuku can be chucked!`; chucked `#1` behind umbrella `(60, 29)` on `Turn 3852`, `#2` at `(70, 21)` on `Turn 3853`, `#3` at `(65, 37)` on `Turn 3858`, `#4` at `(63, 41)` on `Turn 3859`, and `#5` at `(56, 46)` — which turned out to be sunbathing **wild `Pyukumuku` ♀ Lv20**, caught & nicknamed **`Galatea`** on `Turns 3869–3881`, `Seraph` hit `Lv29`!).
     - **Shoal Salt Craftsman's Beach House `(60, 43)` (`Visited Turns 3863–3868`):** Old craftsman offers to make **"something special"** in exchange for **5x `Shoal Salt`** found around the beach (`seaweed NPC outside at (66, 44..45)` hints the beach gets slugged out during high tide).
+    - **Southern Tide-Gated Coastal Passage (`Mandrake City (x, 53) <-> Coastal Beach (x - 49, 0)`, `Verified Turns 3883–3887`):** Holds couple `(10..11, 7)` & overworld `Burrvalve` `(12, 5)`; tidal channel at `y=8` floods at **High Tide** (`~09:00–14:59`), gating foot access to the southern shoreline (`Route 12 Sailor's Hideaway + remaining 3x Shoal Salt`) until **Low Tide (`~15:00+`)** or **`HM03 Surf`**!
 
 
 <hr>
