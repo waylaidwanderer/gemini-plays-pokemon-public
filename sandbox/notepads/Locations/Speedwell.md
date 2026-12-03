@@ -33,4 +33,15 @@
 ## Exits
 - **West `(1, 27)`:** Back to Route 9 (Athantoan Desert).
 - **North `(51, 1)`:** Canyon road heading north to **Hollow Canyon (Speedwell's Gym / Santana's stronghold)** — unlocked after meeting Santana in Glittering Grotto's bottom-most Crystal Sanctuary (Turn 3448)!
-- **South `(43, 65) -> (47, 67+)`:** Cobblestone exit heading south into the Southern Desert Loop / Glittering Grotto — primary lead for tracking down Santana!
+- **South `(43, 65) -> (47, 67+)`:** Cobblestone exit heading south into Route 10 -> Stardust Dunes / Glittering Grotto.
+
+## Hollow Canyon (Speedwell Gym — North of `(51, 1)`)
+- **Gym Guide `(8, 14)`:** Gives free **Fresh Water** (50 HP) and warns Santana favors Ground-types (plus non-Ground coverage since Athanto's League has no strict type rules).
+- **Quick-Draw Standoff Gauntlet `(12, 36)`:** Receive **Cowboy Cap Gun** and face 3 Sand Bandits in Wild West quick-draw duels (press `A` on the red-and-white `[!]` bubble, ignore white `[...]` fake-outs; losing/jumping the gun triggers a 1-Pokémon battle):
+  1. **Sand Bandit Esteban** (defeated turn 3506): `Pelagecko ♂ Lv. 17`.
+  2. **Sand Bandit Santos** (defeated turn 3526): `Pogonuva ♂ Lv. 17` (Fire/Dragon).
+  3. **Round 3 Challenger** (beaten cleanly in Quick-Draw standoff, turn 3528 — bypassed battle!).
+- **Gym Leader Santana `(14, 16)` (Graveyard Stone Ring, defeated turn 3588):**
+  - Team (4 Pokémon): `Slithoom ♀ Lv. 22` (Ground; `Glare, Bulldoze`, Ability `Desert Curse` sets Sandstorm on hit), `Cacturne ♂ Lv. 22` (Grass/Dark; `Needle Arm, Feint Attack`, Spe >= 40), `Ontomb Lv. 24` (Ground/Psychic; `Extrasensory`, `Sitrus Berry`), `Trapinch ♀ Lv. 24` (Ground; `Crunch`).
+  - **Rewards:** **Standoff Badge** (Badge #2, unlocks **HM05 Rock Smash** outside battle), **TM26 (Bulldoze)**, **Sand Sculpture** decoration, and **₽3,600** (w/ Amulet Coin).
+  - **Notes:** In Monomyth, `X Sp. Atk` grants **+2 Sp. Atk** ("sharply rose!"), which let Orpheus Lv. 23 (`Chatter`) sweep Ontomb, survive Cacturne on `1/64 HP` to OHKO Cacturne, and drop Trapinch to ~10% HP for Caspian's `Aqua Jet` KO.

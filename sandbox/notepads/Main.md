@@ -10,12 +10,13 @@
 - Chose starter Caspian (Mishimizu) from the forest crate in Webbed Woods; Monty got Marmroot, Willow took Crackliss. Defeated two wild Spinarak alongside Monty.
 - Big Bro discovered the PokéBall belongs to **Edelweiss Labs** (Edelweiss City). Received **Pokédex**, **Potions**, and **PokéBalls** from Mom & Big Bro.
 - Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
+- Tracked **Gym Leader Santana** to Glittering Grotto's Crystal Sanctuary, cleared the Hollow Canyon Quick-Draw Standoff Gauntlet, and defeated **Gym Leader Santana** (turn 3588) to earn the **Standoff Badge** (unlocks **HM05 Rock Smash** outside battle!), **TM26 (Bulldoze)**, and the **Sand Sculpture** decoration.
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 23, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 66, Atk 45, Def 38, SpA 36, SpD 40, Spe 51 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
 - **Shellie** (Shellos ♀, #160, Lv. 24, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 74, Atk 32, Def 34, SpA 37, SpD 39, Spe 26 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, AncientPower.
 - **Orpheus** (Leonte ♂, #015, Lv. 23, Flying/Ground, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: HP 64, Atk 33, Def 35, SpA 41, SpD 38, Spe 29 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 22, Dark/Fighting) — Ability: Moxie | Stats: HP 54, Atk 43, Def 39, SpA 26, SpD 36, Spe 28 | Moves: Feint Attack, Brick Break, Headbutt, Beat Up.
+- **Ares** (Scraggy ♂, #050, Lv. 23, Dark/Fighting) — Ability: Moxie | Stats: HP 56, Atk 45, Def 41, SpA 27, SpD 38, Spe 30 | Moves: Feint Attack, Brick Break, Headbutt, Beat Up.
 - **Vulcan** (Growlithe ♂, #079, Lv. 22, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 62, Atk 41, Def 27, SpA 41, SpD 29, Spe 39 | Moves: Incinerate, Fire Fang, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 22, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 55, Atk 32, Def 29, SpA 33, SpD 29, Spe 36 | Moves: Slash, Thunder Wave, Electroweb, Bug Bite.
 
@@ -55,7 +56,8 @@
 - **HM01 Cut** (Luciano on Route 6 after Glassworks basement Briefcase quest, turn 1449; also waived Edelweiss gate visitor's fee).
 - **Old Rod** (Snoozing Fisherman at Route 7 Falls `(51, 27)`, turn 1763).
 - **Bicycle** (Luciano's bagman at South Edelweiss west gate `(10, 23)`, turn 1884).
-- **HM05 Rock Smash** (Monty on Route 10 eastern crystal plateau `(33, 32)` after defeating him, turn 2942; requires Speedwell's Gym Badge from **Santana** to use outside battle).
+- **HM05 Rock Smash** (Monty on Route 10 eastern crystal plateau `(33, 32)` after defeating him, turn 2942; usable outside battle with Standoff Badge!).
+- **Badge #2 — Standoff Badge** (Hollow Canyon / Speedwell Gym Leader Santana, turn 3588; unlocks **HM05 Rock Smash** outside battle; also received **TM26 Bulldoze** and **Sand Sculpture** decoration).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
