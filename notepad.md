@@ -287,6 +287,10 @@
 ## Wild Encounters
 - **`Ontomb`** (#147, Ground/Psychic — Sepulcher Pokémon, Lv. 24; knows `Extrasensory, Miracle Eye` — beware `Miracle Eye` removing Dark's Psychic immunity! Caught in Repeat Ball & nicknamed **Anubis**, turn 3947).
 - **`Khotel`** (#148, Normal/Bug — Bug Charmer Pokémon, Lv. 21; deep sand).
+- **`Numel`** (Fire/Ground, Lv. 22; deep sand near `(25, 114)`).
+
+## Items
+- **`Cacnea Juice`** (Medicine Pocket) at `(40, 117)` on upper-east terrace above stairs `(38..39, 121)`.
 
 ## Trainers
 - **Spelunker Gerard & Ruin Maniac Horace (Double Battle at `(24, 124)` & `(24, 126)`; defeated turn 3992, ₽1,698 w/ Amulet Coin):**
