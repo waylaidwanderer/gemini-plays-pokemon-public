@@ -27,4 +27,7 @@
   - Caspian hit Lv. 26 (offered custom Normal move `Coin Hurl` scaling with money; declined to keep `Bulldoze / Aqua Jet / Smart Strike / Hone Claws`). Galvantula Electra won her battle debut!
 - **Guitarist Elektra (rock plateau `(22, 69)`; defeated turn 4142, ₽936 w/ Amulet Coin):**
   - Team: `Ayotoglo ♀ Lv. 25` (`Mud Shot, Charge`), `Nosepass ♂ Lv. 25` (`Power Gem`), `Tynamo ♂ Lv. 26` (`Acid`).
-  - Solo-swept 3-0 by Orpheus (hit Lv. 27!).
+  - Solo-swept 3-0 by Orpheus (hit Lv. 27!). Registered in PokéNav Match Call.
+- **Sailor Stanley (north of stairs `(18, 45)`; defeated turn 4172, 0 faints):**
+  - Team: `Shellos ♂ Lv. 25` (West Sea, `Water Pulse`), `Geckgrande ♀ Lv. 26` (`Stockpile`, 2x weak to Fighting — evolved Pelagecko/gecko!), `Shellos ♀ Lv. 25` (East Sea, SE move vs Dark/Fighting).
+  - Triple level-up: Shellie Lv. 29, Electra Lv. 26, Ares Lv. 26!
