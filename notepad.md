@@ -246,6 +246,7 @@
   - **Pogotropica Salon & Cafe (`Salon door (41, 24)`, `Visited Turns 3759–3773`):**
     - **Salon (`Left Counter (4, 15)`):** Free Pokémon grooming (`raises friendship!`); tanning-bed girl `(5, 11)` gifts **`1x Burn Heal`** (`Turn 3763`); Chief Hairdresser `(11, 12)` reveals Leader **Augustus**'s Gym constantly orders flour, frying oil, & chocolate dipping, and offers **Choco-Mousse styling** if brought a `Swirlix` or `Slurpuff` (`Turn 3770`).
     - **Pogotropica Cafe (`Right Counter (8, 16)`, `Verified Turn 3772`):** Sells **`Coffee ¥600`** (`+20 HP & +1 Speed!`, bought `2x`), `Cacnea Juice ¥200` (`+20 HP`), `Fresh Water ¥500` (`+50 HP`), `Casteliacone ¥700` (`Full Heal`), **`WhippedDream ¥2000`**, `Burn Heal ¥200`.
+  - **Landscapers' / Move Tutor House `(31, 24)` (`Visited Turns 3777–3785`):** Home of the city landscaping crew (`(3, 5)` & `(9, 5)`); boss at `(6, 3)` is a **repeatable free `Fury Cutter` Move Tutor** (`Verified Turn 3781`).
 
 
 <hr>
