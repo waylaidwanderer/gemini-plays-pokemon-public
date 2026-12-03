@@ -200,6 +200,12 @@
   - **Blue Apricorn Tree `(28, 14)`:** `1x Blu. Apricorn` (`Collected Turn 3344`).
   - **Snoozing Angler `(22, 11)` (`via diagonal ramp (25, 11) -> (23, 12)`, `Turn 3351`):** Wakes up after `"Zzz..."` / `"..."` boxes and gifts Key Item **`Good Rod`**!
   - **Lakeside Berry Patch `(20, 9)`, `(21, 9)`, & `(22, 9)`:** **`3x Pamtre Berry`** (`Collected Turns 3352–3353`).
+  - **Wild Encounters (`Tall Grass`):** `Fluffingo` ♂ Lv19 (`Turn 3341`), `Phanpy` ♂ Lv21 (`Turn 3362`).
+
+## Route 12 — Cactus Canyon (`Speedwell Territory`, `Entered Turn 3366`)
+- **South Seamless Border (`Overgrown Oasis (x, 0) <-> Route 12 (x + 2, 143)`, Verified Turn 3366):** Clear sunny weather (no Sandstorm!); signpost `(18..19, 136)` reads **`-Route 12 - Speedwell Territory- Cactus Canyon`** (auto-reads when stepped up to).
+- **Trainers, Items, & Landmarks:**
+  - **Spelunker Gerard `(24, 124 -> 24, 126)` & Ruin Maniac Horace `(24, 128)` Double Battle — DEFEATED Turn 3393:** 4 Pokémon total (`2 + 2`) — `Boldore` ♂ Lv25 + `Nosepass` ♂ Lv23 (`Thunder Wave`, `Rock Slide`) + `Hoshigaze` ♀ Lv23 (`Cursed Body`, `Rock Tomb`) + `Woobat` ♀ Lv24; prize **`¥1,698`** w/ `Amulet Coin` (`Demeter` learned `Extrasensory` at Lv27; `Seraph` & `Anansi` hit Lv27; `Athena` & `Electra` hit Lv26!).
 
 
 <hr>
