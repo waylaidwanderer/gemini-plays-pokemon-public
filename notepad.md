@@ -247,6 +247,8 @@
   - **Rock Smash Boulder `(28, 20)`:** Smashed turn 3743 -> dropped **`Ghost Gem`**! (Confirms Monomyth Rock Smash boulders drop Type Gems/Shards!)
   - **One-Way Southward Ledge `(25..28, 24)`:** Drops onto the main Route 11 banner road (`y=25..29`), with diagonal stairs `(32..34, 27..30)` descending southeast.
 - **Rock Smash Boulder `(43, 35)`:** Smashed turn 3774 -> triggered wild **`Slizón ♂ Lv. 12`** (**#144, Rock/Ghost**, Snake Oil Pokémon; caught in Great Ball & nicknamed **Hermes**, turn 3798).
+- **Eastern Canyon Climb & Bridges (turns 3805–3848):**
+  - Vertical stairs `(48..49, 32)` -> north under wooden bridge `(45..52, 28)` -> diagonal stairs `(46, 27) -> (45, 25)` -> east across wooden bridge `(45..52, 28)` -> eastern plateau (Rock Smash boulder `(57, 31)`) -> vertical stairs `(56..57, 23)` -> diagonal stairs `(48, 21) -> (46, 23)` down into Grimes's canyon floor -> vertical stairs `(37, 20..21)` -> east across elevated wooden bridge `(39..48, 18)` (passing behind palm canopy `(49..50, 18)`) onto Carmon's plateau (`(51..57, 17..19)` deep sand encounter patch).
 
 ## Trainers
 - **Biker Bruce `(39, 34)` (defeated turn 3769, ₽756 w/ Amulet Coin):**
@@ -255,6 +257,9 @@
 - **Biker Grimes (patrols N/S along `x=42, y=17..23` under bridge; defeated turn 3838, ₽720 w/ Amulet Coin):**
   - Team: `Barada ♂ Lv. 23` (Dark/Psychic; attempted trick move blocked by Shellie's `Sticky Hold`), `Whirlipede ♀ Lv. 20` (`Protect`, `Poison Tail`).
   - Shellie grew to Lv. 26 (learned **`Body Slam`** over `Hidden Power`).
+- **Biker Carmon (patrols E/W at `(51..54, 18)` east of elevated bridge; defeated turn 3882, ₽828 w/ Amulet Coin):**
+  - Team (4 Pokémon): `Gulpin ♂ Lv. 23` (`Acid Spray, Disable`), `Duskull ♀ Lv. 23` (`Shadow Sneak`), `Sinisign ♀ Lv. 22` (`Payback, Sludge`), `Scraggy ♀ Lv. 23` (`Headbutt, Payback`).
+  - Caspian grew to Lv. 25, Orpheus grew to Lv. 25, Electra grew to Lv. 24.
 
 
 <hr>
