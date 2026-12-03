@@ -221,7 +221,9 @@
 - **Rival Battle — PKMN Trainer Monty `(33, 32)` (defeated turn 2937, ₽570):**
   - Team: **Whismur♀ Lv. 18** (`Echoed Voice`), **Thistlepig♂ Lv. 19** (evolved Marmroot, Grass/Ground — immune to Sandstorm, `Razor Leaf, Dig`), **Kotora♂ Lv. 17**, **Fluffingo♂ Lv. 16** (holding Oran Berry).
   - **Reward:** **`HM05` (Rock Smash)** (got a spare from a kind Spelunker)! Confirmed Route 13 from **Mandrake** leads to **North Edelweiss** (and **Edelweiss Labs**), and we need **Speedwell's Gym Leader (Santana)**'s permission/Badge to use HM05 outside battle to clear the rubble blocking the path.
-- **Southern Banner Stairs `(19..20, 37..42)`:** Lead down to two **Rock Smash boulders** at `(19..20, 43)` sealing off the lower canyon floor (item ball visible to the west at `(16, 42)` — likely reachable from the southwest canyon branch at `(8..9, 13+)`!).
+- **Southern Banner Stairs `(19..20, 37..42)`:** Lead down to two **Rock Smash boulders** at `(19..20, 43)` (smashed turn 3703 with remembered HM05!) sealing off the lower canyon floor:
+  - **Item Ball `(16, 42)`:** **`Super Potion`** (collected turn 3704).
+  - **Lower Canyon Trail South (`(18..22, 45..63+)`):** Continues south with red banners; **Eastern Multi-Flight Diagonal Staircase `(24, 58) -> (34, 51)`** climbs east straight into **Southern Stardust Dunes `(7, 54)`** (south of the Stardust Dunes rubble wall!). Southern trail also continues past `(19, 63)` (unexplored south beyond `y=63`).
 
 
 <hr>
@@ -615,6 +617,8 @@
 - **Secret Base Crack `(20, 23)`:** Wall indentation in central cliff near Rock Smash boulder `(21, 24)`.
 - **Glittering Grotto Entrance `(27, 9)`:** Northern cliff cave leading to dark crystal cavern **Glittering Grotto** (enters at `(28, 48)`, turn 2958).
 - **Southern Rock Smash Rubble Wall `(18..22, 41..43)`:** Blocks the southern exit out of Stardust Dunes (this is the exact rubble Monty gave us **HM05 Rock Smash** to clear once we earn **Santana's Badge**!).
+- **Southern Stardust Dunes (`y=44+`, reached via Route 10 lower diagonal stairs `(37, 51) -> (7, 54)` on turn 3710):**
+  - **Sand Bandit NPC `(26, 54)`:** Offers to trade a **Hoshigaze** (pulled from a sacked caravan's glass) for *"some kind of housecat Pokémon for my little girl."*
 
 ## Glittering Grotto
 - Dark crystal cavern entered from Stardust Dunes `(27, 9)` -> interior `(28, 48)` (turn 2958).
