@@ -37,12 +37,12 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv26 `Serenight`, Verified Turn 3305):** HP 77/77 | Atk 32 | Def 48 | SpA 66 | SpD 47 | Spe 48
-- **Current Moves (FULL 4 SLOTS — `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
+- **Stats (Lv27 `Serenight`, Verified Turn 3444):** HP 79/79 | Atk 33 | Def 50 | SpA 69 | SpD 49 | Spe 50
+- **Current Moves (FULL 4 SLOTS — `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
   - `Signal Beam` (Bug, Special, **75 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — 10% Confusion; learned Lv25 on Turn 3125 over `Rest`!)
-  - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Serenight` on Turn 1922 over `Harden`!)
+  - `Psybeam` (Psychic, Special, **65 BP** STAB, 100% Acc, 20 PP — 10% Confusion; learned Lv27 on Turn 3447 over `Confusion`!)
 
 ## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
 - **Nickname:** `Demeter` (Greek goddess of grain, seeds & harvest; caught Lv3 on East Route 1 on Turn 196–198)
@@ -50,7 +50,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv27 `Stalkern`, Verified Turn 3376):** HP 71/71 | Atk 33 | Def 41 | SpA 57 | SpD 51 | Spe 34
+- **Stats (Lv28 `Stalkern`, Verified Turn 3443):** HP 73/73 | Atk 34 | Def 43 | SpA 59 | SpD 53 | Spe 36
 - **Current Moves (FULL 4 SLOTS — `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Extrasensory` (Psychic, Special, **80 BP STAB**, 100% Acc, 20 PP — 10% Flinch; learned Lv27 on Turn 3378 over `Confusion`!)
