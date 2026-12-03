@@ -109,3 +109,4 @@
     - **Elderly Lady `(6, 2)` (`Turn 3944`):** **`510 EV` Effort Ribbon giver**.
     - **Right Member `(10, 3)` w/ `Flaaffy` `(10, 4)` (`Turns 3945–3948`):** Mentions **Monty** (`with his Coppeshu`) stopped by asking purely for directions to Mandrake Gym.
     - **Left Member `(0, 4)` w/ Fakemon `Clairvynx` `(0, 5)` (`Turns 3949–3950`):** Gifts **`1x Soothe Bell`**!
+  - **Locals' House `(9, 34)` (`Cleared Turns 3952–3956`):** Salon/cafe worker on couch `(9, 5)` complains about rude Unovan/Northern snowbirds and gifts **`1x Casteliacone`** (`Turn 3954`); local man `(3, 5)` w/ `Natu` `(5, 4)`.
