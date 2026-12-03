@@ -254,7 +254,8 @@
     - **Sunbather `(63, 36)` & `Pyukumuku` `(65, 37)` (`Turns 3829–3831`):** Hints an old man in the beach shack sends kids searching the beach for `Shoal Salt` (`beach ball (59, 38) is decorative`).
     - **Rival `Willow` `(62, 31)` (`Turns 3832–3838`):** Lounging in summer attire; notes Monty tried to battle her earlier, mentions Leader **Augustus** is a cook with a café, extends an olive branch to Iris, and tells Iris that **Monty** is welcome to join too!
     - **North Beach Vacation House `(61, 24)` & Pier `(70..79, 24..26)` (`Turns 3843–3857`):** Vacationing mountain family inside `(61, 24)`; pier holds Tuber kids `(74..75, 24)` & sunbathing `Geckgrande` `(79, 25)`.
-    - **Pyukumuku Cleanup Old Man `(59, 25)` (`Started Turn 3849`):** Hires part-time workers to chuck all beach `Pyukumuku` back into the ocean (`must accept his job first before Pyukumuku can be chucked!`; chucked `#1` behind umbrella `(60, 29)` on `Turn 3852` & `#2` at `(70, 21)` on `Turn 3853`).
+    - **Pyukumuku Cleanup Old Man `(59, 25)` (`Started Turn 3849`):** Hires part-time workers to chuck all beach `Pyukumuku` back into the ocean (`must accept his job first before Pyukumuku can be chucked!`; chucked `#1` behind umbrella `(60, 29)` on `Turn 3852`, `#2` at `(70, 21)` on `Turn 3853`, `#3` at `(65, 37)` on `Turn 3858`, `#4` at `(63, 41)` on `Turn 3859`, and `#5` at `(56, 46)` — which turned out to be sunbathing **wild `Pyukumuku` ♀ Lv20**, caught & nicknamed **`Galatea`** on `Turns 3869–3881`, `Seraph` hit `Lv29`!).
+    - **Shoal Salt Craftsman's Beach House `(60, 43)` (`Visited Turns 3863–3868`):** Old craftsman offers to make **"something special"** in exchange for **5x `Shoal Salt`** found around the beach (`seaweed NPC outside at (66, 44..45)` hints the beach gets slugged out during high tide).
 
 
 <hr>
@@ -907,6 +908,7 @@
 - **Thoth — Natu (♂, Lv16, `#121` Little Bird Pokémon):** **`Psychic / Flying`** (`0'08"`, `4.4 lbs.`; caught first ball in a `PokéBall` after `Sleep Powder` on Stardust Dunes `(19, 10)` on Turns 2771–2776!).
 - **Tambora — Numel (♂, Lv20, `#150` Numb Pokémon):** **`Fire / Ground`** (`2'04"`, `52.9 lbs.`, Ability: `Simple` [granted `100%` crit on `Focus Energy`]; caught first ball in a `PokéBall` after `Night Shade` on Route 11 `(53, 9)` on Turns 3208–3215; observed moves: `Focus Energy`, `Flame Burst`).
 - **Fibonacci — Poliwag (♂, Lv21, `#036` Tadpole Pokémon):** **`Water`** (`2'00"`, `27.3 lbs.`; caught in a `PokéBall` after `Leech Seed` in Upper `Oasis Cave` `(17, 28)` on Turns 3413–3426!).
+- **Galatea — Pyukumuku (♀, Lv20, `#218` Sea Cucumber Pokémon):** **`Water`** (`1'00"`, `2.6 lbs.`; triggered as sunbathing `Pyukumuku` #5 at `Mandrake Beach (56, 46)` & caught in a `Net Ball` after `Sleep Powder` on Turns 3869–3881!).
 
 
 
