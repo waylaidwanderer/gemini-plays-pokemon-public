@@ -48,6 +48,7 @@
 - **Atlas** (Hoshigaze ♂, #137, Lv. 19, Rock/Fairy — Celestial Pokémon) — Caught in Glittering Grotto in Dusk Ball (turn 3050).
 - **Hermes** (Slizón ♂, #144, Lv. 12, Rock/Ghost — Snake Oil Pokémon) — Caught from Route 11 `(43, 35)` Rock Smash boulder in Great Ball (turn 3798).
 - **Anubis** (Ontomb, #147, Lv. 24, Ground/Psychic — Sepulcher Pokémon, mossy-green/orange variant) — Caught on Route 12 in Repeat Ball (turn 3947).
+- **Khepri** (Khotel ♂, #148, Lv. 19, Normal/Bug — Bug Charmer Pokémon) — Caught in Overgrown Oasis tall grass in Repeat Ball (turn 4003).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

@@ -19,7 +19,7 @@
   - Free **Rest** (100% full party HP/PP heal, verified turn 3902!), **Holistics** shop, and **Advice**. Confirms **Mandrake City** is just ahead!
   - **Cave Entrance `(73, 9)`:** Enters a desert tunnel (`(3, 13)` -> eastern exit `(17, 14)`). Inside is an unreachable upper ledge (`(14..17, 6..8)`) with Ladder `(14, 6)` and an Item Ball `(16, 7)` (one-way drop-down south ledge at `y=8`).
 - **Overgrown Oasis (via Cave eastern exit `(17, 14)` -> `(7, 16)`):**
-  - Lush no-sandstorm desert oasis with an oasis lake, tall grass `(18..27, 9..21)`, Surf-only Item Ball `(14, 12)`, **`Blu. Apricorn`** tree `(28, 14)`, and 3 **`Pamtre Berry`** trees `(20..22, 9)`.
+  - Lush no-sandstorm desert oasis with an oasis lake, tall grass `(18..27, 9..21)` (wild **`Khotel`** #148, Normal/Bug — Bug Charmer Pokémon, Lv. 19; caught in Repeat Ball & nicknamed **Khepri**, turn 4003), Surf-only Item Ball `(14, 12)`, **`Blu. Apricorn`** tree `(28, 14)`, and 3 **`Pamtre Berry`** trees `(20..22, 9)`.
   - **Snoozing Fisherman `(22, 11)`** (down diagonal stairs `(24, 11)`): Wake him up to receive the **`Good Rod`** (turn 3923)!
   - **Northern Exit `(15, 1)`:** Leads seamlessly north into **Route 12 (Cactus Canyon)** heading straight north to **Mandrake City**!
 
