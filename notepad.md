@@ -192,10 +192,11 @@
   - **West Mouth:** `(3, 13)` (exit mat `(3, 14) <-> Route 11 (73, 9)`).
   - **East Mouth:** `(17, 13)` (exit mat `(17, 14) <-> Overgrown Oasis (7, 15)`).
   - **Details:** Underground water pools `(1..3, 7..8)`, `(8..10, 12)`, & `(18..19, 8)`; wild `Woobat` ♀ Lv19 observed (`Turn 3334`); elevated northern ledge `(14..17, 6..7)` above one-way south jump ledge `(14..17, 8)` holds **Ladder `(14, 6)`** + **Red Item Ball `(16, 7)`** (`reachable from upper cave level!`).
-- **Upper Chamber (`Route 12` Central Ridge Tunnel, `Entered Turn 3402`):**
+- **Upper Chamber (`Route 12` Central Ridge Tunnel, `Turns 3402–3433`):**
   - **South Mouth:** `(20, 52)` (exit mat `(20, 53) <-> Route 12 (17, 104)`).
-  - **Layout & Treasures:** West side-passage `(11, 49..50)` off the entrance foyer; **Blue Item Ball `(25, 47)`** above south-facing jump ledge `(19..25, 48)` on an eastern elevated plateau (`whose north cliff rim runs along (19..27, 34)` above lower lake `(21..27, 30..33)`, so it must be reached from further north/east); central corridor `(15..17, 46..34)` opens onto lake causeway `(14..20, 29..33)` between west pool `(11..13, 30..31)` and east pool `(21..27, 29..33)`.
-  - **Wild Encounters (`Upper Chamber`):** **`Poliwag` ♂ Lv21** (`Turn 3413`).
+  - **North Mouth:** `(33, 9)` (exit mat `(33, 10) <-> Route 12 (11, 79..80)`).
+  - **Layout & Treasures:** West side-passage `(11, 49..50)` off the entrance foyer `(unchecked!)`; **Blue Item Ball `(25, 47)`** above south-facing jump ledge `(19..25, 48)` on an eastern elevated plateau (`whose north cliff rim runs along (19..27, 34)` above lower lake `(21..27, 30..33)`); central corridor `(15..17, 46..34)` -> lake causeway `(14..20, 24..33)` -> `(18..20, 8..23)` -> northern gallery `(20..35, 6..9)`.
+  - **Wild Encounters (`Upper Chamber`):** **`Poliwag` ♂ Lv21** (`#036` Tadpole Pokémon, `Water` — caught & nicknamed **`Fibonacci`** on Turns 3413–3426!).
 
 ## Overgrown Oasis (`Entered Turn 3338`)
 - **West Cave Entrance:** `(7, 15)` (`steps out to (7, 16) <-> Oasis Cave (17, 14)`; clear weather, no Sandstorm!).
