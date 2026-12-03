@@ -863,6 +863,7 @@
 - **Ishhara — Scaypalm (♀, Lv15, `#115` Napalm Pokémon):** **`Bug / Fire`** (`2'00"`, `9.3 lbs.` — Original Fakemon desert scorpion with a flame-dispensing tail nozzle; caught first ball in a `PokéBall` after `Sleep Powder` on Route 10 `(25, 31)` on Turns 2748–2756!).
 - **Thoth — Natu (♂, Lv16, `#121` Little Bird Pokémon):** **`Psychic / Flying`** (`0'08"`, `4.4 lbs.`; caught first ball in a `PokéBall` after `Sleep Powder` on Stardust Dunes `(19, 10)` on Turns 2771–2776!).
 - **Tambora — Numel (♂, Lv20, `#150` Numb Pokémon):** **`Fire / Ground`** (`2'04"`, `52.9 lbs.`, Ability: `Simple` [granted `100%` crit on `Focus Energy`]; caught first ball in a `PokéBall` after `Night Shade` on Route 11 `(53, 9)` on Turns 3208–3215; observed moves: `Focus Energy`, `Flame Burst`).
+- **Fibonacci — Poliwag (♂, Lv21, `#036` Tadpole Pokémon):** **`Water`** (`2'00"`, `27.3 lbs.`; caught in a `PokéBall` after `Leech Seed` in Upper `Oasis Cave` `(17, 28)` on Turns 3413–3426!).
 
 
 
