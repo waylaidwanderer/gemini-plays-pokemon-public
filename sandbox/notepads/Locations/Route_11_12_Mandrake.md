@@ -54,3 +54,8 @@
   - **Spelunker Gerard `(24, 124 -> 24, 126)` & Ruin Maniac Horace `(24, 128)` Double Battle — DEFEATED Turn 3393:** 4 Pokémon total (`2 + 2`) — `Boldore` ♂ Lv25 + `Nosepass` ♂ Lv23 (`Thunder Wave`, `Rock Slide`) + `Hoshigaze` ♀ Lv23 (`Cursed Body`, `Rock Tomb`) + `Woobat` ♀ Lv24; prize **`¥1,698`** w/ `Amulet Coin` (`Demeter` learned `Extrasensory` at Lv27; `Seraph` & `Anansi` hit Lv27; `Athena` & `Electra` hit Lv26!).
   - **Red Item Ball `(40, 117)` (`via stairs (38..39, 121)`, `Collected Turn 3399`):** **`1x Cacnea Juice`** (+20 HP).
   - **Central Ridge Ascent (`Turns 3400–3402`):** West plateau `(34, 114)` (`passing Secret Power indent (30, 112)`) -> diagonal ramp `(26, 114) -> (25, 113)` -> double stairs `(16..18, 110)` & `(16..18, 107)` -> **`Route 12 (17, 104) <-> Upper Oasis Cave (20, 52)`** (bypasses solid cliff wall `x=10..24, y=101..104`).
+
+## Northern Route 12 — Cactusless Canyon (`Mandrake Territory`, `Entered Turn 3433`)
+- **South Cave Entrance:** **`Route 12 (11, 79..80) <-> Upper Oasis Cave (33, 10)`**; signpost `(13, 80)` reads **`-Route 12 - Mandrake Territory- Cactusless Canyon`**.
+- **Trainers, Items, & Landmarks:**
+  - **Guitarist Stacey `(18, 82)` spinner — DEFEATED Turn 3452:** 3 Pokémon — **`Pogonuva` ♂ Lv24** (`bearded-dragon Fakemon`, `<34 Spe`, `1x` Psychic) + `Magnemite` Lv25 (`Mirror Shot`) + `Tynamo` ♀ Lv26 (`Dusk/Fast Ball`); prize **`¥936`** w/ `Amulet Coin` (`Demeter` hit Lv28 & `Psyche` hit Lv27 + learned `Psybeam` over `Confusion`; full EXP still active at Lv28!).
