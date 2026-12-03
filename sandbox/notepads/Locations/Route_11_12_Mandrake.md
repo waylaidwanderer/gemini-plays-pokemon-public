@@ -117,4 +117,4 @@
     - **TV Reporter `(4, 24)` & Cameraman `(5, 24)` (`Turn 3977`):** Scheduled Augustus interview canceled due to a "filming disruption."
     - **Rival `Monty` Cutscene `(10, 25)` (`Turns 3978–3981`):** Emerges from Mandrake Gym with Badge #3 (`"Badge 3 is secured by the Monty Crew! ... I'll see you in Edelweiss Labs!"`); rejects **Willow**'s beach lunch invite (`"I don't have any place in my crew for bullies"`) before heading off toward Edelweiss Labs.
   - **Mandrake City Pokémon Gym & Restaurant `(10, 23)` (`Sign (6, 23)`: `"Leader & Chef de Cuisine: Augustus — The Crème de la Crème of Battle!"`, `Entered Turn 3981`):**
-    - **Gym Guide `(5, 14 -> 5, 11)` (`Turn 3982`):** Gifts **`1x Fresh Water`** upon entry (`"Augustus likes to serve it hot!"`).
+    - **Gym Guide `(5, 14 -> 5, 11)` (`Turns 3982–3986`):** Gifts **`1x Fresh Water`** upon entry and warns that Augustus & his Gym specialize in **`Normal`, `Poison`, and `Fairy`** Pokémon (`"Augustus likes to serve it hot! ... Normal, Poison, and Fairy are the types you should go in expectin'"`).
