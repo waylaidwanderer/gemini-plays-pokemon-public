@@ -59,6 +59,7 @@
 - **Bicycle** (Luciano's bagman at South Edelweiss west gate `(10, 23)`, turn 1884).
 - **HM05 Rock Smash** (Monty on Route 10 eastern crystal plateau `(33, 32)` after defeating him, turn 2942; usable outside battle with Standoff Badge!).
 - **Badge #2 — Standoff Badge** (Hollow Canyon / Speedwell Gym Leader Santana, turn 3588; unlocks **HM05 Rock Smash** outside battle; also received **TM26 Bulldoze** and **Sand Sculpture** decoration).
+- **Good Rod** (Snoozing Fisherman at Overgrown Oasis `(22, 11)` accessed via cave behind Route 11 camper `(73, 9)`, turn 3923).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
