@@ -6,6 +6,7 @@
 
 ## Wild Encounters
 - **`Ontomb`** (#147, Ground/Psychic — Sepulcher Pokémon, Lv. 24; knows `Extrasensory, Miracle Eye` — beware `Miracle Eye` removing Dark's Psychic immunity! Caught in Repeat Ball & nicknamed **Anubis**, turn 3947).
+- **`Khotel`** (#148, Normal/Bug — Bug Charmer Pokémon, Lv. 21; deep sand).
 
 ## Trainers
 - **Spelunker Gerard & Ruin Maniac Horace (Double Battle at `(24, 124)` & `(24, 126)`; defeated turn 3992, ₽1,698 w/ Amulet Coin):**
