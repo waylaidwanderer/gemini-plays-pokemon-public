@@ -249,6 +249,10 @@
   - **Landscapers' / Move Tutor House `(31, 24)` (`Visited Turns 3777–3785`):** Home of the city landscaping crew (`(3, 5)` & `(9, 5)`); boss at `(6, 3)` is a **repeatable free `Fury Cutter` Move Tutor** (`Verified Turn 3781`).
   - **Camera Crew Gordon `(25, 22)` (`behind Landscapers' House!`) — DEFEATED Turn 3804 (`UNLOCKED MANDRAKE GYM Turn 3808!`):** 2 Pokémon — `Farfetch'd` ♀ Lv26 (`Knock Off`, `Slash`) + **`Whiplace` ♂ Lv25** (`Grass/Poison`, `Unnerve`, `Cross Poison`, `Leaf Tornado`); prize **`¥1,050`** w/ `Amulet Coin` (`Athena` & `Electra` hit Lv28, `Anansi` hit Lv29 — all 6 party Pokémon now `Lv28–29`!). Defeating all **3 hidden Camera Crew trainers** (`Guy (27, 39)`, `Bobby (52, 28)`, & `Gordon (25, 22)`) triggers **`"Aaaaand cut! That should be enough footage for the promos. Let's get everyone back to the Gym to continue filming!"`**, returning the crew and unlocking **Mandrake Gym**!
   - **Touring Punk Girl's House `(42, 40)` (`Visited Turns 3817–3824`):** Offers an **In-Game Trade: `Phanpy` -> rare Ghost-type Fakemon `Obakid`** (`found disguised inside her vacuum cleaner`; we have `Ganesha` [`Phanpy` Lv16] in PC Box 1!).
+  - **Mandrake Beach (`via diagonal stairs (55, 32) -> (58, 35)`, `Explored Turns 3827+`):**
+    - **Sand Mound `(60, 37)` (`Collected Turn 3828`):** **`1x Shoal Salt`** (1-box pickup).
+    - **Sunbather `(63, 36)` & `Pyukumuku` `(65, 37)` (`Turns 3829–3831`):** Hints an old man in the beach shack sends kids searching the beach for `Shoal Salt` (`beach ball (59, 38) is decorative`).
+    - **Rival `Willow` `(62, 31)` (`Turns 3832–3836`):** Lounging in summer attire; notes Monty tried to battle her earlier, mentions Leader **Augustus** is a cook with a café, and extends an olive branch to Iris (`"Eh... still. I could use some company."`).
 
 
 <hr>
