@@ -113,3 +113,8 @@
   - **Western Camera Gate `(2, 36..37)` (`Verified Turns 3957–3958`):** Flanked by two cameramen `(2, 35)` & `(2, 38)` blocking the west exit toward Edelweiss City until Augustus's Gym segment is filmed (`"Woah, hey! You can't leave before we're done filming your segment of the show!"`).
   - **North Edelweiss Fund Manager's House `(9, 42)` (`Cleared Turns 3960–3964`):** Vacationing couple from a North Edelweiss penthouse (`wife at (6..7, 5)`); capital fund manager husband `(5, 2)` admires Iris's charisma and gifts **`1x Star Piece`** (`Turn 3964` — save for Edelweiss Gold Shop!).
   - **Mandrake Post Office `(17, 42)` (`Visited Turns 3967–3971`):** Standard Friend Code / Mystery Gift Post Office (`clerk at (8, 3)`, customers at `(14, 6)` & `(2, 8)`).
+  - **Northwest Gym Terrace (`via diagonal stairs (19, 24) -> (17, 23)`, `Verified Turns 3973–3981`):**
+    - **TV Reporter `(4, 24)` & Cameraman `(5, 24)` (`Turn 3977`):** Scheduled Augustus interview canceled due to a "filming disruption."
+    - **Rival `Monty` Cutscene `(10, 25)` (`Turns 3978–3981`):** Emerges from Mandrake Gym with Badge #3 (`"Badge 3 is secured by the Monty Crew! ... I'll see you in Edelweiss Labs!"`); rejects **Willow**'s beach lunch invite (`"I don't have any place in my crew for bullies"`) before heading off toward Edelweiss Labs.
+  - **Mandrake City Pokémon Gym & Restaurant `(10, 23)` (`Sign (6, 23)`: `"Leader & Chef de Cuisine: Augustus — The Crème de la Crème of Battle!"`, `Entered Turn 3981`):**
+    - **Gym Guide `(5, 14 -> 5, 11)` (`Turn 3982`):** Gifts **`1x Fresh Water`** upon entry (`"Augustus likes to serve it hot!"`).
