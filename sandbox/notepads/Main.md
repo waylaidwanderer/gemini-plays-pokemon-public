@@ -14,7 +14,7 @@
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 25, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 71, Atk 49, Def 42, SpA 40, SpD 43, Spe 56 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Smart Strike (70 BP STAB Steel, never misses!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Shellos ♀, #160, Lv. 26, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 79, Atk 35, Def 37, SpA 40, SpD 41, Spe 29 | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
+- **Shellie** (Shellos ♀, #160, Lv. 27, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 82, Atk 36, Def 39, SpA 41, SpD 43, Spe 30 | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 25, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: (check Summary) | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 24, Dark/Fighting) — Ability: Moxie | Stats: HP 58, Atk 47, Def 43, SpA 28, SpD 39, Spe 31 | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 23, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 65, Atk 42, Def 28, SpA 42, SpD 30, Spe 41 | Moves: Incinerate, Fire Fang, Charm, Bite.
