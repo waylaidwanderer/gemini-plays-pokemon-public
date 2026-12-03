@@ -303,6 +303,9 @@
 - **Spelunker Gerard & Ruin Maniac Horace (Double Battle at `(24, 124)` & `(24, 126)`; defeated turn 3992, ₽1,698 w/ Amulet Coin):**
   - Team: `Boldore ♂ Lv. 25`, `Nosepass ♂ Lv. 23` (`Spark, Rest`), `Hoshigaze ♀ Lv. 23` (Rock/Fairy, `Cursed Body`, `Rock Tomb`), `Woobat ♀ Lv. 24` (`Assurance`).
   - Orpheus grew to Lv. 26 (swept Nosepass & Hoshigaze cleanly with STAB Soft-Sand `Dig` + `Chatter` at 87/87 HP!).
+- **Guitarist Stacey (northern Route 12 Cactusless Canyon `(18, 82)`; defeated turn 4114, ₽936 w/ Amulet Coin):**
+  - Team: `Pogonuva ♂ Lv. 24` (Fire lizard, `Fire Spin, Spikes`), `Magnemite Lv. 25` (`Magnet Rise, Mirror Shot`), `Tynamo ♀ Lv. 26` (`Spark, Vacuum Bolt` — custom Electric priority move!).
+  - Caspian hit Lv. 26 (offered custom Normal move `Coin Hurl` scaling with money; declined to keep `Bulldoze / Aqua Jet / Smart Strike / Hone Claws`). Galvantula Electra won her battle debut!
 
 
 <hr>
