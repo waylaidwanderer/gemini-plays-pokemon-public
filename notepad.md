@@ -18,7 +18,7 @@
 - **Caspian** (Coppeshu ♂, #008, Lv. 24, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 68, Atk 47, Def 40, SpA 38, SpD 42, Spe 53 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Smart Strike (70 BP STAB Steel, never misses!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Shellos ♀, #160, Lv. 25, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 77, Atk 34, Def 36, SpA 39, SpD 40, Spe 28 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, AncientPower.
 - **Orpheus** (Leonte ♂, #015, Lv. 24, Flying/Ground, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: HP 67, Atk 35, Def 36, SpA 42, SpD 40, Spe 30 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 23, Dark/Fighting) — Ability: Moxie | Stats: HP 56, Atk 45, Def 41, SpA 27, SpD 38, Spe 30 | Moves: Feint Attack, Brick Break, Headbutt, Beat Up.
+- **Ares** (Scraggy ♂, #050, Lv. 24, Dark/Fighting) — Ability: Moxie | Stats: HP 58, Atk 47, Def 43, SpA 28, SpD 39, Spe 31 | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 22, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 62, Atk 41, Def 27, SpA 41, SpD 29, Spe 39 | Moves: Incinerate, Fire Fang, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 23, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 58, Atk 34, Def 30, SpA 35, SpD 30, Spe 38 | Moves: Slash, Thunder Wave, Electroweb, Bug Bite.
 
