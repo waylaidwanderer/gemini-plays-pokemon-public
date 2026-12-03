@@ -14,7 +14,10 @@
   - **One-Way Southward Ledge `(25..28, 24)`:** Drops onto the main Route 11 banner road (`y=25..29`), with diagonal stairs `(32..34, 27..30)` descending southeast.
 - **Rock Smash Boulder `(43, 35)`:** Smashed turn 3774 -> triggered wild **`Slizón ♂ Lv. 12`** (**#144, Rock/Ghost**, Snake Oil Pokémon; caught in Great Ball & nicknamed **Hermes**, turn 3798).
 - **Eastern Canyon Climb & Bridges (turns 3805–3848):**
-  - Vertical stairs `(48..49, 32)` -> north under wooden bridge `(45..52, 28)` -> diagonal stairs `(46, 27) -> (45, 25)` -> east across wooden bridge `(45..52, 28)` -> eastern plateau (Rock Smash boulder `(57, 31)`) -> vertical stairs `(56..57, 23)` -> diagonal stairs `(48, 21) -> (46, 23)` down into Grimes's canyon floor -> vertical stairs `(37, 20..21)` -> east across elevated wooden bridge `(39..48, 18)` (passing behind palm canopy `(49..50, 18)`) onto Carmon's plateau (`(51..57, 17..19)` deep sand encounter patch).
+  - Vertical stairs `(48..49, 32)` -> north under wooden bridge `(45..52, 28)` -> diagonal stairs `(46, 27) -> (45, 25)` -> east across wooden bridge `(45..52, 28)` -> eastern plateau (Rock Smash boulder `(57, 31)`) -> vertical stairs `(56..57, 23)` -> diagonal stairs `(48, 21) -> (46, 23)` down into Grimes's canyon floor -> vertical stairs `(37, 20..21)` -> east across elevated wooden bridge `(39..48, 18)` (passing behind palm canopy `(49..50, 18)`) onto Carmon's plateau (`(51..57, 17..19)` deep sand encounter patch: wild `Scaypalm Lv. 18`).
+- **Wandering Camper Desert Rest Stop `(69, 11)` (above diagonal stairs `(60..62, 16..18)` & `(64..66, 15..17)`):**
+  - Free **Rest** (100% full party HP/PP heal, verified turn 3902!), **Holistics** shop, and **Advice**. Confirms **Mandrake City** is just ahead!
+  - **Cave Entrance `(73, 9)`:** Enters a hidden desert cave behind the camp (`(3, 13)`).
 
 ## Trainers
 - **Biker Bruce `(39, 34)` (defeated turn 3769, ₽756 w/ Amulet Coin):**
