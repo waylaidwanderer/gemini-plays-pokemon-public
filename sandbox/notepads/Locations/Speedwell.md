@@ -45,3 +45,7 @@
   - Team (4 Pokémon): `Slithoom ♀ Lv. 22` (Ground; `Glare, Bulldoze`, Ability `Desert Curse` sets Sandstorm on hit), `Cacturne ♂ Lv. 22` (Grass/Dark; `Needle Arm, Feint Attack`, Spe >= 40), `Ontomb Lv. 24` (Ground/Psychic; `Extrasensory`, `Sitrus Berry`), `Trapinch ♀ Lv. 24` (Ground; `Crunch`).
   - **Rewards:** **Standoff Badge** (Badge #2, unlocks **HM05 Rock Smash** outside battle), **TM26 (Bulldoze)**, **Sand Sculpture** decoration, and **₽3,600** (w/ Amulet Coin).
   - **Notes:** In Monomyth, `X Sp. Atk` grants **+2 Sp. Atk** ("sharply rose!"), which let Orpheus Lv. 23 (`Chatter`) sweep Ontomb, survive Cacturne on `1/64 HP` to OHKO Cacturne, and drop Trapinch to ~10% HP for Caspian's `Aqua Jet` KO.
+- **Post-Badge Rival Battle — PKMN Trainer Willow `(35, 46)` (defeated turn 3683, ₽690 w/ Amulet Coin):**
+  - Triggers when walking south down Speedwell's lower stairs after earning the Standoff Badge.
+  - Team (4 Pokémon): `Tagling ♂ Lv. 20` (`Sludge`), `Scraggy ♀ Lv. 21` (`Brick Break`), **`Mokaboom ♀ Lv. 23`** (evolved Crackliss — grounded Fire/Electric?, knows `Glare`, OHKO'd by Soft Sand `Dig`!), `Leonte ♂ Lv. 20` (`Pluck`).
+  - Caspian hit Lv. 24 and learned **`Smart Strike`** (70 BP STAB Steel, never misses); Shellie Lv. 25, Orpheus Lv. 24, Electra Lv. 23.
