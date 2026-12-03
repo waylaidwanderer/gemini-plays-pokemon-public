@@ -71,6 +71,10 @@
 
 ## Mandrake City (`Entered Turn 3552`)
 - **South Seamless Border (`Route 12 (x, 0) <-> Mandrake City (x + 12, 53)`, Verified Turn 3552):** Enters through blue-and-red archway `(24..27, 51..53)`; stepping onto `(26, 45)` plays `"Alright, we're rolling in... 3... 2... 1... Action!"` film-shoot intro! City sign `(28, 40)` reads: **`Mandrake City - Where the sun's warmth is no luxury!`**
+- **Athanto Map & PokéNav Match Call Clues (`Turns 3593–3604`):**
+  - **Athanto Map (`Turn 3593`):** Connects south to `Route 12`, east via a coastal/bridge chain to an eastern island/peninsula, and west across the mountain range toward `Edelweiss City`.
+  - **`Best Buddy Monty` (`Turns 3597–3599`):** Waiting outside Leader **Augustus**'s locked/closed Gym (`"waiting for this bum Augustus to open up his Gym for like two, maybe three hours now!"`); mentions town prices are steep and **Willow** is hogging a seat at the only café in town.
+  - **`Mean Girl Willow` (`Turns 3603–3604`):** Relaxing down by the beach / café (`threw a Pyukumuku at Monty's head`), and notes that all three (`Iris, Monty, Willow`) should return their Webbed Woods Pokémon to **Edelweiss Labs** together after Mandrake.
 - **Key Buildings, Hidden Camera Crew, & Services:**
   - **Pokémon Center `(32, 40)` (`Healed Turn 3557`):** Standard 1F/2F Mega-Hub (`Nurse Joy`, `PC`, free `Move Relearner` [confirmed `Athena` & `Electra` have no hidden Lv1 evo moves, `Turns 3560–3562`], `Name Rater`, 2F `Poké Mart`: `PokéBall ¥200`, `Great Ball ¥600`, **`Net Ball ¥1000`**, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Escape Rope ¥550`, `Super Repel ¥500`).
   - **Camera Crew Guy `(27, 39)` (`hiding behind Mandrake City sign!`) — DEFEATED Turn 3578:** 2 Pokémon — `Numel` ♀ Lv25 + `Slugma` ♀ Lv26; prize **`¥1,092`** w/ `Amulet Coin` (`"Now, that was some high quality footage! Good candid shots, too."`).
