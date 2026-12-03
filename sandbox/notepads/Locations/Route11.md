@@ -18,3 +18,6 @@
 - **Biker Bruce `(39, 34)` (defeated turn 3769, ₽756 w/ Amulet Coin):**
   - Team: `Ariados ♀ Lv. 22` (`Twineedle, Shadow Sneak`), **`Sinisign ♀ Lv. 21`** (evolved Tagling, Poison/Dark; `Payback`, 2x weak to Ground).
   - Ares grew to Lv. 24 (learned **`Payback`** over `Beat Up`); Vulcan grew to Lv. 23 (declined `Take Down`).
+- **Biker Grimes (patrols N/S along `x=42, y=17..23` under bridge; defeated turn 3838, ₽720 w/ Amulet Coin):**
+  - Team: `Barada ♂ Lv. 23` (Dark/Psychic; attempted trick move blocked by Shellie's `Sticky Hold`), `Whirlipede ♀ Lv. 20` (`Protect`, `Poison Tail`).
+  - Shellie grew to Lv. 26 (learned **`Body Slam`** over `Hidden Power`).
