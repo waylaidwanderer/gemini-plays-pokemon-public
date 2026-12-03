@@ -261,7 +261,8 @@
   - **Mandrake Department Store (`Doors (28, 16)` & `(33, 16)`, `Visited Turns 3906+`):**
     - **1F (`Lobby`):** Receptionist `(8, 9)`, Directory `(12, 5)`, Elevator `(6, 1)`, Stairs `(9, 2)`.
     - **2F (`Trainer's Goods`, `Verified Turns 3913–3916`):** Top Clerk `(3, 9)` sells basic Poké Mart supplies; Bottom Clerk `(3, 10)` sells **Gen 7+ `+2` Battle Items** (`X Attack ¥1000`, `X Defend ¥2000`, `X Sp. Atk ¥1000`, `X Sp. Def ¥2000`, `X Speed ¥2000`, `X Accuracy ¥1500`, `Guard Spec. ¥700`, `Dire Hit ¥350`) AND **`¥1,000` Vitamins** (`Protein`, `Iron`, `Carbos`, `Calcium`, etc. = `¥1,000` each!).
-    - **3F (`Entertainment`):** Pre-order clerk `(12, 10)` (`GameStop gag`) + bottom clerk `(13, 12)`.
+    - **3F (`Entertainment`, `Verified Turns 3918–3926`):** Game pre-order gag clerk `(12, 10)`; former TM clerk `(13, 12)` explains TMs are no longer sold in stores (`found in caves/quests instead`).
+    - **4F (`Furniture`) & 5F (`Rooftop Commons`, `Verified Turns 3927–3934`):** 5F Vending Machines `(8..9, 5)` sell `Fresh Water ¥500`, `Sarsaparilla ¥700`, `Lemonade ¥900`; shady salesman `(8, 6)` offers a Secret Base Vending Machine for `¥10,000`; rooftop girl `(6, 8)` sits with Fakemon **`Gloslug`** `(7, 8)`.
 
 
 <hr>
