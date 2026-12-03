@@ -110,3 +110,5 @@
     - **Right Member `(10, 3)` w/ `Flaaffy` `(10, 4)` (`Turns 3945–3948`):** Mentions **Monty** (`with his Coppeshu`) stopped by asking purely for directions to Mandrake Gym.
     - **Left Member `(0, 4)` w/ Fakemon `Clairvynx` `(0, 5)` (`Turns 3949–3950`):** Gifts **`1x Soothe Bell`**!
   - **Locals' House `(9, 34)` (`Cleared Turns 3952–3956`):** Salon/cafe worker on couch `(9, 5)` complains about rude Unovan/Northern snowbirds and gifts **`1x Casteliacone`** (`Turn 3954`); local man `(3, 5)` w/ `Natu` `(5, 4)`.
+  - **Western Camera Gate `(2, 36..37)` (`Verified Turns 3957–3958`):** Flanked by two cameramen `(2, 35)` & `(2, 38)` blocking the west exit toward Edelweiss City until Augustus's Gym segment is filmed (`"Woah, hey! You can't leave before we're done filming your segment of the show!"`).
+  - **North Edelweiss Fund Manager's House `(9, 42)` (`Cleared Turns 3960–3964`):** Vacationing couple from a North Edelweiss penthouse (`wife at (6..7, 5)`); capital fund manager husband `(5, 2)` admires Iris's charisma and gifts **`1x Star Piece`** (`Turn 3964` — save for Edelweiss Gold Shop!).
