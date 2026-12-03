@@ -16,6 +16,8 @@
 - **Southern Rock Smash Rubble Wall `(18..22, 41..43)`:** Blocks the southern exit out of Stardust Dunes (this is the exact rubble Monty gave us **HM05 Rock Smash** to clear once we earn **Santana's Badge**!).
 - **Southern Stardust Dunes (`y=44+`, reached via Route 10 lower diagonal stairs `(37, 51) -> (7, 54)` on turn 3710):**
   - **Sand Bandit NPC `(26, 54)`:** Offers to trade a **Hoshigaze** (pulled from a sacked caravan's glass) for *"some kind of housecat Pokémon for my little girl."*
+  - **Desert Brick Maker House `(17, 63)`:** Crafts colored decorative Secret Base bricks if you bring him pigmented **Shards** (found by using Rock Smash on rubble!).
+  - **Southern Stairs `(20..22, 69..75)`:** Descend straight south into **Route 11** (`(21, 6)`).
 
 ## Glittering Grotto
 - Dark crystal cavern entered from Stardust Dunes `(27, 9)` -> interior `(28, 48)` (turn 2958).
