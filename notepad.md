@@ -15,7 +15,7 @@
 - Tracked **Gym Leader Santana** to Glittering Grotto's Crystal Sanctuary, cleared the Hollow Canyon Quick-Draw Standoff Gauntlet, and defeated **Gym Leader Santana** (turn 3588) to earn the **Standoff Badge** (unlocks **HM05 Rock Smash** outside battle!), **TM26 (Bulldoze)**, and the **Sand Sculpture** decoration.
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 23, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 66, Atk 45, Def 38, SpA 36, SpD 40, Spe 51 | Moves: Cut (65 BP, 100 Acc, high crit!), Aqua Jet, Metal Claw (STAB!), Hone Claws.
+- **Caspian** (Coppeshu ♂, #008, Lv. 23, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 66, Atk 45, Def 38, SpA 36, SpD 40, Spe 51 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Metal Claw (STAB!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Shellos ♀, #160, Lv. 24, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 74, Atk 32, Def 34, SpA 37, SpD 39, Spe 26 | Moves: Water Pulse, Hidden Power (Ghost), Mud Bomb, AncientPower.
 - **Orpheus** (Leonte ♂, #015, Lv. 23, Flying/Ground, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: HP 64, Atk 33, Def 35, SpA 41, SpD 38, Spe 29 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 23, Dark/Fighting) — Ability: Moxie | Stats: HP 56, Atk 45, Def 41, SpA 27, SpD 38, Spe 30 | Moves: Feint Attack, Brick Break, Headbutt, Beat Up.
