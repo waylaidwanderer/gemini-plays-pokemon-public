@@ -10,9 +10,9 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (immunity to Sandstorm/Hail damage & powder/spore moves; won at `La Casa de Lucha` & equipped Turn 2000!)
-- **Stats (Lv27 `Mokaboom`, Verified Turn 3381):** HP 73/73 | Atk 39 | Def 49 | SpA 56 | SpD 47 | Spe 60
-- **Current Moves (FULL 4 SLOTS — `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
-  - `Incinerate` (Fire, Special, 60 BP STAB, 15 PP — burns up foe's held Berry or Gem; taught via `TM38` on Turn 626!)
+- **Stats (Lv28 `Mokaboom`, Verified Turn 3532):** HP 76/76 | Atk 40 | Def 51 | SpA 58 | SpD 48 | Spe 62
+- **Current Moves (FULL 4 SLOTS — `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+  - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
