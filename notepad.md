@@ -292,7 +292,8 @@
 - **`Roggenrola`** (#130, Rock, Lv. 23; Route 12 Cave entered at `(17, 104)` -> caught in Dusk Ball & nicknamed **Rhea**, turn 4073).
 
 ## Landmarks
-- **Route 12 Canyon Cave (`(17, 104)` -> interior `(20, 52)`):** Underground cave with glowing blue subterranean pools; main corridor runs north `x=16..20, y=52 -> y=8`, then curves east! Unreachable Blue Item Ball spotted on SE elevated ledge near `(25, 47)` upon entry.
+- **Route 12 Canyon Cave (`(17, 104)` -> interior `(20, 52)` -> exit `(33, 10)` -> northern Route 12 `(11, 79)`):** Underground cave with glowing blue subterranean pools; main corridor runs north `x=16..20, y=52 -> y=8`, then curves east to exit `(33, 10)`. Unreachable Blue Item Ball spotted on SE elevated ledge near `(25, 47)` upon entry (likely Surf or another entrance).
+- **Northern Route 12 Signpost `(13, 80)`:** `"-Route 12 - Mandrake Territory- / Cactusless Canyon"` — lush green forest biome transition!
 
 ## Items
 - **`Cacnea Juice`** (Medicine Pocket) at `(40, 117)` on upper-east terrace above stairs `(38..39, 121)`.
