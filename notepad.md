@@ -219,6 +219,8 @@
 - **Trainers, Items, & Landmarks:**
   - **Guitarist Stacey `(18, 82)` spinner — DEFEATED Turn 3452:** 3 Pokémon — **`Pogonuva` ♂ Lv24** (`bearded-dragon Fakemon`, `<34 Spe`, `1x` Psychic) + `Magnemite` Lv25 (`Mirror Shot`) + `Tynamo` ♀ Lv26 (`Dusk/Fast Ball`); prize **`¥936`** w/ `Amulet Coin` (`Demeter` hit Lv28 & `Psyche` hit Lv27 + learned `Psybeam` over `Confusion`; full EXP still active at Lv28!).
   - **Guitarist Elektra `(22, 69 -> 24, 69)` (`via east stairs (24..25, 79) & (25..26, 73)`) — DEFEATED Turn 3467:** 3 Pokémon — **`Ayotoglo` ♀ Lv25** (`pink fairy armadillo Fakemon w/ glowing tail`, weak `2x` to Grass!) + `Nosepass` ♂ Lv25 (`Sturdy`) + `Tynamo` ♂ Lv26 (`Ultra Ball`, `>36 Spe`); prize **`¥936`** w/ `Amulet Coin` + registered in **PokéNav Match Call** (`Athena` hit Lv27!).
+  - **Red Apricorn Tree `(19, 64)` (`via diagonal ramp (21, 64)`, `Collected Turn 3470`):** **`1x Red Apricorn`** (`Level Ball` ingredient; re-ascend at `(20, 64) -> (21, 64)`).
+  - **Trick-Hopping / Rock-Climb Red Item Ball `(18, 67)` (`Verified Turn 3477`):** Gated between rocky pebble shortcuts `(21, 66) -> (20, 67)` and `(14, 66) -> (15, 67)` (`requires simultaneous Acro B+Dir or Rock Climb`; bush `(22, 80)` is empty; `Secret Power` cliff indent at `(15, 73)`; western ridge `(17, 70) -> (12, 59) -> (16, 58)` loops cleanly back onto `(17, 58)`).
 
 
 <hr>
