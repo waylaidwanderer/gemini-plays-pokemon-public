@@ -46,6 +46,7 @@
 - **Osiris** (Cacnea ♂, Lv. 15, Grass, teal-crowned variant) — Caught on Route 10 in Great Ball (turn 2896; tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
 - **Erebus** (Barada ♂, #135, Lv. 18, Dark/Psychic — Robed Pokémon, magenta color variant) — Caught in Glittering Grotto in Dusk Ball (turn 3030).
 - **Atlas** (Hoshigaze ♂, #137, Lv. 19, Rock/Fairy — Celestial Pokémon) — Caught in Glittering Grotto in Dusk Ball (turn 3050).
+- **Hermes** (Slizón ♂, #144, Lv. 12, Rock/Ghost — Snake Oil Pokémon) — Caught from Route 11 `(43, 35)` Rock Smash boulder in Great Ball (turn 3798).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

@@ -48,6 +48,7 @@
 - **Osiris** (Cacnea ♂, Lv. 15, Grass, teal-crowned variant) — Caught on Route 10 in Great Ball (turn 2896; tradeable for **Tangtrip** in Speedwell `(31, 49)`!).
 - **Erebus** (Barada ♂, #135, Lv. 18, Dark/Psychic — Robed Pokémon, magenta color variant) — Caught in Glittering Grotto in Dusk Ball (turn 3030).
 - **Atlas** (Hoshigaze ♂, #137, Lv. 19, Rock/Fairy — Celestial Pokémon) — Caught in Glittering Grotto in Dusk Ball (turn 3050).
+- **Hermes** (Slizón ♂, #144, Lv. 12, Rock/Ghost — Snake Oil Pokémon) — Caught from Route 11 `(43, 35)` Rock Smash boulder in Great Ball (turn 3798).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -245,6 +246,7 @@
   - **Item Ball `(32, 18)`:** **`PP Up`** (collected turn 3742).
   - **Rock Smash Boulder `(28, 20)`:** Smashed turn 3743 -> dropped **`Ghost Gem`**! (Confirms Monomyth Rock Smash boulders drop Type Gems/Shards!)
   - **One-Way Southward Ledge `(25..28, 24)`:** Drops onto the main Route 11 banner road (`y=25..29`), with diagonal stairs `(32..34, 27..30)` descending southeast.
+- **Rock Smash Boulder `(43, 35)`:** Smashed turn 3774 -> triggered wild **`Slizón ♂ Lv. 12`** (**#144, Rock/Ghost**, Snake Oil Pokémon; caught in Great Ball & nicknamed **Hermes**, turn 3798).
 
 ## Trainers
 - **Biker Bruce `(39, 34)` (defeated turn 3769, ₽756 w/ Amulet Coin):**
