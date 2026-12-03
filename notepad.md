@@ -285,6 +285,11 @@
 ## Wild Encounters
 - **`Ontomb`** (#147, Ground/Psychic — Sepulcher Pokémon, Lv. 24; knows `Extrasensory, Miracle Eye` — beware `Miracle Eye` removing Dark's Psychic immunity! Caught in Repeat Ball & nicknamed **Anubis**, turn 3947).
 
+## Trainers
+- **Spelunker Gerard & Ruin Maniac Horace (Double Battle at `(24, 124)` & `(24, 126)`; defeated turn 3992, ₽1,698 w/ Amulet Coin):**
+  - Team: `Boldore ♂ Lv. 25`, `Nosepass ♂ Lv. 23` (`Spark, Rest`), `Hoshigaze ♀ Lv. 23` (Rock/Fairy, `Cursed Body`, `Rock Tomb`), `Woobat ♀ Lv. 24` (`Assurance`).
+  - Orpheus grew to Lv. 26 (swept Nosepass & Hoshigaze cleanly with STAB Soft-Sand `Dig` + `Chatter` at 87/87 HP!).
+
 
 <hr>
 
