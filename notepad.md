@@ -19,7 +19,7 @@
 - **Shellie** (Shellos ♀, #160, Lv. 27, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 82, Atk 36, Def 39, SpA 41, SpD 43, Spe 30 | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 25, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Quick Feet | Stats: (check Summary) | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 24, Dark/Fighting) — Ability: Moxie | Stats: HP 58, Atk 47, Def 43, SpA 28, SpD 39, Spe 31 | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
-- **Vulcan** (Growlithe ♂, #079, Lv. 23, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 65, Atk 42, Def 28, SpA 42, SpD 30, Spe 41 | Moves: Incinerate, Fire Fang, Charm, Bite.
+- **Vulcan** (Growlithe ♂, #079, Lv. 24, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 67, Atk 44, Def 29, SpA 44, SpD 32, Spe 43 | Moves: Incinerate, Fire Fang, Charm, Bite.
 - **Electra** (Joltik ♀, #019, Lv. 24, Bug/Electric) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 60, Atk 35, Def 32, SpA 36, SpD 31, Spe 40 | Moves: Slash, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
