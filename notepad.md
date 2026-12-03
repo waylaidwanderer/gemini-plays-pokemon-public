@@ -221,6 +221,9 @@
   - **Guitarist Elektra `(22, 69 -> 24, 69)` (`via east stairs (24..25, 79) & (25..26, 73)`) — DEFEATED Turn 3467:** 3 Pokémon — **`Ayotoglo` ♀ Lv25** (`pink fairy armadillo Fakemon w/ glowing tail`, weak `2x` to Grass!) + `Nosepass` ♂ Lv25 (`Sturdy`) + `Tynamo` ♂ Lv26 (`Ultra Ball`, `>36 Spe`); prize **`¥936`** w/ `Amulet Coin` + registered in **PokéNav Match Call** (`Athena` hit Lv27!).
   - **Red Apricorn Tree `(19, 64)` (`via diagonal ramp (21, 64)`, `Collected Turn 3470`):** **`1x Red Apricorn`** (`Level Ball` ingredient; re-ascend at `(20, 64) -> (21, 64)`).
   - **Trick-Hopping / Rock-Climb Red Item Ball `(18, 67)` (`Verified Turn 3477`):** Gated between rocky pebble shortcuts `(21, 66) -> (20, 67)` and `(14, 66) -> (15, 67)` (`requires simultaneous Acro B+Dir or Rock Climb`; bush `(22, 80)` is empty; `Secret Power` cliff indent at `(15, 73)`; western ridge `(17, 70) -> (12, 59) -> (16, 58)` loops cleanly back onto `(17, 58)`).
+  - **Wild Encounters (`Northern Tall Grass`):** `Stalkern` ♂ Lv21 observed (`Turn 3481`).
+  - **Eastern Berry Alcove `(28..30, 53)` (`Collected Turn 3483`):** **`2x Wiki Berry`** `(28, 53)` + **`2x Sitrus Berry`** `(29, 53)` + **`1x Coba Berry`** `(30, 53)`; `Secret Power` vine tree at `(27, 54)`; sandy beach/outskirts trail visible east of cliff rim at `x=39..40, y=54..60` (`must enter from further north!`).
+  - **Sailor Stanley `(18, 45)` (`north of stairs (17..18, 49)`) — DEFEATED Turn 3499:** 3 Pokémon — Red/Gold `Shellos` ♂ Lv25 (`Water`, `Water Pulse`) + **`Geckgrande` ♀ Lv26** (`1x` Grass & `1x` Psychic, `Slam`) + Green/Cyan `Shellos` ♀ Lv25 (`Dusk/Friend Ball`); `Electra` hit Lv27!
 
 
 <hr>
@@ -817,7 +820,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv26 `Galvantula`, Verified Turn 3388):** HP 75/75 | Atk 47 | Def 40 | SpA 57 | SpD 41 | Spe 64
+- **Stats (Lv27 `Galvantula`, Verified Turn 3499):** HP 78/78 | Atk 49 | Def 41 | SpA 60 | SpD 43 | Spe 67
 - **Current Moves (FULL 4 SLOTS — `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
