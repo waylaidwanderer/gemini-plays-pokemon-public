@@ -104,3 +104,8 @@
     - **2F (`Trainer's Goods`, `Verified Turns 3913–3916`):** Top Clerk `(3, 9)` sells basic Poké Mart supplies; Bottom Clerk `(3, 10)` sells **Gen 7+ `+2` Battle Items** (`X Attack ¥1000`, `X Defend ¥2000`, `X Sp. Atk ¥1000`, `X Sp. Def ¥2000`, `X Speed ¥2000`, `X Accuracy ¥1500`, `Guard Spec. ¥700`, `Dire Hit ¥350`) AND **`¥1,000` Vitamins** (`Protein`, `Iron`, `Carbos`, `Calcium`, etc. = `¥1,000` each!).
     - **3F (`Entertainment`, `Verified Turns 3918–3926`):** Game pre-order gag clerk `(12, 10)`; former TM clerk `(13, 12)` explains TMs are no longer sold in stores (`found in caves/quests instead`).
     - **4F (`Furniture`) & 5F (`Rooftop Commons`, `Verified Turns 3927–3934`):** 5F Vending Machines `(8..9, 5)` sell `Fresh Water ¥500`, `Sarsaparilla ¥700`, `Lemonade ¥900`; shady salesman `(8, 6)` offers a Secret Base Vending Machine for `¥10,000`; rooftop girl `(6, 8)` sits with Fakemon **`Gloslug`** `(7, 8)`.
+  - **Pokémon Socialite Society Meeting Hall `(17, 34)` (`Sign (19, 34)`, `Cleared Turns 3940–3950`):**
+    - **Chairwoman `(4, 5)` (`Turn 3941`):** **Friendship Rater** (`confirmed Demeter has maximum friendship: "It clearly has a deep bond with you!"`).
+    - **Elderly Lady `(6, 2)` (`Turn 3944`):** **`510 EV` Effort Ribbon giver**.
+    - **Right Member `(10, 3)` w/ `Flaaffy` `(10, 4)` (`Turns 3945–3948`):** Mentions **Monty** (`with his Coppeshu`) stopped by asking purely for directions to Mandrake Gym.
+    - **Left Member `(0, 4)` w/ Fakemon `Clairvynx` `(0, 5)` (`Turns 3949–3950`):** Gifts **`1x Soothe Bell`**!
