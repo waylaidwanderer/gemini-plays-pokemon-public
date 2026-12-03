@@ -59,3 +59,4 @@
 - **South Cave Entrance:** **`Route 12 (11, 79..80) <-> Upper Oasis Cave (33, 10)`**; signpost `(13, 80)` reads **`-Route 12 - Mandrake Territory- Cactusless Canyon`**.
 - **Trainers, Items, & Landmarks:**
   - **Guitarist Stacey `(18, 82)` spinner — DEFEATED Turn 3452:** 3 Pokémon — **`Pogonuva` ♂ Lv24** (`bearded-dragon Fakemon`, `<34 Spe`, `1x` Psychic) + `Magnemite` Lv25 (`Mirror Shot`) + `Tynamo` ♀ Lv26 (`Dusk/Fast Ball`); prize **`¥936`** w/ `Amulet Coin` (`Demeter` hit Lv28 & `Psyche` hit Lv27 + learned `Psybeam` over `Confusion`; full EXP still active at Lv28!).
+  - **Guitarist Elektra `(22, 69 -> 24, 69)` (`via east stairs (24..25, 79) & (25..26, 73)`) — DEFEATED Turn 3467:** 3 Pokémon — **`Ayotoglo` ♀ Lv25** (`pink fairy armadillo Fakemon w/ glowing tail`, weak `2x` to Grass!) + `Nosepass` ♂ Lv25 (`Sturdy`) + `Tynamo` ♂ Lv26 (`Ultra Ball`, `>36 Spe`); prize **`¥936`** w/ `Amulet Coin` + registered in **PokéNav Match Call** (`Athena` hit Lv27!).
