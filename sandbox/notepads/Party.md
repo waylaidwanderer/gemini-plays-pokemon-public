@@ -51,9 +51,9 @@
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
 - **Stats (Lv27 `Stalkern`, Verified Turn 3376):** HP 71/71 | Atk 33 | Def 41 | SpA 57 | SpD 51 | Spe 34
-- **Current Moves (FULL 4 SLOTS — `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
-  - `Confusion` (Psychic, Special, 50 BP STAB, 100% Acc, 25 PP — 10% Confusion; learned upon evolving into `Stalkern` on Turn 1570 over `Razor Leaf`!)
+  - `Extrasensory` (Psychic, Special, **80 BP STAB**, 100% Acc, 20 PP — 10% Flinch; learned Lv27 on Turn 3378 over `Confusion`!)
   - `Mega Drain` (Grass, Special, 40 BP STAB, 15 PP — heals 50% damage dealt; learned Lv17 on Turn 1356 over `Absorb`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
 
