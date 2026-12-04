@@ -318,10 +318,13 @@
 
 ## Overview & Map Connections
 - **East Connection (`Mandrake City`):** `Mandrake City (0, 35..38) <-> Route 13 (159, 23..26)` (`y_offset = -12`; unlocked after defeating Mandrake Gym Leader Augustus, `Verified Turn 4222`).
-- **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` (`Turn 4222`, reading Page 2 in progress).
+- **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` / `"Road to North Edelweiss"` (`Verified Turns 4222–4223`).
 
 ## Items, Berries & Landmarks
-- **East Entrance Berry Patch (`(150..152, 21)`):** Three Berry trees visible northwest of the eastern signpost (`Turn 4222`).
+- **East Entrance Berry Patch (`(150..152, 21)`):**
+  - `(150, 21)`: **`2x Sitrus Berry`** (`Harvested Turn 4226`).
+  - `(151, 21)`: **`3x Pinap Berry`** (`Harvested Turn 4226`).
+  - `(152, 21)`: **`1x Passho Berry`** (`Harvested Turn 4227`).
 
 ## Wild Pokémon (`Route 13`)
 - *(Pending exploration)*
