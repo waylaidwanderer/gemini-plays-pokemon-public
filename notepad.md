@@ -12,7 +12,7 @@
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
   - `Surf` (awaiting `HM Surf` + Badge): Route 3 upper ridge; Route 4 southwest pond Item Ball `(9, 42)`; Route 6 north summit lake `(19..28, 0..1)`; Route 7 middle pond Berries `(16..17, 29)`; Overgrown Oasis lakeside Item Ball `(14, 12)`; Coastal Route 12 mesa Item Ball `(11, 69)` & remaining 3x `Shoal Salt` on Mandrake Beach; Route 13 Day Care Pond `(117, 10)` -> western shore `(110, 8..10)`.
   - `Bicycle` (**`Bicycle` UNLOCKED Turn 1297, Registered to `Select` Turn 1453!**): Route 4 eastern narrow rail bridge `(37..43, 32..33)` -> Route 5 Item Ball `(56, 5)`; Route 8 elevated pond rails `(37+, 23..26)` & rocky cliff shortcuts `(31, 21..23)` / `(18, 27..29)` -> Blue Item Ball `(13, 31)`.
-  - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`.
+  - `Rock Climb`: Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`; Route 13 Mandrake Side mountain wall `(91, 21..23)` west of `Reservoir Tunnel`.
   - `Rock Smash` (**`HM05 Rock Smash` + Badge #2 UNLOCKED Turn 3040!** Permanently in `Athena`'s Party sub-menu): Route 9 desert Item Ball `(16, 36)` & shortcut boulders (`(9, 22)`, `(43, 25)`, `(35, 37)`); Route 10 western `Desert Bypass` `(15, 34)`/`(5, 27)` (+ `Strength` `(13, 38)`) & southern `Route 11` canyon gate `(19..20, 43)` (-> Item Ball `(16, 42)`); Stardust Dunes `(6, 16)` (-> NW Item Ball `(5, 16)`), `(11, 28)`, `(21, 24)`, & southern `Route 11` border `(18..23, 41..43)`; Glittering Grotto B1F `(35, 18)` & `(36, 17)` (shortcut to Western B1F).
   - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
@@ -319,6 +319,7 @@
 ## Overview & Map Connections
 - **East Connection (`Mandrake City`):** `Mandrake City (0, 35..38) <-> Route 13 (159, 23..26)` (`y_offset = -12`; unlocked after defeating Mandrake Gym Leader Augustus, `Verified Turn 4222`).
 - **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` / `"Road to North Edelweiss"` (`Verified Turns 4222–4223`).
+- **Reservoir Tunnel East Entrance (`(95, 20)`, Signpost `(96, 21)`):** `"- Reservoir Tunnel -"` (`Verified Turn 4279`; `Secret Power` wall indent at `(97, 20)` and `Rock Climb` cliff wall at `(91, 21..23)`).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**

@@ -3,6 +3,7 @@
 ## Overview & Map Connections
 - **East Connection (`Mandrake City`):** `Mandrake City (0, 35..38) <-> Route 13 (159, 23..26)` (`y_offset = -12`; unlocked after defeating Mandrake Gym Leader Augustus, `Verified Turn 4222`).
 - **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` / `"Road to North Edelweiss"` (`Verified Turns 4222–4223`).
+- **Reservoir Tunnel East Entrance (`(95, 20)`, Signpost `(96, 21)`):** `"- Reservoir Tunnel -"` (`Verified Turn 4279`; `Secret Power` wall indent at `(97, 20)` and `Rock Climb` cliff wall at `(91, 21..23)`).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**
