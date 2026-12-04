@@ -37,4 +37,6 @@
 - **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `Triggered Turn 4289`):**
   - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"` — in progress `Turns 4292+`):
     1. `Sinisign` ♂ Lv27 (`Poison / Dark` — used `Payback` & type-changing move; OHKO'd by `Athena`'s `Dig` on `Turn 4295`).
-    2. `Acolith` ♂ Lv26 (`Flying / Ground` — knows `Chatter`).
+    2. `Acolith` ♂ Lv26 (`Flying / Ground` — used `Chatter` + 1x `Super Potion`; KO'd by `Athena`'s `Chatter` on `Turn 4306`).
+    3. `Cilozon` ♀ Lv27 (`Fairy`-type cell Fakemon — used `Lovely Kiss`, `DrainingKiss`, `Moonlight`; KO'd by `Electra`'s `Electroweb` + `Anansi`'s `Poison Fang` on `Turn 4315`).
+    4. `Thistlepig` ♀ Lv30 (`Grass / Ground` — evolved form of Willow's starter `Marmroot`! Used `Drill Run`; outsped at `-1` Speed from `Sticky Web` by `43`-Spe `Anansi`).
