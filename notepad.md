@@ -364,6 +364,7 @@
     - **`Tynamo` ♀ Lv23** (`Electric`, `#164` EleFish Pokémon — **caught & nicknamed `Volta`** at `(7, 12)` on `Turns 4349–4357`!).
     - **`Twinz` ♂ Lv27** (`Ghost / Dark`, `#162` Dual Spirit Pokémon — Spaceworld '97 beta relative of Gastly; **caught first ball in a `Dusk Ball` & nicknamed `Janus`** at `(36, 20)` on `Turns 4377–4382`!).
     - **`Xiphoshell` ♂ Lv23** (`Water / Fighting`, `#167` Clubtailed Pokémon, Ability `Anticipation`, `Pursuit` / `Razor Shell` — **caught in a `PokéBall` & nicknamed `Limulus`** at `(60, 17)` on `Turns 4404–4410`!).
+    - **`Wriglime` ♀ Lv25** (`Ground / Bug`, `#213` Polishing Pokémon, `Bug Bite` — **caught first ball in a `Great Ball` & nicknamed `Gaia`** on `Turns 4445–4452`!).
   - Side stairs `(59, 15)` climb onto upper terrace (`patrolling boy at (52..54, 14)` hints: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it"*, `Turn 4286`); western reservoir lake at `(35..45, 10..18)` awaits `Surf`.
 - **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `DEFEATED FIRST TRY Turns 4289–4336`, `¥900` w/ `Amulet Coin`):**
   - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"`; Badge #4 soft cap confirmed **`> Lv32`** since `Lv32 Demeter` still received `"Everybody got their fair share!"` on `Turn 4327`!):
@@ -1032,6 +1033,7 @@
 - **Volta — Tynamo (♀, Lv23, `#164` EleFish Pokémon):** **`Electric`** (`0'08"`, `0.7 lbs.`, placed in `Box 2`; PokéDex: *"Though a single Tynamo is barely stronger than a 9-Volt battery, a school of Tynamo can surge an entire city block"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (7, 12)` on Turns 4349–4357; observed move: `Spark`).
 - **Janus — Twinz (♂, Lv27, `#162` Dual Spirit Pokémon):** **`Ghost / Dark`** (`2'00"`, `0.4 lbs.`, placed in `Box 2` — Spaceworld '97 beta Pokémon with 3 immunities [Normal/Fighting/Psychic] and only 1 weakness [Fairy]!; PokéDex: *"Theorized to be a relative of Gastly, Twinz is composed of two inseparable spirits"*; caught first ball at full HP in a `Dusk Ball` inside `Reservoir Tunnel (36, 20)` on Turns 4377–4382!).
 - **Limulus — Xiphoshell (♂, Lv23, `#167` Clubtailed Pokémon):** **`Water / Fighting`** (`3'07"`, `70.3 lbs.`, ~68 HP at Lv23, Ability: **`Anticipation`**, placed in `Box 2` — Original horseshoe-crab/Oni kanabō Fakemon; PokéDex: *"Xiphoshell swims upside-down at a 30-degree angle. Its reversed shell, in motion, invokes the image of an Oni"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (60, 17)` on Turns 4404–4410; observed moves: `Pursuit`, `Razor Shell`).
+- **Gaia — Wriglime (♀, Lv25, `#213` Polishing Pokémon):** **`Ground / Bug`** (`1'08"`, `33.7 lbs.`, placed in `Box 2` — Original earthworm/gem-polishing Fakemon; PokéDex: *"While it is primarily a composter, Wriglime has a hobby of sorts: polishing rocks with its body secretions until they sparkle like diamonds"*; caught first ball in a `Great Ball` after `Sleep Powder` inside `Reservoir Tunnel` on Turns 4445–4452; observed move: `Bug Bite`).
 
 
 
