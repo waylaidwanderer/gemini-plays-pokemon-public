@@ -26,12 +26,14 @@
     - **`Roggenrola` (Rock):** Lv. 24 (already owned as `Rhea` in Box 1).
 - **Trainers & Events:**
   - Patrolling trainer spotted on upper ledge `y=14` around `(54, 14)` (bypassed via lower shore `y=19`).
-  - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"`):**
-    - 5-Pokémon team (SET-mode-style auto send-out):
-      1. `Sinisign ♂ Lv. 27` (Poison/Dark; `Payback` — Caspian `Iron Head`/Shellie `Mud Bomb` beat it cleanly).
-      2. `Scrafty ♀ Lv. 28` (Dark/Fighting, **Moxie**; `Brick Break, Feint Attack, Swagger` — **Ares Lv. 29 is FASTER** and crushes it with STAB 2x SE `Brick Break`! Also Orpheus `Unnerve + Chatter` / Electra `Thunder Wave`!).
-      3. `Mokaboom ♀ Lv. 30` (evolved Crackliss; `Flame Burst` — Shellie Water/Ground walls & crushes it!).
-      4. & 5. Unseen yet (blacked out on Turn 4828 after entering bruised + 4 consecutive Swagger confusion self-hits; regrouping at Mandrake Center + restocking at Dept Store for rematch!).
+  - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"` — DEFEATED Turn 4944, `+₽900` w/ Amulet Coin, ZERO items used!):**
+    - 5-Pokémon team (SET-mode-style auto send-out, smart AI switching):
+      1. `Sinisign ♂ Lv. 27` (Poison/Dark; `Payback` — OHKO'd by Shellie STAB `Mud Bomb`).
+      2. `Scrafty ♀ Lv. 28` (Dark/Fighting, **Moxie**; `Brick Break, Feint Attack, Swagger, Sand Attack` — Electra `Thunder Wave` + Ares `Brick Break` + Shellie `Water Pulse`).
+      3. `Acolith ♂ Lv. 26` (Flying/Ground; `Chatter, Sing, Dig, Mirror Move` — Orpheus blanked `Dig` & chipped, Caspian priority `Aqua Jet`).
+      4. `Mokaboom ♀ Lv. 30` (evolved Crackliss, **Fire/Poison** — 4x weak to Ground!; `Flame Burst, Poison Fang` — walled & **OHKO'd** by Shellie `Mud Bomb`!).
+      5. `Cilozon ♀ Lv. 27` (Fairy-type floating microbe/amoeba; `Lovely Kiss, DrainingKiss` — walled & **OHKO'd** by Caspian `Iron Head`!).
+- **Battle Mechanics Noted:** Confusion self-hit rate feels like Gen 3's **50%** (frequent self-hits — switch out when confused on non-critical turns rather than gambling!). **Super Potion** restores **60 HP** in Monomyth (`₽700` at Mandrake Dept Store 2F).
 
 ## Verified UI / Mechanic Workarounds
 - **Bag 2x3 Submenu Layout (Verified Turn 4666):** Row 0: `Use` (left) | `Register` (right); Row 1: **`Toss` (left)** | **`Give` (right)**. Always press **`Right, Down, A`** to Give an item (NEVER `Down, A`, which selects Toss!).
