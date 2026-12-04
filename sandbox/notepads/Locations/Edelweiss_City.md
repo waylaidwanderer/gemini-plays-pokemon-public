@@ -47,6 +47,12 @@
       - **2F West `(5, 14)` (`Syndicate Poker Safehouse — Unlocked Turn 4691`):** Guard `(6, 15)` unlocks the door once we've overheard the `"Cactuswhacker"` password in Building F 2F; 11 gangsters inside playing poker & cooking burgers (`one jokes about laundering money via art, linking to North Edelweiss`).
       - **2F East `(13, 14)`:** Former Pokémon Researcher father `(8, 30)` recalls seeing *"a rocky quadruped so huge it was growing trees on its own"*.
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
+- **East Apartment Building R `(63, 32)` (`Explored & CLEARED Turns 4874–4877`):** 1-story accessible (`2F stairs collapsed`; no postboard). Occupied by 4 eco-activist Black Belts discussing Athanto's oil monopoly (`"94% of Athanto's oil use is supplied by one company"`).
+- **Northeast Apartment Building C `(63, 14)` (`Explored & CLEARED Turns 4880–4882`):** 1-story accessible (`2F stairs collapsed`). 1F postboard graffiti'd over by three punks hanging out on 1F.
+- **Northeast Apartment Building A `(56, 14)` (`Explored & CLEARED Turns 4883–4886`):** 2-story building (`3F stairs collapsed`).
+  - **1F Postboard `(5, 2)`:** *"Whoever left your underwear in the laundromat... Gross."*
+  - **2F West `(5, 14)` (`CLEARED Turn 4885`):** Woman `(23, 33)` gifts **`HP Up`**!
+  - **2F East `(13, 14)` (`NeverMeltIce Buyer`):** Grandfather `(5, 18)` offers *"a fat stack"* to buy our **`NeverMeltIce`** (`kept NeverMeltIce for now; available anytime if extra cash is needed!`).
 - **El Desperado Casino `(31, 44)` (`Verified Turns 1343, 4795`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **South Street Syndicate Rumor (`Mobster at (45, 45)`, `Turn 4796`):** *"The boss's consigliere is harder to meet wit' than Uncle Luc' himself. Must be tough, runnin' them numbers all day. Fatcat. Ptooey."* (Note south alleyways also branch downward at `x = 38, y = 48..50` and `x = 45, y = 48..50`!)
 - **South Apartment Building N `(43, 44)` (`Explored & CLEARED Turns 4796–4817`):** 4-story apartment block.
