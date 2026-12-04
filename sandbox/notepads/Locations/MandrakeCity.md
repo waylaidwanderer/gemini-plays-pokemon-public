@@ -10,7 +10,10 @@
   - **Name Rater** (`(1, 14)` inside left counter).
   - **FREE Move Relearner** (`(1, 15)` inside left counter — confirmed free tutoring, turn 4205!).
 - **Battle Chalét (`(29, 32)`, sign `(32, 32)`):** Red-roofed Battle Frontier pop-up facility offering the optional **Rental Swap Tournament** (Battle Factory style).
-- **Pokémon Socialite Society Meeting Hall (`(17, 34)`, sign `(19, 34)`):** Western plaza building (check inside for Fan Club rewards!).
+- **Pokémon Socialite Society Meeting Hall (`(17, 34)`, sign `(19, 34)`):**
+  - Elderly lady `(6, 2)`: **Effort Ribbon** giver (checks EVs).
+  - Purple-haired Chairwoman `(4, 5)`: **Friendship Rater**.
+  - Kitchen lady with **Clairvynx** `(0, 4)` (walk past coat rack pole at `(4, 6)`): gives free **`Soothe Bell`**!
 - **Mandrake Department Store (`(28, 16)` & `(33, 16)`, sign `(25, 16)`):** Upper terrace department store (accessed via stairs `(20..22, 29)`).
   - **1F - Lobby:** Receptionist, directory, Elevator `(6, 1)` (1F–4F), Stairs `(9, 2)`.
   - **2F - Trainer's Goods:** Upper clerk `(3, 9)` sells PokéBall (`₽200`), Great Ball (`₽600`), Potion/Super Potion, status heals, Full Heal (`₽800`), Repel/Super Repel (`₽500`). Lower clerk `(3, 10)` sells X-Items AND **discounted EV Vitamins (`Protein, Iron, Carbos, Calcium` for only `₽1,000` each!)**.
