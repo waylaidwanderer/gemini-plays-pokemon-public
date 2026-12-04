@@ -34,9 +34,10 @@
 - **Layout & Mechanics:**
   - Dark rock floor tiles have `0` wild encounters; mossy sand patches leave footprints (`Verified Turns 4284–4289`).
   - Side stairs `(59, 15)` climb onto upper terrace (`patrolling boy at (52..54, 14)` hints: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it"*, `Turn 4286`); western reservoir lake at `(35..45, 10..18)` awaits `Surf`.
-- **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `Triggered Turn 4289`):**
-  - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"` — in progress `Turns 4292+`):
+- **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `DEFEATED FIRST TRY Turns 4289–4336`, `¥900` w/ `Amulet Coin`):**
+  - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"`; Badge #4 soft cap confirmed **`> Lv32`** since `Lv32 Demeter` still received `"Everybody got their fair share!"` on `Turn 4327`!):
     1. `Sinisign` ♂ Lv27 (`Poison / Dark` — used `Payback` & type-changing move; OHKO'd by `Athena`'s `Dig` on `Turn 4295`).
     2. `Acolith` ♂ Lv26 (`Flying / Ground` — used `Chatter` + 1x `Super Potion`; KO'd by `Athena`'s `Chatter` on `Turn 4306`).
     3. `Cilozon` ♀ Lv27 (`Fairy`-type cell Fakemon — used `Lovely Kiss`, `DrainingKiss`, `Moonlight`; KO'd by `Electra`'s `Electroweb` + `Anansi`'s `Poison Fang` on `Turn 4315`).
-    4. `Thistlepig` ♀ Lv30 (`Grass / Ground` — evolved form of Willow's starter `Marmroot`! Used `Drill Run`; outsped at `-1` Speed from `Sticky Web` by `43`-Spe `Anansi`).
+    4. `Thistlepig` ♀ Lv30 (`Grass / Ground` — evolved form of Willow's starter `Marmroot`! Used `Drill Run` [2x crits] & `Shadow Sneak`; dropped to 20% by `Seraph`'s `Flame Burst` & KO'd by `Athena`'s `Chatter` on `Turn 4326`).
+    5. `Scrafty` ♀ Lv28 (`Dark / Fighting` — used `Swagger` & `Feint Attack`; dropped to 25% by `Athena`'s `Chatter` & KO'd by `Psyche`'s `Signal Beam` on `Turn 4335`).
