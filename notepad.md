@@ -874,7 +874,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv29 `Serenight`, Verified Turn 4022):** HP 85/85 | Atk 36 | Def 54 | SpA 74 | SpD 53 | Spe 54
+- **Stats (Lv30 `Serenight`, Verified Turn 4186):** HP 88/88 | Atk 37 | Def 55 | SpA 77 | SpD 54 | Spe 56
 - **Current Moves (FULL 4 SLOTS — `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
