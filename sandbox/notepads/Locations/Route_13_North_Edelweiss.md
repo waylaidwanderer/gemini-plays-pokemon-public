@@ -14,4 +14,5 @@
 - *(Pending exploration)*
 
 ## Trainers (`Route 13`)
-- *(Pending exploration)*
+- **School Kid Emily `(147, 27)`** (facing South above tall grass — `Defeated Turn 4235`):
+  - `Clairvynx` ♀ Lv28 (`Psychic / Fairy` — used `Psyshock` & `Disarm Voice`, took `1x` neutral damage from Bug-type `Signal Beam`; `564` EXP w/ `"Everybody got their fair share!"`).
