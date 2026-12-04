@@ -23,7 +23,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
-- **Stats (Lv29 `Ariados`, Verified Turn 3803):** HP 89/89 | Atk 69 | Def 57 | SpA 49 | SpD 61 | Spe 40
+- **Stats (Lv30 `Ariados`, Verified Turn 4145):** HP 92/92 | Atk 71 | Def 59 | SpA 51 | SpD 63 | Spe 41
 - **Current Moves (FULL 4 SLOTS — **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/resist Berries + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
