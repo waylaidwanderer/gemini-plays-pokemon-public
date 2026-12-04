@@ -53,6 +53,7 @@
 - **Khepri** (Khotel ♂, #148, Lv. 19, Normal/Bug — Bug Charmer Pokémon) — Caught in Overgrown Oasis tall grass in Repeat Ball (turn 4003).
 - **Cupid** (Woobat ♂, #133, Lv. 19, Psychic/Flying — Bat Pokémon) — Caught in Route 11/Oasis connecting cave in Dusk Ball (turn 4012).
 - **Rhea** (Roggenrola ♀, #130, Lv. 23, Rock — Mantle Pokémon) — Caught in Route 12 Cactus Canyon Cave in Dusk Ball (turn 4073).
+- **Proteus** (Pyukumuku ♂, #210, Lv. 20, Water — Sea Cucumber Pokémon) — Caught on Mandrake Beach during Pyukumuku cleanup job in Great Ball (turn 4334).
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
