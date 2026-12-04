@@ -4,6 +4,7 @@
 - **East Connection (`Mandrake City`):** `Mandrake City (0, 35..38) <-> Route 13 (159, 23..26)` (`y_offset = -12`; unlocked after defeating Mandrake Gym Leader Augustus, `Verified Turn 4222`).
 - **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` / `"Road to North Edelweiss"` (`Verified Turns 4222–4223`).
 - **Reservoir Tunnel East Entrance (`(95, 20)`, Signpost `(96, 21)`):** `"- Reservoir Tunnel -"` (`Verified Turn 4279`; `Secret Power` wall indent at `(97, 20)` and `Rock Climb` cliff wall at `(91, 21..23)`).
+- **Reservoir Tunnel West Exit (`Reservoir Tunnel (3, 13) <-> Route 13 (30, 15)`):** Emerges on **`Route 13 — Edelweiss Side`** at `(30, 16)` (`Verified Turn 4358`; unbattled puddle girl remains inside `Reservoir Tunnel` at `(5, 10)` facing East).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**
@@ -20,6 +21,7 @@
   - `(119, 7)`: **`1x Blk. Apricorn`** (`Harvested Turn 4272`).
   - Side stairs `(118, 10..12)` lead down to Day Care Pond `(111..117, 5..9)` (`Surf`-gated western shore visible at `(110, 8..10)`, `Verified Turn 4272`).
 - **Central Pond `Cut` Shortcut (`(106, 24)`):** `Cut` bush at `(106, 24)` bypasses the southern tall grass `(104..109, 27..28)` (`Cleared Turn 4277`).
+- **West Tunnel Exit Apricorn Tree (`(25, 13)`):** **`1x Pnk. Apricorn`** (`Harvested Turn 4360`).
 
 ## Wild Pokémon (`Route 13`)
 - `Anolite` ♂ Lv22 (`Normal` — already caught `Aurora` `#085`; encountered at `(102, 25)` on `Turn 4277`).
