@@ -325,6 +325,7 @@
   - `(150, 21)`: **`2x Sitrus Berry`** (`Harvested Turn 4226`).
   - `(151, 21)`: **`3x Pinap Berry`** (`Harvested Turn 4226`).
   - `(152, 21)`: **`1x Passho Berry`** (`Harvested Turn 4227`).
+- **Northeast `Rock Smash` Nook (`(146, 16)`):** Smashed boulder at `(146, 16)` -> **`1x Yellow Shard`** (`Turn 4252`; corridor dead-ends against upper cliff at `(146, 13)`, with an upper ridge visible above at `y = 11`).
 
 ## Wild Pokémon (`Route 13`)
 - *(Pending exploration)*
