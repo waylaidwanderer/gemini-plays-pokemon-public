@@ -9,9 +9,11 @@
 - **West Gate Exit:** `(10, 23)` (onto **Bagman Drive**, intersecting **Wiseguy Way** at `(24, 23)`, street sign `(26, 25)`).
 - **Street Vendor Stalls `(20, 21)` & `(51, 33)` (`Verified Turns 1320, 1329`):** South Edelweiss outdoor Poké Marts (`PokéBall ¥200`, `Nest Ball ¥1000`, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Repel ¥350`).
 - **Post Office `(18..19, 32)` on Wiseguy Way (`Verified Turn 4732`):** Link / Mystery Gift Code counter (`Outgoing Code / Register Friends / Information`) + Record Mixing elderly lady `(17, 6)`.
-- **Southwest Apartment Building `(20, 44)` (`Explored Turns 4735–4739`):**
+- **Southwest Apartment Building O `(20, 44)` (`Explored & CLEARED Turns 4735–4760`):** 2-story building (`3F stairs collapsed`; Building P sits next door at `(26, 44)`).
   - **1F Postboard `(5, 2)`:** *"Is your refrigerator on its last legs? Let us give it new life! Call us at... (Huh? The number has a Speedwell area code)"*
-  - **2F Wall Payphone `(8, 14)` (`Triggered Turn 4737–4739`):** Calling answers *"Eheheheheh... Your, uh... ...refrigerator running? > Yes -> Then you better go catch it!"*, spawning a mobster refrigerator cutscene right on 2F (`and linking to the hallway fridge on Building G 3F (9, 25..26)`!).
+  - **2F West `(5, 14)`:** Three mobsters; bed mobster `(1, 4)` reveals: *"The don's got a real fearsome croc Pokémon for his ace. He's got connections, so he can go travelin' all over for tough mudders to stand by him."*
+  - **2F East `(13, 14)`:** Elderly couple praising South Edelweiss's mutual-aid community (`"we ain't got many homeless... Love thy neighbor, kid. Pay it forward."`).
+  - **2F Wall Payphone `(8, 14)` -> Haunted Fridge Sidequest (`CLEARED Turns 4737–4760`):** Calling answers *"Eheheheheh... Your, uh... ...refrigerator running? > Yes -> Then you better go catch it!"*, spawning a walking refrigerator chased downstairs by two mobsters (`line goes dead afterward`). Exiting 1F `(9, 7)` triggers a Trainer battle at `(20, 47)` against **`Haunted Fridge`** (`2 Pokémon: Duskull ♀ Lv15 [Night Shade] + Obakid ♂ Lv17`).
 - **South Edelweiss Inn `(35, 20)` (`Verified Turns 1304–1310`):** Replaces a corporate Pokémon Center in working-class South Edelweiss!
   - **Innkeeper `(3, 2)` (from `(3, 4)`):** Full party revive/HP/PP rest for **`¥100`** a night (wakes up outside bedroom door `(0, 3)`).
   - **PC Terminal `(6, 2)` (from `(6, 3)`):** Full PC Box access.
