@@ -115,7 +115,10 @@
             - Pre-battle speech: *"My name is Cap'n Zander... Dutiful captain of the SS Rumwagon! This ship is our secr't hideaway... Our last bastion of the classic tenets of the sea-farin' lifestyle... Drinkin'! Swa'rsh-bucklin'! And BOOTY!"*
             - Roster: `Carvanha` ♀ Lv25 (`Swagger`, `Feint`), `Boombomb` Lv26 (`Aftermath`, `Flame Burst`), `Poliwhirl` ♀ Lv27 (`Bubble Beam`, `Double Slap`).
             - Post-battle reward: Befriends Iris and **registers `SS Rumwagon Zander` in the PokéNav** (*"Here - the number to me cellu'lar d'vice. Take it. I may need a new deckhand!"*).
-          - **Starboard Forecastle Door `(33, 21) <-> (29, 30)` (`Turns 4103, 4117`):** 2-way warp between Starboard Bow `(33, 22)` and Left Poop Deck `(29, 31)` next to Trainer **`Sailor Arms` `(30, 31)`** (`stowaway girl visible below on stern gallery at (33, 35) next to door (31, 35)`).
+          - **Starboard Forecastle Door `(33, 21) <-> (29, 30)` (`Turns 4103, 4117`):** 2-way warp between Starboard Bow `(33, 22)` and Left Poop Deck `(29, 31)` next to Trainer **`Sailor Arms` `(30, 31)`**.
+          - **Right Poop Deck Door `(31, 30) <-> (31, 35)` (`Verified Turn 4192`):** Reached from `(29, 31)` by walking **`Down, Right, Right, Up, Up`** (`(29, 32) -> (30, 32) -> (31, 32) -> (31, 31) -> (31, 30)` behind the overhead mizzenmast top!). Warps down to Lower Stern Gallery `(31, 36)`:
+            - **Blue Item Ball `(29, 36)` (`Collected Turn 4193`):** **`1x Magnet`** (`+20% Electric move power`, reached via `(31, 37) -> (29, 37)`!).
+            - **Runaway Stowaway Girl `(33, 35)` (`Turns 4193+`):** Standing next to rum jug `(34, 34)`.
           - **Trainer `Sailor Arms` `(30, 31)` (`3 Pokémon` ["Five cannonballs" = `1 + 3 + 1`], `Defeated Turns 4104–4116`, `¥864` w/ `Amulet Coin`):** `Boomboom` Lv23 (`Aftermath` deals `1/4` Max HP on contact KOs — finish low-HP `Boomboom`s with non-contact Special moves like `Chatter` to avoid recoil!, `Flame Burst`), `Boombomb` Lv25 (`3-bomb skull trio evo`), `Boomboom` Lv24.
   - **Snowbird Villa `(44, 16)` (`Upper Terrace`, `Visited Turns 3900–3904`):** Housekeeper maid reveals **Edelweiss City has a Gold Shop** (`save all Nuggets & Star Pieces to sell there!`).
   - **Mandrake Department Store (`Doors (28, 16)` & `(33, 16)`, `Visited Turns 3906+`):**
