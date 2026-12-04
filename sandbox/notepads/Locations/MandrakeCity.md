@@ -20,4 +20,7 @@
 - **Cameramen:** `(27, 39)` behind wave stand near Pokémon Center; `(25, 22)` on mid-terrace below Department Store; `(52, 28)` overlooking Mandrake Beach.
 - **Pogotropica Tanning Salon & Cafe (`(41, 24)`, sign `(38, 24)`):** Mid-tier eastern plaza (has Pogonuva emblem; check inside!).
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
-  - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts** (white sand mounds scattered along Mandrake Beach, e.g. `(60, 37)` & `(64, 46)`!).
+  - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
+  - **Shoal Salts collected (3/5):** `(64, 46)`, `(60, 37)`, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
+  - **North Beach House (`(61, 24)`):** Unexplored beach house by a beach ball `(63, 22)` and a Pyukumuku `(70, 21)`.
+  - **Mandrake Pier (`(70..76+, 24..26)`):** 2 Tubers and a sunbathing `Geckgrande`.
