@@ -63,8 +63,8 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
-- **Stats (Lv28 `Galvantula`, Verified Turn 3804):** HP 80/80 | Atk 51 | Def 43 | SpA 62 | SpD 45 | Spe 69
-- **Current Moves (FULL 4 SLOTS — `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv29 `Galvantula`, Verified Turn 4157):** HP 83/83 | Atk 53 | Def 44 | SpA 64 | SpD 46 | Spe 72
+- **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
