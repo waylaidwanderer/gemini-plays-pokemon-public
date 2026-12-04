@@ -50,7 +50,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv29 `Stalkern`, Verified Turn 3528):** HP 75/75 | Atk 35 | Def 44 | SpA 61 | SpD 55 | Spe 37
+- **Stats (Lv30 `Stalkern`, Verified Turn 4073):** HP 78/78 | Atk 37 | Def 46 | SpA 63 | SpD 57 | Spe 38
 - **Current Moves (FULL 4 SLOTS — `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Extrasensory` (Psychic, Special, **80 BP STAB**, 100% Acc, 20 PP — 10% Flinch; learned Lv27 on Turn 3378 over `Confusion`!)
@@ -120,6 +120,7 @@
 - **Tambora — Numel (♂, Lv20, `#150` Numb Pokémon):** **`Fire / Ground`** (`2'04"`, `52.9 lbs.`, Ability: `Simple` [granted `100%` crit on `Focus Energy`]; caught first ball in a `PokéBall` after `Night Shade` on Route 11 `(53, 9)` on Turns 3208–3215; observed moves: `Focus Energy`, `Flame Burst`).
 - **Fibonacci — Poliwag (♂, Lv21, `#036` Tadpole Pokémon):** **`Water`** (`2'00"`, `27.3 lbs.`; caught in a `PokéBall` after `Leech Seed` in Upper `Oasis Cave` `(17, 28)` on Turns 3413–3426!).
 - **Galatea — Pyukumuku (♀, Lv20, `#218` Sea Cucumber Pokémon):** **`Water`** (`1'00"`, `2.6 lbs.`; triggered as sunbathing `Pyukumuku` #5 at `Mandrake Beach (56, 46)` & caught in a `Net Ball` after `Sleep Powder` on Turns 3869–3881!).
+- **Tethys — Shellos (♀, Lv23, `#160` Sea Slug Pokémon):** **`Water`** (`1'00"`, `13.9 lbs.`, golden-orange variant; caught first ball in a `Dusk Ball` after `Sleep Powder` inside the Low-Tide Route 12 Sea Cave `(23, 68)` on Turns 4066–4075; observed move: `AncientPower`).
 
 
 
