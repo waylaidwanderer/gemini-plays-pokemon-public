@@ -41,3 +41,4 @@
     3. `Cilozon` ♀ Lv27 (`Fairy`-type cell Fakemon — used `Lovely Kiss`, `DrainingKiss`, `Moonlight`; KO'd by `Electra`'s `Electroweb` + `Anansi`'s `Poison Fang` on `Turn 4315`).
     4. `Thistlepig` ♀ Lv30 (`Grass / Ground` — evolved form of Willow's starter `Marmroot`! Used `Drill Run` [2x crits] & `Shadow Sneak`; dropped to 20% by `Seraph`'s `Flame Burst` & KO'd by `Athena`'s `Chatter` on `Turn 4326`).
     5. `Scrafty` ♀ Lv28 (`Dark / Fighting` — used `Swagger` & `Feint Attack`; dropped to 25% by `Athena`'s `Chatter` & KO'd by `Psyche`'s `Signal Beam` on `Turn 4335`).
+  - **Post-Battle Story Clue (`Turns 4338–4340`):** Willow reveals Monty beat Mandrake Gym quickly and headed to **North Edelweiss**, and that **Edelweiss Labs** is **personnel only** — *"we'll need to track down someone with the authority to let us inside to give the Pokémon back."*

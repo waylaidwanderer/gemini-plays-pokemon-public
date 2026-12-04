@@ -21,3 +21,6 @@
   - **Rival Willow — DEFEATED Turn 1425:** 5 Pokémon — `Tagling` ♂ Lv16 (`Payback`) + `Scraggy` ♀ Lv15 (`Headbutt`, held Berry) + `Marmroot` ♀ Lv18 (`Razor Leaf`, `Shadow Sneak`) + `Shope` ♂ Lv14 (`Cut`) + `Leonte` ♂ Lv15 (`Mud-Slap`); prize `¥720` (`Seraph` hit Lv19 and did not evolve yet; EXP still read `"Everybody got their fair share!"`).
   - **Gatehouse Traveler Hints (`Turn 1429`):** Elderly lady at `(8, 6)` reveals: *"Past Route 8 and through the desert on Route 9 is Speedwell. I heard there's a Gym Leader there, but I haven't any mind if it's official or not. There's no Gym building in town, and the Leader is secretive, if he even is one."* Monty (`Turn 1428`) also hopes to challenge a Gym Leader in the desert town ahead!
   - **Verified Fast Street Route (`West Gate (10, 23) -> Inn (35, 20) -> SE Gate (66, 49)`, Turns 1396–1402):** East on Bagman Drive `y=23` (`x=10..47`), south on `x=47` (`y=23..35`), east on `y=34` (`x=47..58`), south on `x=58` (`y=34..47`), east on `y=47` (`x=58..66`), south into `(66, 49)`.
+
+## North Edelweiss Story Context (`From Reservoir Tunnel Turn 4340`)
+- **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
