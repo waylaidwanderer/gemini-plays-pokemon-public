@@ -13,14 +13,15 @@
 - Big Bro discovered the PokéBall belongs to **Edelweiss Labs** (Edelweiss City). Received **Pokédex**, **Potions**, and **PokéBalls** from Mom & Big Bro.
 - Returned Bastion's **Flint & Steel** from Catsear Industrial Glassworks and defeated **Gym Leader Bastion** to earn the **Superhot Badge**, **TM38 (Incinerate)**, and the **PokéNav** (Map + Match Call). Bastion pointed us toward **Edelweiss City** next.
 - Tracked **Gym Leader Santana** to Glittering Grotto's Crystal Sanctuary, cleared the Hollow Canyon Quick-Draw Standoff Gauntlet, and defeated **Gym Leader Santana** (turn 3588) to earn the **Standoff Badge** (unlocks **HM05 Rock Smash** outside battle!), **TM26 (Bulldoze)**, and the **Sand Sculpture** decoration.
+- Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration. Heading west via **Route 13** toward **North Edelweiss & Edelweiss Labs** where Monty is waiting!
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 27, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 76, Atk 52, Def 45, SpA 43, SpD 47, Spe 60 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Smart Strike (70 BP STAB Steel, never misses!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Shellos ♀, #160, Lv. 29, Water, OT Shelly — traded for Lyra, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Moves: Water Pulse, Body Slam (85 BP, 30% Paralyze), Mud Bomb, AncientPower.
-- **Orpheus** (Acolith ♂, #016, Lv. 28, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 93, Atk 49, Def 59, SpA 60, SpD 63, Spe 46 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
-- **Ares** (Scraggy ♂, #050, Lv. 26, Dark/Fighting) — Ability: Moxie | Stats: HP 63, Atk 51, Def 46, SpA 30, SpD 42, Spe 34 | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
-- **Vulcan** (Growlithe ♂, #079, Lv. 25, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 70, Atk 46, Def 30, SpA 46, SpD 33, Spe 45 | Moves: Incinerate, Fire Fang, Charm, Bite.
-- **Electra** (Galvantula ♀, #020, Lv. 27, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 77, Atk 56, Def 41, SpA 62, SpD 40, Spe 67 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
+- **Caspian** (Coppeshu ♂, #008, Lv. 28, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 78, Atk 54, Def 47, SpA 44, SpD 48, Spe 62 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Shellie** (Gastrodon ♀, #161, Lv. 30, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
+- **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
+- **Ares** (Scrafty ♂, #051, Lv. 28, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Monomyth evo level lowered from 39 to 28) — Ability: Moxie | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
+- **Vulcan** (Growlithe ♂, #079, Lv. 27, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 75, Atk 50, Def 33, SpA 50, SpD 36, Spe 48 | Moves: Incinerate, Fire Fang, Charm, Bite.
+- **Electra** (Galvantula ♀, #020, Lv. 28, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 80, Atk 57, Def 42, SpA 64, SpD 41, Spe 70 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
@@ -67,6 +68,7 @@
 - **HM05 Rock Smash** (Monty on Route 10 eastern crystal plateau `(33, 32)` after defeating him, turn 2942; usable outside battle with Standoff Badge!).
 - **Badge #2 — Standoff Badge** (Hollow Canyon / Speedwell Gym Leader Santana, turn 3588; unlocks **HM05 Rock Smash** outside battle; also received **TM26 Bulldoze** and **Sand Sculpture** decoration).
 - **Good Rod** (Snoozing Fisherman at Overgrown Oasis `(22, 11)` accessed via cave behind Route 11 camper `(73, 9)`, turn 3923).
+- **Badge #3 — Sunny-Side-Up Badge** (Mandrake City Gym Leader Augustus, turn 4635 after talking to him a second time post-filming!; also received **TM35 Baton Pass**, **Television** decoration, and Augustus PokéNav registration).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
@@ -233,8 +235,10 @@
   - **3F - Entertainment:** Video game clerk `(12, 10)` gives **FREE `TM19 (Counter)`** after declining his 3 pre-order pitches! Lower clerk `(13, 12)` notes TMs are no longer sold commercially ("find old TM discs laying around in caves").
   - **4F - Furniture:** Secret Base furniture; left stairs `(3, 2)` lead up to 5F.
   - **5F - Rooftop Common:** Vending machines `(8..9, 5)` sell `Fresh Water (₽500)`, `Sarsaparilla (₽700)`, `Lemonade (₽900)` (stored in **Items Pocket**!). Shady salesman `(8, 6)` offers a Secret Base vending machine for `₽10,000`. *(Descend to 4F by stepping `Right` from `(4, 3)`!)*
-- **Mandrake City Gym & Restaurant (`(10, 23)`, sign `(6, 23)`):** Elevated upper-west café terrace (climb stairs `(21, 30)` then diagonal stairs `(19, 25)`). Led by **Leader & Chef de Cuisine: Augustus ("The Crème de la Crème of Battle!")**. **UNLOCKED** on turn 4494 after defeating 3 Camera Crew trainers (Bobby, Gordon, Guy)!
-  - **Luciano (Gym Guide):** Gives free **`Fresh Water`** and warns that Augustus uses **Normal, Poison, and Fairy** types! *(Caspian Water/Steel resists Normal & Fairy and is IMMUNE to Poison!)*
+- **Mandrake City Gym & Restaurant (`(10, 23)`, sign `(6, 23)`):** Elevated upper-west café terrace (climb stairs `(21, 30)` then diagonal stairs `(19, 25)`). Led by **Leader & Chef de Cuisine: Augustus ("The Crème de la Crème of Battle!")**. **UNLOCKED** on turn 4494 after defeating 3 Camera Crew trainers (Bobby, Gordon, Guy), and **CLEARED** on turn 4612 (`+₽4,500` w/ Amulet Coin)!
+  - **Luciano (Gym Guide):** Gives free **`Fresh Water`** and warns that Augustus uses **Normal, Poison, and Fairy** types.
+  - **Leader Augustus Team (4 Pokémon):** `Slurpuff ♀ Lv. 26` (choco-mousse Fairy; `Bibbidi Bop, Substitute, Rest` + Chesto Berry, no Unburden), `Madame ♂ Lv. 30` (Farfetch'd evo, Normal/Flying; `Aerial Ace, Swords Dance` + Sitrus Berry), `Mollusweet ♀ Lv. 28` (Sweeshell evo, weak to Steel & Fire; `DrainingKiss, Infestation` + Lum Berry; 2 Super Potions), `Swalot ♂ Lv. 27` (Poison; `Sludge, Protect`).
+  - **Rewards:** **`TM35 (Baton Pass)`** during filming wrap-up; **talk to Augustus a second time** after filming to collect **`Sunny-Side-Up Badge`** (Badge #3!), **`Television`** decoration, and Augustus PokéNav registration!
 - **Mandrake Post Office (`(17, 42)`):** Orange-roofed building south of Socialite Society (Outgoing Code / Register Friends).
 - **Western Exit to Route 13 (`x=0, y=35..36`):** Far west side past Cameraman `(2, 35)`.
 - **Cameramen (Battle Trainers — filming Mandrake Gym show!):**
