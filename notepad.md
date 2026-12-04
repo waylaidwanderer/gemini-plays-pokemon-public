@@ -136,7 +136,11 @@
   - **2F East `(13, 14)`:** Two philosophical Syndicate mobsters (`3F East boarded up`).
   - **3F West `(5, 25)`:** Retired city trade manager, ambitious kid, and grandfather `(23, 5)` who reveals Speedwell sends crystals to **jewelers in BOTH North and South Edelweiss** (`important for our Star Pieces / Stardust!`).
   - **4F East `(13, 37)` & 4F West `(5, 37)`:** Evolution-tip apartments (`Nosepass` evolves at **Mt. Thunder**; `Poliwhirl` evolves with `King's Rock`; **`Ayotoglo`** evolves via a *"glowing rock"*; evolution stones are prizes at the downtown casino or found in caves).
-- **Southern Back-Alley (`x = 45, y = 46..61 -> x = 28..45, y = 58..61`, `Discovered Turns 4820–4823`):** Narrow alley south of `y = 46` at `x = 45` crosses a hidden crosswalk `(45, 53)` into a secluded southern plaza (`x = 28..45, y = 58..61`) containing **Apartment Building K `(41, 57)`**, boarded building `(30, 57)`, manhole covers, and interactive garbage bags (`(45, 60)` -> *"It's a heaping bag of garbage..."*).
+- **Southern Back-Alley & Apartment Building K (`(41, 57)`, `Explored & CLEARED Turns 4820–4831`):** Narrow alley south of `y = 46` at `x = 45` crosses crosswalk `(45, 53)` into a secluded plaza (`x = 28..45, y = 58..61`; garbage bags at `(45, 60)`, `(30, 61)`, `(40, 58)` just say *"It's a heaping bag of garbage"*; `(30, 57)` boarded up).
+  - **Building K `(41, 57)`:** 3-story building (`2F West boarded up; 4F stairs collapsed`).
+    - **1F Postboard `(5, 2)`:** *"TWO MEN ENTER - ONE MAN LEAVES / EL GATO VS EL RATTO GRUDGE MATCH / Call for details: 555-WRSL"*
+    - **2F East `(13, 14)`:** Parents in debt sending their daughter to art school in Northern Edelweiss.
+    - **3F West `(5, 25)` & 3F East `(13, 25)`:** Newlywed couple; father & son (`son saw "a Pokémon that moved so fast it was on fire! Shooting through the sky like a bullet!"`).
 - **Apartment Staircase & Hallway Spatial Mechanics (`Verified Turns 4792–4819`):**
   - **1F Staircase `(2, 1)` Bypass:** Guarded by railing `(2, 2)` and vertical divider `(1, 1..2)`; route via far-left column `x = 0` (`from (3, 3): Left x3 -> (0, 3) -> Up x2 -> (0, 1) -> Right x2 -> 2F (3, 15)`). Reversing from `1F (1, 1)` (`Down x2 -> Right x8 -> Down x5`, since `(1, 1)` is already at `x = 1`) exits cleanly to `(9, 7) -> Street`.
   - **Hallway Traversals:** Crossing ~15 hallway tiles takes `~270ms/tile` (`use "hold Right 5500" / "hold Left 5500"`). Stopping at `x = 8..9` frames both West `(5, y)` and East `(13, y)` doors in a single screenshot.
