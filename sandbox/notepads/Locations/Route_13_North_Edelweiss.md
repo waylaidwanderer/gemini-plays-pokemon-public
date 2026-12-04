@@ -4,7 +4,8 @@
 - **East Connection (`Mandrake City`):** `Mandrake City (0, 35..38) <-> Route 13 (159, 23..26)` (`y_offset = -12`; unlocked after defeating Mandrake Gym Leader Augustus, `Verified Turn 4222`).
 - **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` / `"Road to North Edelweiss"` (`Verified Turns 4222–4223`).
 - **Reservoir Tunnel East Entrance (`(95, 20)`, Signpost `(96, 21)`):** `"- Reservoir Tunnel -"` (`Verified Turn 4279`; `Secret Power` wall indent at `(97, 20)` and `Rock Climb` cliff wall at `(91, 21..23)`).
-- **Reservoir Tunnel West Exit (`Reservoir Tunnel (3, 13) <-> Route 13 (30, 15)`):** Emerges on **`Route 13 — Edelweiss Side`** at `(30, 16)` (`Verified Turn 4358`; unbattled puddle girl remains inside `Reservoir Tunnel` at `(5, 10)` facing East).
+- **Reservoir Tunnel West Exit (`Reservoir Tunnel (3, 13) <-> Route 13 (30, 15)`):** Emerges on **`Route 13 — Edelweiss Side`** at `(30, 16)` (`Verified Turn 4358`; eastern cliff ridge `x = 34+` is the mountain roof above `Reservoir Tunnel` accessed via `Rock Climb` at `(91, 21..23)`; unbattled puddle girl remains inside `Reservoir Tunnel` at `(5, 10)` facing East).
+- **North Edelweiss Eastern Gatehouse (`Route 13 (9..10, 5)`, Signpost `(12, 6)`):** `"- Route 13 -"` / `"Entryway to North Edelweiss"` (`Verified Turn 4366`). Currently stood in front of by **two white-suited men (`(9, 6)` & `(10, 6)` facing South)**; **Monty's Match Call (`Turn 4370`)** confirms there is a **Gym in North Edelweiss** (`Badge #4`), so we are healing our 3 fainted Pokémon at Mandrake Pokémon Center before interacting with `(9..10, 6)`!
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**
