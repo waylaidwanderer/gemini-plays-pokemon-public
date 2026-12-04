@@ -89,6 +89,9 @@
 ## South Edelweiss Landmarks & NPCs (Exploration In Progress)
 - **West Gate Exit:** `(10, 23)` (onto **Bagman Drive**, intersecting **Wiseguy Way** at `(24, 23)`, street sign `(26, 25)`).
 - **Street Vendor Stalls `(20, 21)` & `(51, 33)` (`Verified Turns 1320, 1329`):** South Edelweiss outdoor Poké Marts (`PokéBall ¥200`, `Nest Ball ¥1000`, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Repel ¥350`).
+- **West Apartment Building J `(14, 20)` & Western Perimeter (`Explored & CLEARED Turns 4896–4905`):** 2-story building (`2F West boarded; no 3F stairwell`).
+  - **1F Postboard `(5, 50)`:** *"ATTENTION! ... Thank you for your attention."*
+  - **2F East `(13, 64)`:** Two men confirming South Edelweiss has **no Gym** and North Edelweiss's swanky Gym is reached via Route 8 onward (`and mobster outside at (12, 21) says "Tell Luciano hi for me, would ya?", confirming Boss Luciano is in North Edelweiss!`). Northwest corner ends at `(22, 9)` and Southwest corner loops `(13, 34..46)` (`with an overworld Gooslett at (10, 35)`).
 - **Post Office `(18..19, 32)` on Wiseguy Way (`Verified Turn 4732`):** Link / Mystery Gift Code counter (`Outgoing Code / Register Friends / Information`) + Record Mixing elderly lady `(17, 6)`.
 - **Central Basketball Court `(28..43, 26..32)` (`Explored Turns 4889–4894`):** Basketball player `(30, 29)` with a giant multi-eyed purple Fakemon **`Optoad`** `(28..29, 29)` asks: *"Ya think any of your Pokémon can match its skills?"* -> showing a Pokémon without the right trait/move/ability replies: **`"Haha! That's not it, pal... It takes superior aim to play ball like my Optoad!"`** (`CompoundEyes / Keen Eye / No Guard / Sniper ability or Lock-On / Mind Reader move!`).
 - **Southwest Apartment Building O `(20, 44)` (`Explored & CLEARED Turns 4735–4760`):** 2-story building (`3F stairs collapsed`; Building P sits next door at `(26, 44)`).
