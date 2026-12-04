@@ -22,7 +22,7 @@
 - **Type:** `Bug / Poison` (Verified Turn 2176 PokéDex)
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
-- **Held Item:** None (`Oran Berry` permanently burned up by Bastion's `Numel` `Incinerate` on Turn 487)
+- **Held Item:** `Soothe Bell` (doubles friendship gains; obtained at Mandrake Socialite Society `(17, 34)` & equipped Turn 4202!)
 - **Stats (Lv30 `Ariados`, Verified Turn 4145):** HP 92/92 | Atk 71 | Def 59 | SpA 51 | SpD 63 | Spe 41
 - **Current Moves (FULL 4 SLOTS — **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
@@ -62,7 +62,7 @@
 - **Type:** `Bug / Electric` (Verified Turn 231 PokéDex & Turn 235 Summary)
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
-- **Held Item:** None (`Oran Berry` stored in Bag so `Incinerate` cannot burn it)
+- **Held Item:** `Magnet` (+20% Electric-type move power; found on `SS Rumwagon` stern gallery `(29, 36)` & equipped Turn 4202!)
 - **Stats (Lv29 `Galvantula`, Verified Turn 4157):** HP 83/83 | Atk 53 | Def 44 | SpA 64 | SpD 46 | Spe 72
 - **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
