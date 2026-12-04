@@ -121,4 +121,6 @@
     - **Gym Layout & Studio Cutscene (`Verified Turns 3987–3995`):** No indoor Gym Trainers (the 3 hidden `Camera Crew` trainers around Mandrake City were the Gym prerequisite!). Walking north past `(4, 11)` triggers Chef **Augustus**'s TV kitchen studio cutscene (`(5, 7) -> (6, 4)`) and launches directly into the Leader battle (with custom live-show battle flavor text like `"Cameras rolling! Action!"`, `"<X> smiles for the camera!"`, `"The smell of sauteed aromatics lingers."`, `"Augustus leers over at his producer."`).
     - **Leader `Augustus` (`4 Pokémon`, `In Progress Turn 3995+`):**
       1. `Slurpuff` ♀ Lv26 (`Fairy`, Ultra Ball, Held: `Chesto Berry`, Moves: `Bibbidi Bop` [Fairy], `Substitute`, `Rest` — defeated `Turn 4002` by `Seraph`'s `Acid Spray`).
-      2. `Madame` ♂ Lv30 (`Farfetch'd` swan evo, `Normal/Flying` or `Fairy/Flying`, `Aerial Ace`).
+      2. `Madame` ♂ Lv30 (`Farfetch'd` swan evo, `Normal/Flying`, Held: `Sitrus Berry` [note: `Unnerve` blocks Berries while active, but if the `Unnerve` holder faints, the foe immediately consumes its `Sitrus Berry` before your next Pokémon enters, `Verified Turn 4007`!], Moves: `Aerial Ace`, `Fury Attack` — defeated `Turn 4011` by `Electra`'s `Electroweb` + `Athena`'s `Chatter`).
+      3. `Mollusweet` ♀ Lv28 (`Sweeshell` evo, `Bug/Fairy`, Ultra Ball, Moves: `DrainingKiss`, `Infestation` — defeated `Turn 4020` by `Seraph`'s `Acid Spray` + `Flame Burst`).
+      4. `Swalot` ♂ Lv27 (`Poison`, Dusk/Friend Ball — Augustus's "secret ingredient").
