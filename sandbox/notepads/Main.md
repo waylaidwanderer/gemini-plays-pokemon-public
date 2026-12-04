@@ -85,3 +85,4 @@
 - `Locations/StardustDunes.md`: Stardust Dunes (pink stardust desert, Natu, Rock Smash boulders) & Glittering Grotto dark crystal cavern.
 - `Locations/Route11.md`: Multi-tiered desert canyon bridges, Bikers, desert rest camper, hidden cave, and Overgrown Oasis (Good Rod).
 - `Locations/Route12.md`: Cactus Canyon heading north from Overgrown Oasis straight to Mandrake City.
+- `Locations/MandrakeCity.md`: Multi-tiered coastal film city — Pokémon Center (free Move Relearner & Name Rater), Department Store, Battle Chalét, and Socialite Society.
