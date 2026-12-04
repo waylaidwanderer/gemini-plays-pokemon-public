@@ -229,7 +229,10 @@
   - **3F - Entertainment:** Video game clerk `(12, 10)` gives **FREE `TM19 (Counter)`** after declining his 3 pre-order pitches! Lower clerk `(13, 12)` notes TMs are no longer sold commercially ("find old TM discs laying around in caves").
   - **4F - Furniture:** Secret Base furniture; left stairs `(3, 2)` lead up to 5F.
   - **5F - Rooftop Common:** Vending machines `(8..9, 5)` sell `Fresh Water (₽500)`, `Sarsaparilla (₽700)`, `Lemonade (₽900)` (stored in **Items Pocket**!). Shady salesman `(8, 6)` offers a Secret Base vending machine for `₽10,000`. *(Descend to 4F by stepping `Right` from `(4, 3)`!)*
-- **Cameramen:** `(27, 39)` behind wave stand near Pokémon Center; `(25, 22)` on mid-terrace below Department Store.
+- **Cameramen:** `(27, 39)` behind wave stand near Pokémon Center; `(25, 22)` on mid-terrace below Department Store; `(52, 28)` overlooking Mandrake Beach.
+- **Pogotropica Tanning Salon & Cafe (`(41, 24)`, sign `(38, 24)`):** Mid-tier eastern plaza (has Pogonuva emblem; check inside!).
+- **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
+  - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts** (white sand mounds scattered along Mandrake Beach, e.g. `(60, 37)` & `(64, 46)`!).
 
 
 <hr>
