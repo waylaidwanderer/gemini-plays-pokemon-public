@@ -21,7 +21,10 @@
   - `(27, 39)` behind wave stand near Pokémon Center (unbattled).
   - `(25, 22)` on mid-terrace below Department Store (unbattled).
   - `(52, 28)` overlooking Mandrake Beach — **Camera Crew Bobby** (defeated turn 4386, `+₽1,050` w/ Amulet Coin): `Sweeshell ♀ Lv. 26` (Ice-type cone snail, weak to Rock), `Togetic ♂ Lv. 25` (Fairy/Flying, `Yawn, Metronome [North Wind]`). Says he was supposed to film Astra on the beach, and mentions "some girl's Pokémon threw sand in my lens... she's taking a nap somewhere around here."
-- **Pogotropica Tanning Salon & Cafe (`(41, 24)`, sign `(38, 24)`):** Mid-tier eastern plaza (has Pogonuva emblem; check inside!).
+- **Pogotropica Tanning Salon & Cafe (`(41, 24)`, sign `(38, 24)`):**
+  - Receptionist offers Pokémon grooming (friendship).
+  - Sunburned patron in tanning room `(5, 11)` gives free **`Burn Heal`**.
+  - Chief hairdresser `(11, 12)` reveals **Mandrake City's Gym Leader is Augustus** (receives misdirected shipments of flour, frying oil, and chocolate dipping intended for Mandrake's Gym!) and offers custom "choco-mousse styling" for **Swirlix or Slurpuff**.
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
   - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
   - **Shoal Salts collected (3/5):** `(64, 46)`, `(60, 37)`, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
