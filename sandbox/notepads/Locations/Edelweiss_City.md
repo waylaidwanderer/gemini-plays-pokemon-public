@@ -18,6 +18,7 @@
 - **Apartment Building F `(42, 20)` (`Explored Turns 4560–4571`):** Stairwells warp by stepping `Right` into the stairs from the upper row of the white landing mat (`1F (1, 1) -> Right -> 2F (3, 15)`).
   - **1F Postboard `(5, 2)`:** *"Looking for a desert explorer to help solve moving-structure mystery. Look for me in Building D to the right of the staircase. I'm a Spelunker on the 3rd floor!"* (`Totem Ontomb` sidequest!).
   - **2F `(13, 14)`:** Two gangsters (`"Cactuswhacker"` gag).
+  - **3F `(5, 25)` (`CLEARED Turns 4574–4587`):** Mom & daughter trapped on their dining table by a wild **`Gooslett` ♀ Lv15** hiding under the left side of the bed `(1, 4)` (`caught as Rikki`); rescuing them awards **`TM05` (`Roar`)**!
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
 - **El Desperado Casino `(31, 44)` (`Verified Turn 1343`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **Southeast Gatehouse Exit `(66, 49)` -> `(4, 2)` (`Monty & Willow Ambush Multi-Battle — CLEARED Turn 1425`):** After registering Monty & Willow in PokéNav outside the Inn, stepping to `(63, 46)` sends **Monty** inside `(66, 49)`. Entering `(66, 49)` triggers a **Partner Multi-Battle (`Iris [3 PKMN] + Monty vs Rival Willow [5 PKMN]`)**:
