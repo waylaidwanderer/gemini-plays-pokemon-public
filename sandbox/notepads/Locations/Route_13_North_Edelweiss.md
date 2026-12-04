@@ -15,6 +15,9 @@
   - Day Care Lady `(2, 2)` + PC `(4, 3)` inside (`Verified Turns 4262–4268`).
   - Pokémon Breeder inside reveals **Color Variant inheritance**: *"The offspring of two Pokémon in the same evolution family will have a coat color that is like its parents', if they both look similar."* (`Turn 4265`).
   - Day Care Man stands outside at `(122, 18)`.
+- **North Day Care Pond & Apricorn Alcove (`(119..120, 5..18)`):**
+  - `(119, 7)`: **`1x Blk. Apricorn`** (`Harvested Turn 4272`).
+  - Side stairs `(118, 10..12)` lead down to Day Care Pond `(111..117, 5..9)` (`Surf`-gated western shore visible at `(110, 8..10)`, `Verified Turn 4272`).
 
 ## Wild Pokémon (`Route 13`)
 - *(Pending exploration)*
