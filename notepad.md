@@ -109,7 +109,7 @@
 - **Apartment Building F `(42, 20)` (`Explored Turns 4560–4592`):** 4-floor apartment block (`alternating stairwells: 1F (1, 1)->Right <-> 2F (3, 15)->Left, 2F (15, 15)->Right <-> 3F (16, 26)->Right, 3F (3, 26)->Left <-> 4F (2, 38)->Left`).
   - **1F Postboard `(5, 2)`:** *"Looking for a desert explorer to help solve moving-structure mystery. Look for me in Building D to the right of the staircase. I'm a Spelunker on the 3rd floor!"* (`Totem Ontomb` sidequest!).
   - **2F `(13, 14)`:** Two gangsters (`"Cactuswhacker"` gag).
-  - **3F `(5, 25)` (`CLEARED Turns 4574–4587`):** Mom & daughter trapped on their dining table by a wild **`Gooslett` ♀ Lv15** hiding under the left side of the bed `(1, 4)` (`caught as Rikki`); rescuing them awards **`TM05` (`Roar`)**!
+  - **3F `(5, 25)` (`CLEARED Turns 4574–4587, Verified Turn 4868`):** Mom & daughter trapped on their dining table by a wild **`Gooslett` ♀ Lv15** hiding under the left side of the bed `(1, 4)` (`caught as Rikki`); rescuing them awards **`TM05` (`Infestation`)**!
   - **4F `(13, 37)`:** Grandmother whose artist daughter moved to **North Edelweiss** and is *"making waves"* in the art world.
 - **Apartment Building D `(47, 8)` (`Explored Turns 4596–4613`):** 3-floor apartment block (`3F west stairs blocked`).
   - **1F Postboard `(5, 2)`:** *"Whichever one of you keeps letting your kid loose with a drumkit... KNOCK it OFF!! Some of us have work tomorrow!"*
@@ -132,7 +132,7 @@
 - **South Street Syndicate Rumor (`Mobster at (45, 45)`, `Turn 4796`):** *"The boss's consigliere is harder to meet wit' than Uncle Luc' himself. Must be tough, runnin' them numbers all day. Fatcat. Ptooey."* (Note south alleyways also branch downward at `x = 38, y = 48..50` and `x = 45, y = 48..50`!)
 - **South Apartment Building N `(43, 44)` (`Explored & CLEARED Turns 4796–4817`):** 4-story apartment block.
   - **1F Postboard `(5, 2)`:** *"New to the area, looking for friends! Love the movies, good food, and music. Not looking to participate in any organized crime. -Robin Banks 555-2356"*
-  - **2F West `(5, 14)` (`CLEARED Turn 4801`):** Four Syndicate mobsters celebrating their *"get-rich-quick-scheme"*; mobster `(20, 19)` gifts **`TM02`**!
+  - **2F West `(5, 14)` (`CLEARED Turn 4801, Verified Turn 4868`):** Four Syndicate mobsters celebrating their *"get-rich-quick-scheme"*; mobster `(20, 19)` gifts **`TM02` (`Pay Day`)**!
   - **2F East `(13, 14)`:** Two philosophical Syndicate mobsters (`3F East boarded up`).
   - **3F West `(5, 25)`:** Retired city trade manager, ambitious kid, and grandfather `(23, 5)` who reveals Speedwell sends crystals to **jewelers in BOTH North and South Edelweiss** (`important for our Star Pieces / Stardust!`).
   - **4F East `(13, 37)` & 4F West `(5, 37)`:** Evolution-tip apartments (`Nosepass` evolves at **Mt. Thunder**; `Poliwhirl` evolves with `King's Rock`; **`Ayotoglo`** evolves via a *"glowing rock"*; evolution stones are prizes at the downtown casino or found in caves).
