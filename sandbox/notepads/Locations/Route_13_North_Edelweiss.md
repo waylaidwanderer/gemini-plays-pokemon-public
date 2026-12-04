@@ -14,5 +14,7 @@
 - *(Pending exploration)*
 
 ## Trainers (`Route 13`)
-- **School Kid Emily `(147, 27)`** (facing South above tall grass — `Defeated Turn 4235`):
+- **School Kid Emily `(147, 27)`** (facing South above tall grass — `Defeated Turn 4235`, `¥336` w/ `Amulet Coin`):
   - `Clairvynx` ♀ Lv28 (`Psychic / Fairy` — used `Psyshock` & `Disarm Voice`, took `1x` neutral damage from Bug-type `Signal Beam`; `564` EXP w/ `"Everybody got their fair share!"`).
+- **School Kid Malcolm `(147, 32)`** (facing North into tall grass opposite his sister Emily — `Defeated Turn 4247`):
+  - `Coppeshu` ♂ Lv28 (**`Water / Steel`** — evolved form of Monty's starter `Mishimizu`! Used `Iron Head` & `Hone Claws`, OHKO'd by `Electra`'s `2x` Super-Effective `Magnet`-boosted `Electroweb`; `568` EXP w/ `"Everybody got their fair share!"`, proving Badge #4 soft cap is `> Lv31`!).
