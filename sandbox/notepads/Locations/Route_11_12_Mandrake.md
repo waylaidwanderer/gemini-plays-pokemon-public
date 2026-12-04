@@ -106,12 +106,12 @@
         - **East Exit `(54, 8)` (`Verified Turn 4087`):** Warps outside to **`Runaground` `(14, 20)`** (`doorway at (14, 19)`), a hidden pirate lagoon with shipwreck **`SS Rumwagon`**.
       - **`Runaground` & `SS Rumwagon` (`Explored Turns 4087–4110+`):**
         - **Upper & Lower Cove (`Turns 4088–4098`):** Friendly bearded pirate crew (`(15, 24..25)` explains their anti-social female Captain steered too close to shore drunk at high tide and stranded the `SS Rumwagon`; stairs `(12, 28)` lead down to `(9, 30)` & `(15..16, 30)`, who spotted a young girl stowaway climb aboard).
-        - **Diagonal Gangplank Entry (`Verified Turn 4098`):** Step **`Right` from `(18, 33)`** (`(18, 33) -> (19, 32) -> ... -> (25, 26) -> (26, 26)`, 8 `Right` presses total) up onto the Main Deck of the `SS Rumwagon` (a giant tree grows through the center of the deck!).
-        - **Deck Doors & Crew (`Turns 4099–4110`):**
-          - Starboard Deck Pirate `(32, 26)` wishes he could teach his Pokémon `Surf` to venture out to sea (`Turn 4101`).
-          - **Port Forecastle Door `(27, 21) <-> (28, 16)` (`Turns 4100, 4102–4103`):** Spawns at `(28, 17)` above Pirate `(28, 19)` (crow's nest separates left forecastle from right forecastle stairs `(32, 16)` & prow `(30, 12)`).
-          - **Starboard Forecastle Door `(33, 21) -> (29, 31)` (`Turn 4103`):** Warps to Left Poop Deck `(29, 31)` below Door `(29, 30)` and next to Trainer **`Sailor Arms` `(30, 31)`** (who blocks walking east past mizzenmast `(30, 32)` to Right Poop Deck Door `(31, 30)`; stowaway girl is visible below on the stern gallery at **`(33, 35)`** next to door `(31, 35)`!).
-          - **Trainer `Sailor Arms` `(30, 31)` (`3 Pokémon` ["Five cannonballs" = `1 + 3 + 1`], `Defeated Turns 4104–4115`):** `Boomboom` Lv23 (`Aftermath`, `Flame Burst`), `Boombomb` Lv25 (`3-bomb skull trio evo`), `Boomboom` Lv24.
+        - **Diagonal Gangplank Entry (`Verified Turns 4098, 4119–4121`):** 3-tile-wide fenced overhead wooden bridge (`cannot drop off onto eastern sand`). Step **`Right` from `(18, 33)`** (`(18, 33) -> (19, 32) -> ... -> (25, 26) -> (26, 26)`, 8 `Right` presses total) up onto the Main Deck of the `SS Rumwagon` (a giant tree grows through the center of the deck!).
+        - **Deck Doors & Crew (`Turns 4099–4118`):**
+          - Starboard Deck Pirate `(32, 26)` wishes he could teach his Pokémon `Surf` to venture out to sea (`Turn 4101`); crate `(32, 22)` & plank shadow `(32, 23)` are non-interactive (`Turn 4118`).
+          - **Port Forecastle Door `(27, 21) <-> (28, 16)` (`Turns 4100, 4102–4103`):** 2-way warp spawning at `(28, 17)` above Pirate `(28, 19)`.
+          - **Starboard Forecastle Door `(33, 21) <-> (29, 30)` (`Turns 4103, 4117`):** 2-way warp between Starboard Bow `(33, 22)` and Left Poop Deck `(29, 31)` next to Trainer **`Sailor Arms` `(30, 31)`** (`stowaway girl visible below on stern gallery at (33, 35) next to door (31, 35)`).
+          - **Trainer `Sailor Arms` `(30, 31)` (`3 Pokémon` ["Five cannonballs" = `1 + 3 + 1`], `Defeated Turns 4104–4116`, `¥864` w/ `Amulet Coin`):** `Boomboom` Lv23 (`Aftermath` deals `1/4` Max HP on contact KOs — finish low-HP `Boomboom`s with non-contact Special moves like `Chatter` to avoid recoil!, `Flame Burst`), `Boombomb` Lv25 (`3-bomb skull trio evo`), `Boomboom` Lv24.
   - **Snowbird Villa `(44, 16)` (`Upper Terrace`, `Visited Turns 3900–3904`):** Housekeeper maid reveals **Edelweiss City has a Gold Shop** (`save all Nuggets & Star Pieces to sell there!`).
   - **Mandrake Department Store (`Doors (28, 16)` & `(33, 16)`, `Visited Turns 3906+`):**
     - **1F (`Lobby`):** Receptionist `(8, 9)`, Directory `(12, 5)`, Elevator `(6, 1)`, Stairs `(9, 2)`.
