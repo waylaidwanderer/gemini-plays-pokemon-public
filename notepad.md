@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), explored **Speedwell** (`15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`**, swept **`La Casa de Lucha`** for `SafetyGoggles`, defeated **`Outlaw El Exiliado`** for `¥4,840`, obtained **`Amulet Coin`**), defeated **Monty** on **Route 10** (`HM05 Rock Smash`), unlocked & defeated **Gym Leader Santana** first try in **Hollow Canyon** (`Turns 3008–3042`) for **Badge #2 (`Standoff Badge`)**, **`TM26 Bulldoze`**, & **`Rock Smash`** field usage, defeated **`Lisa Hatfield`** & **Rival `Willow`** (`Turns 3061–3128`), cleared **Route 11** (`TM39 Cragalanche`, `Numel Tambora`, `Athena -> Acolith` Lv25 & `Electra -> Galvantula` Lv25 w/ `Sticky Web`, rested at **Otto's Camp** `(69, 11)`), crossed **Oasis Cave**, explored **Overgrown Oasis** (`obtained **`Good Rod`** at `(22, 11)` on Turn 3351!`), traversed **Route 12** (`caught `#036 Poliwag` **`Fibonacci`** in Upper `Oasis Cave`, verified Badge #3 exact soft cap = **`Lv29`**), explored **Mandrake City** (`swept Battle Chalét 3-0 for Star Piece, completed Pyukumuku beach cleanup for TM25 Purify, obtained Soothe Bell + 3rd Star Piece, unlocked Mandrake Gym by defeating all 3 hidden Camera Crew trainers`), and defeated **Gym Leader Augustus** first try (`Turns 3995–4041`) for **Badge #3 (`Sunny-Side-Up Badge`)**, **`TM35 Baton Pass`**, & **`Television`** trophy!
+- **Progression:** Defeated **Catsear City Gym Leader Bastion** (`Turn 607`), cleared **Routes 4–7** & **Route 6 Abandoned Factory** (`HM01 Cut` + `Old Rod`), explored **South Edelweiss City** (`Bicycle`, defeated **Willow**), crossed **Routes 8 & 9** (`Totem Boss Ontomb` Lv20 defeated `Turn 1725`), explored **Speedwell** (`15` Apricorn Balls crafted at Karl's, Boot Hill `Z`-cadence puzzle solved for `Catrina`, `Psyche` evolved into **`Serenight`**, swept **`La Casa de Lucha`** for `SafetyGoggles`, defeated **`Outlaw El Exiliado`** for `¥4,840`, obtained **`Amulet Coin`**), defeated **Monty** on **Route 10** (`HM05 Rock Smash`), unlocked & defeated **Gym Leader Santana** first try in **Hollow Canyon** (`Turns 3008–3042`) for **Badge #2 (`Standoff Badge`)**, **`TM26 Bulldoze`**, & **`Rock Smash`** field usage, defeated **`Lisa Hatfield`** & **Rival `Willow`** (`Turns 3061–3128`), cleared **Route 11** (`TM39 Cragalanche`, `Numel Tambora`, `Athena -> Acolith` Lv25 & `Electra -> Galvantula` Lv25 w/ `Sticky Web`, rested at **Otto's Camp** `(69, 11)`), crossed **Oasis Cave**, explored **Overgrown Oasis** (`obtained **`Good Rod`** at `(22, 11)` on Turn 3351!`), traversed **Route 12** (`caught `#036 Poliwag` **`Fibonacci`** in Upper `Oasis Cave`, verified Badge #3 exact soft cap = **`Lv29`**), explored **Mandrake City** (`swept Battle Chalét 3-0 for Star Piece, completed Pyukumuku beach cleanup for TM25 Purify, obtained Soothe Bell + 3rd Star Piece, unlocked Mandrake Gym by defeating all 3 hidden Camera Crew trainers`), defeated **Gym Leader Augustus** first try (`Turns 3995–4041`) for **Badge #3 (`Sunny-Side-Up Badge`)**, **`TM35 Baton Pass`**, & **`Television`** trophy, cleared **Runaground & SS Rumwagon** (`caught `#160 Shellos` **`Tethys`**, defeated **`Cap'n Zander`** first try on `Turn 4191`, obtained **`Magnet`**), and entered **Route 13** (`Turn 4222`) en route to **North Edelweiss & Edelweiss Labs**!
 - **Badges:** 3 (`Superhot Badge` — Bastion, Catsear City; `Standoff Badge` — Santana, Speedwell / Hollow Canyon; `Sunny-Side-Up Badge` — Augustus, Mandrake City)
 - **HM / Bike / Secret Backtrack Registry:**
   - `Cut` (**`HM01 Cut` + Badge #1 UNLOCKED!** Pokémon that learned an HM once keep field usage even after forgetting it, `Turn 1119`): Secret Webbed Woods `(8, 30)` west pond (`Route 6 (9, 44)` & `(4, 3)` cleared!).
@@ -30,6 +30,7 @@
 - [Edelweiss City](Locations/Edelweiss_City.md) — South & North Edelweiss City layout, NPCs, Willow Multi-Battle, and Edelweiss Labs hooks.
 - [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2), Route 10, Stardust Dunes, & Glittering Grotto.
 - [Routes 11 & 12 / Oasis & Mandrake City](Locations/Route_11_12_Mandrake.md) — Southern Deep Canyon, Oasis Cave, Overgrown Oasis, Route 12, Runaground, & Mandrake City (Gym #3).
+- [Route 13 (Mandrake to North Edelweiss)](Locations/Route_13_North_Edelweiss.md) — Coastal highway west of Mandrake City leading to North Edelweiss & Edelweiss Labs.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -307,6 +308,26 @@
       3. `Mollusweet` ♀ Lv28 (`Sweeshell` evo, `Bug/Fairy`, Ultra Ball, Moves: `DrainingKiss`, `Infestation` — defeated `Turn 4020` by `Seraph`'s `Acid Spray` + `Flame Burst`).
       4. `Swalot` ♂ Lv27 (`Poison`, Dusk/Friend Ball, Held: `Quick Claw`, Moves: `Amnesia`, `Protect`, `Sludge` — defeated `Turn 4032` by `Seraph`'s `Glare` + `Athena`'s `Dig` & `Pluck`).
     - **Gym Rewards (`Turns 4033–4041`):** **`¥4,500`** prize (`w/ Amulet Coin` -> `¥13,907` cash!) + **`TM35 Baton Pass`** on camera (`Turn 4035`), then **MUST speak to Augustus `(7, 4)` a second time off-camera (`Turns 4039–4041`)** to receive **Badge #3 (`Sunny-Side-Up Badge`)**, Secret Base decoration **`Television`**, & PokéNav registration!
+
+
+<hr>
+
+<h1><code>Locations/Route_13_North_Edelweiss</code></h1>
+
+# Route 13 — Coastal Highway (Mandrake City to North Edelweiss)
+
+## Overview & Map Connections
+- **East Connection (`Mandrake City`):** `Mandrake City (0, 35..38) <-> Route 13 (159, 23..26)` (`y_offset = -12`; unlocked after defeating Mandrake Gym Leader Augustus, `Verified Turn 4222`).
+- **East Signpost (`(156, 23)`):** `"- Route 13 - Mandrake Side -"` (`Turn 4222`, reading Page 2 in progress).
+
+## Items, Berries & Landmarks
+- **East Entrance Berry Patch (`(150..152, 21)`):** Three Berry trees visible northwest of the eastern signpost (`Turn 4222`).
+
+## Wild Pokémon (`Route 13`)
+- *(Pending exploration)*
+
+## Trainers (`Route 13`)
+- *(Pending exploration)*
 
 
 <hr>
