@@ -113,6 +113,10 @@
       - **1F Postboard `(5, 2)`:** *"Got nuggets you wanna turn into cash? Cash you wanna launder into nuggets? We're a one stop shop: CASH4GOLD"*
       - **2F West `(5, 14)` (`DEFEATED Turn 4669`):** **Gangster Sal `(6, 47)`** challenges on conversation (`1 Pokémon — Balluna ♂ Lv17 [Water / Fairy, Water Gun, resists Bug Bite, weak to Electroweb], prize ¥476`; mentions *"Clown College, in Cascade City"*!). 2F East `(13, 14)` & 3F East `(13, 25)` boarded up; 4F stairs collapsed.
       - **3F West `(5, 25)` (`CLEARED Turn 4681`):** Homesick Gym challenger `(5, 46)` gifts **`TM08` (`Endure`)**!
+    - **Building G `(31, 8)` (`Explored Turns 4683–4718`):**
+      - **1F Postboard `(5, 2)`:** *"Yo momma don't live here! Flush the toilet!!!"* Elderly man `(16, 4)` mentions *"The speakeasy in the corner of town got pinched a few weeks ago."*
+      - **2F West `(5, 14)` (`Syndicate Poker Safehouse — Unlocked Turn 4691`):** Guard `(6, 15)` unlocks the door once we've overheard the `"Cactuswhacker"` password in Building F 2F; 11 gangsters inside playing poker & cooking burgers (`one jokes about laundering money via art, linking to North Edelweiss`).
+      - **2F East `(13, 14)`:** Former Pokémon Researcher father `(8, 30)` recalls seeing *"a rocky quadruped so huge it was growing trees on its own"*.
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
 - **El Desperado Casino `(31, 44)` (`Verified Turn 1343`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **Southeast Gatehouse Exit `(66, 49)` -> `(4, 2)` (`Monty & Willow Ambush Multi-Battle — CLEARED Turn 1425`):** After registering Monty & Willow in PokéNav outside the Inn, stepping to `(63, 46)` sends **Monty** inside `(66, 49)`. Entering `(66, 49)` triggers a **Partner Multi-Battle (`Iris [3 PKMN] + Monty vs Rival Willow [5 PKMN]`)**:
