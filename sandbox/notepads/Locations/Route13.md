@@ -26,7 +26,12 @@
     - **`Roggenrola` (Rock):** Lv. 24 (already owned as `Rhea` in Box 1).
 - **Trainers & Events:**
   - Patrolling trainer spotted on upper ledge `y=14` around `(54, 14)` (bypassed via lower shore `y=19`).
-  - **Rival Willow Cutscene:** Triggered stepping onto `(35, 20)` (Turn 4764, `"Wee-woo, wee-woo!"`). Currently in progress.
+  - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"`):**
+    - 5-Pokémon team (SET-mode-style auto send-out):
+      1. `Sinisign ♂ Lv. 27` (Poison/Dark; `Payback` — Caspian `Iron Head`/Shellie `Mud Bomb` beat it cleanly).
+      2. `Scrafty ♀ Lv. 28` (Dark/Fighting, **Moxie**; `Brick Break, Feint Attack, Swagger` — **Ares Lv. 29 is FASTER** and crushes it with STAB 2x SE `Brick Break`! Also Orpheus `Unnerve + Chatter` / Electra `Thunder Wave`!).
+      3. `Mokaboom ♀ Lv. 30` (evolved Crackliss; `Flame Burst` — Shellie Water/Ground walls & crushes it!).
+      4. & 5. Unseen yet (blacked out on Turn 4828 after entering bruised + 4 consecutive Swagger confusion self-hits; regrouping at Mandrake Center + restocking at Dept Store for rematch!).
 
 ## Verified UI / Mechanic Workarounds
 - **Bag 2x3 Submenu Layout (Verified Turn 4666):** Row 0: `Use` (left) | `Register` (right); Row 1: **`Toss` (left)** | **`Give` (right)**. Always press **`Right, Down, A`** to Give an item (NEVER `Down, A`, which selects Toss!).

@@ -19,7 +19,7 @@
 - **Caspian** (Coppeshu ♂, #008, Lv. 29, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 81, Atk 56, Def 48, SpA 46, SpD 50, Spe 64 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Gastrodon ♀, #161, Lv. 31, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 115, Atk 63, Def 57, SpA 69, SpD 62, Spe 37 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
-- **Ares** (Scrafty ♂, #051, Lv. 28, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | HP: 76 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
+- **Ares** (Scrafty ♂, #051, Lv. 29, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | Stats: HP 78, Atk 65, Def 78, SpA 39, SpD 73, Spe 43 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 27, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 75, Atk 50, Def 33, SpA 50, SpD 36, Spe 48 | Moves: Incinerate, Fire Fang, Charm, Bite.
 - **Electra** (Galvantula ♀, #020, Lv. 28, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 80, Atk 57, Def 42, SpA 64, SpD 41, Spe 70 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
@@ -402,7 +402,12 @@
     - **`Roggenrola` (Rock):** Lv. 24 (already owned as `Rhea` in Box 1).
 - **Trainers & Events:**
   - Patrolling trainer spotted on upper ledge `y=14` around `(54, 14)` (bypassed via lower shore `y=19`).
-  - **Rival Willow Cutscene:** Triggered stepping onto `(35, 20)` (Turn 4764, `"Wee-woo, wee-woo!"`). Currently in progress.
+  - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"`):**
+    - 5-Pokémon team (SET-mode-style auto send-out):
+      1. `Sinisign ♂ Lv. 27` (Poison/Dark; `Payback` — Caspian `Iron Head`/Shellie `Mud Bomb` beat it cleanly).
+      2. `Scrafty ♀ Lv. 28` (Dark/Fighting, **Moxie**; `Brick Break, Feint Attack, Swagger` — **Ares Lv. 29 is FASTER** and crushes it with STAB 2x SE `Brick Break`! Also Orpheus `Unnerve + Chatter` / Electra `Thunder Wave`!).
+      3. `Mokaboom ♀ Lv. 30` (evolved Crackliss; `Flame Burst` — Shellie Water/Ground walls & crushes it!).
+      4. & 5. Unseen yet (blacked out on Turn 4828 after entering bruised + 4 consecutive Swagger confusion self-hits; regrouping at Mandrake Center + restocking at Dept Store for rematch!).
 
 ## Verified UI / Mechanic Workarounds
 - **Bag 2x3 Submenu Layout (Verified Turn 4666):** Row 0: `Use` (left) | `Register` (right); Row 1: **`Toss` (left)** | **`Give` (right)**. Always press **`Right, Down, A`** to Give an item (NEVER `Down, A`, which selects Toss!).
