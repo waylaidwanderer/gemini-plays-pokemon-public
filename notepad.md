@@ -658,6 +658,7 @@
 
 ## Route 8 — Overview & Connections
 - **North Gatehouse Entrance (`(30, 6) -> (30, 7)`, Verified Turn 1435):** Exits south from **South Edelweiss Southeast Gatehouse `(4, 18)`**. Clear sunny weather.
+  - **Verified Northbound Return Path Across Upper `Route 8` (`(44, 52) -> (30, 6)`, `Turns 4534–4541`):** Jump west ledge `(40, 52) -> (39, 52)` -> stairs `(36..37, 47) -> (36, 41) -> (26, 40) -> (16, 40)` -> stairs `(15..16, 38) -> (16, 34) -> (31, 34)` -> stairs `(31..32, 29) -> (31, 25)` -> side-stairs `(28, 25) -> (27, 25) -> (14, 24)` -> stairs `(13..14, 22) -> (14, 20) -> (32, 19)` -> stairs `(32..33, 17) -> (32, 15) -> (21, 15) -> (21, 10) -> (30, 10) -> (30, 6)` -> SE Gatehouse `(4, 18 -> 4, 2)` -> `South Edelweiss (66, 49)`.
 - **Northwest Seamless Border (`Route 7 (48..49, 45) <-> Route 8 (1..2, 0)`, Verified Turns 1235–1238):** Western canyon/stairs connect up to southern Route 7 waterfall trail.
 - **Landmarks, Trainers, Items, & Wild Encounters (Exploration In Progress):**
   - **Entrance Signpost `(32, 7)` (`Verified Turn 1436`):** `-Routes 8 & 9- Caravan Trail`.
