@@ -19,6 +19,11 @@
   - **1F Postboard `(5, 2)`:** *"Looking for a desert explorer to help solve moving-structure mystery. Look for me in Building D to the right of the staircase. I'm a Spelunker on the 3rd floor!"* (`Totem Ontomb` sidequest!).
   - **2F `(13, 14)`:** Two gangsters (`"Cactuswhacker"` gag).
   - **3F `(5, 25)` (`CLEARED Turns 4574–4587`):** Mom & daughter trapped on their dining table by a wild **`Gooslett` ♀ Lv15** hiding under the left side of the bed `(1, 4)` (`caught as Rikki`); rescuing them awards **`TM05` (`Roar`)**!
+  - **4F `(13, 37)`:** Grandmother whose artist daughter moved to **North Edelweiss** and is *"making waves"* in the art world.
+- **Apartment Building D `(47, 8)` (`Explored Turns 4596–4607`):**
+  - **1F Postboard `(5, 2)`:** *"Whichever one of you keeps letting your kid loose with a drumkit... KNOCK it OFF!! Some of us have work tomorrow!"*
+  - **3F East `(13, 25)`:** Lonely father offers an **In-Game Trade: dog Pokémon for his `Clefairy`**.
+  - **3F West `(5, 25)` (`CLEARED Turns 4602–4607`):** Three Spelunkers/Ruin Maniacs; reporting our victory over **Totem `Ontomb`** to Spelunker `(9, 34)` awards Key Item **`Itemfinder`**!
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
 - **El Desperado Casino `(31, 44)` (`Verified Turn 1343`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **Southeast Gatehouse Exit `(66, 49)` -> `(4, 2)` (`Monty & Willow Ambush Multi-Battle — CLEARED Turn 1425`):** After registering Monty & Willow in PokéNav outside the Inn, stepping to `(63, 46)` sends **Monty** inside `(66, 49)`. Entering `(66, 49)` triggers a **Partner Multi-Battle (`Iris [3 PKMN] + Monty vs Rival Willow [5 PKMN]`)**:
