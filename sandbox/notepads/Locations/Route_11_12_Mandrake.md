@@ -111,7 +111,7 @@
           - Starboard Deck Pirate `(32, 26)` wishes he could teach his Pokémon `Surf` to venture out to sea (`Turn 4101`).
           - **Port Forecastle Door `(27, 21) <-> (28, 16)` (`Turns 4100, 4102–4103`):** Spawns at `(28, 17)` above Pirate `(28, 19)` (crow's nest separates left forecastle from right forecastle stairs `(32, 16)` & prow `(30, 12)`).
           - **Starboard Forecastle Door `(33, 21) -> (29, 31)` (`Turn 4103`):** Warps to Left Poop Deck `(29, 31)` below Door `(29, 30)` and next to Trainer **`Sailor Arms` `(30, 31)`** (who blocks walking east past mizzenmast `(30, 32)` to Right Poop Deck Door `(31, 30)`; stowaway girl is visible below on the stern gallery at **`(33, 35)`** next to door `(31, 35)`!).
-          - **Trainer `Sailor Arms` `(30, 31)` (`2 Pokémon` ["Five cannonballs"], `Defeated Turns 4104–4110`):** `Boomboom` Lv23 (`Aftermath`, `Flame Burst`) + `Boombomb` Lv25 (`4-bomb skull pyramid evo`).
+          - **Trainer `Sailor Arms` `(30, 31)` (`3 Pokémon` ["Five cannonballs" = `1 + 3 + 1`], `Defeated Turns 4104–4115`):** `Boomboom` Lv23 (`Aftermath`, `Flame Burst`), `Boombomb` Lv25 (`3-bomb skull trio evo`), `Boomboom` Lv24.
   - **Snowbird Villa `(44, 16)` (`Upper Terrace`, `Visited Turns 3900–3904`):** Housekeeper maid reveals **Edelweiss City has a Gold Shop** (`save all Nuggets & Star Pieces to sell there!`).
   - **Mandrake Department Store (`Doors (28, 16)` & `(33, 16)`, `Visited Turns 3906+`):**
     - **1F (`Lobby`):** Receptionist `(8, 9)`, Directory `(12, 5)`, Elevator `(6, 1)`, Stairs `(9, 2)`.

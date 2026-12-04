@@ -270,7 +270,7 @@
           - Starboard Deck Pirate `(32, 26)` wishes he could teach his Pokémon `Surf` to venture out to sea (`Turn 4101`).
           - **Port Forecastle Door `(27, 21) <-> (28, 16)` (`Turns 4100, 4102–4103`):** Spawns at `(28, 17)` above Pirate `(28, 19)` (crow's nest separates left forecastle from right forecastle stairs `(32, 16)` & prow `(30, 12)`).
           - **Starboard Forecastle Door `(33, 21) -> (29, 31)` (`Turn 4103`):** Warps to Left Poop Deck `(29, 31)` below Door `(29, 30)` and next to Trainer **`Sailor Arms` `(30, 31)`** (who blocks walking east past mizzenmast `(30, 32)` to Right Poop Deck Door `(31, 30)`; stowaway girl is visible below on the stern gallery at **`(33, 35)`** next to door `(31, 35)`!).
-          - **Trainer `Sailor Arms` `(30, 31)` (`2 Pokémon` ["Five cannonballs"], `Defeated Turns 4104–4110`):** `Boomboom` Lv23 (`Aftermath`, `Flame Burst`) + `Boombomb` Lv25 (`4-bomb skull pyramid evo`).
+          - **Trainer `Sailor Arms` `(30, 31)` (`3 Pokémon` ["Five cannonballs" = `1 + 3 + 1`], `Defeated Turns 4104–4115`):** `Boomboom` Lv23 (`Aftermath`, `Flame Burst`), `Boombomb` Lv25 (`3-bomb skull trio evo`), `Boomboom` Lv24.
   - **Snowbird Villa `(44, 16)` (`Upper Terrace`, `Visited Turns 3900–3904`):** Housekeeper maid reveals **Edelweiss City has a Gold Shop** (`save all Nuggets & Star Pieces to sell there!`).
   - **Mandrake Department Store (`Doors (28, 16)` & `(33, 16)`, `Visited Turns 3906+`):**
     - **1F (`Lobby`):** Receptionist `(8, 9)`, Directory `(12, 5)`, Elevator `(6, 1)`, Stairs `(9, 2)`.
@@ -912,7 +912,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv29 `Acolith`, Verified Turn 4013):** HP 93/93 | Atk 43 | Def 61 | SpA 58 | SpD 63 | Spe 47
+- **Stats (Lv30 `Acolith`, Verified Turn 4115):** HP 96/96 | Atk 44 | Def 63 | SpA 60 | SpD 65 | Spe 48
 - **Current Moves (FULL 4 SLOTS — `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `37 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
