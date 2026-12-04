@@ -123,6 +123,7 @@
 - **Tethys — Shellos (♀, Lv23, `#160` Sea Slug Pokémon):** **`Water`** (`1'00"`, `13.9 lbs.`, golden-orange variant; caught first ball in a `Dusk Ball` after `Sleep Powder` inside the Low-Tide Route 12 Sea Cave `(23, 68)` on Turns 4066–4075; observed move: `AncientPower`).
 - **Volta — Tynamo (♀, Lv23, `#164` EleFish Pokémon):** **`Electric`** (`0'08"`, `0.7 lbs.`, placed in `Box 2`; PokéDex: *"Though a single Tynamo is barely stronger than a 9-Volt battery, a school of Tynamo can surge an entire city block"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (7, 12)` on Turns 4349–4357; observed move: `Spark`).
 - **Janus — Twinz (♂, Lv27, `#162` Dual Spirit Pokémon):** **`Ghost / Dark`** (`2'00"`, `0.4 lbs.`, placed in `Box 2` — Spaceworld '97 beta Pokémon with 3 immunities [Normal/Fighting/Psychic] and only 1 weakness [Fairy]!; PokéDex: *"Theorized to be a relative of Gastly, Twinz is composed of two inseparable spirits"*; caught first ball at full HP in a `Dusk Ball` inside `Reservoir Tunnel (36, 20)` on Turns 4377–4382!).
+- **Limulus — Xiphoshell (♂, Lv23, `#167` Clubtailed Pokémon):** **`Water / Fighting`** (`3'07"`, `70.3 lbs.`, ~68 HP at Lv23, Ability: **`Anticipation`**, placed in `Box 2` — Original horseshoe-crab/Oni kanabō Fakemon; PokéDex: *"Xiphoshell swims upside-down at a 30-degree angle. Its reversed shell, in motion, invokes the image of an Oni"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (60, 17)` on Turns 4404–4410; observed moves: `Pursuit`, `Razor Shell`).
 
 
 
