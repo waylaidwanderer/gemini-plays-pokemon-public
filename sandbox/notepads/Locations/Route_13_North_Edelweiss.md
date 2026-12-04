@@ -27,5 +27,14 @@
 ## Trainers (`Route 13`)
 - **School Kid Emily `(147, 27)`** (facing South above tall grass — `Defeated Turn 4235`, `¥336` w/ `Amulet Coin`):
   - `Clairvynx` ♀ Lv28 (`Psychic / Fairy` — used `Psyshock` & `Disarm Voice`, took `1x` neutral damage from Bug-type `Signal Beam`; `564` EXP w/ `"Everybody got their fair share!"`).
-- **School Kid Malcolm `(147, 32)`** (facing North into tall grass opposite his sister Emily — `Defeated Turn 4247`):
+- **School Kid Malcolm `(147, 32)`** (facing North into tall grass opposite his sister Emily — `Defeated Turn 4247`, `¥336` w/ `Amulet Coin`):
   - `Coppeshu` ♂ Lv28 (**`Water / Steel`** — evolved form of Monty's starter `Mishimizu`! Used `Iron Head` & `Hone Claws`, OHKO'd by `Electra`'s `2x` Super-Effective `Magnet`-boosted `Electroweb`; `568` EXP w/ `"Everybody got their fair share!"`, proving Badge #4 soft cap is `> Lv31`!).
+
+## Reservoir Tunnel (`Route 13 (95, 20) <-> Reservoir Tunnel (61, 19)`)
+- **Layout & Mechanics:**
+  - Dark rock floor tiles have `0` wild encounters; mossy sand patches leave footprints (`Verified Turns 4284–4289`).
+  - Side stairs `(59, 15)` climb onto upper terrace (`patrolling boy at (52..54, 14)` hints: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it"*, `Turn 4286`); western reservoir lake at `(35..45, 10..18)` awaits `Surf`.
+- **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `Triggered Turn 4289`):**
+  - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"` — in progress `Turns 4292+`):
+    1. `Sinisign` ♂ Lv27 (`Poison / Dark` — used `Payback` & type-changing move; OHKO'd by `Athena`'s `Dig` on `Turn 4295`).
+    2. `Acolith` ♂ Lv26 (`Flying / Ground` — knows `Chatter`).
