@@ -121,7 +121,8 @@
 - **Fibonacci — Poliwag (♂, Lv21, `#036` Tadpole Pokémon):** **`Water`** (`2'00"`, `27.3 lbs.`; caught in a `PokéBall` after `Leech Seed` in Upper `Oasis Cave` `(17, 28)` on Turns 3413–3426!).
 - **Galatea — Pyukumuku (♀, Lv20, `#218` Sea Cucumber Pokémon):** **`Water`** (`1'00"`, `2.6 lbs.`; triggered as sunbathing `Pyukumuku` #5 at `Mandrake Beach (56, 46)` & caught in a `Net Ball` after `Sleep Powder` on Turns 3869–3881!).
 - **Tethys — Shellos (♀, Lv23, `#160` Sea Slug Pokémon):** **`Water`** (`1'00"`, `13.9 lbs.`, golden-orange variant; caught first ball in a `Dusk Ball` after `Sleep Powder` inside the Low-Tide Route 12 Sea Cave `(23, 68)` on Turns 4066–4075; observed move: `AncientPower`).
-- **Volta — Tynamo (♀, Lv23, `#164` EleFish Pokémon):** **`Electric`** (`0'08"`, `0.7 lbs.`; PokéDex: *"Though a single Tynamo is barely stronger than a 9-Volt battery, a school of Tynamo can surge an entire city block"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (7, 12)` on Turns 4349–4357; observed move: `Spark`).
+- **Volta — Tynamo (♀, Lv23, `#164` EleFish Pokémon):** **`Electric`** (`0'08"`, `0.7 lbs.`, placed in `Box 2`; PokéDex: *"Though a single Tynamo is barely stronger than a 9-Volt battery, a school of Tynamo can surge an entire city block"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (7, 12)` on Turns 4349–4357; observed move: `Spark`).
+- **Janus — Twinz (♂, Lv27, `#162` Dual Spirit Pokémon):** **`Ghost / Dark`** (`2'00"`, `0.4 lbs.`, placed in `Box 2` — Spaceworld '97 beta Pokémon with 3 immunities [Normal/Fighting/Psychic] and only 1 weakness [Fairy]!; PokéDex: *"Theorized to be a relative of Gastly, Twinz is composed of two inseparable spirits"*; caught first ball at full HP in a `Dusk Ball` inside `Reservoir Tunnel (36, 20)` on Turns 4377–4382!).
 
 
 

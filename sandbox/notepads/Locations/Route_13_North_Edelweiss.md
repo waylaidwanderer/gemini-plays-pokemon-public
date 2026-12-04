@@ -37,6 +37,7 @@
   - Low cave encounter rate across both dark rock floor and mossy sand patches:
     - `Roggenrola` ♀ Lv24 (`Rock` — already caught `Geode` `#130`; encountered at `(17, 17)` on `Turn 4344`).
     - **`Tynamo` ♀ Lv23** (`Electric`, `#164` EleFish Pokémon — **caught & nicknamed `Volta`** at `(7, 12)` on `Turns 4349–4357`!).
+    - **`Twinz` ♂ Lv27** (`Ghost / Dark`, `#162` Dual Spirit Pokémon — Spaceworld '97 beta relative of Gastly; **caught first ball in a `Dusk Ball` & nicknamed `Janus`** at `(36, 20)` on `Turns 4377–4382`!).
   - Side stairs `(59, 15)` climb onto upper terrace (`patrolling boy at (52..54, 14)` hints: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it"*, `Turn 4286`); western reservoir lake at `(35..45, 10..18)` awaits `Surf`.
 - **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `DEFEATED FIRST TRY Turns 4289–4336`, `¥900` w/ `Amulet Coin`):**
   - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"`; Badge #4 soft cap confirmed **`> Lv32`** since `Lv32 Demeter` still received `"Everybody got their fair share!"` on `Turn 4327`!):
