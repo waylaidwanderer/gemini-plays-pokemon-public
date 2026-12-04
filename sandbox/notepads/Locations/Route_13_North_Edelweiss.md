@@ -12,6 +12,7 @@
   - `(150, 21)`: **`2x Sitrus Berry`** (`Harvested Turn 4226`).
   - `(151, 21)`: **`3x Pinap Berry`** (`Harvested Turn 4226`).
   - `(152, 21)`: **`1x Passho Berry`** (`Harvested Turn 4227`).
+  - Note: `(147, 17..25)` is a solid cliff wall (`Secret Power` vine tree at `(149, 19..20)`), bypassed via stairs `(142..143, 25)` (`avoid (144, 25)` palm frond collision) and the 2-tile tall grass gap `(146..147, 28)` (`Verified Turns 4394–4402`).
 - **Northeast `Rock Smash` Nook (`(146, 16)`):** Smashed boulder at `(146, 16)` -> **`1x Yellow Shard`** (`Turn 4252`; corridor dead-ends against upper cliff at `(146, 13)`, with an upper ridge visible above at `y = 11`).
 - **Fenced Flower Garden (`(120..131, 24..28)`):** Red Item Ball at `(126, 25)` -> **`1x Full Heal`** (`Collected Turn 4257`).
 - **Pokémon Day Care (`(126, 18)`, Signpost `(128, 18)`):**
