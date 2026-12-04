@@ -8,7 +8,10 @@
 ## South Edelweiss Landmarks & NPCs (Exploration In Progress)
 - **West Gate Exit:** `(10, 23)` (onto **Bagman Drive**, intersecting **Wiseguy Way** at `(24, 23)`, street sign `(26, 25)`).
 - **Street Vendor Stalls `(20, 21)` & `(51, 33)` (`Verified Turns 1320, 1329`):** South Edelweiss outdoor Poké Marts (`PokéBall ¥200`, `Nest Ball ¥1000`, `Potion ¥300`, `Super Potion ¥700`, `Antidote ¥100`, `Paralyze Heal ¥250`, `Awakening ¥300`, `Repel ¥350`).
-- **Post Office:** `(18..19, 32)` on Wiseguy Way.
+- **Post Office `(18..19, 32)` on Wiseguy Way (`Verified Turn 4732`):** Link / Mystery Gift Code counter (`Outgoing Code / Register Friends / Information`) + Record Mixing elderly lady `(17, 6)`.
+- **Southwest Apartment Building `(20, 44)` (`Explored Turns 4735–4739`):**
+  - **1F Postboard `(5, 2)`:** *"Is your refrigerator on its last legs? Let us give it new life! Call us at... (Huh? The number has a Speedwell area code)"*
+  - **2F Wall Payphone `(8, 14)` (`Triggered Turn 4737–4739`):** Calling answers *"Eheheheheh... Your, uh... ...refrigerator running? > Yes -> Then you better go catch it!"*, spawning a mobster refrigerator cutscene right on 2F (`and linking to the hallway fridge on Building G 3F (9, 25..26)`!).
 - **South Edelweiss Inn `(35, 20)` (`Verified Turns 1304–1310`):** Replaces a corporate Pokémon Center in working-class South Edelweiss!
   - **Innkeeper `(3, 2)` (from `(3, 4)`):** Full party revive/HP/PP rest for **`¥100`** a night (wakes up outside bedroom door `(0, 3)`).
   - **PC Terminal `(6, 2)` (from `(6, 3)`):** Full PC Box access.
