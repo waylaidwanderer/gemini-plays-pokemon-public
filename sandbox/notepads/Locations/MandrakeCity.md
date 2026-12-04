@@ -24,7 +24,7 @@
 - **Mandrake Post Office (`(17, 42)`):** Orange-roofed building south of Socialite Society (Outgoing Code / Register Friends).
 - **Western Exit to Route 13 (`x=0, y=35..36`):** Far west side past Cameraman `(2, 35)`.
 - **Cameramen (Battle Trainers — filming Mandrake Gym show!):**
-  - `(27, 39)` behind wave stand near Pokémon Center (unbattled).
+  - `(27, 39)` behind wave stand near Pokémon Center — **Camera Crew Guy** (defeated turn 4492, `+₽1,092` w/ Amulet Coin): `Numel ♀ Lv. 25`, `Slugma ♀ Lv. 26`.
   - `(25, 22)` on mid-terrace below Department Store — **Camera Crew Gordon** (defeated turn 4476, `+₽1,050` w/ Amulet Coin): `Farfetch'd ♀ Lv. 26` (`Slash`), `Whiplace ♂ Lv. 25` (Grass/Poison, `Leech Seed, Cross Poison, Leaf Tornado`). Says *"This battle footage will look great during the promo."*
   - `(2, 35)` on far-west avenue by Route 13 exit (unbattled).
   - `(52, 28)` overlooking Mandrake Beach — **Camera Crew Bobby** (defeated turn 4386, `+₽1,050` w/ Amulet Coin): `Sweeshell ♀ Lv. 26` (Ice-type cone snail, weak to Rock), `Togetic ♂ Lv. 25` (Fairy/Flying, `Yawn, Metronome [North Wind]`). Says he was supposed to film Astra on the beach, and mentions "some girl's Pokémon threw sand in my lens... she's taking a nap somewhere around here."
