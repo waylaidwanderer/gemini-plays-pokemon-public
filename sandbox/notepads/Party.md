@@ -63,7 +63,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (+20% Electric-type move power; found on `SS Rumwagon` stern gallery `(29, 36)` & equipped Turn 4202!)
-- **Stats (Lv29 `Galvantula`, Verified Turn 4157):** HP 83/83 | Atk 53 | Def 44 | SpA 64 | SpD 46 | Spe 72
+- **Stats (Lv30 `Galvantula`, Verified Turn 4247):** HP 85/85 | Atk 54 | Def 45 | SpA 66 | SpD 48 | Spe 75
 - **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
