@@ -22,7 +22,7 @@
 - **Type:** `Bug / Poison` (Verified Turn 2176 PokéDex)
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
-- **Held Item:** `Soothe Bell` (doubles friendship gains; obtained at Mandrake Socialite Society `(17, 34)` & equipped Turn 4202!)
+- **Held Item:** `Muscle Band` (`+10%` physical move power; earned from Tenant Stuley in South Edelweiss Building L 2F East & equipped Turn 4872 over `Soothe Bell`!)
 - **Stats (Lv31 `Ariados`, Verified Turn 4246):** HP 95/95 | Atk 74 | Def 61 | SpA 53 | SpD 66 | Spe 43
 - **Current Moves (FULL 4 SLOTS — **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
