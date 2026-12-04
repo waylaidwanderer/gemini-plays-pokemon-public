@@ -22,5 +22,6 @@
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
   - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
   - **Shoal Salts collected (3/5):** `(64, 46)`, `(60, 37)`, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
-  - **North Beach House (`(61, 24)`):** Unexplored beach house by a beach ball `(63, 22)` and a Pyukumuku `(70, 21)`.
+  - **North Beach House (`(61, 24)`):** Old man outside (`(59, 25)`) hires Astra for a paid **Pyukumuku beach cleanup job** (throw washed-up Pyukumuku back into the ocean; one at `(56, 46)` attacks as a wild Lv. 20 Pyukumuku encounter!).
+  - **Pyukumuku chucked so far:** `(60, 29)` (hiding behind blue/white umbrella), `(70, 21)`, `(65, 37)`, `(63, 41)`, and `(56, 46)` (wild battle!).
   - **Mandrake Pier (`(70..76+, 24..26)`):** 2 Tubers and a sunbathing `Geckgrande`.
