@@ -103,7 +103,15 @@
       - **`SS Rumwagon` Hidden Sea Cave (`Coastal Route 12 (23, 68) <-> Cave (3, 7)`, `Cleared Turns 4065–4087`):**
         - Contains descending ladder at `(5, 1)` (entrance hallway) and winds east past three pirate warning signposts at **`(6, 1)`**, **`(28, 3)`**, and **`(56, 4)`** (`"AVAST!! TURN AWAY! Any and all knuckle-draggers who wander into our lagoon of debauchery will be tied up, slice and diced, and dipped into the ocean, tied off the poop deck! Our wicked band of marauders will show no mercy to snoopers and tourists! ENTER at your PERIL"` — signed by the Crew of the **SS Rumwagon**).
         - **Wild Encounters (`Verified Turn 4066`):** Golden-orange **`#160 Shellos`** Lv23 (`caught ♀ Tethys in Dusk Ball on Turn 4072; Demeter grew to Lv30 with full "Everybody got their fair share!" EXP, proving Badge #3 raised the Lv29 soft cap!`).
-        - **East Exit `(54, 8)` (`Verified Turn 4087`):** Warps outside to **`Runaground` `(14, 20)`** (`doorway at (14, 19)`), a hidden pirate lagoon with shipwreck **`SS Rumwagon`** south of `(12, 28)`.
+        - **East Exit `(54, 8)` (`Verified Turn 4087`):** Warps outside to **`Runaground` `(14, 20)`** (`doorway at (14, 19)`), a hidden pirate lagoon with shipwreck **`SS Rumwagon`**.
+      - **`Runaground` & `SS Rumwagon` (`Explored Turns 4087–4110+`):**
+        - **Upper & Lower Cove (`Turns 4088–4098`):** Friendly bearded pirate crew (`(15, 24..25)` explains their anti-social female Captain steered too close to shore drunk at high tide and stranded the `SS Rumwagon`; stairs `(12, 28)` lead down to `(9, 30)` & `(15..16, 30)`, who spotted a young girl stowaway climb aboard).
+        - **Diagonal Gangplank Entry (`Verified Turn 4098`):** Step **`Right` from `(18, 33)`** (`(18, 33) -> (19, 32) -> ... -> (25, 26) -> (26, 26)`, 8 `Right` presses total) up onto the Main Deck of the `SS Rumwagon` (a giant tree grows through the center of the deck!).
+        - **Deck Doors & Crew (`Turns 4099–4110`):**
+          - Starboard Deck Pirate `(32, 26)` wishes he could teach his Pokémon `Surf` to venture out to sea (`Turn 4101`).
+          - **Port Forecastle Door `(27, 21) <-> (28, 16)` (`Turns 4100, 4102–4103`):** Spawns at `(28, 17)` above Pirate `(28, 19)` (crow's nest separates left forecastle from right forecastle stairs `(32, 16)` & prow `(30, 12)`).
+          - **Starboard Forecastle Door `(33, 21) -> (29, 31)` (`Turn 4103`):** Warps to Left Poop Deck `(29, 31)` below Door `(29, 30)` and next to Trainer **`Sailor Arms` `(30, 31)`** (who blocks walking east past mizzenmast `(30, 32)` to Right Poop Deck Door `(31, 30)`; stowaway girl is visible below on the stern gallery at **`(33, 35)`** next to door `(31, 35)`!).
+          - **Trainer `Sailor Arms` `(30, 31)` (`2 Pokémon` ["Five cannonballs"], `Defeated Turns 4104–4110`):** `Boomboom` Lv23 (`Aftermath`, `Flame Burst`) + `Boombomb` Lv25 (`4-bomb skull pyramid evo`).
   - **Snowbird Villa `(44, 16)` (`Upper Terrace`, `Visited Turns 3900–3904`):** Housekeeper maid reveals **Edelweiss City has a Gold Shop** (`save all Nuggets & Star Pieces to sell there!`).
   - **Mandrake Department Store (`Doors (28, 16)` & `(33, 16)`, `Visited Turns 3906+`):**
     - **1F (`Lobby`):** Receptionist `(8, 9)`, Directory `(12, 5)`, Elevator `(6, 1)`, Stairs `(9, 2)`.
