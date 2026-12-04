@@ -327,6 +327,10 @@
   - `(152, 21)`: **`1x Passho Berry`** (`Harvested Turn 4227`).
 - **Northeast `Rock Smash` Nook (`(146, 16)`):** Smashed boulder at `(146, 16)` -> **`1x Yellow Shard`** (`Turn 4252`; corridor dead-ends against upper cliff at `(146, 13)`, with an upper ridge visible above at `y = 11`).
 - **Fenced Flower Garden (`(120..131, 24..28)`):** Red Item Ball at `(126, 25)` -> **`1x Full Heal`** (`Collected Turn 4257`).
+- **Pokémon Day Care (`(126, 18)`, Signpost `(128, 18)`):**
+  - Day Care Lady `(2, 2)` + PC `(4, 3)` inside (`Verified Turns 4262–4268`).
+  - Pokémon Breeder inside reveals **Color Variant inheritance**: *"The offspring of two Pokémon in the same evolution family will have a coat color that is like its parents', if they both look similar."* (`Turn 4265`).
+  - Day Care Man stands outside at `(122, 18)`.
 
 ## Wild Pokémon (`Route 13`)
 - *(Pending exploration)*
