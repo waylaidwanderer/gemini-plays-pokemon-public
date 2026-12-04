@@ -14,10 +14,10 @@
 - Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration. Heading west via **Route 13** toward **North Edelweiss & Edelweiss Labs** where Monty is waiting!
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 28, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166) — Nature: Adventurous | Ability: Torrent | Stats: HP 78, Atk 54, Def 47, SpA 44, SpD 48, Spe 62 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Gastrodon ♀, #161, Lv. 30, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
+- **Caspian** (Coppeshu ♂, #008, Lv. 29, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 81, Atk 56, Def 48, SpA 46, SpD 50, Spe 64 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Shellie** (Gastrodon ♀, #161, Lv. 31, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 115, Atk 63, Def 57, SpA 69, SpD 62, Spe 37 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
-- **Ares** (Scrafty ♂, #051, Lv. 28, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Monomyth evo level lowered from 39 to 28) — Ability: Moxie | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
+- **Ares** (Scrafty ♂, #051, Lv. 28, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | HP: 76 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 27, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 75, Atk 50, Def 33, SpA 50, SpD 36, Spe 48 | Moves: Incinerate, Fire Fang, Charm, Bite.
 - **Electra** (Galvantula ♀, #020, Lv. 28, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 80, Atk 57, Def 42, SpA 64, SpD 41, Spe 70 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
@@ -52,7 +52,8 @@
 - **Khepri** (Khotel ♂, #148, Lv. 19, Normal/Bug — Bug Charmer Pokémon) — Caught in Overgrown Oasis tall grass in Repeat Ball (turn 4003).
 - **Cupid** (Woobat ♂, #133, Lv. 19, Psychic/Flying — Bat Pokémon) — Caught in Route 11/Oasis connecting cave in Dusk Ball (turn 4012).
 - **Rhea** (Roggenrola ♀, #130, Lv. 23, Rock — Mantle Pokémon) — Caught in Route 12 Cactus Canyon Cave in Dusk Ball (turn 4073).
-- **Proteus** (Pyukumuku ♂, #210, Lv. 20, Water — Sea Cucumber Pokémon) — Caught on Mandrake Beach during Pyukumuku cleanup job in Great Ball (turn 4334).
+- **Proteus** (Pyukumuku ♂, #210, Lv. 20, Water — Sea Cucumber Pokémon) — Caught on Mandrake Beach during Pyukumuku cleanup job in Great Ball (turn 4334). *(Box 2)*
+- **Karkinos** (Xiphoshell ♂, #167, Lv. 25, Water/Fighting — Clubtailed Pokémon) — Caught in Reservoir Tunnel in Poké Ball (turn 4747; `Detect, Double Hit, Sucker Punch, Revenge`). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
