@@ -49,9 +49,12 @@
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
 - **El Desperado Casino `(31, 44)` (`Verified Turns 1343, 4795`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **South Street Syndicate Rumor (`Mobster at (45, 45)`, `Turn 4796`):** *"The boss's consigliere is harder to meet wit' than Uncle Luc' himself. Must be tough, runnin' them numbers all day. Fatcat. Ptooey."* (Note south alleyways also branch downward at `x = 38, y = 48..50` and `x = 45, y = 48..50`!)
-- **South Apartment Building N `(43, 44)` (`Exploring Turns 4796–4802`):**
+- **South Apartment Building N `(43, 44)` (`Explored & CLEARED Turns 4796–4817`):** 4-story apartment block.
   - **1F Postboard `(5, 2)`:** *"New to the area, looking for friends! Love the movies, good food, and music. Not looking to participate in any organized crime. -Robin Banks 555-2356"*
   - **2F West `(5, 14)` (`CLEARED Turn 4801`):** Four Syndicate mobsters celebrating their *"get-rich-quick-scheme"*; mobster `(20, 19)` gifts **`TM02`**!
+  - **2F East `(13, 14)`:** Two philosophical Syndicate mobsters (`3F East boarded up`).
+  - **3F West `(5, 25)`:** Retired city trade manager, ambitious kid, and grandfather `(23, 5)` who reveals Speedwell sends crystals to **jewelers in BOTH North and South Edelweiss** (`important for our Star Pieces / Stardust!`).
+  - **4F East `(13, 37)` & 4F West `(5, 37)`:** Evolution-tip apartments (`Nosepass` evolves at **Mt. Thunder**; `Poliwhirl` evolves with `King's Rock`; **`Ayotoglo`** evolves via a *"glowing rock"*; evolution stones are prizes at the downtown casino or found in caves).
 - **Apartment Staircase & Hallway Spatial Mechanics (`Verified Turns 4792–4799`):**
   - **1F Staircase `(2, 1)` Bypass:** Guarded by railing `(2, 2)` and vertical divider `(1, 1..2)`; route via far-left column `x = 0` (`from (3, 3): Left x3 -> (0, 3) -> Up x2 -> (0, 1) -> Right x2 -> 2F (3, 15)`). Reversing from `1F (1, 1)` (`Left -> Down x2 -> Right x9 -> Down x5`) exits cleanly to the street.
   - **Hallway Traversals:** Crossing ~15 hallway tiles takes `~270ms/tile` (`use "hold Right 5000" / "hold Left 5000"`). Stopping at `x = 8..9` frames both West `(5, y)` and East `(13, y)` doors in a single screenshot.
