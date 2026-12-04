@@ -12,4 +12,9 @@
 - **Battle Chalét (`(29, 32)`, sign `(32, 32)`):** Red-roofed battle facility north of Pokémon Center.
 - **Pokémon Socialite Society Meeting Hall (`(17, 34)`, sign `(19, 34)`):** Western plaza building (check inside for Fan Club rewards!).
 - **Mandrake Department Store (`(28, 16)` & `(33, 16)`, sign `(25, 16)`):** Upper terrace department store (accessed via stairs `(20..22, 29)`).
+  - **1F - Lobby:** Receptionist, directory, Elevator `(6, 1)` (1F–4F), Stairs `(9, 2)`.
+  - **2F - Trainer's Goods:** Upper clerk `(3, 9)` sells PokéBall (`₽200`), Great Ball (`₽600`), Potion/Super Potion, status heals, Full Heal (`₽800`), Repel/Super Repel (`₽500`). Lower clerk `(3, 10)` sells X-Items AND **discounted EV Vitamins (`Protein, Iron, Carbos, Calcium` for only `₽1,000` each!)**.
+  - **3F - Entertainment:** Video game clerk `(12, 10)` gives **FREE `TM19 (Counter)`** after declining his 3 pre-order pitches! Lower clerk `(13, 12)` notes TMs are no longer sold commercially ("find old TM discs laying around in caves").
+  - **4F - Furniture:** Secret Base furniture; left stairs `(3, 2)` lead up to 5F.
+  - **5F - Rooftop Common:** Vending machines `(8..9, 5)` sell `Fresh Water (₽500)`, `Sarsaparilla (₽700)`, `Lemonade (₽900)` (stored in **Items Pocket**!). Shady salesman `(8, 6)` offers a Secret Base vending machine for `₽10,000`. *(Descend to 4F by stepping `Right` from `(4, 3)`!)*
 - **Cameramen:** `(27, 39)` behind wave stand near Pokémon Center; `(25, 22)` on mid-terrace below Department Store.
