@@ -18,7 +18,7 @@
 - **Orpheus** (Acolith ♂, #016, Lv. 28, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 93, Atk 49, Def 59, SpA 60, SpD 63, Spe 46 | Moves: Dig, Double Kick, Chatter (60 BP Special STAB Flying, 50% confuse!), Sing.
 - **Ares** (Scraggy ♂, #050, Lv. 26, Dark/Fighting) — Ability: Moxie | Stats: HP 63, Atk 51, Def 46, SpA 30, SpD 42, Spe 34 | Moves: Feint Attack, Brick Break, Headbutt, Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 25, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 70, Atk 46, Def 30, SpA 46, SpD 33, Spe 45 | Moves: Incinerate, Fire Fang, Charm, Bite.
-- **Electra** (Galvantula ♀, #020, Lv. 26, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 75, Atk 53, Def 39, SpA 60, SpD 38, Spe 65 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
+- **Electra** (Galvantula ♀, #020, Lv. 27, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 77, Atk 56, Def 41, SpA 62, SpD 40, Spe 67 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
