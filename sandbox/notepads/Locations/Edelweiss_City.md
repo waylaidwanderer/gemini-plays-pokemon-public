@@ -27,7 +27,10 @@
   - **3F West `(5, 25)` (`CLEARED Turns 4602–4607`):** Three Spelunkers/Ruin Maniacs; reporting our victory over **Totem `Ontomb`** to Spelunker `(9, 34)` awards Key Item **`Itemfinder`**!
 - **Northern Border Street (`y = 9..10`, `Reached Turn 4613`):**
   - **South-to-North Edelweiss Border Staircase `(34..35, 6..8)`:** Guarded by two purple-suited gangsters at `(34, 8)` & `(35, 8)`.
-  - **Apartment Building G `(31, 8)` & Apartment Building H `(25, 8)` (`wandering mobster NPC on street outside (24..25, 10..11)`, `Verified Turn 4654`).**
+  - **Apartment Building G `(31, 8)` & Apartment Building H `(25, 8)` (`wandering mobster NPC on street outside (24..25, 10..11)`, `Explored Turns 4654–4676`):**
+    - **Building H `(25, 8)`:**
+      - **1F Postboard `(5, 2)`:** *"Got nuggets you wanna turn into cash? Cash you wanna launder into nuggets? We're a one stop shop: CASH4GOLD"*
+      - **2F West `(5, 14)` (`DEFEATED Turn 4669`):** **Gangster Sal `(6, 47)`** challenges on conversation (`1 Pokémon — Balluna ♂ Lv17 [Water / Fairy, Water Gun, resists Bug Bite, weak to Electroweb], prize ¥476`; mentions *"Clown College, in Cascade City"*!). 2F East `(13, 14)` & 3F East `(13, 25)` boarded up; 4F stairs collapsed.
 - **Lonely Banjo Player `(67, 13)` (`Verified Turn 1336`):** Sidequest hook — `"I wish I had some friends to play with. Me and my banjo are so lonely. Can you find me some friends to play music with?"` (recruit fellow musicians across Athanto!).
 - **El Desperado Casino `(31, 44)` (`Verified Turn 1343`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
 - **Southeast Gatehouse Exit `(66, 49)` -> `(4, 2)` (`Monty & Willow Ambush Multi-Battle — CLEARED Turn 1425`):** After registering Monty & Willow in PokéNav outside the Inn, stepping to `(63, 46)` sends **Monty** inside `(66, 49)`. Entering `(66, 49)` triggers a **Partner Multi-Battle (`Iris [3 PKMN] + Monty vs Rival Willow [5 PKMN]`)**:
