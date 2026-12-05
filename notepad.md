@@ -1082,8 +1082,8 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv32 `Acolith`, Verified Turn 4761):** HP 102/102 | Atk 47 | Def 67 | SpA 64 | SpD 70 | Spe 52
-- **Current Moves (FULL 4 SLOTS — `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
+- **Stats (Lv33 `Acolith`, Verified Turn 5131):** HP 105/105 | Atk 49 | Def 69 | SpA 66 | SpD 72 | Spe 53
+- **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `64 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
   - `FeatherDance` (Flying, Status, 100% Acc, 15 PP — **harshly lowers foe Attack (`-2`), halving Physical damage against `102 HP / 67 Def` `Athena`!** Learned Lv32 on Turn 4764 over `Pluck`!)
