@@ -94,6 +94,7 @@
 - `Locations/Route12.md`: Cactus Canyon heading north from Overgrown Oasis straight to Mandrake City.
 - `Locations/MandrakeCity.md`: Multi-tiered coastal film city — Pokémon Center (free Move Relearner & Name Rater), Department Store, Battle Chalét, and Socialite Society.
 - `Locations/Route13.md`: Route 13 Mandrake side (Day Care, Cut shortcut), Reservoir Tunnel (Willow rematch, Xiphoshell), Route 13 West (blocked North Edelweiss Main Gatehouse & secret wall breach `(21, 5)`).
+- `Locations/TheOldTown.md`: North Edelweiss back-alley slums (`(35, 34)` from Route 13 breach) — Balluna, Dusk Stone `(15, 31)`, Punk Avril Match Call, and `Old Headquarters` entrance `(29, 4)`.
 
 
 <hr>
