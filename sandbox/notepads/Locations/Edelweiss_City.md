@@ -101,6 +101,13 @@
       - Top clerk `(5, 4)` sells **`Hard Stone` (`¥4,800`)**, **`Float Stone` (`¥1,200`)**, **`Icy Rock` (`¥4,800`)**, **`Smooth Rock` (`¥4,800`)**, **`Heat Rock` (`¥4,800`)**, and **`Damp Rock` (`¥4,800`)**!
       - Side proprietor `(10, 6)` sells high-denomination wealth stores: **`Luxury Ball` (`¥40,000`)**, **`Nugget` (`¥10,000`)**, **`Star Piece` (`¥9,800`)**, and **`Big Pearl` (`¥7,500`)**.
     - **Souvenir Doll Boutique (`(40, 39)`, `Verified Turns 5403–5405`):** Sells Secret Base dolls.
+    - **Law Office (`(29, 32)`, `Verified Turns 5415–5423`):** Attorney `(3, 3)` writes a **`Weakness Policy`** for **`¥30,000`**.
+    - **Bespoke Adornments Pokémon Boutique (`(29, 39)`, `Verified Turns 5424–5428`):** Fashion/species-compatible held item specialist `(3, 3)`.
+    - **`♠ La Cosa Nostra` (`(27, 46)`, `Located Turn 5429–5430`):** Uncle Luciano's Syndicate front tucked beneath the Western Uptown cliffside!
+  - **Western Uptown Terrace (`Stairs (20..21, 44..47) -> Tier 1 y=36..40 -> Tier 2 y=25..28`, `Explored Turns 5431–5438`):**
+    - **Tier 1 East Villa `(24, 35)` (`Cleared Turns 5431–5432`):** Rooftop Item Ball `(26, 33)` = **`1x Ultra Ball`**!
+    - **Tier 1 West Villa `(15, 35)` (`Cleared Turns 5433–5436`):** Man `(9, 5)` reveals **Gym Leader #4**: *"I heard **Fabrizia** accepts Gym Battles in the **Museum**, when she isn't busy. Kinda crazy - I always took her for more of the learned bookworm type."*
+    - **Tier 2 West Villa `(15, 24)` (`Explored Turns 5436–5438`):** `Trick Room` tip mobster `(0, 8)` (`mentions Fakemon Dolleep & Petigao`).
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
