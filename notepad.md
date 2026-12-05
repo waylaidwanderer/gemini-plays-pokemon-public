@@ -16,7 +16,7 @@
 - Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration. Heading west via **Route 13** toward **North Edelweiss & Edelweiss Labs** where Monty is waiting!
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 30, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | HP: 83 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Caspian** (Coppeshu ♂, #008, Lv. 31, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | HP: 86 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Gastrodon ♀, #161, Lv. 33, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | HP: 122 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
 - **Ares** (Scrafty ♂, #051, Lv. 30, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | HP: 80 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
@@ -56,6 +56,7 @@
 - **Rhea** (Roggenrola ♀, #130, Lv. 23, Rock — Mantle Pokémon) — Caught in Route 12 Cactus Canyon Cave in Dusk Ball (turn 4073).
 - **Proteus** (Pyukumuku ♂, #210, Lv. 20, Water — Sea Cucumber Pokémon) — Caught on Mandrake Beach during Pyukumuku cleanup job in Great Ball (turn 4334). *(Box 2)*
 - **Karkinos** (Xiphoshell ♂, #167, Lv. 25, Water/Fighting — Clubtailed Pokémon) — Caught in Reservoir Tunnel in Poké Ball (turn 4747; `Detect, Double Hit, Sucker Punch, Revenge`). *(Box 2)*
+- **Artemis** (Balluna ♀, #172, Lv. 26, Fighting/Fairy — Bouncepad Pokémon, teal/cyan color variant) — Caught in North Edelweiss Back-Alley in Great Ball (turn 5010; `Low Kick, Bounce, Bibbidi Bop`). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -92,6 +93,7 @@
 - `Locations/Route11.md`: Multi-tiered desert canyon bridges, Bikers, desert rest camper, hidden cave, and Overgrown Oasis (Good Rod).
 - `Locations/Route12.md`: Cactus Canyon heading north from Overgrown Oasis straight to Mandrake City.
 - `Locations/MandrakeCity.md`: Multi-tiered coastal film city — Pokémon Center (free Move Relearner & Name Rater), Department Store, Battle Chalét, and Socialite Society.
+- `Locations/Route13.md`: Route 13 Mandrake side (Day Care, Cut shortcut), Reservoir Tunnel (Willow rematch, Xiphoshell), Route 13 West (blocked North Edelweiss Main Gatehouse & secret wall breach `(21, 5)`).
 
 
 <hr>
