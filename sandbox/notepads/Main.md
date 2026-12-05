@@ -55,6 +55,7 @@
 - **Proteus** (Pyukumuku ♂, #210, Lv. 20, Water — Sea Cucumber Pokémon) — Caught on Mandrake Beach during Pyukumuku cleanup job in Great Ball (turn 4334). *(Box 2)*
 - **Karkinos** (Xiphoshell ♂, #167, Lv. 25, Water/Fighting — Clubtailed Pokémon) — Caught in Reservoir Tunnel in Poké Ball (turn 4747; `Detect, Double Hit, Sucker Punch, Revenge`). *(Box 2)*
 - **Artemis** (Balluna ♀, #172, Lv. 26, Fighting/Fairy — Bouncepad Pokémon, teal/cyan color variant) — Caught in North Edelweiss Back-Alley in Great Ball (turn 5010; `Low Kick, Bounce, Bibbidi Bop`). *(Box 2)*
+- **Hecate** (Obakid ♀, #174, Lv. 25, Ghost — Lampshade Pokémon) — Caught in The Old Town in Great Ball (turn 5137; `Spite, Lucky Chant, Halloween, Shadow Sneak`). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

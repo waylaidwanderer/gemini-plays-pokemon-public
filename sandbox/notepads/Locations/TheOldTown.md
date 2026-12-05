@@ -10,6 +10,7 @@
 ## Wild Encounters (The Old Town — Littered Pavement)
 - **`Balluna` (#172, Fighting/Fairy — Bouncepad Pokémon):** Lv. 26 (`Low Kick, Bounce, Bibbidi Bop` [multi-hit Fairy]). Caught **`Artemis`** (`♀ Lv. 26`, teal/cyan color variant, Box 2, turn 5010).
 - **`Magnemite` (Electric/Steel):** Lv. 26 (can have **`Magnet Pull`**, which traps Steel-type Caspian without consuming a turn on Run!).
+- **`Obakid` (#174, Ghost — Lampshade Pokémon):** Lv. 25 (`Spite, Lucky Chant, Halloween, Shadow Sneak`). Caught **`Hecate`** (`♀ Lv. 25`, Box 2, turn 5137).
 
 ## Trainers Defeated (The Old Town)
 - **Biker Rod `(34, 29)`** (`+₽1,080` w/ Amulet Coin): `Boomboom Lv. 28`, `Boombomb Lv. 30` (Fire/Steel, Sturdy), `Boomboom Lv. 28`.
