@@ -17,8 +17,8 @@
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 34, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 93, Atk 65, Def 57, SpA 53, SpD 58, Spe 76 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Gastrodon ♀, #161, Lv. 35, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 129, Atk 71, Def 64, SpA 78, SpD 69, Spe 43 | Moves: **Muddy Water** (90 BP 85% Acc 10 PP STAB Special Water, 10% Acc drop; learned Lv. 35 over TM03 Water Pulse, turn 5231), Recover, Mud Bomb (STAB Ground!), AncientPower.
-- **Orpheus** (Acolith ♂, #016, Lv. 30, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 99, Atk 52, Def 63, SpA 64, SpD 68, Spe 50 | Moves: Dig, Double Kick, Chatter, Sing.
+- **Shellie** (Gastrodon ♀, #161, Lv. 36, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 133, Atk 73, Def 66, SpA 80, SpD 71, Spe 44 | Moves: **Muddy Water** (90 BP 85% Acc 10 PP STAB Special Water, 10% Acc drop; learned Lv. 35 over TM03 Water Pulse, turn 5231), Recover, Mud Bomb (STAB Ground!), AncientPower.
+- **Orpheus** (Acolith ♂, #016, Lv. 31, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 102, Atk 54, Def 66, SpA 66, SpD 70, Spe 52 | Moves: Dig, Double Kick, Chatter, Sing. *(Skipped Mirror Move at Lv. 31.)*
 - **Ares** (Scrafty ♂, #051, Lv. 33, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Black Glasses**) — Ability: Moxie | Stats: HP 88, Atk 74, Def 89, SpA 45, SpD 83, Spe 50 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 30, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 82, Atk 55, Def 36, SpA 55, SpD 39, Spe 54 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite. *(Skipped Agility at Lv. 30.)*
 - **Electra** (Galvantula ♀, #020, Lv. 32, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! Holding **Persim Berry**) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 90, Atk 66, Def 49, SpA 73, SpD 47, Spe 80 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
@@ -97,6 +97,7 @@
 - `Locations/MandrakeCity.md`: Multi-tiered coastal film city — Pokémon Center (free Move Relearner & Name Rater), Department Store, Battle Chalét, and Socialite Society.
 - `Locations/Route13.md`: Route 13 Mandrake side (Day Care, Cut shortcut), Reservoir Tunnel (Willow rematch, Xiphoshell), Route 13 West (blocked North Edelweiss Main Gatehouse & secret wall breach `(21, 5)`).
 - `Locations/TheOldTown.md`: North Edelweiss back-alley slums (`(35, 34)` from Route 13 breach) — Balluna, Dusk Stone `(15, 31)`, Punk Avril Match Call, and `Old Headquarters` entrance `(29, 4)`.
+- `Locations/Runaground.md`: Secret Pirate's Cove accessed via Route 12 Beach `(23, 68)` cave — beached SS Rumwagon, **Boss Cap'n Zander** (defeated turn 5722, PokéNav registered!), Burrvalve, and stowaway girl / lower deck Surf lead.
 
 
 <hr>
@@ -721,6 +722,36 @@
 - **PKMN Trainer Willow** (Route 1 west, defeated turn 167): Crackliss ♀ Lv. 5 (₽100).
 - **Lass Jane** (Route 2 `(20, 11)`, defeated turn 349–354): Caroot ♀ Lv. 4 (Grass, Vine Whip), Shope ♀ Lv. 4 (Tackle); prize ₽48.
 - **Youngster Sonny** (Route 2 `(16, 22)`, defeated turn 386–388): Leonte ♀ Lv. 5 (Flying/Ground, Peck); prize ₽40.
+
+
+<hr>
+
+<h1><code>Locations/Runaground</code></h1>
+
+# Runaground & SS Rumwagon (Secret Pirate's Cove off Route 12)
+
+## Access
+- Head south from **Mandrake Beach `(58, 54)`** into **Route 12 Beach**.
+- Follow the shoreline all the way south to the sandy canyon at **`(17, 67..73)`**, climb the stairs at **`(21..22, 72)`**, and enter the secret cave mouth at **`(23, 68)`**.
+- Traverse the tunnel east past 3 humorous SS Rumwagon warning signs (`Anolite Lv. 23`, `Burrvalve Lv. 22`, `Shellos Lv. 20`) and exit south at **`(54, 8)`** into **Runaground `(14, 20)`**.
+
+## Layout & NPCs
+- **Cave Exit Plateau (`(11..16, 20..27)`):** Friendly old pirate greeter `(15, 26)` explains how the SS Rumwagon ran aground during high tide. Stairs down at `(12, 28)`.
+- **West Cove (`(9..18, 29..34)`):**
+  - Pirate `(9, 30)` jokes about keelhauling.
+  - Pirate `(17, 30)` mentions seeing *"a young girl climb onto the ship. A stowaway!"*
+  - Elevated diagonal wooden gangplank `(19, 32) -> (25, 26)` climbs directly onto the SS Rumwagon's mid-deck.
+- **SS Rumwagon Mid-Deck (`(26..34, 22..26)`):**
+  - Giant tree growing out of the ship; pirate `(32, 26)` wishes he could teach his Pokémon **Surf**.
+  - **Hidden Doorway at `(27, 22)` (`Up`):** Warps to the **Forecastle Deck `(28, 17)`** (door back at `(28, 16)`).
+- **SS Rumwagon Forecastle & Prow (`(26..34, 12..19)`):**
+  - Walk east under the crow's nest `(28..32, 17)` and climb stairs `(32, 16)` (requires `Down 3` to descend!) to reach the **Prow**.
+  - **Sailor Starboard `(31, 13)`** (Defeated Turn 5678): `Kokunai ♂ Lv. 25` (Water/Steel? OHKO'd by Shellie Mud Bomb), `Meditite ♀ Lv. 24` (`Detect`).
+  - **BOSS — `Sailor Port & SS Rumwagon Zander` `(30, 12)` (2v2 Double Battle — DEFEATED Turn 5722, 0 items used!):**
+    - Leads: `Carvanha ♀ Lv. 25` (Water/Dark) + `Pupole ♂ Lv. 25` (Water eyeball tadpole; froze Shellie!). Both **OHKO'd** by Electra STAB spread `Electroweb`!
+    - Backline: `Mankey ♂ Lv. 24` (Port), `Boombomb Lv. 26` (Zander, Fire/Steel, Sturdy), `Poliwhirl ♀ Lv. 27` (Zander ace, `Mud Shot`).
+    - **Rewards:** Registers **`SS Rumwagon Zander`** in **PokéNav**!
+- **Future Revisit (with Surf):** Lower beach surrounding the ship `(21..25, 30..36)` and stern cabin doors `(29, 30)` / `(31, 30)` (pirate at `(30, 31)`, stowaway girl lead) appear separated by cliffs/water and likely reachable via **Surf** (or south Route 12 Beach — check `y=73+` on the way back!).
 
 
 <hr>
