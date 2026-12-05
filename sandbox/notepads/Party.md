@@ -49,7 +49,7 @@
 - **Type:** `Grass / Psychic` (Verified Turn 1571 PokéDex — "Eyestalk Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
-- **Held Item:** *(None — `SafetyGoggles` in Bag)*
+- **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
 - **Stats (Lv35 `Stalkern`, Verified Turn 5257):** HP 90/90 | Atk 43 | Def 54 | SpA 75 | SpD 66 | Spe 46
 - **Current Moves (FULL 4 SLOTS — `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
