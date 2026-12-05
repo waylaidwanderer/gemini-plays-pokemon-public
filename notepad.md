@@ -31,6 +31,7 @@
 - [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2), Route 10, Stardust Dunes, & Glittering Grotto.
 - [Routes 11 & 12 / Oasis & Mandrake City](Locations/Route_11_12_Mandrake.md) — Southern Deep Canyon, Oasis Cave, Overgrown Oasis, Route 12, Runaground, & Mandrake City (Gym #3).
 - [Route 13 (Mandrake to North Edelweiss)](Locations/Route_13_North_Edelweiss.md) — Coastal highway west of Mandrake City leading to North Edelweiss & Edelweiss Labs.
+- [Route 14, Bay of Athanto, & Wood Avens](Locations/Route_14_Wood_Avens.md) — Pine shoreline & channel crossing to North Athanto and Wood Avens (Gym #5).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -556,6 +557,22 @@
     4. `Thistlepig` ♀ Lv30 (`Grass / Ground` — evolved form of Willow's starter `Marmroot`! Used `Drill Run` [2x crits] & `Shadow Sneak`; dropped to 20% by `Seraph`'s `Flame Burst` & KO'd by `Athena`'s `Chatter` on `Turn 4326`).
     5. `Scrafty` ♀ Lv28 (`Dark / Fighting` — used `Swagger` & `Feint Attack`; dropped to 25% by `Athena`'s `Chatter` & KO'd by `Psyche`'s `Signal Beam` on `Turn 4335`).
   - **Post-Battle Story Clue (`Turns 4338–4340`):** Willow reveals Monty beat Mandrake Gym quickly and headed to **North Edelweiss**, and that **Edelweiss Labs** is **personnel only** — *"we'll need to track down someone with the authority to let us inside to give the Pokémon back."*
+
+
+<hr>
+
+<h1><code>Locations/Route_14_Wood_Avens</code></h1>
+
+# Route 14, Bay of Athanto, & Wood Avens
+
+## Route 14 (`Entered from North Edelweiss Gatehouse (6, 1) <-> Route 14 (18, 68)`, `Turn 5746`)
+- **North Gatehouse Hints (`Turn 5745–5746`):**
+  - Blonde boy `(9, 15)` warns about oceanic Fakemon **`Fincer`**: *"Once while I was kayaking the bay, a Fincer poked a hole right in the bottom and sunk me! I had to swim all the way back. Keep an eye out!"*
+- **Story Hooks (`Turns 5668, 5672`):**
+  - **Edelweiss Labs Director:** Rumors of a Gym Leader (#5) in **`Wood Avens`**, reached by crossing the channel to **North Athanto** via `HM03 Surf`.
+  - **Rival `Willow`:** Searching `Route 14` for `Monty` (and vowed to battle us if she doesn't find him!).
+- **Layout & Landmarks:**
+  - **South Gatehouse Entrance:** `(18, 68)` (`steps Down into (18, 69) <-> Gatehouse`).
 
 
 <hr>

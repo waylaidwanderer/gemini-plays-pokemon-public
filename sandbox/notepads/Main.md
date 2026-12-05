@@ -29,4 +29,5 @@
 - [Routes 8 & 9 / Speedwell](Locations/Route_8_9_Speedwell.md) — Arid canyon & desert trek to Speedwell (Gym #2), Route 10, Stardust Dunes, & Glittering Grotto.
 - [Routes 11 & 12 / Oasis & Mandrake City](Locations/Route_11_12_Mandrake.md) — Southern Deep Canyon, Oasis Cave, Overgrown Oasis, Route 12, Runaground, & Mandrake City (Gym #3).
 - [Route 13 (Mandrake to North Edelweiss)](Locations/Route_13_North_Edelweiss.md) — Coastal highway west of Mandrake City leading to North Edelweiss & Edelweiss Labs.
+- [Route 14, Bay of Athanto, & Wood Avens](Locations/Route_14_Wood_Avens.md) — Pine shoreline & channel crossing to North Athanto and Wood Avens (Gym #5).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
