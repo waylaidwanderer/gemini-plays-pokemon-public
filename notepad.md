@@ -217,7 +217,8 @@
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
       - **Reward:** `¥4,464` (`with 2x Amulet Coin`; `Psyche`, `Electra`, & `Seraph` all reached `Lv35`, putting all 6 party members at the Badge #4 soft cap!) + unlocks South Edelweiss children's schoolhouse access & **Fabrizia's Water Gym** (`Fabrizia notes her Gym has an art lesson and quiz waiting for challengers`)!
   - **Southeast Civic Plaza (`x = 42..55, y = 55..63`, `Verified Turn 5509`):**
-    - **North Edelweiss Laboratory (`Edelweiss Labs`) `(45, 58)` (`Sign (47, 59)`):** Requires official clearance earned with Fabrizia's Gym Badge #4 (`Magnemite outside at (49, 59)`).
+    - **North Edelweiss Laboratory (`Edelweiss Labs`) `(45, 58) <-> 1F (4, 19)` (`Sign (47, 59)`, `Verified Turns 5620–5629`):** Requires official clearance earned with Fabrizia's Gym Badge #4 (`Magnemite outside at (49, 59)`).
+      - **1F:** Receptionists `(7, 14)` & `(9, 14)` (`confirm the elderly Lab Director is upstairs on 3F`); wandering Scientist `(2..3, 4)` (`heard a rumor that the rare research Pokémon ordered from a breeder turned up in the hands of young Trainers, thanking us for "coming all this way to bring them back"`); Northeast Lab Scientist `(13, 7)` (`gifts **`TM42` (`Reflect Type`)**, `Turn 5629`!); stairwell up to **2F** at `(5, 3) -> Right -> (6, 3)`.
     - **North Edelweiss Schoolhouse `(51, 58)` (`Sign (53, 59)`):** Fabrizia's newly opened schoolhouse for South & North Edelweiss children.
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
