@@ -211,7 +211,7 @@
             3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [Eviolite], Crunch, Discharge; 1x Hyper Potion used`)
             4. `Hirameken` ♂ Lv33 (`flatfish/shuriken Fakemon, Protect, W. Shuriken`)
             5. **`Optoad` ♀ Lv36** (`Ace multi-eyed toad Fakemon; Watercolor`)
-          - **Rewards:** `¥3,600`, **Badge #4 (`Renaissance Badge`)** (`lifts Lv35 soft cap & enables field usage of HM03 Surf!`), **`TM03` (`Watercolor`** — *"a majestic Water-type attack whose effect depends on the second type of the Water-type Pokémon that uses it"*), and phone-call clearance to the Director of **`Edelweiss Labs` `(45, 58)`**!
+          - **Rewards:** `¥3,600`, **Badge #4 (`Renaissance Badge`)** (`lifts Lv35 soft cap & enables field usage of HM03 Surf!`), **`TM03` (`Watercolor`** — *"a majestic Water-type attack whose effect depends on the second type of the Water-type Pokémon that uses it"*), **`Watercolor Art`** (Secret Base decoration), **PokéNav** registration, and phone-call clearance to the Professor/Director at **`Edelweiss Labs` `(45, 58)`** (`who excitedly recognizes Iris's name!`)!
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
