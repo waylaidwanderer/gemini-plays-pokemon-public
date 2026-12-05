@@ -235,6 +235,7 @@
 - **Upper-East Blue Villa (`(44, 16)`, east of Dept Store):** Maid jokes about swapping rich snowbirds' gold jewelry to sell at Edelweiss's CASH4GOLD.
 - **Landscaping Crew Blue House (`(31, 24)`, south of Dept Store):** Boss `(6, 3)` is a **Fury Cutter Move Tutor**.
 - **West Mandrake Blue House (`(9, 34)`, west of Socialite Society):** Pogotropica Cafe part-timer gifts free **`Casteliacone`**!
+- **Southwest Mandrake Blue House (`(9, 42)`, west of Post Office):** Capital fund manager who works in North Edelweiss gifts free **`Star Piece`**!
 - **Battle Chalét (`(29, 32)`, sign `(32, 32)`):** Red-roofed Battle Frontier pop-up facility offering the optional **Rental Swap Tournament** (Battle Factory style).
 - **Pokémon Socialite Society Meeting Hall (`(17, 34)`, sign `(19, 34)`):**
   - Elderly lady `(6, 2)`: **Effort Ribbon** giver (checks EVs).
