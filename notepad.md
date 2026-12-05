@@ -171,7 +171,10 @@
   - **Pokémon Center (`(53, 47)`, `Healed Turn 5361`):** Boy inside at `(13, 11)` gives a premonition (`Turn 5364–5365`): *"There's a man with psychic powers who lives uptown. He can even bend spoons. Why did I feel the need to tell you that? I don't know, but it might be useful to you somehow, later. Call it a premonition."*
   - **Evolution Seer (`(56, 46)`, `Verified Turn 5367–5368`):** Offers to reveal how any Pokémon can evolve for **`¥1,000`**.
   - **Eastern Gatehouse (`(59, 49) <-> Gatehouse (1, 26)`, `Verified Turns 5368–5372`):** Receptionist `(7, 23)` welcomes Iris by name (`"Someone very special called ahead to make sure you could pass!"` — Uncle Luciano cleared us inside, whereas the two exterior Syndicate thugs on Route 13 turned non-tourists away).
-  - **Upper Terrace Staircase (`(48..49, 44..47)`):** Leads up to the elevated uptown cafés & shops (`e.g. yellow-banner door (52, 35)`).
+  - **Upper Terrace Staircase (`(48..49, 44..47)` -> Tier 1 `y=36..40` -> Tier 2 `y=25..28` -> Tier 3 `y<=20`):**
+    - **Tier 1 West Villa `(43, 35)` (`Cleared Turns 5382–5389`):** HM-tip residents on 1F; rooftop elder `(45, 33)` (`reached via L-stairs (0, 6)->(0, 2)->(2, 2); exit roof by stepping Left onto & off (43, 32)`) reflects on South Edelweiss's labor.
+    - **Tier 1 East Villa `(52, 35)` (`Cleared Turns 5390–5393`):** Elderly couple formerly from `The Old Town` (`notes unique Pokémon moved in after abandonment`).
+    - **Tier 2 West Villa `(43, 24)` (`Cleared Turns 5395–5397`):** Couple discussing oceanic Electric-types thriving in Athanto's waters.
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
