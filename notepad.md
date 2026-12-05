@@ -1121,9 +1121,9 @@
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
 - **Stats (Lv23 `Xiphoshell`, Verified Turn 5709):** HP 64/64 | Atk 62 | Def 71 | SpA 40 | SpD 45 | Spe 27
-- **Current Moves:**
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`!):**
   - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
-  - `Double Hit` (Normal, Physical, 35x2 = 70 BP, 90% Acc, 10 PP — candidate slot for `HM03 Surf`!)
+  - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
   - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
   - `Revenge` (Fighting, Physical, **60 -> 120 BP STAB + `Muscle Band`** when damaged earlier in the turn, 100% Acc, 10 PP — pairs naturally with `Limulus`'s high `71 Def` & low `27 Spe`!)
 
