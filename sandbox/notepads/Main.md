@@ -14,7 +14,7 @@
 - Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration. Heading west via **Route 13** toward **North Edelweiss & Edelweiss Labs** where Monty is waiting!
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 33, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 91, Atk 64, Def 55, SpA 52, SpD 56, Spe 73 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Caspian** (Coppeshu ♂, #008, Lv. 33, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166; **NOTE: Leftovers temporarily held by Mafdet in Box 2 — reclaim at next PC!**) — Nature: Adventurous | Ability: Torrent | Stats: HP 91, Atk 64, Def 55, SpA 52, SpD 56, Spe 73 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Gastrodon ♀, #161, Lv. 34, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 125, Atk 69, Def 62, SpA 76, SpD 67, Spe 41 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
 - **Ares** (Scrafty ♂, #051, Lv. 32, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | Stats: HP 85, Atk 72, Def 85, SpA 43, SpD 80, Spe 48 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
@@ -56,6 +56,7 @@
 - **Karkinos** (Xiphoshell ♂, #167, Lv. 25, Water/Fighting — Clubtailed Pokémon) — Caught in Reservoir Tunnel in Poké Ball (turn 4747; `Detect, Double Hit, Sucker Punch, Revenge`). *(Box 2)*
 - **Artemis** (Balluna ♀, #172, Lv. 26, Fighting/Fairy — Bouncepad Pokémon, teal/cyan color variant) — Caught in North Edelweiss Back-Alley in Great Ball (turn 5010; `Low Kick, Bounce, Bibbidi Bop`). *(Box 2)*
 - **Hecate** (Obakid ♀, #174, Lv. 25, Ghost — Lampshade Pokémon) — Caught in The Old Town in Great Ball (turn 5137; `Spite, Lucky Chant, Halloween, Shadow Sneak`). *(Box 2)*
+- **Mafdet** (Gooslett ♀, #102, Lv. 27, Dark/Normal — Skulking Pokémon, blue-ruffed variant, **HOLDING CASPIAN'S LEFTOVERS — RECLAIM AT NEXT PC!**) — Caught in Old Headquarters in Great Ball (turn 5185; `Covet, Poison Fang, Odor Sleuth`). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

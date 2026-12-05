@@ -20,5 +20,9 @@
 
 ## Old Headquarters (Entered via The Old Town `(29, 4)` -> `(4, 48)`)
 - Abandoned crime/mobster parlor with card tables, red carpets, holes in wooden floorboards, and Bug Punk trainers.
+- **Wild Encounters:** `Scraggy Lv. 26`, `Gooslett Lv. 27` (`#102`, Dark/Normal — knows `Covet` [steals held items!]; caught **`Mafdet`** `♀ Lv. 27` in Box 2 holding Caspian's Leftovers, turn 5185!).
+- **Items:** **Blue Item Ball (`Black Glasses`)** on poker table `(13, 42)` (collected turn 5149).
 - **Bug Punk Elytra `(7, 41)`** (`+₽720`, defeated turn 5045): `Ariados ♂ Lv. 29` (`Poison Fang, Sucker Punch, Fury Swipes`), `Scraggy ♂ Lv. 30`, `Serenight ♀ Lv. 30` (evolved Sleepillar/Cozycoon, Bug/Psychic).
-- Next spotted trainer: Bug Punk at `(1, 34)` facing right across row `y=34`.
+- **Bug Punk Abdo `(1, 34)`** (defeated turn 5168): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Scaypalm Lv. 30` (Bug/Fire).
+- **Skipped Trainer:** Bug Punk `(13, 29)` on central hall right edge (slipped past on `x=9`).
+- **Playing-Card Archway `(11, 25)`:** Leads into the **Grand Candelabra / Jazz Hall** (`(9, 17)`).
