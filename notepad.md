@@ -17,10 +17,10 @@
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 30, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | HP: 83 | Moves: Bulldoze (TM26, 60 BP Ground -1 Spe), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Gastrodon ♀, #161, Lv. 32, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | HP: 118 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
+- **Shellie** (Gastrodon ♀, #161, Lv. 33, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | HP: 122 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
 - **Ares** (Scrafty ♂, #051, Lv. 30, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | HP: 80 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
-- **Vulcan** (Growlithe ♂, #079, Lv. 28, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 77, Atk 51, Def 34, SpA 51, SpD 37, Spe 50 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite.
+- **Vulcan** (Growlithe ♂, #079, Lv. 29, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 79, Atk 53, Def 35, SpA 53, SpD 38, Spe 52 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite.
 - **Electra** (Galvantula ♀, #020, Lv. 29, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042!) — Nature: Conspiratorial | Ability: CompoundEyes | HP: 82 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
@@ -395,6 +395,12 @@
 
 ## Reservoir Tunnel
 - **East Entrance:** `(61, 19)`.
+- **West Exit:** `(3, 13)` (climbed stairs `(12, 13)`, bypassed trainer `(4, 10)` via `y=12`) -> exits onto **Route 13 West (Edelweiss Side)** at `(30, 16)` (cave mouth `(30, 15)`).
+
+## Route 13 — West (Edelweiss Side)
+- **Pink Apricorn Tree:** `(25, 13)`.
+- **North Edelweiss Main Gatehouse `(9..10, 6)`** (sign `(12, 6)`: `"- Route 13 - Entryway to North Edelweiss"`): Blocked by two snobby guards (`"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`).
+- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks straight into **North Edelweiss's back-alley/slums** at `(35, 34)`!
 - **Encounter Mechanics (Verified Turns 4716–4763):**
   - Wild encounters occur on **both** pale mossy strips (`y=20..21`) and dark gray cave floor (`(35, 19)` triggered wild Roggenrola).
   - Observed species:

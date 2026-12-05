@@ -19,6 +19,12 @@
 
 ## Reservoir Tunnel
 - **East Entrance:** `(61, 19)`.
+- **West Exit:** `(3, 13)` (climbed stairs `(12, 13)`, bypassed trainer `(4, 10)` via `y=12`) -> exits onto **Route 13 West (Edelweiss Side)** at `(30, 16)` (cave mouth `(30, 15)`).
+
+## Route 13 — West (Edelweiss Side)
+- **Pink Apricorn Tree:** `(25, 13)`.
+- **North Edelweiss Main Gatehouse `(9..10, 6)`** (sign `(12, 6)`: `"- Route 13 - Entryway to North Edelweiss"`): Blocked by two snobby guards (`"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`).
+- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks straight into **North Edelweiss's back-alley/slums** at `(35, 34)`!
 - **Encounter Mechanics (Verified Turns 4716–4763):**
   - Wild encounters occur on **both** pale mossy strips (`y=20..21`) and dark gray cave floor (`(35, 19)` triggered wild Roggenrola).
   - Observed species:
