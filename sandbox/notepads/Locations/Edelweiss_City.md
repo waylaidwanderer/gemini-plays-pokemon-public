@@ -114,7 +114,10 @@
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
-      - **Reward:** `¥4,464` (`with 2x Amulet Coin`; `Psyche`, `Electra`, & `Seraph` all reached `Lv35`, putting all 6 party members at the Badge #4 soft cap!) + unlocks South Edelweiss children's schoolhouse access & **Fabrizia's Water Gym**!
+      - **Reward:** `¥4,464` (`with 2x Amulet Coin`; `Psyche`, `Electra`, & `Seraph` all reached `Lv35`, putting all 6 party members at the Badge #4 soft cap!) + unlocks South Edelweiss children's schoolhouse access & **Fabrizia's Water Gym** (`Fabrizia notes her Gym has an art lesson and quiz waiting for challengers`)!
+  - **Southeast Civic Plaza (`x = 42..55, y = 55..63`, `Verified Turn 5509`):**
+    - **North Edelweiss Laboratory (`Edelweiss Labs`) `(45, 58)` (`Sign (47, 59)`):** Requires official clearance earned with Fabrizia's Gym Badge #4 (`Magnemite outside at (49, 59)`).
+    - **North Edelweiss Schoolhouse `(51, 58)` (`Sign (53, 59)`):** Fabrizia's newly opened schoolhouse for South & North Edelweiss children.
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
