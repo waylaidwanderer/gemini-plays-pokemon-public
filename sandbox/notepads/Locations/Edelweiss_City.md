@@ -109,6 +109,12 @@
     - **Tier 1 West Villa `(15, 35)` (`Cleared Turns 5433–5436`):** Man `(9, 5)` reveals **Gym Leader #4**: *"I heard **Fabrizia** accepts Gym Battles in the **Museum**, when she isn't busy. Kinda crazy - I always took her for more of the learned bookworm type."*
     - **Tier 2 West Villa `(15, 24)` (`Explored Turns 5436–5440`):** `Trick Room` tip mobster `(0, 8)` (`mentions Fakemon Dolleep & Petigao`).
     - **Tier 2 East Villa `(24, 24)` (`CLEARED Turns 5440–5443`):** Home of **Mr. Psychic `(7, 7)`** (`hinted by the Pokémon Center premonition boy!`), who senses `Psyche`/`Demeter`'s psychic aura and gifts Held Item **`Twisted Spoon`** (`+20%` Psychic-type move power)!
+  - **Southwest Arts District & South-North Border Stairs (`Turns 5465–5502`):**
+    - **North Edelweiss Pokémon Gym & Museum of the Arts `(22, 56)` (`Sign (19, 59)`, `Verified Turns 5467–5475`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* Speaking with **Fabrizia `(25, 58)`** outside reveals she is Don Luciano's daughter, that **`Edelweiss Labs`** requires official city permission **granted upon earning her Gym Badge**, and that she needs help convincing the stubborn Northside Stair Guards to let South Edelweiss kids up the stairs for her new schoolhouse before she can reopen her Gym!
+    - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
+      - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
+      - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
+      - **Reward:** `¥4,464` (`with 2x Amulet Coin`; `Psyche`, `Electra`, & `Seraph` all reached `Lv35`, putting all 6 party members at the Badge #4 soft cap!) + unlocks South Edelweiss children's schoolhouse access & **Fabrizia's Water Gym**!
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
