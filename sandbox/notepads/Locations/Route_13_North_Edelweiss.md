@@ -20,6 +20,11 @@
 - **Overview & Mechanics:**
   - Underground/walled urban district connecting `Route 13` to `North Edelweiss` (south exit mat `(34..36, 34)`).
   - Pavement & sidewalk tiles act as **urban dungeon encounter terrain** (with blowing street litter animations — batch directional steps into single `press_buttons` arrays!).
+  - **Southeast Corner (`(39, 30)` & `(41, 30)`, `Verified Turns 5076–5079`):**
+    - Wall Poster `(39, 30)`: `"(It's a help wanted sign...)"` / `"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"`
+    - Barred Door `(41, 30)`: `"The door is locked up tight."`
+- **Trainers (`The Old Town`):**
+  - **Biker Rod (`patrolling near (33..36, 29)`, `Battling Turn 5081+`):** `2 Pokémon` — `Boomboom` Lv28 + `Boombomb` Lv30 (`Dusk Ball`).
 - **Wild Pokémon (`The Old Town`):**
   - **`Balluna` ♀ Lv26** (`#172` Bouncepad Pokémon, **`Fighting / Fairy`**, `2'00"`, `55.3 lbs`, Moves: `Bibbidi Bop`, `Double Kick` — **caught first Great Ball & nicknamed `Columbina`** [Box 2, 50th species caught] at `(39, 31)` on `Turns 5067–5075`; `326` EXP w/ `"Everybody got their fair share!"`).
 
