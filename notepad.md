@@ -205,11 +205,11 @@
         - **Swimmer Penny `(15, 11)` (`DEFEATED Turn 5552`):** 3 Pokémon — `Staryu` Lv33, **`Pyukumuku` Lv32 (`Innards Out` — beware OHKO recoil!)**, & `Carvanha` ♂ Lv32 (`Ice Fang`).
         - **Swimmer Simone `(9, 8)` (`DEFEATED Turn 5566`):** 3 Pokémon — `Spawnge` ♀ Lv32 (`sea sponge Fakemon`), `Sacosap` ♂ Lv33 (`Sacoglossa leaf-sheep sea slug Fakemon, >48 Spe, Whirlpool`), & `Shellos` ♂ Lv32 (`super-effective Hidden Power`).
         - **Gym Leader Fabrizia `(12, 4)` (`5 Pokémon — IN PROGRESS Turn 5571+`):**
-          1. `Politoed` ♀ Lv33 (`Shiny; hard-switched out on Turn 1 vs Electra`)
+          1. `Politoed` ♀ Lv33 (`Shiny; signature move Watercolor; KO'd Turn 5605 by Electra's Electro Ball`)
           2. `Gastrodon` ♀ Lv34 (`Shiny; Body Slam; KO'd Turn 5579 by Demeter's Psychic + Magical Leaf`)
-          3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [likely Eviolite], Crunch`)
-          4. *(Unseen #4)*
-          5. *(Unseen #5)*
+          3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [likely Eviolite], Crunch, Discharge, 1x Hyper Potion used; KO'd Turn 5601 by Seraph's Acid Spray + Psyche's Signal Beam`)
+          4. `Hirameken` ♂ Lv33 (`flatfish/shuriken Fakemon, Protect, W. Shuriken; KO'd Turn 5595 by Electra's Electro Ball`)
+          5. *(Ace #5)*
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
@@ -1141,7 +1141,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (+20% Electric-type move power; found on `SS Rumwagon` stern gallery `(29, 36)` & equipped Turn 4202!)
-- **Stats (Lv35 `Galvantula`, Verified Turn 5497):** HP 99/99 | Atk 64 | Def 54 | SpA 77 | SpD 56 | Spe 88
+- **Stats (Lv36 `Galvantula`, Verified Turn 5607):** HP 101/101 | Atk 65 | Def 55 | SpA 79 | SpD 57 | Spe 91
 - **Current Moves (FULL 4 SLOTS — `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)

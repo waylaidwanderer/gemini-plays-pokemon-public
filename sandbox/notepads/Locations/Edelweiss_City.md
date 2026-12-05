@@ -124,11 +124,11 @@
         - **Swimmer Penny `(15, 11)` (`DEFEATED Turn 5552`):** 3 Pokémon — `Staryu` Lv33, **`Pyukumuku` Lv32 (`Innards Out` — beware OHKO recoil!)**, & `Carvanha` ♂ Lv32 (`Ice Fang`).
         - **Swimmer Simone `(9, 8)` (`DEFEATED Turn 5566`):** 3 Pokémon — `Spawnge` ♀ Lv32 (`sea sponge Fakemon`), `Sacosap` ♂ Lv33 (`Sacoglossa leaf-sheep sea slug Fakemon, >48 Spe, Whirlpool`), & `Shellos` ♂ Lv32 (`super-effective Hidden Power`).
         - **Gym Leader Fabrizia `(12, 4)` (`5 Pokémon — IN PROGRESS Turn 5571+`):**
-          1. `Politoed` ♀ Lv33 (`Shiny; hard-switched out on Turn 1 vs Electra`)
+          1. `Politoed` ♀ Lv33 (`Shiny; signature move Watercolor; KO'd Turn 5605 by Electra's Electro Ball`)
           2. `Gastrodon` ♀ Lv34 (`Shiny; Body Slam; KO'd Turn 5579 by Demeter's Psychic + Magical Leaf`)
-          3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [likely Eviolite], Crunch`)
-          4. *(Unseen #4)*
-          5. *(Unseen #5)*
+          3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [likely Eviolite], Crunch, Discharge, 1x Hyper Potion used; KO'd Turn 5601 by Seraph's Acid Spray + Psyche's Signal Beam`)
+          4. `Hirameken` ♂ Lv33 (`flatfish/shuriken Fakemon, Protect, W. Shuriken; KO'd Turn 5595 by Electra's Electro Ball`)
+          5. *(Ace #5)*
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
