@@ -122,7 +122,13 @@
       - **Gym Chamber (`Museum (10, 1) <-> Chamber (12, 20)`, `Turns 5535–5544`):** Giant watercolor studio canvas with paint-puddle Swimmer ambushes along center column `x = 12`:
         - **Swimmer César `(9, 14)` (`DEFEATED Turn 5541`):** 2 Pokémon — `Poliwhirl` ♀ Lv32 + `Hydroskito` ♀ Lv31 (`bulky Special-Defense Water / Bug or Flying mosquito Fakemon, Bubble Beam`).
         - **Swimmer Penny `(15, 11)` (`DEFEATED Turn 5552`):** 3 Pokémon — `Staryu` Lv33, **`Pyukumuku` Lv32 (`Innards Out` — beware OHKO recoil!)**, & `Carvanha` ♂ Lv32 (`Ice Fang`).
-        - **Swimmer Simone `(9, 8)` (`Turns 5554–5564`):** 3 Pokémon — `Spawnge` ♀ Lv32 (`sea sponge Fakemon`), `Sacosap` ♂ Lv33 (`Sacoglossa leaf-sheep sea slug Fakemon, >48 Spe, Whirlpool`), & `Shellos` ♂ Lv32.
+        - **Swimmer Simone `(9, 8)` (`DEFEATED Turn 5566`):** 3 Pokémon — `Spawnge` ♀ Lv32 (`sea sponge Fakemon`), `Sacosap` ♂ Lv33 (`Sacoglossa leaf-sheep sea slug Fakemon, >48 Spe, Whirlpool`), & `Shellos` ♂ Lv32 (`super-effective Hidden Power`).
+        - **Gym Leader Fabrizia `(12, 4)` (`5 Pokémon — IN PROGRESS Turn 5571+`):**
+          1. `Politoed` ♀ Lv33 (`Shiny; hard-switched out on Turn 1 vs Electra`)
+          2. `Gastrodon` ♀ Lv34 (`Shiny; Body Slam; KO'd Turn 5579 by Demeter's Psychic + Magical Leaf`)
+          3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [likely Eviolite], Crunch`)
+          4. *(Unseen #4)*
+          5. *(Unseen #5)*
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
