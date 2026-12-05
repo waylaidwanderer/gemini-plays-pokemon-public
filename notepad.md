@@ -411,7 +411,9 @@
     - **Ajar Open Door `(29, 4) <-> Old Headquarters (4, 48)` (`Entered Turn 5115`):**
       - Abandoned Syndicate poker headquarters (`poker chips on floor like (7, 45) are decorative; no wild encounters observed on floorboards; custom poker battle flavor text like "Time to fold 'em, Demeter!"`).
       - **Blue Item Ball `(13, 42)` (`Collected Turn 5133`):** **`1x Black Glasses`** (`+20%` Dark-type move power)!
+      - Framed Jazz Poster `(12, 40)` (`Verified Turns 5134–5135`): `"Framed on the wall is a promotional poster for a big band jazz act. The show date is decades old..."`
       - **Bug Punk Elytra (`spinner at (7, 41) -> (7, 43)`, `DEFEATED Turn 5132`, `¥1,080` w/ `Amulet Coin`):** `3 Pokémon` — `Ariados` ♂ Lv29 (`Sucker Punch`, `580` EXP) + `Serenight` ♀ Lv30 (`Psybeam`, `762` EXP) + `Scraggy` ♂ Lv30 (`Bug Bite`, `300` EXP).
+      - **Bug Punk Abdo (`(1, 34 -> 3, 34)`, `DEFEATED Turn 5145`):** `2 Pokémon` — `Whirlipede` ♂ Lv30 (`Net Ball`, OHKO'd by `Demeter`'s `Extrasensory`, `540` EXP) + `Scaypalm` ♂ Lv30 (`Signal Beam`, `Lava Plume`, KO'd by `Seraph`'s `Acid Spray` x2).
 - **Trainers (`The Old Town`):**
   - **Biker Rod (`patrolling near (33..36, 29)`, `DEFEATED Turn 5094`, `¥1,080` w/ `Amulet Coin`):** `3 Pokémon` — `Boomboom` Lv28 (`Flame Burst`, switched out Turn 1) + `Boombomb` Lv30 (`Dusk Ball`, `Aftermath`, resists Flying `0.5x`, `Tri Attack`, OHKO'd by `Dig`; `698` EXP) + `Boomboom` Lv29 (`Flame Burst`, OHKO'd by `Dig`; `269` EXP — **still gave `"Everybody got their fair share!"` even with `Lv33 Demeter`, proving Badge #4 soft cap is `>= Lv34`!**).
 - **Wild Pokémon (`The Old Town`):**
