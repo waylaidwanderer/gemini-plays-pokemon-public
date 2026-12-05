@@ -167,6 +167,11 @@
 ## North Edelweiss (`Entered via The Old Town (10, 11) <-> North Edelweiss (58, 29)`, `Turn 5352`)
 - **Arrival Cutscene (`(58, 29)`, `Turns 5352–5356`):**
   - Emerging from the `The Old Town` wall breach at `(58, 29)` triggers an immediate visit from one of **Uncle Luciano's** white-suited mobsters, who gifts Key Item **`Coin Case`** (`Turn 5355`) and delivers Luciano's summons: *"Uncle Luc' wants to see you at **La Cosa Nostra** by sundown tonight. He's quite excited for your arrival, but he's not to be kept waiting - capische?"*
+- **Key Landmarks & NPCs (`East District`):**
+  - **Pokémon Center (`(53, 47)`, `Healed Turn 5361`):** Boy inside at `(13, 11)` gives a premonition (`Turn 5364–5365`): *"There's a man with psychic powers who lives uptown. He can even bend spoons. Why did I feel the need to tell you that? I don't know, but it might be useful to you somehow, later. Call it a premonition."*
+  - **Evolution Seer (`(56, 46)`, `Verified Turn 5367–5368`):** Offers to reveal how any Pokémon can evolve for **`¥1,000`**.
+  - **Eastern Gatehouse (`(59, 49) <-> Gatehouse (1, 26)`, `Verified Turns 5368–5372`):** Receptionist `(7, 23)` welcomes Iris by name (`"Someone very special called ahead to make sure you could pass!"` — Uncle Luciano cleared us inside, whereas the two exterior Syndicate thugs on Route 13 turned non-tourists away).
+  - **Upper Terrace Staircase (`(48..49, 44..47)`):** Leads up to the elevated uptown cafés & shops (`e.g. yellow-banner door (52, 35)`).
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
