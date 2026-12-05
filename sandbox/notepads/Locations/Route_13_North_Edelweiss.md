@@ -26,7 +26,11 @@
     - Trash Can `(37, 20)`: `"Eh, just some trash."` (`Verified Turn 5096`).
   - **North Dumpster Courtyard (`via alley x=32, y=20..11 -> courtyard (27..37, 5..10)`, `Verified Turns 5103–5114`):**
     - **Secret Dumpster Merchant (`Green Dumpster (32..33, 5)`, `Verified Turns 5112–5114`):** `"I'm the garbage man who lives in a garbage can. My wares are used. Care to peruse?"` — sells **`Smoke Ball` (`¥2,000`)**, **`AdrenalineOrb` (`¥300`)**, **`Cell Battery` (`¥2,000`)**, **`Luminous Moss` (`¥2,000`)**, **`Binding Band` (`¥2,000`)**, and **`Ring Target` (`¥2,000`)**!
-    - **Ajar Open Door `(29, 4)`** (`investigating Turn 5115!`).
+    - Trash Can `(34, 5)`: `"Eh, just some trash."` (`Verified Turn 5115`).
+    - **Ajar Open Door `(29, 4) <-> Old Headquarters (4, 48)` (`Entered Turn 5115`):**
+      - Abandoned Syndicate poker headquarters (`poker chips on floor like (7, 45) are decorative; no wild encounters observed on floorboards; custom poker battle flavor text like "Time to fold 'em, Demeter!"`).
+      - **Blue Item Ball `(13, 42)`:** On right poker table (`collect right after defeating Bug Punk Elytra!`).
+      - **Bug Punk Elytra (`spinner at (7, 41)`, `Battling Turn 5118+`):** `3 Pokémon` — `Ariados` ♂ Lv29 (`Sucker Punch`, `580` EXP) + `Serenight` ♀ Lv30 (`Psybeam`) + 1 remaining.
 - **Trainers (`The Old Town`):**
   - **Biker Rod (`patrolling near (33..36, 29)`, `DEFEATED Turn 5094`, `¥1,080` w/ `Amulet Coin`):** `3 Pokémon` — `Boomboom` Lv28 (`Flame Burst`, switched out Turn 1) + `Boombomb` Lv30 (`Dusk Ball`, `Aftermath`, resists Flying `0.5x`, `Tri Attack`, OHKO'd by `Dig`; `698` EXP) + `Boomboom` Lv29 (`Flame Burst`, OHKO'd by `Dig`; `269` EXP — **still gave `"Everybody got their fair share!"` even with `Lv33 Demeter`, proving Badge #4 soft cap is `>= Lv34`!**).
 - **Wild Pokémon (`The Old Town`):**
