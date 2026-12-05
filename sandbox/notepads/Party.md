@@ -17,18 +17,20 @@
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
 
-## 2. Anansi — Ariados (♂) — (#018, Long Leg Pokémon — evolved from `Spinarak` `#017` at Lv22 on Turn 2174!)
-- **Nickname:** `Anansi` (West African spider trickster god of stories; caught Lv2 in Webbed Woods on Turn 106–108)
-- **Type:** `Bug / Poison` (Verified Turn 2176 PokéDex)
-- **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
-- **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
-- **Held Item:** `Muscle Band` (`+10%` physical move power; earned from Tenant Stuley in South Edelweiss Building L 2F East & equipped Turn 4872 over `Soothe Bell`!)
-- **Stats (Lv36 `Ariados`, Verified Turn 5564):** HP 110/110 | Atk 86 | Def 72 | SpA 61 | SpD 76 | Spe 51
-- **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv35], `Agility` [skipped Lv32], **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
-  - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
-  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/`Substitute` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
-  - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
-  - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
+## 2. Limulus — Xiphoshell (♂) — (#167, Clubtailed Pokémon — swapped into Active Party Slot 4 on Turn 5712!)
+- **Nickname:** `Limulus` (Genus *Limulus polyphemus* = Atlantic horseshoe crab; caught Lv23 in `Reservoir Tunnel (60, 17)` on Turns 4404–4410)
+- **Type:** `Water / Fighting` (Verified Turn 5709 Summary)
+  - **Resistances (`7x`!):** Rock, Ice, Fire, Water, Bug, Dark, Steel
+  - **Weaknesses:** Flying, Grass, Electric, Psychic, Fairy
+- **Nature:** `Roguish` (Verified Turn 5709 Summary)
+- **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
+- **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
+- **Stats (Lv23 `Xiphoshell`, Verified Turn 5709):** HP 64/64 | Atk 62 | Def 71 | SpA 40 | SpD 45 | Spe 27
+- **Current Moves:**
+  - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
+  - `Double Hit` (Normal, Physical, 35x2 = 70 BP, 90% Acc, 10 PP — candidate slot for `HM03 Surf`!)
+  - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
+  - `Revenge` (Fighting, Physical, **60 -> 120 BP STAB + `Muscle Band`** when damaged earlier in the turn, 100% Acc, 10 PP — pairs naturally with `Limulus`'s high `71 Def` & low `27 Spe`!)
 
 ## 3. Psyche — Serenight (♀) — (#027, Original Fakemon — evolved from `Cozycoon` `#026` at Lv20 while `SLP` from `Rest` on Turn 1919!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 as `Sleepillar` `#025` in Webbed Woods on Turn 114–116)
