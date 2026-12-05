@@ -408,6 +408,7 @@
   - **Biker Rod (`patrolling near (33..36, 29)`, `DEFEATED Turn 5094`, `¥1,080` w/ `Amulet Coin`):** `3 Pokémon` — `Boomboom` Lv28 (`Flame Burst`, switched out Turn 1) + `Boombomb` Lv30 (`Dusk Ball`, `Aftermath`, resists Flying `0.5x`, `Tri Attack`, OHKO'd by `Dig`; `698` EXP) + `Boomboom` Lv29 (`Flame Burst`, OHKO'd by `Dig`; `269` EXP — **still gave `"Everybody got their fair share!"` even with `Lv33 Demeter`, proving Badge #4 soft cap is `>= Lv34`!**).
 - **Wild Pokémon (`The Old Town`):**
   - **`Balluna` ♀ Lv26** (`#172` Bouncepad Pokémon, **`Fighting / Fairy`**, `2'00"`, `55.3 lbs`, Moves: `Bibbidi Bop`, `Double Kick` — **caught first Great Ball & nicknamed `Columbina`** [Box 2, 50th species caught] at `(39, 31)` on `Turns 5067–5075`; `326` EXP w/ `"Everybody got their fair share!"`).
+  - **`Magnemite` Lv26** (`#168` Magnet Pokémon, **`Electric / Steel`**, `1'00"`, `13.2 lbs` — **caught first PokéBall & nicknamed `Faraday`** [Box 2, 51st species caught] at `(36, 21)` on `Turns 5097–5102`; `241` EXP w/ `"Everybody got their fair share!"`).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**
@@ -1120,6 +1121,7 @@
 - **Gaia — Wriglime (♀, Lv25, `#213` Polishing Pokémon):** **`Ground / Bug`** (`1'08"`, `33.7 lbs.`, placed in `Box 2` — Original earthworm/gem-polishing Fakemon; PokéDex: *"While it is primarily a composter, Wriglime has a hobby of sorts: polishing rocks with its body secretions until they sparkle like diamonds"*; caught first ball in a `Great Ball` after `Sleep Powder` inside `Reservoir Tunnel` on Turns 4445–4452; observed move: `Bug Bite`).
 - **Rikki — Gooslett (♀, Lv15, `#102` Skulking Pokémon):** **`Dark / Normal`** (`1'04"`, `13.4 lbs.`, placed in `Box 2` — Original snake-hunting mongoose Fakemon; PokéDex: *"It primarily preys on snake Pokémon. In regions with overpopulations of those Pokémon, Gooslett will often be introduced to help lower them"*; flushed from under the bed `(1, 4)` in South Edelweiss Building F 3F & caught first ball in a `PokéBall` after `Thunder Wave` on Turns 4578–4586!).
 - **Columbina — Balluna (♀, Lv26, `#172` Bouncepad Pokémon):** **`Fighting / Fairy`** (`2'00"`, `55.3 lbs.`, placed in `Box 2`, evolves into `#173 Balonceo` — Original clown/jester Fakemon; PokéDex: *"Balluna makes squeaking sounds when it walks. People find this cute, so it's a common house Pokémon. Yet, its rowdiness is underestimated."*; caught first ball in a `Great Ball` after `Sleep Powder` inside `The Old Town (39, 31)` on Turns 5067–5075; observed moves: `Bibbidi Bop`, `Double Kick`).
+- **Faraday — Magnemite (Genderless, Lv26, `#168` Magnet Pokémon):** **`Electric / Steel`** (`1'00"`, `13.2 lbs.`, placed in `Box 2` — PokéDex: *"Magnemite comes about in all regions with industrial infrastructure. Its convergent manifestation is a wonder to Pokémon researchers."*; caught first ball in a `PokéBall` inside `The Old Town (36, 21)` on Turns 5097–5102; observed move: `-2 Def` `Metal Sound` / `Screech`).
 
 
 
