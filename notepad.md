@@ -16,12 +16,12 @@
 - Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration. Heading west via **Route 13** toward **North Edelweiss & Edelweiss Labs** where Monty is waiting!
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 33, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 91, Atk 64, Def 55, SpA 52, SpD 56, Spe 73 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Caspian** (Coppeshu ♂, #008, Lv. 34, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 93, Atk 65, Def 57, SpA 53, SpD 58, Spe 76 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Gastrodon ♀, #161, Lv. 35, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 129, Atk 71, Def 64, SpA 78, SpD 69, Spe 43 | Moves: **Muddy Water** (90 BP 85% Acc 10 PP STAB Special Water, 10% Acc drop; learned Lv. 35 over TM03 Water Pulse, turn 5231), Recover, Mud Bomb (STAB Ground!), AncientPower.
-- **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
+- **Orpheus** (Acolith ♂, #016, Lv. 30, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 99, Atk 52, Def 63, SpA 64, SpD 68, Spe 50 | Moves: Dig, Double Kick, Chatter, Sing.
 - **Ares** (Scrafty ♂, #051, Lv. 32, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Black Glasses**) — Ability: Moxie | Stats: HP 85, Atk 72, Def 85, SpA 43, SpD 80, Spe 48 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
-- **Vulcan** (Growlithe ♂, #079, Lv. 29, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 79, Atk 53, Def 35, SpA 53, SpD 38, Spe 52 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite.
-- **Electra** (Galvantula ♀, #020, Lv. 31, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! Holding **Persim Berry**) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 88, Atk 63, Def 47, SpA 71, SpD 46, Spe 78 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
+- **Vulcan** (Growlithe ♂, #079, Lv. 30, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 82, Atk 55, Def 36, SpA 55, SpD 39, Spe 54 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite. *(Skipped Agility at Lv. 30.)*
+- **Electra** (Galvantula ♀, #020, Lv. 32, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! Holding **Persim Berry**) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 90, Atk 66, Def 49, SpA 73, SpD 47, Spe 80 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
@@ -896,11 +896,13 @@
 - **Bug Punk Abdo `(1, 34)`** (defeated turn 5168): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Scaypalm Lv. 30` (Bug/Fire).
 - **Skipped Trainer:** Bug Punk `(13, 29)` on central hall right edge (slipped past on `x=9`).
 - **Playing-Card Archway `(11, 25)`:** Leads into the **Grand Candelabra / Jazz Hall** (`(9, 17)` -> `(9, 3)`).
-- **BOSS — `Bug Punk Head` `(9, 3)` (4 Pokémon; scouted Turns 5192–5252):**
-  - **#1 `Magcargo ♀ Lv. 32`** (`Passho Berry`, `Flame Burst, Swagger, AncientPower`) — **Counter:** Lead **Shellie** (`Mud Bomb` = 4x SE Ground, bypasses Passho Berry, OHKOs before Swagger!).
-  - **#2 `Scolipede ♀ Lv. 32`** (`X-Scissor, Swagger` — ALWAYS leads Swagger vs non-confused target!) — **Counter:** Shellie `AncientPower` (2x SE Rock, ~65% dmg = 2HKO) or **Vulcan** (Fire) / **Caspian** (`Persim Berry` if needed, don't risk +5 Atk confusion!).
-  - **#3 `Mayflyro ♀ Lv. 31`** (Scaypalm evo, Bug/Fire; **Head uses `X Sp. Atk` on Turn 1!**; knows **`Lava Plume`** [hit Water/Ground Shellie for 64+ dmg through resistance -> likely **Tinted Lens**!] & **`Air Slash`**!) — **Counter:** Unconfused **Shellie** (`4x SE AncientPower` or `Muddy Water` on the free `X Sp. Atk` Turn 1 -> OHKO before it attacks!) OR **Vulcan** (`Flash Fire` immune to `Lava Plume`, watch `Air Slash`) / **Electra** (`Thunder Wave`).
-  - **#4 Ace:** Unseen yet (likely Bug/Dark or Bug/Poison spider ace — bring full 6/6 healthy party + Potions/Revives!).
+- **BOSS — `Bug Punk Head` `(9, 3)` (DEFEATED Turn 5362, `+₽1,152` w/ Amulet Coin, 0 items used!):**
+  - Full 4-Pokémon team:
+    1. `Magcargo ♀ Lv. 32` (`Passho Berry`, `Flame Burst, Swagger, AncientPower`) — OHKO'd Turn 1 by Shellie `Mud Bomb`.
+    2. `Scolipede ♀ Lv. 32` (`X-Scissor, Swagger, Pursuit`) — Electra `Thunder Wave` + `Sticky Web`, Shellie `AncientPower` 2HKO (hit 10% omniboost!).
+    3. `Sinisign ♀ Lv. 30` (Poison/Dark) — caught in `Sticky Web`, OHKO'd by `+1` Shellie `Mud Bomb`.
+    4. `Mayflyro ♀ Lv. 31` (Scaypalm evo, Bug/Fire; `Lava Plume` [likely Tinted Lens!], `Air Slash`; Head uses `X Sp. Atk` when it stays in) — OHKO'd by `+1` Shellie 4x SE `AncientPower`!
+  - **Rewards & Lore:** Gives **`TM21 (Swagger)`**! Mentions he got TM21 from *"a masked 'hero...' Well, he wasn't a Gym Leader either. Maybe looking for fortune off the beaten path will lead you to greater things than just our lousy Gym Leaders... Maybe you'll meet him, too..."*
 
 
 <hr>

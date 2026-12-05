@@ -26,8 +26,10 @@
 - **Bug Punk Abdo `(1, 34)`** (defeated turn 5168): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Scaypalm Lv. 30` (Bug/Fire).
 - **Skipped Trainer:** Bug Punk `(13, 29)` on central hall right edge (slipped past on `x=9`).
 - **Playing-Card Archway `(11, 25)`:** Leads into the **Grand Candelabra / Jazz Hall** (`(9, 17)` -> `(9, 3)`).
-- **BOSS — `Bug Punk Head` `(9, 3)` (4 Pokémon; scouted Turns 5192–5252):**
-  - **#1 `Magcargo ♀ Lv. 32`** (`Passho Berry`, `Flame Burst, Swagger, AncientPower`) — **Counter:** Lead **Shellie** (`Mud Bomb` = 4x SE Ground, bypasses Passho Berry, OHKOs before Swagger!).
-  - **#2 `Scolipede ♀ Lv. 32`** (`X-Scissor, Swagger` — ALWAYS leads Swagger vs non-confused target!) — **Counter:** Shellie `AncientPower` (2x SE Rock, ~65% dmg = 2HKO) or **Vulcan** (Fire) / **Caspian** (`Persim Berry` if needed, don't risk +5 Atk confusion!).
-  - **#3 `Mayflyro ♀ Lv. 31`** (Scaypalm evo, Bug/Fire; **Head uses `X Sp. Atk` on Turn 1!**; knows **`Lava Plume`** [hit Water/Ground Shellie for 64+ dmg through resistance -> likely **Tinted Lens**!] & **`Air Slash`**!) — **Counter:** Unconfused **Shellie** (`4x SE AncientPower` or `Muddy Water` on the free `X Sp. Atk` Turn 1 -> OHKO before it attacks!) OR **Vulcan** (`Flash Fire` immune to `Lava Plume`, watch `Air Slash`) / **Electra** (`Thunder Wave`).
-  - **#4 Ace:** Unseen yet (likely Bug/Dark or Bug/Poison spider ace — bring full 6/6 healthy party + Potions/Revives!).
+- **BOSS — `Bug Punk Head` `(9, 3)` (DEFEATED Turn 5362, `+₽1,152` w/ Amulet Coin, 0 items used!):**
+  - Full 4-Pokémon team:
+    1. `Magcargo ♀ Lv. 32` (`Passho Berry`, `Flame Burst, Swagger, AncientPower`) — OHKO'd Turn 1 by Shellie `Mud Bomb`.
+    2. `Scolipede ♀ Lv. 32` (`X-Scissor, Swagger, Pursuit`) — Electra `Thunder Wave` + `Sticky Web`, Shellie `AncientPower` 2HKO (hit 10% omniboost!).
+    3. `Sinisign ♀ Lv. 30` (Poison/Dark) — caught in `Sticky Web`, OHKO'd by `+1` Shellie `Mud Bomb`.
+    4. `Mayflyro ♀ Lv. 31` (Scaypalm evo, Bug/Fire; `Lava Plume` [likely Tinted Lens!], `Air Slash`; Head uses `X Sp. Atk` when it stays in) — OHKO'd by `+1` Shellie 4x SE `AncientPower`!
+  - **Rewards & Lore:** Gives **`TM21 (Swagger)`**! Mentions he got TM21 from *"a masked 'hero...' Well, he wasn't a Gym Leader either. Maybe looking for fortune off the beaten path will lead you to greater things than just our lousy Gym Leaders... Maybe you'll meet him, too..."*
