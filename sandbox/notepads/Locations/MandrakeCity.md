@@ -37,6 +37,7 @@
   - Receptionist offers Pokémon grooming (friendship).
   - Sunburned patron in tanning room `(5, 11)` gives free **`Burn Heal`**.
   - Chief hairdresser `(11, 12)` reveals **Mandrake City's Gym Leader is Augustus** (receives misdirected shipments of flour, frying oil, and chocolate dipping intended for Mandrake's Gym!) and offers custom "choco-mousse styling" for **Swirlix or Slurpuff**.
+  - **Pogotropica Cafe Counter `(8, 15)`** (east room via `(6, 13)`): Sells `Coffee (₽600 — +20 HP & Speed)`, `Cacnea Juice (₽200)`, `Fresh Water (₽500)`, `Casteliacone (₽700)`, `WhippedDream (₽2,000)`, `Burn Heal (₽200)`. Barista at `(11, 17)` shares stories if visited again tomorrow.
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
   - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
   - **Shoal Salts collected (3/5):** `(64, 46)`, `(60, 37)`, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
