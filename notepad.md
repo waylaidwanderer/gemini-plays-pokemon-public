@@ -232,6 +232,7 @@
   - **FREE Move Relearner** (`(1, 15)` inside left counter — confirmed free tutoring, turn 4205!).
 - **Blue House East of Pokémon Center (`(42, 40)`):** Touring gal offers to trade her **Obakid** (found disguised in her vacuum cleaner) for a **Phanpy**.
 - **Sailors' Blue House (`(42, 32)`):** Two old sailors hint at a secret **sailor's hideaway / pirates' cove on Route 12** with buried treasures!
+- **Upper-East Blue Villa (`(44, 16)`, east of Dept Store):** Maid jokes about swapping rich snowbirds' gold jewelry to sell at Edelweiss's CASH4GOLD.
 - **Battle Chalét (`(29, 32)`, sign `(32, 32)`):** Red-roofed Battle Frontier pop-up facility offering the optional **Rental Swap Tournament** (Battle Factory style).
 - **Pokémon Socialite Society Meeting Hall (`(17, 34)`, sign `(19, 34)`):**
   - Elderly lady `(6, 2)`: **Effort Ribbon** giver (checks EVs).
