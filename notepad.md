@@ -1016,10 +1016,10 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; earned from Tenant Stuley in South Edelweiss Building L 2F East & equipped Turn 4872 over `Soothe Bell`!)
-- **Stats (Lv31 `Ariados`, Verified Turn 4246):** HP 95/95 | Atk 74 | Def 61 | SpA 53 | SpD 66 | Spe 43
-- **Current Moves (FULL 4 SLOTS — **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
+- **Stats (Lv32 `Ariados`, Verified Turn 5087):** HP 98/98 | Atk 77 | Def 63 | SpA 54 | SpD 68 | Spe 45
+- **Current Moves (FULL 4 SLOTS — `Agility` [skipped Lv32], **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
-  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/resist Berries + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
+  - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/`Substitute` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
   - `Shadow Sneak` (Ghost, Physical, **40 BP, `+1 Priority`**, 100% Acc, 30 PP — **first-strike Physical Ghost priority off `+Atk` nature!** Learned Lv19 on Turn 1635 over `Cut`!)
   - `Night Shade` (Ghost, Special, 15 PP, 100% Acc — **deals flat True Damage equal to `Anansi`'s level, ignoring Defense/SpD & resistances!** Learned Lv15 on Turn 926 over `Absorb`!)
 
@@ -1030,7 +1030,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv31 `Serenight`, Verified Turn 4328):** HP 90/90 | Atk 38 | Def 57 | SpA 79 | SpD 56 | Spe 58
+- **Stats (Lv32 `Serenight`, Verified Turn 5093):** HP 93/93 | Atk 39 | Def 59 | SpA 82 | SpD 58 | Spe 60
 - **Current Moves (FULL 4 SLOTS — `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
@@ -1043,7 +1043,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv32 `Stalkern`, Verified Turn 4317):** HP 82/82 | Atk 39 | Def 48 | SpA 68 | SpD 61 | Spe 42
+- **Stats (Lv33 `Stalkern`, Verified Turn 5086):** HP 85/85 | Atk 40 | Def 50 | SpA 70 | SpD 63 | Spe 43
 - **Current Moves (FULL 4 SLOTS — `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Extrasensory` (Psychic, Special, **80 BP STAB**, 100% Acc, 20 PP — 10% Flinch; learned Lv27 on Turn 3378 over `Confusion`!)
@@ -1119,6 +1119,7 @@
 - **Limulus — Xiphoshell (♂, Lv23, `#167` Clubtailed Pokémon):** **`Water / Fighting`** (`3'07"`, `70.3 lbs.`, ~68 HP at Lv23, Ability: **`Anticipation`**, placed in `Box 2` — Original horseshoe-crab/Oni kanabō Fakemon; PokéDex: *"Xiphoshell swims upside-down at a 30-degree angle. Its reversed shell, in motion, invokes the image of an Oni"*; caught in a `PokéBall` after `Leech Seed` inside `Reservoir Tunnel (60, 17)` on Turns 4404–4410; observed moves: `Pursuit`, `Razor Shell`).
 - **Gaia — Wriglime (♀, Lv25, `#213` Polishing Pokémon):** **`Ground / Bug`** (`1'08"`, `33.7 lbs.`, placed in `Box 2` — Original earthworm/gem-polishing Fakemon; PokéDex: *"While it is primarily a composter, Wriglime has a hobby of sorts: polishing rocks with its body secretions until they sparkle like diamonds"*; caught first ball in a `Great Ball` after `Sleep Powder` inside `Reservoir Tunnel` on Turns 4445–4452; observed move: `Bug Bite`).
 - **Rikki — Gooslett (♀, Lv15, `#102` Skulking Pokémon):** **`Dark / Normal`** (`1'04"`, `13.4 lbs.`, placed in `Box 2` — Original snake-hunting mongoose Fakemon; PokéDex: *"It primarily preys on snake Pokémon. In regions with overpopulations of those Pokémon, Gooslett will often be introduced to help lower them"*; flushed from under the bed `(1, 4)` in South Edelweiss Building F 3F & caught first ball in a `PokéBall` after `Thunder Wave` on Turns 4578–4586!).
+- **Columbina — Balluna (♀, Lv26, `#172` Bouncepad Pokémon):** **`Fighting / Fairy`** (`2'00"`, `55.3 lbs.`, placed in `Box 2`, evolves into `#173 Balonceo` — Original clown/jester Fakemon; PokéDex: *"Balluna makes squeaking sounds when it walks. People find this cute, so it's a common house Pokémon. Yet, its rowdiness is underestimated."*; caught first ball in a `Great Ball` after `Sleep Powder` inside `The Old Town (39, 31)` on Turns 5067–5075; observed moves: `Bibbidi Bop`, `Double Kick`).
 
 
 
