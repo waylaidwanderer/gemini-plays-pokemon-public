@@ -902,7 +902,7 @@
     2. `Scolipede ♀ Lv. 32` (`X-Scissor, Swagger, Pursuit`) — Electra `Thunder Wave` + `Sticky Web`, Shellie `AncientPower` 2HKO (hit 10% omniboost!).
     3. `Sinisign ♀ Lv. 30` (Poison/Dark) — caught in `Sticky Web`, OHKO'd by `+1` Shellie `Mud Bomb`.
     4. `Mayflyro ♀ Lv. 31` (Scaypalm evo, Bug/Fire; `Lava Plume` [likely Tinted Lens!], `Air Slash`; Head uses `X Sp. Atk` when it stays in) — OHKO'd by `+1` Shellie 4x SE `AncientPower`!
-  - **Rewards & Lore:** Gives **`TM21 (Swagger)`**! Mentions he got TM21 from *"a masked 'hero...' Well, he wasn't a Gym Leader either. Maybe looking for fortune off the beaten path will lead you to greater things than just our lousy Gym Leaders... Maybe you'll meet him, too..."*
+  - **Rewards & Lore:** Gives **`TM21 (Swagger)`**, **inducts Astra into the Bug Gang**, and registers **Bug Punk Head in the PokéNav**! Mentions he got TM21 from *"a masked 'hero...' Well, he wasn't a Gym Leader either. Maybe looking for fortune off the beaten path will lead you to greater things than just our lousy Gym Leaders... Maybe you'll meet him, too..."*
 
 
 <hr>
