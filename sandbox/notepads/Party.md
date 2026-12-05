@@ -9,7 +9,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** `SafetyGoggles` (immunity to Sandstorm/Hail damage & powder/spore moves; won at `La Casa de Lucha` & equipped Turn 2000!)
+- **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates; swapped from `Demeter` on Turn 5252)
 - **Stats (Lv34 `Mokaboom`, Verified Turn 5206):** HP 90/90 | Atk 49 | Def 62 | SpA 70 | SpD 59 | Spe 77
 - **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
@@ -23,7 +23,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; earned from Tenant Stuley in South Edelweiss Building L 2F East & equipped Turn 4872 over `Soothe Bell`!)
-- **Stats (Lv33 `Ariados`, Verified Turn 5156):** HP 101/101 | Atk 79 | Def 66 | SpA 56 | SpD 70 | Spe 46
+- **Stats (Lv34 `Ariados`, Verified Turn 5258):** HP 103/103 | Atk 81 | Def 68 | SpA 58 | SpD 72 | Spe 47
 - **Current Moves (FULL 4 SLOTS — `Agility` [skipped Lv32], **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/`Substitute` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
@@ -49,8 +49,8 @@
 - **Type:** `Grass / Psychic` (Verified Turn 1571 PokéDex — "Eyestalk Pokémon")
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
-- **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates! Obtained from Speedwell Caravan Wagon `(19, 23)` & equipped Turn 2740)
-- **Stats (Lv34 `Stalkern`, Verified Turn 5155):** HP 87/87 | Atk 42 | Def 52 | SpA 72 | SpD 65 | Spe 44
+- **Held Item:** *(None — `SafetyGoggles` in Bag)*
+- **Stats (Lv35 `Stalkern`, Verified Turn 5257):** HP 90/90 | Atk 43 | Def 54 | SpA 75 | SpD 66 | Spe 46
 - **Current Moves (FULL 4 SLOTS — `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Extrasensory` (Psychic, Special, **80 BP STAB**, 100% Acc, 20 PP — 10% Flinch; learned Lv27 on Turn 3378 over `Confusion`!)
@@ -63,12 +63,12 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (+20% Electric-type move power; found on `SS Rumwagon` stern gallery `(29, 36)` & equipped Turn 4202!)
-- **Stats (Lv32 `Galvantula`, Verified Turn 5127):** HP 90/90 | Atk 58 | Def 48 | SpA 71 | SpD 51 | Spe 80
-- **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv33 `Galvantula`, Verified Turn 5265):** HP 93/93 | Atk 60 | Def 50 | SpA 73 | SpD 53 | Spe 82
+- **Current Moves (FULL 4 SLOTS — `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
-  - `Bug Bite` (Bug, Physical, 60 BP STAB, 20 PP — **steals & eats foe's held Berry, pairing with `Unnerve`!** Learned Lv15 on Turn 994 over `Fury Cutter`!)
+  - `Electro Ball` (Electric, Special, **60–150 BP STAB + `Magnet`**, 100% Acc, 10 PP — scales up to `120–150 BP` against `Sticky Web` / `Thunder Wave` / `Electroweb`-slowed targets! Learned Lv33 on Turn 5267 over `Bug Bite`!)
 
 ## 6. Athena — Acolith (♀) — (#016, Bellowing Pokémon — evolved from `Leonte` `#015` at Lv25 on Turn 3240!)
 - **Nickname:** `Athena` (Greek goddess of wisdom & tactical warfare; caught Lv4 on Route 3 outside Catsear Industrial Glassworks on Turn 329–331)
@@ -79,7 +79,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
-- **Stats (Lv33 `Acolith`, Verified Turn 5131):** HP 105/105 | Atk 49 | Def 69 | SpA 66 | SpD 72 | Spe 53
+- **Stats (Lv34 `Acolith`, Verified Turn 5264):** HP 107/107 | Atk 50 | Def 71 | SpA 68 | SpD 74 | Spe 55
 - **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `64 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
