@@ -175,6 +175,13 @@
     - **Tier 1 West Villa `(43, 35)` (`Cleared Turns 5382–5389`):** HM-tip residents on 1F; rooftop elder `(45, 33)` (`reached via L-stairs (0, 6)->(0, 2)->(2, 2); exit roof by stepping Left onto & off (43, 32)`) reflects on South Edelweiss's labor.
     - **Tier 1 East Villa `(52, 35)` (`Cleared Turns 5390–5393`):** Elderly couple formerly from `The Old Town` (`notes unique Pokémon moved in after abandonment`).
     - **Tier 2 West Villa `(43, 24)` (`Cleared Turns 5395–5397`):** Couple discussing oceanic Electric-types thriving in Athanto's waters.
+    - **Tier 2 East Villa `(52, 24)` (`Cleared Turns 5398–5400`):** Family on 1F; Hex Maniac on rooftop `(52, 22)` is a **free `Metronome` Move Tutor**!
+  - **Central Promenade & Cliffside Boutiques (`x = 29..40, y = 28..53`, `Verified Turns 5401–5414`):**
+    - **North Gatehouse (`(32..37, 26..28) <-> Gatehouse (6, 19)`):** Leads north toward **Route 14**.
+    - **Crown Carat Jewelers (`(40, 32)`, `Verified Turns 5406–5410`):**
+      - Top clerk `(5, 4)` sells **`Hard Stone` (`¥4,800`)**, **`Float Stone` (`¥1,200`)**, **`Icy Rock` (`¥4,800`)**, **`Smooth Rock` (`¥4,800`)**, **`Heat Rock` (`¥4,800`)**, and **`Damp Rock` (`¥4,800`)**!
+      - Side proprietor `(10, 6)` sells high-denomination wealth stores: **`Luxury Ball` (`¥40,000`)**, **`Nugget` (`¥10,000`)**, **`Star Piece` (`¥9,800`)**, and **`Big Pearl` (`¥7,500`)**.
+    - **Souvenir Doll Boutique (`(40, 39)`, `Verified Turns 5403–5405`):** Sells Secret Base dolls.
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
