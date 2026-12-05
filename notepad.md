@@ -405,6 +405,9 @@
     - Wall Poster `(39, 30)`: `"(It's a help wanted sign...)"` / `"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"`
     - Barred Door `(41, 30)`: `"The door is locked up tight."`
     - Trash Can `(37, 20)`: `"Eh, just some trash."` (`Verified Turn 5096`).
+  - **Southwest Dead-End Alley (`(15..27, 31..33)`, `Cleared Turns 5285–5295`):**
+    - Green Dumpster `(23..24, 31)`: empty.
+    - **Blue Item Ball `(15, 31)` (`Collected Turn 5295`):** **`1x Dusk Stone`**!
   - **North Dumpster Courtyard (`via alley x=32, y=25..8 [bypass streetlamp (32, 27) via (31, 28..25)] -> courtyard (27..37, 5..10)`, `Verified Turns 5103–5114, 5243–5244`):**
     - **Secret Dumpster Merchant (`Green Dumpster (32..33, 5)`, `Verified Turns 5112–5114`):** `"I'm the garbage man who lives in a garbage can. My wares are used. Care to peruse?"` — sells **`Smoke Ball` (`¥2,000`)**, **`AdrenalineOrb` (`¥300`)**, **`Cell Battery` (`¥2,000`)**, **`Luminous Moss` (`¥2,000`)**, **`Binding Band` (`¥2,000`)**, and **`Ring Target` (`¥2,000`)**!
     - Trash Can `(34, 5)`: `"Eh, just some trash."` (`Verified Turn 5115`).
@@ -425,6 +428,7 @@
           - **Post-Battle Reward & Lore (`Turns 5276–5278`):** Awards **`TM21` (`Swagger`)** (obtained from a *"masked 'hero'"* who wasn't a Gym Leader either), reveals he was once looking for the elusive Gym Leaders himself, and **registers `Bug Punk Head` in the PokéNav**!
 - **Trainers (`The Old Town`):**
   - **Biker Rod (`patrolling near (33..36, 29)`, `DEFEATED Turn 5094`, `¥1,080` w/ `Amulet Coin`):** `3 Pokémon` — `Boomboom` Lv28 (`Flame Burst`, switched out Turn 1) + `Boombomb` Lv30 (`Dusk Ball`, `Aftermath`, resists Flying `0.5x`, `Tri Attack`, OHKO'd by `Dig`; `698` EXP) + `Boomboom` Lv29 (`Flame Burst`, OHKO'd by `Dig`; `269` EXP — **still gave `"Everybody got their fair share!"` even with `Lv33 Demeter`, proving Badge #4 soft cap is `>= Lv34`!**).
+  - **Punk Billy (`spinner at (20, 31) -> (20, 32)`, `DEFEATED Turn 5294`, `¥720`):** `2 Pokémon` — `Sinisign` ♀ Lv28 (`Acid Spray`) + `Growlithe` ♂ Lv30 (`Flame Burst`).
 - **Wild Pokémon (`The Old Town`):**
   - **`Balluna` ♀ Lv26** (`#172` Bouncepad Pokémon, **`Fighting / Fairy`**, `2'00"`, `55.3 lbs`, Moves: `Bibbidi Bop`, `Double Kick` — **caught first Great Ball & nicknamed `Columbina`** [Box 2, 50th species caught] at `(39, 31)` on `Turns 5067–5075`; `326` EXP w/ `"Everybody got their fair share!"`).
   - **`Magnemite` Lv26** (`#168` Magnet Pokémon, **`Electric / Steel`**, `1'00"`, `13.2 lbs` — **caught first PokéBall & nicknamed `Faraday`** [Box 2, 51st species caught] at `(36, 21)` on `Turns 5097–5102`; `241` EXP w/ `"Everybody got their fair share!"`).
