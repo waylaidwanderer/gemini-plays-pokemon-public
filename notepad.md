@@ -405,7 +405,7 @@
     - Wall Poster `(39, 30)`: `"(It's a help wanted sign...)"` / `"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"`
     - Barred Door `(41, 30)`: `"The door is locked up tight."`
     - Trash Can `(37, 20)`: `"Eh, just some trash."` (`Verified Turn 5096`).
-  - **North Dumpster Courtyard (`via alley x=32, y=20..11 -> courtyard (27..37, 5..10)`, `Verified Turns 5103–5114`):**
+  - **North Dumpster Courtyard (`via alley x=32, y=25..8 [bypass streetlamp (32, 27) via (31, 28..25)] -> courtyard (27..37, 5..10)`, `Verified Turns 5103–5114, 5243–5244`):**
     - **Secret Dumpster Merchant (`Green Dumpster (32..33, 5)`, `Verified Turns 5112–5114`):** `"I'm the garbage man who lives in a garbage can. My wares are used. Care to peruse?"` — sells **`Smoke Ball` (`¥2,000`)**, **`AdrenalineOrb` (`¥300`)**, **`Cell Battery` (`¥2,000`)**, **`Luminous Moss` (`¥2,000`)**, **`Binding Band` (`¥2,000`)**, and **`Ring Target` (`¥2,000`)**!
     - Trash Can `(34, 5)`: `"Eh, just some trash."` (`Verified Turn 5115`).
     - **Ajar Open Door `(29, 4) <-> Old Headquarters (4, 48)` (`Entered Turn 5115`):**
