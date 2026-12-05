@@ -17,7 +17,7 @@
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 33, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 91, Atk 64, Def 55, SpA 52, SpD 56, Spe 73 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Gastrodon ♀, #161, Lv. 34, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 125, Atk 69, Def 62, SpA 76, SpD 67, Spe 41 | Moves: Water Pulse, Recover, Mud Bomb (STAB Ground!), AncientPower.
+- **Shellie** (Gastrodon ♀, #161, Lv. 35, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 129, Atk 71, Def 64, SpA 78, SpD 69, Spe 43 | Moves: **Muddy Water** (90 BP 85% Acc 10 PP STAB Special Water, 10% Acc drop; learned Lv. 35 over TM03 Water Pulse, turn 5231), Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 29, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 96, Atk 51, Def 61, SpA 62, SpD 65, Spe 48 | Moves: Dig, Double Kick, Chatter, Sing.
 - **Ares** (Scrafty ♂, #051, Lv. 32, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Silk Scarf**) — Ability: Moxie | Stats: HP 85, Atk 72, Def 85, SpA 43, SpD 80, Spe 48 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 29, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 79, Atk 53, Def 35, SpA 53, SpD 38, Spe 52 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite.
@@ -58,7 +58,7 @@
 - **Karkinos** (Xiphoshell ♂, #167, Lv. 25, Water/Fighting — Clubtailed Pokémon) — Caught in Reservoir Tunnel in Poké Ball (turn 4747; `Detect, Double Hit, Sucker Punch, Revenge`). *(Box 2)*
 - **Artemis** (Balluna ♀, #172, Lv. 26, Fighting/Fairy — Bouncepad Pokémon, teal/cyan color variant) — Caught in North Edelweiss Back-Alley in Great Ball (turn 5010; `Low Kick, Bounce, Bibbidi Bop`). *(Box 2)*
 - **Hecate** (Obakid ♀, #174, Lv. 25, Ghost — Lampshade Pokémon) — Caught in The Old Town in Great Ball (turn 5137; `Spite, Lucky Chant, Halloween, Shadow Sneak`). *(Box 2)*
-- **Mafdet** (Gooslett ♀, #102, Lv. 27, Dark/Normal — Skulking Pokémon, blue-ruffed variant, **HOLDING CASPIAN'S LEFTOVERS — RECLAIM AT NEXT PC!**) — Caught in Old Headquarters in Great Ball (turn 5185; `Covet, Poison Fang, Odor Sleuth`). *(Box 2)*
+- **Mafdet** (Gooslett ♀, #102, Lv. 27, Dark/Normal — Skulking Pokémon, blue-ruffed variant) — Caught in Old Headquarters in Great Ball (turn 5185; `Covet, Poison Fang, Odor Sleuth`; note: Caspian's stolen Leftovers automatically restored after wild battle, verified turn 5206!). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -890,12 +890,17 @@
 
 ## Old Headquarters (Entered via The Old Town `(29, 4)` -> `(4, 48)`)
 - Abandoned crime/mobster parlor with card tables, red carpets, holes in wooden floorboards, and Bug Punk trainers.
-- **Wild Encounters:** `Scraggy Lv. 26`, `Gooslett Lv. 27` (`#102`, Dark/Normal — knows `Covet` [steals held items!]; caught **`Mafdet`** `♀ Lv. 27` in Box 2 holding Caspian's Leftovers, turn 5185!).
+- **Wild Encounters:** `Scraggy Lv. 26`, `Gooslett Lv. 27` (`#102`, Dark/Normal — knows `Covet` [steals held items, though Monomyth restores stolen items after wild battle — verified turn 5206!]; caught **`Mafdet`** `♀ Lv. 27` in Box 2, turn 5185!).
 - **Items:** **Blue Item Ball (`Black Glasses`)** on poker table `(13, 42)` (collected turn 5149).
 - **Bug Punk Elytra `(7, 41)`** (`+₽720`, defeated turn 5045): `Ariados ♂ Lv. 29` (`Poison Fang, Sucker Punch, Fury Swipes`), `Scraggy ♂ Lv. 30`, `Serenight ♀ Lv. 30` (evolved Sleepillar/Cozycoon, Bug/Psychic).
 - **Bug Punk Abdo `(1, 34)`** (defeated turn 5168): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Scaypalm Lv. 30` (Bug/Fire).
 - **Skipped Trainer:** Bug Punk `(13, 29)` on central hall right edge (slipped past on `x=9`).
-- **Playing-Card Archway `(11, 25)`:** Leads into the **Grand Candelabra / Jazz Hall** (`(9, 17)`).
+- **Playing-Card Archway `(11, 25)`:** Leads into the **Grand Candelabra / Jazz Hall** (`(9, 17)` -> `(9, 3)`).
+- **BOSS — `Bug Punk Head` `(9, 3)` (4 Pokémon; scouted Turns 5192–5252):**
+  - **#1 `Magcargo ♀ Lv. 32`** (`Passho Berry`, `Flame Burst, Swagger, AncientPower`) — **Counter:** Lead **Shellie** (`Mud Bomb` = 4x SE Ground, bypasses Passho Berry, OHKOs before Swagger!).
+  - **#2 `Scolipede ♀ Lv. 32`** (`X-Scissor, Swagger` — ALWAYS leads Swagger vs non-confused target!) — **Counter:** Shellie `AncientPower` (2x SE Rock, ~65% dmg = 2HKO) or **Vulcan** (Fire) / **Caspian** (`Persim Berry` if needed, don't risk +5 Atk confusion!).
+  - **#3 `Mayflyro ♀ Lv. 31`** (Scaypalm evo, Bug/Fire; **Head uses `X Sp. Atk` on Turn 1!**; knows **`Lava Plume`** [hit Water/Ground Shellie for 64+ dmg through resistance -> likely **Tinted Lens**!] & **`Air Slash`**!) — **Counter:** Unconfused **Shellie** (`4x SE AncientPower` or `Muddy Water` on the free `X Sp. Atk` Turn 1 -> OHKO before it attacks!) OR **Vulcan** (`Flash Fire` immune to `Lava Plume`, watch `Air Slash`) / **Electra** (`Thunder Wave`).
+  - **#4 Ace:** Unseen yet (likely Bug/Dark or Bug/Poison spider ace — bring full 6/6 healthy party + Potions/Revives!).
 
 
 <hr>
