@@ -113,6 +113,11 @@
     - **North Edelweiss Pokémon Gym & Museum of the Arts `(22, 56)` (`Sign (19, 59)`, `Verified Turns 5467–5475, 5512–5523`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* Speaking with **Fabrizia `(25, 58)`** outside reveals she is Don Luciano's daughter, that **`Edelweiss Labs`** requires official city permission **granted upon earning her Gym Badge**, and that she needs help convincing the stubborn Northside Stair Guards to let South Edelweiss kids up the stairs for her new schoolhouse before she can reopen her Gym!
       - **Museum 1F Lobby (`Exit mat (9, 12)`):**
         - **Gym Guide `(10, 10)` (`Turns 5513–5516`):** Gifts **`1x Fresh Water`**, confirms Gym battles take place beyond the art gallery (`golden doorway (10, 1)` unlocked by **Art Quiz Kiosk `(8, 1)`** from `(8, 2)`), advises packing **BOTH Electric-types AND Grass-types** (`"don't get cocky with just one or the other!"`), and drops an Uptown secret merchant rumor: ***"I met a freak in a dumpster uptown sellin' held items. Maybe he's got something good for ya?"***
+        - **Art Quiz Kiosk `(8, 1)` (`CLEARED 3/3 First Try Turns 5519–5530`):**
+          - **Q1:** *"What style of art was popularized in Nihon in the 17th to 19th centuries?"* -> **`Ukiyo-e`**
+          - **Q2:** *"What fear truly inspired the artist of 'The Scream?'"* -> **`Modern Anxiety`**
+          - **Q3:** *"What phase of the moon is seen in 'Starry Night?'"* -> **`Waning Crescent`**
+          - Passing prints the Gym voucher and triggers a cutscene where two shirtless Black Belts distract the Museum bouncers!
         - **Gallery Wall Plaques Note (`Turns 5517–5519`):** Floor collision overlaps wall props by 1 tile (`kiosk is interacted from (8, 2) facing (8, 1)`, pillars `(6, 2)` & `(12, 2)` are bypassed along `y = 3..4`).
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
