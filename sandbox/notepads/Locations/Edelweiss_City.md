@@ -44,7 +44,7 @@
   - **Apartment Building G `(31, 8)` & Apartment Building H `(25, 8)` (`wandering mobster NPC on street outside (24..25, 10..11)`, `Explored Turns 4654–4676`):**
     - **Building H `(25, 8)`:**
       - **1F Postboard `(5, 2)`:** *"Got nuggets you wanna turn into cash? Cash you wanna launder into nuggets? We're a one stop shop: CASH4GOLD"*
-      - **2F West `(5, 14)` (`DEFEATED Turn 4669`):** **Gangster Sal `(6, 47)`** challenges on conversation (`1 Pokémon — Balluna ♂ Lv17 [Water / Fairy, Water Gun, resists Bug Bite, weak to Electroweb], prize ¥476`; mentions *"Clown College, in Cascade City"*!). 2F East `(13, 14)` & 3F East `(13, 25)` boarded up; 4F stairs collapsed.
+      - **2F West `(5, 14)` (`DEFEATED Turn 4669`):** **Gangster Sal `(6, 47)`** challenges on conversation (`1 Pokémon — Balluna ♂ Lv17 [#172 Bouncepad Pokémon, Fighting / Fairy, Water Gun, doubly resists Bug 0.25x, neutral to Electroweb], prize ¥476`; mentions *"Clown College, in Cascade City"*!). 2F East `(13, 14)` & 3F East `(13, 25)` boarded up; 4F stairs collapsed.
       - **3F West `(5, 25)` (`CLEARED Turn 4681`):** Homesick Gym challenger `(5, 46)` gifts **`TM08` (`Endure`)**!
     - **Building G `(31, 8)` (`Explored Turns 4683–4718`):**
       - **1F Postboard `(5, 2)`:** *"Yo momma don't live here! Flush the toilet!!!"* Elderly man `(16, 4)` mentions *"The speakeasy in the corner of town got pinched a few weeks ago."*

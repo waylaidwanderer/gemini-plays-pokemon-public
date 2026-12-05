@@ -125,7 +125,7 @@
   - **Apartment Building G `(31, 8)` & Apartment Building H `(25, 8)` (`wandering mobster NPC on street outside (24..25, 10..11)`, `Explored Turns 4654–4676`):**
     - **Building H `(25, 8)`:**
       - **1F Postboard `(5, 2)`:** *"Got nuggets you wanna turn into cash? Cash you wanna launder into nuggets? We're a one stop shop: CASH4GOLD"*
-      - **2F West `(5, 14)` (`DEFEATED Turn 4669`):** **Gangster Sal `(6, 47)`** challenges on conversation (`1 Pokémon — Balluna ♂ Lv17 [Water / Fairy, Water Gun, resists Bug Bite, weak to Electroweb], prize ¥476`; mentions *"Clown College, in Cascade City"*!). 2F East `(13, 14)` & 3F East `(13, 25)` boarded up; 4F stairs collapsed.
+      - **2F West `(5, 14)` (`DEFEATED Turn 4669`):** **Gangster Sal `(6, 47)`** challenges on conversation (`1 Pokémon — Balluna ♂ Lv17 [#172 Bouncepad Pokémon, Fighting / Fairy, Water Gun, doubly resists Bug 0.25x, neutral to Electroweb], prize ¥476`; mentions *"Clown College, in Cascade City"*!). 2F East `(13, 14)` & 3F East `(13, 25)` boarded up; 4F stairs collapsed.
       - **3F West `(5, 25)` (`CLEARED Turn 4681`):** Homesick Gym challenger `(5, 46)` gifts **`TM08` (`Endure`)**!
     - **Building G `(31, 8)` (`Explored Turns 4683–4718`):**
       - **1F Postboard `(5, 2)`:** *"Yo momma don't live here! Flush the toilet!!!"* Elderly man `(16, 4)` mentions *"The speakeasy in the corner of town got pinched a few weeks ago."*
@@ -396,6 +396,13 @@
     - **Verified Northern & Eastern Region Topology (`Turns 5058, 5060`):**
       - North of `North Edelweiss`: **`Route 14`** (branching east to **`Watercress Port`**) -> northern crossroads (`Wood Avens` area) -> west to snowy `Route 22` / **`Mt. Thunder`**, or east via `Route 20` -> **`Quiet Valley`** -> **`Haunted Swamp`** -> **`Route 17`** -> **`Route 24`** -> **`Route 25`** -> **`Victory Ruin`** -> **`Route 27`** -> **`Route 28`** -> **`New Old Bay City`**.
       - East of `Mandrake City`: **`Route 30`** -> **`Old Bay Coast`** -> **`Old Bay Island`** -> **`New Old Bay City`** (late-game loop; `Route 12` sits directly south of `Mandrake City` with **`The Farmstead`** 1 cell west of `Route 12`).
+
+## The Old Town (`Route 13 (21, 5) <-> The Old Town (35, 34)`, `Entered Turn 5063`)
+- **Overview & Mechanics:**
+  - Underground/walled urban district connecting `Route 13` to `North Edelweiss` (south exit mat `(34..36, 34)`).
+  - Pavement & sidewalk tiles act as **urban dungeon encounter terrain** (with blowing street litter animations — batch directional steps into single `press_buttons` arrays!).
+- **Wild Pokémon (`The Old Town`):**
+  - **`Balluna` ♀ Lv26** (`#172` Bouncepad Pokémon, **`Fighting / Fairy`**, `2'00"`, `55.3 lbs`, Moves: `Bibbidi Bop`, `Double Kick` — **caught first Great Ball & nicknamed `Columbina`** [Box 2, 50th species caught] at `(39, 31)` on `Turns 5067–5075`; `326` EXP w/ `"Everybody got their fair share!"`).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**

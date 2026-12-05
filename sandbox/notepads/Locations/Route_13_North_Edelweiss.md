@@ -16,6 +16,13 @@
       - North of `North Edelweiss`: **`Route 14`** (branching east to **`Watercress Port`**) -> northern crossroads (`Wood Avens` area) -> west to snowy `Route 22` / **`Mt. Thunder`**, or east via `Route 20` -> **`Quiet Valley`** -> **`Haunted Swamp`** -> **`Route 17`** -> **`Route 24`** -> **`Route 25`** -> **`Victory Ruin`** -> **`Route 27`** -> **`Route 28`** -> **`New Old Bay City`**.
       - East of `Mandrake City`: **`Route 30`** -> **`Old Bay Coast`** -> **`Old Bay Island`** -> **`New Old Bay City`** (late-game loop; `Route 12` sits directly south of `Mandrake City` with **`The Farmstead`** 1 cell west of `Route 12`).
 
+## The Old Town (`Route 13 (21, 5) <-> The Old Town (35, 34)`, `Entered Turn 5063`)
+- **Overview & Mechanics:**
+  - Underground/walled urban district connecting `Route 13` to `North Edelweiss` (south exit mat `(34..36, 34)`).
+  - Pavement & sidewalk tiles act as **urban dungeon encounter terrain** (with blowing street litter animations — batch directional steps into single `press_buttons` arrays!).
+- **Wild Pokémon (`The Old Town`):**
+  - **`Balluna` ♀ Lv26** (`#172` Bouncepad Pokémon, **`Fighting / Fairy`**, `2'00"`, `55.3 lbs`, Moves: `Bibbidi Bop`, `Double Kick` — **caught first Great Ball & nicknamed `Columbina`** [Box 2, 50th species caught] at `(39, 31)` on `Turns 5067–5075`; `326` EXP w/ `"Everybody got their fair share!"`).
+
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**
   - `(150, 21)`: **`2x Sitrus Berry`** (`Harvested Turn 4226`).
