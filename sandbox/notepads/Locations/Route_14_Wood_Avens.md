@@ -9,5 +9,12 @@
 - **Layout & Landmarks:**
   - **South Gatehouse Entrance:** `(18, 68)` (`steps Down into (18, 69) <-> Gatehouse`).
   - **Route Sign `(16, 61)`:** *"-Routes 14 & 15- Athanto's Cold Divide"*
-  - **Rival Reunion & `PKMN Trainer Monty` Boss Battle (`Triggered at (17, 61)`, `Turns 5749–5754`):**
-    - Stepping to `(17, 61)` triggers **Willow** (`waiting at (18, 58)`), who prepares to battle us until **Monty** sprints out of North Gatehouse waving his 4th Badge (`Renaissance Badge`), cuts in front of Willow, and launches a 5-Pokémon Rival Battle (`Leads #135 Barada ♂ Lv32 [Dark / Psychic]`)!
+  - **Rival Reunion & `PKMN Trainer Monty` Boss Battle (`Triggered at (17, 61)`, `CLEARED First Try Turns 5749–5802`, `0` Items Used):**
+    - Stepping to `(17, 61)` triggers **Willow** (`waiting at (18, 58)`), who prepares to battle us until **Monty** sprints out of North Gatehouse waving his 4th Badge (`Renaissance Badge`), cuts in front of Willow, and launches a 5-Pokémon Rival Battle (`"Monty's Pokémon look weary."`):
+      1. **`#135 Barada`** ♂ Lv32 (`Dark / Psychic`, `Bad Dreams`, `Reflect`, `Hypnosis`, `Extrasensory`) — OHKO'd by `Psyche`'s `Signal Beam` after `Electra` set `Sticky Web`.
+      2. **`Mishiarmor`** ♂ Lv37 (`Water / Steel`, final evolution of `Mishimizu`, `Iron Head`, `Aqua Tail`) — paralyzed & OHKO'd from 100% HP by `Electra`'s `Electro Ball`.
+      3. **`Raitora`** ♂ Lv35 (`Electric`, `Static`, `Charge`, `Surf`) — KO'd by `Athena`'s `Dig`.
+      4. **`Loudred`** ♀ Lv35 (`Normal`, `Uproar`) — chipped by `Athena`'s `Dig` & KO'd by `Demeter`'s `Twisted Spoon` `Psychic`.
+      5. **`Cassowar`** ♂ Lv34 (`Flying / Fighting` [ignored `Sticky Web`, `0.5x` `Rolling Kick` vs `Bug/Electric`], `Intimidate`, `>94 Spe`, held **`Cell Battery`** [`+1 Atk` on Electric hit], `Drill Peck`, `Rolling Kick`, `Bulldoze`) — chipped to ~36% by `Electra`'s `Electro Ball`; `Seraph` tanked `+1 Atk` `2.5x` `Bulldoze` at `12/96 HP` and KO'd with `Blaze` `Flame Burst`!
+    - **Prize & Post-Battle Cutscene (`Turns 5796–5802`):** `¥1,110` (`¥555` base doubled by `Amulet Coin`). Monty breaks down at losing despite relentlessly overtraining his weary team, reveals he skipped `Edelweiss Labs` (`refusing to let "neglectful scientists" near his starter`), accuses Iris of learning "dirty tricks" from his longtime bully Willow, and storms north. Visibly concerned by Monty's outburst, Willow spares Iris a back-to-back battle (*"You handled that really well... I won't bog you down with another battle after that... Seeya. Dork."*) and heads north after him.
+  - **Notable Terrain Near Entrance (`latest_grid.png` at `(18, 59)`):** Red-capped mushrooms at `(12, 57)` and pale/orange-spotted mushrooms at `(23, 57)` (`test with A after healing!`).

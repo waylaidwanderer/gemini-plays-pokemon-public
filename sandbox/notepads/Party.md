@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv36 `Mokaboom`, Verified Turn 5608):** HP 96/96 | Atk 52 | Def 66 | SpA 74 | SpD 63 | Spe 82
+- **Stats (Lv36 `Mokaboom`, Verified Turn 5608 — ~85% to `Lv37` after Monty on `Turn 5796`, WATCH FOR FINAL EVOLUTION ON NEXT LEVEL-UP!):** HP 96/96 | Atk 52 | Def 66 | SpA 74 | SpD 63 | Spe 82
 - **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -25,8 +25,8 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv23 `Xiphoshell`, Verified Turn 5709):** HP 64/64 | Atk 62 | Def 71 | SpA 40 | SpD 45 | Spe 27
-- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`!):**
+- **Stats (Lv26 `Xiphoshell`, Verified Turn 5786):** HP 72/72 | Atk 70 | Def 80 | SpA 45 | SpD 50 | Spe 31
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Detect` [skipped Lv25] & `Double Hit` available at Move Relearner!):**
   - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
   - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
   - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv36 `Stalkern`, Verified Turn 5557):** HP 92/92 | Atk 44 | Def 56 | SpA 77 | SpD 69 | Spe 48
+- **Stats (Lv37 `Stalkern`, Verified Turn 5795):** HP 96/96 | Atk 46 | Def 57 | SpA 79 | SpD 71 | Spe 50
 - **Current Moves (FULL 4 SLOTS — `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` prize money; swapped onto `Electra` over `Magnet` on Turn 5743 for `Route 14` trainer payouts — re-equip `Magnet` before major Boss/Gym battles!)
-- **Stats (Lv36 `Galvantula`, Verified Turn 5607):** HP 101/101 | Atk 65 | Def 55 | SpA 79 | SpD 57 | Spe 91
+- **Stats (Lv37 `Galvantula`, Verified Turn 5785):** HP 104/104 | Atk 67 | Def 56 | SpA 81 | SpD 59 | Spe 94
 - **Current Moves (FULL 4 SLOTS — `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
