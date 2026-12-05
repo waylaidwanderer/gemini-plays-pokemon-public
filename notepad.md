@@ -416,6 +416,8 @@
       - **Bug Punk Abdo (`(1, 34 -> 3, 34)`, `DEFEATED Turn 5145`, `¥1,080` w/ `Amulet Coin`):** `2 Pokémon` — `Whirlipede` ♂ Lv30 (`Net Ball`, OHKO'd by `Demeter`'s `Extrasensory`, `540` EXP) + `Scaypalm` ♂ Lv30 (`Signal Beam`, `Lava Plume`, KO'd by `Seraph`'s `Acid Spray` x2; `282` EXP).
       - **Red/Maroon Item Ball `(19, 33)` (`via walkable club stool (19, 32)`, `Collected Turn 5163`):** **`1x Old Gateau`** (`Full Heal` in Medicine pocket)!
       - **Bug Punk Thorax (`spinner at (13, 29)`, `DEFEATED Turn 5160`, `¥1,080` w/ `Amulet Coin`):** `2 Pokémon` — `Whirlipede` ♂ Lv30 (`Net Ball`, OHKO'd by `Extrasensory`, `540` EXP) + `Vespiquen` ♀ Lv30 (`Fell Stinger`, `Power Gem`, KO'd by `Acid Spray` + `Blaze` `Flame Burst`; `711` EXP — **still gave `"Everybody got their fair share!"` even with `Lv34 Demeter`, proving Badge #4 soft cap is `>= Lv35`!**).
+      - **Candelabra Ballroom (`Playing-Card Doorway (11, 25) <-> Ballroom (9, 17)`, `Entered Turn 5168`):**
+        - Gang Boss **`Bug Punk Head` (`(9, 3)`, challenged from `(9, 4)`, portrait saved at `screenshots/bug_punk_boss.png`, `IN PROGRESS Turns 5173–5188`):** `4 Pokémon` — #1 `Magcargo` ♀ Lv32 (`Shell Smash`, `Flame Burst`, `AncientPower`, no `Sitrus Berry`; chipped & slowed to `+1 Spe` by `Electra`'s `Electroweb` and revenge-KO'd by `Psyche`'s `Psybeam` on `Turn 5182`, `690` EXP w/ `"Everybody got their fair share!"`), #2 `Scolipede` ♀ Lv32 (`Net Ball`, no `Speed Boost`, ~99 Atk `X-Scissor` dealt 15 dmg to `Seraph`), #3–#4 TBD.
 - **Trainers (`The Old Town`):**
   - **Biker Rod (`patrolling near (33..36, 29)`, `DEFEATED Turn 5094`, `¥1,080` w/ `Amulet Coin`):** `3 Pokémon` — `Boomboom` Lv28 (`Flame Burst`, switched out Turn 1) + `Boombomb` Lv30 (`Dusk Ball`, `Aftermath`, resists Flying `0.5x`, `Tri Attack`, OHKO'd by `Dig`; `698` EXP) + `Boomboom` Lv29 (`Flame Burst`, OHKO'd by `Dig`; `269` EXP — **still gave `"Everybody got their fair share!"` even with `Lv33 Demeter`, proving Badge #4 soft cap is `>= Lv34`!**).
 - **Wild Pokémon (`The Old Town`):**
@@ -1044,7 +1046,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv32 `Serenight`, Verified Turn 5093):** HP 93/93 | Atk 39 | Def 59 | SpA 82 | SpD 58 | Spe 60
+- **Stats (Lv33 `Serenight`, Verified Turn 5186):** HP 96/96 | Atk 40 | Def 61 | SpA 84 | SpD 60 | Spe 62
 - **Current Moves (FULL 4 SLOTS — `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
