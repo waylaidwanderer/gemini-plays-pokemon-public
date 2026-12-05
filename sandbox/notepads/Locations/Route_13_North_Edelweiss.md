@@ -28,6 +28,7 @@
 - **Wild Pokémon (`The Old Town`):**
   - **`Balluna` ♀ Lv26** (`#172` Bouncepad Pokémon, **`Fighting / Fairy`**, `2'00"`, `55.3 lbs`, Moves: `Bibbidi Bop`, `Double Kick` — **caught first Great Ball & nicknamed `Columbina`** [Box 2, 50th species caught] at `(39, 31)` on `Turns 5067–5075`; `326` EXP w/ `"Everybody got their fair share!"`).
   - **`Magnemite` Lv26** (`#168` Magnet Pokémon, **`Electric / Steel`**, `1'00"`, `13.2 lbs` — **caught first PokéBall & nicknamed `Faraday`** [Box 2, 51st species caught] at `(36, 21)` on `Turns 5097–5102`; `241` EXP w/ `"Everybody got their fair share!"`).
+  - **`Obakid` ♂ Lv26** (`#174` Lampshade Pokémon, **`Ghost`**, `2'00"`, `3.5 lbs`, Moves: `Shadow Sneak`, `Trick-or-Treat` — **caught first PokéBall & nicknamed `Tsukumo`** [Box 2, 52nd species caught] at `(32, 9)` on `Turns 5103–5111`; `234` EXP w/ `"Everybody got their fair share!"`).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**

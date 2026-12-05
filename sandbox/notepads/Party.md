@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (immunity to Sandstorm/Hail damage & powder/spore moves; won at `La Casa de Lucha` & equipped Turn 2000!)
-- **Stats (Lv31 `Mokaboom`, Verified Turn 4297):** HP 83/83 | Atk 45 | Def 56 | SpA 64 | SpD 54 | Spe 70
+- **Stats (Lv32 `Mokaboom`, Verified Turn 5110):** HP 86/86 | Atk 46 | Def 58 | SpA 67 | SpD 56 | Spe 72
 - **Current Moves (FULL 4 SLOTS — `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -128,6 +128,7 @@
 - **Rikki — Gooslett (♀, Lv15, `#102` Skulking Pokémon):** **`Dark / Normal`** (`1'04"`, `13.4 lbs.`, placed in `Box 2` — Original snake-hunting mongoose Fakemon; PokéDex: *"It primarily preys on snake Pokémon. In regions with overpopulations of those Pokémon, Gooslett will often be introduced to help lower them"*; flushed from under the bed `(1, 4)` in South Edelweiss Building F 3F & caught first ball in a `PokéBall` after `Thunder Wave` on Turns 4578–4586!).
 - **Columbina — Balluna (♀, Lv26, `#172` Bouncepad Pokémon):** **`Fighting / Fairy`** (`2'00"`, `55.3 lbs.`, placed in `Box 2`, evolves into `#173 Balonceo` — Original clown/jester Fakemon; PokéDex: *"Balluna makes squeaking sounds when it walks. People find this cute, so it's a common house Pokémon. Yet, its rowdiness is underestimated."*; caught first ball in a `Great Ball` after `Sleep Powder` inside `The Old Town (39, 31)` on Turns 5067–5075; observed moves: `Bibbidi Bop`, `Double Kick`).
 - **Faraday — Magnemite (Genderless, Lv26, `#168` Magnet Pokémon):** **`Electric / Steel`** (`1'00"`, `13.2 lbs.`, placed in `Box 2` — PokéDex: *"Magnemite comes about in all regions with industrial infrastructure. Its convergent manifestation is a wonder to Pokémon researchers."*; caught first ball in a `PokéBall` inside `The Old Town (36, 21)` on Turns 5097–5102; observed move: `-2 Def` `Metal Sound` / `Screech`).
+- **Tsukumo — Obakid (♂, Lv26, `#174` Lampshade Pokémon):** **`Ghost`** (`2'00"`, `3.5 lbs.`, placed in `Box 2` — Original lampshade/appliance spirit Fakemon; PokéDex: *"Obakid and Lampent hold severe grudges against each other. They each believe the other is the inferior light-providing Ghost-type, and will die arguing it."*; caught first ball in a `PokéBall` after `Glare` inside `The Old Town (32, 9)` on Turns 5103–5111; observed moves: `Shadow Sneak`, `Trick-or-Treat`).
 
 
 
