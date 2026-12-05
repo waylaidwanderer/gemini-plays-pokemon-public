@@ -97,7 +97,7 @@
     - **Tier 2 West Villa `(43, 24)` (`Cleared Turns 5395–5397`):** Couple discussing oceanic Electric-types thriving in Athanto's waters.
     - **Tier 2 East Villa `(52, 24)` (`Cleared Turns 5398–5400`):** Family on 1F; Hex Maniac on rooftop `(52, 22)` is a **free `Metronome` Move Tutor**!
   - **Central Promenade & Cliffside Boutiques (`x = 29..40, y = 28..53`, `Verified Turns 5401–5414`):**
-    - **North Gatehouse (`(32..37, 26..28) <-> Gatehouse (6, 19)`):** Leads north toward **Route 14**.
+    - **North Gatehouse (`(32..37, 26..28) <-> Gatehouse (6, 19)`):** Leads north toward **Route 14** (`fast obstacle-free Bicycle path to/from Pokémon Center (53, 47): ride along y = 49 for x = 37..53 and along x = 37 for y = 28..49 — avoid y = 51 which hits a bench at x = 48 and diverts up the x = 49 terrace stairs, Verified Turns 5806–5807`).
     - **Crown Carat Jewelers (`(40, 32)`, `Verified Turns 5406–5410`):**
       - Top clerk `(5, 4)` sells **`Hard Stone` (`¥4,800`)**, **`Float Stone` (`¥1,200`)**, **`Icy Rock` (`¥4,800`)**, **`Smooth Rock` (`¥4,800`)**, **`Heat Rock` (`¥4,800`)**, and **`Damp Rock` (`¥4,800`)**!
       - Side proprietor `(10, 6)` sells high-denomination wealth stores: **`Luxury Ball` (`¥40,000`)**, **`Nugget` (`¥10,000`)**, **`Star Piece` (`¥9,800`)**, and **`Big Pearl` (`¥7,500`)**.

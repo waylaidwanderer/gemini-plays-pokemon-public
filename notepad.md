@@ -179,7 +179,7 @@
     - **Tier 2 West Villa `(43, 24)` (`Cleared Turns 5395–5397`):** Couple discussing oceanic Electric-types thriving in Athanto's waters.
     - **Tier 2 East Villa `(52, 24)` (`Cleared Turns 5398–5400`):** Family on 1F; Hex Maniac on rooftop `(52, 22)` is a **free `Metronome` Move Tutor**!
   - **Central Promenade & Cliffside Boutiques (`x = 29..40, y = 28..53`, `Verified Turns 5401–5414`):**
-    - **North Gatehouse (`(32..37, 26..28) <-> Gatehouse (6, 19)`):** Leads north toward **Route 14**.
+    - **North Gatehouse (`(32..37, 26..28) <-> Gatehouse (6, 19)`):** Leads north toward **Route 14** (`fast obstacle-free Bicycle path to/from Pokémon Center (53, 47): ride along y = 49 for x = 37..53 and along x = 37 for y = 28..49 — avoid y = 51 which hits a bench at x = 48 and diverts up the x = 49 terrace stairs, Verified Turns 5806–5807`).
     - **Crown Carat Jewelers (`(40, 32)`, `Verified Turns 5406–5410`):**
       - Top clerk `(5, 4)` sells **`Hard Stone` (`¥4,800`)**, **`Float Stone` (`¥1,200`)**, **`Icy Rock` (`¥4,800`)**, **`Smooth Rock` (`¥4,800`)**, **`Heat Rock` (`¥4,800`)**, and **`Damp Rock` (`¥4,800`)**!
       - Side proprietor `(10, 6)` sells high-denomination wealth stores: **`Luxury Ball` (`¥40,000`)**, **`Nugget` (`¥10,000`)**, **`Star Piece` (`¥9,800`)**, and **`Big Pearl` (`¥7,500`)**.
@@ -582,7 +582,12 @@
       4. **`Loudred`** ♀ Lv35 (`Normal`, `Uproar`) — chipped by `Athena`'s `Dig` & KO'd by `Demeter`'s `Twisted Spoon` `Psychic`.
       5. **`Cassowar`** ♂ Lv34 (`Flying / Fighting` [ignored `Sticky Web`, `0.5x` `Rolling Kick` vs `Bug/Electric`], `Intimidate`, `>94 Spe`, held **`Cell Battery`** [`+1 Atk` on Electric hit], `Drill Peck`, `Rolling Kick`, `Bulldoze`) — chipped to ~36% by `Electra`'s `Electro Ball`; `Seraph` tanked `+1 Atk` `2.5x` `Bulldoze` at `12/96 HP` and KO'd with `Blaze` `Flame Burst`!
     - **Prize & Post-Battle Cutscene (`Turns 5796–5802`):** `¥1,110` (`¥555` base doubled by `Amulet Coin`). Monty breaks down at losing despite relentlessly overtraining his weary team, reveals he skipped `Edelweiss Labs` (`refusing to let "neglectful scientists" near his starter`), accuses Iris of learning "dirty tricks" from his longtime bully Willow, and storms north. Visibly concerned by Monty's outburst, Willow spares Iris a back-to-back battle (*"You handled that really well... I won't bog you down with another battle after that... Seeya. Dork."*) and heads north after him.
-  - **Notable Terrain Near Entrance (`latest_grid.png` at `(18, 59)`):** Red-capped mushrooms at `(12, 57)` and pale/orange-spotted mushrooms at `(23, 57)` (`test with A after healing!`).
+  - **Notable Terrain Near Entrance (`latest_grid.png` at `(18, 59)`, `Verified Turns 5808–5810`):** Southern shoreline cove spans `x = 8..27, y = 54..68` (`sealed by pine forest at (7, 55) west and (28, 55) east`; mushrooms `(12, 57)` & `(23, 57)` are decorative). Facing `(18, 53)` from `(18, 54)` and pressing `A` launches `HM03 Surf` immediately (`~1.8s`, zero dialogue prompts). Deep dark-blue `HM08 Dive` water patches appear starting at `(15..20, 50..51)`.
+  - **`PokéNav -> Athanto Map` Channel Geography (`Verified Turns 5812–5813`):**
+    - **`Route 14`** forms the southern half of the maritime strait north of `North Edelweiss`.
+    - **`Route 15`** forms the northern half of the strait leading straight north to a **North Athanto coastal town** (`Wood Avens`), with an **eastern bay branch** midway up leading to an island/peninsula settlement node.
+- **Trainers (`Route 14`):**
+  - **`Swimmer Carolyn` `(17, 46)` (`3 Pokémon`, `Turn 5815+`):** Leads `Chinchou` ♂ Lv33 (`Signal Beam`).
 
 
 <hr>
