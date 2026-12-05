@@ -9,7 +9,7 @@
   - **Weaknesses:** **`2.5x` Ground** (Monomyth double-weakness cap, Verified Turn 406!), 2x Water, 2x Rock, 2x Psychic
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
-- **Held Item:** `Amulet Coin` (doubles battle prize money if holder participates; swapped from `Demeter` on Turn 5252)
+- **Held Item:** *(None — `Amulet Coin` swapped to `Athena` on Turn 5333 while `Seraph` fainted; `SafetyGoggles` in Bag)*
 - **Stats (Lv34 `Mokaboom`, Verified Turn 5206):** HP 90/90 | Atk 49 | Def 62 | SpA 70 | SpD 59 | Spe 77
 - **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
@@ -63,7 +63,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (+20% Electric-type move power; found on `SS Rumwagon` stern gallery `(29, 36)` & equipped Turn 4202!)
-- **Stats (Lv33 `Galvantula`, Verified Turn 5265):** HP 93/93 | Atk 60 | Def 50 | SpA 73 | SpD 53 | Spe 82
+- **Stats (Lv34 `Galvantula`, Verified Turn 5323; Lv33 stats Verified Turn 5265):** HP 96/96 | Atk ~62 | Def ~51 | SpA ~75 | SpD ~55 | Spe ~85
 - **Current Moves (FULL 4 SLOTS — `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
@@ -78,7 +78,7 @@
   - **Weaknesses:** **`2.5x` Ice** (Monomyth double-weakness cap!), 2x Water
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
-- **Held Item:** `Sharp Beak` (+20% Flying-type move power; equipped Turn 333)
+- **Held Item:** `Amulet Coin` (swapped with `Sharp Beak` on Turn 5333; `Sharp Beak` in Bag)
 - **Stats (Lv34 `Acolith`, Verified Turn 5264):** HP 107/107 | Atk 50 | Def 71 | SpA 68 | SpD 74 | Spe 55
 - **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `64 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
