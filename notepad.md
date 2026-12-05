@@ -573,6 +573,9 @@
   - **Rival `Willow`:** Searching `Route 14` for `Monty` (and vowed to battle us if she doesn't find him!).
 - **Layout & Landmarks:**
   - **South Gatehouse Entrance:** `(18, 68)` (`steps Down into (18, 69) <-> Gatehouse`).
+  - **Route Sign `(16, 61)`:** *"-Routes 14 & 15- Athanto's Cold Divide"*
+  - **Rival Reunion & `PKMN Trainer Monty` Boss Battle (`Triggered at (17, 61)`, `Turns 5749–5754`):**
+    - Stepping to `(17, 61)` triggers **Willow** (`waiting at (18, 58)`), who prepares to battle us until **Monty** sprints out of North Gatehouse waving his 4th Badge (`Renaissance Badge`), cuts in front of Willow, and launches a 5-Pokémon Rival Battle (`Leads #135 Barada ♂ Lv32 [Dark / Psychic]`)!
 
 
 <hr>
