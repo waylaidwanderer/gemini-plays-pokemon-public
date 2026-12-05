@@ -229,7 +229,11 @@
       - **3F (`2F (11, 36) <-> 3F (12, 54)`, spawns at `(13, 54)`, `Verified Turns 5651–5673`):**
         - **Visor Scientist `(2, 55)`:** Offers to help return missing Pokémon before deferring to the Director.
         - **Lab Director & Rival `Willow` Cutscene (`triggered at (7, 52)`):** The elderly Director marvels at seeing two bright Trainers (`especially Iris with 4 Badges — "It's been so long since I've seen someone with any more than just one or two..."`), refuses to take back the starters we've bonded with (`Crackliss -> Mokaboom`, `Marmroot`, `Mishimizu`), asks all three friends (`Iris`, `Willow`, `Monty`) to keep pursuing the Gym Challenge across Athanto, reveals rumors of a Gym Leader in **`Wood Avens`** across the channel in **North Athanto**, and gifts us **`HM03` (`Surf`)** (`Turn 5669`)! Outside at `(46, 60)`, `Willow` heads toward **`Route 14`** to look for `Monty` (`or battle us if she doesn't find him`).
-    - **North Edelweiss Schoolhouse `(51, 58)` (`Sign (53, 59)`):** Fabrizia's newly opened schoolhouse for South & North Edelweiss children.
+    - **North Edelweiss Schoolhouse `(51, 58) <-> Hallway (15, 14)` (`Sign (53, 59)`, `Verified Turns 5675–5694`):** Fabrizia's newly opened schoolhouse uniting South & North Edelweiss children (`reveals Fabrizia is Mafia Boss Luciano's daughter!`). Four classrooms off hallway `y = 3..6`:
+      - **NW Classroom `(9, 2)`:** Vocational Trainer aptitude test class.
+      - **SW Classroom `(9, 6)`:** `"English II"` taught by a reformed Mafia goon (`"earned my Masters over dialup internet at the Casino"`).
+      - **NE Classroom `(22, 2)`:** Physics classroom.
+      - **SE Classroom `(22, 6)`:** Former Hoenn teacher helping disadvantaged youth catch up.
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
   - **Jeweler / Crystal Buyer:** Grandfather in South Edelweiss Building N 3F West `(23, 5)` revealed Speedwell sends crystals to jewelers in North Edelweiss (`sell 3x Star Piece + 1x Stardust!`).
