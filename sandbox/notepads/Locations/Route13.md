@@ -19,11 +19,15 @@
 
 ## Reservoir Tunnel
 - **East Entrance:** `(61, 19)`.
+  - **East Shortcut (Verified Turn 5306):** `(60, 19) -> Up 4 (60, 15) -> Left 2 climb stairs (59, 15) -> (58, 15) -> Down 2 (58, 17) -> Left 10 (48, 17)` cleanly bypasses upper-ledge trainer `(54, 14)`. East north-spur `(60, 10)` is a dead end (upper water-access ledge northwest).
 - **West Exit:** `(3, 13)` (climbed stairs `(12, 13)`, bypassed trainer `(4, 10)` via `y=12`) -> exits onto **Route 13 West (Edelweiss Side)** at `(30, 16)` (cave mouth `(30, 15)`).
 
 ## Route 13 — West (Edelweiss Side)
-- **Pink Apricorn Tree:** `(25, 13)`.
-- **North Edelweiss Main Gatehouse `(9..10, 6)`** (sign `(12, 6)`: `"- Route 13 - Entryway to North Edelweiss"`): Blocked by two snobby guards (`"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`).
+- **Pink Apricorn Tree:** `(25, 13)`. South grass patch `(8..16, 16..18)` is completely enclosed by trees.
+- **North Edelweiss Main Gatehouse `(9..10, 6)`** (sign `(12, 6)`: `"- Route 13 - Entryway to North Edelweiss"`): Blocked by two snobby guards:
+  - Left Guard `(9, 6)`: `"Hey - you look broke. I bet you ain't from Mandrake City, are ya? Some kinda South Edelweiss drifter? Aaahahahaha! Get lost."`
+  - Right Guard `(10, 6)`: `"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`
+  - **Athanto Map (Turn 5406)** confirms North Edelweiss connects directly behind this gatehouse.
 - **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks straight into **North Edelweiss's back-alley/slums** at `(35, 34)`!
 - **Encounter Mechanics (Verified Turns 4716–4763):**
   - Wild encounters occur on **both** pale mossy strips (`y=20..21`) and dark gray cave floor (`(35, 19)` triggered wild Roggenrola).
@@ -42,5 +46,8 @@
 - **Battle Mechanics Noted:** Confusion self-hit rate feels like Gen 3's **50%** (frequent self-hits — switch out when confused on non-critical turns rather than gambling!). **Super Potion** restores **60 HP** in Monomyth (`₽700` at Mandrake Dept Store 2F).
 
 ## Verified UI / Mechanic Workarounds
-- **Bag 2x3 Submenu Layout (Verified Turn 4666):** Row 0: `Use` (left) | `Register` (right); Row 1: **`Toss` (left)** | **`Give` (right)**. Always press **`Right, Down, A`** to Give an item (NEVER `Down, A`, which selects Toss!).
+- **Bag 2x3 Submenu Layout (Verified Turns 4666 & 5280):**
+  - Items / Battle Items: Row 0 `Use | Register`, Row 1 `Toss | Give` -> press **`Right, Down, A`** to Give (NEVER `Down, A` = Toss!).
+  - **Berries Pocket:** Has `Check Tag` above `Use`, so **`Give`** is just **`Right, A`** from `▶Use`!
+- **Vertical Staircase Step Count (Verified Turn 5437):** Crossing vertical stairs like Route 13 `(143, 25)` consumes 1 extra directional press compared to flat tiles (e.g. `(143, 23)` -> `(143, 28)` takes `Down 6`).
 - **Battle Send-Out Buffer Timing (Verified Turn 4760):** Pressing directional inputs too soon after sending out a Pokémon can swallow the first direction (e.g., `Right, Down, A` became `Down, A` -> Pokémon menu). Wait >=3000ms or stop after send-out to confirm menu cursor before selecting `Run` or moves.
