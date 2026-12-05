@@ -143,7 +143,11 @@
         - **Aquarium Scientist `(8, 34)` (`In-Game Trade — Pyukumuku -> Gloslug`):** Thanks us for helping his colleague on Mandrake Beach gather the `Pyukumuku` for `TM25 Purify`, and offers to trade **`Gloslug`** (caught accidentally in the Pyukumuku net) for a **`Pyukumuku`**!
         - **Southwest Scientist `(3, 34)` (`Marmroot` Researcher):** Ordered `Marmroot` to study plant species sharing a symbiotic relationship with Pokémon.
         - **Northwest Blonde Researcher `(3, 32)` & `Ditto` `(4, 32)` (`Ditto Quest`):** Discovered `Ditto` favors certain metallic compounds; asks `"Do you have a Ditto? If you do, I'd like to share something with you."` (opens Party selector).
-        - **Stairwell up to 3F:** Southeast corner `(9, 36)` red mat -> `Right` onto stairs `(10..11, 36)`.
+        - **Part-Time Tank Cleaner `(6..7, 36)` (`Mishimizu` Lore):** Hired via a newspaper ad to scrub the `Pyukumuku` tank walls because the `Mishimizu` the Director ordered to lick them clean never arrived!
+        - **Stairwell up to 3F:** Southeast corner `(10, 36)` red mat -> `Right` onto stairs `(11, 36)`.
+      - **3F (`2F (11, 36) <-> 3F (12, 54)`, spawns at `(13, 54)`, `Verified Turns 5651–5673`):**
+        - **Visor Scientist `(2, 55)`:** Offers to help return missing Pokémon before deferring to the Director.
+        - **Lab Director & Rival `Willow` Cutscene (`triggered at (7, 52)`):** The elderly Director marvels at seeing two bright Trainers (`especially Iris with 4 Badges — "It's been so long since I've seen someone with any more than just one or two..."`), refuses to take back the starters we've bonded with (`Crackliss -> Mokaboom`, `Marmroot`, `Mishimizu`), asks all three friends (`Iris`, `Willow`, `Monty`) to keep pursuing the Gym Challenge across Athanto, reveals rumors of a Gym Leader in **`Wood Avens`** across the channel in **North Athanto**, and gifts us **`HM03` (`Surf`)** (`Turn 5669`)! Outside at `(46, 60)`, `Willow` heads toward **`Route 14`** to look for `Monty` (`or battle us if she doesn't find him`).
     - **North Edelweiss Schoolhouse `(51, 58)` (`Sign (53, 59)`):** Fabrizia's newly opened schoolhouse for South & North Edelweiss children.
 - **Story Hooks (`From Reservoir Tunnel Turn 4340 & South Edelweiss`):**
   - **Monty** went ahead to **North Edelweiss**, and **Willow** warns that **Edelweiss Labs** is *"personnel only"* — we must track down someone in North Edelweiss with the authority to let us inside!
