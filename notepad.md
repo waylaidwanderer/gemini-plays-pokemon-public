@@ -198,8 +198,11 @@
           - **Q1:** *"What style of art was popularized in Nihon in the 17th to 19th centuries?"* -> **`Ukiyo-e`**
           - **Q2:** *"What fear truly inspired the artist of 'The Scream?'"* -> **`Modern Anxiety`**
           - **Q3:** *"What phase of the moon is seen in 'Starry Night?'"* -> **`Waning Crescent`**
-          - Passing prints the Gym voucher and triggers a cutscene where two shirtless Black Belts distract the Museum bouncers!
+          - Passing prints the Gym voucher and triggers a cutscene where two shirtless Black Belts distract the Museum bouncers (`kicked out by Fabrizia, who invites us into the Gym Chamber at (10, 1)`)!
         - **Gallery Wall Plaques Note (`Turns 5517–5519`):** Floor collision overlaps wall props by 1 tile (`kiosk is interacted from (8, 2) facing (8, 1)`, pillars `(6, 2)` & `(12, 2)` are bypassed along `y = 3..4`).
+      - **Gym Chamber (`Museum (10, 1) <-> Chamber (12, 20)`, `Turns 5535–5544`):** Giant watercolor studio canvas with paint-puddle Swimmer ambushes along center column `x = 12`:
+        - **Swimmer César `(9, 14)` (`DEFEATED Turn 5541`):** 2 Pokémon — `Poliwhirl` ♀ Lv32 + `Hydroskito` ♀ Lv31 (`bulky Special-Defense Water / Bug or Flying mosquito Fakemon, Bubble Beam`).
+        - **Swimmer Penny `(15, 11)` (`Turn 5544`):** 1 Pokémon — `Staryu` Lv33.
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
