@@ -11,7 +11,7 @@
     - Right Guard `(10, 6)`: *"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."*
   - **`Athanto Map` Full Regional Survey (`Verified Turns 5055–5060`) & Match Call Clues (`Turns 4909–4912`):**
     - Both **`Monty`** and **`Willow`** still show location **`Traveling`** on Match Call (`neither has entered North Edelweiss yet!`).
-    - **CRITICAL MAP DISCOVERY (`Turn 5058 filmstrip_3.png #115–#118`):** Directly between **`North Edelweiss`** and **`Route 13`** sits a `1x1` red-dot dungeon/landmark named **`The Old Town`**!
+    - **CRITICAL MAP DISCOVERY (`Turn 5058 filmstrip_3.png #115–#118` & `Turn 5062`):** Directly between **`North Edelweiss`** and **`Route 13`** sits a `1x1` red-dot dungeon/landmark named **`The Old Town`**, accessed via a **hidden broken hole in the brick city wall at `Route 13 (21, 5)`** (reached by walking east behind the gatehouse signpost `(12, 6)` via overhead tree canopy `(13, 7) -> (13..21, 6)`!).
     - **Verified Northern & Eastern Region Topology (`Turns 5058, 5060`):**
       - North of `North Edelweiss`: **`Route 14`** (branching east to **`Watercress Port`**) -> northern crossroads (`Wood Avens` area) -> west to snowy `Route 22` / **`Mt. Thunder`**, or east via `Route 20` -> **`Quiet Valley`** -> **`Haunted Swamp`** -> **`Route 17`** -> **`Route 24`** -> **`Route 25`** -> **`Victory Ruin`** -> **`Route 27`** -> **`Route 28`** -> **`New Old Bay City`**.
       - East of `Mandrake City`: **`Route 30`** -> **`Old Bay Coast`** -> **`Old Bay Island`** -> **`New Old Bay City`** (late-game loop; `Route 12` sits directly south of `Mandrake City` with **`The Farmstead`** 1 cell west of `Route 12`).
