@@ -19,7 +19,7 @@
 - **Caspian** (Coppeshu ♂, #008, Lv. 34, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 93, Atk 65, Def 57, SpA 53, SpD 58, Spe 76 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Gastrodon ♀, #161, Lv. 35, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 129, Atk 71, Def 64, SpA 78, SpD 69, Spe 43 | Moves: **Muddy Water** (90 BP 85% Acc 10 PP STAB Special Water, 10% Acc drop; learned Lv. 35 over TM03 Water Pulse, turn 5231), Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 30, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 99, Atk 52, Def 63, SpA 64, SpD 68, Spe 50 | Moves: Dig, Double Kick, Chatter, Sing.
-- **Ares** (Scrafty ♂, #051, Lv. 32, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Black Glasses**) — Ability: Moxie | Stats: HP 85, Atk 72, Def 85, SpA 43, SpD 80, Spe 48 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
+- **Ares** (Scrafty ♂, #051, Lv. 33, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Black Glasses**) — Ability: Moxie | Stats: HP 88, Atk 74, Def 89, SpA 45, SpD 83, Spe 50 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
 - **Vulcan** (Growlithe ♂, #079, Lv. 30, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 82, Atk 55, Def 36, SpA 55, SpD 39, Spe 54 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite. *(Skipped Agility at Lv. 30.)*
 - **Electra** (Galvantula ♀, #020, Lv. 32, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! Holding **Persim Berry**) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 90, Atk 66, Def 49, SpA 73, SpD 47, Spe 80 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
@@ -891,10 +891,10 @@
 ## Old Headquarters (Entered via The Old Town `(29, 4)` -> `(4, 48)`)
 - Abandoned crime/mobster parlor with card tables, red carpets, holes in wooden floorboards, and Bug Punk trainers.
 - **Wild Encounters:** `Scraggy Lv. 26`, `Gooslett Lv. 27` (`#102`, Dark/Normal — knows `Covet` [steals held items, though Monomyth restores stolen items after wild battle — verified turn 5206!]; caught **`Mafdet`** `♀ Lv. 27` in Box 2, turn 5185!).
-- **Items:** **Blue Item Ball (`Black Glasses`)** on poker table `(13, 42)` (collected turn 5149).
+- **Items:** **Blue Item Ball (`Black Glasses`)** on poker table `(13, 42)` (collected turn 5149); **Red Item Ball (`Old Gateau`)** on far-east poker table `(19, 33)` (collected turn 5389).
 - **Bug Punk Elytra `(7, 41)`** (`+₽720`, defeated turn 5045): `Ariados ♂ Lv. 29` (`Poison Fang, Sucker Punch, Fury Swipes`), `Scraggy ♂ Lv. 30`, `Serenight ♀ Lv. 30` (evolved Sleepillar/Cozycoon, Bug/Psychic).
 - **Bug Punk Abdo `(1, 34)`** (defeated turn 5168): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Scaypalm Lv. 30` (Bug/Fire).
-- **Skipped Trainer:** Bug Punk `(13, 29)` on central hall right edge (slipped past on `x=9`).
+- **Bug Punk Thorax `(13, 29)`** (defeated turn 5387): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Vespiquen ♀ Lv. 30` (`Pressure`, `Slash, Heal Order, Power Gem`).
 - **Playing-Card Archway `(11, 25)`:** Leads into the **Grand Candelabra / Jazz Hall** (`(9, 17)` -> `(9, 3)`).
 - **BOSS — `Bug Punk Head` `(9, 3)` (DEFEATED Turn 5362, `+₽1,152` w/ Amulet Coin, 0 items used!):**
   - Full 4-Pokémon team:
