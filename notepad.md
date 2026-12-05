@@ -202,7 +202,8 @@
         - **Gallery Wall Plaques Note (`Turns 5517–5519`):** Floor collision overlaps wall props by 1 tile (`kiosk is interacted from (8, 2) facing (8, 1)`, pillars `(6, 2)` & `(12, 2)` are bypassed along `y = 3..4`).
       - **Gym Chamber (`Museum (10, 1) <-> Chamber (12, 20)`, `Turns 5535–5544`):** Giant watercolor studio canvas with paint-puddle Swimmer ambushes along center column `x = 12`:
         - **Swimmer César `(9, 14)` (`DEFEATED Turn 5541`):** 2 Pokémon — `Poliwhirl` ♀ Lv32 + `Hydroskito` ♀ Lv31 (`bulky Special-Defense Water / Bug or Flying mosquito Fakemon, Bubble Beam`).
-        - **Swimmer Penny `(15, 11)` (`Turn 5544`):** 1 Pokémon — `Staryu` Lv33.
+        - **Swimmer Penny `(15, 11)` (`DEFEATED Turn 5552`):** 3 Pokémon — `Staryu` Lv33, **`Pyukumuku` Lv32 (`Innards Out` — beware OHKO recoil!)**, & `Carvanha` ♂ Lv32 (`Ice Fang`).
+        - **Swimmer Simone `(9, 8)` (`Turns 5554–5564`):** 3 Pokémon — `Spawnge` ♀ Lv32 (`sea sponge Fakemon`), `Sacosap` ♂ Lv33 (`Sacoglossa leaf-sheep sea slug Fakemon, >48 Spe, Whirlpool`), & `Shellos` ♂ Lv32.
     - **Northside Border Staircase `(34..35, 64)` (`DEFEATED Turns 5478–5502`):** Confronting the white-suited guards from `(35, 63)` launches a **2v2 Double Battle** vs **`Capo Frankie and Capo Fripp`**:
       - **Capo Frankie (`2 PKMN`):** `Crookyrie` ♂ Lv30 (`Dark / Flying`, fast, `Thief`) + `Goostrike` ♂ Lv31 (`evolved #103 Gooslett`, fast, `Covet`).
       - **Capo Fripp (`2 PKMN`, `1x Super Potion`):** `Acolith` ♀ Lv30 (`Flying / Ground`, `Chatter`) + `Xiphoshell` ♀ Lv31 (`Water / Fighting`, `Protect`).
@@ -1094,7 +1095,7 @@
 - **Nature:** `Furtive` (`+Atk, -Spe` — Verified Turns 206 & 499 `+2 Atk, +0 Spe` gains!)
 - **Ability:** `Swarm` (Ups Bug moves by 50% at or below 1/3rd HP)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; earned from Tenant Stuley in South Edelweiss Building L 2F East & equipped Turn 4872 over `Soothe Bell`!)
-- **Stats (Lv35 `Ariados`, Verified Turn 5309):** HP 106/106 | Atk 84 | Def 70 | SpA 60 | SpD 74 | Spe 49
+- **Stats (Lv36 `Ariados`, Verified Turn 5564):** HP 110/110 | Atk 86 | Def 72 | SpA 61 | SpD 76 | Spe 51
 - **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv35], `Agility` [skipped Lv32], **`Sucker Punch` [skipped Lv28]**, **`Psychic` [90 BP Lv1!]**, **`Bug Bite` [60 BP Lv1!]**, `Focus Energy`, `Infestation`, `Fury Swipes` [skipped Lv21], `String Shot`, `Poison Sting`, `Absorb`, `Constrict`, & `Scary Face` available at Move Relearner; permanently retains `Cut` in Party field sub-menu, `Verified Turn 2339`!):**
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv23 on Turn 2275 over `Infestation`!)
   - `Twineedle` (Bug, Physical, 25x2 = 50 BP STAB, 100% Acc, 20 PP — **breaks `Sturdy`/`Weak Armor`/`Substitute` + 20% Poison per hit (`36%` total) & `Swarm` boost!** Learned Lv17 on Turn 1255 over `String Shot`!)
