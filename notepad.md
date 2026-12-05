@@ -587,7 +587,10 @@
     - **`Route 14`** forms the southern half of the maritime strait north of `North Edelweiss`.
     - **`Route 15`** forms the northern half of the strait leading straight north to a **North Athanto coastal town** (`Wood Avens`), with an **eastern bay branch** midway up leading to an island/peninsula settlement node.
 - **Trainers (`Route 14`):**
-  - **`Swimmer Carolyn` `(17, 46)` (`3 Pokémon`, `Turn 5815+`):** Leads `Chinchou` ♂ Lv33 (`Signal Beam`).
+  - **`Swimmer Carolyn` `(17, 46)` (`CLEARED Turn 5830`, `3 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
+    1. `Chinchou` ♂ Lv33 (`Signal Beam`)
+    2. **`Optoad`** ♀ Lv34 (`Water / ?` multi-eyed toad Fakemon, weak to Electric, `Uproar`)
+    3. `Poliwhirl` ♂ Lv34 (`OHKO'd by Electro Ball`)
 
 
 <hr>
@@ -1138,7 +1141,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv36 `Mokaboom`, Verified Turn 5608 — ~85% to `Lv37` after Monty on `Turn 5796`, WATCH FOR FINAL EVOLUTION ON NEXT LEVEL-UP!):** HP 96/96 | Atk 52 | Def 66 | SpA 74 | SpD 63 | Spe 82
+- **Stats (Lv37 `Mokaboom`, Verified Turn 5826 — did NOT evolve at Lv37, watch `Lv38–40`!):** HP 99/99 | Atk 54 | Def 67 | SpA 76 | SpD 65 | Spe 84
 - **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
@@ -1153,7 +1156,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv26 `Xiphoshell`, Verified Turn 5786):** HP 72/72 | Atk 70 | Def 80 | SpA 45 | SpD 50 | Spe 31
+- **Stats (Lv27 `Xiphoshell`, Verified Turn 5820):** HP 74/74 | Atk 72 | Def 83 | SpA 46 | SpD 51 | Spe 32
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Detect` [skipped Lv25] & `Double Hit` available at Move Relearner!):**
   - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
   - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -1167,7 +1170,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv35 `Serenight`, Verified Turn 5484):** HP 101/101 | Atk 43 | Def 65 | SpA 90 | SpD 63 | Spe 66
+- **Stats (Lv36 `Serenight`, Verified Turn 5825):** HP 105/105 | Atk 44 | Def 67 | SpA 92 | SpD 65 | Spe 69
 - **Current Moves (FULL 4 SLOTS — `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
@@ -1209,7 +1212,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv36 `Acolith`, Verified Turn 5581):** HP 114/114 | Atk 53 | Def 76 | SpA 72 | SpD 79 | Spe 59
+- **Stats (Lv37 `Acolith`, Verified Turn 5829):** HP 118/118 | Atk 55 | Def 78 | SpA 74 | SpD 81 | Spe 61
 - **Current Moves (FULL 4 SLOTS — `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `72 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)

@@ -22,4 +22,7 @@
     - **`Route 14`** forms the southern half of the maritime strait north of `North Edelweiss`.
     - **`Route 15`** forms the northern half of the strait leading straight north to a **North Athanto coastal town** (`Wood Avens`), with an **eastern bay branch** midway up leading to an island/peninsula settlement node.
 - **Trainers (`Route 14`):**
-  - **`Swimmer Carolyn` `(17, 46)` (`3 Pokémon`, `Turn 5815+`):** Leads `Chinchou` ♂ Lv33 (`Signal Beam`).
+  - **`Swimmer Carolyn` `(17, 46)` (`CLEARED Turn 5830`, `3 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
+    1. `Chinchou` ♂ Lv33 (`Signal Beam`)
+    2. **`Optoad`** ♀ Lv34 (`Water / ?` multi-eyed toad Fakemon, weak to Electric, `Uproar`)
+    3. `Poliwhirl` ♂ Lv34 (`OHKO'd by Electro Ball`)
