@@ -6,10 +6,15 @@
 - **Reservoir Tunnel East Entrance (`(95, 20)`, Signpost `(96, 21)`):** `"- Reservoir Tunnel -"` (`Verified Turn 4279`; `Secret Power` wall indent at `(97, 20)` and `Rock Climb` cliff wall at `(91, 21..23)`).
 - **Reservoir Tunnel West Exit (`Reservoir Tunnel (3, 13) <-> Route 13 (30, 15)`):** Emerges on **`Route 13 — Edelweiss Side`** at `(30, 16)` (`Verified Turn 4358`; eastern cliff ridge `x = 34+` is the mountain roof above `Reservoir Tunnel` accessed via `Rock Climb` at `(91, 21..23)`, and northern/southern tree borders at `y <= 11` / `y >= 19` are enclosed, `Verified Turns 4422–4424`). Inside `Reservoir Tunnel`, wandering puddle girl at `(4..5, 10)` reveals: *"North Edelweiss only lets people enter the city if they're coming from either Mandrake City or **Wood Avens, up North**."* (`Verified Turn 4421`).
 - **North Edelweiss Eastern Gatehouse (`Route 13 (9..10, 5)`, Signpost `(12, 6)`):** `"- Route 13 -"` / `"Entryway to North Edelweiss"` (`Verified Turn 4366`).
-  - Blocked by **two white-suited mobsters (`(9, 6)` & `(10, 6)` facing South, Verified Turns 4428–4430)**:
+  - Blocked by **two white-suited mobsters (`(9, 6)` & `(10, 6)` facing South, Verified Turns 4428–4430, Re-verified Turns 5052–5053 with `¥21,589` & South Edelweiss Syndicate vouches)**:
     - Left Guard `(9, 6)`: *"Hey - you look broke. I bet you ain't from Mandrake City, are ya? Some kinda South Edelweiss drifter? Aaahahahaha! Get lost."*
     - Right Guard `(10, 6)`: *"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."*
-  - **`Athanto Map` (`Turn 4431` keyframe `frame_018.png`), Payphone Test (`Turn 4464`), & Match Call Clues (`Turns 4370, 4431–4434`):** Confirms `Route 13` is the **only** southern/eastern land entry into **North Edelweiss** (`Wood Avens` lies north *through* North Edelweiss), and `Route 12` Rusted Payphone `(24, 31)` only calls back home (`Verified Turn 4464`). Investigating **Mandrake City** (`northern exit / man on phone / tourist clue`) & **South Edelweiss** (`Boss Luciano` / `CASH4GOLD`)!
+  - **`Athanto Map` Full Regional Survey (`Verified Turns 5055–5060`) & Match Call Clues (`Turns 4909–4912`):**
+    - Both **`Monty`** and **`Willow`** still show location **`Traveling`** on Match Call (`neither has entered North Edelweiss yet!`).
+    - **CRITICAL MAP DISCOVERY (`Turn 5058 filmstrip_3.png #115–#118`):** Directly between **`North Edelweiss`** and **`Route 13`** sits a `1x1` red-dot dungeon/landmark named **`The Old Town`**!
+    - **Verified Northern & Eastern Region Topology (`Turns 5058, 5060`):**
+      - North of `North Edelweiss`: **`Route 14`** (branching east to **`Watercress Port`**) -> northern crossroads (`Wood Avens` area) -> west to snowy `Route 22` / **`Mt. Thunder`**, or east via `Route 20` -> **`Quiet Valley`** -> **`Haunted Swamp`** -> **`Route 17`** -> **`Route 24`** -> **`Route 25`** -> **`Victory Ruin`** -> **`Route 27`** -> **`Route 28`** -> **`New Old Bay City`**.
+      - East of `Mandrake City`: **`Route 30`** -> **`Old Bay Coast`** -> **`Old Bay Island`** -> **`New Old Bay City`** (late-game loop; `Route 12` sits directly south of `Mandrake City` with **`The Farmstead`** 1 cell west of `Route 12`).
 
 ## Items, Berries & Landmarks
 - **East Entrance Berry Patch (`(150..152, 21)`):**
