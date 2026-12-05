@@ -1150,13 +1150,13 @@
   - **Weaknesses:** **`2.5x` Ice** (Monomyth double-weakness cap!), 2x Water
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
-- **Held Item:** `Amulet Coin` (swapped with `Sharp Beak` on Turn 5333; `Sharp Beak` in Bag)
-- **Stats (Lv35 `Acolith`, Verified Turn 5345):** HP 111/111 | Atk 52 | Def 73 | SpA 70 | SpD 76 | Spe 57
-- **Current Moves (FULL 4 SLOTS — `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
-  - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `64 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
+- **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
+- **Stats (Lv36 `Acolith`, Verified Turn 5581):** HP 114/114 | Atk 53 | Def 76 | SpA 72 | SpD 79 | Spe 59
+- **Current Moves (FULL 4 SLOTS — `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
+  - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `72 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
-  - `FeatherDance` (Flying, Status, 100% Acc, 15 PP — **harshly lowers foe Attack (`-2`), halving Physical damage against `102 HP / 67 Def` `Athena`!** Learned Lv32 on Turn 4764 over `Pluck`!)
-  - `Double Kick` (Fighting, Physical, 30x2 = 60 BP, 30 PP, 100% Acc — **breaks `Sturdy` & covers Rock/Ice/Normal/Dark/Steel!** Learned Lv14 on Turn 901 over `Sing`!)
+  - `FeatherDance` (Flying, Status, 100% Acc, 15 PP — **harshly lowers foe Attack (`-2`), halving Physical damage against `114 HP / 76 Def` `Athena`!** Learned Lv32 on Turn 4764 over `Pluck`!)
+  - `Hyper Voice` (Normal, Special, **90 BP**, 100% Acc, 10 PP — **strong spread Special move in Doubles & hits `Substitute` / Electric-Flying foes off `72 SpA`!** Learned Lv36 on Turn 5583 over `Double Kick`!)
 
 ---
 
