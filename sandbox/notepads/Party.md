@@ -25,12 +25,12 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv36 `Xiphoshell`, Verified Turn 6464 — skipped `Taunt` Lv35):** HP 97/97 | Atk 96 | Def 110 | SpA 61 | SpD 68 | Spe 42
-- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
+- **Stats (Lv37 `Xiphoshell`, Verified Turn 6496 — skipped `Taunt` Lv35):** HP 100/100 | Atk 98 | Def 113 | SpA 62 | SpD 70 | Spe 43
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
   - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
-  - `Brick Break` (Fighting, Physical, **75 BP STAB + `Muscle Band`**, 100% Acc, 15 PP — **shatters `Reflect` / `Light Screen` / `Aurora Veil` at normal `0` priority!** Learned Lv33 on Turn 6256 over `Revenge`!)
+  - `Drain Punch` (Fighting, Physical, **75 BP STAB + `Muscle Band`**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv37 on Turn 6499 over `Brick Break`!)
 
 ## 3. Psyche — Serenight (♀) — (#027, Original Fakemon — evolved from `Cozycoon` `#026` at Lv20 while `SLP` from `Rest` on Turn 1919!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 as `Sleepillar` `#025` in Webbed Woods on Turn 114–116)
