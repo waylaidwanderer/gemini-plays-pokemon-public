@@ -69,7 +69,10 @@
   - **`Ninja Boy Terry` `(9, 43)` (`Camouflaged in pine grass`, `CLEARED Turn 5929`, `2 Pokémon`, prize `¥864` w/ `Amulet Coin`):**
     1. `Croagunk` ♀ Lv36 (`Poison / Fighting`, poisoned `Electra`)
     2. `Vibrava` ♀ Lv36 (`Ground / Dragon`, `Earth Power`)
-  - **`Ninja Boy Charlie` `(5, 14)` (`Camouflaged as tree`, `CLEARED Turn 5995`, `3 Pokémon`, prize `¥864` w/ `Amulet Coin`, Match Call registered):**
+  - **`Ninja Boy Charlie` `(5, 13)/(5, 14)` (`Camouflaged as tree`, `CLEARED Turn 5995`, `3 Pokémon`, prize `¥864` w/ `Amulet Coin`, Match Call registered):**
     1. `Whirlipede` ♀ Lv36 (`Bug / Poison`, `Bug Bite`)
     2. **`Kabukin`** ♂ Lv36 (`Grass / ?` Kabuki onion/bulb Fakemon — `2x` weak to Fire & Flying, `Dig`)
     3. `Swalot` ♂ Lv35 (`Poison`, pink diamond variant, `Stockpile`, `Spit Up`)
+  - **`Psychic Jenna & Psychic Marc` `(13, 5) & (13, 8)` (`Double Battle`, `CLEARED Turn 6110`, `4 Pokémon`, prize `¥4,050` w/ `Amulet Coin`, Match Call registered):**
+    1. `Medicham` ♀ Lv36 (`Fighting / Psychic`, `Jump Kick`) + **`Slepnolly`** ♂ Lv35 (`Psychic / ?` multi-headed sheep Fakemon — `2x` weak to Bug, `Psybeam`, `Double Hit`)
+    2. `Serenight` ♀ Lv37 (`Bug / Psychic`, `Signal Beam`, `Rage Powder`) + `Inculamb` ♀ Lv38 (`Fighting`, `Protect`/`Detect`)
