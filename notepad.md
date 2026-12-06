@@ -678,6 +678,7 @@
   - **Berry Trees `(7, 14)` & `(8, 14)` (`HARVESTED Turn 6158`):** `1x Rindo Berry` + 2nd Berry.
 - **Wild Pokémon (`Route 16`):**
   - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
+  - **`#218 Croagunk`** (`Fighting / Poison` — Toxic Mouth Pokémon, `Lv30`, caught **`Curare`** ♀ at northern bog grass `(33, 6)` on `Turns 6182–6191`).
 - **Trainers (`Route 16`):**
   - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered`).
   - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
@@ -1358,6 +1359,7 @@
 - **Scylla — Carvanha (♀, Lv30, `#194` Savage Pokémon):** **`Water / Dark`** (`2'07"`, `45.9 lbs.`, placed in `Box 2`; PokéDex: *"Carvanha's strong jaws are the fear of any seafaring fisherman or sailor. Pirates often traded tales of massive schools sinking galleons."*; caught first ball in a `PokéBall` after `Thunder Wave` while Surfing on `Route 14 (18, 22)` on Turns 6042–6048; observed move: `Swagger`).
 - **Lepus — Shope (♂, Lv29, `#010` Hare Pokémon):** **`Normal`** (`1'04"`, `8.4 lbs.`, placed in `Box 2`, Ability: **`Limber`** — Original dowsing-horn jackalope Fakemon; PokéDex: *"It twirls the prehensile growth on its face like a dowsing rod to find water and water-dense food sources. Settlers employed Shope's help often."*; caught in a `PokéBall` after `Leech Seed` + `Sleep Powder` on `Route 15 (25, 27)` on Turns 6052–6063; observed moves: `Fury Attack`, `Work Up`).
 - **Charybdis — Swalot (♀, Lv31, `#078` Poison Bag Pokémon):** **`Poison`** (`5'07"`, `176.4 lbs.`, placed in `Box 2`; PokéDex: *"Nearly the entirety of Swalot's body is one giant stomach. Without any additional organs to aid digestion, it persists off decaying bio-gases."*; caught in a `Great Ball` after `Thunder Wave` + `Signal Beam` on `Route 16 (27, 6)` on Turns 6167–6181; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
+- **Curare — Croagunk (♀, Lv30, `#218` Toxic Mouth Pokémon):** **`Fighting / Poison`** (`2'04"`, `50.7 lbs.`, charcoal-and-orange variant, placed in `Box 2`; PokéDex: *"Croagunk have shown a willingness to work with humans, trading their potent poison to scientists for berries. This poison is used to make antidotes."*; caught first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` on `Route 16 (33, 6)` on Turns 6182–6191; observed move: `Revenge` / physical attack).
 
 
 

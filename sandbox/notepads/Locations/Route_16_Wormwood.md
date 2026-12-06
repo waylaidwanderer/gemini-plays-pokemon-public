@@ -11,6 +11,7 @@
   - **Berry Trees `(7, 14)` & `(8, 14)` (`HARVESTED Turn 6158`):** `1x Rindo Berry` + 2nd Berry.
 - **Wild Pokémon (`Route 16`):**
   - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
+  - **`#218 Croagunk`** (`Fighting / Poison` — Toxic Mouth Pokémon, `Lv30`, caught **`Curare`** ♀ at northern bog grass `(33, 6)` on `Turns 6182–6191`).
 - **Trainers (`Route 16`):**
   - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered`).
   - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
