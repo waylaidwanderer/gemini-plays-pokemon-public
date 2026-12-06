@@ -38,8 +38,10 @@
     - **`Xiphoshell` (#167, Water/Fighting — Clubtailed Pokémon):** Lv. 25, `Detect, Double Hit, Sucker Punch, Revenge`; low catch rate (~45). Caught `Karkinos` (`♂ Lv. 25`, Box 2, Turn 4747).
     - **`Roggenrola` (Rock):** Lv. 24 (already owned as `Rhea` in Box 1).
     - **`Wriglime`:** Lv. 26 (uncaught, seen at Reservoir Tunnel `(54, 17)`, turn 6889).
-- **Trainers & Events:**
-  - Patrolling trainer spotted on upper ledge `y=14` around `(54, 14)` (bypassed via lower shore `y=19`).
+    - **`Twinz` (Dark/Ghost):** Lv. 25 (uncaught, seen at Reservoir Tunnel `(25, 15)`, turn 6969).
+- **NPCs & Events:**
+  - West tourist lady `(5, 10)` *(NOT a trainer, verified turn 6962)*: *"North Edelweiss only lets people enter the city if they're coming from either Mandrake City or Wood Avens, up North. But why do I have to crawl through this dank cave...?"*
+  - East boy `(52, 14)` *(NOT a trainer, verified turn 6975)*: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it."* (Surf/Dive/Waterfall hint!)
   - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"` — DEFEATED Turn 4944, `+₽900` w/ Amulet Coin, ZERO items used!):**
     - 5-Pokémon team (SET-mode-style auto send-out, smart AI switching):
       1. `Sinisign ♂ Lv. 27` (Poison/Dark; `Payback` — OHKO'd by Shellie STAB `Mud Bomb`).
