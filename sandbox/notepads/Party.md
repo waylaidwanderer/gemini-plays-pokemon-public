@@ -1,8 +1,8 @@
 # Active Party Roster — Pokémon Monomyth
 
-## 1. Seraph — Mokaboom (♂) — Starter (#005, Whistling Pokémon — evolved from `Crackliss` `#004` at Lv20 on Turn 1533!)
+## 1. Seraph — Explobra (♂) — Starter (#006, Prismatic Pokémon — `12'02"`, `149.0 lbs.`, evolved from `Mokaboom` `#005` at Lv40 on Turn 6423 after `Crackliss` `#004` at Lv20 on Turn 1533!)
 - **Nickname:** `Seraph` (Hebrew *śārāf* = "burning serpent"; nicknamed at Chamomile Town Name Rater on Turn 58)
-- **Type:** `Fire / Poison` (Verified Turn 1535 PokéDex)
+- **Type:** `Fire / Poison` (Verified Turn 6425 PokéDex: *"Ages ago, an Explobra visiting a village was seen as a sign of prosperity. Many summoning rituals continue as festival traditions today, like fireworks."*)
   - **Immunities:** Burn, Poison / Badly Poisoned, Poison Powder
   - **4x / Double Resistances:** Grass, Bug, Fairy
   - **2x Resistances:** Fire, Ice, Fighting, Poison, Steel
