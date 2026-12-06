@@ -603,17 +603,18 @@
     3. **`Cilozon`** ♂ Lv34 (`Ghost / ?` sea-angel/clione Fakemon — `1x` to Grass, `Hex`)
 
 ## Route 15 — Lumber Woods (`Entered via Route 14 (18, 0) <-> Route 15 (18, 49)`, `Turn 5881`)
-- **3-Stage Parity-Flip Stepping-Stump Solution (`Verified Turns 5887–5943`, insert `"sleep 550"` between hops):**
-  - **Stage 1 `(even, odd)` (`Entrance -> Plateau #1`):** `(18, 49) -> Up x3 -> (18, 43) -> Right x3 -> Big Jack's Plateau (24, 43)` (`note: northern branch (24, 43) -> (24, 37) -> (22, 37) -> (22, 35) -> (18, 35) -> (18, 31) is a sealed return landing below one-way ledge y = 26 -> 27`).
-  - **Stage 2 `(odd, even)` (`Plateau #1 (25, 46) -> West Highland / NW Blue Item Ball / Plateau #2`):** Walk `(24, 43) -> (24, 44) -> (25, 44) -> (25, 46)`, hop `Left` onto `(23, 46) -> (21, 46) -> (21, 44)`:
+- **3-Stage Southern + 4-Stage Northern Stepping-Stump Solution (`Verified Turns 5887–6069`, insert `"sleep 550"` between hops):**
+  - **Fast Direct Route (`Entrance -> Northern Basin (15, 27)`, skips Stages 2 & 3, `Verified Turn 6066`):** `(18, 49) -> Up x3 -> (18, 43) -> Right x3 -> (24, 43) -> Up x3 -> (24, 37) -> Left -> (22, 37) -> Up -> (22, 35) -> Left x2 -> (18, 35) -> Up x2 -> (18, 31)`, then walk `Up x4, Left x3` to **`(15, 27)`**.
+  - **Stage 1 `(even, odd)` (`Entrance -> Plateau #1`):** `(18, 49) -> Up x3 -> (18, 43) -> Right x3 -> Big Jack's Plateau (24, 43)`.
+  - **Stage 2 `(odd, even)` (`Optional Side Items — Plateau #1 (25, 46) -> West Highland / NW Blue Item Ball / Plateau #2`):** Walk `(24, 43) -> (24, 44) -> (25, 44) -> (25, 46)`, hop `Left` onto `(23, 46) -> (21, 46) -> (21, 44)`:
     - *West Detour A:* `(21, 44) -> Left x5 -> (11, 44)` (`Ninja Boy Terry` + `Quick Ball` at `(4, 39)`).
     - *NW Detour B (`Blue Item Ball (4, 32)`):* `(21, 44) -> Up x2 -> (21, 40) -> Left x2 -> (17, 40) -> Up x2 -> (17, 36) -> Left x2 -> (13, 36) -> Up x2 -> Western Northern Highland (13, 32)`.
-    - *Main Transfer to Plateau #2:* `(21, 40) -> Up -> (21, 38) -> Right x3 -> (27, 38) -> Down -> Upper-Right Plateau (27, 40)` (`also check east side of (27..31, 40)`).
-  - **Stage 3 `(even, even)` (`Plateau #2 (30, 40) -> NE Dive Pond Sub-Plateau`):** Walk `(27, 40) -> Right x3 -> (30, 40)`, hop `Up x2 -> (30, 36) -> Left x2 -> (26, 36) -> Up x2 -> (26, 32)` (`leads to wild Volet pine grass (25..31, 27..30), Secret Power tree (26..27, 23), and HM08 Dive Forest Pond (29..33, 21..24)`).
-  - **Northern Stump Field (`Central Rim (15, 27) -> NW Plateau (5, 15) -> East Highland (22, 24)`):**
-    - *Stage N1 `(odd, odd)`:* `(18, 31) -> (18, 27) -> (15, 27) -> Up -> (15, 25) -> Right -> (17, 25) -> Up x3 -> (17, 19) -> Left x3 -> (11, 19) -> Up x2 -> (11, 15) -> Left x3 -> NW Plateau (5, 15)` (`Ninja Boy Charlie at (5, 14)`).
-    - *Stage N2 `(even, even)`:* Walk `(5, 15)` (`note `(4, 15)` blue hydrangea flower is walkable behind Charlie to `(5, 13)`, `Verified Turn 6021`!) -> `(5, 17) -> (6, 17) -> (6, 20)`, hop `Right -> (8, 20) -> Right -> (10, 20) -> Up -> (10, 18) -> Right x3 -> (16, 18) -> Down x3 -> (16, 24) -> Right x3 -> East Highland (22, 24)`.
-    - *Stage N3 `(even, odd)`:* `(22, 24) -> (20, 21) -> Up x3 -> (20, 15) -> Right -> (22, 15) -> Down -> (22, 17) -> Right -> (24, 17)` (`all southern/middle stumps terminate south of row 14, while `(28, 12) -> (26, 12) -> ... -> (8, 10) -> (6, 10)` + Item Ball `(4, 9)` enter from north/east — checking `Route 14` eastern bay branch next!`).
+    - *Main Transfer to Plateau #2:* `(21, 40) -> Up -> (21, 38) -> Right x3 -> (27, 38) -> Down -> Upper-Right Plateau (27, 40)`.
+  - **Stage 3 `(even, even)` (`Optional NE Dive Pond — Plateau #2 (30, 40) -> NE Sub-Plateau`):** Walk `(27, 40) -> Right x3 -> (30, 40)`, hop `Up x2 -> (30, 36) -> Left x2 -> (26, 36) -> Up x2 -> (26, 32)` (`leads to wild Volet/Shope pine grass (25..31, 27..30), Secret Power tree (26..27, 23), and enclosed HM08 Dive Forest Pond (29..33, 21..24)`).
+  - **Northern Stump Field (`Central Rim (15, 27) -> NW Plateau (5, 15) -> East Highland (22, 24) -> NE Upper Plateau (26, 17)`):**
+    - *Stage N1 `(odd, odd)`:* `(15, 27) -> Up -> (15, 25) -> Right -> (17, 25) -> Up x3 -> (17, 19) -> Left x3 -> (11, 19) -> Up x2 -> (11, 15) -> Left x3 -> NW Plateau (5, 15)` (`Ninja Boy Charlie at (5, 13)/(5, 14); blue hydrangea (4, 15) is walkable`).
+    - *Stage N2 `(even, even)`:* Walk `(5, 15) -> (5, 16) -> (5, 17) -> (6, 17) -> (6, 20)`, hop `Right -> (8, 20) -> Right -> (10, 20) -> Up -> (10, 18) -> Right x3 -> (16, 18) -> Down x3 -> (16, 24) -> Right x3 -> East Highland (22, 24)`.
+    - *Stage N3 `(even, odd)` (`Breakthrough Verified Turn 6069!` — `(26, 17)` landing partially hidden behind `2x2` tree canopy `(26..27, 17..20)`!):* Walk `(22, 24) -> Up x3 -> (22, 21) -> Left x2 -> (20, 21)`, hop `Up x3 -> (20, 15) -> Right -> (22, 15) -> Down -> (22, 17) -> Right -> (24, 17) -> Right -> NE Upper Plateau (26, 17)`! Walk `(26, 17) -> (26, 16) -> (28, 16) -> (28, 15..12)`!
 - **Route Sign (`Route 14 (16, 0)`):** *"It's an old, weather-beaten sign. NOW ENTERING NORTH ATHANTO — ROUTE 15 AHEAD"*
 - **Items (`Route 15`):**
   - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
