@@ -14,10 +14,10 @@
   - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
   - **`#218 Croagunk`** (`Fighting / Poison` — Toxic Mouth Pokémon, `Lv30` in bog grass / `Lv33` Surfing on murky bog water, caught **`Curare`** ♀ at `(33, 6)` on `Turns 6182–6191`; `Turn 6235` Surf).
 - **Trainers (`Route 16`):**
-  - **`Channeler Steph` `(23, 18)` (`Scouted Turn 6326 — still active for ¥1,512 payout on return!`, `3 Pokémon`):**
-    1. `Misdreavus` ♂ Lv36 (`Ghost`, `Psybeam`)
-    2. `Misdreavus` ♀ Lv37 (`Ghost`, `Power Gem` / `Shadow Ball`)
-    3. **`Cilozon`** ♂ Lv36 (`Original microbe/cell Fakemon`, `Hypnosis` + **`Hex`** [`130 BP` on statused targets!])
+  - **`Channeler Steph` `(23, 18)` (`CLEARED Turn 6538`, `3 Pokémon`, swept 3-0 by `Electra`):**
+    1. `Misdreavus` ♂ Lv36 (`Ghost`, purple crystal tips, `Psybeam`)
+    2. **`Cilozon`** ♂ Lv36 (`Ghost / ?` — `1x` Electric, `0.5x` Bug, `Hypnosis` + **`Hex`** [`130 BP` on statused targets!])
+    3. `Misdreavus` ♀ Lv37 (`Ghost`, magenta crystal tips, `Psybeam`)
   - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
   - **`Channeler Clara` `(51, 19)` (`CLEARED Turn 6257`, `3 Pokémon`, prize `¥1,512` w/ `Amulet Coin`):**
     1. `Dusclops` ♂ Lv36 (`Ghost`, `Curse`)
