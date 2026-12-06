@@ -31,3 +31,6 @@
   - **`Swimmer Larry` `(17, 24)` (`CLEARED Turn 5857`, `2 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
     1. `Carvanha` ♀ Lv33 (`OHKO'd by Electro Ball`)
     2. `Eelektrik` ♀ Lv34 (`Charge Beam`, `Discharge`, custom Electric move **`Vacuum Bolt`**)
+  - **`Swimmer Sybil` `(17, 19)` (`CLEARED Turn 5872+`, `2 Pokémon`):**
+    1. `Fincer` ♀ Lv35 (`Protect`/`Detect`, OHKO'd by `Electro Ball`)
+    2. **`Burrvalve`** ♂ Lv36 (`Ground / Poison` burrowing bivalve Fakemon — immune to Electric, `1x` to Grass, `2x` weak to Psychic; `Sand Tomb`, `Clamp`)

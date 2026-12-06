@@ -596,6 +596,9 @@
   - **`Swimmer Larry` `(17, 24)` (`CLEARED Turn 5857`, `2 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
     1. `Carvanha` ♀ Lv33 (`OHKO'd by Electro Ball`)
     2. `Eelektrik` ♀ Lv34 (`Charge Beam`, `Discharge`, custom Electric move **`Vacuum Bolt`**)
+  - **`Swimmer Sybil` `(17, 19)` (`CLEARED Turn 5872+`, `2 Pokémon`):**
+    1. `Fincer` ♀ Lv35 (`Protect`/`Detect`, OHKO'd by `Electro Ball`)
+    2. **`Burrvalve`** ♂ Lv36 (`Ground / Poison` burrowing bivalve Fakemon — immune to Electric, `1x` to Grass, `2x` weak to Psychic; `Sand Tomb`, `Clamp`)
 
 
 <hr>
@@ -1201,12 +1204,12 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` prize money; swapped onto `Electra` over `Magnet` on Turn 5743 for `Route 14` trainer payouts — re-equip `Magnet` before major Boss/Gym battles!)
-- **Stats (Lv37 `Galvantula`, Verified Turn 5785):** HP 104/104 | Atk 67 | Def 56 | SpA 81 | SpD 59 | Spe 94
-- **Current Moves (FULL 4 SLOTS — `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv38 `Galvantula`, Verified Turn 5870):** HP 107/107 | Atk 69 | Def 58 | SpA 84 | SpD 61 | Spe 96
+- **Current Moves (FULL 4 SLOTS — `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
-  - `Electroweb` (Electric, Special, **55 BP STAB**, 95% Acc, 15 PP — **100% `-1 Speed` to all hit foes [spread in Doubles!]**; learned Lv19 on Turn 1676 over `ThunderShock`!)
-  - `Electro Ball` (Electric, Special, **60–150 BP STAB + `Magnet`**, 100% Acc, 10 PP — scales up to `120–150 BP` against `Sticky Web` / `Thunder Wave` / `Electroweb`-slowed targets! Learned Lv33 on Turn 5267 over `Bug Bite`!)
+  - `Signal Beam` (Bug, Special, **75 BP STAB**, 100% Acc, 15 PP — **10% Confusion; hits Grass/Psychic/Dark/Ground & `Volt Absorb` foes!** Learned Lv38 on Turn 5872 over `Electroweb`!)
+  - `Electro Ball` (Electric, Special, **60–150 BP STAB + `Magnet`**, 100% Acc, 10 PP — scales up to `120–150 BP` against `Sticky Web` / `Thunder Wave`-slowed targets! Learned Lv33 on Turn 5267 over `Bug Bite`!)
 
 ## 6. Athena — Acolith (♀) — (#016, Bellowing Pokémon — evolved from `Leonte` `#015` at Lv25 on Turn 3240!)
 - **Nickname:** `Athena` (Greek goddess of wisdom & tactical warfare; caught Lv4 on Route 3 outside Catsear Industrial Glassworks on Turn 329–331)
