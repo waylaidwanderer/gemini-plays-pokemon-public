@@ -60,6 +60,7 @@
 - **Hecate** (Obakid ♀, #174, Lv. 25, Ghost — Lampshade Pokémon) — Caught in The Old Town in Great Ball (turn 5137; `Spite, Lucky Chant, Halloween, Shadow Sneak`). *(Box 2)*
 - **Mafdet** (Gooslett ♀, #102, Lv. 27, Dark/Normal — Skulking Pokémon, blue-ruffed variant) — Caught in Old Headquarters in Great Ball (turn 5185; `Covet, Poison Fang, Odor Sleuth`; note: Caspian's stolen Leftovers automatically restored after wild battle, verified turn 5206!). *(Box 2)*
 - **Anansi** (Scribix ♂, #179, Lv. 25, Psychic/Bug — Bookworm Pokémon) — Caught in Old Headquarters Jazz Hall in PokéBall (turn 5860; knows `Odor Sleuth`). *(Box 2)*
+- **Ganesha** (Phanpy ♂, #127, Lv. 24, Ground — Long Nose Pokémon) — Caught on Route 12 Cactus Canyon deep sand in Great Ball (turn 6055; knows `Magnitude, Slam`; 50th Pokédex catch!). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -360,6 +361,7 @@
 - **`Ontomb`** (#147, Ground/Psychic — Sepulcher Pokémon, Lv. 24; knows `Extrasensory, Miracle Eye` — beware `Miracle Eye` removing Dark's Psychic immunity! Caught in Repeat Ball & nicknamed **Anubis**, turn 3947).
 - **`Khotel`** (#148, Normal/Bug — Bug Charmer Pokémon, Lv. 21; deep sand).
 - **`Numel`** (Fire/Ground, Lv. 22; deep sand near `(25, 114)`).
+- **`Phanpy`** (#127, Ground, Lv. 24; deep sand near `(20..24, 115)`; knows `Magnitude, Slam`; caught in Great Ball & nicknamed **Ganesha**, turn 6055!).
 - **`Roggenrola`** (#130, Rock, Lv. 23; Route 12 Cave entered at `(17, 104)` -> caught in Dusk Ball & nicknamed **Rhea**, turn 4073).
 - **`Gooslett`** (Lv. 22, uncaught mongoose Fakemon; northern Route 12 Cactusless Canyon tall grass near `(30, 27)` — return to catch after restocking Balls in Mandrake City!).
 

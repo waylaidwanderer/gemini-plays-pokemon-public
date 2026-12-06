@@ -8,6 +8,7 @@
 - **`Ontomb`** (#147, Ground/Psychic — Sepulcher Pokémon, Lv. 24; knows `Extrasensory, Miracle Eye` — beware `Miracle Eye` removing Dark's Psychic immunity! Caught in Repeat Ball & nicknamed **Anubis**, turn 3947).
 - **`Khotel`** (#148, Normal/Bug — Bug Charmer Pokémon, Lv. 21; deep sand).
 - **`Numel`** (Fire/Ground, Lv. 22; deep sand near `(25, 114)`).
+- **`Phanpy`** (#127, Ground, Lv. 24; deep sand near `(20..24, 115)`; knows `Magnitude, Slam`; caught in Great Ball & nicknamed **Ganesha**, turn 6055!).
 - **`Roggenrola`** (#130, Rock, Lv. 23; Route 12 Cave entered at `(17, 104)` -> caught in Dusk Ball & nicknamed **Rhea**, turn 4073).
 - **`Gooslett`** (Lv. 22, uncaught mongoose Fakemon; northern Route 12 Cactusless Canyon tall grass near `(30, 27)` — return to catch after restocking Balls in Mandrake City!).
 
