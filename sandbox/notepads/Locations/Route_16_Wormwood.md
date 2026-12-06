@@ -15,3 +15,10 @@
 - **Trainers (`Route 16`):**
   - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered`).
   - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
+
+## Secret Fairy Ring Glade (`Route 16 (54..55, 0) <-> Glade (2..3, 19)`, `Entered Turn 6199`)
+- **Access:** Surf east across `Route 16` bog channel `(41..55, 10)` -> land on NE shoreline `(54..55, 9)` -> clear either `Cut` bush `(54, 8)` or `Rock Smash` boulder `(55, 7)` (`smashed Turn 6197`) -> walk north across `(54..55, 0)`.
+- **Ceremonial Fairy Ring `(14..22, 4..12)` (`Triggered Turns 6208–6211`):**
+  - Symmetrical ring of 8 giant 2x2 pink mushrooms (solid) and 8 small 1x1 pink mushrooms (walkable) surrounding a single **Ceremonial Stepping Stump `(18, 8)`**.
+  - Stepping onto `(17, 8)` vaults onto `(18, 8)` and prompts: *"Standing on this stump feels... Ceremonial...? Stay on the stump? > Yes / No"*.
+  - Selecting **`Yes`** summons 4 dancing pink masked spirits around the stump, culminating in a static wild encounter with **`Aromatisse`** ♀ **Lv35** (`observed move: Disarming Voice`)!
