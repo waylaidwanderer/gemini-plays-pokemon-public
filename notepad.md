@@ -441,6 +441,7 @@
   - Observed species:
     - **`Xiphoshell` (#167, Water/Fighting — Clubtailed Pokémon):** Lv. 25, `Detect, Double Hit, Sucker Punch, Revenge`; low catch rate (~45). Caught `Karkinos` (`♂ Lv. 25`, Box 2, Turn 4747).
     - **`Roggenrola` (Rock):** Lv. 24 (already owned as `Rhea` in Box 1).
+    - **`Wriglime`:** Lv. 26 (uncaught, seen at Reservoir Tunnel `(54, 17)`, turn 6889).
 - **Trainers & Events:**
   - Patrolling trainer spotted on upper ledge `y=14` around `(54, 14)` (bypassed via lower shore `y=19`).
   - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"` — DEFEATED Turn 4944, `+₽900` w/ Amulet Coin, ZERO items used!):**
@@ -701,7 +702,7 @@
 - `(5..6, 20)` White stairs ascending to middle sandy terrace (`y = 18..19`); `(24..25, 18)` White stairs ascending to upper terrace (`y = 14..16`), gated by **Cuttable shrubs** at `(22, 16)` and `(23, 15)`. *(Return shortcut to upper Route 8: climb `(5..6, 20)` -> east to `(24..25, 18)` -> Cut `(22, 16)` -> walk straight west along `y=14` into Route 8 `(36, 52)`, bypassing Route 8's southern one-way ledge at `y=59`!)*
 - `(9, 13)` **Great Ball** (collected turn 2259 on upper terrace west of Cuttable shrubs).
 - `(12, 12)` Secret Base rock indent in northern cliff.
-- `(9, 22)`, `(8, 26)`, `(15, 29)`, `(43, 25)`, & `(35, 37)` Grey cracked Rock Smash boulders (`(43, 25)` and `(35, 37)` both block eastern shortcuts beside solid dead tumbleweed bushes); also two Rock Smash boulders at `(16, 37)` & `(17, 36)` guarding **`HP Up`** at `(16, 36)` (collected turn 6204 just east of stairs `(10..11, 36)`).
+- `(9, 22)`, `(8, 26)`, `(15, 29)`, **`(43, 25)` (smashed turn 6710 — opens direct northern pass `(43, 25) -> (46, 25) -> (63, 45)` skipping the southern desert loop!)**, & `(35, 37)` Grey cracked Rock Smash boulders; also two Rock Smash boulders at `(16, 37)` & `(17, 36)` guarding **`HP Up`** at `(16, 36)` (collected turn 6204 just east of stairs `(10..11, 36)`).
 - `(10, 25)` **Soft Sand** (collected turn 2268, half-buried in lower desert sand southeast of stairs `(5..6, 20)`).
 - `(38..41, 30..31)` Wrecked covered caravan wagon with a **Nugget** at `(38, 32)` (collected turn 2498; Secret Base hole at `(42, 29)`).
 - `(60, 31)` **Red Apricorn Tree** (harvested turn 2442; regrows daily at midnight).

@@ -37,6 +37,7 @@
   - Observed species:
     - **`Xiphoshell` (#167, Water/Fighting — Clubtailed Pokémon):** Lv. 25, `Detect, Double Hit, Sucker Punch, Revenge`; low catch rate (~45). Caught `Karkinos` (`♂ Lv. 25`, Box 2, Turn 4747).
     - **`Roggenrola` (Rock):** Lv. 24 (already owned as `Rhea` in Box 1).
+    - **`Wriglime`:** Lv. 26 (uncaught, seen at Reservoir Tunnel `(54, 17)`, turn 6889).
 - **Trainers & Events:**
   - Patrolling trainer spotted on upper ledge `y=14` around `(54, 14)` (bypassed via lower shore `y=19`).
   - **Rival Willow Battle (Triggered stepping onto `(35, 20)`, Turn 4764, `"Wee-woo, wee-woo!"` — DEFEATED Turn 4944, `+₽900` w/ Amulet Coin, ZERO items used!):**
