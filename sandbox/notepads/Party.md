@@ -10,10 +10,10 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv37 `Mokaboom`, Verified Turn 5826 — did NOT evolve at Lv37, watch `Lv38–40`!):** HP 99/99 | Atk 54 | Def 67 | SpA 76 | SpD 65 | Spe 84
-- **Current Moves (FULL 4 SLOTS — `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv38 `Mokaboom`, Verified Turn 5973 — watch post-battle for `Lv38` evolution!):** HP 101/101 | Atk 56 | Def 69 | SpA 78 | SpD 66 | Spe 87
+- **Current Moves (FULL 4 SLOTS — `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP to adjacent ally in Doubles; learned Lv28 on Turn 3535 over `Incinerate`!)
-  - `Poison Fang` (Poison, Physical, 50 BP STAB, 100% Acc, 15 PP — **50% chance to Badly Poison (`TOX`)!** Learned Lv18 on Turn 1226 over `Acid`!)
+  - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
 
