@@ -2,11 +2,11 @@
 
 ## Access & Layout
 - **Entrance from Route 13 West:** Secret brick wall breach at **Route 13 `(21, 5)`** (11 tiles east of the blocked North Edelweiss Main Gatehouse `(9..10, 6)`) -> enters **The Old Town** at **`(35, 34)`**.
-- **East Alley (`(37..42, 31..33)`):** Dead end; locked door at `(41, 30)`, joke flyer at `(39, 30)` (*"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"*).
+- **East Alley (`(37..42, 31..33)`):** Dead end; locked door at `(41, 30)` *(still `"The door is locked up tight."` post-Bug-Gang, verified turn 6940)*, joke flyer at `(39, 30)` (*"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"*).
 - **Southwest Alley (`(15..27, 31..33)`):** Dead end containing a **Blue Item Ball (`Dusk Stone`)** at **`(15, 31)`** (collected turn 5122), guarded by **Punk Billy `(20, 32)`**.
-- **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**.
+- **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**. Locked doors at `(27, 19)` *(still locked post-Bug-Gang, turn 6945)* and `(23, 19)`.
 - **Northwest Alley (`(7..19, 6..21)`):** Dead end guarded by **Punk Avril `(13, 6)`** (Match Call registered!). Locked doors at `(9, 5)` and `(17, 5)`; **Edelweiss Art Museum** poster at `(11..12, 5)` ("Wonders of Watercolor" benefiting the new Edelweiss School); **Edelweiss Labs Help Wanted** flyer at `(14, 5)` (sanitation worker, diving skills for Pyukumuku tank preferred).
-- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (the ONLY enterable building/forward route in The Old Town!). Also closed door `(35, 4)`, dumpster `(32..33, 5)`, trash can `(34, 5)`.
+- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (the ONLY enterable building/forward route in The Old Town!). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, dumpster `(32..33, 5)`, trash can `(34, 5)`.
 
 ## Wild Encounters (The Old Town — Littered Pavement)
 - **`Balluna` (#172, Fighting/Fairy — Bouncepad Pokémon):** Lv. 26 (`Low Kick, Bounce, Bibbidi Bop` [multi-hit Fairy]). Caught **`Artemis`** (`♀ Lv. 26`, teal/cyan color variant, Box 2, turn 5010).
