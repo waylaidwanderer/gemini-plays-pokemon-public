@@ -9,6 +9,8 @@
   - **Wooden Stepping Stumps:** Present along island edges (`e.g. (23, 16)`).
 - **Items & Berries (`Route 16`):**
   - **Berry Trees `(7, 14)` & `(8, 14)` (`HARVESTED Turn 6158`):** `1x Rindo Berry` + 2nd Berry.
+  - **Forageable Bog Shoots (`Hinted by Channeler Steph`, `Verified Turn 6542`):** Small yellow bulb/root sprout sprites on the ground can be harvested by facing them and pressing `A` (`leaves a peeled husk sprite`) for **`Absorb Bulb`s** and **`Energy Root`s**:
+    - **`(24, 21)` (`HARVESTED Turn 6542`):** `1x Absorb Bulb`
   - **`Rock Smash` Boulder `(55, 7)` (`Respawns on map reload`, `Turn 6233`):** Dropped `1x Yellow Shard`.
 - **Wild Pokémon (`Route 16`):**
   - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
