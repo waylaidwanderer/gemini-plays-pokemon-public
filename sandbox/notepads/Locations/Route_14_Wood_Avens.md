@@ -28,3 +28,6 @@
     1. `Chinchou` ♂ Lv33 (`Signal Beam`)
     2. **`Optoad`** ♀ Lv34 (`Water / ?` multi-eyed toad Fakemon, weak to Electric, `Uproar`)
     3. `Poliwhirl` ♂ Lv34 (`OHKO'd by Electro Ball`)
+  - **`Swimmer Larry` `(17, 24)` (`CLEARED Turn 5857`, `2 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
+    1. `Carvanha` ♀ Lv33 (`OHKO'd by Electro Ball`)
+    2. `Eelektrik` ♀ Lv34 (`Charge Beam`, `Discharge`, custom Electric move **`Vacuum Bolt`**)
