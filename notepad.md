@@ -683,7 +683,10 @@
 - **Trainers (`Route 16`):**
   - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered`).
   - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
-  - **Eastern Island Hex Maniac / Channeler `(51, 19)`:** Faces `Left` just west of the eastern twin lily-pad bridge `(53, 22) -> (60, 22)` (`road to Wormwood Borough begins at (61+, 22..23)`).
+  - **`Channeler Clara` `(51, 19)` (`CLEARED Turn 6257`, `3 Pokémon`, prize `¥1,512` w/ `Amulet Coin`):**
+    1. `Dusclops` ♂ Lv36 (`Ghost`, `Curse`)
+    2. `Twinz` ♀ Lv35 (`Ghost / Dark`, `Night Daze`, `Snarl`)
+    3. **`Nicto`** ♀ Lv36 (`Dark / Psychic` — evolved form of `#135 Barada`, outsped `73 Spe` `Psyche`, `Night Daze`; `2.5x` weak to Bug!)
 
 ## Secret Fairy Ring Glade (`Route 16 (54..55, 0) <-> Glade (2..3, 19)`, `Entered Turn 6199`)
 - **Access:** Surf east across `Route 16` bog channel `(41..55, 10)` -> land on NE shoreline `(54..55, 9)` -> clear either `Cut` bush `(54, 8)` or `Rock Smash` boulder `(55, 7)` (`smashed Turn 6197`) -> walk north across `(54..55, 0)`.
