@@ -36,5 +36,8 @@
   - `A` `(56, 14)`: Explored turns 6328–6341 (only 2 floors; stairs to 3F broken):
     - 2F Left `(5, 14)`: Sick mom `(23, 33)` gifts **`HP Up`** (turn 6332!); 3 arguing kids by TV.
     - 2F Right `(13, 14)`: **Sidequest!** Grandpa `(5, 18)` with broken AC wants a **`NeverMeltIce`** (*"fat stack for it!"*). Grandma `(8, 16)` complaining about heat. *(Note: apartment dining chairs are walkable!)*
-  - Unvisited unit doors: `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
+  - `C` `(63, 14)`: Explored turns 6341–6347 (1F only; stairs to 2F broken! Punk hangout in lobby):
+    - Red-haired punk `(12, 3)` clues an **evolved Ravond** (big wicked bird Pokémon!) kicked them out of an **alley in the South of South Edelweiss**!
+    - Blue-haired pacer `(4..8, 4)` mentions her sister's expensive earrings were stolen by a Ravond.
+  - Unvisited unit doors: `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
