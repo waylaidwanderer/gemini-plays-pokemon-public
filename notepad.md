@@ -431,7 +431,9 @@
 - **North Edelweiss Main Gatehouse `(9..10, 6)`** (sign `(12, 6)`: `"- Route 13 - Entryway to North Edelweiss"`): Blocked by two snobby guards:
   - Left Guard `(9, 6)`: `"Hey - you look broke. I bet you ain't from Mandrake City, are ya? Some kinda South Edelweiss drifter? Aaahahahaha! Get lost."`
   - Right Guard `(10, 6)`: `"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`
-  - **Cash Threshold Test (Turns 5813–5815):** Re-tested both guards with **`₽10,255` cash** (after selling `Star Piece`) — **STILL REJECTED** with exact same dialogue (`₽10,000` is NOT enough!).
+  - **Cash Threshold Tests:**
+    - Re-tested both guards with **`₽10,255` cash** (turns 5813–5815, after selling `Star Piece`) — **STILL REJECTED** with exact same dialogue.
+    - Re-tested both guards with **`₽21,479` cash** (turns 6908–6914, after Grandpa's `NeverMeltIce` `+₽7,000` payout) — **STILL REJECTED** with exact same verbatim dialogue (`₽20,000` is NOT enough, or it is NOT a wallet-cash check!).
   - **Athanto Map (Turn 5406 & 5830)** confirms North Edelweiss connects directly behind this gatehouse (and is the sole gateway to the northern half of Athanto).
 - **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks into **`The Old Town`** (`(35, 34)`), which leads to optional side-dungeon **`Old Headquarters`** (solid north wall behind Bug Punk Head `(9, 3)` verified turns 5837–5845 — does NOT connect into North Edelweiss!).
 - **Encounter Mechanics (Verified Turns 4716–4763):**
