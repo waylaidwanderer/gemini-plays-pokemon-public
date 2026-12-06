@@ -670,7 +670,9 @@
   - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`. After earning Badge #5 (`Apothecary Badge`), **Rival `Willow`** ambushes Iris at **`Wood Avens (33, 26)`** (`5 Pokémon`, `Triggered Turn 6444`):
     1. **`Grafilthy`** ♂ Lv38 (`Poison / Dark`, `Payback`, `Toxic`, `Venoshock`)
     2. **`Punxearth`** ♀ Lv41 (`Grass / Ground` — final evolution of `Marmroot`, `Drill Run`, `Leaf Blade`, `Shadow Sneak`)
-    3. **`Acolith`** ♂ Lv39 (`Flying / Ground`, `Dig`, `Chatter`)
+    3. **`Acolith`** ♂ Lv39 (`Flying / Ground`, `Dig`, `Chatter`, `Hyper Voice`)
+    4. **`Corazoul`** ♀ Lv38 (`Ghost / Fairy`, grounded w/ Ability: **`Clear Body`**, `Fire` `1x`, `Poison` `1x`, sleep move, `Hex`, `DrainingKiss`)
+    5. **`Scrafty`** ♀ Lv39 (`Dark / Fighting`, `Swagger`, `Feint Attack`)
 
 
 <hr>
