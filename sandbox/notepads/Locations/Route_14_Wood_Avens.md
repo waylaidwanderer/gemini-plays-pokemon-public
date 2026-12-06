@@ -46,7 +46,9 @@
   - **Stage 3 `(even, even)` (`Plateau #2 (30, 40) -> NE Dive Pond Sub-Plateau`):** Walk `(27, 40) -> Right x3 -> (30, 40)`, hop `Up x2 -> (30, 36) -> Left x2 -> (26, 36) -> Up x2 -> (26, 32)` (`leads to wild Volet pine grass (25..31, 27..30), Secret Power tree (26..27, 23), and HM08 Dive Forest Pond (29..33, 21..24)`).
   - **Northern Stump Field (`Central Rim (15, 27) -> NW Plateau (5, 15) -> East Highland (22, 24)`):**
     - *Stage N1 `(odd, odd)`:* `(18, 31) -> (18, 27) -> (15, 27) -> Up -> (15, 25) -> Right -> (17, 25) -> Up x3 -> (17, 19) -> Left x3 -> (11, 19) -> Up x2 -> (11, 15) -> Left x3 -> NW Plateau (5, 15)` (`Ninja Boy Charlie at (5, 14)`).
-    - *Stage N2 `(even, even)`:* Walk `(5, 15) -> (5, 17) -> (6, 17) -> (6, 20)`, hop `Right -> (8, 20) -> Right -> (10, 20) -> Up -> (10, 18) -> Right x3 -> (16, 18) -> Down x3 -> (16, 24) -> Right x3 -> East Highland (22, 24)`.
+    - *Stage N2 `(even, even)`:* Walk `(5, 15)` (`note `(4, 15)` blue hydrangea flower is walkable behind Charlie to `(5, 13)`, `Verified Turn 6021`!) -> `(5, 17) -> (6, 17) -> (6, 20)`, hop `Right -> (8, 20) -> Right -> (10, 20) -> Up -> (10, 18) -> Right x3 -> (16, 18) -> Down x3 -> (16, 24) -> Right x3 -> East Highland (22, 24)`.
+    - *Stage N3 `(even, odd)`:* `(22, 24) -> (20, 21) -> Up x3 -> (20, 15) -> Right -> (22, 15) -> Down -> (22, 17) -> Right -> (24, 17)` (`all southern/middle stumps terminate south of row 14, while `(28, 12) -> (26, 12) -> ... -> (8, 10) -> (6, 10)` + Item Ball `(4, 9)` enter from north/east — checking `Route 14` eastern bay branch next!`).
+- **Route Sign (`Route 14 (16, 0)`):** *"It's an old, weather-beaten sign. NOW ENTERING NORTH ATHANTO — ROUTE 15 AHEAD"*
 - **Items (`Route 15`):**
   - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
   - **Blue Item Ball `(4, 32)` (`COLLECTED Turn 5946`):** `1x Bright Powder` (`via NW Detour B (13, 32) -> (5, 32)`).
