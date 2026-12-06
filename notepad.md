@@ -1256,12 +1256,12 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv32 `Xiphoshell`, Verified Turn 6224):** HP 87/87 | Atk 85 | Def 98 | SpA 54 | SpD 61 | Spe 37
-- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
+- **Stats (Lv33 `Xiphoshell`, Verified Turn 6254):** HP 89/89 | Atk 88 | Def 101 | SpA 56 | SpD 62 | Spe 38
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
   - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
-  - `Revenge` (Fighting, Physical, **60 -> 120 BP STAB + `Muscle Band`** when damaged earlier in the turn, 100% Acc, 10 PP — pairs naturally with `Limulus`'s high `71 Def` & low `27 Spe`!)
+  - `Brick Break` (Fighting, Physical, **75 BP STAB + `Muscle Band`**, 100% Acc, 15 PP — **shatters `Reflect` / `Light Screen` / `Aurora Veil` at normal `0` priority!** Learned Lv33 on Turn 6256 over `Revenge`!)
 
 ## 3. Psyche — Serenight (♀) — (#027, Original Fakemon — evolved from `Cozycoon` `#026` at Lv20 while `SLP` from `Rest` on Turn 1919!)
 - **Nickname:** `Psyche` (Greek soul/butterfly goddess; caught Lv2 as `Sleepillar` `#025` in Webbed Woods on Turn 114–116)
