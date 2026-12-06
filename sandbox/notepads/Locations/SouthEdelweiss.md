@@ -41,5 +41,9 @@
     - Blue-haired pacer `(4..8, 4)` mentions her sister's expensive earrings were stolen by a Ravond.
   - `R` `(63, 32)`: Explored turns 6350–6353 (1F only; stairs to 2F broken! 4 Sand Bandits hangout in lobby):
     - Bandit `(7, 3)` boasts they just opened the new casino (`EL DESPERADO`) a few days ago to fleece locals on 1:32 bets. Bandit `(12, 3)` says South Edelweiss is too industrial. *(Pattern note: always inspect 1F apartment lobbies before climbing stairs — units with broken 1F->2F stairs host gang/NPC hangouts!)*
-  - Unvisited unit doors: `F` `(42, 20)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
+  - `L` `(53, 44)`: Explored turns 6356–6398 (4 floors!):
+    - 2F Right `(13, 14)`: **Tenant Stuley** `(9, 33)` wager battle (`Gooslett ♀ Lv. 15`, `Ravond ♀ Lv. 15`, **+₽90** w/ Amulet Coin, turn 6370) -> starts **Landlord D'Arcy quest**! Returning after beating D'Arcy awards the **`Muscle Band`** (Battle Items Pocket, turn 6398!). 2F Left `(5, 14)` boarded up.
+    - 3F Left `(5, 25)`: Trick Room & `Overgrove` (`Rain Dish`) lore NPCs. 3F Right `(13, 25)` boarded up.
+    - 4F Right `(13, 37)`: **Gangster D'Arcy** `(6, 19)` (`Mankey ♂ Lv. 15`, `Trapinch Lv. 15`, `Gligar ♂ Lv. 17` green-winged variant, **+₽714** w/ Amulet Coin, turn 6395) -> agrees to waive Stuley's rent this month. 4F Left boarded up.
+  - Unvisited unit doors: `F` `(42, 20)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
