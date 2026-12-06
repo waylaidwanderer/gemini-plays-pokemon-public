@@ -687,11 +687,12 @@
     1. `Dusclops` ♂ Lv36 (`Ghost`, `Curse`)
     2. `Twinz` ♀ Lv35 (`Ghost / Dark`, `Night Daze`, `Snarl`)
     3. **`Nicto`** ♀ Lv36 (`Dark / Psychic` — evolved form of `#135 Barada`, outsped `73 Spe` `Psyche`, `Night Daze`; `2.5x` weak to Bug!)
-- **East Bog Lily-Pad Totem Boss `(59, 22)` (`Triggered Turn 6259`):**
+- **East Bog Lily-Pad Totem Boss `(59, 22)` (`DEFEATED FIRST TRY Turns 6259–6292`):**
   - Stepping onto the second lily pad `(59, 22)` triggers *"The lilypad is... squirming?!"* -> *"The lilypad is starting to rise from the bog water...!"* -> **`The Boss Bogrudge approaches...`**!
   - **`Boss Bogrudge`** ♂ **Lv45** (`Grass / Ground` — proven immune to `Thunder Wave` [`Turn 6265`] and `Leech Seed` [`Turn 6273`]):
     - **Totem Aura:** `+1 Attack`, `+2 Sp. Atk`, `+3 Sp. Def` (`+0 Def`, `+0 Spe`).
     - **Observed Moves:** `Power Whip` (`Grass`, Physical), `Muddy Water` (`Water`, Special), `Drain Punch` (`Fighting`, Physical).
+    - **Winning Strategy & Reward:** Paralyzed with `Seraph`'s `Glare`, stripped `+3 Sp. Def -> -1 Sp. Def` with `2x Acid Spray`, and KO'd with `Seraph`'s `2x` super-effective `Flame Burst`; obtained **`Bogrudge Gunk`** (*"Collected a heaping helping of fresh Bogrudge Gunk!"*)!
 
 ## Secret Fairy Ring Glade (`Route 16 (54..55, 0) <-> Glade (2..3, 19)`, `Entered Turn 6199`)
 - **Access:** Surf east across `Route 16` bog channel `(41..55, 10)` -> land on NE shoreline `(54..55, 9)` -> clear either `Cut` bush `(54, 8)` or `Rock Smash` boulder `(55, 7)` (`smashed Turn 6197`) -> walk north across `(54..55, 0)`.
