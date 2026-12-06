@@ -364,8 +364,8 @@
 ## Landmarks
 - **Route 12 Canyon Cave (`(17, 104)` -> interior `(20, 52)` -> exit `(33, 10)` -> northern Route 12 `(11, 79)`):** Underground cave with glowing blue subterranean pools; main corridor runs north `x=16..20, y=52 -> y=8`, then curves east to exit `(33, 10)`. Unreachable Blue Item Ball spotted on SE elevated ledge near `(25, 47)` upon entry (likely Surf or another entrance).
 - **Northern Route 12 Signpost `(13, 80)`:** `"-Route 12 - Mandrake Territory- / Cactusless Canyon"` — lush green forest biome transition!
-- **Route 12 Payphone `(24, 31)`:** Rusted orange payphone (calls Big Bro for ₽50 — Pokédex rating!). Also **Acro Bike Rail** over water at **`(19, 21)`** and Item Ball behind west ledge near `(19, 34)`.
-- **Luchador El Místico `(30, 22)`** (defeated turn 5989, `+₽936` w/ Amulet Coin, PokéNav registered): `Meditite ♂ Lv. 25` (`Detect`), `Barada ♀ Lv. 26`.
+- **Route 12 Payphone `(24, 31)`:** Rusted orange payphone (calls Big Bro for ₽50 — Pokédex rating; advance/hang up with `A`, not `B`). Also **Acro Bike Rail** over water starting at **`(19, 20)`** running west to `(12, 20)` (parallel rail at `(12, 18)` requires simultaneous `B+Up` sideways hop) and Item Ball behind west ledge near `(18, 34)`.
+- **Luchador El Místico `(30, 22)`** (defeated turn 5989, `+₽1,042` w/ Amulet Coin, PokéNav registered): `Meditite ♂ Lv. 25` (`Detect`), `Barada ♀ Lv. 26`.
 
 ## Items
 - **`Cacnea Juice`** (Medicine Pocket) at `(40, 117)` on upper-east terrace above stairs `(38..39, 121)`.
