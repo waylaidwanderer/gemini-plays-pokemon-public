@@ -34,3 +34,6 @@
 - **Biker Carmon (patrols E/W at `(51..54, 18)` east of elevated bridge; defeated turn 3882, ₽828 w/ Amulet Coin):**
   - Team (4 Pokémon): `Gulpin ♂ Lv. 23` (`Acid Spray, Disable`), `Duskull ♀ Lv. 23` (`Shadow Sneak`), `Sinisign ♀ Lv. 22` (`Payback, Sludge`), `Scraggy ♀ Lv. 23` (`Headbutt, Payback`).
   - Caspian grew to Lv. 25, Orpheus grew to Lv. 25, Electra grew to Lv. 24.
+- **Luchador El Tronco (western return corridor `(20, 11)`; defeated turn 6127, `+₽840` w/ Amulet Coin):**
+  - Team: `Mankey ♂ Lv. 21`, `Meditite ♀ Lv. 20` (`Detect`), `Sudowoodo ♂ Lv. 20` (`Sturdy`, `Feint Attack`).
+  - Vulcan grew to Lv. 31, Caspian grew to Lv. 35!

@@ -16,11 +16,11 @@
 - Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration. Heading west via **Route 13** toward **North Edelweiss & Edelweiss Labs** where Monty is waiting!
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 34, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 93, Atk 65, Def 57, SpA 53, SpD 58, Spe 76 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Caspian** (Coppeshu ♂, #008, Lv. 35, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166, holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 96, Atk 68, Def 59, SpA 55, SpD 60, Spe 78 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
 - **Shellie** (Gastrodon ♀, #161, Lv. 36, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 133, Atk 73, Def 66, SpA 80, SpD 71, Spe 44 | Moves: **Muddy Water** (90 BP 85% Acc 10 PP STAB Special Water, 10% Acc drop; learned Lv. 35 over TM03 Water Pulse, turn 5231), Recover, Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 31, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 102, Atk 54, Def 66, SpA 66, SpD 70, Spe 52 | Moves: Dig, Double Kick, Chatter, Sing. *(Skipped Mirror Move at Lv. 31.)*
 - **Ares** (Scrafty ♂, #051, Lv. 33, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Black Glasses**) — Ability: Moxie | Stats: HP 88, Atk 74, Def 89, SpA 45, SpD 83, Spe 50 | Moves: Feint Attack, Brick Break, Chip Away (70 BP 20 PP, ignores Def/Eva boosts), Payback (50/100 BP STAB Dark!).
-- **Vulcan** (Growlithe ♂, #079, Lv. 30, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 82, Atk 55, Def 36, SpA 55, SpD 39, Spe 54 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite. *(Skipped Agility at Lv. 30.)*
+- **Vulcan** (Growlithe ♂, #079, Lv. 31, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding SafetyGoggles) — Nature: Knavish | Ability: Flash Fire | Stats: HP 84, Atk 57, Def 37, SpA 57, SpD 40, Spe 56 | Moves: **Flame Burst** (70 BP Special Fire, learned Lv. 28 over Incinerate), Fire Fang, Charm, Bite. *(Skipped Agility at Lv. 30.)*
 - **Electra** (Galvantula ♀, #020, Lv. 32, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! Holding **Persim Berry**) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 90, Atk 66, Def 49, SpA 73, SpD 47, Spe 80 | Moves: Sticky Web, Thunder Wave, Electroweb, Bug Bite.
 
 ## PC Box 1
@@ -346,6 +346,9 @@
 - **Biker Carmon (patrols E/W at `(51..54, 18)` east of elevated bridge; defeated turn 3882, ₽828 w/ Amulet Coin):**
   - Team (4 Pokémon): `Gulpin ♂ Lv. 23` (`Acid Spray, Disable`), `Duskull ♀ Lv. 23` (`Shadow Sneak`), `Sinisign ♀ Lv. 22` (`Payback, Sludge`), `Scraggy ♀ Lv. 23` (`Headbutt, Payback`).
   - Caspian grew to Lv. 25, Orpheus grew to Lv. 25, Electra grew to Lv. 24.
+- **Luchador El Tronco (western return corridor `(20, 11)`; defeated turn 6127, `+₽840` w/ Amulet Coin):**
+  - Team: `Mankey ♂ Lv. 21`, `Meditite ♀ Lv. 20` (`Detect`), `Sudowoodo ♂ Lv. 20` (`Sturdy`, `Feint Attack`).
+  - Vulcan grew to Lv. 31, Caspian grew to Lv. 35!
 
 
 <hr>
