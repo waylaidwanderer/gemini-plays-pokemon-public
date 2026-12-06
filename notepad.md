@@ -32,6 +32,7 @@
 - [Routes 11 & 12 / Oasis & Mandrake City](Locations/Route_11_12_Mandrake.md) — Southern Deep Canyon, Oasis Cave, Overgrown Oasis, Route 12, Runaground, & Mandrake City (Gym #3).
 - [Route 13 (Mandrake to North Edelweiss)](Locations/Route_13_North_Edelweiss.md) — Coastal highway west of Mandrake City leading to North Edelweiss & Edelweiss Labs.
 - [Route 14, Bay of Athanto, & Wood Avens](Locations/Route_14_Wood_Avens.md) — Pine shoreline & channel crossing to North Athanto and Wood Avens (Gym #5).
+- [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens and Wormwood Borough.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -658,6 +659,26 @@
   - **NE Family House `(20, 24)` & Hidden `Great Ball` `(24, 26)`:** Stepping onto `(24, 26)` triggers *"Huh? You tripped over something... A Great Ball! Nice!"* (`COLLECTED Turn 6151`).
   - **Wood Avens Gym Hilltop Stairs `(12..13, 18..19)`:** **Gym Leader `Rinri`** waits at `(15, 20)` below the stairs.
   - **East Road Exit (`toward Wormwood Borough`):** Runs east from `(31..38, 26)` north of the Flower Shop.
+
+
+<hr>
+
+<h1><code>Locations/Route_16_Wormwood</code></h1>
+
+# Route 16 — The Spirits' Bog & Wormwood Borough
+
+## Route 16 — The Spirits' Bog (`West Connection: Wood Avens (49, 25) <-> Route 16 (0, 12)`, `Entered Turn 6157`)
+- **Route Sign `(7, 19)`:** *"-Route 16- The Spirits' Bog"*
+- **Bog Terrain Mechanics:**
+  - **Lily-Pad Vaults (`Verified Turn 6159`):** Stepping from a shoreline onto a bog channel bridged by a 2x2 lily pad (`e.g. (15, 17) -> Right -> (17, 17)` and `(18, 17) -> Right -> (20, 17)`) vaults **2 tiles** onto/off the lily pad.
+  - **Murky Bog Water (`Verified Turn 6161`):** Pressing `A` while facing murky green bog water (`e.g. (22, 16) facing Up -> (22, 15)`) immediately launches **`HM03 Surf`** onto the bog water!
+  - **Wooden Stepping Stumps:** Present along island edges (`e.g. (23, 16)`).
+- **Items & Berries (`Route 16`):**
+  - **Berry Trees `(7, 14)` & `(8, 14)` (`HARVESTED Turn 6158`):** `1x Rindo Berry` + 2nd Berry.
+- **Wild Pokémon (`Route 16`):**
+  - *(To be verified)*
+- **Trainers (`Route 16`):**
+  - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered as of Turn 6161`).
 
 
 <hr>
