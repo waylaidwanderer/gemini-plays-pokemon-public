@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv37 `Acolith`, Verified Turn 5829):** HP 118/118 | Atk 55 | Def 78 | SpA 74 | SpD 81 | Spe 61
+- **Stats (Lv38 `Acolith`, Verified Turn 5957):** HP 121/121 | Atk 57 | Def 80 | SpA 76 | SpD 83 | Spe 63
 - **Current Moves (FULL 4 SLOTS — `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `72 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
@@ -132,6 +132,7 @@
 - **Faraday — Magnemite (Genderless, Lv26, `#168` Magnet Pokémon):** **`Electric / Steel`** (`1'00"`, `13.2 lbs.`, placed in `Box 2` — PokéDex: *"Magnemite comes about in all regions with industrial infrastructure. Its convergent manifestation is a wonder to Pokémon researchers."*; caught first ball in a `PokéBall` inside `The Old Town (36, 21)` on Turns 5097–5102; observed move: `-2 Def` `Metal Sound` / `Screech`).
 - **Tsukumo — Obakid (♂, Lv26, `#174` Lampshade Pokémon):** **`Ghost`** (`2'00"`, `3.5 lbs.`, placed in `Box 2` — Original lampshade/appliance spirit Fakemon; PokéDex: *"Obakid and Lampent hold severe grudges against each other. They each believe the other is the inferior light-providing Ghost-type, and will die arguing it."*; caught first ball in a `PokéBall` after `Glare` inside `The Old Town (32, 9)` on Turns 5103–5111; observed moves: `Shadow Sneak`, `Trick-or-Treat`).
 - **Cyrano — Fincer (♂, Lv31, `#192` Duelist Pokémon):** **`Water / Steel`** (`2'11"`, `125.2 lbs.`, placed in `Box 2` — Original rapier-billed swordfish Fakemon; PokéDex: *"Fincer spears smaller fish on its rapier-like nose. Because it can't reach its own nose tip to eat, they share their kebabs with each other."*; caught in a `Great Ball` after `Thunder Wave` + `Pursuit` while Surfing on `Route 14 (18, 35)` on Turns 5835–5846; observed move: `Slash`).
+- **Joule — Volet (♂, Lv29, `#215` Thunder Pokémon):** **`Electric`** (`0'08"`, `2.6 lbs.`, placed in `Box 2` — Original battery-munching vole Fakemon; PokéDex: *"Days before evolution, Volet will have gone through so many car batteries and electric cables that its fat belly will reach the ground before its paws."*; caught in a `PokéBall` after `Sleep Powder` on `Route 15 (28, 27)` on Turns 5949–5959; observed moves: `Thunder Wave`, `ThunderPunch`).
 
 
 
