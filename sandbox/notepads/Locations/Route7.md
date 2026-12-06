@@ -2,7 +2,7 @@
 
 ## Connections
 - **South (Main):** Route 6 (`Route 6 (13, 0)` → `Route 7 (13, 46)`, requires HM01 Cut at `Route 6 (4, 3)`).
-- **South-East Sub-Map (`Route 7 (48, 46)` → `Route 7 South (1, 0)`):** Seamless rain-swept forest loop reachable from the Route 7 Falls basin; contains a **Rock Smash-gated Cave at `(15, 23)`** (smashed boulder `(14, 24)` turn 6551! Opens into a giant `y=0..67` subterranean blue-water cavern with diagonal stairs `(8, 57)→(16, 65)`, sign `"DANGER / NO SWIMMING"` at `(17, 63)`, and a **2-tile lily-pad hopping puzzle** starting north from `(20, 61)→(20, 59)` — NO Surf required! Verified turn 6563!) and a **Blk. Apricorn Tree at `(4, 16)`** (harvested turn 1754; loop exits north up stairs `(4, 24..27)` → west path).
+- **South-East Sub-Map (`Route 7 (48, 46)` → `Route 7 South (1, 0)`):** Seamless rain-swept forest loop reachable from the Route 7 Falls basin; contains **`Reclaimed Cave` entrance at `(15, 23)`** (smashed boulder `(14, 24)` turn 6551 — see **Reclaimed Cave** section below!) and a **Blk. Apricorn Tree at `(4, 16)`** (harvested turn 1754; loop exits north up stairs `(4, 24..27)` → west path).
 - **West Shortcut:** Route 3 (`Route 7 (0, 29)` → `Route 3 (47, 8)`, requires HM01 Cut at `Route 3 (40, 7)` — express link back to Catsear City Pokémon Center & Mart!).
 
 ## Atmosphere & Mechanics
@@ -39,3 +39,19 @@
 - **Pelagecko** (#093, Rock/Grass, `Rain Dish`, Shrubbery Pokémon — Lv. 11, tall grass; caught & nicknamed **Gaia** in Great Ball, turn 1571).
 - **Poliwag** (Water, Lv. 10, teal color variant, tall grass; caught & nicknamed **Triton**, turn 1621).
 - **Anolite** (#085, Normal, Anole Pokémon — Lv. 9, tall grass; caught & nicknamed **Daphne**, turn 1670).
+
+## Reclaimed Cave (`Route 7 South (15, 23)` — behind Rock Smash boulder `(14, 24)`)
+- **Mechanics (Verified Turns 6552–6600):**
+  - Enter at `(4, 67)` -> walk north to diagonal stairs `(8, 57) → (16, 65)` -> beach with sign `"DANGER / NO SWIMMING"` `(17, 63)` (no hidden items on beach, Itemfinder turn 6562).
+  - **2-Tile Lily-Pad Hopping (NO Surf required!):** Plain split green lily pads auto-hop 2 tiles when pressing a direction (`(20, 61) → (20, 59) → ... → (20, 43) → mossy island (20, 41)`). **Pink-flower lotus pads are decorative and NOT hoppable** (verified `(17, 17)` facing `(19, 17)`, turn 6600).
+  - **1F Mossy Island Wild Encounters** (all green mossy grass triggers cave-wide encounters!):
+    - **`Caroot`** (#023, **Grass**, Produce Pokémon — Lv. 21, `Razor Leaf`; caught & nicknamed **Demeter** in Friend Ball, turn 6580!).
+    - **`Stalkern`** (Grass — evolved Kernut! — Lv. 23, seen turn 6595).
+    - **`Hydroskito`** (Water/Bug — evolved Bellarva! — Lv. 22, `Bubble Beam, Struggle Bug`, seen turn 6601).
+  - **1F Landmarks & Items:**
+    - `(18, 38)`: Eroded illegible signpost.
+    - **`(15, 15)` (NW waterfall summit):** Blue item ball = **`Miracle Seed`** (collected turn 6599!). *(Waterfall pool `(18+, 17-)` requires Surf/Waterfall to explore further east/north.)*
+    - **`(20, 28)` (eastern terrace down stairs `(19, 22)`):** Rope-ladder hole down to **B1F Flower Sanctuary `(20, 35)`**.
+- **B1F Flower Sanctuary & Legendary `Kajavaro` Cutscene (Turns 6615–6627):**
+  - Flower-bridge causeway north (`(20, 35) → (20, 12)`) leads to a peaceful subterranean pool (no wild encounters) guarded by **Barry ("Bazza")**, swimming in the water.
+  - **Cutscene:** We witness the resting legendary Pokémon **`Kajavaro`** (massive skull-masked mountain-backed quadruped!) wake up, nuzzle Bazza, and walk gracefully west across the water. Bazza explains Kajavaro wanders Athanto endlessly and always stops in **Reclaimed Cave** to rest. *(Revisit with **HM Surf** to talk to Bazza in the pool!)*
