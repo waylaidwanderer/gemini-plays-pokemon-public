@@ -44,7 +44,9 @@
     - *NW Detour B (`Blue Item Ball (4, 32)`):* `(21, 44) -> Up x2 -> (21, 40) -> Left x2 -> (17, 40) -> Up x2 -> (17, 36) -> Left x2 -> (13, 36) -> Up x2 -> Western Northern Highland (13, 32)`.
     - *Main Transfer to Plateau #2:* `(21, 40) -> Up -> (21, 38) -> Right x3 -> (27, 38) -> Down -> Upper-Right Plateau (27, 40)` (`also check east side of (27..31, 40)`).
   - **Stage 3 `(even, even)` (`Plateau #2 (30, 40) -> NE Dive Pond Sub-Plateau`):** Walk `(27, 40) -> Right x3 -> (30, 40)`, hop `Up x2 -> (30, 36) -> Left x2 -> (26, 36) -> Up x2 -> (26, 32)` (`leads to wild Volet pine grass (25..31, 27..30), Secret Power tree (26..27, 23), and HM08 Dive Forest Pond (29..33, 21..24)`).
-  - **Northern Stump Field (`Central Rim (15, 27) -> NW Plateau (5, 15)`):** From `(18, 31)`, walk `(18, 31) -> (18, 27) -> (15, 27)`, then hop `(odd, odd)` stumps: `(15, 27) -> Up -> (15, 25) -> Right -> (17, 25) -> Up x3 -> (17, 19) -> Left x3 -> (11, 19) -> Up x2 -> (11, 15) -> Left x3 -> NW Plateau (5, 15)` (`camouflaged Ninja Boy Charlie at (5, 14)`).
+  - **Northern Stump Field (`Central Rim (15, 27) -> NW Plateau (5, 15) -> East Highland (22, 24)`):**
+    - *Stage N1 `(odd, odd)`:* `(18, 31) -> (18, 27) -> (15, 27) -> Up -> (15, 25) -> Right -> (17, 25) -> Up x3 -> (17, 19) -> Left x3 -> (11, 19) -> Up x2 -> (11, 15) -> Left x3 -> NW Plateau (5, 15)` (`Ninja Boy Charlie at (5, 14)`).
+    - *Stage N2 `(even, even)`:* Walk `(5, 15) -> (5, 17) -> (6, 17) -> (6, 20)`, hop `Right -> (8, 20) -> Right -> (10, 20) -> Up -> (10, 18) -> Right x3 -> (16, 18) -> Down x3 -> (16, 24) -> Right x3 -> East Highland (22, 24)`.
 - **Items (`Route 15`):**
   - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
   - **Blue Item Ball `(4, 32)` (`COLLECTED Turn 5946`):** `1x Bright Powder` (`via NW Detour B (13, 32) -> (5, 32)`).
