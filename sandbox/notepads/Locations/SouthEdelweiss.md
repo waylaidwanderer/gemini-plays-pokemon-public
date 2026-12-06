@@ -26,5 +26,8 @@
     - 2F Right `(13, 14)`: Family wishing they could afford a Mandrake City vacation.
     - 3F Right `(13, 25)`: Lonely dad offers in-game trade (**Clefairy** for a **Growlithe** — declined to keep Vulcan!).
     - 3F Left `(5, 25)`: Three retired explorers! Talking to the bottom-right explorer `(9, 34)` after defeating Route 9's **Boss Ontomb** awards the **`Itemfinder`** (Key Item, turn 6271!).
-  - Unvisited unit doors: `H` `(25, 8)`, `G` `(31, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
+  - `G` `(31, 8)`: Explored turns 6276–6291:
+    - 2F Left `(5, 14)`: Secret mobster password room — guard `(6, 15)` asks *"You know the password?"* -> answer **`Yes`** and he lets you straight in without checking! Packed comedy safehouse with 11 mobsters (Lou boiling burgers in the kitchen).
+    - 2F Right `(13, 14)`: Kids watching TV (Athanto settlement lore).
+  - Unvisited unit doors: `H` `(25, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
