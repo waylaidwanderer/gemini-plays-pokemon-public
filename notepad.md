@@ -303,7 +303,8 @@
   - **Reward:** **`HM05` (Rock Smash)** (got a spare from a kind Spelunker)! Confirmed Route 13 from **Mandrake** leads to **North Edelweiss** (and **Edelweiss Labs**), and we need **Speedwell's Gym Leader (Santana)**'s permission/Badge to use HM05 outside battle to clear the rubble blocking the path.
 - **Southern Banner Stairs `(19..20, 37..42)`:** Lead down to two **Rock Smash boulders** at `(19..20, 43)` (smashed turn 3703 with remembered HM05!) sealing off the lower canyon floor:
   - **Item Ball `(16, 42)`:** **`Super Potion`** (collected turn 3704).
-  - **Lower Canyon Trail South (`(18..22, 45..63+)`):** Continues south with red banners; **Eastern Multi-Flight Diagonal Staircase `(24, 58) -> (34, 51)`** climbs east straight into **Southern Stardust Dunes `(7, 54)`** (south of the Stardust Dunes rubble wall!). Southern trail also continues past `(19, 63)` (unexplored south beyond `y=63`).
+  - **Lower Canyon Trail South (`(18..22, 45..81)`):** Continues south with red banners; **Eastern Multi-Flight Diagonal Staircase `(24, 58) -> (34, 51)`** climbs east straight into **Southern Stardust Dunes `(7, 54)`** (south of the Stardust Dunes rubble wall!). Further south (`y=63..81`) connects seamlessly east from **`(36, 80)`** into **Route 11 `(6, 7)`** (return canyon loop!).
+  - **Blue Item Ball `(19, 81)`:** **`Heat Rock`** (collected turn 6138).
 
 
 <hr>
