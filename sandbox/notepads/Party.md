@@ -25,9 +25,9 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv29 `Xiphoshell`, Verified Turn 5873):** HP 79/79 | Atk 78 | Def 89 | SpA 49 | SpD 55 | Spe 34
-- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Detect` [skipped Lv25] & `Double Hit` available at Move Relearner!):**
-  - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
+- **Stats (Lv30 `Xiphoshell`, Verified Turn 5991):** HP 82/82 | Atk 80 | Def 92 | SpA 51 | SpD 57 | Spe 35
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
+  - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
   - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
   - `Revenge` (Fighting, Physical, **60 -> 120 BP STAB + `Muscle Band`** when damaged earlier in the turn, 100% Acc, 10 PP — pairs naturally with `Limulus`'s high `71 Def` & low `27 Spe`!)
