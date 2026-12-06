@@ -651,14 +651,14 @@
   - **Town Sign `(12, 33)`:** *"- Wood Avens - The town where spirits bloom."*
   - **Post Office:** `(9, 32)` (`west of Town Sign`)
   - **Wood Avens Inn `(21, 33)` (`"INN"` sign at `(16..17, 33)`):**
-    - **1F Lobby:** Innkeeper / Poké Mart `(9, 10)` (`Coffee ¥600` [+20 HP & +1 Speed], `Old Gateau ¥700`, `Honey ¥100`, `PokéBall ¥200`, `Great Ball ¥600`, `Quick Ball ¥1,000`, `Super Potion ¥700`, `Hyper Potion ¥1,500`, `Revive ¥2,000`, `Super Repel ¥500`), **PC `(11, 10)`** (from `(11, 12)`? `(11, 11)` counter).
+    - **1F Lobby:** Innkeeper / Poké Mart `(9, 10)` (`Star Piece` sells for **`¥4,900`**; sells `Coffee ¥600` [+20 HP & +1 Speed], `Old Gateau ¥700`, `Honey ¥100`, `PokéBall ¥200`, `Great Ball ¥600`, `Quick Ball ¥1,000`, `Super Potion ¥700`, `Hyper Potion ¥1,500`, `Revive ¥2,000`, `Super Repel ¥500`), **PC `(11, 10)`**, exit mat `(9, 18) -> Wood Avens (21, 34)`.
     - **2F Lodgings (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..5)` (`rest from (4, 4) facing Right; Aromatisse at (10, 5) spreads Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
   - **Old Town Well `(27..28, 34..35)`:** Prompts `"It's the old town well. Throw in ¥100?"` (`tossed ¥100 on Turn 6134: "It made a splash at the bottom."`).
   - **Magical Leaf Flower Shop `(34, 31)`:** Signpost at `(32, 36)`; left clerk `(2, 3)` sells Secret Base plant decorations, and lady in black `(8, 5)` gifts `1x Pecha Berry` (`COLLECTED Turn 6140`).
   - **Berry Master's House `(8, 24)` (`NW House`):** **Mr. Valentine `(5, 4)`** gifts `1x Rabuta Berry` + `1x Nomel Berry` (`COLLECTED Turn 6145`, and notes Berries can be blended into treats at **`Watercress Port`**!), and **Mrs. Valentine `(8, 4)`** gifts **`1x Haban Berry`** (`COLLECTED Turn 6147`).
   - **NE Family House `(20, 24)` & Hidden `Great Ball` `(24, 26)`:** Stepping onto `(24, 26)` triggers *"Huh? You tripped over something... A Great Ball! Nice!"* (`COLLECTED Turn 6151`).
-  - **Wood Avens Gym Hilltop Stairs `(12..13, 18..19)`:** **Gym Leader `Rinri`** waits at `(15, 20)` below the stairs.
-  - **East Road Exit (`toward Wormwood Borough`):** Runs east from `(31..38, 26)` north of the Flower Shop.
+  - **Wood Avens Gym / Rinri's Cottage `(18, 14)` (`Hilltop Stairs (12..13, 18..19)`, `Unlocked Turns 6342–6343`):** Delivering **`Bogrudge Gunk`** to **`Rinri`** at `(15, 20)` escorts Iris up to `(18, 16)` outside Rinri's cottage (`the old Gym building was torn down for timber years ago, so Gym #5 is hosted inside her house!`). `Rock Climb` cliff ridges sit at `(12, 13)`, `(14, 13)`, `(20, 13)` (`Berry Tree on NE plateau above`), and `(21, 18)`.
+  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`.
 
 
 <hr>
