@@ -49,11 +49,15 @@
   - **Northern Stump Field (`Central Rim (15, 27) -> NW Plateau (5, 15) -> East Highland (22, 24) -> NE Upper Plateau (26, 17)`):**
     - *Stage N1 `(odd, odd)`:* `(15, 27) -> Up -> (15, 25) -> Right -> (17, 25) -> Up x3 -> (17, 19) -> Left x3 -> (11, 19) -> Up x2 -> (11, 15) -> Left x3 -> NW Plateau (5, 15)` (`Ninja Boy Charlie at (5, 13)/(5, 14); blue hydrangea (4, 15) is walkable`).
     - *Stage N2 `(even, even)`:* Walk `(5, 15) -> (5, 16) -> (5, 17) -> (6, 17) -> (6, 20)`, hop `Right -> (8, 20) -> Right -> (10, 20) -> Up -> (10, 18) -> Right x3 -> (16, 18) -> Down x3 -> (16, 24) -> Right x3 -> East Highland (22, 24)`.
-    - *Stage N3 `(even, odd)` (`Breakthrough Verified Turn 6069!` — `(26, 17)` landing partially hidden behind `2x2` tree canopy `(26..27, 17..20)`!):* Walk `(22, 24) -> Up x3 -> (22, 21) -> Left x2 -> (20, 21)`, hop `Up x3 -> (20, 15) -> Right -> (22, 15) -> Down -> (22, 17) -> Right -> (24, 17) -> Right -> NE Upper Plateau (26, 17)`! Walk `(26, 17) -> (26, 16) -> (28, 16) -> (28, 15..12)`!
-- **Route Sign (`Route 14 (16, 0)`):** *"It's an old, weather-beaten sign. NOW ENTERING NORTH ATHANTO — ROUTE 15 AHEAD"*
+    - *Stage N3 `(even, odd)` (`Breakthrough Verified Turn 6069!` — `(26, 17)` landing partially hidden behind `2x2` tree canopy `(26..27, 17..20)`!):* Walk `(22, 24) -> Up x3 -> (22, 21) -> Left x2 -> (20, 21)`, hop `Up x3 -> (20, 15) -> Right -> (22, 15) -> Down -> (22, 17) -> Right -> (24, 17) -> Right -> NE Upper Plateau (26, 17)`! Walk `(26, 17) -> (26, 16) -> (28, 16) -> (28, 15..12)` (`Rusted Payphone at (29, 8)`).
+    - *Stage N4 `(even, even)` (`Northern Crossing to Exit Stairs, Verified Turns 6075–6080`):* From `(28, 12)`, hop `Left x2 -> (24, 12) -> Up x2 -> (24, 8) -> Left x3 -> (18, 8) -> Down x2 -> (18, 12) -> Left x3 -> (12, 12) -> Up -> (12, 10) -> Left x3 -> NW Upper Ledge (6, 10)` (`optional detour at (22, 8) -> Up x3 -> (22, 2) for Secret Power tree (22, 1)`).
+    - *Final Exit Corridor (`Verified Turn 6080`):* Walk `(6, 10) -> (5, 10) -> (5, 9)` (`Item Ball (4, 9)`), continue **North** through pine grass `(5, 8..5) -> (6, 5)`, descend diagonal side stairs `(7, 5)` to `(8, 5)`, walk east past Trainer `(13, 8)`, and climb north exit stairs `(14..15, 4)` into **`Wood Avens`**!
+- **Route Sign (`Route 14 (16, 0)` & `Route 15 (16, 50)`):** *"It's an old, weather-beaten sign. NOW ENTERING NORTH ATHANTO — ROUTE 15 AHEAD"*
+- **Rusted Payphone `(29, 8)` (`Called Turn 6073`, `¥50`):** Big Bro notes Northern Athanto is much cooler than the South, *"But don't be fooled. There's a lot more than just Ice-type Pokémon up there!"* (`PokéDex: 132 seen, 57 caught`).
 - **Items (`Route 15`):**
   - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
   - **Blue Item Ball `(4, 32)` (`COLLECTED Turn 5946`):** `1x Bright Powder` (`via NW Detour B (13, 32) -> (5, 32)`).
+  - **Item Ball `(4, 9)` (`COLLECTED Turn 6076`):** `1x X Sp. Atk` (`via Stage N4 (6, 10) -> (5, 10) -> (5, 9)`).
 - **Wild Pokémon (`Route 15` — Pine Grass):**
   - **`#215 Volet`** (`Electric` — Thunder Pokémon, `Lv29`, caught **`Joule`** ♂ at `(28, 27)` on `Turns 5949–5959`; observed moves: `Thunder Wave`, `ThunderPunch`).
   - **`#274 Inculamb`** (`Fighting` — Lamb Chop Pokémon, `Lv34`, caught **`Somnia`** ♀ at `(6, 19)` on `Turns 5996–6010`; observed moves: `Vacuum Wave`, `Stomp`).
