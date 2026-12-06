@@ -22,5 +22,9 @@
 - `(63, 46)` Cutscene (turns 1911–1917): Monty caught up, mentioned trying to slip past Willow since arriving, then headed into the SE Gatehouse `(65..66, 49)` to wait while we finish business in South Edelweiss.
 - Apartment Unit Doors spotted (red letter plaques):
   - `J` `(14, 20)`: Explored turns 1930–1946 (1F joke postboard; 2F apartment residents confirm **no Gym in South Edelweiss** — North Edelweiss has a swanky Gym reached via **Route 8** onward; also lore that League sign-ups aren't publicized in Athanto).
-  - Unvisited unit doors: `H` `(25, 8)`, `G` `(31, 8)`, `D` `(47, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
+  - `D` `(47, 8)`: Explored turns 6248–6271:
+    - 2F Right `(13, 14)`: Family wishing they could afford a Mandrake City vacation.
+    - 3F Right `(13, 25)`: Lonely dad offers in-game trade (**Clefairy** for a **Growlithe** — declined to keep Vulcan!).
+    - 3F Left `(5, 25)`: Three retired explorers! Talking to the bottom-right explorer `(9, 34)` after defeating Route 9's **Boss Ontomb** awards the **`Itemfinder`** (Key Item, turn 6271!).
+  - Unvisited unit doors: `H` `(25, 8)`, `G` `(31, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.

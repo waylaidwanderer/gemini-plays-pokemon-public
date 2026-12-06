@@ -73,6 +73,7 @@
 - **Badge #2 — Standoff Badge** (Hollow Canyon / Speedwell Gym Leader Santana, turn 3588; unlocks **HM05 Rock Smash** outside battle; also received **TM26 Bulldoze** and **Sand Sculpture** decoration).
 - **Good Rod** (Snoozing Fisherman at Overgrown Oasis `(22, 11)` accessed via cave behind Route 11 camper `(73, 9)`, turn 3923).
 - **Badge #3 — Sunny-Side-Up Badge** (Mandrake City Gym Leader Augustus, turn 4635 after talking to him a second time post-filming!; also received **TM35 Baton Pass**, **Television** decoration, and Augustus PokéNav registration).
+- **Itemfinder** (Key Item — received from retired explorer in **South Edelweiss Apartment Unit D 3F Left** after defeating Boss Ontomb, turn 6271!).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
