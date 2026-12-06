@@ -25,7 +25,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv28 `Xiphoshell`, Verified Turn 5844):** HP 77/77 | Atk 75 | Def 86 | SpA 48 | SpD 53 | Spe 33
+- **Stats (Lv29 `Xiphoshell`, Verified Turn 5873):** HP 79/79 | Atk 78 | Def 89 | SpA 49 | SpD 55 | Spe 34
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Detect` [skipped Lv25] & `Double Hit` available at Move Relearner!):**
   - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
   - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv37 `Stalkern`, Verified Turn 5795):** HP 96/96 | Atk 46 | Def 57 | SpA 79 | SpD 71 | Spe 50
+- **Stats (Lv38 `Stalkern`, Verified Turn 5877):** HP 98/98 | Atk 47 | Def 58 | SpA 81 | SpD 73 | Spe 52
 - **Current Moves (FULL 4 SLOTS — `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
