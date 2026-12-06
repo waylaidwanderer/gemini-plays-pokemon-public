@@ -657,7 +657,9 @@
   - **Magical Leaf Flower Shop `(34, 31)`:** Signpost at `(32, 36)`; left clerk `(2, 3)` sells Secret Base plant decorations, and lady in black `(8, 5)` gifts `1x Pecha Berry` (`COLLECTED Turn 6140`).
   - **Berry Master's House `(8, 24)` (`NW House`):** **Mr. Valentine `(5, 4)`** gifts `1x Rabuta Berry` + `1x Nomel Berry` (`COLLECTED Turn 6145`, and notes Berries can be blended into treats at **`Watercress Port`**!), and **Mrs. Valentine `(8, 4)`** gifts **`1x Haban Berry`** (`COLLECTED Turn 6147`).
   - **NE Family House `(20, 24)` & Hidden `Great Ball` `(24, 26)`:** Stepping onto `(24, 26)` triggers *"Huh? You tripped over something... A Great Ball! Nice!"* (`COLLECTED Turn 6151`).
-  - **Wood Avens Gym / Rinri's Cottage `(18, 14)` (`Hilltop Stairs (12..13, 18..19)`, `Unlocked Turns 6342–6343`):** Delivering **`Bogrudge Gunk`** to **`Rinri`** at `(15, 20)` escorts Iris up to `(18, 16)` outside Rinri's cottage (`the old Gym building was torn down for timber years ago, so Gym #5 is hosted inside her house!`). `Rock Climb` cliff ridges sit at `(12, 13)`, `(14, 13)`, `(20, 13)` (`Berry Tree on NE plateau above`), and `(21, 18)`.
+  - **Wood Avens Gym / Rinri's Cottage `(18, 14)` (`Hilltop Stairs (12..13, 18..19)`, `Unlocked Turns 6342–6361`):**
+    - Delivering **`Bogrudge Gunk`** to **`Rinri`** at `(15, 20)` escorts Iris up to `(18, 16)` outside Rinri's cottage (`the old Gym building was torn down for timber years ago, so Gym #5 is hosted inside her house!`). `Rock Climb` cliff ridges sit at `(12, 13)`, `(14, 13)`, `(20, 13)` (`Berry Tree on NE plateau above`), and `(21, 18)`.
+    - **Cottage 1F `(6, 8)` -> Stone Cauldron Tower `(2, 2) -> (10, 9)`:** Stepping `Up` into double doors `(1..2, 2)` enters Rinri's cauldron room, where drinking her Bogrudge witch's brew starts the **Coven Sisters Double Battle** (`Psychic Coven & Channeler Coven`, `CLEARED First Try Turns 6350–6359`, prize `¥3,456` w/ `Amulet Coin`: **`Exeggutor` ♀ Lv36** [`Grass / Psychic`, `Psyshock`] + **`Nicto` ♀ Lv36** [`Dark / Psychic`]), after which Rinri `(10, 6)` grants free preparation control at `(10, 9)` before her Gym Leader battle!
   - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`.
 
 
@@ -1269,7 +1271,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv33 `Xiphoshell`, Verified Turn 6254):** HP 89/89 | Atk 88 | Def 101 | SpA 56 | SpD 62 | Spe 38
+- **Stats (Lv34 `Xiphoshell`, Verified Turn 6358):** HP 92/92 | Atk 91 | Def 104 | SpA 57 | SpD 64 | Spe 40
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
