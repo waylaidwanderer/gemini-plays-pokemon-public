@@ -652,7 +652,7 @@
   - **Post Office:** `(9, 32)` (`west of Town Sign`)
   - **Wood Avens Inn `(21, 33)` (`"INN"` sign at `(16..17, 33)`):**
     - **1F Lobby:** Innkeeper / Poké Mart `(9, 10)` (`Star Piece` sells for **`¥4,900`**; sells `Coffee ¥600` [+20 HP & +1 Speed], `Old Gateau ¥700`, `Honey ¥100`, `PokéBall ¥200`, `Great Ball ¥600`, `Quick Ball ¥1,000`, `Super Potion ¥700`, `Hyper Potion ¥1,500`, `Revive ¥2,000`, `Super Repel ¥500`), **PC `(11, 10)`**, exit mat `(9, 18) -> Wood Avens (21, 34)`.
-    - **2F Seamless Mezzanine (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..4)` (`rest from (4, 4) facing Right — note (5..6, 5) is floor at foot of bed!`; `Aromatisse` at `(10, 5)` spreads `Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
+    - **2F Seamless Mezzanine (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..4)` (`rest from (4, 4) facing Right -> A -> sleep 1400 -> A -> sleep 1000 -> A [Yes] -> sleep 4000; note stair tiles step slowly so use "hold Down 700" down (4, 6..10) against table (4, 11) and cross doorway at (6, 12..13)`; `Aromatisse` at `(10, 5)` spreads `Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
   - **Old Town Well `(27..28, 34..35)`:** Prompts `"It's the old town well. Throw in ¥100?"` (`tossed ¥100 on Turn 6134: "It made a splash at the bottom."`).
   - **Magical Leaf Flower Shop `(34, 31)`:** Signpost at `(32, 36)`; left clerk `(2, 3)` sells Secret Base plant decorations, and lady in black `(8, 5)` gifts `1x Pecha Berry` (`COLLECTED Turn 6140`).
   - **Berry Master's House `(8, 24)` (`NW House`):** **Mr. Valentine `(5, 4)`** gifts `1x Rabuta Berry` + `1x Nomel Berry` (`COLLECTED Turn 6145`, and notes Berries can be blended into treats at **`Watercress Port`**!), and **Mrs. Valentine `(8, 4)`** gifts **`1x Haban Berry`** (`COLLECTED Turn 6147`).
@@ -1300,7 +1300,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv39 `Serenight`, Verified Turn 6253):** HP 113/113 | Atk 49 | Def 73 | SpA 99 | SpD 71 | Spe 75
+- **Stats (Lv40 `Serenight`, Verified Turn 6531):** HP 116/116 | Atk 50 | Def 75 | SpA 102 | SpD 73 | Spe 78
 - **Current Moves (FULL 4 SLOTS — `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
