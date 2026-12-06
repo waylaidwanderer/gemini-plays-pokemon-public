@@ -59,6 +59,7 @@
 - **Artemis** (Balluna ♀, #172, Lv. 26, Fighting/Fairy — Bouncepad Pokémon, teal/cyan color variant) — Caught in North Edelweiss Back-Alley in Great Ball (turn 5010; `Low Kick, Bounce, Bibbidi Bop`). *(Box 2)*
 - **Hecate** (Obakid ♀, #174, Lv. 25, Ghost — Lampshade Pokémon) — Caught in The Old Town in Great Ball (turn 5137; `Spite, Lucky Chant, Halloween, Shadow Sneak`). *(Box 2)*
 - **Mafdet** (Gooslett ♀, #102, Lv. 27, Dark/Normal — Skulking Pokémon, blue-ruffed variant) — Caught in Old Headquarters in Great Ball (turn 5185; `Covet, Poison Fang, Odor Sleuth`; note: Caspian's stolen Leftovers automatically restored after wild battle, verified turn 5206!). *(Box 2)*
+- **Anansi** (Scribix ♂, #179, Lv. 25, Psychic/Bug — Bookworm Pokémon) — Caught in Old Headquarters Jazz Hall in PokéBall (turn 5860; knows `Odor Sleuth`). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -937,7 +938,7 @@
 
 ## Old Headquarters (Entered via The Old Town `(29, 4)` -> `(4, 48)`)
 - Abandoned crime/mobster parlor with card tables, red carpets, holes in wooden floorboards, and Bug Punk trainers.
-- **Wild Encounters:** `Scraggy Lv. 26`, `Gooslett Lv. 27` (`#102`, Dark/Normal — knows `Covet` [steals held items, though Monomyth restores stolen items after wild battle — verified turn 5206!]; caught **`Mafdet`** `♀ Lv. 27` in Box 2, turn 5185!).
+- **Wild Encounters:** `Scraggy Lv. 26`, `Gooslett Lv. 27` (`#102`, Dark/Normal — knows `Covet` [steals held items, though Monomyth restores stolen items after wild battle — verified turn 5206!]; caught **`Mafdet`** `♀ Lv. 27` in Box 2, turn 5185!), **`Scribix Lv. 25`** (`#179`, Psychic/Bug — Bookworm Pokémon; caught **`Anansi`** `♂ Lv. 25` in PokéBall -> Box 2, turn 5860!).
 - **Items:** **Blue Item Ball (`Black Glasses`)** on poker table `(13, 42)` (collected turn 5149); **Red Item Ball (`Old Gateau`)** on far-east poker table `(19, 33)` (collected turn 5389).
 - **Bug Punk Elytra `(7, 41)`** (`+₽720`, defeated turn 5045): `Ariados ♂ Lv. 29` (`Poison Fang, Sucker Punch, Fury Swipes`), `Scraggy ♂ Lv. 30`, `Serenight ♀ Lv. 30` (evolved Sleepillar/Cozycoon, Bug/Psychic).
 - **Bug Punk Abdo `(1, 34)`** (defeated turn 5168): `Whirlipede ♂ Lv. 30` (`Bug Bite`), `Scaypalm Lv. 30` (Bug/Fire).

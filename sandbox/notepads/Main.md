@@ -57,6 +57,7 @@
 - **Artemis** (Balluna ♀, #172, Lv. 26, Fighting/Fairy — Bouncepad Pokémon, teal/cyan color variant) — Caught in North Edelweiss Back-Alley in Great Ball (turn 5010; `Low Kick, Bounce, Bibbidi Bop`). *(Box 2)*
 - **Hecate** (Obakid ♀, #174, Lv. 25, Ghost — Lampshade Pokémon) — Caught in The Old Town in Great Ball (turn 5137; `Spite, Lucky Chant, Halloween, Shadow Sneak`). *(Box 2)*
 - **Mafdet** (Gooslett ♀, #102, Lv. 27, Dark/Normal — Skulking Pokémon, blue-ruffed variant) — Caught in Old Headquarters in Great Ball (turn 5185; `Covet, Poison Fang, Odor Sleuth`; note: Caspian's stolen Leftovers automatically restored after wild battle, verified turn 5206!). *(Box 2)*
+- **Anansi** (Scribix ♂, #179, Lv. 25, Psychic/Bug — Bookworm Pokémon) — Caught in Old Headquarters Jazz Hall in PokéBall (turn 5860; knows `Odor Sleuth`). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
