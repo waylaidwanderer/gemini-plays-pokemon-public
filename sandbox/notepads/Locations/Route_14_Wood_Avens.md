@@ -101,9 +101,12 @@
       4. **`Whimsicott`** ♂ Lv38 (`Grass / Fairy`, powder move blocked by `SafetyGoggles`)
       5. **`Fowlemist`** ♂ Lv39 (`Steel / Flying` alchemist-cockatrice Fakemon — `Glare`, `Drill Peck`, `Clear Smog`; `2x` weak to Fire, OHKO'd by `Seraph`'s `Flame Burst`!)
       - **Rewards:** **`¥4,000`**, **Badge #5 (`Apothecary Badge`)**, **`TM09 Magical Leaf`**, **`Alchemy Pot`** Secret Base decoration, PokéNav registration, & **`Seraph` evolved into `#006 Explobra` at `Lv40`**!
-  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`. After earning Badge #5 (`Apothecary Badge`), **Rival `Willow`** ambushes Iris at **`Wood Avens (33, 26)`** (`5 Pokémon`, `Triggered Turn 6444`):
+  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`. After earning Badge #5 (`Apothecary Badge`), **Rival `Willow`** ambushes Iris at **`Wood Avens (33, 26)`** (`5 Pokémon`, `DEFEATED First Try Turns 6444–6501`, prize `¥1,230` w/ `Amulet Coin`):
     1. **`Grafilthy`** ♂ Lv38 (`Poison / Dark`, `Payback`, `Toxic`, `Venoshock`)
     2. **`Punxearth`** ♀ Lv41 (`Grass / Ground` — final evolution of `Marmroot`, `Drill Run`, `Leaf Blade`, `Shadow Sneak`)
     3. **`Acolith`** ♂ Lv39 (`Flying / Ground`, `Dig`, `Chatter`, `Hyper Voice`)
     4. **`Corazoul`** ♀ Lv38 (`Ghost / Fairy`, grounded w/ Ability: **`Clear Body`**, `Fire` `1x`, `Poison` `1x`, sleep move, `Hex`, `DrainingKiss`)
-    5. **`Scrafty`** ♀ Lv39 (`Dark / Fighting`, `Swagger`, `Feint Attack`)
+    5. **`Scrafty`** ♀ Lv39 (`Dark / Fighting`, `Swagger`, `Feint Attack`, `Hi Jump Kick`)
+    - **Post-Battle Story Cutscenes (`Turns 6502–6509`):**
+      - **Willow:** Heads to rest at `Wood Avens Inn`, tells Iris not to waste too much time getting to **`Cascade`**, and confides that **`Monty`** hasn't been the same kid *"since the box in the woods"* (`Pandora's Box in Webbed Woods`), asking Iris to talk some sense into him if she sees him.
+      - **Patchy:** Drops his Gym-guide act (*"We're in North Athanto now. These trails ain't made for training wheels"*), offers leads on an *"extra-curricular"* challenge over in **`Wormwood Borough`**, and registers **`Patchy`** in the PokéNav!
