@@ -612,8 +612,9 @@
   - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`, prize `¥1,368` w/ `Amulet Coin`, Match Call registered):**
     1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)
     2. `Ursaring` ♂ Lv38 (`Feint Attack`)
-  - **`Ninja Boy Terry` `(9, 43)` (`Camouflaged in pine grass`, `2 Pokémon`, `IN PROGRESS Turns 5918+`):**
+  - **`Ninja Boy Terry` `(9, 43)` (`Camouflaged in pine grass`, `CLEARED Turn 5929`, `2 Pokémon`):**
     1. `Croagunk` ♀ Lv36 (`Poison / Fighting`, poisoned `Electra`)
+    2. `Vibrava` ♀ Lv36 (`Ground / Dragon`, `Earth Power`)
 
 
 <hr>
