@@ -642,6 +642,14 @@
     1. `Medicham` ♀ Lv36 (`Fighting / Psychic`, `Jump Kick`) + **`Slepnolly`** ♂ Lv35 (`Psychic / ?` multi-headed sheep Fakemon — `2x` weak to Bug, `Psybeam`, `Double Hit`)
     2. `Serenight` ♀ Lv37 (`Bug / Psychic`, `Signal Beam`, `Rage Powder`) + `Inculamb` ♀ Lv38 (`Fighting`, `Protect`/`Detect`)
 
+## Wood Avens (`Entered via Route 15 (14, 0) <-> Wood Avens (14, 45)`, `Turn 6112`)
+- **Entrance Story Cutscene — Gym Leader `Rinri` (`Triggered at (14, 37)`, `Turns 6114–6116`):**
+  - **5th Gym Leader `Rinri`** (`green witch hat, pink hair, Druid / mental-plane witch theme`) greets Iris at the town gate (`noting Iris is the 3rd challenger today and that Willow told her Iris would be on her way`).
+  - **Pre-Gym Witch's Brew Quest:** Monty and Willow drank Rinri's last crockpot batch of her magical Druid concoction. Rinri gives Iris a bottle (`check Key Items`) and instructs her to take the **East road** out of `Wood Avens`: *"Right before Wormwood Borough, you should find a real big fella covered in goop and grime. That's your mark! When you knock it out cold, use this handy dandy bottle to scoop up some of its swamp gunk!"*
+- **Landmarks:**
+  - **Town Sign:** `(12, 33)`
+  - **Wood Avens Inn:** `(21, 33)` (`"INN"` sign at `(16..17, 33)`)
+
 
 <hr>
 
