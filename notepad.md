@@ -700,7 +700,7 @@
   - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
   - **`#218 Croagunk`** (`Fighting / Poison` — Toxic Mouth Pokémon, `Lv30` in bog grass / `Lv33` Surfing on murky bog water, caught **`Curare`** ♀ at `(33, 6)` on `Turns 6182–6191`; `Turn 6235` Surf).
 - **Trainers (`Route 16`):**
-  - **`Channeler Steph` `(23, 18)` (`CLEARED Turn 6538`, `3 Pokémon`, swept 3-0 by `Electra`):**
+  - **`Channeler Steph` `(23, 18)` (`CLEARED Turn 6538`, `3 Pokémon`, prize `¥1,554` w/ `Amulet Coin`, PokéNav registered, swept 3-0 by `Electra`):**
     1. `Misdreavus` ♂ Lv36 (`Ghost`, purple crystal tips, `Psybeam`)
     2. **`Cilozon`** ♂ Lv36 (`Ghost / ?` — `1x` Electric, `0.5x` Bug, `Hypnosis` + **`Hex`** [`130 BP` on statused targets!])
     3. `Misdreavus` ♀ Lv37 (`Ghost`, magenta crystal tips, `Psybeam`)
@@ -723,6 +723,13 @@
   - Symmetrical ring of 8 giant 2x2 pink mushrooms (solid) and 8 small 1x1 pink mushrooms (walkable) surrounding a single **Ceremonial Stepping Stump `(18, 8)`**.
   - Stepping onto `(17, 8)` vaults onto `(18, 8)` and prompts: *"Standing on this stump feels... Ceremonial...? Stay on the stump? > Yes / No"*.
   - Selecting **`Yes`** summons 4 dancing pink masked spirits around the stump, culminating in a static wild encounter with **`#058 Aromatisse`** ♀ **Lv35** (`CAUGHT Titania in a Premier Ball on Turns 6211–6228`; observed move: `Disarming Voice`)!
+
+## Wormwood Borough (`West Connection: Route 16 (59+, 22) <-> Wormwood Borough (0, 22)`, `Entered Turn 6546`)
+- **Town Sign `(16, 17)`:** *"- Wormwood Borough - An independent community!"*
+- **Outdoor Kiln & Truffle Hunter `(18..20, 15..18)`:**
+  - **Slurpuff Lady `(18, 15)` (`with Slurpuff (19, 15)`):** Gifts **`1x Tiny Mushroom`** (`COLLECTED Turn 6551`) and hints at *"a berry tart made with fresh truffles"*.
+  - **Elderly Vendor `(20, 18)`** (`with clay oven `(18..19, 16..17)`, green apparatus `(20, 16..17)`, and Pokémon `(21, 17)`).
+- **Northern Lodge `(19, 11)` & `Patchy` `(14, 12)`:** Signpost at `(17, 12)`; `Patchy` waits at `(14, 12)`.
 
 
 <hr>
