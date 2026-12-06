@@ -808,7 +808,10 @@
   - `H` `(25, 8)`: Explored turns 6295–6323:
     - 2F Left `(5, 14)`: **Gangster Sal** `(6, 47)` battles you for barging into his unlocked home (`Balluna ♂ Lv. 17`, **+₽714** w/ Amulet Coin, turn 6313; joke about Clown College in Cascade City). 2F Right `(13, 14)` boarded up.
     - 3F Left `(5, 25)`: Fellow Gym League challenger `(5, 46)` gifts **`TM08 (Endure)`** (turn 6323!). 3F Right `(13, 25)` boarded up.
-  - Unvisited unit doors: `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
+  - `A` `(56, 14)`: Explored turns 6328–6341 (only 2 floors; stairs to 3F broken):
+    - 2F Left `(5, 14)`: Sick mom `(23, 33)` gifts **`HP Up`** (turn 6332!); 3 arguing kids by TV.
+    - 2F Right `(13, 14)`: **Sidequest!** Grandpa `(5, 18)` with broken AC wants a **`NeverMeltIce`** (*"fat stack for it!"*). Grandma `(8, 16)` complaining about heat. *(Note: apartment dining chairs are walkable!)*
+  - Unvisited unit doors: `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
 
 
