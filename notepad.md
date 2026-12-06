@@ -836,7 +836,11 @@
     - 3F Right `(13, 25)`: Gabriel (mobster) & fiancée worrying where her engagement ring came from (comedy flavor).
     - 3F Left `(5, 25)`: Post-office dad & mom hosting 5 kids' cartoon party.
     - 4F Right `(13, 37)`: Double-battle strategy tips (`Water Absorb / Flash Fire / Sap Sipper`). 4F Left double-boarded.
-  - Unvisited unit doors: `F` `(42, 20)`, `O` `(20, 44)`.
+  - `O` `(20, 44)`: Explored turns 6463–6473 (2 floors; 3F stairs broken):
+    - **2F Hallway Payphone `(8, 14)`:** Auto-triggers prank call (*"Your refrigerator running? -> Yes -> Then you better go catch it!"*, turn 6468), and a **running refrigerator with legs** sprints downstairs chased by Giuseppe & another mobster (*"We can't lose the merchandise!"*)!
+    - 2F Left `(5, 14)`: 3 mobsters (Gooslett alley flavor, tough Pokémon = security).
+    - 2F Right `(13, 14)`: Grandparents (South Edelweiss community & Luciano loan lore).
+  - Unvisited unit doors: `F` `(42, 20)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
 
 
