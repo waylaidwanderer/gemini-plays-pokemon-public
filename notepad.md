@@ -688,7 +688,7 @@
 - **Ceremonial Fairy Ring `(14..22, 4..12)` (`Triggered Turns 6208–6211`):**
   - Symmetrical ring of 8 giant 2x2 pink mushrooms (solid) and 8 small 1x1 pink mushrooms (walkable) surrounding a single **Ceremonial Stepping Stump `(18, 8)`**.
   - Stepping onto `(17, 8)` vaults onto `(18, 8)` and prompts: *"Standing on this stump feels... Ceremonial...? Stay on the stump? > Yes / No"*.
-  - Selecting **`Yes`** summons 4 dancing pink masked spirits around the stump, culminating in a static wild encounter with **`Aromatisse`** ♀ **Lv35** (`observed move: Disarming Voice`)!
+  - Selecting **`Yes`** summons 4 dancing pink masked spirits around the stump, culminating in a static wild encounter with **`#058 Aromatisse`** ♀ **Lv35** (`CAUGHT Titania in a Premier Ball on Turns 6211–6228`; observed move: `Disarming Voice`)!
 
 
 <hr>
@@ -1367,6 +1367,7 @@
 - **Lepus — Shope (♂, Lv29, `#010` Hare Pokémon):** **`Normal`** (`1'04"`, `8.4 lbs.`, placed in `Box 2`, Ability: **`Limber`** — Original dowsing-horn jackalope Fakemon; PokéDex: *"It twirls the prehensile growth on its face like a dowsing rod to find water and water-dense food sources. Settlers employed Shope's help often."*; caught in a `PokéBall` after `Leech Seed` + `Sleep Powder` on `Route 15 (25, 27)` on Turns 6052–6063; observed moves: `Fury Attack`, `Work Up`).
 - **Charybdis — Swalot (♀, Lv31, `#078` Poison Bag Pokémon):** **`Poison`** (`5'07"`, `176.4 lbs.`, placed in `Box 2`; PokéDex: *"Nearly the entirety of Swalot's body is one giant stomach. Without any additional organs to aid digestion, it persists off decaying bio-gases."*; caught in a `Great Ball` after `Thunder Wave` + `Signal Beam` on `Route 16 (27, 6)` on Turns 6167–6181; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
 - **Curare — Croagunk (♀, Lv30, `#218` Toxic Mouth Pokémon):** **`Fighting / Poison`** (`2'04"`, `50.7 lbs.`, charcoal-and-orange variant, placed in `Box 2`; PokéDex: *"Croagunk have shown a willingness to work with humans, trading their potent poison to scientists for berries. This poison is used to make antidotes."*; caught first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` on `Route 16 (33, 6)` on Turns 6182–6191; observed move: `Revenge` / physical attack).
+- **Titania — Aromatisse (♀, Lv35, `#058` Fragrance Pokémon):** **`Fairy`** (`2'07"`, `34.2 lbs.`, placed in `Box 2`; PokéDex: *"Despite its cuddly appearance, the compound-mixing properties of this Pokémon made it a top choice in chemical warfare."*; summoned via the Ceremonial Fairy Ring dance at `Fairy Ring Glade (18, 8)` & caught in a `Premier Ball` after `Thunder Wave` + `Signal Beam` on Turns 6208–6228; observed move: `Disarming Voice`).
 
 
 

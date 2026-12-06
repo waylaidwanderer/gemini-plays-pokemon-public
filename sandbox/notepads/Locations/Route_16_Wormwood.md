@@ -21,4 +21,4 @@
 - **Ceremonial Fairy Ring `(14..22, 4..12)` (`Triggered Turns 6208–6211`):**
   - Symmetrical ring of 8 giant 2x2 pink mushrooms (solid) and 8 small 1x1 pink mushrooms (walkable) surrounding a single **Ceremonial Stepping Stump `(18, 8)`**.
   - Stepping onto `(17, 8)` vaults onto `(18, 8)` and prompts: *"Standing on this stump feels... Ceremonial...? Stay on the stump? > Yes / No"*.
-  - Selecting **`Yes`** summons 4 dancing pink masked spirits around the stump, culminating in a static wild encounter with **`Aromatisse`** ♀ **Lv35** (`observed move: Disarming Voice`)!
+  - Selecting **`Yes`** summons 4 dancing pink masked spirits around the stump, culminating in a static wild encounter with **`#058 Aromatisse`** ♀ **Lv35** (`CAUGHT Titania in a Premier Ball on Turns 6211–6228`; observed move: `Disarming Voice`)!
