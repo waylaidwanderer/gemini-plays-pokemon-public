@@ -305,6 +305,7 @@
   - **Item Ball `(16, 42)`:** **`Super Potion`** (collected turn 3704).
   - **Lower Canyon Trail South (`(18..22, 45..81)`):** Continues south with red banners; **Eastern Multi-Flight Diagonal Staircase `(24, 58) -> (34, 51)`** climbs east straight into **Southern Stardust Dunes `(7, 54)`** (south of the Stardust Dunes rubble wall!). Further south (`y=63..81`) connects seamlessly east from **`(36, 80)`** into **Route 11 `(6, 7)`** (return canyon loop!).
   - **Blue Item Ball `(19, 81)`:** **`Heat Rock`** (collected turn 6138).
+  - **SnakeCharmer Sandeep `(19, 75)`** (defeated turn 6146, `+₽720` w/ Amulet Coin, **PokéNav Match Call registered!**): `Khotel ♀ Lv. 20`, `Slithoom ♂ Lv. 20`. Mentions sharing *"inspiring riffs"* (musician!).
 
 
 <hr>
