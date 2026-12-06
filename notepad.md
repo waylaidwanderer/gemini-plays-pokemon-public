@@ -677,7 +677,7 @@
 - **East / South:** Continues into the **Athantoan Desert** toward Mandrake City and North Edelweiss.
 
 ## Landmarks & Items
-- `(5..6, 20)` White stairs ascending to middle sandy terrace (`y = 18..19`); `(24..25, 18)` White stairs ascending to upper terrace (`y = 14..16`), gated by **Cuttable shrubs** at `(22, 16)` and `(23, 15)`.
+- `(5..6, 20)` White stairs ascending to middle sandy terrace (`y = 18..19`); `(24..25, 18)` White stairs ascending to upper terrace (`y = 14..16`), gated by **Cuttable shrubs** at `(22, 16)` and `(23, 15)`. *(Return shortcut to upper Route 8: climb `(5..6, 20)` -> east to `(24..25, 18)` -> Cut `(22, 16)` -> walk straight west along `y=14` into Route 8 `(36, 52)`, bypassing Route 8's southern one-way ledge at `y=59`!)*
 - `(9, 13)` **Great Ball** (collected turn 2259 on upper terrace west of Cuttable shrubs).
 - `(12, 12)` Secret Base rock indent in northern cliff.
 - `(9, 22)`, `(8, 26)`, `(15, 29)`, `(43, 25)`, & `(35, 37)` Grey cracked Rock Smash boulders (`(43, 25)` and `(35, 37)` both block eastern shortcuts beside solid dead tumbleweed bushes); also two Rock Smash boulders at `(16, 37)` & `(17, 36)` guarding **`HP Up`** at `(16, 36)` (collected turn 6204 just east of stairs `(10..11, 36)`).
