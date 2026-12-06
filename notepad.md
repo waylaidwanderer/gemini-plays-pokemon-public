@@ -602,12 +602,18 @@
     3. **`Cilozon`** ♂ Lv34 (`Ghost / ?` sea-angel/clione Fakemon — `1x` to Grass, `Hex`)
 
 ## Route 15 — Lumber Woods (`Entered via Route 14 (18, 0) <-> Route 15 (18, 49)`, `Turn 5881`)
-- **Stepping-Stump Puzzle (`Southern Entrance`, `Verified Turns 5887–5888`):**
-  - Row `y = 48` is a one-way southward ledge, crossed northward by walking onto **2-tile wooden stepping stumps**: `(18, 49) -> Up -> (18, 47) -> Up -> (18, 45) -> Up -> (18, 43) -> Right -> (20, 43) -> Right -> (22, 43) -> Right -> Eastern Plateau (24, 43)`.
+- **Stepping-Stump Puzzle & Parity-Flip Western Crossing (`Verified Turns 5887–5917`):**
+  - **Southern Entrance -> Eastern Plateau (`even x, odd y`):** `(18, 49) -> Up -> (18, 47) -> Up -> (18, 45) -> Up -> (18, 43) -> Right x3 -> Eastern Plateau (24, 43)`.
+  - **Central Return Shortcut (`One-Way Southward`, `Verified Turn 5912`):** Upper central ledge `(18, 31)` drops south via stumps `(18, 33) -> ... -> (18, 47)`; low-ground corridor `(16..18, 27)` cannot hop onto `(17, 19)` directly from `(17, 17)` (`stump -> low ground blocked`).
+  - **Eastern Plateau -> Western Highland (`odd x, even y` parity flip, `Verified Turns 5914–5917`):** Walk on `Pro Wrestler Big Jack`'s plateau from `(24, 43)` around `(25, 43)` to `(25, 44)` (or `(26, 44) -> (25, 44)`), then vault onto stump **`(25, 46)`** -> `Left` **`(23, 46)`** -> `Left` **`(21, 46)`** -> `Up` **`(21, 44)`** -> `Left` **`(19, 44)`** -> `Left` **`(17, 44)`** -> `Left` **`(15, 44)`** -> `Left` **`(13, 44)`** -> `Left` **Western Highland `(11, 44)`**!
+- **Items (`Route 15`):**
+  - **Item Ball `(4, 39)`:** Spotted on Western Highland (`reachable from (11, 44) via clear pine grass (9..7, 44) -> (7, 40) -> (5, 40) -> (5, 39)`).
 - **Trainers (`Route 15`):**
-  - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`):**
+  - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`, prize `¥1,368` w/ `Amulet Coin`, Match Call registered):**
     1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)
     2. `Ursaring` ♂ Lv38 (`Feint Attack`)
+  - **`Ninja Boy Terry` `(9, 43)` (`Camouflaged in pine grass`, `2 Pokémon`, `IN PROGRESS Turns 5918+`):**
+    1. `Croagunk` ♀ Lv36 (`Poison / Fighting`, poisoned `Electra`)
 
 
 <hr>
