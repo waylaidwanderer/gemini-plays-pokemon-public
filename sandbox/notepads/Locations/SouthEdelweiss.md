@@ -46,7 +46,7 @@
     - 3F Left `(5, 25)`: Trick Room & `Overgrove` (`Rain Dish`) lore NPCs. 3F Right `(13, 25)` boarded up.
     - 4F Right `(13, 37)`: **Gangster D'Arcy** `(6, 19)` (`Mankey ♂ Lv. 15`, `Trapinch Lv. 15`, `Gligar ♂ Lv. 17` green-winged variant, **+₽714** w/ Amulet Coin, turn 6395) -> agrees to waive Stuley's rent this month. 4F Left boarded up.
   - `M` `(43, 44)`: Explored turns 6400–6425 (4 floors!):
-    - 2F Left `(5, 14)`: 4 mobsters celebrating a get-rich-quick hustle — pacing mobster gifts **`TM02`** (turn 6406!).
+    - 2F Left `(5, 14)`: 4 mobsters celebrating a get-rich-quick hustle — pacing mobster gifts **`TM02 (Pay Day)`** (turn 6406, verified Bag turn 6442!).
     - 2F Right `(13, 14)`: 2 existential mobsters (comedy flavor).
     - 3F Left `(5, 25)`: Trade manager & grandpa (economy lore: Speedwell sends crystals to Edelweiss jewelers for water/supplies). 3F Right boarded up.
     - 4F Left `(5, 37)`: Evolution lore (mentions evolution stones are prizes at the downtown casino & in caves).
