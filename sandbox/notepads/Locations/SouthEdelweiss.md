@@ -55,5 +55,11 @@
     - 2F Right `(13, 14)` (torn doormat): Parents proud their daughter goes to art school in North Edelweiss. 2F Left boarded up.
     - 3F Right `(13, 25)`: Dad & son telling tall tales about rare Pokémon.
     - 3F Left `(5, 25)`: Newly moved couple joking about wanting "somewhere urban."
-  - Unvisited unit doors: `F` `(42, 20)`, `O` `(20, 44)`, `P` `(26, 44)`.
+    - Alley west of Unit K opens to courtyard `(28..33, 58..61)` (dead end; Itemfinder found nothing at `(32, 60)`).
+  - `P` `(26, 44)`: Explored turns 6446–6462 (4 floors):
+    - 2F Left `(5, 14)`: Mom cooking risotto for Tony & 3 mobster friends (comedy flavor). 2F Right boarded up.
+    - 3F Right `(13, 25)`: Gabriel (mobster) & fiancée worrying where her engagement ring came from (comedy flavor).
+    - 3F Left `(5, 25)`: Post-office dad & mom hosting 5 kids' cartoon party.
+    - 4F Right `(13, 37)`: Double-battle strategy tips (`Water Absorb / Flash Fire / Sap Sipper`). 4F Left double-boarded.
+  - Unvisited unit doors: `F` `(42, 20)`, `O` `(20, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
