@@ -97,4 +97,7 @@
     - **5th Gym Leader `Rinri` (`Single Battle`, `5 Pokémon`, `Started Turn 6372`):**
       1. **`Sunflora`** ♀ Lv38 (`GrassWhistle`, `Extrasensory`)
       2. **`Mismagius`** ♀ Lv39 (`Ghost`, `Levitate`, `Hex`, `Confuse Ray`, `Magical Leaf`)
+      3. **`Gelania`** ♀ Lv40 (`Spaceworld '97 Tangela evolution`, `Sleep Powder`)
+      4. **`Whimsicott`** ♂ Lv38 (`Grass / Fairy`, powder move blocked by `SafetyGoggles`)
+      5. **`Fowlemist`** ♂ Lv39 (`Rinri's Ace`)
   - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`.
