@@ -94,10 +94,11 @@
   - **Wood Avens Gym / Rinri's Cottage `(18, 14)` (`Hilltop Stairs (12..13, 18..19)`, `Unlocked Turns 6342–6361`):**
     - Delivering **`Bogrudge Gunk`** to **`Rinri`** at `(15, 20)` escorts Iris up to `(18, 16)` outside Rinri's cottage (`the old Gym building was torn down for timber years ago, so Gym #5 is hosted inside her house!`). `Rock Climb` cliff ridges sit at `(12, 13)`, `(14, 13)`, `(20, 13)` (`Berry Tree on NE plateau above`), and `(21, 18)`.
     - **Cottage 1F `(6, 8)` -> Stone Cauldron Tower `(2, 2) -> (10, 9)`:** Stepping `Up` into double doors `(1..2, 2)` enters Rinri's cauldron room, where drinking her Bogrudge witch's brew starts the **Coven Sisters Double Battle** (`Psychic Coven & Channeler Coven`, `CLEARED First Try Turns 6350–6359`, prize `¥3,456` w/ `Amulet Coin`: **`Exeggutor` ♀ Lv36** [`Grass / Psychic`, `Psyshock`] + **`Nicto` ♀ Lv36** [`Dark / Psychic`]), after which Rinri `(10, 6)` grants free preparation control at `(10, 9)` before her Gym Leader battle!
-    - **5th Gym Leader `Rinri` (`Single Battle`, `5 Pokémon`, `Started Turn 6372`):**
+    - **5th Gym Leader `Rinri` (`Single Battle`, `5 Pokémon`, `DEFEATED First Try Turns 6372–6429`):**
       1. **`Sunflora`** ♀ Lv38 (`GrassWhistle`, `Extrasensory`)
       2. **`Mismagius`** ♀ Lv39 (`Ghost`, `Levitate`, `Hex`, `Confuse Ray`, `Magical Leaf`)
       3. **`Gelania`** ♀ Lv40 (`Spaceworld '97 Tangela evolution`, `Sleep Powder`)
       4. **`Whimsicott`** ♂ Lv38 (`Grass / Fairy`, powder move blocked by `SafetyGoggles`)
-      5. **`Fowlemist`** ♂ Lv39 (`Rinri's Ace`)
+      5. **`Fowlemist`** ♂ Lv39 (`Steel / Flying` alchemist-cockatrice Fakemon — `Glare`, `Drill Peck`, `Clear Smog`; `2x` weak to Fire, OHKO'd by `Seraph`'s `Flame Burst`!)
+      - **Rewards:** **`¥4,000`**, **Badge #5 (`Apothecary Badge`)**, **`TM09 Magical Leaf`**, **`Alchemy Pot`** Secret Base decoration, PokéNav registration, & **`Seraph` evolved into `#006 Explobra` at `Lv40`**!
   - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`.
