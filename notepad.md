@@ -801,10 +801,14 @@
     - 2F Right `(13, 14)`: Family wishing they could afford a Mandrake City vacation.
     - 3F Right `(13, 25)`: Lonely dad offers in-game trade (**Clefairy** for a **Growlithe** — declined to keep Vulcan!).
     - 3F Left `(5, 25)`: Three retired explorers! Talking to the bottom-right explorer `(9, 34)` after defeating Route 9's **Boss Ontomb** awards the **`Itemfinder`** (Key Item, turn 6271!).
-  - `G` `(31, 8)`: Explored turns 6276–6291:
-    - 2F Left `(5, 14)`: Secret mobster password room — guard `(6, 15)` asks *"You know the password?"* -> answer **`Yes`** and he lets you straight in without checking! Packed comedy safehouse with 11 mobsters (Lou boiling burgers in the kitchen).
+  - `G` `(31, 8)`: Explored turns 6276–6294:
+    - 2F Left `(5, 14)`: Secret mobster password room — stepping on doormat `(5, 15)` triggers guard `(6, 15)` asking *"You know the password?"* -> answer **`Yes`** and he lets you straight in without checking! Packed comedy safehouse with 11 mobsters (Lou boiling burgers in the kitchen; 4 of 11 spoken to).
     - 2F Right `(13, 14)`: Kids watching TV (Athanto settlement lore).
-  - Unvisited unit doors: `H` `(25, 8)`, `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
+    - 3F Left `(5, 25)`: Grandparents & granddaughter (lore: North/South Edelweiss were once one city; daughter works at a power company in North Edelweiss). 3F Right `(13, 25)` boarded up; fridge obstacle at `(9, 25..26)`.
+  - `H` `(25, 8)`: Explored turns 6295–6323:
+    - 2F Left `(5, 14)`: **Gangster Sal** `(6, 47)` battles you for barging into his unlocked home (`Balluna ♂ Lv. 17`, **+₽714** w/ Amulet Coin, turn 6313; joke about Clown College in Cascade City). 2F Right `(13, 14)` boarded up.
+    - 3F Left `(5, 25)`: Fellow Gym League challenger `(5, 46)` gifts **`TM08 (Endure)`** (turn 6323!). 3F Right `(13, 25)` boarded up.
+  - Unvisited unit doors: `A` `(56, 14)`, `C` `(63, 14)`, `F` `(42, 20)`, `R` `(63, 32)`, `O` `(20, 44)`, `P` `(26, 44)`, `M` `(43, 44)`, `L` `(53, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
 
 
