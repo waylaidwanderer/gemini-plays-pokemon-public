@@ -667,7 +667,10 @@
       4. **`Whimsicott`** ♂ Lv38 (`Grass / Fairy`, powder move blocked by `SafetyGoggles`)
       5. **`Fowlemist`** ♂ Lv39 (`Steel / Flying` alchemist-cockatrice Fakemon — `Glare`, `Drill Peck`, `Clear Smog`; `2x` weak to Fire, OHKO'd by `Seraph`'s `Flame Burst`!)
       - **Rewards:** **`¥4,000`**, **Badge #5 (`Apothecary Badge`)**, **`TM09 Magical Leaf`**, **`Alchemy Pot`** Secret Base decoration, PokéNav registration, & **`Seraph` evolved into `#006 Explobra` at `Lv40`**!
-  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`. After earning Badge #5 (`Apothecary Badge`), **Rival `Willow`** ambushes Iris at **`Wood Avens (33, 26)`** (`5 Pokémon`, leads with **`Grafilthy` ♂ Lv38** [`Poison / Dark`], `Triggered Turn 6444`)!
+  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`. After earning Badge #5 (`Apothecary Badge`), **Rival `Willow`** ambushes Iris at **`Wood Avens (33, 26)`** (`5 Pokémon`, `Triggered Turn 6444`):
+    1. **`Grafilthy`** ♂ Lv38 (`Poison / Dark`, `Payback`, `Toxic`, `Venoshock`)
+    2. **`Punxearth`** ♀ Lv41 (`Grass / Ground` — final evolution of `Marmroot`, `Drill Run`, `Leaf Blade`, `Shadow Sneak`)
+    3. **`Acolith`** ♂ Lv39 (`Flying / Ground`, `Dig`, `Chatter`)
 
 
 <hr>
@@ -1278,7 +1281,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv35 `Xiphoshell`, Verified Turn 6398 — skipped `Taunt` Lv35):** HP 95/95 | Atk 93 | Def 107 | SpA 59 | SpD 66 | Spe 41
+- **Stats (Lv36 `Xiphoshell`, Verified Turn 6464 — skipped `Taunt` Lv35):** HP 97/97 | Atk 96 | Def 110 | SpA 61 | SpD 68 | Spe 42
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
