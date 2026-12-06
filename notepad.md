@@ -1133,7 +1133,7 @@
 - **Text Speed:** No Text Speed setting exists in Options (built-in fast/fixed speed).
 - **Animations & Audio:** Currently `Battle Anims: Off`, `Pokémon Anims: Off` (toggled Turn 448; single battle rounds resolve in ~3.5–5s!), `Bicycle Music: Off`, `Surf Music: Off`, `Dex Units: Imperial`, `Button Mode: Normal`.
 - **Notable Custom Move & Boss Presentation Changes:**
-  - `Constrict` is buffed to **40 BP** Physical Normal (100% Acc, 10% `-1 Speed`) instead of mainline's 10 BP (`Verified Turn 427`), and `Struggle Bug` is **50 BP** Special Bug (100% Acc, 100% `-1 Sp. Atk`, `Verified Turn 1921`).
+  - `Constrict` is buffed to **40 BP** Physical Normal (100% Acc, 10% `-1 Speed`) instead of mainline's 10 BP (`Verified Turn 427`), `Struggle Bug` is **50 BP** Special Bug (100% Acc, 100% `-1 Sp. Atk`, `Verified Turn 1921`), and `Flame Burst`'s `1/16` splash damage in Double Battles hits **strictly the adjacent opposing Pokémon** (`never your own ally`, `Verified Turn 6099`).
   - Gym Leader and Dungeon **Totem Boss** battles (`"The Boss <X> approaches..."`, e.g. `Totem Loudred` Lv16 on Factory B2F, `Turn 1093`) grant Totem Aura stat boosts on entry (`"Wild Loudred flared up with power! Wild Loudred's Defense rose!"`) and display cycling atmospheric flavor prompts (e.g. `"Bastion smiles and flexes his chest!"`, `"Demeter's ears are ringing!"`, `"The Glass Factory walls are echoing!"`) in place of `"What will <Pokémon> do?"` without dealing field damage.
   - **`Escape Rope`, `Dig`, & Gen 5+ Automatic Re-Repel Prompts (`Turns 1112, 2637–2638, 4492`):** Selecting `Escape Rope -> Use` returns to the overworld and pauses on `"<Player> used the Escape Rope."` requiring one `A`/`B` press (`["B", "sleep 5000"]`). By contrast, selecting **`Dig`** in the Party sub-menu first asks `"Want to return to the entrance? > Yes / No"` (`where "B" cancels!`), so confirm `Dig` with **`A`** (`["A", "sleep 1500", "A", "sleep 5000"]`); in **battle**, `Dig` executes both Turn 1 (`dug a hole!`) and Turn 2 (`used Dig!`) back-to-back automatically without reopening `What will <X> do?` mid-move (`use "sleep 8000" so both turns + foe's Turn 2 attack settle, Verified Turn 3175`!). When a `Repel` / `Super Repel` wears off mid-walk and more copies remain in the Bag (`Verified Turn 4492`), `"Repel's effect wore off... Use another? > Yes / No"` opens automatically starting on `> Yes` (note trailing `"Down"` inputs in the same batch shift the cursor onto `> No`, so inspect visually before confirming `Yes`).
 
@@ -1220,11 +1220,11 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv37 `Serenight`, Verified Turn 5901):** HP 107/107 | Atk 46 | Def 69 | SpA 94 | SpD 67 | Spe 71
-- **Current Moves (FULL 4 SLOTS — `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
+- **Stats (Lv38 `Serenight`, Verified Turn 6102):** HP 110/110 | Atk 48 | Def 71 | SpA 97 | SpD 69 | Spe 73
+- **Current Moves (FULL 4 SLOTS — `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
-  - `Signal Beam` (Bug, Special, **75 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — 10% Confusion; learned Lv25 on Turn 3125 over `Rest`!)
+  - `Bug Buzz` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv38 on Turn 6104 over `Signal Beam`!)
   - `Psybeam` (Psychic, Special, **65 BP** STAB, 100% Acc, 20 PP — 10% Confusion; learned Lv27 on Turn 3447 over `Confusion`!)
 
 ## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
@@ -1233,7 +1233,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv38 `Stalkern`, Verified Turn 5877):** HP 98/98 | Atk 47 | Def 58 | SpA 81 | SpD 73 | Spe 52
+- **Stats (Lv39 `Stalkern`, Verified Turn 6094):** HP 101/101 | Atk 49 | Def 61 | SpA 83 | SpD 74 | Spe 53
 - **Current Moves (FULL 4 SLOTS — `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
