@@ -682,6 +682,7 @@
 ## Wild Encounters
 - **Fluffingo** (#100, Normal/Flying — Stream Pokémon, Lv. 14; caught **Eros**♂ on turn 2129 in southern tall grass near `(20, 40)`).
 - **Exeggcute** (#088, Grass/Psychic — Egg Pokémon, Lv. 13; caught **Argus**♂ on turn 2185 in southern tall grass at `(29, 40)`).
+- **Ravond** (Lv. 12, teal/gold color variant seen turn 6656 in upper tall grass around `y=20`).
 
 
 <hr>
