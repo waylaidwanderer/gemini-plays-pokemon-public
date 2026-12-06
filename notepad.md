@@ -607,7 +607,7 @@
   - **Central Return Shortcut (`One-Way Southward`, `Verified Turn 5912`):** Upper central ledge `(18, 31)` drops south via stumps `(18, 33) -> ... -> (18, 47)`; low-ground corridor `(16..18, 27)` cannot hop onto `(17, 19)` directly from `(17, 17)` (`stump -> low ground blocked`).
   - **Eastern Plateau -> Western Highland (`odd x, even y` parity flip, `Verified Turns 5914–5917`):** Walk on `Pro Wrestler Big Jack`'s plateau from `(24, 43)` around `(25, 43)` to `(25, 44)` (or `(26, 44) -> (25, 44)`), then vault onto stump **`(25, 46)`** -> `Left` **`(23, 46)`** -> `Left` **`(21, 46)`** -> `Up` **`(21, 44)`** -> `Left` **`(19, 44)`** -> `Left` **`(17, 44)`** -> `Left` **`(15, 44)`** -> `Left` **`(13, 44)`** -> `Left` **Western Highland `(11, 44)`**!
 - **Items (`Route 15`):**
-  - **Item Ball `(4, 39)`:** Spotted on Western Highland (`reachable from (11, 44) via clear pine grass (9..7, 44) -> (7, 40) -> (5, 40) -> (5, 39)`).
+  - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
 - **Trainers (`Route 15`):**
   - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`, prize `¥1,368` w/ `Amulet Coin`, Match Call registered):**
     1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)
