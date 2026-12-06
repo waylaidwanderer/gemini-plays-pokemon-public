@@ -837,7 +837,8 @@
     - 3F Left `(5, 25)`: Post-office dad & mom hosting 5 kids' cartoon party.
     - 4F Right `(13, 37)`: Double-battle strategy tips (`Water Absorb / Flash Fire / Sap Sipper`). 4F Left double-boarded.
   - `O` `(20, 44)`: Explored turns 6463–6473 (2 floors; 3F stairs broken):
-    - **2F Hallway Payphone `(8, 14)`:** Auto-triggers prank call (*"Your refrigerator running? -> Yes -> Then you better go catch it!"*, turn 6468), and a **running refrigerator with legs** sprints downstairs chased by Giuseppe & another mobster (*"We can't lose the merchandise!"*)!
+    - **2F Hallway Payphone `(8, 14)`:** Auto-triggers prank call (*"Your refrigerator running? -> Yes -> Then you better go catch it!"*, turn 6468), and a **running refrigerator with legs** sprints downstairs chased by Giuseppe & Franco (*"We can't lose the merchandise!"*)!
+    - **Outside Unit `O` `(20, 47)`:** Cutscene battle vs **`Haunted Fridge`** (`Duskull ♀ Lv. 15`, `Obakid ♂ Lv. 17`, **+₽204** w/ Amulet Coin, turn 6482)! Rewards: **free full party heal**, **`The Fridge` decoration**, *"I'll vouch for you with Luciano"*, and drops **`NeverMeltIce`** item ball at `(19, 47)` (collected turn 6487 — deliver to **Unit A 2F Right Grandpa** for cash!).
     - 2F Left `(5, 14)`: 3 mobsters (Gooslett alley flavor, tough Pokémon = security).
     - 2F Right `(13, 14)`: Grandparents (South Edelweiss community & Luciano loan lore).
   - Unvisited unit doors: `F` `(42, 20)`.
