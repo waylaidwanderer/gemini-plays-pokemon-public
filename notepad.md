@@ -826,6 +826,10 @@
     - 3F Left `(5, 25)`: Trade manager & grandpa (economy lore: Speedwell sends crystals to Edelweiss jewelers for water/supplies). 3F Right boarded up.
     - 4F Left `(5, 37)`: Evolution lore (mentions evolution stones are prizes at the downtown casino & in caves).
     - 4F Right `(13, 37)`: Evolution tips (Moon/Sun/Dusk/Dawn Stone, Mt. Thunder evolves Nosepass, King's Rock).
+  - `K` `(41, 57)` *(hidden inside **South Back-Alley**, accessed via 1-tile alley going south at **`(45, 48..)`** just east of Unit M!)*: Explored turns 6428–6439 (3 floors; 4F stairs broken):
+    - 2F Right `(13, 14)` (torn doormat): Parents proud their daughter goes to art school in North Edelweiss. 2F Left boarded up.
+    - 3F Right `(13, 25)`: Dad & son telling tall tales about rare Pokémon.
+    - 3F Left `(5, 25)`: Newly moved couple joking about wanting "somewhere urban."
   - Unvisited unit doors: `F` `(42, 20)`, `O` `(20, 44)`, `P` `(26, 44)`.
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
 
