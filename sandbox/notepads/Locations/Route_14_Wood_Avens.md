@@ -37,10 +37,13 @@
     3. **`Cilozon`** ♂ Lv34 (`Ghost / ?` sea-angel/clione Fakemon — `1x` to Grass, `Hex`)
 
 ## Route 15 — Lumber Woods (`Entered via Route 14 (18, 0) <-> Route 15 (18, 49)`, `Turn 5881`)
-- **Stepping-Stump Puzzle & Parity-Flip Western Crossing (`Verified Turns 5887–5917`):**
-  - **Southern Entrance -> Eastern Plateau (`even x, odd y`):** `(18, 49) -> Up -> (18, 47) -> Up -> (18, 45) -> Up -> (18, 43) -> Right x3 -> Eastern Plateau (24, 43)`.
-  - **Central Return Shortcut (`One-Way Southward`, `Verified Turn 5912`):** Upper central ledge `(18, 31)` drops south via stumps `(18, 33) -> ... -> (18, 47)`; low-ground corridor `(16..18, 27)` cannot hop onto `(17, 19)` directly from `(17, 17)` (`stump -> low ground blocked`).
-  - **Eastern Plateau -> Western Highland (`odd x, even y` parity flip, `Verified Turns 5914–5917`):** Walk on `Pro Wrestler Big Jack`'s plateau from `(24, 43)` around `(25, 43)` to `(25, 44)` (or `(26, 44) -> (25, 44)`), then vault onto stump **`(25, 46)`** -> `Left` **`(23, 46)`** -> `Left` **`(21, 46)`** -> `Up` **`(21, 44)`** -> `Left` **`(19, 44)`** -> `Left` **`(17, 44)`** -> `Left` **`(15, 44)`** -> `Left` **`(13, 44)`** -> `Left` **Western Highland `(11, 44)`**!
+- **3-Stage Parity-Flip Stepping-Stump Solution (`Verified Turns 5887–5943`, insert `"sleep 550"` between hops):**
+  - **Stage 1 `(even, odd)` (`Entrance -> Plateau #1`):** `(18, 49) -> Up x3 -> (18, 43) -> Right x3 -> Big Jack's Plateau (24, 43)` (`note: northern branch (24, 43) -> (24, 37) -> (22, 37) -> (22, 35) -> (18, 35) -> (18, 31) is a sealed return landing below one-way ledge y = 26 -> 27`).
+  - **Stage 2 `(odd, even)` (`Plateau #1 (25, 46) -> West Highland / NW Blue Item Ball / Plateau #2`):** Walk `(24, 43) -> (24, 44) -> (25, 44) -> (25, 46)`, hop `Left` onto `(23, 46) -> (21, 46) -> (21, 44)`:
+    - *West Detour A:* `(21, 44) -> Left x5 -> (11, 44)` (`Ninja Boy Terry` + `Quick Ball` at `(4, 39)`).
+    - *NW Detour B (`Blue Item Ball (4, 32)`):* `(21, 44) -> Up x2 -> (21, 40) -> Left x2 -> (17, 40) -> Up x2 -> (17, 36) -> Left x2 -> (13, 36) -> Up x2 -> Western Northern Highland (13, 32)`.
+    - *Main Transfer to Plateau #2:* `(21, 40) -> Up -> (21, 38) -> Right x3 -> (27, 38) -> Down -> Upper-Right Plateau (27, 40)` (`also check east side of (27..31, 40)`).
+  - **Stage 3 `(even, even)` (`Plateau #2 (30, 40) -> Eastern Northern Highland`):** Walk `(27, 40) -> Right x3 -> (30, 40)`, hop `Up x2 -> (30, 36) -> Left x2 -> (26, 36) -> Up x2 -> Eastern Northern Highland (26, 32)`.
 - **Items (`Route 15`):**
   - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
 - **Trainers (`Route 15`):**
