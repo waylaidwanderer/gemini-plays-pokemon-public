@@ -2,7 +2,7 @@
 
 ## Connections
 - **South (Main):** Route 6 (`Route 6 (13, 0)` → `Route 7 (13, 46)`, requires HM01 Cut at `Route 6 (4, 3)`).
-- **South-East Sub-Map (`Route 7 (48, 46)` → `Route 7 South (1, 0)`):** Seamless rain-swept forest loop reachable from the Route 7 Falls basin; contains a **Rock Smash-gated Cave at `(15, 23)`** (blocked by Rock Smash boulder at `(14, 24)`, revisit with HM Rock Smash!) and a **Blk. Apricorn Tree at `(4, 16)`** (harvested turn 1754; loop exits north up stairs `(4, 24..27)` → west path).
+- **South-East Sub-Map (`Route 7 (48, 46)` → `Route 7 South (1, 0)`):** Seamless rain-swept forest loop reachable from the Route 7 Falls basin; contains a **Rock Smash-gated Cave at `(15, 23)`** (smashed boulder `(14, 24)` turn 6551! Opens into a giant `y=0..67` subterranean blue-water cavern with diagonal stairs `(8, 57)→(16, 65)`, sign `"DANGER / NO SWIMMING"` at `(17, 63)`, and a **2-tile lily-pad hopping puzzle** starting north from `(20, 61)→(20, 59)` — NO Surf required! Verified turn 6563!) and a **Blk. Apricorn Tree at `(4, 16)`** (harvested turn 1754; loop exits north up stairs `(4, 24..27)` → west path).
 - **West Shortcut:** Route 3 (`Route 7 (0, 29)` → `Route 3 (47, 8)`, requires HM01 Cut at `Route 3 (40, 7)` — express link back to Catsear City Pokémon Center & Mart!).
 
 ## Atmosphere & Mechanics
