@@ -35,3 +35,11 @@
     1. `Fincer` ♀ Lv35 (`Protect`/`Detect`, OHKO'd by `Electro Ball`)
     2. **`Burrvalve`** ♂ Lv36 (`Ground / Poison` burrowing bivalve Fakemon — immune to Electric, `1x` to Grass, `2x` weak to Psychic; `Sand Tomb`, `Clamp`)
     3. **`Cilozon`** ♂ Lv34 (`Ghost / ?` sea-angel/clione Fakemon — `1x` to Grass, `Hex`)
+
+## Route 15 — Lumber Woods (`Entered via Route 14 (18, 0) <-> Route 15 (18, 49)`, `Turn 5881`)
+- **Stepping-Stump Puzzle (`Southern Entrance`, `Verified Turns 5887–5888`):**
+  - Row `y = 48` is a one-way southward ledge, crossed northward by walking onto **2-tile wooden stepping stumps**: `(18, 49) -> Up -> (18, 47) -> Up -> (18, 45) -> Up -> (18, 43) -> Right -> (20, 43) -> Right -> (22, 43) -> Right -> Eastern Plateau (24, 43)`.
+- **Trainers (`Route 15`):**
+  - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`):**
+    1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)
+    2. `Ursaring` ♂ Lv38 (`Feint Attack`)
