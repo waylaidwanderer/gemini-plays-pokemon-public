@@ -66,5 +66,10 @@
     - **Outside Unit `O` `(20, 47)`:** Cutscene battle vs **`Haunted Fridge`** (`Duskull ♀ Lv. 15`, `Obakid ♂ Lv. 17`, **+₽204** w/ Amulet Coin, turn 6482)! Rewards: **free full party heal**, **`The Fridge` decoration**, *"I'll vouch for you with Luciano"*, and drops **`NeverMeltIce`** item ball at `(19, 47)` (collected turn 6487 — deliver to **Unit A 2F Right Grandpa** for cash!).
     - 2F Left `(5, 14)`: 3 mobsters (Gooslett alley flavor, tough Pokémon = security).
     - 2F Right `(13, 14)`: Grandparents (South Edelweiss community & Luciano loan lore).
-  - Unvisited unit doors: `F` `(42, 20)`.
+  - `F` `(42, 20)`: Explored turns 6491–6524 (4 floors):
+    - 1F Lobby: Pacing hoodie NPC hints to check apartment postboards; postboard `(5, 2)` lists the Building D 3F Spelunker Ontomb quest (already completed -> `Itemfinder`!).
+    - 2F Right `(13, 14)`: 2 mobsters joking about `Taunt` (*"Cactuswhacker"*). 2F Left double-boarded.
+    - 3F Left `(5, 25)`: **Gooslett Pest Quest!** Mom & daughter stand on dining table asking you to deal with a wild `Gooslett ♀ Lv. 15` (already caught). Hides inside **LEFT side of TV stand `(1, 2)`** (inspect facing `Up` from `(1, 3)`!). KO'ing it rewards **`TM05`** (turn 6518!). 3F Right double-boarded.
+    - 4F Right `(13, 37)`: Solo grandma proud of her artist daughter who moved to North Edelweiss (probable Gym #4 lore!). 4F Left double-boarded.
+  - **ALL 13 apartment unit doors (`J, D, G, H, A, C, R, L, M, K, P, O, F`) fully explored!**
 - **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
