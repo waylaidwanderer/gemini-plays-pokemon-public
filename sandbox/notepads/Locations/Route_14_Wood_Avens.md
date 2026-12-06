@@ -52,6 +52,7 @@
   - **Blue Item Ball `(4, 32)` (`COLLECTED Turn 5946`):** `1x Bright Powder` (`via NW Detour B (13, 32) -> (5, 32)`).
 - **Wild Pokémon (`Route 15` — Pine Grass):**
   - **`#215 Volet`** (`Electric` — Thunder Pokémon, `Lv29`, caught **`Joule`** ♂ at `(28, 27)` on `Turns 5949–5959`; observed moves: `Thunder Wave`, `ThunderPunch`).
+  - **`#274 Inculamb`** (`Fighting` — Lamb Chop Pokémon, `Lv34`, caught **`Somnia`** ♀ at `(6, 19)` on `Turns 5996–6010`; observed moves: `Vacuum Wave`, `Stomp`).
 - **Trainers (`Route 15`):**
   - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`, prize `¥1,368` w/ `Amulet Coin`, Match Call registered):**
     1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)

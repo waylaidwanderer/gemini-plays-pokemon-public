@@ -617,6 +617,7 @@
   - **Blue Item Ball `(4, 32)` (`COLLECTED Turn 5946`):** `1x Bright Powder` (`via NW Detour B (13, 32) -> (5, 32)`).
 - **Wild Pokémon (`Route 15` — Pine Grass):**
   - **`#215 Volet`** (`Electric` — Thunder Pokémon, `Lv29`, caught **`Joule`** ♂ at `(28, 27)` on `Turns 5949–5959`; observed moves: `Thunder Wave`, `ThunderPunch`).
+  - **`#274 Inculamb`** (`Fighting` — Lamb Chop Pokémon, `Lv34`, caught **`Somnia`** ♀ at `(6, 19)` on `Turns 5996–6010`; observed moves: `Vacuum Wave`, `Stomp`).
 - **Trainers (`Route 15`):**
   - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`, prize `¥1,368` w/ `Amulet Coin`, Match Call registered):**
     1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)
@@ -1233,7 +1234,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` prize money; swapped onto `Electra` over `Magnet` on Turn 5743 for `Route 14` trainer payouts — re-equip `Magnet` before major Boss/Gym battles!)
-- **Stats (Lv38 `Galvantula`, Verified Turn 5870):** HP 107/107 | Atk 69 | Def 58 | SpA 84 | SpD 61 | Spe 96
+- **Stats (Lv39 `Galvantula`, Verified Turn 6008):** HP 110/110 | Atk 72 | Def 60 | SpA 86 | SpD 62 | Spe 99
 - **Current Moves (FULL 4 SLOTS — `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
@@ -1301,6 +1302,7 @@
 - **Tsukumo — Obakid (♂, Lv26, `#174` Lampshade Pokémon):** **`Ghost`** (`2'00"`, `3.5 lbs.`, placed in `Box 2` — Original lampshade/appliance spirit Fakemon; PokéDex: *"Obakid and Lampent hold severe grudges against each other. They each believe the other is the inferior light-providing Ghost-type, and will die arguing it."*; caught first ball in a `PokéBall` after `Glare` inside `The Old Town (32, 9)` on Turns 5103–5111; observed moves: `Shadow Sneak`, `Trick-or-Treat`).
 - **Cyrano — Fincer (♂, Lv31, `#192` Duelist Pokémon):** **`Water / Steel`** (`2'11"`, `125.2 lbs.`, placed in `Box 2` — Original rapier-billed swordfish Fakemon; PokéDex: *"Fincer spears smaller fish on its rapier-like nose. Because it can't reach its own nose tip to eat, they share their kebabs with each other."*; caught in a `Great Ball` after `Thunder Wave` + `Pursuit` while Surfing on `Route 14 (18, 35)` on Turns 5835–5846; observed move: `Slash`).
 - **Joule — Volet (♂, Lv29, `#215` Thunder Pokémon):** **`Electric`** (`0'08"`, `2.6 lbs.`, placed in `Box 2` — Original battery-munching vole Fakemon; PokéDex: *"Days before evolution, Volet will have gone through so many car batteries and electric cables that its fat belly will reach the ground before its paws."*; caught in a `PokéBall` after `Sleep Powder` on `Route 15 (28, 27)` on Turns 5949–5959; observed moves: `Thunder Wave`, `ThunderPunch`).
+- **Somnia — Inculamb (♀, Lv34, `#274` Lamb Chop Pokémon):** **`Fighting`** (`2'00"`, `27.3 lbs.`, placed in `Box 2` — Original dream-haze demon lamb Fakemon; PokéDex: *"Inculamb fuddles its foes by ensnaring them in a dreamy haze, from which they're quickly awoken with its hooved kicks."*; caught in a `PokéBall` after `Thunder Wave` + `Leech Seed` on `Route 15 (6, 19)` on Turns 5996–6010; observed moves: `Vacuum Wave`, `Stomp`).
 
 
 
