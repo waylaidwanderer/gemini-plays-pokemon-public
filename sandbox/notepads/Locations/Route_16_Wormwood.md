@@ -10,6 +10,7 @@
 - **Items & Berries (`Route 16`):**
   - **Berry Trees `(7, 14)` & `(8, 14)` (`HARVESTED Turn 6158`):** `1x Rindo Berry` + 2nd Berry.
 - **Wild Pokémon (`Route 16`):**
-  - **`Swalot`** (`Poison`, `Lv31`, encountered ♀ at northern bog grass `(26, 6)` on `Turn 6167`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
+  - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
 - **Trainers (`Route 16`):**
-  - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered as of Turn 6161`).
+  - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered`).
+  - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
