@@ -693,6 +693,7 @@
     - **Totem Aura:** `+1 Attack`, `+2 Sp. Atk`, `+3 Sp. Def` (`+0 Def`, `+0 Spe`).
     - **Observed Moves:** `Power Whip` (`Grass`, Physical), `Muddy Water` (`Water`, Special), `Drain Punch` (`Fighting`, Physical).
     - **Winning Strategy & Reward:** Paralyzed with `Seraph`'s `Glare`, stripped `+3 Sp. Def -> -1 Sp. Def` with `2x Acid Spray`, and KO'd with `Seraph`'s `2x` super-effective `Flame Burst`; obtained **`Bogrudge Gunk`** (*"Collected a heaping helping of fresh Bogrudge Gunk!"*)!
+    - **Wormwood Borough East Exit Gate (`Verified Turn 6293`):** Stepping east past `(59, 22)` before delivering `Bogrudge Gunk` / earning Badge #5 prints *"You should go follow up with Rinri before leaving."*
 
 ## Secret Fairy Ring Glade (`Route 16 (54..55, 0) <-> Glade (2..3, 19)`, `Entered Turn 6199`)
 - **Access:** Surf east across `Route 16` bog channel `(41..55, 10)` -> land on NE shoreline `(54..55, 9)` -> clear either `Cut` bush `(54, 8)` or `Rock Smash` boulder `(55, 7)` (`smashed Turn 6197`) -> walk north across `(54..55, 0)`.
