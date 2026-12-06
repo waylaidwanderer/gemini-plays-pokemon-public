@@ -611,6 +611,7 @@
   - **Stage 3 `(even, even)` (`Plateau #2 (30, 40) -> Eastern Northern Highland`):** Walk `(27, 40) -> Right x3 -> (30, 40)`, hop `Up x2 -> (30, 36) -> Left x2 -> (26, 36) -> Up x2 -> Eastern Northern Highland (26, 32)`.
 - **Items (`Route 15`):**
   - **Item Ball `(4, 39)` (`COLLECTED Turn 5937`):** `1x Quick Ball` (`via (7, 40) -> (7, 39) -> (5, 39)`).
+  - **Blue Item Ball `(4, 32)` (`COLLECTED Turn 5946`):** `1x Bright Powder` (`via NW Detour B (13, 32) -> (5, 32)`).
 - **Trainers (`Route 15`):**
   - **`Pro Wrestler Big Jack` `(25, 43)` (`CLEARED Turn 5902`, `2 Pokémon`, prize `¥1,368` w/ `Amulet Coin`, Match Call registered):**
     1. `Sudowoodo` ♂ Lv35 (`Rock Slide`)
