@@ -652,7 +652,7 @@
   - **Post Office:** `(9, 32)` (`west of Town Sign`)
   - **Wood Avens Inn `(21, 33)` (`"INN"` sign at `(16..17, 33)`):**
     - **1F Lobby:** Innkeeper / Poké Mart `(9, 10)` (`Star Piece` sells for **`¥4,900`**; sells `Coffee ¥600` [+20 HP & +1 Speed], `Old Gateau ¥700`, `Honey ¥100`, `PokéBall ¥200`, `Great Ball ¥600`, `Quick Ball ¥1,000`, `Super Potion ¥700`, `Hyper Potion ¥1,500`, `Revive ¥2,000`, `Super Repel ¥500`), **PC `(11, 10)`**, exit mat `(9, 18) -> Wood Avens (21, 34)`.
-    - **2F Lodgings (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..5)` (`rest from (4, 4) facing Right; Aromatisse at (10, 5) spreads Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
+    - **2F Seamless Mezzanine (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..4)` (`rest from (4, 4) facing Right — note (5..6, 5) is floor at foot of bed!`; `Aromatisse` at `(10, 5)` spreads `Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
   - **Old Town Well `(27..28, 34..35)`:** Prompts `"It's the old town well. Throw in ¥100?"` (`tossed ¥100 on Turn 6134: "It made a splash at the bottom."`).
   - **Magical Leaf Flower Shop `(34, 31)`:** Signpost at `(32, 36)`; left clerk `(2, 3)` sells Secret Base plant decorations, and lady in black `(8, 5)` gifts `1x Pecha Berry` (`COLLECTED Turn 6140`).
   - **Berry Master's House `(8, 24)` (`NW House`):** **Mr. Valentine `(5, 4)`** gifts `1x Rabuta Berry` + `1x Nomel Berry` (`COLLECTED Turn 6145`, and notes Berries can be blended into treats at **`Watercress Port`**!), and **Mrs. Valentine `(8, 4)`** gifts **`1x Haban Berry`** (`COLLECTED Turn 6147`).
@@ -667,7 +667,7 @@
       4. **`Whimsicott`** ♂ Lv38 (`Grass / Fairy`, powder move blocked by `SafetyGoggles`)
       5. **`Fowlemist`** ♂ Lv39 (`Steel / Flying` alchemist-cockatrice Fakemon — `Glare`, `Drill Peck`, `Clear Smog`; `2x` weak to Fire, OHKO'd by `Seraph`'s `Flame Burst`!)
       - **Rewards:** **`¥4,000`**, **Badge #5 (`Apothecary Badge`)**, **`TM09 Magical Leaf`**, **`Alchemy Pot`** Secret Base decoration, PokéNav registration, & **`Seraph` evolved into `#006 Explobra` at `Lv40`**!
-  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`.
+  - **East Road Exit (`toward Route 16 & Wormwood Borough`):** Runs east across `(49, 25) <-> Route 16 (0, 12)`. After earning Badge #5 (`Apothecary Badge`), **Rival `Willow`** ambushes Iris at **`Wood Avens (33, 26)`** (`5 Pokémon`, leads with **`Grafilthy` ♂ Lv38** [`Poison / Dark`], `Triggered Turn 6444`)!
 
 
 <hr>
