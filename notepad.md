@@ -847,7 +847,8 @@
     - 3F Left `(5, 25)`: **Gooslett Pest Quest!** Mom & daughter stand on dining table asking you to deal with a wild `Gooslett ♀ Lv. 15` (already caught). Hides inside **LEFT side of TV stand `(1, 2)`** (inspect facing `Up` from `(1, 3)`!). KO'ing it rewards **`TM05`** (turn 6518!). 3F Right double-boarded.
     - 4F Right `(13, 37)`: Solo grandma proud of her artist daughter who moved to North Edelweiss (probable Gym #4 lore!). 4F Left double-boarded.
   - **ALL 13 apartment unit doors (`J, D, G, H, A, C, R, L, M, K, P, O, F`) fully explored!**
-- **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; explore remaining apartments when back in town.
+  - *Post-Haunted Fridge Luciano vouch check (turns 6534–6537):* North Edelweiss Stairs guards `(34..35, 8)` and West Gate Bagman `(12, 21)` have unchanged dialogue (`"no one uses the stairs"` / `"Tell Luciano hi for me"`).
+- **Future Revisit Bookmarks:** Bring a **Nugget** to `CASH4GOLD` `(57, 32)`; find musician friends for Banjo Guitarist `(67, 13)`; check when `EL DESPERADO` Casino `(31, 44)` reopens; check South Back-Alley `(28..33, 58..61)` at night (or SE alleys) for the evolved `Ravond` mentioned by Unit C punks.
 
 
 <hr>
