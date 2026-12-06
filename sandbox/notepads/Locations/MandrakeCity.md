@@ -9,6 +9,7 @@
   - Nurse Joy full heal (`(7, 11)`).
   - **Name Rater** (`(1, 14)` inside left counter).
   - **FREE Move Relearner** (`(1, 15)` inside left counter — confirmed free tutoring, turn 4205!).
+  - **2F Mezzanine (verified turns 5935–5945):** Poké Mart clerk (sells Net Balls), ANN newspaper article `(1, 4)`, Link Trading kiosk `(13, 4)` (NOT a payphone).
 - **Blue House East of Pokémon Center (`(42, 40)`):** Touring gal offers to trade her **Obakid** (found disguised in her vacuum cleaner) for a **Phanpy**.
 - **Sailors' Blue House (`(42, 32)`):** Two old sailors hint at a secret **sailor's hideaway / pirates' cove on Route 12** with buried treasures!
 - **Upper-East Blue Villa (`(44, 16)`, east of Dept Store):** Maid jokes about swapping rich snowbirds' gold jewelry to sell at Edelweiss's CASH4GOLD.
@@ -38,13 +39,14 @@
   - `(2, 35)` on far-west avenue by Route 13 exit (unbattled).
   - `(52, 28)` overlooking Mandrake Beach — **Camera Crew Bobby** (defeated turn 4386, `+₽1,050` w/ Amulet Coin): `Sweeshell ♀ Lv. 26` (Ice-type cone snail, weak to Rock), `Togetic ♂ Lv. 25` (Fairy/Flying, `Yawn, Metronome [North Wind]`). Says he was supposed to film Astra on the beach, and mentions "some girl's Pokémon threw sand in my lens... she's taking a nap somewhere around here."
 - **Pogotropica Tanning Salon & Cafe (`(41, 24)`, sign `(38, 24)`):**
-  - Receptionist offers Pokémon grooming (friendship).
+  - Receptionist `(4, 14)` offers Pokémon grooming only; tanning bed `(1, 11)` has no player interaction (verified turns 5950–5955).
   - Sunburned patron in tanning room `(5, 11)` gives free **`Burn Heal`**.
   - Chief hairdresser `(11, 12)` reveals **Mandrake City's Gym Leader is Augustus** (receives misdirected shipments of flour, frying oil, and chocolate dipping intended for Mandrake's Gym!) and offers custom "choco-mousse styling" for **Swirlix or Slurpuff**.
   - **Pogotropica Cafe Counter `(8, 15)`** (east room via `(6, 13)`): Sells `Coffee (₽600 — +20 HP & Speed)`, `Cacnea Juice (₽200)`, `Fresh Water (₽500)`, `Casteliacone (₽700)`, `WhippedDream (₽2,000)`, `Burn Heal (₽200)`. Barista at `(11, 17)` shares stories if visited again tomorrow.
+  - **Mandrake Cliff Overlook (`(54, 25..26)`, east of Pogotropica):** 2 NPCs share lore about **Old Bay Island** (Surf east from Mandrake Beach; verified turns 5958–5962).
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
   - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
-  - **Shoal Salts collected (3/5):** `(64, 46)`, `(60, 37)`, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
+  - **Shoal Salts collected (3/5):** `(64, 46)` *(actually decorative sandcastle — verified turn 5770)*, `(60, 37)` *(does NOT respawn on map reload — verified turn 5768)*, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
   - **North Beach House (`(61, 24)`):** Old man outside (`(59, 25)`) hires Astra for a **Pyukumuku beach cleanup job** -> reward: **`TM25 (Purify)`**!
   - **Pyukumuku chucked (ALL 5 COMPLETE!):** `(60, 29)` (behind blue/white umbrella), `(70, 21)`, `(65, 37)`, `(63, 41)`, and `(56, 46)` (wild Lv. 20 Pyukumuku battle -> caught & nicknamed **Proteus** -> Box 2!).
   - **South Beach Exit (`x=58, y=54`):** Connects directly south into **Route 12 Beach** (Tirtouga by the shoreline `(12, 5)`, stairs west up cliffs — check for remaining 2 Shoal Salts!).

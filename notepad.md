@@ -232,6 +232,7 @@
   - Nurse Joy full heal (`(7, 11)`).
   - **Name Rater** (`(1, 14)` inside left counter).
   - **FREE Move Relearner** (`(1, 15)` inside left counter — confirmed free tutoring, turn 4205!).
+  - **2F Mezzanine (verified turns 5935–5945):** Poké Mart clerk (sells Net Balls), ANN newspaper article `(1, 4)`, Link Trading kiosk `(13, 4)` (NOT a payphone).
 - **Blue House East of Pokémon Center (`(42, 40)`):** Touring gal offers to trade her **Obakid** (found disguised in her vacuum cleaner) for a **Phanpy**.
 - **Sailors' Blue House (`(42, 32)`):** Two old sailors hint at a secret **sailor's hideaway / pirates' cove on Route 12** with buried treasures!
 - **Upper-East Blue Villa (`(44, 16)`, east of Dept Store):** Maid jokes about swapping rich snowbirds' gold jewelry to sell at Edelweiss's CASH4GOLD.
@@ -261,13 +262,14 @@
   - `(2, 35)` on far-west avenue by Route 13 exit (unbattled).
   - `(52, 28)` overlooking Mandrake Beach — **Camera Crew Bobby** (defeated turn 4386, `+₽1,050` w/ Amulet Coin): `Sweeshell ♀ Lv. 26` (Ice-type cone snail, weak to Rock), `Togetic ♂ Lv. 25` (Fairy/Flying, `Yawn, Metronome [North Wind]`). Says he was supposed to film Astra on the beach, and mentions "some girl's Pokémon threw sand in my lens... she's taking a nap somewhere around here."
 - **Pogotropica Tanning Salon & Cafe (`(41, 24)`, sign `(38, 24)`):**
-  - Receptionist offers Pokémon grooming (friendship).
+  - Receptionist `(4, 14)` offers Pokémon grooming only; tanning bed `(1, 11)` has no player interaction (verified turns 5950–5955).
   - Sunburned patron in tanning room `(5, 11)` gives free **`Burn Heal`**.
   - Chief hairdresser `(11, 12)` reveals **Mandrake City's Gym Leader is Augustus** (receives misdirected shipments of flour, frying oil, and chocolate dipping intended for Mandrake's Gym!) and offers custom "choco-mousse styling" for **Swirlix or Slurpuff**.
   - **Pogotropica Cafe Counter `(8, 15)`** (east room via `(6, 13)`): Sells `Coffee (₽600 — +20 HP & Speed)`, `Cacnea Juice (₽200)`, `Fresh Water (₽500)`, `Casteliacone (₽700)`, `WhippedDream (₽2,000)`, `Burn Heal (₽200)`. Barista at `(11, 17)` shares stories if visited again tomorrow.
+  - **Mandrake Cliff Overlook (`(54, 25..26)`, east of Pogotropica):** 2 NPCs share lore about **Old Bay Island** (Surf east from Mandrake Beach; verified turns 5958–5962).
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
   - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
-  - **Shoal Salts collected (3/5):** `(64, 46)`, `(60, 37)`, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
+  - **Shoal Salts collected (3/5):** `(64, 46)` *(actually decorative sandcastle — verified turn 5770)*, `(60, 37)` *(does NOT respawn on map reload — verified turn 5768)*, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
   - **North Beach House (`(61, 24)`):** Old man outside (`(59, 25)`) hires Astra for a **Pyukumuku beach cleanup job** -> reward: **`TM25 (Purify)`**!
   - **Pyukumuku chucked (ALL 5 COMPLETE!):** `(60, 29)` (behind blue/white umbrella), `(70, 21)`, `(65, 37)`, `(63, 41)`, and `(56, 46)` (wild Lv. 20 Pyukumuku battle -> caught & nicknamed **Proteus** -> Box 2!).
   - **South Beach Exit (`x=58, y=54`):** Connects directly south into **Route 12 Beach** (Tirtouga by the shoreline `(12, 5)`, stairs west up cliffs — check for remaining 2 Shoal Salts!).
@@ -398,8 +400,8 @@
 
 ## Route 13 Landmarks & Items
 - **Berry Trees:** 3 trees at `(150..152, 21)` (not yet picked).
-- **Pokémon Day Care:** Upper terrace, door at `(126, 18)`, sign at `(128, 18)`.
-- **Fenced Item Ball:** `(126, 25)` below the Day Care terrace (not yet picked up).
+- **Pokémon Day Care:** Upper terrace, door at `(126, 18)`, sign at `(128, 18)`. Day Care Man/Lady + 2 Pokémon Breeders (color-variant inheritance tip; verified turns 5882–5907).
+- **Fenced Item Ball:** `(126, 25)` below the Day Care terrace — **`Full Heal`** (collected via stairs `(134, 25)`, turns 5895–5907).
 - **HM01 Cut Shortcut Tree:** `(106, 24)` — cut to reach Reservoir Tunnel directly.
 - **Reservoir Tunnel Entrance:** Cave mouth at `(95, 20)` (sign at `(96, 21)`), enters Reservoir Tunnel at `(61, 19)`.
 
@@ -419,8 +421,9 @@
 - **North Edelweiss Main Gatehouse `(9..10, 6)`** (sign `(12, 6)`: `"- Route 13 - Entryway to North Edelweiss"`): Blocked by two snobby guards:
   - Left Guard `(9, 6)`: `"Hey - you look broke. I bet you ain't from Mandrake City, are ya? Some kinda South Edelweiss drifter? Aaahahahaha! Get lost."`
   - Right Guard `(10, 6)`: `"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`
-  - **Athanto Map (Turn 5406)** confirms North Edelweiss connects directly behind this gatehouse.
-- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks straight into **North Edelweiss's back-alley/slums** at `(35, 34)`!
+  - **Cash Threshold Test (Turns 5813–5815):** Re-tested both guards with **`₽10,255` cash** (after selling `Star Piece`) — **STILL REJECTED** with exact same dialogue (`₽10,000` is NOT enough!).
+  - **Athanto Map (Turn 5406 & 5830)** confirms North Edelweiss connects directly behind this gatehouse (and is the sole gateway to the northern half of Athanto).
+- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks into **`The Old Town`** (`(35, 34)`), which leads to optional side-dungeon **`Old Headquarters`** (solid north wall behind Bug Punk Head `(9, 3)` verified turns 5837–5845 — does NOT connect into North Edelweiss!).
 - **Encounter Mechanics (Verified Turns 4716–4763):**
   - Wild encounters occur on **both** pale mossy strips (`y=20..21`) and dark gray cave floor (`(35, 19)` triggered wild Roggenrola).
   - Observed species:
