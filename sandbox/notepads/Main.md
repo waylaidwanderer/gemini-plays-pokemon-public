@@ -16,6 +16,7 @@
   - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
   - **Desert Fallen-Star Valley Rumor (`FOUND Turn 2043` — `Stardust Dunes` east of `Route 10 (40, 31)`!):** Pink Stardust valley where a star once fell (`caught #123 Pupnik Vostok`).
   - **Route 12 Outskirts Abandoned Farm Rumor (Otto's Advice at `Route 11 (69, 11)`, `Turn 3326`):** A guy in Speedwell used to have a quiet rancher's farm on the outskirts of **Route 12**.
+  - **Patchy's Elite-Four-Tier Superboss Leads (`Accepted in Wormwood Borough (14, 12)`, `Turn 6554–6558`):** Lead #1 = **Masked Man Apparition** on **`Sunbleached Cliffs`** (`east of Wormwood Borough`, unscaled Elite-Four-level superboss — defer until League-ready!).
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.

@@ -45,4 +45,8 @@
 - **Outdoor Kiln & Truffle Hunter `(18..20, 15..18)`:**
   - **Slurpuff Lady `(18, 15)` (`with Slurpuff (19, 15)`):** Gifts **`1x Tiny Mushroom`** (`COLLECTED Turn 6551`) and hints at *"a berry tart made with fresh truffles"*.
   - **Elderly Vendor `(20, 18)`** (`with clay oven `(18..19, 16..17)`, green apparatus `(20, 16..17)`, and Pokémon `(21, 17)`).
-- **Northern Lodge `(19, 11)` & `Patchy` `(14, 12)`:** Signpost at `(17, 12)`; `Patchy` waits at `(14, 12)`.
+- **`Double Battles Club` `(19, 10)` & `Patchy` `(14, 12)`:**
+  - **Signpost `(17, 12)`:** *"Double Battles Club — Duke it out 2-on-2"*
+  - **`Patchy` `(14, 12)` (`Elite-Four-Tier Superboss Questline`, `Accepted Turn 6554–6558`):**
+    - **Lead #1 (`Sunbleached Cliffs`):** Just east of `Wormwood Borough` lies **`Sunbleached Cliffs`** (`a local training hotspot near Cascade`). When the sun glares just right on the cliffside, trainers have seen the **apparition of a Masked Man**.
+    - **CRITICAL LEVEL WARNING:** Patchy explicitly warns that these marks once held their own against **Athanto's Elite Four** (*"They WILL NOT hold back even slightly, and will NOT fight fairly at your Level. If you aren't completely prepared, you'll be crushed"*). Defer challenging the Masked Man apparition until League-ready endgame levels!
