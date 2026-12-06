@@ -9,12 +9,14 @@
   - **Wooden Stepping Stumps:** Present along island edges (`e.g. (23, 16)`).
 - **Items & Berries (`Route 16`):**
   - **Berry Trees `(7, 14)` & `(8, 14)` (`HARVESTED Turn 6158`):** `1x Rindo Berry` + 2nd Berry.
+  - **`Rock Smash` Boulder `(55, 7)` (`Respawns on map reload`, `Turn 6233`):** Dropped `1x Yellow Shard`.
 - **Wild Pokémon (`Route 16`):**
   - **`#078 Swalot`** (`Poison` — Poison Bag Pokémon, `Lv31`, caught **`Charybdis`** ♀ at northern bog grass `(27, 6)` on `Turns 6167–6181`; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
-  - **`#218 Croagunk`** (`Fighting / Poison` — Toxic Mouth Pokémon, `Lv30`, caught **`Curare`** ♀ at northern bog grass `(33, 6)` on `Turns 6182–6191`).
+  - **`#218 Croagunk`** (`Fighting / Poison` — Toxic Mouth Pokémon, `Lv30` in bog grass / `Lv33` Surfing on murky bog water, caught **`Curare`** ♀ at `(33, 6)` on `Turns 6182–6191`; `Turn 6235` Surf).
 - **Trainers (`Route 16`):**
   - **Rotating Hex Maniac / Channeler `(23, 18)`:** Rotates between facing `Down` and `Left` (`untriggered`).
   - **Patrolling Northern Hex Maniac / Channeler `(26..31, 7)`:** Patrols horizontally along `y = 7` in the northern bog-grass corridor (`untriggered`).
+  - **Eastern Island Hex Maniac / Channeler `(51, 19)`:** Faces `Left` just west of the eastern twin lily-pad bridge `(53, 22) -> (60, 22)` (`road to Wormwood Borough begins at (61+, 22..23)`).
 
 ## Secret Fairy Ring Glade (`Route 16 (54..55, 0) <-> Glade (2..3, 19)`, `Entered Turn 6199`)
 - **Access:** Surf east across `Route 16` bog channel `(41..55, 10)` -> land on NE shoreline `(54..55, 9)` -> clear either `Cut` bush `(54, 8)` or `Rock Smash` boulder `(55, 7)` (`smashed Turn 6197`) -> walk north across `(54..55, 0)`.
