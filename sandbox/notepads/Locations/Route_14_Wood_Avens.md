@@ -87,3 +87,5 @@
   - **Wood Avens Inn `(21, 33)` (`"INN"` sign at `(16..17, 33)`):**
     - **1F Lobby:** Innkeeper / Poké Mart `(9, 10)` (`Coffee ¥600` [+20 HP & +1 Speed], `Old Gateau ¥700`, `Honey ¥100`, `PokéBall ¥200`, `Great Ball ¥600`, `Quick Ball ¥1,000`, `Super Potion ¥700`, `Hyper Potion ¥1,500`, `Revive ¥2,000`, `Super Repel ¥500`), **PC `(11, 10)`** (from `(11, 12)`? `(11, 11)` counter).
     - **2F Lodgings (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..5)` (`rest from (4, 4) facing Right; Aromatisse at (10, 5) spreads Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
+  - **Old Town Well `(27..28, 34..35)`:** Prompts `"It's the old town well. Throw in ¥100?"` (`approach from west (26, 35) to avoid patrolling old woman at (29..31, 35..36)`).
+  - **Magical Leaf Flower Shop `(34, 31)`:** Signpost at `(32, 36)`.
