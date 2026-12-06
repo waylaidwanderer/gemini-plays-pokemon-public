@@ -21,6 +21,8 @@
   - **`PokéNav -> Athanto Map` Channel Geography (`Verified Turns 5812–5813`):**
     - **`Route 14`** forms the southern half of the maritime strait north of `North Edelweiss`.
     - **`Route 15`** forms the northern half of the strait leading straight north to a **North Athanto coastal town** (`Wood Avens`), with an **eastern bay branch** midway up leading to an island/peninsula settlement node.
+- **Wild Pokémon (`Surf` — Bay of Athanto):**
+  - **`#192 Fincer`** (`Water / Steel` — Duelist Pokémon, `Lv31`, caught **`Cyrano`** ♂ at `(18, 35)` on `Turns 5835–5846`; observed move: `Slash`).
 - **Trainers (`Route 14`):**
   - **`Swimmer Carolyn` `(17, 46)` (`CLEARED Turn 5830`, `3 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
     1. `Chinchou` ♂ Lv33 (`Signal Beam`)

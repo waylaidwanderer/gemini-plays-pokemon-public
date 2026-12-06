@@ -586,6 +586,8 @@
   - **`PokéNav -> Athanto Map` Channel Geography (`Verified Turns 5812–5813`):**
     - **`Route 14`** forms the southern half of the maritime strait north of `North Edelweiss`.
     - **`Route 15`** forms the northern half of the strait leading straight north to a **North Athanto coastal town** (`Wood Avens`), with an **eastern bay branch** midway up leading to an island/peninsula settlement node.
+- **Wild Pokémon (`Surf` — Bay of Athanto):**
+  - **`#192 Fincer`** (`Water / Steel` — Duelist Pokémon, `Lv31`, caught **`Cyrano`** ♂ at `(18, 35)` on `Turns 5835–5846`; observed move: `Slash`).
 - **Trainers (`Route 14`):**
   - **`Swimmer Carolyn` `(17, 46)` (`CLEARED Turn 5830`, `3 Pokémon`, prize `¥612` w/ `Amulet Coin`):**
     1. `Chinchou` ♂ Lv33 (`Signal Beam`)
@@ -1156,7 +1158,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv27 `Xiphoshell`, Verified Turn 5820):** HP 74/74 | Atk 72 | Def 83 | SpA 46 | SpD 51 | Spe 32
+- **Stats (Lv28 `Xiphoshell`, Verified Turn 5844):** HP 77/77 | Atk 75 | Def 86 | SpA 48 | SpD 53 | Spe 33
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Detect` [skipped Lv25] & `Double Hit` available at Move Relearner!):**
   - `Pursuit` (Dark, Physical, 40/80 BP, 100% Acc, 20 PP)
   - `Surf` (Water, Special, **90 BP STAB**, 100% Acc, 15 PP — **water traversal HM + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -1262,6 +1264,7 @@
 - **Columbina — Balluna (♀, Lv26, `#172` Bouncepad Pokémon):** **`Fighting / Fairy`** (`2'00"`, `55.3 lbs.`, placed in `Box 2`, evolves into `#173 Balonceo` — Original clown/jester Fakemon; PokéDex: *"Balluna makes squeaking sounds when it walks. People find this cute, so it's a common house Pokémon. Yet, its rowdiness is underestimated."*; caught first ball in a `Great Ball` after `Sleep Powder` inside `The Old Town (39, 31)` on Turns 5067–5075; observed moves: `Bibbidi Bop`, `Double Kick`).
 - **Faraday — Magnemite (Genderless, Lv26, `#168` Magnet Pokémon):** **`Electric / Steel`** (`1'00"`, `13.2 lbs.`, placed in `Box 2` — PokéDex: *"Magnemite comes about in all regions with industrial infrastructure. Its convergent manifestation is a wonder to Pokémon researchers."*; caught first ball in a `PokéBall` inside `The Old Town (36, 21)` on Turns 5097–5102; observed move: `-2 Def` `Metal Sound` / `Screech`).
 - **Tsukumo — Obakid (♂, Lv26, `#174` Lampshade Pokémon):** **`Ghost`** (`2'00"`, `3.5 lbs.`, placed in `Box 2` — Original lampshade/appliance spirit Fakemon; PokéDex: *"Obakid and Lampent hold severe grudges against each other. They each believe the other is the inferior light-providing Ghost-type, and will die arguing it."*; caught first ball in a `PokéBall` after `Glare` inside `The Old Town (32, 9)` on Turns 5103–5111; observed moves: `Shadow Sneak`, `Trick-or-Treat`).
+- **Cyrano — Fincer (♂, Lv31, `#192` Duelist Pokémon):** **`Water / Steel`** (`2'11"`, `125.2 lbs.`, placed in `Box 2` — Original rapier-billed swordfish Fakemon; PokéDex: *"Fincer spears smaller fish on its rapier-like nose. Because it can't reach its own nose tip to eat, they share their kebabs with each other."*; caught in a `Great Ball` after `Thunder Wave` + `Pursuit` while Surfing on `Route 14 (18, 35)` on Turns 5835–5846; observed move: `Slash`).
 
 
 
