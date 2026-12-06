@@ -647,8 +647,11 @@
   - **5th Gym Leader `Rinri`** (`green witch hat, pink hair, Druid / mental-plane witch theme`) greets Iris at the town gate (`noting Iris is the 3rd challenger today and that Willow told her Iris would be on her way`).
   - **Pre-Gym Witch's Brew Quest:** Monty and Willow drank Rinri's last crockpot batch of her magical Druid concoction. Rinri gives Iris a bottle (`check Key Items`) and instructs her to take the **East road** out of `Wood Avens`: *"Right before Wormwood Borough, you should find a real big fella covered in goop and grime. That's your mark! When you knock it out cold, use this handy dandy bottle to scoop up some of its swamp gunk!"*
 - **Landmarks:**
-  - **Town Sign:** `(12, 33)`
-  - **Wood Avens Inn:** `(21, 33)` (`"INN"` sign at `(16..17, 33)`)
+  - **Town Sign `(12, 33)`:** *"- Wood Avens - The town where spirits bloom."*
+  - **Post Office:** `(9, 32)` (`west of Town Sign`)
+  - **Wood Avens Inn `(21, 33)` (`"INN"` sign at `(16..17, 33)`):**
+    - **1F Lobby:** Innkeeper / Poké Mart `(9, 10)` (`Coffee ¥600` [+20 HP & +1 Speed], `Old Gateau ¥700`, `Honey ¥100`, `PokéBall ¥200`, `Great Ball ¥600`, `Quick Ball ¥1,000`, `Super Potion ¥700`, `Hyper Potion ¥1,500`, `Revive ¥2,000`, `Super Repel ¥500`), **PC `(11, 10)`** (from `(11, 12)`? `(11, 11)` counter).
+    - **2F Lodgings (`left stairs (4, 8..9)`, `right stairs (15, 8..9)`):** Free **Inn Beds** `(5..6, 3..5)` (`rest from (4, 4) facing Right; Aromatisse at (10, 5) spreads Aromatherapy`), and **Sleepy Move Tutor `(15, 3)`** (`woken permanently with 1x Chesto Berry on Turn 6128: teaches Sleep Talk & Snore`).
 
 
 <hr>
