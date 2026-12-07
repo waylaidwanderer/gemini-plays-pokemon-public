@@ -15,7 +15,7 @@
   - **`Madam Rouge's Residence` `(41, 38)` (`Verified Turn 6755`):** Locked door with pink gold lettering reading **`'Madam Rouge's Residence.'`**!
   - **Street Lore (`(26..27, 51)`):** Researcher from **Charnushka Stop** (`up in the North`) mentions the **Arcade on the boardwalk** (`Rootin' Tootin'` machine).
 - **`Clown College` `(35, 31)` (`Music-Note Hall next to Cascade Waterfall (40..42, 28..30)`, `Entered Turn 6757`):**
-  - **Lobby Jester `(6, 23)`:** Asks *"Want to see a magic trick? Only ¥1,000!"* (`declined Turn 6758`).
+  - **Lobby Jester `(6, 23)` (`Paid ¥1,000 Turn 6870`):** Asks *"Want to see a magic trick? Only ¥1,000!"* -> *"Thank you very much! And now... I will make it disappear!"* (and runs out the front door!).
   - **Receptionist `(16, 23)` (`across counter (15, 23)` from `(14, 23)`, `Turn 6793`):** *"Hiya! Welcome to Cascade City Clown College, the funniest place in Athanto! For special guests like yourself, we encourage you to look around! When you've learned all about clowning, I'll give you a special certificate!"*
   - **Welcoming Committee Ambush `(13, 21)` (`DEFEATED Turn 6784`, `¥2,952` w/ `Amulet Coin`):** **`Jester Stinky and Clown Trixie`** (`Multi-Trainer Double Battle`, `2 + 2 = 4 Pokémon`: `Balluna` ♀ Lv42, `Balluna` ♀ Lv42, `Aromatisse` Lv41, `Whimsicott` ♂ Lv41 [used `Energy Ball`]; `"OK! You're sufficiently welcomed! Feel free to explore our beauuuuutiful campus! Bye-bye!"`).
   - **West Wing Classroom (`x = 3..11, y = 13..19`):**

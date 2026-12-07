@@ -60,7 +60,7 @@
   - **`Madam Rouge's Residence` `(41, 38)` (`Verified Turn 6755`):** Locked door with pink gold lettering reading **`'Madam Rouge's Residence.'`**!
   - **Street Lore (`(26..27, 51)`):** Researcher from **Charnushka Stop** (`up in the North`) mentions the **Arcade on the boardwalk** (`Rootin' Tootin'` machine).
 - **`Clown College` `(35, 31)` (`Music-Note Hall next to Cascade Waterfall (40..42, 28..30)`, `Entered Turn 6757`):**
-  - **Lobby Jester `(6, 23)`:** Asks *"Want to see a magic trick? Only ¥1,000!"* (`declined Turn 6758`).
+  - **Lobby Jester `(6, 23)` (`Paid ¥1,000 Turn 6870`):** Asks *"Want to see a magic trick? Only ¥1,000!"* -> *"Thank you very much! And now... I will make it disappear!"* (and runs out the front door!).
   - **Receptionist `(16, 23)` (`across counter (15, 23)` from `(14, 23)`, `Turn 6793`):** *"Hiya! Welcome to Cascade City Clown College, the funniest place in Athanto! For special guests like yourself, we encourage you to look around! When you've learned all about clowning, I'll give you a special certificate!"*
   - **Welcoming Committee Ambush `(13, 21)` (`DEFEATED Turn 6784`, `¥2,952` w/ `Amulet Coin`):** **`Jester Stinky and Clown Trixie`** (`Multi-Trainer Double Battle`, `2 + 2 = 4 Pokémon`: `Balluna` ♀ Lv42, `Balluna` ♀ Lv42, `Aromatisse` Lv41, `Whimsicott` ♂ Lv41 [used `Energy Ball`]; `"OK! You're sufficiently welcomed! Feel free to explore our beauuuuutiful campus! Bye-bye!"`).
   - **West Wing Classroom (`x = 3..11, y = 13..19`):**
@@ -1375,7 +1375,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv40 `Xiphoshell`, Verified Turn 6832 — skipped `Taunt` Lv35):** HP 108/108 | Atk 106 | Def 122 | SpA 68 | SpD 75 | Spe 47
+- **Stats (Lv41 `Xiphoshell`, Verified Turn 6897 — skipped `Taunt` Lv35):** HP 110/110 | Atk 109 | Def 125 | SpA 69 | SpD 77 | Spe 48
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -1389,7 +1389,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv42 `Serenight`, Verified Turn 6833 — skipped `Powder` Lv42):** HP 122/122 | Atk 53 | Def 78 | SpA 108 | SpD 77 | Spe 82
+- **Stats (Lv43 `Serenight`, Verified Turn 6904 — skipped `Powder` Lv42):** HP 124/124 | Atk 54 | Def 81 | SpA 111 | SpD 79 | Spe 84
 - **Current Moves (FULL 4 SLOTS — `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
@@ -1402,7 +1402,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv42 `Stalkern`, Verified Turn 6786 — skipped `Sunny Day` Lv42):** HP 109/109 | Atk 53 | Def 65 | SpA 90 | SpD 81 | Spe 59
+- **Stats (Lv43 `Stalkern`, Verified Turn 6898 — skipped `Sunny Day` Lv42):** HP 111/111 | Atk 55 | Def 67 | SpA 92 | SpD 83 | Spe 60
 - **Current Moves (FULL 4 SLOTS — `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
@@ -1431,7 +1431,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv42 `Acolith`, Verified Turn 6846):** HP 134/134 | Atk 64 | Def 89 | SpA 84 | SpD 92 | Spe 71
+- **Stats (Lv43 `Acolith`, Verified Turn 6905):** HP 137/137 | Atk 65 | Def 91 | SpA 86 | SpD 94 | Spe 72
 - **Current Moves (FULL 4 SLOTS — `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `82 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
