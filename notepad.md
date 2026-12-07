@@ -118,7 +118,7 @@
     - **Rival `Willow` `(35, 25)` & `Executive` `(34, 22)` (`CLEARED Turns 7064–7084`):** After speaking with `Willow` `(35, 25)`, talking to **`Executive` `(34, 22)`** (`above `Togepi` `(34, 23)`) asks *"Are you the replacement for the Star-crossed Lovers I hired? > Yes"*; `Willow` plays along as *"Star-crossed lover No. 2"*, the `Executive` recognizes Iris's **Clown College Certificate**, pays **`+¥2,000`**, and unlocks the **Circus Break Room side flap `(35, 22) -> Right`** (*"Go in through the break room. You're on in five."*). `Willow` enters ahead of Iris (*"See you on stage, darling."*).
     - **Circus Break Room `(1, 7)` & `"Star-Crossed Lovers"` Stage Performance (`Turns 7087–7119+`):**
       - **Break Room Auto-Trigger Warning:** Entering `(35, 22) -> Right` spawns Iris at `(1, 7)` inside the Circus Break Room (`with dropped script pages visible on the floor at (2, 10), (7, 9), & (10, 6) and a south hallway at (4..5, 11)`). Stepping one tile right onto **`(2, 7)`** immediately triggers the Stagehand Jester (*"Star-Crossed Lovers! You're on! Stick to the script!"*) and escorts Iris to stage archway `(8, 4) -> Circus Stage (9, 10)`.
-      - **Stage Act & Rival `Willow` 6v6 Double Battle:** Bride `Willow` (`custom full-screen CG portrait & wedding dress battle sprite`) performs the `"Star-Crossed Lovers"` monologue while Iris's ceiling rope snaps through a stage trapdoor (`Turn 7096`); selecting **`> I'm here, my love!`** (`Turn 7098`) launches Iris back up in a cavalier hat, where `Willow` ad-libs a live **6v6 Double Battle** (`Turns 7108+`, leads: **`Corazoul` ♀ Lv43** [`left foe`, `Lovely Kiss / Hex / DrainingKiss`] + **`Acolith` ♂ Lv44** [`right foe`, `Chatter / Hyper Voice`], followed by **`Grafilthy` ♂ Lv45** [`Poison / Dark`, `Payback` + spread Poison move] and **`Punxearth` ♀ Lv45** [`Grass / Ground`, `+1` priority `Shadow Sneak`]). Bag items (`Medicine` is Pocket 2 of 7) are usable within our 4-item battle budget (`selecting an item shows "> Use / Cancel" before opening the Party screen`).
+      - **Stage Act & Rival `Willow` 6v6 Double Battle:** Bride `Willow` (`custom full-screen CG portrait & wedding dress battle sprite`) performs the `"Star-Crossed Lovers"` monologue while Iris's ceiling rope snaps through a stage trapdoor (`Turn 7096`); selecting **`> I'm here, my love!`** (`Turn 7098`) launches Iris back up in a cavalier hat, where `Willow` ad-libs a live **6v6 Double Battle** (`Turns 7108+`, leads: **`Corazoul` ♀ Lv43** [`left foe`, `Lovely Kiss / Hex / DrainingKiss`] + **`Acolith` ♂ Lv44** [`right foe`, `Chatter / Hyper Voice / Dig`], followed by **`Grafilthy` ♂ Lv45** [`Poison / Dark`, `Payback` + spread Poison move], **`Punxearth` ♀ Lv45** [`Grass / Ground`, `+1` priority `Shadow Sneak`], & **`Druddigon` ♀ Lv43** [`Dragon`]). Bag items (`Medicine` is Pocket 2 of 7) are usable within our 4-item battle budget (`selecting an item shows "> Use / Cancel" before opening the Party screen; consuming the last copy of an item shifts the Medicine list up by 1 row`).
       - **Double Battle Targeting & Sleep Mechanics (`Verified Turns 7116–7136`):**
         1. **Default & Switch-In Reset:** A newly sent-out Pokémon (`including faint replacements`) defaults its single-target white-flashing highlight onto the **right foe** (`Foe Slot 1`).
         2. **3-Slot Cycle Order:** Pressing **`Left`** from Right Foe moves onto **Left Foe** (`Foe Slot 2`); pressing **`Left`** again wraps onto **your own Ally** (`and Right reverses: Ally -> Left Foe -> Right Foe`).
@@ -1403,7 +1403,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv44 `Explobra`, Verified Turn 6877 — skipped `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 131/131 | Atk 83 | Def 90 | SpA 127 | SpD 91 | Spe 120
+- **Stats (Lv45 `Explobra`, Verified Turn 7140 — skipped `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 134/134 | Atk 85 | Def 92 | SpA 130 | SpD 93 | Spe 122
 - **Current Moves (FULL 4 SLOTS — `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP strictly onto adjacent **opposing** Pokémon in Doubles [never hits ally, Verified Turn 6099!]; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
@@ -1418,11 +1418,11 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv41 `Xiphoshell`, Verified Turn 6897 — skipped `Taunt` Lv35):** HP 110/110 | Atk 109 | Def 125 | SpA 69 | SpD 77 | Spe 48
-- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
+- **Stats (Lv42 `Xiphoshell`, Verified Turn 7172 — skipped `Taunt` Lv35):** HP 113/113 | Atk 112 | Def 128 | SpA 71 | SpD 79 | Spe 49
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
-  - `Razor Shell` (Water, Physical, **75 BP STAB + `Muscle Band`**, 95% Acc, 10 PP — **50% chance to lower foe Defense `-1`!**)
+  - `Crabhammer` (Water, Physical, **100 BP STAB + `Muscle Band`**, 90% Acc, 10 PP — **high critical-hit ratio (`330` effective BP on `2x` Super-Effective)!** Learned Lv42 on Turn 7175 over `Razor Shell`!)
   - `Drain Punch` (Fighting, Physical, **75 BP STAB + `Muscle Band`**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv37 on Turn 6499 over `Brick Break`!)
 
 ## 3. Psyche — Serenight (♀) — (#027, Original Fakemon — evolved from `Cozycoon` `#026` at Lv20 while `SLP` from `Rest` on Turn 1919!)
@@ -1474,7 +1474,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv43 `Acolith`, Verified Turn 6905):** HP 137/137 | Atk 65 | Def 91 | SpA 86 | SpD 94 | Spe 72
+- **Stats (Lv44 `Acolith`, Verified Turn 7177):** HP 140/140 | Atk 67 | Def 93 | SpA 88 | SpD 96 | Spe 74
 - **Current Moves (FULL 4 SLOTS — `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `82 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
