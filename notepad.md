@@ -98,8 +98,9 @@
   - **South Park Signpost `(43, 56)` & Boardwalk Path `(45..46, 56..63)` (`Verified Turns 7023–7027 & 7231`):** Sign reads `"- Cascade City - / Athanto's family entertainment destination! Boardwalk ahead."`; following `(45..46, 56..63)` south crosses into **`Cascade Boardwalk (39..40, 0)`** (`use road row y = 53 between Hotel (21, 50) and (45, 53) to bypass the wandering Teddiursa at (30, 52)`).
 
 ## Cascade Boardwalk (`North Connection: Cascade City (45..46, 63) <-> Cascade Boardwalk (39..40, 0)`, `Entered Turn 7027`)
-- **Cliffside Descent (`y = 4..17`):**
-  - Top stairs `(39..40, 4..5)` -> upper diagonal stairs **`(37, 7) -> Left`** (`note: `(36, 8)` is railing; enter from `(37, 7)`) -> lower diagonal stairs **`(29, 10) -> Left`** (`enter via `(30, 9..10)`).
+- **Cliffside Descent & Ascent (`y = 0..17`):**
+  - **Southbound Descent:** Top stairs `(39..40, 4..5)` -> upper diagonal stairs **`(37, 7) -> Left`** (`note: `(36, 8)` is railing; enter from `(37, 7)`) -> lower diagonal stairs **`(29, 10) -> Left`** (`enter via `(30, 9..10)`).
+  - **Northbound Ascent (`Verified Turns 7304–7306`):** From `(27, 11)` -> `3x Right` climbs lower diagonal stairs to `(29, 9)` -> `9x Right` climbs upper diagonal stairs to `(37, 6)` -> `2x Right` to `(39, 6)` -> `6x Up` crosses `(39, 0)` onto `Cascade City (45, 63)` (`then 10x Up reaches lane y = 53 at (45, 53)`).
   - **Berry Patch `(23..26, 10)` (`Harvested Turns 7031–7032`):** Picked **`1x Chople Berry`** `(24, 10)` & **`1x Watmel Berry`** `(25, 10)`; bench elder at `(22, 13)`.
   - **`ENTER` Archway `(31..32, 17)`:** Leads south onto the wooden Cascade Boardwalk (`y = 20..28`).
 - **Main Boardwalk (`x = 8..45, y = 20..29`):**
