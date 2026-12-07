@@ -51,7 +51,7 @@
 - **`Double Battles Club` `(19, 10)` & `Patchy` `(14, 12)`:**
   - **Signpost `(17, 12)`:** *"Double Battles Club — Duke it out 2-on-2"*
   - **Interior (`(19, 10) <-> (7..8, 13)`):** Proprietor `(11, 9)` explains Orre-style 2-on-2 battles with fresh trainers arriving daily; 4 trainers stand on the court (`(5, 4)`, `(5, 6)`, `(10, 4)`, `(10, 6)`):
-    - **`Kindler Carlos` `(10, 6)` (`Double Battle`, `4 Pokémon`):**
+    - **`Kindler Carlos` `(10, 6)` (`CLEARED Turn 6686`, `Double Battle`, `4 Pokémon`, prize `¥2,400` w/ `Amulet Coin`, mentions the sauna/onsen near **`Charnushka`**):**
       1. `Magcargo` ♂ Lv40 (`Fire / Rock`, `Lava Plume`, `AncientPower`, `Flame Burst`, `Rock Slide`) + `Poliwhirl` ♀ Lv40 (`Water`)
       2. **`Uvbeard`** ♂ Lv40 (`Fire / Dragon` solar-panel bearded dragon Fakemon — Ability: **`Solar Power`**, resists Bug & Electric, `2x` weak to Ground, `Sunny Day`, `DragonBreath`, `Heat Wave`)
       3. `Lampent` ♂ Lv40 (`Ghost / Fire`, `Flame Burst`)
