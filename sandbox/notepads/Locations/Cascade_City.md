@@ -38,3 +38,6 @@
   - **`Cascade City Board of Entertainment — Primary Office` `(27, 31)` (`Plaque (28, 31)`, `Turn 6859`):** Stepping onto `(27, 32)` auto-prints *"The Board of Entertainment office is locked. Must be in a meeting..."*; plaque adds *"For inquiries regarding the 'Vaudeville Vespiquen' Class-Action lawsuit; Please, stop inquiring. Thank you!"*
   - **Apartment Building `(22, 31)` (`Entered Turn 6863`):** 1F has doors `(4, 12)` & `(8, 12)` and upstairs staircase `(11, 13)` (`to explore`).
   - **Park Bench Improv Actor `(17, 28)` (`Turn 6863`):** Asks *"Hey, kid. Wanna help me with my improv bit? > Yes / No"* (`declined before healing; revisit at 100% HP!`); cliff staircase `(16, 26) -> (18, 24)` visible behind park bench.
+- **Southeast Block & Park (`x = 35..54, y = 48..56+`):**
+  - **CCTV Delivery-Only Door `(50, 50)` (`Plaque (51, 50)`, `Verified Turns 6914–6916`):** Plaque reads `"GO AWAY / 24-7 CCTV SURVEILLANCE"`; approaching `(50, 50)` triggers a whirring camera and notice: `"'NO SOLICITORS' / 'NO LOITERERS' / 'I only answer for delivery people.' / 'All others must vacate.'"` (`2nd delivery-only door alongside Hotel 2F `(5, 4)`!`).
+  - **South Grass Park (`x = 35..51, y = 55+`):** Park area with NPC `(36, 55)`, signpost `(42, 56)`, and visible overworld Pokémon (`to explore`).
