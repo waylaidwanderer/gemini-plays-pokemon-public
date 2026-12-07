@@ -52,6 +52,7 @@
   - **2F Mezzanine (`doors (5, 4), (8, 4), (11, 4), (14, 4)`):**
     - **Room Service Maid `(13, 6)` (`COLLECTED Turn 6737`):** Reads morning headline (*"Blonde Haired Menace Barrages Buskers; Local performers waylaid by mysterious Pokémon Trainer in hot pursuit of supposed local Gym Leader"*) and gifts **`1x Coffee`**!
     - **Doors `(11, 4)` & `(8, 4)`:** Gag knocks (`Scrafty room` at `(11, 4)`, `shoehorn stuck in boot` at `(8, 4)`).
+    - **Door `(5, 4)` (`Pizza Delivery Quest Hook`, `Turn 6741`):** *"Can't you read the doorknob sign? 'Do not disturb!' ...Wait! Unless you're the pizza delivery guy. Are you the pizza delivery guy?"*
 
 
 <hr>
