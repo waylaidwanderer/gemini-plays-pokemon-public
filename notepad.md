@@ -106,8 +106,16 @@
   - **`GIFT ♥ SHOP` (`Doors (10..11, 24)`, `Explored Turns 7044–7048`):** Secret Base decoration shop (`Left clerk (3, 2)` sells rugs & cushions [`Retro Mat`, `Stardust Rug`, `Dive Rug`, `Combee Rug` ¥4,000; `Toxic/Eggy/Kotora/Swirl Cushion` ¥2,000]; `Right clerk (5, 2)` sells dolls [`Tangela/Teddiursa/Balluna/Kecleon/Yokozira/Wolfman/Snowtyv/Sootling Doll` ¥3,000]); blue balloon/water Pokémon outside `(12, 25)` stares at the `Poliwag` doll in the display window.
   - **Pink `Poliwhirl` Street Performer `(15, 26)` (`Turns 7050–7052`):** Shows off a dazzling pink `Poliwhirl` `(15, 27)` for boardwalk crowd `(13..17, 28..29)` (`close with `B` to skip optional donation`); sightseeing binoculars along south railing at `(10, 29)` & `(24, 29)`.
   - **`BIG JOHN'S` Boardwalk Shop (`Doors (17..18, 24)`, `Explored Turns 7038–7055`):** Cascade City's Poké Mart (`PokéBall` ¥200, `Great Ball` ¥600, `Ultra Ball` ¥1,200, `Fresh Water` ¥500, `Super Potion` ¥700, `Hyper Potion` ¥1,500, `Revive` ¥2,000, `Full Heal` ¥800, `Super Repel` ¥500, `Poké Doll` ¥1,000).
-  - **`FUNCADE` (`Doors (24, 24) & (26, 24)`):** Boardwalk Arcade / Game Corner (`to explore`).
-  - **Big Top Circus Tent (`x = 36+, y = 20..25`):** **Rival `Willow` stands outside at `(35, 25)`** (`boy `(34, 22)` + `Togepi` `(34, 23)` nearby)!
+  - **`FUNCADE` (`Doors (24, 24) & (26, 24)`, `Explored Turns 7057–7063`):**
+    - **Clerk #1 `(1, 2)` (`Coin Exchange`):** `50 Coins = ¥1,000`, `500 Coins = ¥10,000`.
+    - **Clerk #2 `(3, 2)` (`Evolution Items`):** `Moon Stone`, `Shiny Stone`, `Dusk Stone`, `Dawn Stone`, `King's Rock` (`3,000 Coins` each), `Sachet` (`2,000 Coins`), + more below.
+    - **Clerk #3 `(4, 2)` (`EV Power Items`):** `Power Anklet / Band / Belt / Bracer / Lens / Weight` (`1,000 Coins` each).
+    - **Clerk #4 `(5, 2)` (`Trophy`):** `Home Pinball` (`7,777 Coins`).
+    - Features slot machines `(4..5, 5..9)`, claw machines `(8..9, 2)`, and custom arcade cabinets `(8..16, 2..7)` (`Pyukumuku gamer at (10, 8)`).
+  - **Big Top Circus Tent (`x = 36..43, y = 20..25`, `Explored Turns 7064–7075`):**
+    - **Front Entrance Jester `(39, 25)`:** Blocks entry (*"Sorry, kid - this is our 1,198th consecutive sold-out show! Better luck tomorrow."*).
+    - **Cotton Candy Vendor `(42, 27)` (`w/ Swirlix (40, 28)`):** Overpriced carnival gag (*"How can you not afford cotton candy? I thought kids were loaded these days!"* when holding `¥2,399`).
+    - **Rival `Willow` `(35, 25)` (`Spoke Turns 7064–7068`):** Hasn't seen Monty yet; reveals a circus lady here *used to be* a Gym Leader, **Mr. Big-Shot-Executive** is acting as bouncer for the **staff room**, and she overheard him on the phone sounding **"reeeal desperate to fill a role tonight"** (*"If you can find a way to get in, I'll help however I can."*). Note: eastern grass behind `ENTER` archway dead-ends at cliff `(35, 15)`.
 
 
 <hr>
