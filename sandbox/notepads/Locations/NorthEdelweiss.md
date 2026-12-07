@@ -10,5 +10,9 @@
   - Delivered message: *"Uncle Luc' wants to see you at **La Cosa Nostra** by sundown tonight. He's quite excited for your arrival, but he's not to be kept waiting - capische?"*
 
 ## Landmarks & NPCs
-- *(Exploration starting from `(58, 29)` — white/sky-blue marble resort city with yellow-umbrella patio café just west.)*
-- **Key targets:** **La Cosa Nostra** (Luciano's casino/venue), **Edelweiss Labs** (starter crate mystery), **North Edelweiss Pokémon Center / Mart**, **North Edelweiss Gym** (4th Badge; Monty waiting!), **Edelweiss Art Museum** ("Wonders of Watercolor" poster seen in The Old Town).
+- **Pokémon Center (`(53, 47)`):** Standard Monomyth PC (respawn locked turn 7566!).
+  - 1F: Nurse Joy `(7, 11)`, Name Rater & free Move Relearner on left counter, pink-hatted clerk on right counter `(13, 14)`.
+  - 2F Mezzanine (red stairs at `(1..2, 10)`): Poké Mart clerk `(2, 3)` (interact from `(4, 3)` facing Left) sells `PokéBall (₽200), Great Ball (₽600), Potion (₽300), Super Potion (₽700), Antidote (₽100), Paralyze Heal (₽250), Awakening (₽300), Revive (₽2000), Escape Rope (₽550), Super Repel (₽500)`. *(Restocked `Great Ball x10` + `Super Repel x4`, turns 7562–7564 -> wallet `₽13,429`.)*
+- **East Gatehouse (inside):** Just east of PC at `x=59, y=49` (connects toward Route 13 West?).
+- **Upper-East Stairs (`(48..49, 47..)`):** Just west of PC, climbs toward rooftop café terrace (`(52, 35)` gold-banner doorway spotted!).
+- **Key targets:** **La Cosa Nostra** (Luciano's casino/venue), **Edelweiss Labs** (starter crate mystery), **North Edelweiss Gym** (4th Badge; Monty waiting!), **Edelweiss Art Museum** ("Wonders of Watercolor" poster seen in The Old Town).
