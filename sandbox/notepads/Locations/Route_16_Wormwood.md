@@ -70,3 +70,7 @@
   - **Exterior:** Signpost `(27, 12)` & wandering red-haired NPC (`reveals that on some days a rare trader sits in the top-left seat `(4, 4)` with the best trade deals!`).
   - **PC Terminal `(1, 3)` (`interacted from `(1, 4)` facing `Up``):** Serves as **`Wormwood Borough`'s PC Box Server**!
   - **Proprietor `(8, 3)`:** Explains new Trainers arrive daily to make trades (`observed rotating traders on Turn 6650–6651`: Old Man `(6, 6)` offering `Monsmoke` for `Scaypalm`; Blonde Girl `(3, 6)` offering `Pinsir` for `Gligar`).
+
+## East Route 16 (`West Connection: Wormwood Borough (35, 19) <-> East Route 16 (0, 17)`, `Entered Turn 6693`)
+- **Wild Pokémon (`East Route 16`):**
+  - **`Tangela`** ♀ `Lv37` (`Grass`, encountered at `(10, 16)` on `Turn 6694`; observed move: `Giga Drain`).
