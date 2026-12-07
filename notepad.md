@@ -115,7 +115,7 @@
   - **Big Top Circus Tent (`x = 36..43, y = 20..25`, `Explored Turns 7064–7075`):**
     - **Front Entrance Jester `(39, 25)`:** Blocks entry (*"Sorry, kid - this is our 1,198th consecutive sold-out show! Better luck tomorrow."*).
     - **Cotton Candy Vendor `(42, 27)` (`w/ Swirlix (40, 28)`):** Overpriced carnival gag (*"How can you not afford cotton candy? I thought kids were loaded these days!"* when holding `¥2,399`).
-    - **Rival `Willow` `(35, 25)` (`Spoke Turns 7064–7068`):** Hasn't seen Monty yet; reveals a circus lady here *used to be* a Gym Leader, **Mr. Big-Shot-Executive** is acting as bouncer for the **staff room**, and she overheard him on the phone sounding **"reeeal desperate to fill a role tonight"** (*"If you can find a way to get in, I'll help however I can."*). Note: eastern grass behind `ENTER` archway dead-ends at cliff `(35, 15)`.
+    - **Rival `Willow` `(35, 25)` & `Executive` `(34, 22)` (`CLEARED Turns 7064–7084`):** After speaking with `Willow` `(35, 25)`, talking to **`Executive` `(34, 22)`** (`above `Togepi` `(34, 23)`) asks *"Are you the replacement for the Star-crossed Lovers I hired? > Yes"*; `Willow` plays along as *"Star-crossed lover No. 2"*, the `Executive` recognizes Iris's **Clown College Certificate**, pays **`+¥2,000`**, and unlocks the **Circus Break Room side flap `(35, 22) -> Right`** (*"Go in through the break room. You're on in five."*). `Willow` enters ahead of Iris (*"See you on stage, darling."*).
 
 
 <hr>
