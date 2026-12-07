@@ -70,6 +70,12 @@
     - **Existentialist Clown `(4, 14)`:** Asks *"What is... ...the 'ultimate' joke? What is the punchline of life?"*
     - **Car-Pool Jester `(7, 16)`:** *"Whew, that car sure was crowded. But, hey! At least the gas to get here was split eight ways."*
     - **Competitive Battle Joke Jester `(5, 18)` (`COLLECTED Turn 6805`):** Tells `Dexcon` (`Forewarn` -> `Pure Power` via `Skill Swap` onto `Meditite`) joke -> answer **`Yes`** -> gifts **`TM48 Skill Swap`**!
+    - **Other West Wing Students (`(4, 18)`, `(8, 19)`, `(10, 18)`):** Joke about synchronized clown-car honking and fitting twice as many clowns counting `Balluna` & `Balonceo` in PokéBalls.
+  - **East Wing Music Classroom (`x = 16..24, y = 13..19`, `Explored Turn 6808`):**
+    - Chalkboard `(18..21, 13)` (*"circus music theory. Marches, screamers, gallops"*), Songbook `(20, 16)` (*"op. 68 'Entrance of the Gladiators'"*), `Clown Trixie` `(19, 14)`, `Jester Stinky` `(23, 18)` at grand piano, and two singing `Balluna` `(21, 14)` & `(22, 15)`.
+  - **North Juggling Lecture Hall (`open archway (13..14, 11..13) -> y = 2..10`, `Entered Turn 6819`):**
+    - **`Willow` spotted in front row `(24, 4)` (`Turn 6821`)!**
+    - Stepping north from `(15, 10)` triggers **Juggler Jenkins & Jester Splitz**'s live juggling demonstration (`they juggle Iris at (21, 3)`!) followed immediately by a Multi-Trainer Double Battle (`2 + 2 = 4 Pokémon`: leads `Bomsheal` ♂ Lv40 [`Water / Fire`, Spaceworld '97 beta fire-juggling seal] + `Slurpuff` ♂ Lv40).
 
 
 <hr>
