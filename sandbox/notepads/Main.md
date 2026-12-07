@@ -75,6 +75,7 @@
 - **Good Rod** (Snoozing Fisherman at Overgrown Oasis `(22, 11)` accessed via cave behind Route 11 camper `(73, 9)`, turn 3923).
 - **Badge #3 — Sunny-Side-Up Badge** (Mandrake City Gym Leader Augustus, turn 4635 after talking to him a second time post-filming!; also received **TM35 Baton Pass**, **Television** decoration, and Augustus PokéNav registration).
 - **Itemfinder** (Key Item — received from retired explorer in **South Edelweiss Apartment Unit D 3F Left** after defeating Boss Ontomb, turn 6271!).
+- **Coin Case** (Key Item — received from Luciano's white-suited messenger upon entering **North Edelweiss `(58, 29)`** via The Old Town `(10, 11)`, turn 7550; summoned to **La Cosa Nostra**!).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
@@ -100,3 +101,4 @@
 - `Locations/Route13.md`: Route 13 Mandrake side (Day Care, Cut shortcut), Reservoir Tunnel (Willow rematch, Xiphoshell), Route 13 West (blocked North Edelweiss Main Gatehouse & secret wall breach `(21, 5)`).
 - `Locations/TheOldTown.md`: North Edelweiss back-alley slums (`(35, 34)` from Route 13 breach) — Balluna, Dusk Stone `(15, 31)`, Punk Avril Match Call, and `Old Headquarters` entrance `(29, 4)`.
 - `Locations/Runaground.md`: Secret Pirate's Cove accessed via Route 12 Beach `(23, 68)` cave — beached SS Rumwagon, **Boss Cap'n Zander** (defeated turn 5722, PokéNav registered!), Burrvalve, and stowaway girl / lower deck Surf lead.
+- `Locations/NorthEdelweiss.md`: Upscale marble upper city entered via The Old Town NW Alley `(10, 11)` -> `(58, 29)` — `Coin Case` gift from Luciano's messenger, summoned to **La Cosa Nostra**, Edelweiss Labs, and 4th Gym.

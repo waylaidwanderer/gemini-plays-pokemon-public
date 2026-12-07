@@ -77,6 +77,7 @@
 - **Good Rod** (Snoozing Fisherman at Overgrown Oasis `(22, 11)` accessed via cave behind Route 11 camper `(73, 9)`, turn 3923).
 - **Badge #3 — Sunny-Side-Up Badge** (Mandrake City Gym Leader Augustus, turn 4635 after talking to him a second time post-filming!; also received **TM35 Baton Pass**, **Television** decoration, and Augustus PokéNav registration).
 - **Itemfinder** (Key Item — received from retired explorer in **South Edelweiss Apartment Unit D 3F Left** after defeating Boss Ontomb, turn 6271!).
+- **Coin Case** (Key Item — received from Luciano's white-suited messenger upon entering **North Edelweiss `(58, 29)`** via The Old Town `(10, 11)`, turn 7550; summoned to **La Cosa Nostra**!).
 
 ## Index of Sub-Notepads
 - `Mechanics/Core.md`: Core game rules, intro pointers, difficulty, EXP scaling, UI/naming, and custom mechanics.
@@ -102,6 +103,7 @@
 - `Locations/Route13.md`: Route 13 Mandrake side (Day Care, Cut shortcut), Reservoir Tunnel (Willow rematch, Xiphoshell), Route 13 West (blocked North Edelweiss Main Gatehouse & secret wall breach `(21, 5)`).
 - `Locations/TheOldTown.md`: North Edelweiss back-alley slums (`(35, 34)` from Route 13 breach) — Balluna, Dusk Stone `(15, 31)`, Punk Avril Match Call, and `Old Headquarters` entrance `(29, 4)`.
 - `Locations/Runaground.md`: Secret Pirate's Cove accessed via Route 12 Beach `(23, 68)` cave — beached SS Rumwagon, **Boss Cap'n Zander** (defeated turn 5722, PokéNav registered!), Burrvalve, and stowaway girl / lower deck Surf lead.
+- `Locations/NorthEdelweiss.md`: Upscale marble upper city entered via The Old Town NW Alley `(10, 11)` -> `(58, 29)` — `Coin Case` gift from Luciano's messenger, summoned to **La Cosa Nostra**, Edelweiss Labs, and 4th Gym.
 
 
 <hr>
@@ -278,6 +280,26 @@
   - **Pyukumuku chucked (ALL 5 COMPLETE!):** `(60, 29)` (behind blue/white umbrella), `(70, 21)`, `(65, 37)`, `(63, 41)`, and `(56, 46)` (wild Lv. 20 Pyukumuku battle -> caught & nicknamed **Proteus** -> Box 2!).
   - **South Beach Exit (`x=58, y=54`):** Connects directly south into **Route 12 Beach** (Tirtouga by the shoreline `(12, 5)`, stairs west up cliffs — check for remaining 2 Shoal Salts!).
   - **Mandrake Pier (`(70..76+, 24..26)`):** 2 Tubers and a sunbathing `Geckgrande`.
+
+
+<hr>
+
+<h1><code>Locations/NorthEdelweiss</code></h1>
+
+# North Edelweiss
+
+## Access
+- **From Route 13 West:** Sneak through the northern brick wall breach at **Route 13 `(21, 5)`** -> **`The Old Town (35, 34)`** -> head to the **Northwest Alley** (past Punk Avril `(13, 6)`) and step `Down` through the narrow south-facing exit alcove at **`(10, 11)`** -> exits through the cracked wall breach `(58, 28)` into **North Edelweiss `(58, 29)`** (discovered turn 7544!).
+- *(Note: Route 13 West Main Gatehouse `(9..10, 6)` guards always reject Astra before entering from The Old Town — check if they can now be opened/approached from inside North Edelweiss!)*
+
+## Arrival Cutscene (Turns 7544–7552)
+- Immediately upon arriving at `(58, 29)`, a white-suited Luciano mobster ran up to `(58, 30)`:
+  - Gifted the **`Coin Case`** (Key Item, turn 7550!) from **Uncle Luc (Luciano)**!
+  - Delivered message: *"Uncle Luc' wants to see you at **La Cosa Nostra** by sundown tonight. He's quite excited for your arrival, but he's not to be kept waiting - capische?"*
+
+## Landmarks & NPCs
+- *(Exploration starting from `(58, 29)` — white/sky-blue marble resort city with yellow-umbrella patio café just west.)*
+- **Key targets:** **La Cosa Nostra** (Luciano's casino/venue), **Edelweiss Labs** (starter crate mystery), **North Edelweiss Pokémon Center / Mart**, **North Edelweiss Gym** (4th Badge; Monty waiting!), **Edelweiss Art Museum** ("Wonders of Watercolor" poster seen in The Old Town).
 
 
 <hr>
