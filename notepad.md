@@ -347,6 +347,7 @@
 - **East T3 Right `(52, 24)`:** Mom complains Fabrizia wants South Edelweiss kids in her new school. Roof **`(52, 22)`**: **ONE-TIME FREE MOVE TUTOR** (tapping fingers to breeze -> implies **`Metronome`** — **untouched/preserved!**).
 
 ## Optional Unchecked Cleanup
+- **Optional Dumpster Held-Item Vendor Clue (Gym Guide, turn 7972):** *"I met a freak in a dumpster uptown sellin' held items."* (Check **The Old Town NE Courtyard dumpster `(32..33, 5)`** later!)
 - `Itemfinder` not yet pinged outdoors; apt `(15, 35)` top roof row `(14..17, 32)`; North Gatehouse left NPCs `(2, 10) / (3, 5..6) / (9, 15)`.
 
 
