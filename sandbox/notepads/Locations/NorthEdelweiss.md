@@ -35,6 +35,11 @@
     - Q2 (Fear inspiring *The Scream*): **`Modern Anxiety`**.
     - Q3 (Moon phase *seen in* *Starry Night*): **`Waning Crescent`** (historically waning gibbous).
     - Passing triggered a cutscene where 2 Sand Bandits tried to steal the ukiyo-e print and 2 Luciano mobsters intervened; Fabrizia kicked all 4 out and opened the gold Gym archway **`(10, 1)`**! *(Gym Guide `(10, 10)` gave free `Fresh Water`; warns Fabrizia uses Water-types — pack both Electric & Grass, don't get cocky with just one!)*
+  - **Watercolor Studio Gym Chamber (entered at `(12, 20)` — Swimmers pop out of paint puddles along `y`!):**
+    - **#1 Blue Puddle `(9, 14)` — `Swimmer César` (DEFEATED turns 8005–8019):** `Poliwhirl ♀ Lv. 32` (`Bubble Beam`), `Hydroskito ♀ Lv. 31` (Water/Bug, Gen 7+ 80 BP `Leech Life`).
+    - **#2 Yellow Puddle `(15, 11)` — `Swimmer Penny` (DEFEATED turns 8021–8040, `+₽576` w/ Amulet Coin):** `Staryu Lv. 33` (`Psybeam, Brine`), `Carvanha ♂ Lv. 32` (`Swagger`), `Pyukumuku ♂ Lv. 32` (`Counter, Curse` — use special moves like `Chatter` to bypass `Counter`, and watch `Innards Out`!).
+    - **#3 Blue Puddle `(9, 8)`:** Unvisited ambush puddle straight ahead.
+    - *(UI note, turn 8030: Party screen uses a **2x3 grid** — left col = Slots 1/3/5, right col = Slots 2/4/6; soft level-cap scaling triggered `"Some received less than others!"` at Lv. 36 vs Lv. 32–33.)*
 - **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** LOCKED upon stepping onto `(45, 59)` (*"The door to the lab is locked. Looks like you need special authorization to get inside."* — verified turns 7898–7899!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
 
