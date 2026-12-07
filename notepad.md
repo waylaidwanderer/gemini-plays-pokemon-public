@@ -102,7 +102,10 @@
   - Top stairs `(39..40, 4..5)` -> upper diagonal stairs **`(37, 7) -> Left`** (`note: `(36, 8)` is railing; enter from `(37, 7)`) -> lower diagonal stairs **`(29, 10) -> Left`** (`enter via `(30, 9..10)`).
   - **Berry Patch `(23..26, 10)` (`Harvested Turns 7031–7032`):** Picked **`1x Chople Berry`** `(24, 10)` & **`1x Watmel Berry`** `(25, 10)`; bench elder at `(22, 13)`.
   - **`ENTER` Archway `(31..32, 17)`:** Leads south onto the wooden Cascade Boardwalk (`y = 20..28`).
-- **Main Boardwalk (`y = 20..28`):**
+- **Main Boardwalk (`x = 8..45, y = 20..29`):**
+  - **`GIFT ♥ SHOP` (`Doors (10..11, 24)`, `Explored Turns 7044–7048`):** Secret Base decoration shop (`Left clerk (3, 2)` sells rugs & cushions [`Retro Mat`, `Stardust Rug`, `Dive Rug`, `Combee Rug` ¥4,000; `Toxic/Eggy/Kotora/Swirl Cushion` ¥2,000]; `Right clerk (5, 2)` sells dolls [`Tangela/Teddiursa/Balluna/Kecleon/Yokozira/Wolfman/Snowtyv/Sootling Doll` ¥3,000]); blue balloon/water Pokémon outside `(12, 25)` stares at the `Poliwag` doll in the display window.
+  - **Pink `Poliwhirl` Street Performer `(15, 26)` (`Turns 7050–7052`):** Shows off a dazzling pink `Poliwhirl` `(15, 27)` for boardwalk crowd `(13..17, 28..29)` (`close with `B` to skip optional donation`); sightseeing binoculars along south railing at `(10, 29)` & `(24, 29)`.
+  - **`BIG JOHN'S` Boardwalk Shop (`Doors (17..18, 24)`, `Explored Turns 7038–7055`):** Cascade City's Poké Mart (`PokéBall` ¥200, `Great Ball` ¥600, `Ultra Ball` ¥1,200, `Fresh Water` ¥500, `Super Potion` ¥700, `Hyper Potion` ¥1,500, `Revive` ¥2,000, `Full Heal` ¥800, `Super Repel` ¥500, `Poké Doll` ¥1,000).
   - **`FUNCADE` (`Doors (24, 24) & (26, 24)`):** Boardwalk Arcade / Game Corner (`to explore`).
   - **Big Top Circus Tent (`x = 36+, y = 20..25`):** **Rival `Willow` stands outside at `(35, 25)`** (`boy `(34, 22)` + `Togepi` `(34, 23)` nearby)!
 
