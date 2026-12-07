@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` prize money; swapped onto `Electra` over `Magnet` on Turn 5743 for `Route 14` trainer payouts — re-equip `Magnet` before major Boss/Gym battles!)
-- **Stats (Lv41 `Galvantula`, Verified Turns 6481 & 6487 — skipped `Agility` Lv41):** HP 116/116 | Atk 76 | Def 63 | SpA 90 | SpD 66 | Spe 105
+- **Stats (Lv42 `Galvantula`, Verified Turn 6665 — skipped `Agility` Lv41):** HP 119/119 | Atk 77 | Def 65 | SpA 93 | SpD 68 | Spe 108
 - **Current Moves (FULL 4 SLOTS — `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
