@@ -589,7 +589,10 @@
 - **Story Aftermath:** Throughout the fight, text noted `"Monty's Pokémon look weary."` After losing, Monty spiraled angrily, accused us of using Willow's "dirty tricks," snapped at Willow for tormenting him & hanging out with us, scoffed at returning starters to Edelweiss Labs, and stormed north declaring he'll take his buddy to the top. Willow praised how we handled it, held off on battling us, and headed north (`"Seeya. Dork."`).
 
 ## Clues & Landmarks
+- **Region Map Layout (Turn 8528):** Route 14 heads straight **North** across the channel to a major **North Athanto hub town** (4-way junction: W to snowy forest, N to snowy lake town, E to central forest/volcano), with a small **East branch** mid-bay to a coastal island/town (`Watercress Port` — has Contest Hall per Schoolhouse!). *(Note: Mandrake City also leads East via Surf to **Old Bay Island**!)*
 - **North Edelweiss Apt `(24, 35)` Clue:** Fire-type Pokémon appear in **hot water on Route 14 at night**!
+- **Dive Spots:** Dark deep-water rectangle at `(15..20, 47..51)` right outside entry shoreline `(18, 54)`.
+- **Wild Encounters (Surf):** `Fincer ♂ Lv. 31` (fencing swordfish, green-finned variant; OHKO'd by Shellie `Mud Bomb`, turn 8525!).
 - Entry gate signpost at `(16, 61)`; two mushroom sprites at NW & NE near `(18, 59)` (check whether pickups or decorative).
 - *(Mechanics verified turns 8467–8474: Teaching a TM/HM skips `"already knows 4 moves"` and jumps straight to the 4-move summary screen on the **1st `A`** — pause after 1 `A`! Overwriting a move copies current PP [Surf started 10/15 from Muddy Water's 10/10]. Route 14 has shimmering water/animated flowers so skip early `[THINKING]` filmstrip parts.)*
 
