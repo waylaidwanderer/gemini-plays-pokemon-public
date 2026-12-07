@@ -28,8 +28,13 @@
     - Both the Museum/Gym AND **Edelweiss Labs** require Fabrizia: she says you need city official permission for Edelweiss Labs (*"which I only award to my art students and to Trainers with my Gym Badge"*).
     - **Why Gym is closed:** Fabrizia opened the **North Edelweiss Schoolhouse `(51, 58)`** for BOTH North & South Edelweiss kids, and the Southside guards agreed to make an exception for the kids, but **the Northside stair guards won't budge** (she slipped: *"My fath-- I mean... The stair guards won't listen to me."*!).
     - **Task:** *"If you found a way to convince them, we could finally open the school. Until then, I'm afraid I can't accept any Gym battles."*
-    - **Capo Frankie & Capo Fripp (`(34..35, 64)`, DEFEATED Turns 7917–7956, `+₽4,464` w/ Amulet Coin!):** Double battle — `Crookyrie ♂ Lv. 30` (Dark/Flying evolved Ravond, `Thief`), `Acolith ♀ Lv. 30` (Flying/Ground), `Goostrike ♂ Lv. 31` (Dark/Normal evolved Gooslett, `Covet, Crunch`, 4x weak to Fighting — OHKO'd by Ares `Brick Break`!), `Xiphoshell ♀ Lv. 31` (Water/Fighting, `Detect`, Super Potion). Surrendered: *"Alright! I get it! We'll let the kids go to the stupid little school."*
+    - **Capo Frankie & Capo Fripp (`(34..35, 64)`, DEFEATED Turns 7917–7956, `+₽4,464` w/ Amulet Coin!):** Double battle — `Crookyrie ♂ Lv. 30` (Dark/Flying evolved Ravond, `Thief`), `Acolith ♀ Lv. 30` (Flying/Ground), `Goostrike ♂ Lv. 31` (Dark/Normal evolved Gooslett, `Covet, Crunch`, 4x weak to Fighting — OHKO'd by Ares `Brick Break`!), `Xiphoshell ♀ Lv. 31` (Water/Fighting, `Detect`, Super Potion). Surrendered -> South Stairs OPEN + Fabrizia unlocked Museum Gym!
       - *Doubles target note (turns 7936–7940):* Single-target default is top-right foe; `Left` switches to left foe; `Right` moves to ally! Cursor remembers last-targeted slot.
+  - **Museum Art Quiz (`(8, 2)` terminal — PASSED 3/3 Turns 7982–7993!):**
+    - Q1 (Nihon 17th–19th c. style): **`Ukiyo-e`** (Johto Mt. Silver woodblock print).
+    - Q2 (Fear inspiring *The Scream*): **`Modern Anxiety`**.
+    - Q3 (Moon phase *seen in* *Starry Night*): **`Waning Crescent`** (historically waning gibbous).
+    - Passing triggered a cutscene where 2 Sand Bandits tried to steal the ukiyo-e print and 2 Luciano mobsters intervened; Fabrizia kicked all 4 out and opened the gold Gym archway **`(10, 1)`**! *(Gym Guide `(10, 10)` gave free `Fresh Water`; warns Fabrizia uses Water-types — pack both Electric & Grass, don't get cocky with just one!)*
 - **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** LOCKED upon stepping onto `(45, 59)` (*"The door to the lab is locked. Looks like you need special authorization to get inside."* — verified turns 7898–7899!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
 
