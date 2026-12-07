@@ -42,9 +42,12 @@
 
 ## Wormwood Borough (`West Connection: Route 16 (59+, 22) <-> Wormwood Borough (0, 22)`, `Entered Turn 6546`)
 - **Town Sign `(16, 17)`:** *"- Wormwood Borough - An independent community!"*
-- **Outdoor Kiln & Truffle Hunter `(18..20, 15..18)`:**
+- **Otto's Camp & Truffle Hunter `(18..21, 15..18)` (`Outdoor Heal, Respawn Point, & Holistics Mart`):**
+  - **Otto `(20, 18)` (`Rest / Holistics / Advice`, `Rested Turn 6560`):**
+    - **`Rest`:** Free full-party heal + sets `Wormwood Borough` respawn point!
+    - **`Holistics` Shop:** `Energy Powder ¥900`, `Energy Root ¥1,700`, `Heal Powder ¥1,000`, **`Mental Herb ¥100`**, **`White Herb ¥100`**, **`Power Herb ¥200`**, `Stick ¥200`, `Kelpsy Berry ¥500`, `Qualot Berry ¥500`, `Rabuta Berry ¥500`.
+    - **`Advice`:** Explains `Wormwood Borough` is an independent Trainer commune with **no Gym**, and warns Iris to stay safe heading Northways.
   - **Slurpuff Lady `(18, 15)` (`with Slurpuff (19, 15)`):** Gifts **`1x Tiny Mushroom`** (`COLLECTED Turn 6551`) and hints at *"a berry tart made with fresh truffles"*.
-  - **Elderly Vendor `(20, 18)`** (`with clay oven `(18..19, 16..17)`, green apparatus `(20, 16..17)`, and Pokémon `(21, 17)`).
 - **`Double Battles Club` `(19, 10)` & `Patchy` `(14, 12)`:**
   - **Signpost `(17, 12)`:** *"Double Battles Club — Duke it out 2-on-2"*
   - **`Patchy` `(14, 12)` (`Elite-Four-Tier Superboss Questline`, `Accepted Turn 6554–6558`):**
