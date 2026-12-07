@@ -759,7 +759,7 @@
 
 ## East Route 16 (`West Connection: Wormwood Borough (35, 19) <-> East Route 16 (0, 17)`, `Entered Turn 6693`)
 - **Wild Pokémon (`East Route 16`):**
-  - **`Tangela`** ♀ `Lv37` (`Grass`, encountered at `(10, 16)` on `Turn 6694`; observed move: `Giga Drain`).
+  - **`#224 Tangela`** (`Grass` — Vine Pokémon, `Lv37`, caught **`Medusa`** ♀ at `(10, 16)` on `Turns 6694–6711`; observed move: `Giga Drain`).
 
 
 <hr>
@@ -1439,6 +1439,7 @@
 - **Charybdis — Swalot (♀, Lv31, `#078` Poison Bag Pokémon):** **`Poison`** (`5'07"`, `176.4 lbs.`, placed in `Box 2`; PokéDex: *"Nearly the entirety of Swalot's body is one giant stomach. Without any additional organs to aid digestion, it persists off decaying bio-gases."*; caught in a `Great Ball` after `Thunder Wave` + `Signal Beam` on `Route 16 (27, 6)` on Turns 6167–6181; observed moves: `Stockpile`, `Swallow`, `Spit Up`).
 - **Curare — Croagunk (♀, Lv30, `#218` Toxic Mouth Pokémon):** **`Fighting / Poison`** (`2'04"`, `50.7 lbs.`, charcoal-and-orange variant, placed in `Box 2`; PokéDex: *"Croagunk have shown a willingness to work with humans, trading their potent poison to scientists for berries. This poison is used to make antidotes."*; caught first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` on `Route 16 (33, 6)` on Turns 6182–6191; observed move: `Revenge` / physical attack).
 - **Titania — Aromatisse (♀, Lv35, `#058` Fragrance Pokémon):** **`Fairy`** (`2'07"`, `34.2 lbs.`, placed in `Box 2`; PokéDex: *"Despite its cuddly appearance, the compound-mixing properties of this Pokémon made it a top choice in chemical warfare."*; summoned via the Ceremonial Fairy Ring dance at `Fairy Ring Glade (18, 8)` & caught in a `Premier Ball` after `Thunder Wave` + `Signal Beam` on Turns 6208–6228; observed move: `Disarming Voice`).
+- **Medusa — Tangela (♀, Lv37, `#224` Vine Pokémon):** **`Grass`** (`3'03"`, `77.2 lbs.`, placed in `Box 2`; PokéDex: *"The true face of a Tangela is obscured by the endlessly growing vines that cover its body. It's said that trying to uncover one's face can lead to a curse."*; caught in a `PokéBall` after `Thunder Wave` + `3x Magical Leaf` on `East Route 16 (10, 16)` on Turns 6694–6711; observed moves: `Giga Drain`, grass/powder status move).
 
 
 

@@ -73,4 +73,4 @@
 
 ## East Route 16 (`West Connection: Wormwood Borough (35, 19) <-> East Route 16 (0, 17)`, `Entered Turn 6693`)
 - **Wild Pokémon (`East Route 16`):**
-  - **`Tangela`** ♀ `Lv37` (`Grass`, encountered at `(10, 16)` on `Turn 6694`; observed move: `Giga Drain`).
+  - **`#224 Tangela`** (`Grass` — Vine Pokémon, `Lv37`, caught **`Medusa`** ♀ at `(10, 16)` on `Turns 6694–6711`; observed move: `Giga Drain`).
