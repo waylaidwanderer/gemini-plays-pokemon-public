@@ -59,3 +59,5 @@
 - **East Cabin `(27, 17)` — `Scientists Adam & Beaker` (`Registered on PokéNav Turn 6581`):**
   - Independent conservationists investigating falling swamp birth-rates and empty nests (`cf. Route 16 Woven Nests at (20..21, 4) & (38..39, 4)`).
   - **Quest:** Call **`Scientists Adam & Beaker`** on the PokéNav whenever we find a **nest with a Pokémon Egg in it** for a reward!
+  - **Cabin Porch Exit Note (`Verified Turn 6584`):** Exiting a Wormwood cabin warps onto its elevated wooden porch (`e.g. (27, 18)` or `(12, 17)`), which is bounded on the sides by porch railings — always wait `"sleep 1500"` after exiting and press `Down` once to step off the porch onto the road before walking `Left`/`Right`!
+- **West Cabin `(12, 16)`:** Commune hangout cabin; trainers mention the **Double Battle and Trade Houses** and **ghost stories about the swamp East of Wormwood Borough**.
