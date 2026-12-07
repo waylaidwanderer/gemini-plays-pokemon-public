@@ -42,7 +42,9 @@
     - **Leader Podium `(12, 4)` — `Leader Fabrizia` (IN PROGRESS, 5 Pokémon, Single Battle!):**
       - Custom signature move **`Watercolor`**: special Water-type move with **high confusion chance** (`48 dmg` to Shellie in Rain, `56 dmg` from Optoad in Rain / `30` to 0.5x Water/Steel Caspian in Rain / `50` to Electra out of Rain).
       - `#1 Politoed ♀ Lv. 33` (teal variant, NOT Drizzle; holds **`Damp Rock`** for **8-turn Rain**! `Rain Dance, Watercolor` — switched out at ~43% HP after `-2` acc from `Mud Bomb`).
-      - `#2 Optoad ♀ Lv. 36` (purple multi-eyed toad in Ultra Ball; weak to Electric, resists Steel `0.5x`, slower than Caspian `78 Spe`, NO Swift Swim, bulky SpD, `Watercolor` used 7+ times).
+      - `#2 Optoad ♀ Lv. 36` (purple multi-eyed toad in Ultra Ball; **confirmed Water/Psychic** — ate **`Colbur Berry`** vs Ares's doubled `Payback`! Weak to Electric & Dark, resists Steel `0.5x`, slower than Caspian `78 Spe`, NO Swift Swim, bulky SpD, `Watercolor` — DEFEATED turn 8082, `894 EXP`).
+      - `#3 Hirameken ♂ Lv. 33` (ninja flatfish; **`W. Shuriken`** +1 priority multi-hit 2–5x, **NOT** Skill Link, `Detect`; neutral to Ground `Mud Bomb` ~54%).
+    - *(Mechanics verified turns 8086–8099: `Fresh Water` = `+50 HP`, `Super Potion` = `+60 HP` (Gen 7+), `Recover` = `5 PP` (Gen 9), battle action & move cursors reset to `(0,0)` on switch-in.)*
     - *(UI & battle notes, turns 8030–8059: Party screen uses a **2x3 grid** — left col = Slots 1/3/5, right col = Slots 2/4/6; soft level-cap scaling triggered `"Some received less than others!"` at Lv. 36–37 vs Lv. 32–33; `Pyukumuku` confusion self-KO bypasses `Innards Out`; in-battle auto-advancing status/end-of-turn text ticks during `[THINKING]`.)*
 - **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** LOCKED upon stepping onto `(45, 59)` (*"The door to the lab is locked. Looks like you need special authorization to get inside."* — verified turns 7898–7899!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
