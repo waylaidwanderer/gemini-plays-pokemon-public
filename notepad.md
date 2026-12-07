@@ -289,7 +289,7 @@
 # North Edelweiss
 
 ## Access & City Exits
-- **Old Town Wall Breach (`(58, 28)`, step `Up` from `(58, 29)`):** OPEN. Primary entry via Route 13 `(21, 5)` -> `The Old Town (35, 34)` -> NW Alley south exit alcove `(10, 11)` -> `North Edelweiss (58, 29)` (discovered turn 7544!).
+- **Old Town Wall Breach (`(58, 28)`, step `Up` from `(58, 29)` via ground-level east alley `x=57` right behind PC `(53, 47)`!):** OPEN. Primary entry via Route 13 `(21, 5)` -> `The Old Town (35, 34)` -> NW Alley south exit alcove `(10, 11)` -> `North Edelweiss (58, 29)` (discovered turn 7544!).
 - **East Gatehouse (`(59, 49)`):** Enters Route 13 West Main Gatehouse interior at `(1, 26)` (flanked by 2 Luciano mobsters at `(1, 25)` & `(1, 27)` keeping tight security; Route 13 West side guards reject non-tourists).
 - **South Stairs (`(34..35, 65+)` to South Edelweiss):** **OPEN!** *(Previously blocked by Capo Frankie & Capo Fripp at `(34..35, 64)`; defeated in a Double Battle on turns 7917–7956 for Fabrizia's schoolhouse quest -> both ran off!)*
 - **North Gatehouse (`(32..37, 28)`):** OPEN! Warps to Gatehouse `(6, 19)` -> north exit `(6, 1)` -> **Route 14 & Bay of Athanto `(18, 68)`**. Right receptionist `(9, 10)`: hints Surf reaches **Watercress Port** across the bay.
@@ -365,7 +365,7 @@
 - **East T3 Right `(52, 24)`:** Mom complains Fabrizia wants South Edelweiss kids in her new school. Roof **`(52, 22)`**: **ONE-TIME FREE MOVE TUTOR** (tapping fingers to breeze -> implies **`Metronome`** — **untouched/preserved!**).
 
 ## Optional Unchecked Cleanup
-- **Optional Dumpster Held-Item Vendor Clue (Gym Guide, turn 7972):** *"I met a freak in a dumpster uptown sellin' held items."* (Check **The Old Town NE Courtyard dumpster `(32..33, 5)`** later!)
+- ~~Optional Dumpster Held-Item Vendor Clue~~ -> **RESOLVED turn 8140!** Found inside **The Old Town NE Courtyard green dumpster `(32..33, 5)`** (see `Locations/TheOldTown.md`).
 - `Itemfinder` not yet pinged outdoors; apt `(15, 35)` top roof row `(14..17, 32)`; North Gatehouse left NPCs `(2, 10) / (3, 5..6) / (9, 15)`.
 
 
@@ -1102,7 +1102,7 @@
 - **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**. Locked doors at `(27, 19)` *(still locked post-Bug-Gang, turn 6945)* and `(23, 19)` *(locked, turn 7532)*.
 - **Northwest Alley (`(7..19, 6..21)`):** Guarded by **Punk Avril `(13, 6)`** (Match Call registered!). Locked doors at `(9, 5)` *(locked, turn 7540)* and `(17, 5)` *(locked, turn 7536)*; **Edelweiss Art Museum** poster at `(11..12, 5)` ("Wonders of Watercolor" benefiting the new Edelweiss School); **Edelweiss Labs Help Wanted** flyer at `(14, 5)` (sanitation worker, diving skills for Pyukumuku tank preferred).
   - **EXIT TO NORTH EDELWEISS (`(10, 11)`, discovered Turn 7544!):** Narrow south-facing recess at `x=10..11, y=10..11` (between black voids `x=9` and `x=12`, SW of Punk Avril `(13, 6)`). Stepping onto `(10, 11)` shows a green downward exit arrow; pressing **`Down`** exits through a cracked wall breach straight into **North Edelweiss `(58, 29)`** (wall breach north at `(58, 28)`)!
-- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (optional Bug Gang dungeon). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, dumpster `(32..33, 5)`, trash can `(34, 5)`.
+- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (optional Bug Gang dungeon). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, **Secret Dumpster Vendor `(32..33, 5)`** (verified turn 8140! *"I'm the garbage man who lives in a garbage can."* — sells `Smoke Ball ₽2,000`, `AdrenalineOrb ₽300`, `Cell Battery ₽2,000`, `Luminous Moss ₽2,000`, `Binding Band ₽2,000`, `Ring Target ₽2,000`), and trash can `(34, 5)`.
 
 ## Wild Encounters (The Old Town — Littered Pavement & Light-Gray Sidewalks)
 - **`Balluna` (#172, Fighting/Fairy — Bouncepad Pokémon):** Lv. 26 (`Low Kick, Bounce, Bibbidi Bop` [multi-hit Fairy]). Caught **`Artemis`** (`♀ Lv. 26`, teal/cyan color variant, Box 2, turn 5010).

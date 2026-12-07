@@ -1,7 +1,7 @@
 # North Edelweiss
 
 ## Access & City Exits
-- **Old Town Wall Breach (`(58, 28)`, step `Up` from `(58, 29)`):** OPEN. Primary entry via Route 13 `(21, 5)` -> `The Old Town (35, 34)` -> NW Alley south exit alcove `(10, 11)` -> `North Edelweiss (58, 29)` (discovered turn 7544!).
+- **Old Town Wall Breach (`(58, 28)`, step `Up` from `(58, 29)` via ground-level east alley `x=57` right behind PC `(53, 47)`!):** OPEN. Primary entry via Route 13 `(21, 5)` -> `The Old Town (35, 34)` -> NW Alley south exit alcove `(10, 11)` -> `North Edelweiss (58, 29)` (discovered turn 7544!).
 - **East Gatehouse (`(59, 49)`):** Enters Route 13 West Main Gatehouse interior at `(1, 26)` (flanked by 2 Luciano mobsters at `(1, 25)` & `(1, 27)` keeping tight security; Route 13 West side guards reject non-tourists).
 - **South Stairs (`(34..35, 65+)` to South Edelweiss):** **OPEN!** *(Previously blocked by Capo Frankie & Capo Fripp at `(34..35, 64)`; defeated in a Double Battle on turns 7917–7956 for Fabrizia's schoolhouse quest -> both ran off!)*
 - **North Gatehouse (`(32..37, 28)`):** OPEN! Warps to Gatehouse `(6, 19)` -> north exit `(6, 1)` -> **Route 14 & Bay of Athanto `(18, 68)`**. Right receptionist `(9, 10)`: hints Surf reaches **Watercress Port** across the bay.
@@ -77,5 +77,5 @@
 - **East T3 Right `(52, 24)`:** Mom complains Fabrizia wants South Edelweiss kids in her new school. Roof **`(52, 22)`**: **ONE-TIME FREE MOVE TUTOR** (tapping fingers to breeze -> implies **`Metronome`** — **untouched/preserved!**).
 
 ## Optional Unchecked Cleanup
-- **Optional Dumpster Held-Item Vendor Clue (Gym Guide, turn 7972):** *"I met a freak in a dumpster uptown sellin' held items."* (Check **The Old Town NE Courtyard dumpster `(32..33, 5)`** later!)
+- ~~Optional Dumpster Held-Item Vendor Clue~~ -> **RESOLVED turn 8140!** Found inside **The Old Town NE Courtyard green dumpster `(32..33, 5)`** (see `Locations/TheOldTown.md`).
 - `Itemfinder` not yet pinged outdoors; apt `(15, 35)` top roof row `(14..17, 32)`; North Gatehouse left NPCs `(2, 10) / (3, 5..6) / (9, 15)`.
