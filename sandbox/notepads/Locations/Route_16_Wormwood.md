@@ -72,5 +72,7 @@
   - **Proprietor `(8, 3)`:** Explains new Trainers arrive daily to make trades (`observed rotating traders on Turn 6650–6651`: Old Man `(6, 6)` offering `Monsmoke` for `Scaypalm`; Blonde Girl `(3, 6)` offering `Pinsir` for `Gligar`).
 
 ## East Route 16 (`West Connection: Wormwood Borough (35, 19) <-> East Route 16 (0, 17)`, `Entered Turn 6693`)
+- **Rusted Payphone `(14, 15)` (`Called Turn 6713–6717`, `¥50`):** Mom grabs the phone from Big Bro (`asks about Monty, evaluates PokéDex at 152 Seen / 62 Caught, and offers save prompt`).
+- **Bog Water Crossing (`Launched Surf at (22, 15) -> (23, 15)`, `Turn 6720`):** Southern land branch ends at `(18, 20)`; main route proceeds via `HM03 Surf` onto the eastern bog channel `(23, 15)` heading north around reeds `(25..30, 11..16)`.
 - **Wild Pokémon (`East Route 16`):**
   - **`#224 Tangela`** (`Grass` — Vine Pokémon, `Lv37`, caught **`Medusa`** ♀ at `(10, 16)` on `Turns 6694–6711`; observed move: `Giga Drain`).
