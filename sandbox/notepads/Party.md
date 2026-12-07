@@ -25,7 +25,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv39 `Xiphoshell`, Verified Turn 6769 — skipped `Taunt` Lv35):** HP 105/105 | Atk 104 | Def 119 | SpA 66 | SpD 74 | Spe 45
+- **Stats (Lv40 `Xiphoshell`, Verified Turn 6832 — skipped `Taunt` Lv35):** HP 108/108 | Atk 106 | Def 122 | SpA 68 | SpD 75 | Spe 47
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -39,8 +39,8 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv41 `Serenight`, Verified Turn 6678):** HP 119/119 | Atk 51 | Def 76 | SpA 105 | SpD 75 | Spe 80
-- **Current Moves (FULL 4 SLOTS — `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
+- **Stats (Lv42 `Serenight`, Verified Turn 6833 — skipped `Powder` Lv42):** HP 122/122 | Atk 53 | Def 78 | SpA 108 | SpD 77 | Spe 82
+- **Current Moves (FULL 4 SLOTS — `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
   - `Bug Buzz` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv38 on Turn 6104 over `Signal Beam`!)
@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` prize money; swapped onto `Electra` over `Magnet` on Turn 5743 for `Route 14` trainer payouts — re-equip `Magnet` before major Boss/Gym battles!)
-- **Stats (Lv42 `Galvantula`, Verified Turn 6665 — skipped `Agility` Lv41):** HP 119/119 | Atk 77 | Def 65 | SpA 93 | SpD 68 | Spe 108
+- **Stats (Lv43 `Galvantula`, Verified Turn 6830 — skipped `Agility` Lv41):** HP 121/121 | Atk 79 | Def 66 | SpA 95 | SpD 69 | Spe 110
 - **Current Moves (FULL 4 SLOTS — `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv41 `Acolith`, Verified Turn 6775):** HP 131/131 | Atk 62 | Def 87 | SpA 82 | SpD 90 | Spe 69
+- **Stats (Lv42 `Acolith`, Verified Turn 6846):** HP 134/134 | Atk 64 | Def 89 | SpA 84 | SpD 92 | Spe 71
 - **Current Moves (FULL 4 SLOTS — `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `82 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
