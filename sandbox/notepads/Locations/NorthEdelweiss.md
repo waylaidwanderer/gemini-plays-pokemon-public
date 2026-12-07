@@ -20,7 +20,7 @@
 ## Major Story Buildings
 - **`La Cosa Nostra` (`(27, 46)`, doormat `(27, 47)` -> interior `(36, 35)`):** Luciano's upscale Italian restaurant, jazz club & VIP parlor!
   - **VIP Poker Booth (`(10, 12)` via west hallway `y=24` -> north `x=6`):** Met **Boss Luciano** (registered in **PokéNav Match Call**, turn 7887!). Accepted optional mob sidequest chain (*"won't progress your quest for the Pokémon League — you work for us on your own time"*):
-    - **Job #1 ("The Seasoning"):** Visit famous chef **Augustus** in **Mandrake City** and ask for **`"the seasoning"`**, then bring it back to Luciano (`"Don't return to me empty-handed."`).
+    - **Job #1 ("The Seasoning" / "Chili Job"):** Visit famous chef **Augustus** (in **Speedwell** if today is harvest! — mobster stepped out outside `(27, 48)` on turns 7894–7896: *"especially after what happened to the last guy. If today is harvest, he's probably in Speedwell. Can't grow somethin' like that in Mandrake. See if you can take the staircase to South Edelweiss to get to Speedwell. Oh. And pack gloves."*) and ask for **`"the seasoning"`**, then return to Luciano. *(Also check South Stairs `(34..35, 64)` — may now be unlocked!)*
   - **Playing-Card Backroom Archway (`(6, 11)`):** Blocked by white-suited bouncer `(5, 12)` (*"for Uncle Luc's eyes only!"* — likely unlocks via Luciano's jobs).
   - *(Note: Far-west hallway `(0, 25)` is a closed dead end; check NE bar/slot machines/jazz band too!)*
 - **North Edelweiss Pokémon Gym & Museum of the Arts (`(22, 56)`, pillar `(19, 58..59)`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* (Water-type Gym #4; classical glass-roofed building in SW).
