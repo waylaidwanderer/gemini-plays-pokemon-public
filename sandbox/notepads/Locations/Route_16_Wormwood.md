@@ -50,6 +50,10 @@
   - **Slurpuff Lady `(18, 15)` (`with Slurpuff (19, 15)`):** Gifts **`1x Tiny Mushroom`** (`COLLECTED Turn 6551`) and hints at *"a berry tart made with fresh truffles"*.
 - **`Double Battles Club` `(19, 10)` & `Patchy` `(14, 12)`:**
   - **Signpost `(17, 12)`:** *"Double Battles Club — Duke it out 2-on-2"*
+  - **Interior (`(19, 10) <-> (7..8, 13)`):** Proprietor `(11, 9)` explains Orre-style 2-on-2 battles with fresh trainers arriving daily; 4 trainers stand on the court (`(5, 4)`, `(5, 6)`, `(10, 4)`, `(10, 6)`):
+    - **`Kindler Carlos` `(10, 6)` (`Double Battle`, `4 Pokémon`):**
+      1. `Magcargo` ♂ Lv40 (`Fire / Rock`, `Lava Plume`, `AncientPower`, `Flame Burst`) + `Poliwhirl` ♀ Lv40 (`Water`)
+      2. **`Uvbeard`** ♂ Lv40 (`Electric / Dragon` solar-panel bearded dragon Fakemon — Ability: **`Solar Power`**, `2x` weak to Ground, resists Water, `Sunny Day`, `DragonBreath`)
   - **`Patchy` `(14, 12)` (`Elite-Four-Tier Superboss Questline`, `Accepted Turn 6554–6558`):**
     - **Lead #1 (`Sunbleached Cliffs`):** Just east of `Wormwood Borough` lies **`Sunbleached Cliffs`** (`a local training hotspot near Cascade`). When the sun glares just right on the cliffside, trainers have seen the **apparition of a Masked Man**.
     - **CRITICAL LEVEL WARNING:** Patchy explicitly warns that these marks once held their own against **Athanto's Elite Four** (*"They WILL NOT hold back even slightly, and will NOT fight fairly at your Level. If you aren't completely prepared, you'll be crushed"*). Defer challenging the Masked Man apparition until League-ready endgame levels!
