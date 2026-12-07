@@ -1356,7 +1356,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
-- **Stats (Lv38 `Xiphoshell`, Verified Turn 6670 — skipped `Taunt` Lv35):** HP 102/102 | Atk 101 | Def 116 | SpA 64 | SpD 72 | Spe 44
+- **Stats (Lv39 `Xiphoshell`, Verified Turn 6769 — skipped `Taunt` Lv35):** HP 105/105 | Atk 104 | Def 119 | SpA 66 | SpD 74 | Spe 45
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
