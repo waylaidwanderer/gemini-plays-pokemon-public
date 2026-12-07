@@ -296,7 +296,7 @@
 - **Old Town Wall Breach (`(58, 28)`, step `Up` from `(58, 29)` via ground-level east alley `x=57` right behind PC `(53, 47)`!):** OPEN. Primary entry via Route 13 `(21, 5)` -> `The Old Town (35, 34)` -> NW Alley south exit alcove `(10, 11)` -> `North Edelweiss (58, 29)` (discovered turn 7544!).
 - **East Gatehouse (`(59, 49)`):** Enters Route 13 West Main Gatehouse interior at `(1, 26)` (flanked by 2 Luciano mobsters at `(1, 25)` & `(1, 27)` keeping tight security; Route 13 West side guards reject non-tourists).
 - **South Stairs (`(34..35, 65+)` to South Edelweiss):** **OPEN!** *(Previously blocked by Capo Frankie & Capo Fripp at `(34..35, 64)`; defeated in a Double Battle on turns 7917–7956 for Fabrizia's schoolhouse quest -> both ran off!)*
-- **North Gatehouse (`(32..37, 28)`):** OPEN! Warps to Gatehouse `(6, 19)` -> north exit `(6, 1)` -> **Route 14 & Bay of Athanto `(18, 68)`**. Right receptionist `(9, 10)`: hints Surf reaches **Watercress Port** across the bay.
+- **North Gatehouse (`(32..37, 28)` — GROUND LEVEL T1 straight north up Central Avenue via `x=37`, NOT upper terrace T3!):** OPEN! Warps to Gatehouse `(6..7, 19)` -> north exit `(6, 1)` -> **Route 14 & Bay of Athanto `(18, 68)`**. Right receptionist `(9, 10)`: hints Surf reaches **Watercress Port** across the bay.
 
 ## Arrival Cutscene (Turns 7544–7552)
 - Immediately upon arriving at `(58, 29)`, a white-suited Luciano mobster ran up to `(58, 30)`:
