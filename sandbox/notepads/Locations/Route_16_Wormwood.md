@@ -53,7 +53,7 @@
   - **Interior (`(19, 10) <-> (7..8, 13)`):** Proprietor `(11, 9)` explains Orre-style 2-on-2 battles with fresh trainers arriving daily; 4 trainers stand on the court (`(5, 4)`, `(5, 6)`, `(10, 4)`, `(10, 6)`):
     - **`Kindler Carlos` `(10, 6)` (`Double Battle`, `4 Pokémon`):**
       1. `Magcargo` ♂ Lv40 (`Fire / Rock`, `Lava Plume`, `AncientPower`, `Flame Burst`, `Rock Slide`) + `Poliwhirl` ♀ Lv40 (`Water`)
-      2. **`Uvbeard`** ♂ Lv40 (`Electric / Dragon` solar-panel bearded dragon Fakemon — Ability: **`Solar Power`**, `2x` weak to Ground, resists Water, `Sunny Day`, `DragonBreath`)
+      2. **`Uvbeard`** ♂ Lv40 (`Fire / Dragon` solar-panel bearded dragon Fakemon — Ability: **`Solar Power`**, resists Bug & Electric, `2x` weak to Ground, `Sunny Day`, `DragonBreath`, `Heat Wave`)
       3. `Lampent` ♂ Lv40 (`Ghost / Fire`, `Flame Burst`)
   - **`Patchy` `(14, 12)` (`Elite-Four-Tier Superboss Questline`, `Accepted Turn 6554–6558`):**
     - **Lead #1 (`Sunbleached Cliffs`):** Just east of `Wormwood Borough` lies **`Sunbleached Cliffs`** (`a local training hotspot near Cascade`). When the sun glares just right on the cliffside, trainers have seen the **apparition of a Masked Man**.
