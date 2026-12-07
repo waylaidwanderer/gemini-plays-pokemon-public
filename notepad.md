@@ -18,11 +18,11 @@
 - Met the **Edelweiss Labs Director** on 3F with **Willow** (turns 8246–8259): he let us, Willow, and missing **Monty** keep our starters, asked us to continue the Gym Challenge toward a rumored Gym Leader in **Wood Avens** (across the channel to **North Athanto**), and gifted **`HM03 Surf`** (turn 8256)! Willow ran off to search **Route 14** for Monty (wants a rematch if he's not there).
 
 ## Party
-- **Caspian** (Coppeshu ♂, #008, Lv. 36, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166; did NOT evolve at Lv. 36, likely Lv. 38–40! Holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats: HP 99, Atk 70, Def 61, SpA 57, SpD 62, Spe 82 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
-- **Shellie** (Gastrodon ♀, #161, Lv. 37, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats: HP 136, Atk 76, Def 69, SpA 83, SpD 74, Spe 47 | Moves: **Surf** (HM03, 90 BP 100% Acc 15 PP STAB Special Water — taught over Muddy Water, turn 8467!), Recover (**6/6 PP** via PP Up turn 8126!), Mud Bomb (STAB Ground!), AncientPower.
+- **Caspian** (Coppeshu ♂, #008, Lv. 37, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166; did NOT evolve at Lv. 37, likely Lv. 38–40! Holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats (verified turn 8497): HP 102, Atk 72, Def 63, SpA 58, SpD 64, Spe 84 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
+- **Shellie** (Gastrodon ♀, #161, Lv. 38, Water/Ground — evolved from Shellos at Lv. 30, turn 4618! OT Shelly, holding Amulet Coin) — Nature: Wayfaring | Ability: Sticky Hold | Stats (verified turn 8480): HP 140, Atk 78, Def 71, SpA 85, SpD 76, Spe 49 | Moves: **Surf** (HM03, 90 BP 100% Acc 15 PP STAB Special Water — taught over Muddy Water, turn 8467!), Recover (**6/6 PP** via PP Up turn 8126!), Mud Bomb (STAB Ground!), AncientPower.
 - **Orpheus** (Acolith ♂, #016, Lv. 35, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884, holding Soft Sand) — Nature: Conniving | Ability: Unnerve | Stats: HP 115, Atk 62, Def 74, SpA 75, SpD 79, Spe 59 (special-biased bulky!) | Moves: Dig, Double Kick, Chatter, Sing. *(Skipped Mirror Move Lv. 31, FeatherDance Lv. 32, Gastro Acid Lv. 33.)*
 - **Ares** (Scrafty ♂, #051, Lv. 36, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Black Glasses**) — Ability: Moxie | Stats (verified turn 8203): HP 96, Atk 82, Def 97, SpA 49, SpD 91, Spe 56 | Moves: Feint Attack, Brick Break, **Jump Kick** (100 BP 95% Acc 10 PP STAB Fighting, 50% crash dmg on miss; learned Lv. 34 over Chip Away, turn 6309), Payback (50/100 BP STAB Dark!).
-- **Vulcan** (Growlithe ♂, #079, Lv. 34, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding **Silk Scarf** [swapped w/ SafetyGoggles turn 8157!]) — Nature: Knavish | Ability: Flash Fire | Stats (verified turn 8189): HP 92, Atk 62, Def 41, SpA 62, SpD 45, Spe 63 | Moves: **Flamethrower** (90 BP 15 PP STAB Special Fire, learned Lv. 34 over Flame Burst, turn 8189!), Fire Fang, **Retaliate** (70/140 BP Normal, learned Lv. 32 over Charm, turn 7953), Bite. *(READY FOR FIRE STONE -> Arcanine!)*
+- **Vulcan** (Growlithe ♂, #079, Lv. 35, Fire — evolved from Puddipup at Lv. 20, turn 2753, holding **Silk Scarf** [swapped w/ SafetyGoggles turn 8157!]) — Nature: Knavish | Ability: Flash Fire | Stats (verified turn 8490): HP 95, Atk 64, Def 42, SpA 64, SpD 46, Spe 65 | Moves: **Flamethrower** (90 BP 15 PP STAB Special Fire, learned Lv. 34 over Flame Burst, turn 8189!), Fire Fang, **Retaliate** (70/140 BP Normal, learned Lv. 32 over Charm, turn 7953), Bite. *(READY FOR FIRE STONE -> Arcanine!)*
 - **Electra** (Galvantula ♀, #020, Lv. 35, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! Holding **Shell Bell** [equipped turn 8234; `Persim Berry` permanently consumed in trainer battle vs Fabrizia!]) — Nature: Conspiratorial | Ability: CompoundEyes | Stats: HP 100, Atk 72, Def 54, SpA 80, SpD 52, Spe 89 (+20 HP EVs via 2x HP Up turns 8127–8128!) | Moves: Sticky Web, Thunder Wave, Electroweb, **Electro Ball** (learned Lv. 33 over Bug Bite, turn 7933 — combos with Sticky Web/T-Wave/Electroweb!).
 
 ## PC Box 1
@@ -107,7 +107,8 @@
 - `Locations/Route13.md`: Route 13 Mandrake side (Day Care, Cut shortcut), Reservoir Tunnel (Willow rematch, Xiphoshell), Route 13 West (blocked North Edelweiss Main Gatehouse & secret wall breach `(21, 5)`).
 - `Locations/TheOldTown.md`: North Edelweiss back-alley slums (`(35, 34)` from Route 13 breach) — Balluna, Dusk Stone `(15, 31)`, Punk Avril Match Call, and `Old Headquarters` entrance `(29, 4)`.
 - `Locations/Runaground.md`: Secret Pirate's Cove accessed via Route 12 Beach `(23, 68)` cave — beached SS Rumwagon, **Boss Cap'n Zander** (defeated turn 5722, PokéNav registered!), Burrvalve, and stowaway girl / lower deck Surf lead.
-- `Locations/NorthEdelweiss.md`: Upscale marble upper city entered via The Old Town NW Alley `(10, 11)` -> `(58, 29)` — `Coin Case` gift from Luciano's messenger, summoned to **La Cosa Nostra**, Edelweiss Labs, and 4th Gym.
+- `Locations/NorthEdelweiss.md`: Upscale marble upper city — `La Cosa Nostra`, Fabrizia's Gym #4 (Renaissance Badge), Edelweiss Labs (`HM03 Surf`, `TM42 Reflect Type`), Schoolhouse (cleared), and North Gatehouse (`x=37`).
+- `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
 
 
 <hr>
@@ -564,6 +565,32 @@
   - **Berries Pocket:** Has `Check Tag` above `Use`, so **`Give`** is just **`Right, A`** from `▶Use`!
 - **Vertical Staircase Step Count (Verified Turn 5437):** Crossing vertical stairs like Route 13 `(143, 25)` consumes 1 extra directional press compared to flat tiles (e.g. `(143, 23)` -> `(143, 28)` takes `Down 6`).
 - **Battle Send-Out Buffer Timing (Verified Turn 4760):** Pressing directional inputs too soon after sending out a Pokémon can swallow the first direction (e.g., `Right, Down, A` became `Down, A` -> Pokémon menu). Wait >=3000ms or stop after send-out to confirm menu cursor before selecting `Run` or moves.
+
+
+<hr>
+
+<h1><code>Locations/Route14</code></h1>
+
+# Route 14 & Bay of Athanto
+
+## Connections & Entry
+- **South:** North Gatehouse `(18, 68)` -> interior `(6, 1)` -> `(6, 19)` -> **North Edelweiss `(32..37, 28)`** (ground level T1, straight down Central Ave `x=37` to `y=49`, then `Right 16, Up 2` to PC `(53, 47)`!).
+- **North (Surf):** Bay of Athanto -> across channel to **Watercress Port** / **North Athanto** -> **Wood Avens** (rumored Gym #5!).
+
+## Rival Cutscene & Battle — `(18, 59)` (Turns 8469–8519)
+- Entered Route 14 to find **Willow** waiting for Monty; **Monty** rushed in showing off **4 Badges**, cut Willow in line, and battled us!
+- **`PKMN Trainer Monty` (DEFEATED Turn 8511, `+₽1,110` w/ Amulet Coin, 0 items used!):** Single Battle, 5 Pokémon, `2x Hyper Potion`:
+  1. `Barada ♂ Lv. 32` (Dark/Psychic, **`Bad Dreams`**, `Hypnosis, Dream Eater, Reflect, Confuse Ray` — `301 EXP`).
+  2. `Punxearth ♂ Lv. 37` (**final evolved `Marmroot`! Grass/Ground**, `<59 Spe`, `Leaf Blade, Shadow Sneak` — `1,268 EXP`).
+  3. `Cassowar ♂ Lv. 34` (**Flying**, **`Intimidate`**, **`Cell Battery`**, `>89 Spe`, `Drill Peck, Bulldoze` — `884 EXP`).
+  4. `Raitora ♂ Lv. 35` (**Electric** evolved `Kotora`, `Charge, Surf` — `895 EXP`).
+  5. `Loudred ♀ Lv. 35` (Normal, `Rock Smash` — `630 EXP`).
+- **Story Aftermath:** Throughout the fight, text noted `"Monty's Pokémon look weary."` After losing, Monty spiraled angrily, accused us of using Willow's "dirty tricks," snapped at Willow for tormenting him & hanging out with us, scoffed at returning starters to Edelweiss Labs, and stormed north declaring he'll take his buddy to the top. Willow praised how we handled it, held off on battling us, and headed north (`"Seeya. Dork."`).
+
+## Clues & Landmarks
+- **North Edelweiss Apt `(24, 35)` Clue:** Fire-type Pokémon appear in **hot water on Route 14 at night**!
+- Entry gate signpost at `(16, 61)`; two mushroom sprites at NW & NE near `(18, 59)` (check whether pickups or decorative).
+- *(Mechanics verified turns 8467–8474: Teaching a TM/HM skips `"already knows 4 moves"` and jumps straight to the 4-move summary screen on the **1st `A`** — pause after 1 `A`! Overwriting a move copies current PP [Surf started 10/15 from Muddy Water's 10/10]. Route 14 has shimmering water/animated flowers so skip early `[THINKING]` filmstrip parts.)*
 
 
 <hr>
