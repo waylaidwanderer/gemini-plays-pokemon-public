@@ -790,6 +790,7 @@
     - Leads: `Carvanha ♀ Lv. 25` (Water/Dark) + `Pupole ♂ Lv. 25` (Water eyeball tadpole; froze Shellie!). Both **OHKO'd** by Electra STAB spread `Electroweb`!
     - Backline: `Mankey ♂ Lv. 24` (Port), `Boombomb Lv. 26` (Zander, Fire/Steel, Sturdy), `Poliwhirl ♀ Lv. 27` (Zander ace, `Mud Shot`).
     - **Rewards:** Registers **`SS Rumwagon Zander`** in **PokéNav**!
+  - **Match Call Lore (Turns 7362–7365):** Zander jokes about rough waves/rum and adds: *"I also saw a girl with a bag of incense on the lower deck... But whenever I go to look for her, she up and disappears!"* (Stowaway is likely an Incense vendor on the lower deck.)
 - **Future Revisit (with Surf):** Lower beach surrounding the ship `(21..25, 30..36)` and stern cabin doors `(29, 30)` / `(31, 30)` (pirate at `(30, 31)`, stowaway girl lead) appear separated by cliffs/water and likely reachable via **Surf** (or south Route 12 Beach — check `y=73+` on the way back!).
 
 
@@ -1039,6 +1040,7 @@
     3. `Sinisign ♀ Lv. 30` (Poison/Dark) — caught in `Sticky Web`, OHKO'd by `+1` Shellie `Mud Bomb`.
     4. `Mayflyro ♀ Lv. 31` (Scaypalm evo, Bug/Fire; `Lava Plume` [likely Tinted Lens!], `Air Slash`; Head uses `X Sp. Atk` when it stays in) — OHKO'd by `+1` Shellie 4x SE `AncientPower`!
   - **Rewards & Lore:** Gives **`TM21 (Swagger)`**, **inducts Astra into the Bug Gang**, and registers **Bug Punk Head in the PokéNav**! Mentions he got TM21 from *"a masked 'hero...' Well, he wasn't a Gym Leader either. Maybe looking for fortune off the beaten path will lead you to greater things than just our lousy Gym Leaders... Maybe you'll meet him, too..."*
+  - **Match Call Lore (Turns 7349–7353):** Head confirms Old Headquarters *"used to belong to Luciano's Family. When their operation was small, they ran a caterers and bar in the back. I don't mess with those guys. Too much trouble."*
 
 
 <hr>

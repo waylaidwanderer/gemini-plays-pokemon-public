@@ -21,4 +21,5 @@
     - Leads: `Carvanha ♀ Lv. 25` (Water/Dark) + `Pupole ♂ Lv. 25` (Water eyeball tadpole; froze Shellie!). Both **OHKO'd** by Electra STAB spread `Electroweb`!
     - Backline: `Mankey ♂ Lv. 24` (Port), `Boombomb Lv. 26` (Zander, Fire/Steel, Sturdy), `Poliwhirl ♀ Lv. 27` (Zander ace, `Mud Shot`).
     - **Rewards:** Registers **`SS Rumwagon Zander`** in **PokéNav**!
+  - **Match Call Lore (Turns 7362–7365):** Zander jokes about rough waves/rum and adds: *"I also saw a girl with a bag of incense on the lower deck... But whenever I go to look for her, she up and disappears!"* (Stowaway is likely an Incense vendor on the lower deck.)
 - **Future Revisit (with Surf):** Lower beach surrounding the ship `(21..25, 30..36)` and stern cabin doors `(29, 30)` / `(31, 30)` (pirate at `(30, 31)`, stowaway girl lead) appear separated by cliffs/water and likely reachable via **Surf** (or south Route 12 Beach — check `y=73+` on the way back!).
