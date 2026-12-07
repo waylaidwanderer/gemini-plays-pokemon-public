@@ -242,7 +242,7 @@
 - **Landscaping Crew Blue House (`(31, 24)`, south of Dept Store):** Boss `(6, 3)` is a **Fury Cutter Move Tutor**.
 - **West Mandrake Blue House (`(9, 34)`, west of Socialite Society):** Pogotropica Cafe part-timer gifts free **`Casteliacone`**!
 - **Southwest Mandrake Blue House (`(9, 42)`, west of Post Office):** Capital fund manager who works in North Edelweiss gifts free **`Star Piece`**!
-- **Battle Chalét (`(29, 32)`, sign `(32, 32)`):** Red-roofed Battle Frontier pop-up facility offering the optional **Rental Swap Tournament** (Battle Factory style).
+- **Battle Chalét (`(29, 32)`, sign `(32, 32)`):** Red-roofed Battle Frontier pop-up facility offering the optional **Rental Swap Tournament** (Lv. 30 rentals, 3 wins = "fine prize"). **Wandering old man `(0..1, 5..6)` gifts FREE `TM31 (Entrainment)`** (collected turns 7002–7020!). All 4 lobby NPCs checked (no North Edelweiss clue).
 - **Pokémon Socialite Society Meeting Hall (`(17, 34)`, sign `(19, 34)`):**
   - Elderly lady `(6, 2)`: **Effort Ribbon** giver (checks EVs).
   - Purple-haired Chairwoman `(4, 5)`: **Friendship Rater**.
@@ -251,7 +251,7 @@
   - **1F - Lobby:** Receptionist, directory, Elevator `(6, 1)` (1F–4F), Stairs `(9, 2)`.
   - **2F - Trainer's Goods:** Upper clerk `(3, 9)` sells PokéBall (`₽200`), Great Ball (`₽600`), Potion/Super Potion, status heals, Full Heal (`₽800`), Repel/Super Repel (`₽500`). Lower clerk `(3, 10)` sells X-Items AND **discounted EV Vitamins (`Protein, Iron, Carbos, Calcium` for only `₽1,000` each!)**.
   - **3F - Entertainment:** Video game clerk `(12, 10)` gives **FREE `TM19 (Counter)`** after declining his 3 pre-order pitches! Lower clerk `(13, 12)` notes TMs are no longer sold commercially ("find old TM discs laying around in caves").
-  - **4F - Furniture:** Secret Base furniture; left stairs `(3, 2)` lead up to 5F.
+  - **4F - Furniture:** Secret Base furniture; left stairs `(3, 2)` lead up to 5F. Poster `(11, 5)` promotes `TM43: Secret Power`; **Johnny `(12, 6)`** gives password lead: *"South Edelweiss. You'll see 'em standing on the street corner. An old fellow. Tell 'em Johnny sent 'ya."* (Spoken to turns 7002–7341 — revisit South Edelweiss old man for **`TM43 (Secret Power)`**!)
   - **5F - Rooftop Common:** Vending machines `(8..9, 5)` sell `Fresh Water (₽500)`, `Sarsaparilla (₽700)`, `Lemonade (₽900)` (stored in **Items Pocket**!). Shady salesman `(8, 6)` offers a Secret Base vending machine for `₽10,000`. *(Descend to 4F by stepping `Right` from `(4, 3)`!)*
 - **Mandrake City Gym & Restaurant (`(10, 23)`, sign `(6, 23)`):** Elevated upper-west café terrace (climb stairs `(21, 30)` then diagonal stairs `(19, 25)`). Led by **Leader & Chef de Cuisine: Augustus ("The Crème de la Crème of Battle!")**. **UNLOCKED** on turn 4494 after defeating 3 Camera Crew trainers (Bobby, Gordon, Guy), and **CLEARED** on turn 4612 (`+₽4,500` w/ Amulet Coin)!
   - **Luciano (Gym Guide):** Gives free **`Fresh Water`** and warns that Augustus uses **Normal, Poison, and Fairy** types.
@@ -271,8 +271,9 @@
   - **Pogotropica Cafe Counter `(8, 15)`** (east room via `(6, 13)`): Sells `Coffee (₽600 — +20 HP & Speed)`, `Cacnea Juice (₽200)`, `Fresh Water (₽500)`, `Casteliacone (₽700)`, `WhippedDream (₽2,000)`, `Burn Heal (₽200)`. Barista at `(11, 17)` shares stories if visited again tomorrow.
   - **Mandrake Cliff Overlook (`(54, 25..26)`, east of Pogotropica):** 2 NPCs share lore about **Old Bay Island** (Surf east from Mandrake Beach; verified turns 5958–5962).
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
-  - **Beach House (`(60, 43)`):** Old craftsman sailor offers to craft "something special" (likely **Shell Bell**!) in exchange for **5 Shoal Salts**.
-  - **Shoal Salts collected (3/5):** `(64, 46)` *(actually decorative sandcastle — verified turn 5770)*, `(60, 37)` *(does NOT respawn on map reload — verified turn 5768)*, `(67, 22)` (small twin-mound pale sand piles; decorative squared sandcastles like `(66, 31)` are not Shoal Salts).
+  - **Beach House (`(60, 43)`):** Old craftsman sailor **COMPLETED!** Traded all **5/5 Shoal Salts** for **`Shell Bell`** (Battle Items pocket, turns 7002–7341!).
+  - **Shoal Salts collected (ALL 5/5):** `#1–#3` prior (`(60, 37)` [non-respawning], `(67, 22)`, etc.), **`#4` at `(63, 35)`** (hidden under top half of red/white-umbrella lounger behind lounger girl `(63, 36)`), **`#5` at `(59, 30)`** (hidden under top half of left lounger beside blue/white umbrella) — both located via `Itemfinder`!
+  - **Full Mandrake City Sweep (Turns 7002–7341):** Checked ALL 14 interiors, all Dept Store 1F–5F non-clerks, Mandrake Gym (`Luciano (10, 14)` had NO reaction to Haunted Fridge vouch), Pogotropica (`Barista (11, 17)` Day 2 advanced -> return Day 3!), Socialite Society (Shellie max friendship, not yet 510 EVs), all outdoor terraces/pier, and Route 12 Beach south to `y=79` (dead-end shallow basin, west ledge `(0, 74)` returns to Route 12). **Zero North Edelweiss pass/outfit/cash-threshold clue anywhere in Mandrake City.**
   - **North Beach House (`(61, 24)`):** Old man outside (`(59, 25)`) hires Astra for a **Pyukumuku beach cleanup job** -> reward: **`TM25 (Purify)`**!
   - **Pyukumuku chucked (ALL 5 COMPLETE!):** `(60, 29)` (behind blue/white umbrella), `(70, 21)`, `(65, 37)`, `(63, 41)`, and `(56, 46)` (wild Lv. 20 Pyukumuku battle -> caught & nicknamed **Proteus** -> Box 2!).
   - **South Beach Exit (`x=58, y=54`):** Connects directly south into **Route 12 Beach** (Tirtouga by the shoreline `(12, 5)`, stairs west up cliffs — check for remaining 2 Shoal Salts!).
