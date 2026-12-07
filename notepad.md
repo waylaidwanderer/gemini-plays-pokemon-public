@@ -306,7 +306,11 @@
 - *(Note: Outdoor & indoor vertical stair tiles advance at ~0.5x rate per single tap.)*
 
 ## Major Story Buildings
-- **`La Cosa Nostra` (`(27, 46)`, doormat `(27, 47)`):** Purple-brick venue with spade emblem `♠ LA COSA NOSTRA` right west of central boardwalk (Luciano's summons!).
+- **`La Cosa Nostra` (`(27, 46)`, doormat `(27, 47)` -> interior `(36, 35)`):** Luciano's upscale Italian restaurant, jazz club & VIP parlor!
+  - **VIP Poker Booth (`(10, 12)` via west hallway `y=24` -> north `x=6`):** Met **Boss Luciano** (registered in **PokéNav Match Call**, turn 7887!). Accepted optional mob sidequest chain (*"won't progress your quest for the Pokémon League — you work for us on your own time"*):
+    - **Job #1 ("The Seasoning"):** Visit famous chef **Augustus** in **Mandrake City** and ask for **`"the seasoning"`**, then bring it back to Luciano (`"Don't return to me empty-handed."`).
+  - **Playing-Card Backroom Archway (`(6, 11)`):** Blocked by white-suited bouncer `(5, 12)` (*"for Uncle Luc's eyes only!"* — likely unlocks via Luciano's jobs).
+  - *(Note: Far-west hallway `(0, 25)` is a closed dead end; check NE bar/slot machines/jazz band too!)*
 - **North Edelweiss Pokémon Gym & Museum of the Arts (`(22, 56)`, pillar `(19, 58..59)`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* (Water-type Gym #4; classical glass-roofed building in SW).
 - **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** Edelweiss Labs (tall white/blue gold-banner building in SE — starter crate mystery!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
