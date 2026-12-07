@@ -52,9 +52,9 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv43 `Stalkern`, Verified Turn 6898 — skipped `Sunny Day` Lv42):** HP 111/111 | Atk 55 | Def 67 | SpA 92 | SpD 83 | Spe 60
-- **Current Moves (FULL 4 SLOTS — `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
-  - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
+- **Stats (Lv44 `Stalkern`, Verified Turn 7260 — skipped `Sunny Day` Lv42):** HP 114/114 | Atk 56 | Def 69 | SpA 95 | SpD 85 | Spe 62
+- **Current Moves (FULL 4 SLOTS — `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+  - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
   - `Synthesis` (Grass, Status, 5 PP — **restores 50% Max HP [66% in Sun!], preserving our 4-item battle budget!** Learned Lv29 on Turn 3530 over `Mega Drain`!)
   - `Leech Seed` (Grass, Status, 10 PP, 90% Acc — **saps 1/8 foe Max HP/turn & heals our active Pokémon even after switching!** Learned Lv15 on Turn 921 over `Ingrain`!)
