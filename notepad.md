@@ -752,6 +752,10 @@
   - **Quest:** Call **`Scientists Adam & Beaker`** on the PokéNav whenever we find a **nest with a Pokémon Egg in it** for a reward!
   - **Cabin Porch Exit Note (`Verified Turn 6584`):** Exiting a Wormwood cabin warps onto its elevated wooden porch (`e.g. (27, 18)` or `(12, 17)`), which is bounded on the sides by porch railings — always wait `"sleep 1500"` after exiting and press `Down` once to step off the porch onto the road before walking `Left`/`Right`!
 - **West Cabin `(12, 16)`:** Commune hangout cabin; trainers mention the **Double Battle and Trade Houses** and **ghost stories about the swamp East of Wormwood Borough**.
+- **`Trade Club` / `Trade House` `(25, 10)` (`Entered Turn 6647`):**
+  - **Exterior:** Signpost `(27, 12)` & wandering red-haired NPC (`reveals that on some days a rare trader sits in the top-left seat `(4, 4)` with the best trade deals!`).
+  - **PC Terminal `(1, 3)` (`interacted from `(1, 4)` facing `Up``):** Serves as **`Wormwood Borough`'s PC Box Server**!
+  - **Proprietor `(8, 3)`:** Explains new Trainers arrive daily to make trades (`observed rotating traders on Turn 6650–6651`: Old Man `(6, 6)` offering `Monsmoke` for `Scaypalm`; Blonde Girl `(3, 6)` offering `Pinsir` for `Gligar`).
 
 
 <hr>
