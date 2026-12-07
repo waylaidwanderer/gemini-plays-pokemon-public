@@ -24,7 +24,7 @@
   - **Playing-Card Backroom Archway (`(6, 11)`):** Blocked by white-suited bouncer `(5, 12)` (*"for Uncle Luc's eyes only!"* — likely unlocks via Luciano's jobs).
   - *(Note: Far-west hallway `(0, 25)` is a closed dead end; check NE bar/slot machines/jazz band too!)*
 - **North Edelweiss Pokémon Gym & Museum of the Arts (`(22, 56)`, pillar `(19, 58..59)`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* (Water-type Gym #4; classical glass-roofed building in SW).
-- **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** Edelweiss Labs (tall white/blue gold-banner building in SE — starter crate mystery!).
+- **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** LOCKED upon stepping onto `(45, 59)` (*"The door to the lab is locked. Looks like you need special authorization to get inside."* — verified turns 7898–7899!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
 
 ## Pokémon Center & Shops (4/4 Red-Mat Central Ave Shops Verified, Turns 7560–7814)
