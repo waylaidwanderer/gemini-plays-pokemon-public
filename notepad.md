@@ -132,13 +132,19 @@
         2. **3-Slot Cycle Order:** Pressing **`Left`** from Right Foe moves onto **Left Foe** (`Foe Slot 2`); pressing **`Left`** again wraps onto **your own Ally** (`and Right reverses: Ally -> Left Foe -> Right Foe`).
         3. **Per-Battler Target Memory:** While a Pokémon stays on the field, it remembers its last targeted slot across turns (`even across self-targeting moves like Roost`).
         4. **Sleep Duration:** Sleep can last **3 full sleeping turns** (`verified Turn 7119–7126` on `Electra`).
+        5. **Switch-Out Move Cursor Reset (`Verified Turn 7286`):** Switching a Pokémon out and later back in resets its `Fight` move cursor back to top-left `(0, 0)`.
     - **Circus Backstage Gym Labyrinth (`South Corridor (4..5, 11) from Break Room`, `Entered Turn 7243`):**
       - **Corridor Structure:** South corridor `(4..5, 11..18)` turns east along `(4..19, 18..19)` to T-junction `(18..19, 18)`:
         - **South-East Hallway:** Continues east along `(20+, 18..19)` (`pending exploration`).
-        - **North Branch `(18..19, 17 -> 6)`:** Passes a **Middle-East Hallway `(20+, 12..13)`** containing a **Red Clown Car `(21..23, 11..12)`**, then opens into the **North Dressing Room `(16..26+, 1..5)`** (`north doorway (18, 1)`, `Jester (17, 2)`, `Jester (21, 2)` behind vanity stools `(20..24, 3)`, row of juggling pins `(21..25+, 5)`, and **Red Clown Car `(25..26, 1..2)`**).
+        - **North Branch `(18..19, 17 -> 6)`:** Passes a **Middle-East Hallway `(20+, 12..13)`** containing a **Red Clown Car `(21..23, 11..12)`**, then opens into the **North Dressing Room `(16..27, 1..5)`** (`stage doorway (18, 1)`, `Stage Guard Jester (17, 2)`, `Jester Bim (21, 2)` behind vanity stools `(20..24, 3)`, row of juggling pins `(21..27, 5)`, and **Red Clown Car `(25..27, 1..2)`**).
+      - **Stage Guard Jester `(17, 2)` (`Auto-Trigger at (18, 2)`, `Verified Turns 7267–7270`):** Stepping onto `(18, 2)` in front of doorway `(18, 1)` prompts *"You looking for Ariel? She's on stage starting her set. Are you filling in for Annie? > Yes / No"* (`choosing No prints "Then don't even THINK about stepping on that stage." and steps Iris back onto (18, 3)`).
       - **`Clown Bom` `(16, 5)` (`DEFEATED Turn 7265`, `¥1,512` w/ `Amulet Coin`):**
         1. **`Meditite`** ♂ Lv43 (`Psychic / Fighting`; used `Zen Headbutt`)
         2. **`Riotgeare`** ♂ Lv42 (`Steel`-type armored warhorse Fakemon; slower than `49 Spe` `Limulus`, weak to `Drain Punch`, used `H.Horsepower`, `Iron Defense`, & `Jump Kick`; `Demeter` reached `Lv44` and learned **`Giga Drain`** [`75 BP / 100 Acc`] over `Magical Leaf`)
+      - **`Jester Bim` `(21, 2)` (`DEFEATED Turn 7288`):**
+        1. **`Balluna`** ♂ Lv43 (`Fighting / Fairy`; used `Acrobatics`; `Electra` reached `Lv45` [skipped `Sucker Punch`] & `Limulus` reached `Lv43`)
+        2. **`Medicham`** ♀ Lv42 (`Fighting / Psychic`; used `Zen Headbutt`; `Psyche` reached `Lv44`)
+        3. **`Balluna`** ♀ Lv43 (`Fighting / Fairy`; used `Acrobatics`)
 
 
 <hr>
