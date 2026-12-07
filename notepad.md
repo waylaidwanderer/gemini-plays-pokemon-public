@@ -95,7 +95,7 @@
   - **East Stage — Clown Magician `(50, 37)` (`Turn 7020`):** Performs `Shope`-in-a-hat magic act (`eastern map border of trees/buildings at x >= 53`).
 - **Southeast Block & South Park (`x = 35..54, y = 48..63`):**
   - **CCTV Delivery-Only Door `(50, 50)` (`Plaque (51, 50)`, `Verified Turns 6914–6916`):** Plaque reads `"GO AWAY / 24-7 CCTV SURVEILLANCE"`; approaching `(50, 50)` triggers a whirring camera and notice: `"'NO SOLICITORS' / 'NO LOITERERS' / 'I only answer for delivery people.' / 'All others must vacate.'"` (`2nd delivery-only door alongside Hotel 2F `(5, 4)`; park NPC `(36, 55)` remarks that the house gives him the heeby-jeebies`).
-  - **South Park Signpost `(43, 56)` & Boardwalk Path `(45..46, 56..63)` (`Verified Turns 7023–7027`):** Sign reads `"- Cascade City - / Athanto's family entertainment destination! Boardwalk ahead."`; following `(45..46, 56..63)` south crosses into **`Cascade Boardwalk (39..40, 0)`**!
+  - **South Park Signpost `(43, 56)` & Boardwalk Path `(45..46, 56..63)` (`Verified Turns 7023–7027 & 7231`):** Sign reads `"- Cascade City - / Athanto's family entertainment destination! Boardwalk ahead."`; following `(45..46, 56..63)` south crosses into **`Cascade Boardwalk (39..40, 0)`** (`use road row y = 53 between Hotel (21, 50) and (45, 53) to bypass the wandering Teddiursa at (30, 52)`).
 
 ## Cascade Boardwalk (`North Connection: Cascade City (45..46, 63) <-> Cascade Boardwalk (39..40, 0)`, `Entered Turn 7027`)
 - **Cliffside Descent (`y = 4..17`):**
@@ -105,7 +105,7 @@
 - **Main Boardwalk (`x = 8..45, y = 20..29`):**
   - **`GIFT ♥ SHOP` (`Doors (10..11, 24)`, `Explored Turns 7044–7048`):** Secret Base decoration shop (`Left clerk (3, 2)` sells rugs & cushions [`Retro Mat`, `Stardust Rug`, `Dive Rug`, `Combee Rug` ¥4,000; `Toxic/Eggy/Kotora/Swirl Cushion` ¥2,000]; `Right clerk (5, 2)` sells dolls [`Tangela/Teddiursa/Balluna/Kecleon/Yokozira/Wolfman/Snowtyv/Sootling Doll` ¥3,000]); blue balloon/water Pokémon outside `(12, 25)` stares at the `Poliwag` doll in the display window.
   - **Pink `Poliwhirl` Street Performer `(15, 26)` (`Turns 7050–7052`):** Shows off a dazzling pink `Poliwhirl` `(15, 27)` for boardwalk crowd `(13..17, 28..29)` (`close with `B` to skip optional donation`); sightseeing binoculars along south railing at `(10, 29)` & `(24, 29)`.
-  - **`BIG JOHN'S` Boardwalk Shop (`Doors (17..18, 24)`, `Explored Turns 7038–7055`):** Cascade City's Poké Mart (`PokéBall` ¥200, `Great Ball` ¥600, `Ultra Ball` ¥1,200, `Fresh Water` ¥500, `Super Potion` ¥700, `Hyper Potion` ¥1,500, `Revive` ¥2,000, `Full Heal` ¥800, `Super Repel` ¥500, `Poké Doll` ¥1,000).
+  - **`BIG JOHN'S` Boardwalk Shop (`Doors (17..18, 24)`, `Explored Turns 7038–7055 & 7225`):** Cascade City's Poké Mart (`exiting spawns on doorway apron (18, 24), so step Down onto (18, 25) before walking east/west`; sells `PokéBall` ¥200, `Great Ball` ¥600, `Ultra Ball` ¥1,200, `Fresh Water` ¥500, `Super Potion` ¥700, `Hyper Potion` ¥1,500, `Revive` ¥2,000, `Full Heal` ¥800, `Super Repel` ¥500, `Poké Doll` ¥1,000).
   - **`FUNCADE` (`Doors (24, 24) & (26, 24)`, `Explored Turns 7057–7063`):**
     - **Clerk #1 `(1, 2)` (`Coin Exchange`):** `50 Coins = ¥1,000`, `500 Coins = ¥10,000`.
     - **Clerk #2 `(3, 2)` (`Evolution Items`):** `Moon Stone`, `Shiny Stone`, `Dusk Stone`, `Dawn Stone`, `King's Rock` (`3,000 Coins` each), `Sachet` (`2,000 Coins`), + more below.
