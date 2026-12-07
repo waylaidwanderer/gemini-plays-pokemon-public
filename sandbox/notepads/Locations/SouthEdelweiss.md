@@ -2,7 +2,7 @@
 
 ## Connections
 - **West:** Route 7 via Edelweiss Gatehouse (`Route 7 (88, 18)` → Gatehouse → `South Edelweiss (10, 23)`).
-- **North:** Blocked from **North Edelweiss** by heavily supervised stairs due to a centuries-old blood feud & strict no-travel policy. **Edelweiss Labs** is in North Edelweiss; bagman says rich tourists from **Mandrake City** can walk into North Edelweiss through the **Eastern gate**.
+- **North:** **NOW OPEN!** Seamlessly connected stairs at `(34..35, 0..8)` ↔ **North Edelweiss `(34..35, 64+)`** after defeating Capo Frankie & Capo Fripp on Northside (verified both guards gone, turn 8443 — `hold Down 3000` twice descends smoothly!).
 - **Southeast:** Gatehouse at `(65..66, 49)` (blue roof) → **Route 8 / Athantoan Desert**.
   - **Willow Tag Battle (turns 2009–2066):** Teamed up 2v2 with Monty (Marmroot Lv. 16, Kotora Lv. 15, Whismur Lv. 17) against **PKMN Trainer Willow** (Tagling♂ Lv. 16, Scraggy♀ Lv. 15 [Moxie + Oran Berry], Crackliss♀ Lv. 18, Shope♂ Lv. 14, Leonte♂ Lv. 15) — won ₽720, **Ares → Lv. 18**! Both Willow and Monty headed south into Route 8 toward the desert & Edelweiss Labs.
   - **SE Gatehouse Clerk `(0, 9)`:** Warns Route 8 leads to the **Athantoan Desert** and gifts **1 Fresh Water** (turn 2069).
@@ -11,13 +11,18 @@
 - **Edelweiss Gatehouse:** Clerk mentions there is an **Inn** not far inside South Edelweiss to rest Pokémon, and warns to be careful walking the streets. Mobster inside explains the centuries-old blood feud between North Edelweiss and South Edelweiss.
 - `(10, 23)` Gate Exit: **Luciano's Bagman** waives the visitor's fee (calls Astra one of Boss Luciano's nieces), tells us Edelweiss Labs is in North Edelweiss (reachable via **Mandrake City**'s Eastern gate), and gifts us the **Bicycle** (Key Item, turn 1884!).
 - `(20, 21)` & `(51, 33)` Street Market Stalls: Sell `PokéBall ₽200`, `Nest Ball ₽1000`, `Potion ₽300`, `Super Potion ₽700`, `Antidote ₽100`, `Paralyze Heal ₽250`, `Awakening ₽300`, `Repel ₽350` (verified turns 1888, 1900).
-- `(34..35, 6..8)` North Edelweiss Stairs: Blocked by two mob guards enforcing the no-travel policy.
+- `(34..35, 6..8)` North Edelweiss Stairs: **OPEN** (guards gone post-Capo Frankie & Fripp, turn 8443!).
 - `(26, 25)` Street Sign: `-Bagman Drive- / -Wiseguy Way-` (just NW of the Basketball Court `(27..43, 26..32)`).
 - `(35, 20)`: **South Edelweiss Inn (`INN`)** (north side of the Basketball Court street, straight east from the West Gate — **₽100/night** for full HP/PP/status heal + respawn point; PC at `(6, 2)`).
 - `(30, 29)` Basketball Court: **Optoad** trainer runs an ability check (*"superior aim"*). Showing **Electra (`CompoundEyes`)** won **Repeat Ball(s)** + **Basketball Rug** Secret Base decoration (turns 1974–1975).
 - `(18..20, 32)`: **South Edelweiss Post Office (`POST`)** — multiplayer friend-code / record-sharing center (`Outgoing Code / Register Friends / Information`, verified turn 1981; has PC at `(16, 6)`).
 - `(57, 32)`: **`CASH4GOLD`** pawnshop — shady clerk buys gold items (**Nugget** etc., *"Find me some gold... I'll take a raw nugget"*, verified turn 1988; save Nuggets for him!).
-- `(31, 44)`: **`EL DESPERADO` Casino** (currently blocked by bandana NPC at `(31, 45)` — *"currently under repairs"*).
+- `(31, 44)`: **`EL DESPERADO` Casino** — **OPEN** (verified turn 8446, bandana guard gone! Sand Bandit staff, entrance `(10, 48)`). Four green-counter clerks (`y=34..37`):
+  - **Coin Seller `(2, 37)`:** `50 Coins = ₽1,000`, `500 Coins = ₽10,000` (`₽20/coin`).
+  - **Prize Pokémon `(4, 37)`:** `Icsule` (`500`), `Farfetch'd` (`2,800`), **`Ditto` (`4,000` — needed for Lab 2F researcher!)**, `Rotom` (`6,500`).
+  - **Prize Items/Stones `(5, 37)`:** **`Fire Stone` (`3,000` = `₽60k` — evolves Vulcan!)**, `Water Stone` (`3,000`), `Thunder Stone` (`3,000`), `Leaf Stone` (`3,000`), `Sun Stone` (`3,000`), `Metal Coat` (`3,000`) *(may scroll further down)*.
+  - **Prize Deco `(8, 34)`:** `Home Pinball` (`7,777 Coins`).
+  - North wall elevator `(10, 32)`. *(Also check floor games/bar/right wing later if farming coins!)*
 - `(67, 13)`: **Banjo Guitarist** in NE courtyard — sidequest hook: *"Can you find me some friends to play music with?"* (verified turn 1996; watch for lonely musicians across Athanto!).
 - `(63, 46)` Cutscene (turns 1911–1917): Monty caught up, mentioned trying to slip past Willow since arriving, then headed into the SE Gatehouse `(65..66, 49)` to wait while we finish business in South Edelweiss.
 - Apartment Unit Doors spotted (red letter plaques):
