@@ -38,8 +38,9 @@
   - **Watercolor Studio Gym Chamber (entered at `(12, 20)` — Swimmers pop out of paint puddles along `y`!):**
     - **#1 Blue Puddle `(9, 14)` — `Swimmer César` (DEFEATED turns 8005–8019):** `Poliwhirl ♀ Lv. 32` (`Bubble Beam`), `Hydroskito ♀ Lv. 31` (Water/Bug, Gen 7+ 80 BP `Leech Life`).
     - **#2 Yellow Puddle `(15, 11)` — `Swimmer Penny` (DEFEATED turns 8021–8040, `+₽576` w/ Amulet Coin):** `Staryu Lv. 33` (`Psybeam, Brine`), `Carvanha ♂ Lv. 32` (`Swagger`), `Pyukumuku ♂ Lv. 32` (`Counter, Curse` — use special moves like `Chatter` to bypass `Counter`, and watch `Innards Out`!).
-    - **#3 Blue Puddle `(9, 8)`:** Unvisited ambush puddle straight ahead.
-    - *(UI note, turn 8030: Party screen uses a **2x3 grid** — left col = Slots 1/3/5, right col = Slots 2/4/6; soft level-cap scaling triggered `"Some received less than others!"` at Lv. 36 vs Lv. 32–33.)*
+    - **#3 Blue Puddle `(9, 8)` — `Swimmer Simone` (DEFEATED turns 8044–8060, `+₽594` w/ Amulet Coin):** `Spawnge ♀ Lv. 32` (blue sea sponge, slow, weak `Bubble Beam`, nearly OHKO'd by `Mud Bomb`), `Sacosap ♂ Lv. 33` (**confirmed Water/Grass** photosynthetic sea slug! `Leech Seed, Bubble Beam` — weak to Flying `Chatter`!), `Shellos ♂ Lv. 32` (`Body Slam`).
+    - **Leader Podium `(12, 4)` — `Leader Fabrizia`:** Directly north of `(12, 8)` with no more trainers.
+    - *(UI & battle notes, turns 8030–8059: Party screen uses a **2x3 grid** — left col = Slots 1/3/5, right col = Slots 2/4/6; soft level-cap scaling triggered `"Some received less than others!"` at Lv. 36–37 vs Lv. 32–33; `Pyukumuku` confusion self-KO bypasses `Innards Out`; in-battle auto-advancing status/end-of-turn text ticks during `[THINKING]`.)*
 - **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** LOCKED upon stepping onto `(45, 59)` (*"The door to the lab is locked. Looks like you need special authorization to get inside."* — verified turns 7898–7899!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
 
