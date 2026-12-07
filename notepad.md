@@ -19,6 +19,7 @@
   - **Desert Fallen-Star Valley Rumor (`FOUND Turn 2043` — `Stardust Dunes` east of `Route 10 (40, 31)`!):** Pink Stardust valley where a star once fell (`caught #123 Pupnik Vostok`).
   - **Route 12 Outskirts Abandoned Farm Rumor (Otto's Advice at `Route 11 (69, 11)`, `Turn 3326`):** A guy in Speedwell used to have a quiet rancher's farm on the outskirts of **Route 12**.
   - **Patchy's Elite-Four-Tier Superboss Leads (`Accepted in Wormwood Borough (14, 12)`, `Turn 6554–6558`):** Lead #1 = **Masked Man Apparition** on **`Sunbleached Cliffs`** (`east of Wormwood Borough`, unscaled Elite-Four-level superboss — defer until League-ready!).
+  - **Nest w/ Pokémon Egg Quest (`Scientists Adam & Beaker` in `Wormwood Borough (27, 17)`, `Turn 6581`):** Call `Adam & Beaker` on the PokéNav if we ever spot a nest containing a Pokémon Egg!
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
@@ -741,6 +742,9 @@
 - **Rival `Monty` & `Willow` Confrontation Cutscene (`Triggered at (26, 19)`, `Turns 6570–6576`):**
   - Monty storms out complaining `Wormwood Borough` has no Gym. When Willow arrives and tries to apologize, Monty lashes out at both Willow and Iris (*"Willow, Iris. We're over! And if you don't stay out of my way, for good... You're gonna end up hurt"*) and marches east toward **`Cascade City`**.
   - Willow asks for Iris's help catching up to Monty before something bad happens, revealing **`Cascade City`** just ahead hosts a **Circus run by the 6th Athanto Gym Leader**, and heads east ahead of Iris.
+- **East Cabin `(27, 17)` — `Scientists Adam & Beaker` (`Registered on PokéNav Turn 6581`):**
+  - Independent conservationists investigating falling swamp birth-rates and empty nests (`cf. Route 16 Woven Nests at (20..21, 4) & (38..39, 4)`).
+  - **Quest:** Call **`Scientists Adam & Beaker`** on the PokéNav whenever we find a **nest with a Pokémon Egg in it** for a reward!
 
 
 <hr>

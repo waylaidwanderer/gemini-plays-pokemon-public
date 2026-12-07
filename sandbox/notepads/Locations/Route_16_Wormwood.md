@@ -56,3 +56,6 @@
 - **Rival `Monty` & `Willow` Confrontation Cutscene (`Triggered at (26, 19)`, `Turns 6570–6576`):**
   - Monty storms out complaining `Wormwood Borough` has no Gym. When Willow arrives and tries to apologize, Monty lashes out at both Willow and Iris (*"Willow, Iris. We're over! And if you don't stay out of my way, for good... You're gonna end up hurt"*) and marches east toward **`Cascade City`**.
   - Willow asks for Iris's help catching up to Monty before something bad happens, revealing **`Cascade City`** just ahead hosts a **Circus run by the 6th Athanto Gym Leader**, and heads east ahead of Iris.
+- **East Cabin `(27, 17)` — `Scientists Adam & Beaker` (`Registered on PokéNav Turn 6581`):**
+  - Independent conservationists investigating falling swamp birth-rates and empty nests (`cf. Route 16 Woven Nests at (20..21, 4) & (38..39, 4)`).
+  - **Quest:** Call **`Scientists Adam & Beaker`** on the PokéNav whenever we find a **nest with a Pokémon Egg in it** for a reward!
