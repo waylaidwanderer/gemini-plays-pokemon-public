@@ -99,8 +99,8 @@
 
 ## Cascade Boardwalk (`North Connection: Cascade City (45..46, 63) <-> Cascade Boardwalk (39..40, 0)`, `Entered Turn 7027`)
 - **Cliffside Descent & Ascent (`y = 0..17`):**
-  - **Southbound Descent:** Top stairs `(39..40, 4..5)` -> upper diagonal stairs **`(37, 7) -> Left`** (`note: `(36, 8)` is railing; enter from `(37, 7)`) -> lower diagonal stairs **`(29, 10) -> Left`** (`enter via `(30, 9..10)`).
-  - **Northbound Ascent (`Verified Turns 7304–7306`):** From `(27, 11)` -> `3x Right` climbs lower diagonal stairs to `(29, 9)` -> `9x Right` climbs upper diagonal stairs to `(37, 6)` -> `2x Right` to `(39, 6)` -> `6x Up` crosses `(39, 0)` onto `Cascade City (45, 63)` (`then 10x Up reaches lane y = 53 at (45, 53)`).
+  - **Southbound Descent (`Verified Turn 7327`):** Top stairs `(39..40, 4..5)` -> from `(41, 7)` press `7x Left` down upper diagonal stairs to `(34, 9)` -> from `(34, 9)` press `8x Left` down lower diagonal stairs to `(27, 11)` (`note: `(36, 8)` is railing; enter upper stairs from `(37, 7)` and lower stairs via `(30, 9)`).
+  - **Northbound Ascent (`Verified Turns 7304–7306`):** From `(27, 11)` -> `3x Right` climbs lower diagonal stairs to `(29, 9)` -> `9x Right` climbs upper diagonal stairs to `(37, 6)` -> `2x Right` to `(39, 6)` -> `6x Up` crosses `(39, 0)` onto `Cascade City (45, 63)` (`then 10x Up reaches lane y = 53 at (45, 53)`; note: `7-pocket Overworld Bag` stores held items like `Magnet` & `Amulet Coin` in **Pocket 4 [`Battle Items`]**, where `Give` is `Down -> Right` from `> Use`).
   - **Berry Patch `(23..26, 10)` (`Harvested Turns 7031–7032`):** Picked **`1x Chople Berry`** `(24, 10)` & **`1x Watmel Berry`** `(25, 10)`; bench elder at `(22, 13)`.
   - **`ENTER` Archway `(31..32, 17)`:** Leads south onto the wooden Cascade Boardwalk (`y = 20..28`).
 - **Main Boardwalk (`x = 8..45, y = 20..29`):**
