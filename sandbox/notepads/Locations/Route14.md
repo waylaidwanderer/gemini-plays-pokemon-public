@@ -19,5 +19,8 @@
 - **North Edelweiss Apt `(24, 35)` Clue:** Fire-type Pokémon appear in **hot water on Route 14 at night**!
 - **Dive Spots:** Dark deep-water rectangle at `(15..20, 47..51)` right outside entry shoreline `(18, 54)`.
 - **Wild Encounters (Surf):** `Fincer ♂ Lv. 31` (fencing swordfish, green-finned variant; OHKO'd by Shellie `Mud Bomb`, turn 8525!).
+- **Trainers:** `Swimmer Larry` `(17, 24)` — DEFEATED turn 8541 (`Carvanha ♀ Lv. 33`, `Eelektrik ♀ Lv. 34`). Unfought Swimmer spotted at `(13, 20)`.
+- **North Exit:** Landed on North Athanto cliff shoreline along `x=18`, climbed stairs at `(18, 7)` -> **`Route 15 (18, 47)`**!
+- *(East branch to **Watercress Port** still unexplored — easy Surf detour from Route 14 `(18, 30..45)` east!)*
 - Entry gate signpost at `(16, 61)`; two mushroom sprites at NW & NE near `(18, 59)` (check whether pickups or decorative).
 - *(Mechanics verified turns 8467–8474: Teaching a TM/HM skips `"already knows 4 moves"` and jumps straight to the 4-move summary screen on the **1st `A`** — pause after 1 `A`! Overwriting a move copies current PP [Surf started 10/15 from Muddy Water's 10/10]. Route 14 has shimmering water/animated flowers so skip early `[THINKING]` filmstrip parts.)*
