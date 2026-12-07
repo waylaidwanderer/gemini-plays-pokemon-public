@@ -98,7 +98,13 @@
   - **South Park Signpost `(43, 56)` & Boardwalk Path `(45..46, 56..63)` (`Verified Turns 7023–7027`):** Sign reads `"- Cascade City - / Athanto's family entertainment destination! Boardwalk ahead."`; following `(45..46, 56..63)` south crosses into **`Cascade Boardwalk (39..40, 0)`**!
 
 ## Cascade Boardwalk (`North Connection: Cascade City (45..46, 63) <-> Cascade Boardwalk (39..40, 0)`, `Entered Turn 7027`)
-- **Entrance Staircase:** `(39..40, 4..6)` descends onto the boardwalk (`exploring`).
+- **Cliffside Descent (`y = 4..17`):**
+  - Top stairs `(39..40, 4..5)` -> upper diagonal stairs **`(37, 7) -> Left`** (`note: `(36, 8)` is railing; enter from `(37, 7)`) -> lower diagonal stairs **`(29, 10) -> Left`** (`enter via `(30, 9..10)`).
+  - **Berry Patch `(23..26, 10)` (`Harvested Turns 7031–7032`):** Picked **`1x Chople Berry`** `(24, 10)` & **`1x Watmel Berry`** `(25, 10)`; bench elder at `(22, 13)`.
+  - **`ENTER` Archway `(31..32, 17)`:** Leads south onto the wooden Cascade Boardwalk (`y = 20..28`).
+- **Main Boardwalk (`y = 20..28`):**
+  - **`FUNCADE` (`Doors (24, 24) & (26, 24)`):** Boardwalk Arcade / Game Corner (`to explore`).
+  - **Big Top Circus Tent (`x = 36+, y = 20..25`):** **Rival `Willow` stands outside at `(35, 25)`** (`boy `(34, 22)` + `Togepi` `(34, 23)` nearby)!
 
 
 <hr>
