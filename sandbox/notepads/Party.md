@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv42 `Explobra`, Verified Turn 6638):** HP 125/125 | Atk 79 | Def 86 | SpA 121 | SpD 87 | Spe 114
+- **Stats (Lv43 `Explobra`, Verified Turn 6789):** HP 128/128 | Atk 81 | Def 87 | SpA 124 | SpD 89 | Spe 117
 - **Current Moves (FULL 4 SLOTS — `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP strictly onto adjacent **opposing** Pokémon in Doubles [never hits ally, Verified Turn 6099!]; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
@@ -52,8 +52,8 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv41 `Stalkern`, Verified Turn 6622):** HP 106/106 | Atk 52 | Def 64 | SpA 87 | SpD 79 | Spe 57
-- **Current Moves (FULL 4 SLOTS — `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
+- **Stats (Lv42 `Stalkern`, Verified Turn 6786 — skipped `Sunny Day` Lv42):** HP 109/109 | Atk 53 | Def 65 | SpA 90 | SpD 81 | Spe 59
+- **Current Moves (FULL 4 SLOTS — `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Magical Leaf` (Grass, Special, 60 BP STAB, Never Misses [bypasses `Sand Veil` & `-Acc`!], 20 PP — learned Lv21 on Turn 1989 over `GrassWhistle`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
   - `Synthesis` (Grass, Status, 5 PP — **restores 50% Max HP [66% in Sun!], preserving our 4-item battle budget!** Learned Lv29 on Turn 3530 over `Mega Drain`!)
