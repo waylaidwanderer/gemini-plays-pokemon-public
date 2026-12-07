@@ -53,6 +53,12 @@
     - **Room Service Maid `(13, 6)` (`COLLECTED Turn 6737`):** Reads morning headline (*"Blonde Haired Menace Barrages Buskers; Local performers waylaid by mysterious Pokémon Trainer in hot pursuit of supposed local Gym Leader"*) and gifts **`1x Coffee`**!
     - **Doors `(11, 4)` & `(8, 4)`:** Gag knocks (`Scrafty room` at `(11, 4)`, `shoehorn stuck in boot` at `(8, 4)`).
     - **Door `(5, 4)` (`Pizza Delivery Quest Hook`, `Turn 6741`):** *"Can't you read the doorknob sign? 'Do not disturb!' ...Wait! Unless you're the pizza delivery guy. Are you the pizza delivery guy?"*
+- **`Cascade City Post Office` `(36, 50)` (`Entered Turn 6748`):** Standard Outgoing Code / Register Friends / Information counter `(9, 4)`; clown performer `(16, 4)` jokes about flammable clown makeup.
+- **Central Clown Mosaic Plaza & Busker Stages (`x = 26..43, y = 35..51`):**
+  - **South Stage `(30..32, 48..50)` (`Signpost (31, 50)`):** *"Come see Leapin' Teddy and the Circles of Peril! Today only!"* (`4 Teddiursa + focused handler`).
+  - **East Stage `(40..42, 41..43)`:** Famous Kindler performer (`fan traveled from Route 5`).
+  - **`Madam Rouge's Residence` `(41, 38)` (`Verified Turn 6755`):** Locked door with pink gold lettering reading **`'Madam Rouge's Residence.'`**!
+  - **Street Lore (`(26..27, 51)`):** Researcher from **Charnushka Stop** (`up in the North`) mentions the **Arcade on the boardwalk** (`Rootin' Tootin'` machine).
 
 
 <hr>
