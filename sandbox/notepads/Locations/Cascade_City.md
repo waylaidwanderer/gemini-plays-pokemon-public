@@ -2,3 +2,8 @@
 
 ## Cascade City (`West Connection: East Route 16 (59, 18) <-> Cascade City (0, 52)`, `Entered Turn 6728`)
 - **Overview:** Major northern Athanto city hosting a **Circus run by the 6th Athanto Gym Leader** (`Willow, Turn 6575`), where Rival **Monty** and **Willow** headed ahead of Iris.
+- **`Cascade City Hotel` `(21, 50)` (`Entered Turn 6732`, `Respawn Point Set Turn 6734`):**
+  - **1F Lobby (`exit mat (9, 18)`):** Receptionist `(3, 17)` (`from (5, 17) facing Left`: **`¥300/night`** heals full party, sets `Cascade City` respawn, and warps into rented 2F suite `(14, 4)`!), **PC Terminal `(6, 12)`** (`from (6, 13) facing Up`), 2F staircase `(3..4, 10..12)`.
+  - **2F Mezzanine (`doors (5, 4), (8, 4), (11, 4), (14, 4)`):**
+    - **Room Service Maid `(13, 6)` (`COLLECTED Turn 6737`):** Reads morning headline (*"Blonde Haired Menace Barrages Buskers; Local performers waylaid by mysterious Pokémon Trainer in hot pursuit of supposed local Gym Leader"*) and gifts **`1x Coffee`**!
+    - **Doors `(11, 4)` & `(8, 4)`:** Gag knocks (`Scrafty room` at `(11, 4)`, `shoehorn stuck in boot` at `(8, 4)`).
