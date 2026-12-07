@@ -32,5 +32,6 @@
 - [Routes 11 & 12 / Oasis & Mandrake City](Locations/Route_11_12_Mandrake.md) — Southern Deep Canyon, Oasis Cave, Overgrown Oasis, Route 12, Runaground, & Mandrake City (Gym #3).
 - [Route 13 (Mandrake to North Edelweiss)](Locations/Route_13_North_Edelweiss.md) — Coastal highway west of Mandrake City leading to North Edelweiss & Edelweiss Labs.
 - [Route 14, Bay of Athanto, & Wood Avens](Locations/Route_14_Wood_Avens.md) — Pine shoreline & channel crossing to North Athanto and Wood Avens (Gym #5).
-- [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens and Wormwood Borough.
+- [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens, Wormwood Borough, & East Route 16.
+- [Cascade City & Sunbleached Cliffs](Locations/Cascade_City.md) — Northern waterfall metropolis (Gym #6 Circus) and Sunbleached Cliffs.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
