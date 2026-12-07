@@ -73,9 +73,14 @@
     - **Other West Wing Students (`(4, 18)`, `(8, 19)`, `(10, 18)`):** Joke about synchronized clown-car honking and fitting twice as many clowns counting `Balluna` & `Balonceo` in PokéBalls.
   - **East Wing Music Classroom (`x = 16..24, y = 13..19`, `Explored Turn 6808`):**
     - Chalkboard `(18..21, 13)` (*"circus music theory. Marches, screamers, gallops"*), Songbook `(20, 16)` (*"op. 68 'Entrance of the Gladiators'"*), `Clown Trixie` `(19, 14)`, `Jester Stinky` `(23, 18)` at grand piano, and two singing `Balluna` `(21, 14)` & `(22, 15)`.
-  - **North Juggling Lecture Hall (`open archway (13..14, 11..13) -> y = 2..10`, `Entered Turn 6819`):**
-    - **`Willow` spotted in front row `(24, 4)` (`Turn 6821`)!**
-    - Stepping north from `(15, 10)` triggers **Juggler Jenkins & Jester Splitz**'s live juggling demonstration (`they juggle Iris at (21, 3)`!) followed immediately by a Multi-Trainer Double Battle (`2 + 2 = 4 Pokémon`: leads `Bomsheal` ♂ Lv40 [`Water / Fire`, Spaceworld '97 beta fire-juggling seal] + `Slurpuff` ♂ Lv40).
+  - **North Juggling Lecture Hall (`open archway (13..14, 11..13) -> Northeast Half x = 15..26, y = 2..10`, `Entered Turn 6819`, `DEFEATED Turn 6846`):**
+    - Stepping north from `(15, 10)` triggers **Juggler Jenkins & Jester Splitz**'s live juggling demonstration (`they juggle Iris at (21, 3)`!) followed immediately by a Multi-Trainer Double Battle (`2 + 2 = 4 Pokémon`, `¥3,276` w/ `Amulet Coin`: `Bomsheal` ♂ Lv40 [`Water / Fire`, Spaceworld '97 beta fire-juggling seal, used `Scald`], `Slurpuff` ♂ Lv40 [used `Draining Kiss`], `Ursaring` ♂ Lv42 [used `Slash`], `Primeape` ♂ Lv42 [used `Punishment`]).
+    - **Performing History Professor `(24, 4)` (`Turn 6850`):** Lectures on 3 historical facts (*"The Great Clown Biordalli was sentenced to death for cracking wise at the expense of the king's wife!"*, *"Singer-songwriter 'Magnifique' released her No. 1 hit single, 'Loving my Probopass!'"*, *"Stuntman 'Poli-Pete' bench-pressed a fishtank with over 1,000 Poliwag!"*) and tells class to open books to page 219.
+    - **Northwest Lecture Hall (`x = 2..12, y = 2..10`):** Remaining 4th Clown College classroom to inspect for the Receptionist's special certificate (`plus Lobby Jester (6, 23)'s ¥1,000 magic trick`).
+- **Central West Street & Avenue (`y = 28..54, x = 16..34`):**
+  - **`Cascade City Board of Entertainment — Primary Office` `(27, 31)` (`Plaque (28, 31)`, `Turn 6859`):** Stepping onto `(27, 32)` auto-prints *"The Board of Entertainment office is locked. Must be in a meeting..."*; plaque adds *"For inquiries regarding the 'Vaudeville Vespiquen' Class-Action lawsuit; Please, stop inquiring. Thank you!"*
+  - **Apartment Building `(22, 31)` (`Entered Turn 6863`):** 1F has doors `(4, 12)` & `(8, 12)` and upstairs staircase `(11, 13)` (`to explore`).
+  - **Park Bench Improv Actor `(17, 28)` (`Turn 6863`):** Asks *"Hey, kid. Wanna help me with my improv bit? > Yes / No"* (`declined before healing; revisit at 100% HP!`); cliff staircase `(16, 26) -> (18, 24)` visible behind park bench.
 
 
 <hr>
