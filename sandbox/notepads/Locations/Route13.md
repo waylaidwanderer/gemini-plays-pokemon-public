@@ -7,6 +7,7 @@
 ## Route 13 Landmarks & Items
 - **Berry Trees:** 3 trees at `(150..152, 21)` (not yet picked).
 - **Pokémon Day Care:** Upper terrace, door at `(126, 18)`, sign at `(128, 18)`. Day Care Man/Lady + 2 Pokémon Breeders (color-variant inheritance tip; verified turns 5882–5907).
+  - **Behind Day Care North Path (`(119..120, 5..18)`, discovered turns 7420–7428):** Open grass runs north between cliff (`x=118`) and Day Care fence (`x=121`): **`Blk. Apricorn` tree `(119, 7)`** (picked turn 7426) and **Surf lake dock `(116..117, 10..11)`** down stairs `(118, 11)` facing an accessible western grassy shore `(110..111, 7..10)` (revisit with HM Surf!).
 - **Fenced Item Ball:** `(126, 25)` below the Day Care terrace — **`Full Heal`** (collected via stairs `(134, 25)`, turns 5895–5907).
 - **HM01 Cut Shortcut Tree:** `(106, 24)` — cut to reach Reservoir Tunnel directly.
 - **Reservoir Tunnel Entrance:** Cave mouth at `(95, 20)` (sign at `(96, 21)`), enters Reservoir Tunnel at `(61, 19)`.
@@ -29,9 +30,9 @@
   - Right Guard `(10, 6)`: `"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`
   - **Cash Threshold Tests:**
     - Re-tested both guards with **`₽10,255` cash** (turns 5813–5815, after selling `Star Piece`) — **STILL REJECTED** with exact same dialogue.
-    - Re-tested both guards with **`₽21,479` cash** (turns 6908–6914, after Grandpa's `NeverMeltIce` `+₽7,000` payout) — **STILL REJECTED** with exact same verbatim dialogue (`₽20,000` is NOT enough, or it is NOT a wallet-cash check!).
+    - Re-tested both guards with **`₽21,479` cash** (turns 6908–6914) AND at **`07:56 PM` (`₽21,429`, turn 7497)** — **STILL REJECTED** with exact same verbatim dialogue. (Actual route into North Edelweiss is via **Wall Breach `(21, 5)` -> `The Old Town` NW Alley south alcove `(10, 11)` -> `North Edelweiss (58, 29)`**, discovered turn 7544!)
   - **Athanto Map (Turn 5406 & 5830)** confirms North Edelweiss connects directly behind this gatehouse (and is the sole gateway to the northern half of Athanto).
-- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks into **`The Old Town`** (`(35, 34)`), which leads to optional side-dungeon **`Old Headquarters`** (solid north wall behind Bug Punk Head `(9, 3)` verified turns 5837–5845 — does NOT connect into North Edelweiss!).
+- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks into **`The Old Town`** (`(35, 34)`), which connects BOTH to optional side-dungeon **`Old Headquarters`** (`(29, 4)`) AND **forward to `North Edelweiss (58, 29)` via NW Alley exit alcove `(10, 11)`** (discovered turn 7544!).
 - **Encounter Mechanics (Verified Turns 4716–4763):**
   - Wild encounters occur on **both** pale mossy strips (`y=20..21`) and dark gray cave floor (`(35, 19)` triggered wild Roggenrola).
   - Observed species:

@@ -9,7 +9,7 @@
   - Nurse Joy full heal (`(7, 11)`).
   - **Name Rater** (`(1, 14)` inside left counter).
   - **FREE Move Relearner** (`(1, 15)` inside left counter — confirmed free tutoring, turn 4205!).
-  - **2F Mezzanine (verified turns 5935–5945):** Poké Mart clerk (sells Net Balls), ANN newspaper article `(1, 4)`, Link Trading kiosk `(13, 4)` (NOT a payphone).
+  - **2F Mezzanine (verified turns 5935–5945, 7384–7398):** Poké Mart clerk (sells Net Balls), ANN newspaper article `(1, 4)` (written by Lisa Hatfield praising Astra's Catsear Gym win and explaining Athanto's vestigial League system), non-interactive scrolling ticker `y=8` (references Unit L rent waiver & Edelweiss "Mob Boss"), Link Trading kiosk `(13, 4)` (NOT a payphone).
 - **Blue House East of Pokémon Center (`(42, 40)`):** Touring gal offers to trade her **Obakid** (found disguised in her vacuum cleaner) for a **Phanpy**.
 - **Sailors' Blue House (`(42, 32)`):** Two old sailors hint at a secret **sailor's hideaway / pirates' cove on Route 12** with buried treasures!
 - **Upper-East Blue Villa (`(44, 16)`, east of Dept Store):** Maid jokes about swapping rich snowbirds' gold jewelry to sell at Edelweiss's CASH4GOLD.

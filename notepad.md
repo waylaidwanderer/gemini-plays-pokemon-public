@@ -235,7 +235,7 @@
   - Nurse Joy full heal (`(7, 11)`).
   - **Name Rater** (`(1, 14)` inside left counter).
   - **FREE Move Relearner** (`(1, 15)` inside left counter — confirmed free tutoring, turn 4205!).
-  - **2F Mezzanine (verified turns 5935–5945):** Poké Mart clerk (sells Net Balls), ANN newspaper article `(1, 4)`, Link Trading kiosk `(13, 4)` (NOT a payphone).
+  - **2F Mezzanine (verified turns 5935–5945, 7384–7398):** Poké Mart clerk (sells Net Balls), ANN newspaper article `(1, 4)` (written by Lisa Hatfield praising Astra's Catsear Gym win and explaining Athanto's vestigial League system), non-interactive scrolling ticker `y=8` (references Unit L rent waiver & Edelweiss "Mob Boss"), Link Trading kiosk `(13, 4)` (NOT a payphone).
 - **Blue House East of Pokémon Center (`(42, 40)`):** Touring gal offers to trade her **Obakid** (found disguised in her vacuum cleaner) for a **Phanpy**.
 - **Sailors' Blue House (`(42, 32)`):** Two old sailors hint at a secret **sailor's hideaway / pirates' cove on Route 12** with buried treasures!
 - **Upper-East Blue Villa (`(44, 16)`, east of Dept Store):** Maid jokes about swapping rich snowbirds' gold jewelry to sell at Edelweiss's CASH4GOLD.
@@ -412,6 +412,7 @@
 ## Route 13 Landmarks & Items
 - **Berry Trees:** 3 trees at `(150..152, 21)` (not yet picked).
 - **Pokémon Day Care:** Upper terrace, door at `(126, 18)`, sign at `(128, 18)`. Day Care Man/Lady + 2 Pokémon Breeders (color-variant inheritance tip; verified turns 5882–5907).
+  - **Behind Day Care North Path (`(119..120, 5..18)`, discovered turns 7420–7428):** Open grass runs north between cliff (`x=118`) and Day Care fence (`x=121`): **`Blk. Apricorn` tree `(119, 7)`** (picked turn 7426) and **Surf lake dock `(116..117, 10..11)`** down stairs `(118, 11)` facing an accessible western grassy shore `(110..111, 7..10)` (revisit with HM Surf!).
 - **Fenced Item Ball:** `(126, 25)` below the Day Care terrace — **`Full Heal`** (collected via stairs `(134, 25)`, turns 5895–5907).
 - **HM01 Cut Shortcut Tree:** `(106, 24)` — cut to reach Reservoir Tunnel directly.
 - **Reservoir Tunnel Entrance:** Cave mouth at `(95, 20)` (sign at `(96, 21)`), enters Reservoir Tunnel at `(61, 19)`.
@@ -434,9 +435,9 @@
   - Right Guard `(10, 6)`: `"Sorry, but it's clear you aren't a Mandrake tourist. Go be poor elsewheres."`
   - **Cash Threshold Tests:**
     - Re-tested both guards with **`₽10,255` cash** (turns 5813–5815, after selling `Star Piece`) — **STILL REJECTED** with exact same dialogue.
-    - Re-tested both guards with **`₽21,479` cash** (turns 6908–6914, after Grandpa's `NeverMeltIce` `+₽7,000` payout) — **STILL REJECTED** with exact same verbatim dialogue (`₽20,000` is NOT enough, or it is NOT a wallet-cash check!).
+    - Re-tested both guards with **`₽21,479` cash** (turns 6908–6914) AND at **`07:56 PM` (`₽21,429`, turn 7497)** — **STILL REJECTED** with exact same verbatim dialogue. (Actual route into North Edelweiss is via **Wall Breach `(21, 5)` -> `The Old Town` NW Alley south alcove `(10, 11)` -> `North Edelweiss (58, 29)`**, discovered turn 7544!)
   - **Athanto Map (Turn 5406 & 5830)** confirms North Edelweiss connects directly behind this gatehouse (and is the sole gateway to the northern half of Athanto).
-- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks into **`The Old Town`** (`(35, 34)`), which leads to optional side-dungeon **`Old Headquarters`** (solid north wall behind Bug Punk Head `(9, 3)` verified turns 5837–5845 — does NOT connect into North Edelweiss!).
+- **Secret Wall Breach `(21, 5)`:** 11 tiles east of the main gatehouse along the northern brick wall (`y=6`)! Stepping into `(21, 5)` sneaks into **`The Old Town`** (`(35, 34)`), which connects BOTH to optional side-dungeon **`Old Headquarters`** (`(29, 4)`) AND **forward to `North Edelweiss (58, 29)` via NW Alley exit alcove `(10, 11)`** (discovered turn 7544!).
 - **Encounter Mechanics (Verified Turns 4716–4763):**
   - Wild encounters occur on **both** pale mossy strips (`y=20..21`) and dark gray cave floor (`(35, 19)` triggered wild Roggenrola).
   - Observed species:
@@ -1008,16 +1009,18 @@
 ## Access & Layout
 - **Entrance from Route 13 West:** Secret brick wall breach at **Route 13 `(21, 5)`** (11 tiles east of the blocked North Edelweiss Main Gatehouse `(9..10, 6)`) -> enters **The Old Town** at **`(35, 34)`**.
 - **East Alley (`(37..42, 31..33)`):** Dead end; locked door at `(41, 30)` *(still `"The door is locked up tight."` post-Bug-Gang, verified turn 6940)*, joke flyer at `(39, 30)` (*"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"*).
-- **Southwest Alley (`(15..27, 31..33)`):** Dead end containing a **Blue Item Ball (`Dusk Stone`)** at **`(15, 31)`** (collected turn 5122), guarded by **Punk Billy `(20, 32)`**.
-- **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**. Locked doors at `(27, 19)` *(still locked post-Bug-Gang, turn 6945)* and `(23, 19)`.
-- **Northwest Alley (`(7..19, 6..21)`):** Dead end guarded by **Punk Avril `(13, 6)`** (Match Call registered!). Locked doors at `(9, 5)` and `(17, 5)`; **Edelweiss Art Museum** poster at `(11..12, 5)` ("Wonders of Watercolor" benefiting the new Edelweiss School); **Edelweiss Labs Help Wanted** flyer at `(14, 5)` (sanitation worker, diving skills for Pyukumuku tank preferred).
-- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (the ONLY enterable building/forward route in The Old Town!). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, dumpster `(32..33, 5)`, trash can `(34, 5)`.
+- **Southwest Alley (`(15..27, 31..33)`):** Dead end containing a **Blue Item Ball (`Dusk Stone`)** at **`(15, 31)`** (collected turn 5122), guarded by **Punk Billy `(20, 32)`**. Barred door `(21, 30)` = `"The door is locked up tight."` (turn 7528).
+- **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**. Locked doors at `(27, 19)` *(still locked post-Bug-Gang, turn 6945)* and `(23, 19)` *(locked, turn 7532)*.
+- **Northwest Alley (`(7..19, 6..21)`):** Guarded by **Punk Avril `(13, 6)`** (Match Call registered!). Locked doors at `(9, 5)` *(locked, turn 7540)* and `(17, 5)` *(locked, turn 7536)*; **Edelweiss Art Museum** poster at `(11..12, 5)` ("Wonders of Watercolor" benefiting the new Edelweiss School); **Edelweiss Labs Help Wanted** flyer at `(14, 5)` (sanitation worker, diving skills for Pyukumuku tank preferred).
+  - **EXIT TO NORTH EDELWEISS (`(10, 11)`, discovered Turn 7544!):** Narrow south-facing recess at `x=10..11, y=10..11` (between black voids `x=9` and `x=12`, SW of Punk Avril `(13, 6)`). Stepping onto `(10, 11)` shows a green downward exit arrow; pressing **`Down`** exits through a cracked wall breach straight into **North Edelweiss `(58, 29)`** (wall breach north at `(58, 28)`)!
+- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (optional Bug Gang dungeon). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, dumpster `(32..33, 5)`, trash can `(34, 5)`.
 
-## Wild Encounters (The Old Town — Littered Pavement)
+## Wild Encounters (The Old Town — Littered Pavement & Light-Gray Sidewalks)
 - **`Balluna` (#172, Fighting/Fairy — Bouncepad Pokémon):** Lv. 26 (`Low Kick, Bounce, Bibbidi Bop` [multi-hit Fairy]). Caught **`Artemis`** (`♀ Lv. 26`, teal/cyan color variant, Box 2, turn 5010).
 - **`Magnemite` (Electric/Steel):** Lv. 26 (can have **`Magnet Pull`**, which traps Steel-type Caspian without consuming a turn on Run!).
 - **`Obakid` (#174, Ghost — Lampshade Pokémon):** Lv. 25 (`Spite, Lucky Chant, Halloween, Shadow Sneak`). Caught **`Hecate`** (`♀ Lv. 25`, Box 2, turn 5137).
-- **`Duskull` (Ghost):** Lv. 27 (seen in east alley, turn 5395).
+- **`Duskull` (Ghost):** Lv. 27–28 (seen in east alley, turns 5395, 7511).
+- **`Sinisign` (Poison/Dark):** Lv. 26 (seen in SW alley, knows `Sludge`, turn 7519).
 
 ## Trainers Defeated (The Old Town)
 - **Biker Rod `(34, 29)`** (`+₽1,080` w/ Amulet Coin): `Boomboom Lv. 28`, `Boombomb Lv. 30` (Fire/Steel, Sturdy), `Boomboom Lv. 28`.

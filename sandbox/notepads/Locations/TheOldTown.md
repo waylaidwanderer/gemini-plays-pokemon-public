@@ -3,16 +3,18 @@
 ## Access & Layout
 - **Entrance from Route 13 West:** Secret brick wall breach at **Route 13 `(21, 5)`** (11 tiles east of the blocked North Edelweiss Main Gatehouse `(9..10, 6)`) -> enters **The Old Town** at **`(35, 34)`**.
 - **East Alley (`(37..42, 31..33)`):** Dead end; locked door at `(41, 30)` *(still `"The door is locked up tight."` post-Bug-Gang, verified turn 6940)*, joke flyer at `(39, 30)` (*"Call center operatives wanted! Start your career in IT today! - Legitima Desktop Support"*).
-- **Southwest Alley (`(15..27, 31..33)`):** Dead end containing a **Blue Item Ball (`Dusk Stone`)** at **`(15, 31)`** (collected turn 5122), guarded by **Punk Billy `(20, 32)`**.
-- **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**. Locked doors at `(27, 19)` *(still locked post-Bug-Gang, turn 6945)* and `(23, 19)`.
-- **Northwest Alley (`(7..19, 6..21)`):** Dead end guarded by **Punk Avril `(13, 6)`** (Match Call registered!). Locked doors at `(9, 5)` and `(17, 5)`; **Edelweiss Art Museum** poster at `(11..12, 5)` ("Wonders of Watercolor" benefiting the new Edelweiss School); **Edelweiss Labs Help Wanted** flyer at `(14, 5)` (sanitation worker, diving skills for Pyukumuku tank preferred).
-- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (the ONLY enterable building/forward route in The Old Town!). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, dumpster `(32..33, 5)`, trash can `(34, 5)`.
+- **Southwest Alley (`(15..27, 31..33)`):** Dead end containing a **Blue Item Ball (`Dusk Stone`)** at **`(15, 31)`** (collected turn 5122), guarded by **Punk Billy `(20, 32)`**. Barred door `(21, 30)` = `"The door is locked up tight."` (turn 7528).
+- **Central Plaza (`(27..36, 21..33)`):** Patrolled by **Biker Rod `(34, 29)`** and **Biker Axel `(31, 21)`**. Locked doors at `(27, 19)` *(still locked post-Bug-Gang, turn 6945)* and `(23, 19)` *(locked, turn 7532)*.
+- **Northwest Alley (`(7..19, 6..21)`):** Guarded by **Punk Avril `(13, 6)`** (Match Call registered!). Locked doors at `(9, 5)` *(locked, turn 7540)* and `(17, 5)` *(locked, turn 7536)*; **Edelweiss Art Museum** poster at `(11..12, 5)` ("Wonders of Watercolor" benefiting the new Edelweiss School); **Edelweiss Labs Help Wanted** flyer at `(14, 5)` (sanitation worker, diving skills for Pyukumuku tank preferred).
+  - **EXIT TO NORTH EDELWEISS (`(10, 11)`, discovered Turn 7544!):** Narrow south-facing recess at `x=10..11, y=10..11` (between black voids `x=9` and `x=12`, SW of Punk Avril `(13, 6)`). Stepping onto `(10, 11)` shows a green downward exit arrow; pressing **`Down`** exits through a cracked wall breach straight into **North Edelweiss `(58, 29)`** (wall breach north at `(58, 28)`)!
+- **Northeast Courtyard (`(28..36, 5..10)` via `x=32` narrow alley):** Contains **OPEN BACK DOOR `(29, 4)` -> `Old Headquarters` `(4, 48)`** (optional Bug Gang dungeon). Also closed door `(35, 4)` *(still locked post-Bug-Gang, turn 6948)*, dumpster `(32..33, 5)`, trash can `(34, 5)`.
 
-## Wild Encounters (The Old Town — Littered Pavement)
+## Wild Encounters (The Old Town — Littered Pavement & Light-Gray Sidewalks)
 - **`Balluna` (#172, Fighting/Fairy — Bouncepad Pokémon):** Lv. 26 (`Low Kick, Bounce, Bibbidi Bop` [multi-hit Fairy]). Caught **`Artemis`** (`♀ Lv. 26`, teal/cyan color variant, Box 2, turn 5010).
 - **`Magnemite` (Electric/Steel):** Lv. 26 (can have **`Magnet Pull`**, which traps Steel-type Caspian without consuming a turn on Run!).
 - **`Obakid` (#174, Ghost — Lampshade Pokémon):** Lv. 25 (`Spite, Lucky Chant, Halloween, Shadow Sneak`). Caught **`Hecate`** (`♀ Lv. 25`, Box 2, turn 5137).
-- **`Duskull` (Ghost):** Lv. 27 (seen in east alley, turn 5395).
+- **`Duskull` (Ghost):** Lv. 27–28 (seen in east alley, turns 5395, 7511).
+- **`Sinisign` (Poison/Dark):** Lv. 26 (seen in SW alley, knows `Sludge`, turn 7519).
 
 ## Trainers Defeated (The Old Town)
 - **Biker Rod `(34, 29)`** (`+₽1,080` w/ Amulet Coin): `Boomboom Lv. 28`, `Boombomb Lv. 30` (Fire/Steel, Sturdy), `Boomboom Lv. 28`.
