@@ -74,6 +74,7 @@
 ## East Route 16 (`West Connection: Wormwood Borough (35, 19) <-> East Route 16 (0, 17)`, `Entered Turn 6693`)
 - **Rusted Payphone `(14, 15)` (`Called Turn 6713–6717`, `¥50`):** Mom grabs the phone from Big Bro (`asks about Monty, evaluates PokéDex at 152 Seen / 62 Caught, and offers save prompt`).
 - **Bog Water Crossing (`Launched Surf at (22, 15) -> (23, 15)`, `Turn 6720`):** Southern land branch ends at `(18, 20)`; main route proceeds via `HM03 Surf` onto the eastern bog channel `(23, 15) -> (23, 10) -> (32, 10) -> (32, 11) -> (36, 11) -> (36, 13) -> (38, 13) -> (38, 14) -> (42, 14) -> eastern shore (43, 14)` (`note optional Cut bush in water at (32, 12) leading to southern shore (30, 17)`).
+- **Eastern Signpost `(53, 16)` (`Verified Turn 6727`):** *"Cascade City ahead, Sunbleached Cliffs South."* (`Sunbleached Cliffs` branches south around `x = 53..59, y = 20+`; **East Border `(59, 18) <-> Cascade City (0, 52)`**!).
 - **Items (`East Route 16`):**
   - **Gold TM Item Ball `(41, 10)` (`COLLECTED Turn 6724`, via landing pocket `(41, 13)`):** **`TM18 Rain Dance`**!
 - **Wild Pokémon (`East Route 16`):**
