@@ -312,6 +312,10 @@
   - **Playing-Card Backroom Archway (`(6, 11)`):** Blocked by white-suited bouncer `(5, 12)` (*"for Uncle Luc's eyes only!"* — likely unlocks via Luciano's jobs).
   - *(Note: Far-west hallway `(0, 25)` is a closed dead end; check NE bar/slot machines/jazz band too!)*
 - **North Edelweiss Pokémon Gym & Museum of the Arts (`(22, 56)`, pillar `(19, 58..59)`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* (Water-type Gym #4; classical glass-roofed building in SW).
+  - **Gym Unlock Quest (Met Fabrizia at `(25, 58)`, turns 7904–7912):**
+    - Both the Museum/Gym AND **Edelweiss Labs** require Fabrizia: she says you need city official permission for Edelweiss Labs (*"which I only award to my art students and to Trainers with my Gym Badge"*).
+    - **Why Gym is closed:** Fabrizia opened the **North Edelweiss Schoolhouse `(51, 58)`** for BOTH North & South Edelweiss kids, and the Southside guards agreed to make an exception for the kids, but **the Northside stair guards won't budge** (she slipped: *"My fath-- I mean... The stair guards won't listen to me."*!).
+    - **Task:** *"If you found a way to convince them, we could finally open the school. Until then, I'm afraid I can't accept any Gym battles."* -> Check South Stairs guards `(34..35, 64)`, Schoolhouse guard `(51, 59)`, or **Luciano** (at `La Cosa Nostra` / PokéNav!).
 - **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** LOCKED upon stepping onto `(45, 59)` (*"The door to the lab is locked. Looks like you need special authorization to get inside."* — verified turns 7898–7899!).
 - **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
 
