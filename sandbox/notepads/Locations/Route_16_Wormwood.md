@@ -53,3 +53,6 @@
   - **`Patchy` `(14, 12)` (`Elite-Four-Tier Superboss Questline`, `Accepted Turn 6554–6558`):**
     - **Lead #1 (`Sunbleached Cliffs`):** Just east of `Wormwood Borough` lies **`Sunbleached Cliffs`** (`a local training hotspot near Cascade`). When the sun glares just right on the cliffside, trainers have seen the **apparition of a Masked Man**.
     - **CRITICAL LEVEL WARNING:** Patchy explicitly warns that these marks once held their own against **Athanto's Elite Four** (*"They WILL NOT hold back even slightly, and will NOT fight fairly at your Level. If you aren't completely prepared, you'll be crushed"*). Defer challenging the Masked Man apparition until League-ready endgame levels!
+- **Rival `Monty` & `Willow` Confrontation Cutscene (`Triggered at (26, 19)`, `Turns 6570–6576`):**
+  - Monty storms out complaining `Wormwood Borough` has no Gym. When Willow arrives and tries to apologize, Monty lashes out at both Willow and Iris (*"Willow, Iris. We're over! And if you don't stay out of my way, for good... You're gonna end up hurt"*) and marches east toward **`Cascade City`**.
+  - Willow asks for Iris's help catching up to Monty before something bad happens, revealing **`Cascade City`** just ahead hosts a **Circus run by the 6th Athanto Gym Leader**, and heads east ahead of Iris.
