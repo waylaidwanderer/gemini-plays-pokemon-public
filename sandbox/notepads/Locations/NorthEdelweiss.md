@@ -41,6 +41,8 @@
     - **#3 Blue Puddle `(9, 8)` — `Swimmer Simone` (DEFEATED turns 8044–8060, `+₽594` w/ Amulet Coin):** `Spawnge ♀ Lv. 32` (blue sea sponge, slow, weak `Bubble Beam`, nearly OHKO'd by `Mud Bomb`), `Sacosap ♂ Lv. 33` (**confirmed Water/Grass** photosynthetic sea slug! `Leech Seed, Bubble Beam` — weak to Flying `Chatter`!), `Shellos ♂ Lv. 32` (`Body Slam`).
     - **Leader Podium `(12, 4)` — `Leader Fabrizia` (IN PROGRESS, 5 Pokémon, Single Battle!):**
       - Custom signature move **`Watercolor`**: special Water-type move with **high confusion chance** (`48 dmg` to Shellie in Rain, `56 dmg` from Optoad in Rain / `30` to 0.5x Water/Steel Caspian in Rain / `50` to Electra out of Rain).
+      - **Round 1 Result (Turn 8115):** Close loss (`Lost ₽9,810` -> 50% wallet blackout penalty! Wallet `₽19,620 -> ₽9,810`). Kept `+1,714 EXP` (`Optoad 894` + `Hirameken 820`).
+      - Confirmed **`Politoed ♀ Lv. 33`** speed = **`59–60`** (outsped Orpheus `58`, slower than Vulcan `61`); Fabrizia carries **`2x Hyper Potion`**.
       - `#1 Politoed ♀ Lv. 33` (teal variant, NOT Drizzle; holds **`Damp Rock`** for **8-turn Rain**! `Rain Dance, Watercolor` — switched out at ~43% HP after `-2` acc from `Mud Bomb`).
       - `#2 Optoad ♀ Lv. 36` (purple multi-eyed toad in Ultra Ball; **confirmed Water/Psychic** — ate **`Colbur Berry`** vs Ares's doubled `Payback`! Weak to Electric & Dark, resists Steel `0.5x`, slower than Caspian `78 Spe`, NO Swift Swim, bulky SpD, `Watercolor` — DEFEATED turn 8082, `894 EXP`).
       - `#3 Hirameken ♂ Lv. 33` (ninja flatfish; **`W. Shuriken`** +1 priority multi-hit 2–5x, **NOT** Skill Link, `Detect`; neutral to Ground `Mud Bomb` ~54%).
