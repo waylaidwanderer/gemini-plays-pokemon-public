@@ -288,22 +288,56 @@
 
 # North Edelweiss
 
-## Access
-- **From Route 13 West:** Sneak through the northern brick wall breach at **Route 13 `(21, 5)`** -> **`The Old Town (35, 34)`** -> head to the **Northwest Alley** (past Punk Avril `(13, 6)`) and step `Down` through the narrow south-facing exit alcove at **`(10, 11)`** -> exits through the cracked wall breach `(58, 28)` into **North Edelweiss `(58, 29)`** (discovered turn 7544!).
-- *(Note: Route 13 West Main Gatehouse `(9..10, 6)` guards always reject Astra before entering from The Old Town — check if they can now be opened/approached from inside North Edelweiss!)*
+## Access & City Exits
+- **Old Town Wall Breach (`(58, 28)`, step `Up` from `(58, 29)`):** OPEN. Primary entry via Route 13 `(21, 5)` -> `The Old Town (35, 34)` -> NW Alley south exit alcove `(10, 11)` -> `North Edelweiss (58, 29)` (discovered turn 7544!).
+- **East Gatehouse (`(59, 49)`):** Enters Route 13 West Main Gatehouse interior at `(1, 26)` (flanked by 2 Luciano mobsters at `(1, 25)` & `(1, 27)` keeping tight security; Route 13 West side guards reject non-tourists).
+- **South Stairs (`(34..35, 65+)` to South Edelweiss):** BLOCKED by 2 Luciano mobsters at `(34, 64)` & `(35, 64)` (`"Nobody's allowed through!"`).
+- **North Gatehouse (`(32..37, 28)`):** OPEN! Warps to Gatehouse `(6, 19)` -> north exit `(6, 1)` -> **Route 14 & Bay of Athanto `(18, 68)`**. Right receptionist `(9, 10)`: hints Surf reaches **Watercress Port** across the bay.
 
 ## Arrival Cutscene (Turns 7544–7552)
 - Immediately upon arriving at `(58, 29)`, a white-suited Luciano mobster ran up to `(58, 30)`:
   - Gifted the **`Coin Case`** (Key Item, turn 7550!) from **Uncle Luc (Luciano)**!
   - Delivered message: *"Uncle Luc' wants to see you at **La Cosa Nostra** by sundown tonight. He's quite excited for your arrival, but he's not to be kept waiting - capische?"*
 
-## Landmarks & NPCs
-- **Pokémon Center (`(53, 47)`):** Standard Monomyth PC (respawn locked turn 7566!).
-  - 1F: Nurse Joy `(7, 11)`, Name Rater & free Move Relearner on left counter, pink-hatted clerk on right counter `(13, 14)`.
-  - 2F Mezzanine (red stairs at `(1..2, 10)`): Poké Mart clerk `(2, 3)` (interact from `(4, 3)` facing Left) sells `PokéBall (₽200), Great Ball (₽600), Potion (₽300), Super Potion (₽700), Antidote (₽100), Paralyze Heal (₽250), Awakening (₽300), Revive (₽2000), Escape Rope (₽550), Super Repel (₽500)`. *(Restocked `Great Ball x10` + `Super Repel x4`, turns 7562–7564 -> wallet `₽13,429`.)*
-- **East Gatehouse (inside):** Just east of PC at `x=59, y=49` (connects toward Route 13 West?).
-- **Upper-East Stairs (`(48..49, 47..)`):** Just west of PC, climbs toward rooftop café terrace (`(52, 35)` gold-banner doorway spotted!).
-- **Key targets:** **La Cosa Nostra** (Luciano's casino/venue), **Edelweiss Labs** (starter crate mystery), **North Edelweiss Gym** (4th Badge; Monty waiting!), **Edelweiss Art Museum** ("Wonders of Watercolor" poster seen in The Old Town).
+## Layout (`x=13..59, y=21..64`)
+- **Central Fountain:** `(33..36, 51..54)`; City Signpost **`(33, 55)`** (*"-North Edelweiss- Athanto's crown jewel along the sea."*).
+- **West Terrace Stairs:** T1->T2 **`(20..21, 47..40)`** | T2->T3 **`(20..21, 35..29)`**.
+- **East Terrace Stairs:** T1->T2 **`(48..49, 47..40)`** | T2->T3 **`(48..49, 35..29)`**.
+- *(Note: Outdoor & indoor vertical stair tiles advance at ~0.5x rate per single tap.)*
+
+## Major Story Buildings
+- **`La Cosa Nostra` (`(27, 46)`, doormat `(27, 47)`):** Purple-brick venue with spade emblem `♠ LA COSA NOSTRA` right west of central boardwalk (Luciano's summons!).
+- **North Edelweiss Pokémon Gym & Museum of the Arts (`(22, 56)`, pillar `(19, 58..59)`):** *"Leader & Curator: **Fabrizia** — The Water-Powered Prima Donna!"* (Water-type Gym #4; classical glass-roofed building in SW).
+- **North Edelweiss Laboratory (`(45, 58)`, sign `(47, 59)`):** Edelweiss Labs (tall white/blue gold-banner building in SE — starter crate mystery!).
+- **North Edelweiss Schoolhouse (`(51, 58)`, sign `(53, 59)`):** BLOCKED by white-suited Luciano mobster `(51, 59)` (`"School's out - permanently... ain't no way this school is bringing in South Edelweiss trash."`).
+
+## Pokémon Center & Shops (4/4 Red-Mat Central Ave Shops Verified, Turns 7560–7814)
+- **Pokémon Center (`(53, 47)`):** Respawn locked turn 7566!
+  - 1F: Nurse Joy `(7, 11)`, Name Rater & free Move Relearner left counter, pink-hatted clerk right counter `(13, 14)`.
+  - 2F Mezzanine (stairs `(1..2, 10)`): Poké Mart `(2, 3)` (interact from `(4, 3)` facing Left) sells `PokéBall ₽200, Great Ball ₽600, Potion ₽300, Super Potion ₽700, Antidote ₽100, Paralyze Heal ₽250, Awakening ₽300, Revive ₽2000, Escape Rope ₽550, Super Repel ₽500`. *(Bought `Great Ball x10` + `Super Repel x4`, turns 7562–7564 -> `₽13,429`.)*
+- **`(29, 39)` (SW Red Mat) — Bespoke Adornments Pokémon Boutique:** Clerk `(3, 3)` checks Pokémon compatible with their fashion lookbook (`Yes/No` declined for now).
+- **`(29, 32)` (NW Red Mat) — Law Office:** Lawyer `(3, 3)` sells **`Weakness Policy`** for **`₽30,000`**.
+- **`(40, 32)` (NE Red Mat) — Crown Carat Jewelers:**
+  - North Clerk `(5, 4)`: `Hard Stone ₽4,800`, `Float Stone ₽1,200`, `Icy/Smooth/Heat/Damp Rock ₽4,800`.
+  - East Proprietor `(10, 6)`: `Luxury Ball ₽40,000`, `Nugget ₽10,000`, `Star Piece ₽9,800`, `Big Pearl ₽7,500`.
+- **`(40, 39)` (SE Red Mat) — Souvenir Doll Shop:** 14 room dolls at `₽3,000` each (`Clefairy, Ditto, Magnemite, Gulpin, Togepi, Dolleep, Boomboom, Spinarak, Pyukumuku, Ravond, Duskull, Geckgrande, Stuxnezumi, Resonhare`).
+- *(No Fire Stone / Evolution Stone vendor in North Edelweiss; no lonely musician for South Edelweiss Banjo Guitarist `(67, 13)`.)*
+
+## Terraced Gold-Banner Apartments (10/10 Cleared, Turns 7672–7863)
+*(Each villa enters at `(3, 9)`; NW stairs `(0, 5..2)` -> `Right` leads to its private rooftop hatch.)*
+- **West T1 Left `(15, 47)`:** Family of 3 (South trade/gang lore). Roof empty.
+- **West T2 Left `(15, 35)`:** Couple (Fabrizia takes Gym Battles at Museum). *(Roof top row `(14..17, 32)` unclimbed.)*
+- **West T2 Right `(24, 35)`:** Boyfriend hints **Route 14 night hot-water Fire-type Pokémon**; girlfriend hints **Evolution Seer in town**. Roof **`(26, 33)`**: **COLLECTED `Ultra Ball`** (turn 7719)!
+- **West T3 Left `(15, 24)`:** Trick Room (`Dolleep/Petigao`) & Topsy-Turvy strategy tips. Roof woman `(17, 22)` lore only.
+- **West T3 Right `(24, 24)`:** **Psychic NPC `(7, 7)` GIFTED `Twisted Spoon`** (Battle Items, turn 7710) for strong party bond! Roof empty.
+- **East T1 Left `(43, 47)`:** Couple praising white-suited mobsters + pet orange/white puppy. Roof empty.
+- **East T2 Left `(43, 35)`:** HM jokes (`Surf/Rock Smash`). Roof silver-haired gent `(45, 33)` class-divide lore.
+- **East T2 Right `(52, 35)`:** Elderly couple (Athanto Dex & Old Town lore). Roof empty.
+- **East T3 Left `(43, 24)`:** Couple warns **Electric-types thrive in Athanto's waters** (watch for Fabrizia!) + seabed **Dive** hint. Roof empty.
+- **East T3 Right `(52, 24)`:** Mom complains Fabrizia wants South Edelweiss kids in her new school. Roof **`(52, 22)`**: **ONE-TIME FREE MOVE TUTOR** (tapping fingers to breeze -> implies **`Metronome`** — **untouched/preserved!**).
+
+## Optional Unchecked Cleanup
+- `Itemfinder` not yet pinged outdoors; apt `(15, 35)` top roof row `(14..17, 32)`; North Gatehouse left NPCs `(2, 10) / (3, 5..6) / (9, 15)`.
 
 
 <hr>
