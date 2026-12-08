@@ -9,7 +9,13 @@
   - Soft diagonal mist/fog overlay; transitions from Wood Avens pine woods (`x<=10`) to misty grey-green swampland (`x>=11`).
   - **Giant 2-Tile Lily Pads** (e.g. `(17..18, 17)`): Stepping toward a lily pad across a 1-tile bank edge performs an automatic **2-tile hop** (`(15, 17) -> (17, 17)` and `(18, 17) -> (20, 17)`), with a normal **1-tile step** across the pad itself (`(17, 17) -> (18, 17)`). Interleave `sleep 300` between chained hops.
   - **Bog Water IS Surfable (One-Button Auto-Surf!):** Pressing `A` facing bog water immediately mounts `HM03 Surf` (verified Turn 8949: `(20, 16)` facing `Up` -> `(20, 15)` surfing). Reeds/aquatic grass patches spotted in bog water (`(26..27, 14)`).
-  - **Unexplored branches:** North bank `(14, 12..15)` along `x=14`; surfable bog water north/south of the first island (`x=16..27+`); **Wood Avens Hex Maniac hint:** the haunted bog hides an *"incredible secret"*.
+- **Landmarks & Forks:**
+  - **Boardwalk `(37..44, 19..20)`:** Reached by 2-tile hop `(35, 19) -> (37, 19)` east of tall grass patch `(29..34, 19..22)`. Any 1-tile water gap between land/bridge/lily-pad is an auto 2-tile hop!
+    - **North Lily-Pad Branch:** `(39, 19) -> (39, 17) -> (39, 14) -> (39, 11)` reaches north bog bank (`y=6..8` tall grass strip going west toward clearing `(23, 4..6)`).
+    - **East Lily-Pad Branch (unexplored):** `(44, 20) -> (46, 20)` continuing east toward Wormwood Borough.
+  - **Giant Hollow Stump / Nest `(38..39, 4)`:** Tucked into northern tree alcove north of `(38..39, 5)`. Pressing `A` & bumping `Up` at both `(38, 5)` and `(39, 5)` gave no reaction at `12:52 AM` (Turn 8986–8987; check if decorative or daytime/Dig/Secret Power/Honey/Itemfinder spot).
+  - **Unexplored branches:** North bank west clearing `(23, 4..6)`; east boardwalk/lily pad `(46, 20)+`; west entrance north strip `(14, 12..15)`; surfable bog water north/south (`Wood Avens` Hex Maniac hint: haunted bog hides an *"incredible secret"*).
+  - **In-game clock rolled over to new day (`12:52 AM`, Turn 8978)!** Can toss another `₽100` in Wood Avens Wishing Well `(27, 35)` upon return!
 
 ## Berry Trees (Harvested Turns 8940–8945)
 - **`(7, 14)`:** **`Rindo Berry x1`** (Grass-resist berry! Harvested Turn 8942).
@@ -29,4 +35,4 @@
    - `Vulcan` -> **Lv. 37** (`101/69/45/67/49/69`). Lore: *"You're after herbs, hm? Don't expect me to give up my favorite foraging spot so easily!"* / *"Fine! I'll give you a foraging tip!"*
 
 ## Wild Encounters Observed
-- *(None yet.)*
+- **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977). `Super Repel` active from Turn 8981 (`x1` left; repels all `<Lv. 40` mons while `Shellie` Lv. 40 leads).
