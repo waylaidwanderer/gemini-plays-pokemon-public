@@ -702,6 +702,9 @@
 - **Route 16 East (east of `Wormwood Borough`, enters at `(0, 17)`):**
   - **`(14, 15)`:** Working **Payphone** (`₽50` to call home).
   - **`(41, 10)`:** **`TM18 Rain Dance`** (yellow TM ball on north alcove reachable by surfing the open-water northern lane `y=10..14` around the aquatic reeds — **0 wild encounters**, infinite use! Collected Turn 9512).
+  - **`(53, 16)` Sign:** `"-Route 16- The Spirits' Bog | Cascade City ahead, Sunbleached Cliffs South."`
+    - **South `(53..55, 22+)`:** Leads to **`Sunbleached Cliffs`** (local training hotspot + Patchy's E4-tier masked-man superboss lead — defer masked man!).
+    - **East `(y=18..19)`:** Leads directly to **`Cascade City`** (Circus Gym #6!).
   - *(Auto-Surf timing note: use `sleep 2500` after pressing `A` facing water so subsequent directional steps aren't eaten by the mount animation.)*
 - *Hollow stumps / giant nests (3 found — non-interactive to `A`/bump at both `12:52 AM` & `11:02 AM`):* `(20..21, 4)`, `(38..39, 4)`, **`(14..15, 28)`** (each seems paired w/ nearby bog clearing; check later if Secret Power / postgame / Honey).
 - *Steph's foraging tip (Turn 8972):* `"Look closely along the ground. There are Absorb Bulbs and Energy Roots around here."`
