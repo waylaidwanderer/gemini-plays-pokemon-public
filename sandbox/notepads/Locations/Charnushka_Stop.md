@@ -14,7 +14,7 @@
 - **Bag / Menu Hygiene Notes (`Verified Turns 7497–7517, 7575–7578`):**
   - When teaching an HM/TM from the Bag to a Pokémon with 4 moves, `"Should a move be forgotten? > Yes"` takes only **1 `A`** before opening the 5-row move screen (`whereas Move Relearner's "Teach <Move>? > Yes" jumps directly to the 5-row move screen`).
   - Using stackable `Medicine` items (`Hyper Potion`, `Fresh Water`, etc.) in the Overworld Party screen **stays inside `"Use on which Pokémon?"`** for consecutive applications until that item stack reaches `0` (which auto-returns to `Medicine`) or `B` is pressed. Pressing `Up` from Slot 0 `(0, 0)` wraps to `Cancel` and subsequent `Up` presses climb the right column `(1, 2) -> (1, 1) -> (1, 0)`.
-  - Closing the Overworld Bag back to the field takes **3 `B` presses** (`2x B` to exit Bag to `PAUSE`, `1x B` to close `PAUSE`).
+  - Closing the Overworld Bag back to the field takes **2 `B` presses** (`1x B` to exit Bag to `PAUSE`, `1x B` to close `PAUSE`; `3x B` only if an item's `2x3` action sub-menu is currently open, `Verified Turn 7627`).
 
 ## Route 17 — The Cascading Slopes (`South Entry: (12..13, 88) <-> Rest Stop (32..33, 0)`, `Entered Turn 7514`)
 - **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
