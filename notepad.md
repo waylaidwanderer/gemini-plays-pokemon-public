@@ -146,7 +146,8 @@
           2. **`Bomsheal`** ♀ Lv47 (`Water / Fire`, Ability: **`Flame Body`**, held **`Air Balloon`**; AI used **`1x Hyper Potion`** [no 2nd Hyper Potion]; observed moves: `Scald`, `Flame Burst`)
           3. **`Medicham`** ♀ Lv46 (`Fighting / Psychic`; observed moves: **`ChakraPoints`**, `ThunderPunch`)
           4. **`Incuram`** ♂ Lv46 (`Fighting` [evolved `Inculamb`]; observed moves: `Hypnosis`, `Dream Eater`, `Aura Sphere`)
-          5. **`Balonceo`** ♂ Lv48 (`Fighting / Fairy`; observed move: `Acrobatics`)
+          5. **`Balonceo`** ♂ Lv48 (`Fighting / Fairy`; outsped `76 Spe` `Athena`, outsped by `128 Spe` `Seraph`; observed move: `Acrobatics`)
+          6. **`Draclobba`** ♀ Lv47 (`Dragon / Fighting` winged dragon-brawler Fakemon, Ability: **`Mold Breaker`**; observed move: `Dual Chop` [`2x` weak to `Psychic` & `Flying` — hard-countered by `Athena`'s `FeatherDance` + `Chatter`, `Demeter`'s `Twisted Spoon` `Psychic`, & `Psyche`!])
       - **`Clown Bom` `(16, 5)` (`DEFEATED Turn 7265`, `¥1,512` w/ `Amulet Coin`):**
         1. **`Meditite`** ♂ Lv43 (`Psychic / Fighting`; used `Zen Headbutt`)
         2. **`Riotgeare`** ♂ Lv42 (`Steel`-type armored warhorse Fakemon; slower than `49 Spe` `Limulus`, weak to `Drain Punch`, used `H.Horsepower`, `Iron Defense`, & `Jump Kick`; `Demeter` reached `Lv44` and learned **`Giga Drain`** [`75 BP / 100 Acc`] over `Magical Leaf`)
