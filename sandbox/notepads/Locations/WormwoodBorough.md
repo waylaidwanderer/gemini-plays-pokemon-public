@@ -16,7 +16,9 @@
   - **Togepi `(21, 17)`** (Otto's pal, playing in mud).
   - **Rucksack `(20, 16)`:** Flavor text only (NOT a PC — actual PC is inside Trade Club!).
   - **Truffle Girl `(18, 15)` & Slurpuff `(19, 15)`:** Gave free **`Tiny Mushroom x1`** (Turn 9421; check if daily!).
-- **Patchy (Gym Guide) `(14, 12)`:** Offers extra-curricular detective leads (*"all I have are leads on these guys... Still interested?"* `[Yes/No]`; scout chose `No` Turn 9429 — follow up!).
+- **Patchy (Gym Guide) `(14, 12)` (ACCEPTED Turns 9496–9501):** Gives **optional Elite-Four-tier superboss bounty leads** (can call him on PokéNav for reminders!):
+  - **Lead #1 — `Sunbleached Cliffs` (just east of Wormwood):** Local training hotspot. When the sun glares just right on the cliffside, trainers have seen *"the apparition of a **masked man**. That's your mark."*
+  - **CRITICAL WARNING:** Patchy explicitly warns these men could hold their own against **Athanto's Elite Four**, WILL NOT hold back, and **will NOT fight fairly at our current level** (`Lv. 39–42`). **DEFER until late-game / post-Badge #7–8!**
 - **Wandering red-haired NPC `~(25..28, 13)`:** Hint: on some days a special trader sits in the **top-left seat** of the Trade Club with the best deals!
 - **Rival Monty & Willow Cutscene `(26, 19)` (COMPLETED Turns 9467–9482 — NO battle!):** Monty raged that Wormwood has no Gym, saw Astra & Willow together, accused Willow of taking his money/childhood/hometown/best friend, vowed to be #1 (*"Willow, Astra. We're over! ...stay out of my way, for good... You're gonna end up hurt."*), and stormed east. Willow apologized and asked Astra for help catching him at **Cascade City** (east, just ahead) — its Gym (#6) is a **circus run by an Athanto Gym Leader**!
 
@@ -52,7 +54,5 @@
    - Blonde NPC `(1, 6)`: Wormwood was built off-grid by trainers wanting a break from the big city in **`Cascade`**.
    - Bed NPC `(8, 3)`: Heard ghost stories about the swamp **east** of Wormwood (*"haunted, like by HUMAN ghosts, right?"*).
 
-## Remaining Unexplored
-- **Patchy `(14, 12)`** `[Yes/No]` extra-curricular detective leads (check right now!).
-- **East exit (`x=30+, y=19..20`)** toward eastern haunted swamp -> **`Cascade City`** (Circus Gym #6).
-- *(Far-west `x<=9` verified solid pine trees Turn 9489; all 4 buildings fully cleared!)*
+## Exploration Status
+- **100% CLEARED!** All 4 buildings, Otto's camp, Truffle Girl (`Tiny Mushroom`), Monty/Willow cutscene, Adam & Beaker nest quest, and Patchy's E4-tier superboss lead logged. Next: exit east (`x=30+, y=19..20`) toward eastern haunted swamp / `Sunbleached Cliffs` -> **`Cascade City`** (Circus Gym #6).
