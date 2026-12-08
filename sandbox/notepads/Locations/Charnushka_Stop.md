@@ -37,6 +37,7 @@
     - Note: Monomyth's western battle text displays accuracy/evasion misses as `"But it's a miss!"` (still consuming 1 PP, `Verified Turns 7604–7606`).
 
 ## Barbed Cave (`South Exit: 1F (8, 46) <-> Route 17 (10, 50)`, `Entered Turn 7673`)
-- **Dungeon Hazards (`Verified Turns 7623 & 7674–7675`):**
+- **Dungeon Hazards & Spatial Mechanics (`Verified Turns 7623 & 7674–7684`):**
   1. **Overworld Floor Spikes** (`tiles with 3 pale vertical rock barbs, e.g. (8..9, 43), (11, 42), (15, 44..45)`): Stepping on a spike tile damages every non-`Flying` / non-`Levitate` Pokémon in your party (`explained by entrance NPC at (14, 45)`). Trace `latest_grid.png` to route strictly over smooth cave tiles!
-  2. **Sliding Ice & Unstable Cracked Floors** (`fall-throughs warned on outside sign (9, 51)`).
+  2. **Sliding Ice & Unstable Cracked Floors** (`diagonal hairline cracks on floor tiles like (11, 39..40)` = fall-through holes warned on outside sign `(9, 51)`).
+  3. **White 3-Rung Ramp/Rail Tiles (`e.g. (14, 42), (10, 33)` — `Verified Turn 7684`):** Walking south off `(14, 41)` onto `(14, 42)` is blocked on foot, **requiring the `Bicycle` (`Select`)** to ride down `(14, 41) -> (14, 43)`! (`(13..16, 38..41)` is an elevated cave-grass plateau bounded on `y = 38` by a one-way southward jump ledge; main path slides north up ice `(10, 42) -> (10, 37)`).
