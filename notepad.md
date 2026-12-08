@@ -680,7 +680,9 @@
 - *Berry tree fanfare tip:* Confirming `Yes` to pick takes a ~2.5–3s fanfare before `"You put away..."` accepts `B`; add `sleep 3000` + multiple `B` presses before walking away.
 
 ## Items Collected / Spotted
-- *(Scanning — none yet beyond Berry trees.)*
+- **`(24, 21)`:** **`Absorb Bulb x1`** (forageable tan/green bulb sprout beside pine tree — leaves empty leaf husk after picking! Collected Turn 8973).
+- *Steph's foraging tip (Turn 8972):* `"Look closely along the ground. There are Absorb Bulbs and Energy Roots around here."`
+- *Decorative:* Pink spotted mushroom `(29, 18)` is non-interactive (Turn 8974).
 
 ## Trainers
 1. **`Channeler Steph`** (spun at **`(23, 18)`**, moved to `(21, 18)` — **DEFEATED Turn 8970**, **`+₽1,554`** w/ Amulet Coin -> wallet **`₽18,169`**, **PokéNav Match Call registered!**):
