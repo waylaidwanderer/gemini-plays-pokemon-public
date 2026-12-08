@@ -10,3 +10,11 @@
   - **2F Mezzanine (`same map y = 0..7`):**
     - **Poké Mart `(2, 3)` (`talk from (4, 3)`):** Sells **`Coffee` (`¥600` — restores 20 HP & raises Speed `+1`)**, `PokéBall` (`¥200`), `Great Ball` (`¥600`), `Ultra Ball` (`¥1,200`), `Timer Ball` (`¥1,000`), `Super Potion` (`¥700`), `Hyper Potion` (`¥1,500`), `Revive` (`¥2,000`), `Full Heal` (`¥800`), `Escape Rope` (`¥550`), `Max Repel` (`¥700`).
     - **Trade Counter `(9, 3)` (`talk from (9, 5)`):** Wireless/Link Trade desk.
+- **North Connection:** Stairs `(32..33, 0)` climb north onto **`Route 17` `(12..13, 88)`**.
+- **Bag / Menu Hygiene Notes (`Verified Turns 7497–7517`):**
+  - When teaching an HM/TM from the Bag to a Pokémon with 4 moves, `"Should a move be forgotten? > Yes"` takes only **1 `A`** before opening the 5-row move screen (`whereas Move Relearner's "Teach <Move>? > Yes" jumps directly to the 5-row move screen`).
+  - Closing the Overworld Bag back to the field takes **3 `B` presses** (`2x B` to exit Bag to `PAUSE`, `1x B` to close `PAUSE`).
+
+## Route 17 — The Cascading Slopes (`South Entry: (12..13, 88) <-> Rest Stop (32..33, 0)`, `Entered Turn 7514`)
+- **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
+- **Features:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder trainers patrolling vertical snow lanes (`e.g. x = 18`).
