@@ -1,0 +1,52 @@
+# Cascade City & Cascade Boardwalk
+
+## Overview
+- **Sign `(43, 56)`:** `"- Cascade City - Athanto's family entertainment destination! Boardwalk ahead."`
+- **Vibe:** Sleek modern carnival metropolis against an unreachable northern cliffside (`y<24`), seamlessly connecting south to **`Cascade Boardwalk`** (home to the **Circus Tent — Gym #6!**).
+- **Connections:**
+  - **West (`x<=0, y=52..53`):** `Route 16 East` (leads to `Wormwood Borough` & south fork `Sunbleached Cliffs`).
+  - **South (`x=45..46, y=63`):** Seamless transition → **`Cascade Boardwalk (39..40, 0)`**.
+  - **North Cliff (Currently Unreachable, `y<24`):**
+    - **`(31, 24..27)`:** Steep **`Rock Climb`** cliff wall (north alley `(30..32, 28..31)`).
+    - **`(40..43, 26..28)`:** **`Waterfall`** (across pond `(38..47, 28..30)`).
+    - **`(12..15, 27)`:** One-way return jump ledge below diagonal white stairs `(16..17, 25..26)`.
+
+## `Cascade City` Street Grid (Lower Tier)
+- **Avenue Loop:** South Ave `y=52..53 (x=11..46)`, North Ave `y=33..34 (x=16..46)`, West Ave `x=16..17 (y=33..53)`, East Ave `x=45..46 (y=33..53)`.
+- **Central Plaza:** `x=24..38, y=36..45` (clown-face floor mosaic `(28..34, 39..43)`).
+
+## `Cascade City` Buildings (8 Exterior Doors)
+| Door `(x, y)` | Name | Status | Details |
+| :--- | :--- | :--- | :--- |
+| **`(21, 50)`** | **Cascade City Hotel** *(Pokéball awning)* | Visited | Clerk `(3, 17)` charges **`₽300/night`** heal/stay (sets respawn — NO free PC found in lower city!). **PC terminal at `(6, 12)`**. 2F Hiker `(9, 8)` warns *"Whatever you do, don't hike North into the swamp [west of the city]!"* (Refers to our Route 16 Fairy Ring!) |
+| **`(36, 50)`** | **`POST` Office** | Visited | Clerk `(9, 4)`: Outgoing Code / Register Friends / Info. Clown `(16, 4)` flavor (flammable makeup + fire ring). |
+| **`(41, 50)`** | **South Apartment** | Lobby only | Units `(4, 12)`, `(9, 12)`, stairs `(11, 13)` **UNVISITED**. |
+| **`(50, 50)`** | **CCTV Surveillance House** | Locked | Plaque `(51, 50)`: `"GO AWAY / 24-7 CCTV SURVEILLANCE"`. Door: `"I only answer for delivery people."` Pushes back to `(50, 52)`. |
+| **`(41, 38)`** | **Madam Rouge's Residence** | Locked | Pink gold lettering, door locked. |
+| **`(35, 31)`** | **House of Mirrors / Funhouse** | Lobby only | Flanked by clown-ball `(34, 32)` & black-white clown-mon `(37, 32)`. Inside `(7, 25)`: jester `(6, 23)`, glass maze opening north `x=13..14`, blonde NPC trapped `(16, 23)`. **UNEXPLORED.** |
+| **`(27, 31)`** | **Board of Entertainment — Primary Office** | Locked | Plaque `(28, 31)`: `'Vaudeville Vespiquen' Class-Action lawsuit — stop inquiring!` |
+| **`(22, 31)`** | **North Apartment** | Lobby only | Units `(4, 12)`, `(9, 12)`, stairs `(11, 13)` **UNVISITED**. |
+
+## `Cascade City` Outdoor Booths
+- **`(21, 40..41)` — Sarah the Psychic** (sign `(22, 41)`): **AUTO-TRIGGER on `(21, 42)`!** `"Let me... hold your hand." -> "(Keep walking?) Yes/No"`. Choosing `Yes` backs off safely to `(20, 42)`.
+- **`(17, 28)` — Improv Guy on bench:** `"Wanna help me with my improv bit?"` `[Yes/No]` (unchecked).
+- **`(49..51, 36..38)` — Magician Booth:** Flavor skit (evolved `Shope` from hat).
+- **`(40..42, 41..43)` — East Kindler Booth:** Kindler performer + fans (`(40, 43)` from Route 5).
+- **`(11..13, 29..30)` — NW Puppeteer Booth:** Sock-puppet fight skit.
+- **`(29..33, 49..50)` — South Teddiursa/Magnet Booth:** **UNCHECKED** (4 Teddiursa-like mons + magnet pedestal).
+
+## `Cascade Boardwalk` (Seamless South District)
+- **Descent from `(39..40, 0)`:** Straight stairs `(39..40, 4..5)` → diagonal stairs #1 `(36, 7)→(35, 8)` (`Left` on `y=7` drops to `y=9`) → diagonal stairs #2 `(29, 9)→(27, 11)` (`Left` on `y=9` drops to `y=11`).
+- **Unpicked Berry Trees:** **`(24, 10)`** (red/yellow) & **`(25, 10)`** (pink).
+- **Pier (`x=7..43, y=24..29`):** Enter via pink `ENTER` arch **`(30..33, 17)`**.
+- **Buildings & Attractions:**
+  - **`(10..11, 24)` — `GIFT ♥ SHOP`** (`Gifts n' Decor`, Buy/Quit): Left clerk `(3, 2)` 20 Mats/Rugs/Cushions (`₽200–₽10,000`), Right clerk `(5, 2)` 10 Pokémon Dolls (`₽3,000` each: `Tangela, Teddiursa, Balluna, Kecleon, Yokozira, Wolfman, Snowtyv, Sootling, Spright, Joustorn`).
+  - **`(17..18, 24)` — `BIG JOHN'S`** (`Boardwalk Shop` / Mart, Clerk `(2, 3)`, **Buy / Sell / Quit**):
+    - `PokéBall ₽200`, `Great Ball ₽600`, `Ultra Ball ₽1,200`, `Fresh Water ₽500`, `Super Potion ₽700`, **`Hyper Potion ₽1,500`**, **`Revive ₽2,000`**, **`Full Heal ₽800`**, **`Super Repel ₽500`**, `Poké Doll ₽1,000`. *(Hold `Star Piece` for Speedwell `CASH4GOLD` unless needed!)*
+  - **`(24, 24)` & `(26, 24)` — `FUNCADE`** (Game Corner; `50 Coins = ₽1,000` / `500 = ₽10,000`):
+    - **Prize Clerk #1 `(3, 2)` (NO Fire Stone!):** `Moon / Shiny / Dusk / Dawn Stone, King's Rock` (`3,000 Coins` = `₽60k`), `Sachet` (`2,000 Coins` = `₽40k`).
+    - **Prize Clerk #2 `(4, 2)`:** EV Power Items (`Power Anklet/Band/Belt/Bracer/Lens/Weight`, `1,000 Coins` each).
+    - **Prize Clerk #3 `(5, 2)`:** `Home Pinball` (`7,777 Coins`).
+  - **`(39, 24..25)` — Circus Tent (GYM #6!):** Jester guard `(39, 25)` blocks door (*`"our 1,198th consecutive sold-out show! Better luck tomorrow."`*). **Willow** waits at **`(35, 25)`**!
+  - **`(41..42, 28..29)` — Cotton Candy Cart:** Vendor `(42, 27)` + `Swirlix (40, 28)` (`Yes/No` price unchecked).
+- **Unchecked Pier NPCs:** Blue orb-mon `(12, 25)`, Gentleman `(15, 26)` + pink swirl-bellied mon `(15, 27)` w/ 5 spectators, Kindler `(7, 27)`, girl `(32, 29)` + `Spritzee (33, 29)`, trainer `(34, 22)` + `Togepi (34, 23)`.
