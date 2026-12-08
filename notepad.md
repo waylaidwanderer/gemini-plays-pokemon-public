@@ -65,6 +65,7 @@
 - **Anansi** (Scribix ♂, #179, Lv. 25, Psychic/Bug — Bookworm Pokémon) — Caught in Old Headquarters Jazz Hall in PokéBall (turn 5860; knows `Odor Sleuth`). *(Box 2)*
 - **Ganesha** (Phanpy ♂, #127, Lv. 24, Ground — Long Nose Pokémon) — Caught on Route 12 Cactus Canyon deep sand in Great Ball (turn 6055; knows `Magnitude, Slam`; 50th Pokédex catch!). *(Box 2)*
 - **Demeter** (Caroot ♀, #023, Lv. 21, Grass — Produce Pokémon) — Caught in Route 7 South underground lily-pad cavern mossy island in Friend Ball (turn 6580; knows `Razor Leaf`; 51st Pokédex catch!). *(Box 2)*
+- **Nidhogg** (Snaptrap ♂, #217, Lv. 35, **Grass/Dragon**, **`Arena Trap`** — Bug Trap Pokémon) — Secret static encounter caught in **Wood Avens Magical Leaf Flower Shop `(2, 7)`** (watered w/ `Phanpy Pail` + fed Mrs. Valentine's `Haban Berry`) in Great Ball (turn 8921; knows `Dual Chop` + Grass move!). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -1311,7 +1312,7 @@
 2. **`Magical Leaf Flower Shop` `(34, 31)`** *(sign `(32, 36)`, fence gate `(33..35, 35)`)*:
    - **Blonde Clerk `(2, 3)` (Secret Base Plants):** `Wisteria Pot ₽3,000`, `Potted Palm ₽3,000`, `Hibiscus Bush ₽5,000`, `Big Plant ₽5,000`, `Sunflower Plant ₽5,000`.
    - **Gray-hat Lady `(8, 5)`:** **COLLECTED `Rawst Berry x1`** (turn ~8792). Hints Mrs. Valentine grows prized `Haban Berries`.
-   - **Suspicious Potted Plant `(2, 7)` [PENDING]:** Girl `(3, 6)` says it showed up on its own and *opens up like a mouth when Mrs. Valentine brings `Haban Berries`*! Prompts: water with **`Phanpy Pail`** (`Yes/No`). Likely static encounter!
+   - **Suspicious Potted Plant `(2, 7)` [CAUGHT turn 8921!]:** Watered w/ `Phanpy Pail` + fed Mrs. Valentine's `Haban Berry` -> triggered secret static **`Snaptrap ♂ Lv. 35`** (`#217`, Grass/Dragon, **`Arena Trap`**, `Dual Chop` + Grass move)! Caught in Great Ball & nicknamed **`Nidhogg`** (`Box 2`)!
    - **Brunette Clerk `(4, 3)`:** Watering Berries extra times speeds growth. `Aromatisse (7, 8)`.
 3. **`Post Office` `(9, 32)`** *(sign `(11..12, 32)`)*: Usable **PC `(8, 4..5)`**, Clerk `(2, 3)` (`Outgoing Code / Register Friends / Information`), flavor NPCs.
 4. **`East Mid House` `(20, 24)`** *(Witch / Lumberjack family)*:
@@ -1325,7 +1326,7 @@
 6. **`Whimsical Stone-Tower House` `(18, 14)`:** Locked Gym/home of **Rinri** (see above).
 
 ## Overworld Interactables & Exterior Lore
-- **`Old Town Well` `(27..28, 34..35)` [PENDING]:** Throw in **`₽100`** daily (`Yes/No`; ponytail girl hints lucky things happen).
+- **`Old Town Well` `(27..28, 34..35)` (interact at rim `(27, 35)`):** Throw in **`₽100`** daily (`Yes/No`; ponytail girl hints lucky things happen). **Tossed Day 1 (`₽100`, turn 8897 -> wallet `₽15,615`).**
 - **Hex Maniac `(5..10, 35)`:** East of town is a **bog haunted by malevolent spirits** with an *"incredible secret"*.
 - **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier.
 - Overworld mons: `Teddiursa (26, 29)`, `Tangela (31, 25)`, `Tangela (12, 31)`.
