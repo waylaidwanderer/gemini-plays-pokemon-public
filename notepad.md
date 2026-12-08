@@ -235,9 +235,10 @@
   - **`Boarder Sleet` `(18, 59)` (`DEFEATED Turn 7594`, `¥1,848` w/ `Amulet Coin`):** `Glalie` ♂ Lv44 (`Ice`, `Protect` + `Sheer Cold`/`Freeze-Dry`), **`Glacerpent`** Genderless Lv44 (snow-segmented antlered serpent Fakemon; **takes neutral `1x` damage from Fire** [`Ice/Dragon`, `Ice/Water`, or `Thick Fat`]), `Saigice` ♀ Lv45 (`Ice / Normal`).
 - **Items, Landmarks, & Obstacles:**
   - **Item Ball `(8, 69)`:** `1x Ultra Ball` (`COLLECTED Turn 7571`).
+  - **Berry Patch `(16..17, 71)` (`reachable via eastern snow corridor (19, 65..72) without Rock Climb`):** `1x Wacan Berry` at `(17, 71)` & `2x Aspear Berries` at `(16, 71)` (`COLLECTED Turns 7638–7639`).
   - **Item Ball `(19, 52)`:** `1x Escape Rope` (`COLLECTED Turn 7619`).
-  - **`Rock Climb` Cliff Pegs `(15, 73..75)`:** Leads to secluded red Berry tree at `(16, 71)` (`requires Rock Climb, found farther north past Piper`).
-  - **`Rock Climb` Cliff Pegs `(15, 48..51)`:** Vertical cliff shortcut north of `(15, 52)` (`bypassing Barbed Cave once Rock Climb is obtained`).
+  - **`Rock Climb` Cliff Pegs `(15, 73..75)` & `(15, 48..51)`:** Vertical cliff shortcuts (`requires Rock Climb, found farther north past Piper`).
+  - **Athanto `Fly` Map Notes (`Verified Turns 7630–7632`):** Only **blue squares** (`e.g. Cascade City`) are active `Fly` destinations (`red-white dots like Route 17, Cascade Boardwalk, and Barbed Cave are non-Fly landmarks, and unvisited towns like Charnushka Stop are gray squares until visited`).
   - **`Barbed Cave` South Entrance `(10, 50)` & Warning Sign `(9, 51)` (`Reached Turn 7621`):**
     - Signpost `(9, 51)`: *"BARBED CAVE / STOP, GO NO FARTHER / The Barbed Cave is dangerous and condemned. The cave floor is unstable and prone to fall-throughs. / ...Despite the ominous warning, the sign is covered in graffiti from Trainers."*
     - Note: Monomyth's western battle text displays accuracy/evasion misses as `"But it's a miss!"` (still consuming 1 PP, `Verified Turns 7604–7606`).
