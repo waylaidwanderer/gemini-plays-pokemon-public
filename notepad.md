@@ -620,11 +620,16 @@
   - **NW corner `(8..14, 33..37)`:** Confirmed empty dead-end corner (pine tree at `(8, 34)`, no item balls, turn 8549).
   - **Trees do NOT block 2-tile stump hops (verified turn 8577):** Hops jump straight over pine trees (`(13, 19) -> Left -> (11, 19)` jumped right over the pine tree at `(12, 19)`!). Only destination tile `(x±2, y±2)` must be a stump or grassy plateau!
   - **Plateau-to-Stump Bridges (verified turn 8553):** Stump caps sit at elevated plateau height — you can hop directly between a stump and an adjacent grassy cliff terrace (`(22, 43) -> Right -> (24, 43)`).
-  - **South Stump Field — 3-Parity Route (SOLVED turns 8573 & 8633!):**
-    - *West branch -> North-center dead-end `(18, 33)` (leads to Ninja Boy Charlie `(5, 14)`):* `(20, 41) -> (20, 43) -> (22, 43) -> (24, 43) [Big Jack] -> (24, 41) -> (24, 39) -> (24, 37) -> (22, 37) -> (22, 35) -> (20, 35) -> (18, 35) -> (18, 33) -> (18, 31) -> (17, 27) -> (17, 25) -> (17, 23) -> (17, 21) -> (17, 19) -> (15, 19) -> (13, 19) -> (11, 19) -> (11, 17) -> (11, 15) -> (9, 15) -> (7, 15) -> (5, 15) [Charlie]`. *(Also `(15, 25) -> Left -> (13, 25)` is an empty 3x3 dead-end west plateau; `(19, 23)` is blocked north/east by cliff.)*
-    - *MAIN EAST BRANCH (Parity Switch #1 at `(25, 46)` -> Parity Switch #2 at `(30, 40)`):* On Big Jack's plateau walk to **`(25, 46)`** -> `Left -> (23, 46) -> (21, 46) -> (21, 44) -> (21, 42) -> (21, 40) -> (21, 38) -> (23, 38) -> (25, 38) -> (27, 38) -> Down -> (27, 40)` [upper east plateau behind tree!] -> walk to **`(30, 40)`** -> `Up -> (30, 38) -> (30, 36) -> (28, 36) -> (26, 36) -> (26, 34)` -> NE exit!
+  - **Cliff-Wall & Tall-Fern Mechanics (verified turn 8635):**
+    - Stumps CAN hop straight over 1-tile north/east/west dark cliff walls onto walkable grass (`(26, 34) -> Up -> (26, 32)` and `(13, 34) -> Up -> (13, 32)`).
+    - Dark-green spiky ferns are **walkable tall grass** (NOT solid bushes!).
+  - **South Stump Field — Side Alcoves & Main Route:**
+    - *East pond alcove `(26..33, 21..32)` (checked turns 8634–8636):* Via `(25, 46) -> (23, 46) -> (21, 46) -> (21, 38) -> (27, 38) -> (27, 40) -> (30, 40) -> (30, 36) -> (26, 36) -> (26, 34) -> Up -> (26, 32)` -> tall ferns + enclosed 5x4 Surf/fishing pond `(29..33, 21..24)` (dead-end alcove).
+    - *NW Bright Powder alcove `(4..13, 30..37)` (checked turns 8638–8645):* From `(21, 40)` on `(odd, even)` grid -> `Left -> (19, 40) -> (17, 40) -> (17, 36) -> (13, 36) -> (13, 34) -> Up -> (13, 32)` -> **`Bright Powder`** blue item ball at **`(4, 32)`** (**COLLECTED turn 8643!**). Pine tree `(6, 38)` blocks south access to `(4, 39)` item ball (reach `(4, 39)` via `(14, 37) -> (14, 35) -> (10, 35) -> (10, 37) -> Down -> (10, 39)`).
+    - *MAIN ROUTE NORTH via `(18, 33)`:* `(20, 41) -> (20, 43) -> (22, 43) -> (24, 43) [Big Jack] -> (24, 37) -> (22, 37) -> (22, 35) -> (18, 35) -> (18, 33) -> (18, 31) -> (17, 27) -> (17, 19) -> (11, 19) -> (11, 15) -> (5, 15) [Charlie]` -> walk south through **walkable tall ferns `(4..6, 17..20)`** -> hop `Right` from **`(6, 20)` -> `(8, 20)`** onto the `(even x, even y)` grid!
   - *Note on Bike:* Holding `B` on the Bicycle bunny-hops in place (`Select`), NOT used for crossing stumps (stumps auto-hop 2 tiles on foot; `sleep 300` between hops prevents dropped inputs).
-  - *Spotted uncollected item:* PokéBall at **`(4, 9)`** NW plateau (reached from `(8, 10) -> Left -> (6, 10)` on the `(even x, even y)` north stump grid!).
+  - *Uncollected spotted items:* PokéBall at **`(4, 39)`** (SW plateau via `(10, 37) -> (10, 39)`) and PokéBall at **`(4, 9)`** (NW plateau via `(8, 10) -> Left -> (6, 10)`).
+  - *Match Call flavor:* **Cap'n Zander** called turn 8640–8642 mentioning the stowaway girl on `SS Rumwagon` disappearing whenever he looks for her.
 
 ## Landmarks / Trainers / Items
 - **`Pro Wrestler Big Jack` `(26, 43)` -> stepped to `(25, 43)` (DEFEATED turn 8571, `+₽1,368` w/ Amulet Coin, PokéNav Match Call):**
