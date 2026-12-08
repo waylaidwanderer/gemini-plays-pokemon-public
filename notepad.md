@@ -1364,9 +1364,8 @@
 ## Main Story / Gym #5 — Gym Leader Rinri
 - **Welcome Cutscene `(14, 37)` (turns 8705–8711):** Greeted by **Gym Leader Rinri** (red-haired witch in green hat; coven maintained peace in Wood Avens; witchcraft/ghost/spirit theme).
   - Monty & Willow arrived earlier and drank her last batch of witch's brew (*"opens up your mind to the Druids of Athanto, and allows me to see deep into your mental plane"*).
-  - **Rinri's Swamp Gunk Quest (flag-tracked; NO physical bottle item added to Key Items, verified turns 8731–8737):** Take the **East road** toward **Wormwood Borough**; find *"a real big fella covered in goop and grime"* in the swamp, **knock it out cold**, scoop its **swamp gunk**, and return to Rinri!
-- **Rinri Overworld `(15, 20)`:** Standing at foot of cliff stairs reminding us our mark is in the swamp past the East road.
-- **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **LOCKED** until swamp gunk quest is completed (stepping onto `(18, 15)` nudges you down to `y=16`).
+- **Rinri's Swamp Gunk Quest [COMPLETED TURN 9121!]:** Defeated **`Boss Bogrudge ♂ Lv. 45`** on Route 16 `(58..59, 22..23)` (Turn 9096) via 2-HP `Counter` OHKO (`Ares`), collected **`Bogrudge Gunk`** (Turn 9101), and handed it to Rinri at `(15, 20)` -> she escorted us up to her unlocked **stone-tower house / Gym `(18, 14)`**!
+- **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house."*)
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:
@@ -1392,7 +1391,10 @@
 6. **`Whimsical Stone-Tower House` `(18, 14)`:** Locked Gym/home of **Rinri** (see above).
 
 ## Overworld Interactables & Exterior Lore
-- **`Old Town Well` `(27..28, 34..35)` (interact at rim `(27, 35)`):** Throw in **`₽100`** daily (`Yes/No`; ponytail girl hints lucky things happen). **Tossed Day 1 (`₽100`, turn 8897 -> immediately triggered lucky trip at `(44, 26)` finding a crisp `₽1,000` bill on turn 8937! Wallet `₽16,615`!).**
+- **`Old Town Well` `(27..28, 34..35)` (interact at rim `(27, 35)`):** Throw in **`₽100`** daily (`Yes/No`; ponytail girl hints lucky things happen).
+  - Day 1 (`₽100`, turn 8897) -> tripped at `(44, 26)` finding **`₽1,000` bill** (turn 8937).
+  - Day 2 (`03:04 AM`, `₽100`, turn 9082) -> tripped at `(44, 26)` finding **`Great Ball x1`** (turn 9084)!
+- *Inn 1F tip (turn 9112):* Vertical wooden pillar between `x=5..6` is an overhead arch walkable at **`y=12`** (walk `Up x6` from `(9,18)` -> `(9,12)` -> `Left x4` `(5,12)` -> `Up x2` `(5,10)` -> `Left` `(4,10)` -> `Up x6` `(4,4)`!). Inn bed heals **DO set blackout respawn** (`(21, 34)`, verified turn 9070!).
 - **Hex Maniac `(5..10, 35)`:** East of town is a **bog haunted by malevolent spirits** with an *"incredible secret"*.
 - **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier.
 - Overworld mons: `Teddiursa (26, 29)`, `Tangela (31, 25)`, `Tangela (12, 31)`.
