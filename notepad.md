@@ -117,7 +117,8 @@
 - `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
 - `Locations/Route15.md`: North Athanto multi-parity stepping-stump labyrinth south of Wood Avens; `Bright Powder (4, 32)`, `X Sp. Atk (4, 9)`, secret payphone `(29, 8)`, pond alcove `(29..33, 21..24)`, 4 defeated trainers (`Big Jack`, `Charlie`, `Marc`, `Jenna`).
 - `Locations/WoodAvens.md`: North Athanto 4-way chalet hub town; Gym Leader **Rinri** (witch's brew quest -> East road before **Wormwood Borough**), `INN (21, 33)` free side-bed heal `(4, 4)` & shop (`Hyper Potion`, `Quick Ball`, `Coffee`).
-- `Locations/Route16.md`: **The Spirits' Bog** east of Wood Avens toward Wormwood Borough; `Rindo Berry (7, 14)`, `Rabuta Berry x2 (8, 14)`, 2-tile hop giant lily pads, one-button auto-Surf bog water, haunted bog secret clue.
+- `Locations/Route16.md`: **The Spirits' Bog** east of Wood Avens toward Wormwood Borough; swept south/NE bog (`Light Clay (53, 31)`, `Energy Root x2`, `Absorb Bulb x3`, `Blue Shard`), **Boss Bogrudge** defeated, **Fairy Ring Grove** secret static `Aromatisse` (**Titania**).
+- `Locations/WormwoodBorough.md`: Independent no-Gym trainer commune east of Route 16; Otto's free camp heal & `Holistics` shop `(20, 18)`, **Patchy** `(14, 12)`, **Double Battles Club `(19, 10)`**, **Trade Club `(25, 10)`** (working PC `(1, 3)`), **Monty** cutscene `(29, 19)`.
 
 
 <hr>
@@ -1426,6 +1427,65 @@
 - **Hex Maniac `(5..10, 35)`:** East of town is a **bog haunted by malevolent spirits** with an *"incredible secret"*.
 - **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier.
 - Overworld mons: `Teddiursa (26, 29)`, `Tangela (31, 25)`, `Tangela (12, 31)`.
+
+
+<hr>
+
+<h1><code>Locations/WormwoodBorough</code></h1>
+
+# Wormwood Borough ("The Worm")
+
+## Overview
+- **Banner / Sign `(16, 17)`:** `"- Wormwood Borough - An independent community!"` (grassroots trainer commune with no Gym!).
+- **Connections:**
+  - **West `(0, 22)`:** `Route 16 — The Spirits' Bog (59, 22)` (lily pad east exit).
+  - **East (`x=30+, y=19..20`):** Road continues east past Monty `(29, 19)` (to explore after cutscene).
+- **Borders:** Solid tree walls north (`y<=7`), northeast (`x>=31, y=10..17`), south (`x=16..31, y>=21`).
+- **Decorative tiles:** Small pink mushrooms (e.g. `(23, 12)`, `(12, 10)`, `(25, 15)`) are walkable decorative tiles, not items.
+
+## Outdoor Landmarks & NPCs
+- **Greeter `(8, 21)`:** `"What's up, homie! Welcome to the Worm!! ...I'm the unofficial official greeter!"`
+- **Otto's Camp `(18..21, 15..18)`:**
+  - **Otto `(20, 18)`** (free healer + `Holistics` shop; verified solid-black fade full heal Turn 9371):
+    - Menu: `Rest` (free full heal) / `Holistics` (Buy/Quit only, NO Sell) / `Advice` (Wormwood is a no-Gym commune where trainers hang out & help each other; herbs grow in swamps) / `Bye`.
+  - **Togepi `(21, 17)`** (Otto's pal, playing in mud).
+  - **Rucksack `(20, 16)`:** Flavor text only (NOT a PC — actual PC is inside Trade Club!).
+  - **Truffle Girl `(18, 15)` & Slurpuff `(19, 15)`:** Gave free **`Tiny Mushroom x1`** (Turn 9421; check if daily!).
+- **Patchy (Gym Guide) `(14, 12)`:** Offers extra-curricular detective leads (*"all I have are leads on these guys... Still interested?"* `[Yes/No]`; scout chose `No` Turn 9429 — follow up!).
+- **Wandering red-haired NPC `~(25..28, 13)`:** Hint: on some days a special trader sits in the **top-left seat** of the Trade Club with the best deals!
+- **Rival Monty Cutscene `(29, 19)`:** Stepping onto **`(26, 19)`** auto-triggered cutscene (Turn 9467): `"Monty: Would you believe this useless town doesn't have a Gym?!"`
+
+## Otto's `Holistics` Shop `(20, 18)` (Verified Turns 9384–9386; Buy only)
+| Item | Price | Effect |
+| :--- | ---: | :--- |
+| `Energy Powder` | `₽900` | Restores 60 HP (bitter) |
+| `Energy Root` | `₽1,700` | Restores 120 HP (bitter) |
+| `Heal Powder` | `₽1,000` | Cures all status (bitter) |
+| `Mental Herb` | `₽100` | Held — cures infatuation |
+| `White Herb` | `₽100` | Held — restores lowered stats |
+| `Power Herb` | `₽200` | Held — 1-turn charge move |
+| `Stick` | `₽200` | Held — Farfetch'd crit boost |
+| `Kelpsy Berry` | `₽500` | Friendship / `-Atk EV` |
+| `Qualot Berry` | `₽500` | Friendship / `-Def EV` |
+| `Rabuta Berry` | `₽500` | Pokéblock ingredient |
+
+## Buildings & Interiors
+1. **Double Battles Club — Door `(19, 10)`** (sign `(17, 12)`: `"Double Battles Club — Duke it out 2-on-2!"`, entry `(7..8, 13)`):
+   - Daily rotating 2-on-2 court trainers: `(5, 4)`, `(5, 6)`, `(10, 4)`, `(10, 6)` (no LOS trigger from perimeter). Great for optional XP/`Amulet Coin` grinding!
+   - Left sofa NPC `(4, 9)`: lives in **`Cascade City`**, trains here for serious battles **north of the big city**.
+   - Proprietor `(11, 9)`: explains Orre 2-on-2 tradition; fresh faces daily.
+2. **Trade Club — Door `(25, 10)`** (sign `(27, 12)`: `"Trade Club — Share your catch here!"`, entry `(4..5, 9)`):
+   - **Working PC at `(1, 3)`** (`PC Box Server`, `Astra's PC`).
+   - Owner `(8, 3)`: daily rotating trades!
+   - Day 2 trades (declined Turns 9455–9457):
+     - Red-haired guy `(3, 6)`: wants **`Pogonuva`** -> gives **`Terrapoff`**.
+     - Ninja boy `(6, 6)`: wants **`Meditite`** -> gives **`Snowtyv`**.
+     - Top-left special stool `(4, 4)` empty on Day 2.
+3. **East Cabin — Door `(27, 17)`:** *(Pending scout after Monty)*
+4. **SW Cabin — Door `(12, 17)`:** *(Pending scout after Monty)*
+
+## Remaining Unexplored
+- East Cabin `(27, 17)`, SW Cabin `(12, 17)`, far-west side (`x=1..14`), east exit (`x=30+`), Itemfinder sweep.
 
 
 <hr>
