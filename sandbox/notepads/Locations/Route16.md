@@ -46,3 +46,10 @@
 
 ## Wild Encounters Observed
 - **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977). `Super Repel` active from Turn 8981 (`x1` left; repels all `<Lv. 40` mons while `Shellie` Lv. 40 leads).
+
+## Boss Encounter (Rinri's Swamp Gunk Quest!)
+- **`Boss Bogrudge ♂ Lv. 45`** — disguised as the **eastmost giant lilypad `(58..59, 22..23)`** right before the Wormwood Borough road (`x>=60`)! Stepping onto `(59, 22)` triggers `"The lilypad is... squirming?!"`, bounces player back to `(56, 22)`, and initiates an **un-fleeable Totem Boss battle** (Turn 9040–9042).
+  - **Aura Boosts:** **`+2 Sp. Atk` (`sharply rose`), `+3 Sp. Def` (`drastically rose`)**; **Def / Atk / Spe unboosted!**
+  - **Typing:** **`GRASS / GROUND`** (immune to `Thunder Wave`, weak to Flying `Chatter`, STAB `Power Whip` 120 BP 85% Acc).
+  - **Speed:** **`<65 Spe`** (`Orpheus` 65 Spe outsped!).
+  - **Moves observed:** `Power Whip` (huge physical Atk — OHKO'd `Orpheus` 125 HP / 81 Def non-crit!).
