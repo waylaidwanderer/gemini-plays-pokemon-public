@@ -47,7 +47,12 @@
      - Ninja boy `(6, 6)`: wants **`Meditite`** -> gives **`Snowtyv`**.
      - Top-left special stool `(4, 4)` empty on Day 2.
 3. **East Cabin — Door `(27, 17)` (CLEARED Turns 9483–9488):** Research cabin of **Scientists `Adam & Beaker`** (auto-cutscene on entry, **registered on PokéNav!**). Independent conservationists studying falling swamp birth-rates — ask us to call them if we find **live Pokémon Eggs in any swamp nest** (connects directly to the **3 giant hollow nests on Route 16**: `(20..21, 4)`, `(38..39, 4)`, `(14..15, 28)` — optional sidequest!).
-4. **SW Cabin — Door `(12, 17)`:** *(Pending scout after Monty)*
+4. **SW Cabin — Door `(12, 16)` (step `(12, 17)`) (CLEARED Turns 9490–9495):** Cozy off-grid trainer hangout (`Cacnea` + `Espurr` chasing in circles; no items):
+   - Red-hair guy `(4, 7)`: Double Battle & Trade Houses are where all trainers hang out — like a big secret base for everyone.
+   - Blonde NPC `(1, 6)`: Wormwood was built off-grid by trainers wanting a break from the big city in **`Cascade`**.
+   - Bed NPC `(8, 3)`: Heard ghost stories about the swamp **east** of Wormwood (*"haunted, like by HUMAN ghosts, right?"*).
 
 ## Remaining Unexplored
-- East Cabin `(27, 17)`, SW Cabin `(12, 17)`, far-west side (`x=1..14`), east exit (`x=30+`), Itemfinder sweep.
+- **Patchy `(14, 12)`** `[Yes/No]` extra-curricular detective leads (check right now!).
+- **East exit (`x=30+, y=19..20`)** toward eastern haunted swamp -> **`Cascade City`** (Circus Gym #6).
+- *(Far-west `x<=9` verified solid pine trees Turn 9489; all 4 buildings fully cleared!)*
