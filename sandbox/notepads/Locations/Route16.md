@@ -24,6 +24,7 @@
 
 ## Items Collected / Spotted
 - **`(24, 21)`:** **`Absorb Bulb x1`** (forageable tan/green bulb sprout beside pine tree — leaves empty leaf husk after picking! Collected Turn 8973).
+- **`(20, 7)`:** **`Energy Root x1`** (NW bog clearing, curved tan root — disappears cleanly when picked! Collected Turn 9016). *(Second identical giant hollow stump/nest at `(20..21, 4)`.)*
 - *Steph's foraging tip (Turn 8972):* `"Look closely along the ground. There are Absorb Bulbs and Energy Roots around here."`
 - *Decorative:* Pink spotted mushroom `(29, 18)` is non-interactive (Turn 8974).
 
