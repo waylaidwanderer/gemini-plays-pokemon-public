@@ -214,7 +214,10 @@
   - **`Otto`** approaches at `(37, 8)`, hands Iris **`HM02 Fly`** (`left at the crash site by Ariel`, `Verified Turn 7473`), and heads inside the Pokémon Center `(43, 9)` to warm up with coffee.
 - **Signpost `(40, 9)` (`Turn 7474`):** *"Icy terrain ahead! Take all precautions and stock up on supplies at the..."*
 - **Combined Pokémon Center & Mart `(43, 9)` (`Entered Turn 7475`, `Respawn Set Turn 7476`):**
-  - **1F (`exit mat (7, 15)`):** Free Nurse Joy heal counter `(7, 10)` (`talk from (7, 12)`), PC Terminal `(10, 11)`, two Mart Clerks `(1, 14)` & `(1, 15)`, **`Otto` `(11, 13)`**, white Pokémon `(14, 14)`, 2F staircase `(1..2, 10)`.
+  - **1F (`exit mat (7, 15)`):** Free Nurse Joy heal counter `(7, 10)` (`talk from (7, 12)`), PC Terminal `(10, 11)`, **Name Rater `(1, 14)`** (`talk from (3, 14)`), **Free Move Relearner `(1, 15)`** (`talk from (3, 15)`), **`Otto` `(11, 13)`** (*"Pokémon Center coffee is supremo. Way better than the cowboy coffee I throw together at the camp. Be careful out in the snow, man!"*), Otto's white Pokémon `(14, 14)`, 2F staircase `(1..2, 10)`.
+  - **2F Mezzanine (`same map y = 0..7`):**
+    - **Poké Mart `(2, 3)` (`talk from (4, 3)`):** Sells **`Coffee` (`¥600` — restores 20 HP & raises Speed `+1`)**, `PokéBall` (`¥200`), `Great Ball` (`¥600`), `Ultra Ball` (`¥1,200`), `Timer Ball` (`¥1,000`), `Super Potion` (`¥700`), `Hyper Potion` (`¥1,500`), `Revive` (`¥2,000`), `Full Heal` (`¥800`), `Escape Rope` (`¥550`), `Max Repel` (`¥700`).
+    - **Trade Counter `(9, 3)` (`talk from (9, 5)`):** Wireless/Link Trade desk.
 
 
 <hr>
@@ -1467,7 +1470,7 @@
   - **Weaknesses:** Flying, Grass, Electric, Psychic, Fairy
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
-- **Held Item:** `Muscle Band` (`+10%` physical move power; transferred from `Anansi` on Turn 5719)
+- **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Limulus` on Turn 7493 while `Electra` keeps `Magnet`; `Muscle Band` stored in `Battle Items`)
 - **Stats (Lv43 `Xiphoshell`, Verified Turn 7279 — skipped `Taunt` Lv35):** HP 115/115 | Atk 114 | Def 132 | SpA 73 | SpD 81 | Spe 50
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
