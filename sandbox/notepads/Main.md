@@ -108,3 +108,4 @@
 - `Locations/Runaground.md`: Secret Pirate's Cove accessed via Route 12 Beach `(23, 68)` cave — beached SS Rumwagon, **Boss Cap'n Zander** (defeated turn 5722, PokéNav registered!), Burrvalve, and stowaway girl / lower deck Surf lead.
 - `Locations/NorthEdelweiss.md`: Upscale marble upper city — `La Cosa Nostra`, Fabrizia's Gym #4 (Renaissance Badge), Edelweiss Labs (`HM03 Surf`, `TM42 Reflect Type`), Schoolhouse (cleared), and North Gatehouse (`x=37`).
 - `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
+- `Locations/Route15.md`: North Athanto multi-parity stepping-stump labyrinth south of Wood Avens; `Bright Powder (4, 32)`, `X Sp. Atk (4, 9)`, secret payphone `(29, 8)`, pond alcove `(29..33, 21..24)`, 4 defeated trainers (`Big Jack`, `Charlie`, `Marc`, `Jenna`).

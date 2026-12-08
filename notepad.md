@@ -110,6 +110,7 @@
 - `Locations/Runaground.md`: Secret Pirate's Cove accessed via Route 12 Beach `(23, 68)` cave — beached SS Rumwagon, **Boss Cap'n Zander** (defeated turn 5722, PokéNav registered!), Burrvalve, and stowaway girl / lower deck Surf lead.
 - `Locations/NorthEdelweiss.md`: Upscale marble upper city — `La Cosa Nostra`, Fabrizia's Gym #4 (Renaissance Badge), Edelweiss Labs (`HM03 Surf`, `TM42 Reflect Type`), Schoolhouse (cleared), and North Gatehouse (`x=37`).
 - `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
+- `Locations/Route15.md`: North Athanto multi-parity stepping-stump labyrinth south of Wood Avens; `Bright Powder (4, 32)`, `X Sp. Atk (4, 9)`, secret payphone `(29, 8)`, pond alcove `(29..33, 21..24)`, 4 defeated trainers (`Big Jack`, `Charlie`, `Marc`, `Jenna`).
 
 
 <hr>
@@ -638,6 +639,10 @@
   - **`Slepnolly ♂ Lv. 35`** (evolved `Dolleep`, Psychic, `<50 Spe`, `Confuse Ray`, Psychic move).
   - **`Inculamb ♀ Lv. 38`** (weak to Steel `Iron Head` -> Psychic/Fairy!, `Protect`, `385 EXP`).
   - *Level-ups:* `Shellie -> Lv. 40` (`148/83/75/89/80/51`), `Electra -> Lv. 37` (`106/77/57/84/55/94`).
+- **`Psychic Jenna` `(13, 8)` -> stepped to `(13, 7)` (DEFEATED turn 8702, `+₽1,998` w/ Amulet Coin -> wallet `₽15,715`; twin lore w/ Marc: `"A long and winding path... Your future...!"`):**
+  - `Medicham ♀ Lv. 36` (Fighting/Psychic, `>61 Spe`, OHKO'd by `Orpheus` `Chatter`!).
+  - **`Serenight ♀ Lv. 37`** (evolved `Cozycoon` luna-moth, Bug/Psychic, `>60 Spe`, `Psybeam`, `Signal Beam` — finished by `Ares` `Feint Attack`).
+  - *Level-ups:* `Ares -> Lv. 38` (`101/87/103/51/96/60`, skipped `Scary Face`), `Orpheus -> Lv. 37` (`121/66/79/79/83/63`).
 - **`Pro Wrestler Big Jack` `(26, 43)` -> stepped to `(25, 43)` (DEFEATED turn 8571, `+₽1,368` w/ Amulet Coin, PokéNav Match Call):**
   - `Sudowoodo ♂ Lv. 35` (Rock, no Sturdy, OHKO'd by `Shellie` `Surf`, `720 EXP`).
   - `Ursaring ♂ Lv. 38` (Normal, `>50 Spe`, `Slash`, `950 EXP` — flinched & finished by `Caspian` `Iron Head`).
