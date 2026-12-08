@@ -225,6 +225,8 @@
 
 ## Route 17 — The Cascading Slopes (`South Entry: (12..13, 88) <-> Rest Stop (32..33, 0)`, `Entered Turn 7514`)
 - **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
+- **Wild Encounters (`Snowy Tall Grass`):**
+  - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
 - **Features:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder trainers patrolling vertical snow lanes (`e.g. x = 18`).
 
 
@@ -1594,6 +1596,7 @@
 - **Curare — Croagunk (♀, Lv30, `#218` Toxic Mouth Pokémon):** **`Fighting / Poison`** (`2'04"`, `50.7 lbs.`, charcoal-and-orange variant, placed in `Box 2`; PokéDex: *"Croagunk have shown a willingness to work with humans, trading their potent poison to scientists for berries. This poison is used to make antidotes."*; caught first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` on `Route 16 (33, 6)` on Turns 6182–6191; observed move: `Revenge` / physical attack).
 - **Titania — Aromatisse (♀, Lv35, `#058` Fragrance Pokémon):** **`Fairy`** (`2'07"`, `34.2 lbs.`, placed in `Box 2`; PokéDex: *"Despite its cuddly appearance, the compound-mixing properties of this Pokémon made it a top choice in chemical warfare."*; summoned via the Ceremonial Fairy Ring dance at `Fairy Ring Glade (18, 8)` & caught in a `Premier Ball` after `Thunder Wave` + `Signal Beam` on Turns 6208–6228; observed move: `Disarming Voice`).
 - **Medusa — Tangela (♀, Lv37, `#224` Vine Pokémon):** **`Grass`** (`3'03"`, `77.2 lbs.`, placed in `Box 2`; PokéDex: *"The true face of a Tangela is obscured by the endlessly growing vines that cover its body. It's said that trying to uncover one's face can lead to a curse."*; caught in a `PokéBall` after `Thunder Wave` + `3x Magical Leaf` on `East Route 16 (10, 16)` on Turns 6694–6711; observed moves: `Giga Drain`, grass/powder status move).
+- **Chione — Saigice (♀, Lv37, `#270` Taiga Pokémon):** **`Ice / Normal`** (`2'07"`, `51.4 lbs.`, evolves into **`Albongo`** — Original snow-coated saiga antelope Fakemon; PokéDex: *"Saigice are incredibly docile and respond well to being kept as housepets. Albongo, however, value solitude. Many pet Saigice evolve and leave overnight."*; caught first ball in a `Great Ball` after `Sleep Powder` on `Route 17 — The Cascading Slopes (12, 85)` on Turns 7519–7527; observed move: `Icicle Crash`).
 
 
 

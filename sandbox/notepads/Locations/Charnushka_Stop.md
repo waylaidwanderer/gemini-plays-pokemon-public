@@ -17,4 +17,6 @@
 
 ## Route 17 — The Cascading Slopes (`South Entry: (12..13, 88) <-> Rest Stop (32..33, 0)`, `Entered Turn 7514`)
 - **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
+- **Wild Encounters (`Snowy Tall Grass`):**
+  - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
 - **Features:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder trainers patrolling vertical snow lanes (`e.g. x = 18`).
