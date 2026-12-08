@@ -1488,8 +1488,8 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Limulus` on Turn 7493 while `Electra` keeps `Magnet`; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv44 `Xiphoshell`, Verified Turn 7545 — skipped `Taunt` Lv35):** HP 118/118 | Atk 117 | Def 135 | SpA 74 | SpD 83 | Spe 52
-- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
+- **Stats (Lv45 `Xiphoshell`, Verified Turn 7610 — skipped `Iron Defense` Lv45 & `Taunt` Lv35):** HP 121/121 | Atk 120 | Def 138 | SpA 77 | SpD 85 | Spe 53
+- **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
   - `Crabhammer` (Water, Physical, **100 BP STAB + `Muscle Band`**, 90% Acc, 10 PP — **high critical-hit ratio (`330` effective BP on `2x` Super-Effective)!** Learned Lv42 on Turn 7175 over `Razor Shell`!)
