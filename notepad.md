@@ -227,8 +227,9 @@
 - **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
 - **Wild Encounters (`Snowy Tall Grass`):**
   - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
-- **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder trainers patrolling vertical snow lanes (`Badge #7 Soft Level Cap >= Lv48`, `Verified Turn 7533`):
-  - **`Boarder Kleen` `(18, 79)` (`DEFEATED Turn 7545`):** `Albongo` ♂ Lv42 (`Ice / Normal`, `Icicle Crash` + move SE vs `Water/Fighting`), `Incuram` ♀ Lv45 (`Fighting`, `Protect`/`Detect`, `Aura Sphere`), `Snorunt` ♂ Lv47 (`Ice`, `Protect`).
+- **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder/Skier trainers patrolling vertical snow lanes (**Badge #7 Soft Level Cap `>= Lv49`**, `Verified Turn 7566` with `Lv48 Seraph` receiving `"Everybody got their fair share!"`):
+  - **`Boarder Kleen` `(18, 79)` (`DEFEATED Turn 7545`, `¥1,890` w/ `Amulet Coin`):** `Albongo` ♂ Lv42 (`Ice / Normal`, `Icicle Crash` + move SE vs `Water/Fighting`), `Incuram` ♀ Lv45 (`Fighting`, `Protect`/`Detect`, `Aura Sphere`), `Snorunt` ♂ Lv47 (`Ice`, `Protect`).
+  - **`Skier Karla` `(9, 71)` (`DEFEATED Turn 7569`, `¥2,160` w/ `Amulet Coin`):** `Lumitorto` ♂ Lv43 (igloo-shelled tortoise Fakemon, weak `2x+` to Fighting, slower than `52 Spe` `Limulus`; custom Ability **`Igloo`** [retracts into snow igloo form upon taking damage]; uses **`Freeze-Dry`** [`2x` SE vs `Water/Fighting`]), `Ursaring` ♀ Lv45 (`Normal`, Ability **`Quick Feet`**; `Rest`, `Snore`, `Slash`).
 
 
 <hr>
