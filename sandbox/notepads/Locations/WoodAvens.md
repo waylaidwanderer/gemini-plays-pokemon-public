@@ -29,6 +29,10 @@
     5. **`Gelania ♀ Lv. 40` (Ace!** — Spaceworld beta Tangela evo, **Grass/Dark or Grass**, low SpD, `<100 Spe`, `Hex, Knock Off`, `1,068 EXP` — weak/4x weak to `Electra` `Signal Beam`!).
   - **Badge #5 Rewards (Turns 9229–9232):** **`Apothecary Badge`** (no HM field unlock announced), **`TM09 Magical Leaf`** (infinite use), **`Alchemy Pot`** decoration, **PokéNav Match Call** registration (`Rinri`). Post-battle `Caspian` evolved into **`#009 Mishiarmor`** (Water/Steel, Samurai Pokémon) at Lv. 40!
   - **Post-Badge Clue (Turns 9234–9236):** Talking to Rinri at her table `(5, 2)` points east to **`Wormwood Borough`** (*"a hotspot for a lot of local Trainers with nothing better to do"*).
+- **Post-Badge #5 Rival Ambush — `PKMN Trainer Willow` `(33, 26)` (6-0 SWEEP Turns 9250–9301! 0 faints, 1 `Full Heal` used, `+₽1,230` w/ Amulet Coin -> wallet `₽16,204`!):**
+  - Triggers behind Flower Shop heading east to Route 16. Willow says **Monty** still hasn't cooled off since Route 14 and wiped her out in minutes.
+  - **Team (5 Pokémon, 1 `Hyper Potion` used):** `Grafilthy ♂ Lv. 38` (Poison/Dark, `Poison Gas, Venoshock`, `1,205 EXP`), `Scrafty ♀ Lv. 39` (`Hi Jump Kick, Feint Attack`, `952 EXP`), `Corazoul ♀ Lv. 38` (Ghost/Fairy, `Surf, Lovely Kiss, Hex`, `1,080 EXP`), `Acolith ♂ Lv. 39` (Flying/Ground, `<67 Spe`, `Chatter, Dig, Hyper Voice, Mirror Move`, `947 EXP`), **`Explobra ♀ Lv. 41`** (final starter `Crackliss` evo, Firework Cobra-Dragon, weak to Water, `<124 Spe`, `1,405 EXP` — 100-to-0 OHKO by `Mishiarmor` `Torrent` `Aqua Tail`!).
+  - **Post-Battle Lore (Turn 9302):** Willow says she'll rest at the Inn and warns us not to waste time getting to **`Cascade`** (next Gym city!). *(Sleep verified Gen 6+ 1–3 turn counter persisting across switches, turn 9281!)*
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:
