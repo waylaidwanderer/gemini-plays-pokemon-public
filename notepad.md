@@ -262,7 +262,8 @@
 - **Trainers:**
   - **`Spelunker Slate` `1F (15, 36)` (`DEFEATED Turn 7698`, `¥1,380` w/ `Amulet Coin`):** `Gigalith` ♀ Lv46 (`Rock`, Ability `Sand Stream`; **`Cragalanche`** [custom Rock-type `Avalanche`]), **`Cubizorm`** ♂ Lv46 (`Wriglime` evolution, weak `2x+` to Water; `Drill Run`).
   - **`Ace Trainer Natalie` `B1F (11, 25)` (`DEFEATED Turn 7736`, `¥3,240` w/ `Amulet Coin`):** `Cinccino` ♀ Lv44 (`Normal`), `Mollusweet` ♂ Lv46 (`Bug / Fairy`), **`Raitora`** ♀ Lv45 (`Electric`, Spaceworld '97 `Kotora` evolution; `Agility`, `Crunch`).
-  - **`Ace Trainer Ricky` `1F (25, 23)` (`DEFEATED Turn 7851`, `¥3,312` w/ `Amulet Coin`):** `Sharpedo` ♀ Lv46 (`Water / Dark`, Ability `Rough Skin`; `Poison Fang`), **`Scaribou`** ♀ Lv46 (armored caribou Fakemon, **`Normal / Steel`** [resists Bug, weak `2x` to Fire, STAB recoil `Take Down` + `Bounce`]), `Kecleon` ♂ Lv47 (`Normal`, Ability `Color Change`; `Thief`). Note: `Golden TM Ball 1F (17, 27)` is gated behind a round `Strength` boulder at `1F (17, 25)` (and `Rock Climb` cliffs).
+  - **`Ace Trainer Ricky` `1F (25, 23)` (`DEFEATED Turn 7851`, `¥3,312` w/ `Amulet Coin`):** `Sharpedo` ♀ Lv46 (`Water / Dark`, Ability `Rough Skin`; `Poison Fang`), **`Scaribou`** ♀ Lv46 (armored caribou Fakemon, **`Normal / Steel`** [resists Bug, weak `2x` to Fire, STAB recoil `Take Down` + `Bounce`]), `Kecleon` ♂ Lv47 (`Normal`, Ability `Color Change`; `Thief` [stolen `SafetyGoggles` automatically returned post-battle]).
+  - **Golden TM Ball `1F (17, 27)`:** **`TM01`** (`COLLECTED Turn 7867` via `1F (24, 15) -> (21, 17) -> (18, 17) -> (17, 20..26)` across the 1-tile round thin ice circle at `1F (17, 25)`!).
 
 
 <hr>
