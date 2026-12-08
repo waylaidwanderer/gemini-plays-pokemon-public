@@ -10,8 +10,8 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv48 `Explobra`, Verified Turn 7556 — skipped `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 142/142 | Atk 91 | Def 99 | SpA 139 | SpD 100 | Spe 132
-- **Current Moves (FULL 4 SLOTS — `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv49 `Explobra`, Verified Turn 7725 — skipped `Explosion` Lv49 & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 146/146 | Atk 94 | Def 101 | SpA 142 | SpD 102 | Spe 135
+- **Current Moves (FULL 4 SLOTS — `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP strictly onto adjacent **opposing** Pokémon in Doubles [never hits ally, Verified Turn 6099!]; learned Lv28 on Turn 3535 over `Incinerate`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
