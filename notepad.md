@@ -233,11 +233,14 @@
   - **`Boarder Kleen` `(18, 79)` (`DEFEATED Turn 7545`, `¥1,890` w/ `Amulet Coin`):** `Albongo` ♂ Lv42 (`Ice / Normal`, `Icicle Crash` + move SE vs `Water/Fighting`), `Incuram` ♀ Lv45 (`Fighting`, `Protect`/`Detect`, `Aura Sphere`), `Snorunt` ♂ Lv47 (`Ice`, `Protect`).
   - **`Skier Karla` `(9, 71)` (`DEFEATED Turn 7569`, `¥2,160` w/ `Amulet Coin`):** `Lumitorto` ♂ Lv43 (igloo-shelled tortoise Fakemon, weak `2x+` to Fighting, slower than `52 Spe` `Limulus`; custom Ability **`Igloo`** [retracts into snow igloo form upon taking damage]; uses **`Freeze-Dry`** [`2x` SE vs `Water/Fighting`]), `Ursaring` ♀ Lv45 (`Normal`, Ability **`Quick Feet`**; `Rest`, `Snore`, `Slash`).
   - **`Boarder Sleet` `(18, 59)` (`DEFEATED Turn 7594`, `¥1,848` w/ `Amulet Coin`):** `Glalie` ♂ Lv44 (`Ice`, `Protect` + `Sheer Cold`/`Freeze-Dry`), **`Glacerpent`** Genderless Lv44 (snow-segmented antlered serpent Fakemon; **takes neutral `1x` damage from Fire** [`Ice/Dragon`, `Ice/Water`, or `Thick Fat`]), `Saigice` ♀ Lv45 (`Ice / Normal`).
-- **Items & Obstacles:**
+- **Items, Landmarks, & Obstacles:**
   - **Item Ball `(8, 69)`:** `1x Ultra Ball` (`COLLECTED Turn 7571`).
   - **Item Ball `(19, 52)`:** `1x Escape Rope` (`COLLECTED Turn 7619`).
   - **`Rock Climb` Cliff Pegs `(15, 73..75)`:** Leads to secluded red Berry tree at `(16, 71)` (`requires Rock Climb, found farther north past Piper`).
-  - **`Rock Climb` Cliff Pegs `(15, 48..51)`:** Vertical cliff shortcut north of `(15, 52)`.
+  - **`Rock Climb` Cliff Pegs `(15, 48..51)`:** Vertical cliff shortcut north of `(15, 52)` (`bypassing Barbed Cave once Rock Climb is obtained`).
+  - **`Barbed Cave` South Entrance `(10, 50)` & Warning Sign `(9, 51)` (`Reached Turn 7621`):**
+    - Signpost `(9, 51)`: *"BARBED CAVE / STOP, GO NO FARTHER / The Barbed Cave is dangerous and condemned. The cave floor is unstable and prone to fall-throughs. / ...Despite the ominous warning, the sign is covered in graffiti from Trainers."*
+    - Note: Monomyth's western battle text displays accuracy/evasion misses as `"But it's a miss!"` (still consuming 1 PP, `Verified Turns 7604–7606`).
 
 
 <hr>
