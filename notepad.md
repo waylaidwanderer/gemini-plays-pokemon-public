@@ -708,7 +708,8 @@
    - Lore: *"The bog is a natural witch's cauldron!"* / *"Don't stir the pot!"*
 
 ## Wild Encounters Observed
-- **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977). `Super Repel` active from Turn 8981 (`x1` left; repels all `<Lv. 40` mons while `Shellie` Lv. 40 leads).
+- **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977).
+- **Tall grass `(32, 19)` (night, `04:05 AM`):** **`Tangela ♂ Lv. 31`** (Grass, fled Turn 9107). `Super Repel` wore off Turn 9105 (`x5` in Bag now after buying 4 at Wood Avens INN Turn 9118!).
 
 ## Boss Encounter (Rinri's Swamp Gunk Quest!)
 - **`Boss Bogrudge ♂ Lv. 45` — DEFEATED TURN 9096 (`1,317 EXP`, 0 items used!)** — disguised as the **eastmost giant lilypad `(58..59, 22..23)`** right before the Wormwood Borough road (`x>=60`)! Stepping onto `(59, 22)` triggers `"The lilypad is... squirming?!"`, bounces player back to `(56, 22)`, and initiates an **un-fleeable Totem Boss battle** (Turn 9040–9042).
@@ -1365,7 +1366,10 @@
 - **Welcome Cutscene `(14, 37)` (turns 8705–8711):** Greeted by **Gym Leader Rinri** (red-haired witch in green hat; coven maintained peace in Wood Avens; witchcraft/ghost/spirit theme).
   - Monty & Willow arrived earlier and drank her last batch of witch's brew (*"opens up your mind to the Druids of Athanto, and allows me to see deep into your mental plane"*).
 - **Rinri's Swamp Gunk Quest [COMPLETED TURN 9121!]:** Defeated **`Boss Bogrudge ♂ Lv. 45`** on Route 16 `(58..59, 22..23)` (Turn 9096) via 2-HP `Counter` OHKO (`Ares`), collected **`Bogrudge Gunk`** (Turn 9101), and handed it to Rinri at `(15, 20)` -> she escorted us up to her unlocked **stone-tower house / Gym `(18, 14)`**!
-- **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house."*)
+- **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house — actual Gym building was taken down for timber years ago."*)
+  - Double wooden doors `(1..2, 1)` on left side of house lead into Rinri's circular **stone turret cauldron room `(10, 9)`**.
+  - Drinking the Bogrudge Gunk witch's brew starts a **Coven Seance** (Rinri + Psychic Coven + Channeler Coven).
+  - **Command #1 — Double Battle: `Psychic Coven` & `Channeler Coven` (DEFEATED Turn 9142, 0 faints, 0 items!):** `Exeggutor ♀ Lv. 36` (Grass/Psychic) & `Nicto ♀ Lv. 36` (green-robed color variant, Dark/Psychic, knows **`Dark Mind`** [adds Dark type to target -> made `Exeggutor` **8x weak to `Signal Beam`!!**] & `Night Daze`).
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:

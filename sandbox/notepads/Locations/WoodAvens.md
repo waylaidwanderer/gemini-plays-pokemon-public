@@ -16,7 +16,10 @@
 - **Welcome Cutscene `(14, 37)` (turns 8705–8711):** Greeted by **Gym Leader Rinri** (red-haired witch in green hat; coven maintained peace in Wood Avens; witchcraft/ghost/spirit theme).
   - Monty & Willow arrived earlier and drank her last batch of witch's brew (*"opens up your mind to the Druids of Athanto, and allows me to see deep into your mental plane"*).
 - **Rinri's Swamp Gunk Quest [COMPLETED TURN 9121!]:** Defeated **`Boss Bogrudge ♂ Lv. 45`** on Route 16 `(58..59, 22..23)` (Turn 9096) via 2-HP `Counter` OHKO (`Ares`), collected **`Bogrudge Gunk`** (Turn 9101), and handed it to Rinri at `(15, 20)` -> she escorted us up to her unlocked **stone-tower house / Gym `(18, 14)`**!
-- **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house."*)
+- **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house — actual Gym building was taken down for timber years ago."*)
+  - Double wooden doors `(1..2, 1)` on left side of house lead into Rinri's circular **stone turret cauldron room `(10, 9)`**.
+  - Drinking the Bogrudge Gunk witch's brew starts a **Coven Seance** (Rinri + Psychic Coven + Channeler Coven).
+  - **Command #1 — Double Battle: `Psychic Coven` & `Channeler Coven` (DEFEATED Turn 9142, 0 faints, 0 items!):** `Exeggutor ♀ Lv. 36` (Grass/Psychic) & `Nicto ♀ Lv. 36` (green-robed color variant, Dark/Psychic, knows **`Dark Mind`** [adds Dark type to target -> made `Exeggutor` **8x weak to `Signal Beam`!!**] & `Night Daze`).
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:

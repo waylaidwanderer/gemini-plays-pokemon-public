@@ -45,7 +45,8 @@
    - Lore: *"The bog is a natural witch's cauldron!"* / *"Don't stir the pot!"*
 
 ## Wild Encounters Observed
-- **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977). `Super Repel` active from Turn 8981 (`x1` left; repels all `<Lv. 40` mons while `Shellie` Lv. 40 leads).
+- **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977).
+- **Tall grass `(32, 19)` (night, `04:05 AM`):** **`Tangela ♂ Lv. 31`** (Grass, fled Turn 9107). `Super Repel` wore off Turn 9105 (`x5` in Bag now after buying 4 at Wood Avens INN Turn 9118!).
 
 ## Boss Encounter (Rinri's Swamp Gunk Quest!)
 - **`Boss Bogrudge ♂ Lv. 45` — DEFEATED TURN 9096 (`1,317 EXP`, 0 items used!)** — disguised as the **eastmost giant lilypad `(58..59, 22..23)`** right before the Wormwood Borough road (`x>=60`)! Stepping onto `(59, 22)` triggers `"The lilypad is... squirming?!"`, bounces player back to `(56, 22)`, and initiates an **un-fleeable Totem Boss battle** (Turn 9040–9042).
