@@ -19,8 +19,16 @@
 - **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house — actual Gym building was taken down for timber years ago."*)
   - Double wooden doors `(1..2, 1)` on left side of house lead into Rinri's circular **stone turret cauldron room `(10, 9)`**.
   - Drinking the Bogrudge Gunk witch's brew starts a **Coven Seance** (Rinri + Psychic Coven + Channeler Coven).
-  - **Command #1 — Double Battle: `Psychic Coven` & `Channeler Coven` (DEFEATED Turn 9142–9148, 0 faints, 0 items, `+₽3,456` w/ Amulet Coin):** `Exeggutor ♀ Lv. 36` (Grass/Psychic) & `Nicto ♀ Lv. 36` (green-robed color variant, Dark/Psychic, knows **`Dark Mind`** [adds Dark type to target -> made `Exeggutor` **8x weak to `Signal Beam`!!**] & `Night Daze`).
-  - After Command #1, free movement resumes in turret `(10, 9)` (Pause menu works to heal before challenging Rinri). Walk around cauldron `(10, 7..8)` via west skirt `(8, 9) -> (8, 6) -> (9, 6)` to talk to **Leader Rinri `(10, 6)`** (Singles, 4 Pokémon, battle in progress Turn 9163).
+  - **Command #1 — Double Battle: `Psychic Coven` & `Channeler Coven` (DEFEATED Turns 9142–9148, 0 faints, 0 items, `+₽3,456` w/ Amulet Coin):** `Exeggutor ♀ Lv. 36` (Grass/Psychic) & `Nicto ♀ Lv. 36` (green-robed color variant, Dark/Psychic, knows **`Dark Mind`** [adds Dark type to target -> made `Exeggutor` **8x weak to `Signal Beam`!!**] & `Night Daze`).
+  - After Command #1, free movement resumes in turret `(10, 9)` (Pause menu works to heal). Walk around cauldron `(10, 7..8)` via west skirt `(8, 9) -> (8, 6) -> (9, 6)` to challenge **Leader Rinri `(10, 6)`**.
+  - **Leader Rinri (DEFEATED 1st try, Turns 9163–9223! Singles, 5 Pokémon, 4 items [`Old Gateau x2, Energy Root x2`], 1 faint [`Vulcan`], 1 `Hyper Potion` used, **`+₽6,000`** w/ Amulet Coin!):**
+    1. `Sunflora ♀ Lv. 38` (`Magical Leaf, Extrasensory` [73+ non-crit dmg to `Vulcan` — likely Grass/Psychic or boosted SpA], weak to Fire & Bug, `1,259 EXP`).
+    2. `Mismagius ♀ Lv. 39` (pure Ghost, `90 <= Spe <= 99`, `Confuse Ray, Hex, Magical Leaf` — **NO Fairy move**; smart AI hard-switched to `Whimsicott` vs `Ares`, `963 EXP`).
+    3. `Whimsicott ♂ Lv. 38` (Grass/Fairy, `>89 Spe`, `Energy Ball`, `912 EXP` — OHKO'd by `Caspian` `Iron Head` after living crit `Energy Ball` at `2/108 HP`!).
+    4. `Fowlemist ♂ Lv. 39` (evolved `Chikemy` cockatrice, **Poison/Flying**, **`Poison Touch`**, `<100 Spe`, `Drill Peck`, weak to Electric, `668 EXP`).
+    5. **`Gelania ♀ Lv. 40` (Ace!** — Spaceworld beta Tangela evo, **Grass/Dark or Grass**, low SpD, `<100 Spe`, `Hex, Knock Off`, `1,068 EXP` — weak/4x weak to `Electra` `Signal Beam`!).
+  - **Badge #5 Rewards (Turns 9229–9232):** **`Apothecary Badge`** (no HM field unlock announced), **`TM09 Magical Leaf`** (infinite use), **`Alchemy Pot`** decoration, **PokéNav Match Call** registration (`Rinri`). Post-battle `Caspian` evolved into **`#009 Mishiarmor`** (Water/Steel, Samurai Pokémon) at Lv. 40!
+  - **Post-Badge Clue (Turns 9234–9236):** Talking to Rinri at her table `(5, 2)` points east to **`Wormwood Borough`** (*"a hotspot for a lot of local Trainers with nothing better to do"*).
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:
