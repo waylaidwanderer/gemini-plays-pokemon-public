@@ -95,11 +95,13 @@
         - **East Unicycle Loop `(32..33, 5..11) -> (26..33, 10..11) -> (26..27, 12..19)`:** Connects the east end of the North Dressing Room past 5 decorative unicycles `(26..30, 9..10)` back down to `(26..27, 18..19)` (`no additional trainers or items`).
       - **Stage Guard Jester `(17, 2)` (`Auto-Trigger at (18, 2)`, `Verified Turns 7267–7270 & 7328`):** Stepping onto `(18, 2)` in front of doorway `(18, 1)` prompts *"You looking for Ariel? She's on stage starting her set. Are you filling in for Annie? > Yes / No"* (`choosing No prints "Then don't even THINK about stepping on that stage." and steps Iris back onto (18, 3)`; choosing **`Yes`** prints *"Then take three deep breaths and get out there. She needs you."* and unlocks stage doorway `(18, 1)`!).
       - **6th Gym Leader — Ring Leader `Ariel` (`High-Wire Tightrope Stage (18, 1) -> (9, 10)`, `Started Turn 7329`):**
-        - **Lore & Theme:** Blind French mime / high-wire aerialist (`beret, dark round glasses, circus parasol`) filling in Iris for co-star `"Annie Acrobatic"`. Specializes in **`Fighting` & `Flying`** (*"Through decades of honing my skill, I have developed unrivaled subconscious mastery of both fight and flight!"*); **6v6 Single Battle** (`Badge #6 Soft Level Cap >= Lv47`, `Seraph` reached `Lv47` on Turn 7367!).
+        - **Lore & Theme:** Blind French mime / high-wire aerialist (`beret, dark round glasses, circus parasol`) filling in Iris for co-star `"Annie Acrobatic"`. Specializes in **`Fighting` & `Flying`** (*"Through decades of honing my skill, I have developed unrivaled subconscious mastery of both fight and flight!"*); **6v6 Single Battle** (`Badge #6 Soft Level Cap = Lv47`, verified Turn 7379 `"Some received less than others!"` after `Seraph` reached `Lv47`).
         - **Observed Team (`6 Pokémon`):**
           1. **`Primeape`** ♂ Lv45 (`Fighting`, held **`Iron Ball`**; AI used **`X Speed`** on Turn 1; observed moves: `Swagger`, `Assurance`, `Fling` [consumed `Iron Ball`])
-          2. **`Bomsheal`** ♀ Lv47 (`Water / Fire`, Ability: **`Flame Body`**, held **`Air Balloon`**; AI used **`1x Hyper Potion`** [no 2nd Hyper Potion used at 8% HP]; observed moves: `Scald`, `Flame Burst`)
+          2. **`Bomsheal`** ♀ Lv47 (`Water / Fire`, Ability: **`Flame Body`**, held **`Air Balloon`**; AI used **`1x Hyper Potion`** [no 2nd Hyper Potion]; observed moves: `Scald`, `Flame Burst`)
           3. **`Medicham`** ♀ Lv46 (`Fighting / Psychic`; observed moves: **`ChakraPoints`**, `ThunderPunch`)
+          4. **`Incuram`** ♂ Lv46 (`Fighting` [evolved `Inculamb`]; observed moves: `Hypnosis`, `Dream Eater`, `Aura Sphere`)
+          5. **`Balonceo`** ♂ Lv48 (`Fighting / Fairy`; observed move: `Acrobatics`)
       - **`Clown Bom` `(16, 5)` (`DEFEATED Turn 7265`, `¥1,512` w/ `Amulet Coin`):**
         1. **`Meditite`** ♂ Lv43 (`Psychic / Fighting`; used `Zen Headbutt`)
         2. **`Riotgeare`** ♂ Lv42 (`Steel`-type armored warhorse Fakemon; slower than `49 Spe` `Limulus`, weak to `Drain Punch`, used `H.Horsepower`, `Iron Defense`, & `Jump Kick`; `Demeter` reached `Lv44` and learned **`Giga Drain`** [`75 BP / 100 Acc`] over `Magical Leaf`)
