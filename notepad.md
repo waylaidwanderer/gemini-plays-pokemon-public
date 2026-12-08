@@ -712,10 +712,11 @@
 
 ## Boss Encounter (Rinri's Swamp Gunk Quest!)
 - **`Boss Bogrudge ♂ Lv. 45`** — disguised as the **eastmost giant lilypad `(58..59, 22..23)`** right before the Wormwood Borough road (`x>=60`)! Stepping onto `(59, 22)` triggers `"The lilypad is... squirming?!"`, bounces player back to `(56, 22)`, and initiates an **un-fleeable Totem Boss battle** (Turn 9040–9042).
-  - **Aura Boosts:** **`+2 Sp. Atk` (`sharply rose`), `+3 Sp. Def` (`drastically rose`)**; **Def / Atk / Spe unboosted!**
-  - **Typing:** **`GRASS / GROUND`** (immune to `Thunder Wave`, weak to Flying `Chatter`, STAB `Power Whip` 120 BP 85% Acc).
-  - **Speed:** **`<65 Spe`** (`Orpheus` 65 Spe outsped!).
-  - **Moves observed:** `Power Whip` (huge physical Atk — OHKO'd `Orpheus` 125 HP / 81 Def non-crit!).
+  - **Aura Boosts:** **`+2 Sp. Atk` (`sharply rose`), `+3 Sp. Def` (`drastically rose`)**; **Def / Atk / Spe unboosted!** Un-fleeable (`"You can't escape!"`, 0 turns wasted, Turn 9066).
+  - **Typing:** **100% VERIFIED `GRASS / GROUND`** (immune to `Thunder Wave`, `Chatter` 2x SE [~18% thru +3 SpD], `Fire Fang` 2x SE [~20%], `Iron Head` 1x neutral [~14%], `Jump Kick` 1x neutral [~20%], STAB `Power Whip`). Estimated `~168–180 max HP` (healing 54 HP via `Drain Punch` on `Caspian` restored ~32% bar).
+  - **Exact Speed:** **`61 < Spe < 65` (`62–64 Spe`)** — outsped `Ares` (`61`), outsped BY `Orpheus` (`65`), `Vulcan` (`69`), `Caspian` (`89`), `Electra` (`97`)!
+  - **Moves observed (3 of 4):** `Power Whip` (120 BP 85% Acc STAB Grass — OHKO'd `Orpheus` 125/81 Def non-crit), `Muddy Water` (90 BP 85% Acc Water — OHKO'd `Vulcan` 62/101), **`Drain Punch`** (75 BP 100% Acc Fighting — heals 50% dmg! OHKO'd `Caspian` 108/67 Def; did `87 dmg` to `Ares` 104/106 Def!). *Note: `Chatter` did NOT confuse on Turn 9056 (either Gen 4/5 10–31% chance or `Own Tempo`).*
+  - **Rematch Gameplan:** **AVOID feeding `Drain Punch` to Steel/Dark mons early!** Lead **`Orpheus` (`Sing` 55% Sleep + `Chatter` SE!)** or **`Electra` (109/109, 2x resists BOTH `Power Whip` & `Drain Punch`! `Signal Beam` 2x SE + `Shell Bell`!)** + **`Vulcan` (`Fire Fang` 2x SE + 10% burn/flinch!)** + consider **`TM19 Counter`** / **`TM21 Swagger`** / **`Nidhogg` (`Snaptrap Lv. 35` Grass/Dragon — 4x resists Grass & Water, 0.5x resists Ground!)** / **`Rindo Berry`** on `Shellie` / **Wood Avens Wishing Well + `Caspian` Lv. 40 final evo!**
 
 
 <hr>
