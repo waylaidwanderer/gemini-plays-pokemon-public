@@ -696,6 +696,10 @@
    - **`Cilozon ♂ Lv. 36`** (custom white/blue floating translucent cell-cat/sea-angel w/ amber belly gem; weak to Dark -> Ghost/Psychic, **`Cursed Body`**, `<60 Spe`, `452 EXP` — OHKO by `+1 Atk` `Ares` `Feint Attack`).
    - `Misdreavus ♀ Lv. 37` (normal pink-tipped, `>60 Spe`, `459 EXP` — OHKO by `+2 Atk` `Ares` `Payback`).
    - `Vulcan` -> **Lv. 37** (`101/69/45/67/49/69`). Lore: *"You're after herbs, hm? Don't expect me to give up my favorite foraging spot so easily!"* / *"Fine! I'll give you a foraging tip!"*
+2. **`Channeler Gretel`** (paces north bank tall grass **`(30..31, 7)`** — **DEFEATED Turn 9014**, **`+₽1,554`** w/ Amulet Coin -> wallet **`₽19,723`**):
+   - **`Kurstraw ♂ Lv. 37`** (beta-style straw voodoo doll, pure Ghost, `83 max HP`, `<69 Spe`, spams **`Pain Split`**! Took ~51 from `Vulcan` `Flamethrower`, ~61 from `Caspian` `Aqua Tail`).
+   - **`Corazoul ♀ Lv. 37`** (evolved `Cilozon`! **GHOST / FAIRY** — neutral to Dark `Bite`, **2x weak to Steel `Iron Head`!**, **`Cursed Body`** [triggered 3x in a row across Steph+Gretel!], `<89 Spe`, `Hex`, **HUGE `1,051 EXP`!** — OHKO from 82% by `Caspian` `Iron Head`!).
+   - Level-ups: **`Orpheus` -> Lv. 38** (`125/67/81/81/86/65`), **`Electra` -> Lv. 38** (`109/79/58/86/57/97`, **learned `Signal Beam` over `Electroweb`!**), **`Ares` -> Lv. 39** (`104/90/106/52/99/61`). Lore: *"A hex! A hex! A hex upon you!"* / *"Tempt me and I'll do it for real!"*
 
 ## Wild Encounters Observed
 - **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977). `Super Repel` active from Turn 8981 (`x1` left; repels all `<Lv. 40` mons while `Shellie` Lv. 40 leads).
