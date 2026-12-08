@@ -19,7 +19,8 @@
 - **Whimsical Stone-Tower House `(18, 14)` (Rinri's Gym / Home):** **UNLOCKED Turn 9121!** (*"The Gym stuff is gonna be in my house — actual Gym building was taken down for timber years ago."*)
   - Double wooden doors `(1..2, 1)` on left side of house lead into Rinri's circular **stone turret cauldron room `(10, 9)`**.
   - Drinking the Bogrudge Gunk witch's brew starts a **Coven Seance** (Rinri + Psychic Coven + Channeler Coven).
-  - **Command #1 — Double Battle: `Psychic Coven` & `Channeler Coven` (DEFEATED Turn 9142, 0 faints, 0 items!):** `Exeggutor ♀ Lv. 36` (Grass/Psychic) & `Nicto ♀ Lv. 36` (green-robed color variant, Dark/Psychic, knows **`Dark Mind`** [adds Dark type to target -> made `Exeggutor` **8x weak to `Signal Beam`!!**] & `Night Daze`).
+  - **Command #1 — Double Battle: `Psychic Coven` & `Channeler Coven` (DEFEATED Turn 9142–9148, 0 faints, 0 items, `+₽3,456` w/ Amulet Coin):** `Exeggutor ♀ Lv. 36` (Grass/Psychic) & `Nicto ♀ Lv. 36` (green-robed color variant, Dark/Psychic, knows **`Dark Mind`** [adds Dark type to target -> made `Exeggutor` **8x weak to `Signal Beam`!!**] & `Night Daze`).
+  - After Command #1, free movement resumes in turret `(10, 9)` (Pause menu works to heal before challenging Rinri). Walk around cauldron `(10, 7..8)` via west skirt `(8, 9) -> (8, 6) -> (9, 6)` to talk to **Leader Rinri `(10, 6)`** (Singles, 4 Pokémon, battle in progress Turn 9163).
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:
