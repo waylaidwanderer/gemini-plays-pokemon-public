@@ -274,6 +274,7 @@
   - **`Ace Trainer Ricky` `1F (25, 23)` (`DEFEATED Turn 7851`, `¥3,312` w/ `Amulet Coin`):** `Sharpedo` ♀ Lv46 (`Water / Dark`, Ability `Rough Skin`; `Poison Fang`), **`Scaribou`** ♀ Lv46 (armored caribou Fakemon, **`Normal / Steel`** [resists Bug, weak `2x` to Fire, STAB recoil `Take Down` + `Bounce`]), `Kecleon` ♂ Lv47 (`Normal`, Ability `Color Change`; `Thief` [stolen `SafetyGoggles` automatically returned post-battle]).
   - **`Spelunker Shale` `1F (10, 13)` (`DEFEATED Turn 7975`, `¥1,380` w/ `Amulet Coin`):** `Probopass` ♀ Lv46 (`Rock / Steel`, `Earth Power`), `Lampent` ♂ Lv45 (`Ghost / Fire`, `Confuse Ray`, `Inferno`, `Hex`), **`Dragtite`** ♂ Lv46 (winged stalactite dragon Fakemon, **`Rock / Dragon`** [weak `2x` to Fighting, neutral `1x` to Water, no supereffective moves vs `Water/Fighting`; uses `Cragalanche`, `Rock Slide`, `Break Swipe`]).
   - **Golden TM Ball `1F (17, 27)`:** **`TM01`** (`COLLECTED Turn 7867` via `1F (24, 15) -> (21, 17) -> (18, 17) -> (17, 20..26)` across the 1-tile round thin ice circle at `1F (17, 25)`!).
+  - **Item Ball `1F (18, 14)` (`behind stalagmite tip (18, 15)`):** **`1x Hyper Potion`** (`COLLECTED Turn 7986` zero-drop via `1F (14, 13) -> (18, 13)` in and `(18, 14) -> (14, 14)` out!).
 
 
 <hr>
