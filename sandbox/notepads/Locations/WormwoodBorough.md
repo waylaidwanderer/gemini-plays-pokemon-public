@@ -46,7 +46,7 @@
      - Red-haired guy `(3, 6)`: wants **`Pogonuva`** -> gives **`Terrapoff`**.
      - Ninja boy `(6, 6)`: wants **`Meditite`** -> gives **`Snowtyv`**.
      - Top-left special stool `(4, 4)` empty on Day 2.
-3. **East Cabin — Door `(27, 17)`:** *(Pending scout after Monty)*
+3. **East Cabin — Door `(27, 17)` (CLEARED Turns 9483–9488):** Research cabin of **Scientists `Adam & Beaker`** (auto-cutscene on entry, **registered on PokéNav!**). Independent conservationists studying falling swamp birth-rates — ask us to call them if we find **live Pokémon Eggs in any swamp nest** (connects directly to the **3 giant hollow nests on Route 16**: `(20..21, 4)`, `(38..39, 4)`, `(14..15, 28)` — optional sidequest!).
 4. **SW Cabin — Door `(12, 17)`:** *(Pending scout after Monty)*
 
 ## Remaining Unexplored
