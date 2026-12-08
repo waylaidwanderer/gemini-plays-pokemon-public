@@ -30,6 +30,11 @@
 - **`(33, 25)`:** **`Absorb Bulb x1`** (south-central surf-only mushroom mini-island `(31..33, 25..27)`. Collected Turn 9325).
 - **`(44, 27)`:** **`Absorb Bulb x1`** (SW tip of east/Clara island. Collected Turn 9327).
 - **`(53, 31)`:** **`Light Clay x1`** (blue item ball **hidden behind pine tree top** on far SE surf-only sand strip `(52..57, 31)` — always check behind pine tree top rows! Collected Turn 9331).
+- **`(55, 7)` (Rock Smash drop):** **`Blue Shard x1`** (from smashing respawned boulder when exiting Fairy Ring Grove, Turn 9361! Note: Rock Smash boulders can drop Shards!).
+- **Route 16 East (east of `Wormwood Borough`, enters at `(0, 17)`):**
+  - **`(14, 15)`:** Working **Payphone** (`₽50` to call home).
+  - **`(41, 10)`:** **`TM18 Rain Dance`** (yellow TM ball on north alcove reachable by surfing the open-water northern lane `y=10..14` around the aquatic reeds — **0 wild encounters**, infinite use! Collected Turn 9512).
+  - *(Auto-Surf timing note: use `sleep 2500` after pressing `A` facing water so subsequent directional steps aren't eaten by the mount animation.)*
 - *Hollow stumps / giant nests (3 found — non-interactive to `A`/bump at both `12:52 AM` & `11:02 AM`):* `(20..21, 4)`, `(38..39, 4)`, **`(14..15, 28)`** (each seems paired w/ nearby bog clearing; check later if Secret Power / postgame / Honey).
 - *Steph's foraging tip (Turn 8972):* `"Look closely along the ground. There are Absorb Bulbs and Energy Roots around here."`
 - *Decorative:* Pink spotted mushrooms `(29, 18)` (Turn 8974) & `(51, 26)` (Turn 9328) are non-interactive. Floating driftwood in bog water (e.g. `(39..40, 26)`) is solid obstacle when surfing (Turn 9326).
