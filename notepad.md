@@ -1315,7 +1315,8 @@
    - **Brunette Clerk `(4, 3)`:** Watering Berries extra times speeds growth. `Aromatisse (7, 8)`.
 3. **`Post Office` `(9, 32)`** *(sign `(11..12, 32)`)*: Usable **PC `(8, 4..5)`**, Clerk `(2, 3)` (`Outgoing Code / Register Friends / Information`), flavor NPCs.
 4. **`East Mid House` `(20, 24)`** *(Witch / Lumberjack family)*:
-   - **Purple-haired Brother `(8, 4)` [PENDING]:** Hit by sister's `"Sweets!"` craving spell (`Old Gateau / Casteliacone / Sugar Skulls`). Prompts **`"(Give him some sweets?)"`** (`Yes/No` — confirmed we own `Old Gateau`/`Casteliacone`, also sold at Inn for `₽700`!).
+   - **Purple-haired Brother `(8, 4)` [COMPLETED turn 8883]:** Gave him a sweet (`Old Gateau`/`Casteliacone`) -> received **`Star Piece`** (sell for cash at `CASH4GOLD` / shop!).
+   - **Kitchen Man `(13, 3)` [IN-GAME TRADE]:** Offers his Poison-type **`Chikemy`** for a **`Fluffingo`** (*we have `Eros` in Box 1!*). Declined turn 8887.
    - **Lumberjack Dad `(1, 5)`:** **Dive hint** — found a **"blue hole"** in Route 15 lumberwoods (*"Who knows what's at the bottom. Might be a rare Pokémon down in there"* -> enclosed pond `(29..33, 21..24)`!).
    - Mom `(10, 3)`, Blonde Sister `(5, 4)`, `Tangela (11, 4)`.
 5. **`West Mid House` `(8, 24)`** *(The Valentines — Berry Master)*:
