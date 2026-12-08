@@ -11,4 +11,6 @@
 
 ## Landmarks
 - **`(12, 33)`:** Cat-eared town signpost (unread).
-- **`(21, 33)`:** `INN` (checking turn 8712).
+- **`(21, 33)`:** `INN` (interior `(9, 18)`):
+  - Front desk shopkeeper `(9, 10)` (says lodgings/rest are upstairs!; PC at `(11, 10)`):
+    - `Coffee ₽600` (`+20 HP` & raises Speed!), `Old Gateau ₽700`, `Honey ₽100`, `PokéBall ₽200`, `Great Ball ₽600`, `Quick Ball ₽1,000`, `Super Potion ₽700`, `Hyper Potion ₽1,500`, `Revive ₽2,000`, `Super Repel ₽500`.
