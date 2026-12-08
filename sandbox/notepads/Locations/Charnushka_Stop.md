@@ -32,6 +32,11 @@
   - **Item Ball `(19, 52)`:** `1x Escape Rope` (`COLLECTED Turn 7619`).
   - **`Rock Climb` Cliff Pegs `(15, 73..75)` & `(15, 48..51)`:** Vertical cliff shortcuts (`requires Rock Climb, found farther north past Piper`).
   - **Athanto `Fly` Map Notes (`Verified Turns 7630–7632`):** Only **blue squares** (`e.g. Cascade City`) are active `Fly` destinations (`red-white dots like Route 17, Cascade Boardwalk, and Barbed Cave are non-Fly landmarks, and unvisited towns like Charnushka Stop are gray squares until visited`).
-  - **`Barbed Cave` South Entrance `(10, 50)` & Warning Sign `(9, 51)` (`Reached Turn 7621`):**
+  - **`Barbed Cave` South Entrance `(10, 50)` & Warning Sign `(9, 51)` (`Reached Turn 7621`, `Entered Turn 7673`):**
     - Signpost `(9, 51)`: *"BARBED CAVE / STOP, GO NO FARTHER / The Barbed Cave is dangerous and condemned. The cave floor is unstable and prone to fall-throughs. / ...Despite the ominous warning, the sign is covered in graffiti from Trainers."*
     - Note: Monomyth's western battle text displays accuracy/evasion misses as `"But it's a miss!"` (still consuming 1 PP, `Verified Turns 7604–7606`).
+
+## Barbed Cave (`South Exit: 1F (8, 46) <-> Route 17 (10, 50)`, `Entered Turn 7673`)
+- **Dungeon Hazards (`Verified Turns 7623 & 7674–7675`):**
+  1. **Overworld Floor Spikes** (`tiles with 3 pale vertical rock barbs, e.g. (8..9, 43), (11, 42), (15, 44..45)`): Stepping on a spike tile damages every non-`Flying` / non-`Levitate` Pokémon in your party (`explained by entrance NPC at (14, 45)`). Trace `latest_grid.png` to route strictly over smooth cave tiles!
+  2. **Sliding Ice & Unstable Cracked Floors** (`fall-throughs warned on outside sign (9, 51)`).
