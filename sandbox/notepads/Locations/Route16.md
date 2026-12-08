@@ -7,7 +7,7 @@
   - **East (in progress):** Leads toward **`Wormwood Borough`**; Rinri says right before Wormwood Borough is *"a real big fella covered in goop and grime"* to **knock out cold** for **swamp gunk** (required for her witch's brew / Gym #5 unlock).
 - **Atmosphere / Mechanics (Verified Turns 8947–8949):**
   - Soft diagonal mist/fog overlay; transitions from Wood Avens pine woods (`x<=10`) to misty grey-green swampland (`x>=11`).
-  - **Giant 2-Tile Lily Pads** (e.g. `(17..18, 17)`): Stepping toward a lily pad across a 1-tile bank edge performs an automatic **2-tile hop** (`(15, 17) -> (17, 17)` and `(18, 17) -> (20, 17)`), with a normal **1-tile step** across the pad itself (`(17, 17) -> (18, 17)`). Interleave `sleep 300` between chained hops.
+  - **Giant 2x2 Lily Pads** (e.g. `(17..18, 17)`, `(39..40, 16..17)`, `(39..40, 13..14)`, `(46..47, 19..20)`, `(55..56, 21..22)`): Stepping toward a lily pad/boardwalk across a 1-tile bank edge performs an automatic **2-tile hop** (`(15, 17) -> (17, 17)` and `(18, 17) -> (20, 17)`), with a normal **1-tile step** across the 2x2 pad itself. Interleave `sleep 300` between chained hops. **Surfing directly into a lily pad auto-dismounts you onto it** (verified Turn 9019 at `(39, 16)`!).
   - **Bog Water IS Surfable (One-Button Auto-Surf!):** Pressing `A` facing bog water immediately mounts `HM03 Surf` (verified Turn 8949: `(20, 16)` facing `Up` -> `(20, 15)` surfing). Reeds/aquatic grass patches spotted in bog water (`(26..27, 14)`).
 - **Landmarks & Forks:**
   - **Boardwalk `(37..44, 19..20)`:** Reached by 2-tile hop `(35, 19) -> (37, 19)` east of tall grass patch `(29..34, 19..22)`. Any 1-tile water gap between land/bridge/lily-pad is an auto 2-tile hop!
@@ -38,6 +38,11 @@
    - **`Kurstraw ♂ Lv. 37`** (beta-style straw voodoo doll, pure Ghost, `83 max HP`, `<69 Spe`, spams **`Pain Split`**! Took ~51 from `Vulcan` `Flamethrower`, ~61 from `Caspian` `Aqua Tail`).
    - **`Corazoul ♀ Lv. 37`** (evolved `Cilozon`! **GHOST / FAIRY** — neutral to Dark `Bite`, **2x weak to Steel `Iron Head`!**, **`Cursed Body`** [triggered 3x in a row across Steph+Gretel!], `<89 Spe`, `Hex`, **HUGE `1,051 EXP`!** — OHKO from 82% by `Caspian` `Iron Head`!).
    - Level-ups: **`Orpheus` -> Lv. 38** (`125/67/81/81/86/65`), **`Electra` -> Lv. 38** (`109/79/58/86/57/97`, **learned `Signal Beam` over `Electroweb`!**), **`Ares` -> Lv. 39** (`104/90/106/52/99/61`). Lore: *"A hex! A hex! A hex upon you!"* / *"Tempt me and I'll do it for real!"*
+3. **`Channeler Clara`** (stands at **`(51, 19)`** on east island past lily pad `(46..47, 19..20)` — **DEFEATED Turn 9038**, **`+₽1,512`** w/ Amulet Coin -> wallet **`₽21,235`**):
+   - `Dusclops ♂ Lv. 36` (Ghost, `<51 Spe`, `Will-O-Wisp, Confuse Ray` — 3HKO by `Shellie` `Surf`).
+   - **`Nicto ♀ Lv. 36`** (evolved `Barada`, **DARK / PSYCHIC**, `Night Daze`, `<97 Spe`, **`853 EXP`!** — **4x SE crit OHKO by `Electra`'s debut `Signal Beam`!**).
+   - **`Twinz ♀ Lv. 35`** (beta-style Girafarig pre-evo, **DARK / GHOST** [neutral to `Signal Beam`, resists Fighting? Wait: knows `Night Daze, Double Kick`!], `61 < Spe < 97` — chipped by `Electra` `Signal Beam`, finished by `Ares` `Feint Attack`).
+   - Lore: *"The bog is a natural witch's cauldron!"* / *"Don't stir the pot!"*
 
 ## Wild Encounters Observed
 - **Tall grass `(30, 19)` (night, `12:52 AM`):** **`Hydroskito ♀ Lv. 34`** (custom blue/white mosquito; Water/Bug; fled Turn 8977). `Super Repel` active from Turn 8981 (`x1` left; repels all `<Lv. 40` mons while `Shellie` Lv. 40 leads).
