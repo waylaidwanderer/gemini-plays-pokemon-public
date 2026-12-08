@@ -43,7 +43,7 @@
 6. **`Whimsical Stone-Tower House` `(18, 14)`:** Locked Gym/home of **Rinri** (see above).
 
 ## Overworld Interactables & Exterior Lore
-- **`Old Town Well` `(27..28, 34..35)` (interact at rim `(27, 35)`):** Throw in **`₽100`** daily (`Yes/No`; ponytail girl hints lucky things happen). **Tossed Day 1 (`₽100`, turn 8897 -> wallet `₽15,615`).**
+- **`Old Town Well` `(27..28, 34..35)` (interact at rim `(27, 35)`):** Throw in **`₽100`** daily (`Yes/No`; ponytail girl hints lucky things happen). **Tossed Day 1 (`₽100`, turn 8897 -> immediately triggered lucky trip at `(44, 26)` finding a crisp `₽1,000` bill on turn 8937! Wallet `₽16,615`!).**
 - **Hex Maniac `(5..10, 35)`:** East of town is a **bog haunted by malevolent spirits** with an *"incredible secret"*.
 - **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier.
 - Overworld mons: `Teddiursa (26, 29)`, `Tangela (31, 25)`, `Tangela (12, 31)`.
