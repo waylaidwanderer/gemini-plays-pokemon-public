@@ -20,7 +20,11 @@
 - *(Scanning — none yet beyond Berry trees.)*
 
 ## Trainers
-1. **`Channeler Steph`** (spins at **`(23, 18)`**, first island east of lily pad `(17..18, 17)` — **IN BATTLE Turn 8951**): 3 Pokémon. Lead: `Misdreavus ♂ Lv. 36` (teal/purple color variant). Lore: *"You're after herbs, hm? Don't expect me to give up my favorite foraging spot so easily!"*
+1. **`Channeler Steph`** (spun at **`(23, 18)`**, moved to `(21, 18)` — **DEFEATED Turn 8970**, **`+₽1,554`** w/ Amulet Coin -> wallet **`₽18,169`**, **PokéNav Match Call registered!**):
+   - `Misdreavus ♂ Lv. 36` (purple-tipped color variant, Ghost, `>60 Spe`, `Hex`, `447 EXP` — OHKO by `Ares` `Payback`).
+   - **`Cilozon ♂ Lv. 36`** (custom white/blue floating translucent cell-cat/sea-angel w/ amber belly gem; weak to Dark -> Ghost/Psychic, **`Cursed Body`**, `<60 Spe`, `452 EXP` — OHKO by `+1 Atk` `Ares` `Feint Attack`).
+   - `Misdreavus ♀ Lv. 37` (normal pink-tipped, `>60 Spe`, `459 EXP` — OHKO by `+2 Atk` `Ares` `Payback`).
+   - `Vulcan` -> **Lv. 37** (`101/69/45/67/49/69`). Lore: *"You're after herbs, hm? Don't expect me to give up my favorite foraging spot so easily!"* / *"Fine! I'll give you a foraging tip!"*
 
 ## Wild Encounters Observed
 - *(None yet.)*
