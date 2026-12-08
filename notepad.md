@@ -670,7 +670,7 @@
 - **Banner / Sign `(7, 19)`:** `"-Route 16- The Spirits' Bog"` (verified Turns 8939 & 8946).
 - **Connections:**
   - **West `(0, 13)`:** `Wood Avens` (`(45, 26)` east exit along `y=26` fast walkway).
-  - **East (in progress):** Leads toward **`Wormwood Borough`**; Rinri says right before Wormwood Borough is *"a real big fella covered in goop and grime"* to **knock out cold** for **swamp gunk** (required for her witch's brew / Gym #5 unlock).
+  - **East `(59, 22)+`:** Leads into **`Wormwood Borough`**. Formerly soft-gated until Rinri quest/Badge #5 — **UNLOCKED** after earning `Apothecary Badge` (Turn 9229)!
 - **Atmosphere / Mechanics (Verified Turns 8947–8949):**
   - Soft diagonal mist/fog overlay; transitions from Wood Avens pine woods (`x<=10`) to misty grey-green swampland (`x>=11`).
   - **Giant 2x2 Lily Pads** (e.g. `(17..18, 17)`, `(39..40, 16..17)`, `(39..40, 13..14)`, `(46..47, 19..20)`, `(55..56, 21..22)`): Stepping toward a lily pad/boardwalk across a 1-tile bank edge performs an automatic **2-tile hop** (`(15, 17) -> (17, 17)` and `(18, 17) -> (20, 17)`), with a normal **1-tile step** across the 2x2 pad itself. Interleave `sleep 300` between chained hops. **Surfing directly into a lily pad auto-dismounts you onto it** (verified Turn 9019 at `(39, 16)`!).
@@ -690,9 +690,14 @@
 
 ## Items Collected / Spotted
 - **`(24, 21)`:** **`Absorb Bulb x1`** (forageable tan/green bulb sprout beside pine tree — leaves empty leaf husk after picking! Collected Turn 8973).
-- **`(20, 7)`:** **`Energy Root x1`** (NW bog clearing, curved tan root — disappears cleanly when picked! Collected Turn 9016). *(Second identical giant hollow stump/nest at `(20..21, 4)`.)*
+- **`(20, 7)`:** **`Energy Root x1`** (NW bog clearing, curved tan root — disappears cleanly when picked! Collected Turn 9016).
+- **`(19, 30)`:** **`Energy Root x1`** (SW bog surf-only landing beside hollow stump `(14..15, 28)`! Collected Turn 9323).
+- **`(33, 25)`:** **`Absorb Bulb x1`** (south-central surf-only mushroom mini-island `(31..33, 25..27)`. Collected Turn 9325).
+- **`(44, 27)`:** **`Absorb Bulb x1`** (SW tip of east/Clara island. Collected Turn 9327).
+- **`(53, 31)`:** **`Light Clay x1`** (blue item ball **hidden behind pine tree top** on far SE surf-only sand strip `(52..57, 31)` — always check behind pine tree top rows! Collected Turn 9331).
+- *Hollow stumps / giant nests (3 found — non-interactive to `A`/bump at both `12:52 AM` & `11:02 AM`):* `(20..21, 4)`, `(38..39, 4)`, **`(14..15, 28)`** (each seems paired w/ nearby bog clearing; check later if Secret Power / postgame / Honey).
 - *Steph's foraging tip (Turn 8972):* `"Look closely along the ground. There are Absorb Bulbs and Energy Roots around here."`
-- *Decorative:* Pink spotted mushroom `(29, 18)` is non-interactive (Turn 8974).
+- *Decorative:* Pink spotted mushrooms `(29, 18)` (Turn 8974) & `(51, 26)` (Turn 9328) are non-interactive. Floating driftwood in bog water (e.g. `(39..40, 26)`) is solid obstacle when surfing (Turn 9326).
 
 ## Trainers
 1. **`Channeler Steph`** (spun at **`(23, 18)`**, moved to `(21, 18)` — **DEFEATED Turn 8970**, **`+₽1,554`** w/ Amulet Coin -> wallet **`₽18,169`**, **PokéNav Match Call registered!**):
