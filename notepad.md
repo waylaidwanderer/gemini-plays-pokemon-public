@@ -1304,7 +1304,7 @@
 
 ## Buildings & Interiors (6 Total)
 1. **`Wood Avens INN` `(21, 33)`** *(sign `(16..17, 33)`, interior `(9, 18)` seamless 1F + 2F loft via stairs `(4, 7)` & `(15, 7)`)*:
-   - **2F Free Healing Beds `(5..6, 4)` (4 double beds, verified turn 8722 & 8739):** Interact from the **SIDE `(4, 4)` facing `Right`** (bottom `(5, 5)` does nothing!). `3 A` presses (`"It's a thickly plush bed..."` -> `"Take a rest? ▶Yes"` -> fade to black free full HP/PP/status heal!).
+   - **2F Free Healing Beds `(5..6, 4)` (4 double beds, verified turns 8722, 8739, 8934):** Interact from the **SIDE `(4, 4)` facing `Right`** (bottom `(5, 5)` does nothing!). **`4 A` presses** if un-paused (`1: start`, `2: fast-forward line 2`, `3: Take a rest? ▶Yes/No`, `4: confirm ▶Yes` -> fade to black free full HP/PP/status heal & faint revive!).
    - **2F Awakened Old Man `(15, 3)` [UNLOCKED turn 8892!]:** Gave **`Chesto Berry`** -> wakes up and acts as **`Sleep Talk` / `Snore` Move Tutor** (`Exit` declined for now).
    - **2F:** `Aromatisse (10, 5)` + Maid `(12, 4)` (beds treated with Aromatherapy).
    - **1F Shopkeeper `(9, 10)`** *(PC terminal at `(11, 10)`)*: `Coffee ₽600` (`+20 HP` & +1 Spe!), `Old Gateau ₽700`, `Honey ₽100`, `PokéBall ₽200`, `Great Ball ₽600`, `Quick Ball ₽1,000`, `Super Potion ₽700`, `Hyper Potion ₽1,500`, `Revive ₽2,000`, `Super Repel ₽500`.
