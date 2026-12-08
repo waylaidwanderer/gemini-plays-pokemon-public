@@ -25,7 +25,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Limulus` on Turn 7493 while `Electra` keeps `Magnet`; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv43 `Xiphoshell`, Verified Turn 7279 — skipped `Taunt` Lv35):** HP 115/115 | Atk 114 | Def 132 | SpA 73 | SpD 81 | Spe 50
+- **Stats (Lv44 `Xiphoshell`, Verified Turn 7545 — skipped `Taunt` Lv35):** HP 118/118 | Atk 117 | Def 135 | SpA 74 | SpD 83 | Spe 52
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Knock Off` (Dark, Physical, **65 -> 97.5 BP + `Muscle Band`**, 100% Acc, 20 PP — **knocks off opposing held items [`Eviolite`, `Sitrus Berry`, `Leftovers`, `Cell Battery`]!** Learned Lv30 on Turn 5993 over `Pursuit`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
