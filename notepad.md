@@ -1514,7 +1514,7 @@
   - **Resistances (`7x`!):** Rock, Ice, Fire, Water, Bug, Dark, Steel
   - **Weaknesses:** Flying, Grass, Electric, Psychic, Fairy
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
-- **Ability:** `Anticipation` (Senses supereffective and OHKO moves — Verified Turn 5709 Summary)
+- **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Limulus` on Turn 7493 while `Electra` keeps `Magnet`; `Muscle Band` stored in `Battle Items`)
 - **Stats (Lv46 `Xiphoshell`, Verified Turn 7736 — skipped `Iron Defense` Lv45 & `Taunt` Lv35):** HP 123/123 | Atk 123 | Def 141 | SpA 78 | SpD 87 | Spe 54
 - **Current Moves (`Surf` permanently unlocked in Party field sub-menu, `Turn 5723`; `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
