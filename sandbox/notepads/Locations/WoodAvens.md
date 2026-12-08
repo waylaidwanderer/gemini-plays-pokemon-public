@@ -11,6 +11,7 @@
 
 ## Landmarks
 - **`(12, 33)`:** Cat-eared town signpost (unread).
-- **`(21, 33)`:** `INN` (interior `(9, 18)`):
-  - Front desk shopkeeper `(9, 10)` (says lodgings/rest are upstairs!; PC at `(11, 10)`):
+- **`(21, 33)`:** `INN` (interior `(9, 18)` — seamless single-map 1F + 2F loft via west stairs `(4, 8)` or east stairs `(15, 8)`):
+  - **Free Healing Bed `(5..6, 4)` (verified turn 8722!):** Must interact from the **SIDE `(4, 4)` facing `Right`** (bottom tile `(5, 5)` does nothing!). `3 A` presses (`"It's a thickly plush bed..."` -> `"Take a rest? ▶Yes"` -> fade to black free heal!).
+  - Front desk shopkeeper `(9, 10)` (PC terminal at `(11, 10)`):
     - `Coffee ₽600` (`+20 HP` & raises Speed!), `Old Gateau ₽700`, `Honey ₽100`, `PokéBall ₽200`, `Great Ball ₽600`, `Quick Ball ₽1,000`, `Super Potion ₽700`, `Hyper Potion ₽1,500`, `Revive ₽2,000`, `Super Repel ₽500`.

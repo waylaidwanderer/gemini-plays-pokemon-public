@@ -109,3 +109,4 @@
 - `Locations/NorthEdelweiss.md`: Upscale marble upper city — `La Cosa Nostra`, Fabrizia's Gym #4 (Renaissance Badge), Edelweiss Labs (`HM03 Surf`, `TM42 Reflect Type`), Schoolhouse (cleared), and North Gatehouse (`x=37`).
 - `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
 - `Locations/Route15.md`: North Athanto multi-parity stepping-stump labyrinth south of Wood Avens; `Bright Powder (4, 32)`, `X Sp. Atk (4, 9)`, secret payphone `(29, 8)`, pond alcove `(29..33, 21..24)`, 4 defeated trainers (`Big Jack`, `Charlie`, `Marc`, `Jenna`).
+- `Locations/WoodAvens.md`: North Athanto 4-way chalet hub town; Gym Leader **Rinri** (witch's brew quest -> East road before **Wormwood Borough**), `INN (21, 33)` free side-bed heal `(4, 4)` & shop (`Hyper Potion`, `Quick Ball`, `Coffee`).

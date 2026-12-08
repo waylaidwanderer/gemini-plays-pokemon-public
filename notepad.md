@@ -111,6 +111,7 @@
 - `Locations/NorthEdelweiss.md`: Upscale marble upper city — `La Cosa Nostra`, Fabrizia's Gym #4 (Renaissance Badge), Edelweiss Labs (`HM03 Surf`, `TM42 Reflect Type`), Schoolhouse (cleared), and North Gatehouse (`x=37`).
 - `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
 - `Locations/Route15.md`: North Athanto multi-parity stepping-stump labyrinth south of Wood Avens; `Bright Powder (4, 32)`, `X Sp. Atk (4, 9)`, secret payphone `(29, 8)`, pond alcove `(29..33, 21..24)`, 4 defeated trainers (`Big Jack`, `Charlie`, `Marc`, `Jenna`).
+- `Locations/WoodAvens.md`: North Athanto 4-way chalet hub town; Gym Leader **Rinri** (witch's brew quest -> East road before **Wormwood Borough**), `INN (21, 33)` free side-bed heal `(4, 4)` & shop (`Hyper Potion`, `Quick Ball`, `Coffee`).
 
 
 <hr>
@@ -1292,8 +1293,9 @@
 
 ## Landmarks
 - **`(12, 33)`:** Cat-eared town signpost (unread).
-- **`(21, 33)`:** `INN` (interior `(9, 18)`):
-  - Front desk shopkeeper `(9, 10)` (says lodgings/rest are upstairs!; PC at `(11, 10)`):
+- **`(21, 33)`:** `INN` (interior `(9, 18)` — seamless single-map 1F + 2F loft via west stairs `(4, 8)` or east stairs `(15, 8)`):
+  - **Free Healing Bed `(5..6, 4)` (verified turn 8722!):** Must interact from the **SIDE `(4, 4)` facing `Right`** (bottom tile `(5, 5)` does nothing!). `3 A` presses (`"It's a thickly plush bed..."` -> `"Take a rest? ▶Yes"` -> fade to black free heal!).
+  - Front desk shopkeeper `(9, 10)` (PC terminal at `(11, 10)`):
     - `Coffee ₽600` (`+20 HP` & raises Speed!), `Old Gateau ₽700`, `Honey ₽100`, `PokéBall ₽200`, `Great Ball ₽600`, `Quick Ball ₽1,000`, `Super Potion ₽700`, `Hyper Potion ₽1,500`, `Revive ₽2,000`, `Super Repel ₽500`.
 
 
