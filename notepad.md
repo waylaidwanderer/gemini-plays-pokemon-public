@@ -255,7 +255,7 @@
   - Defeating **`Spelunker Slate` `1F (15, 36)`** shatters thin ice **`1F (12..15, 35)`** into **4 open fall-through pits**; drop intentionally through **`1F (12, 35)`** onto **`Barbed Cave B1F (12, 35)`**, then climb the same-floor elevation ramp **`B1F (12, 31) -> (12, 30)`** onto the upper `B1F` plateau `(11, 30..25)`.
 - **Trainers:**
   - **`Spelunker Slate` `1F (15, 36)` (`DEFEATED Turn 7698`, `¥1,380` w/ `Amulet Coin`):** `Gigalith` ♀ Lv46 (`Rock`, Ability `Sand Stream`; **`Cragalanche`** [custom Rock-type `Avalanche`]), **`Cubizorm`** ♂ Lv46 (`Wriglime` evolution, weak `2x+` to Water; `Drill Run`).
-  - **`Ace Trainer Natalie` `B1F (11, 25)` (`Engaged Turn 7716`):** `Cinccino` ♀ Lv44 (`Normal`), `Mollusweet` ♂ Lv46 (`Bug / Fairy`), **`Raitora`** ♀ Lv45 (`Electric`, Spaceworld '97 `Kotora` evolution).
+  - **`Ace Trainer Natalie` `B1F (11, 25)` (`DEFEATED Turn 7736`, `¥3,240` w/ `Amulet Coin`):** `Cinccino` ♀ Lv44 (`Normal`), `Mollusweet` ♂ Lv46 (`Bug / Fairy`), **`Raitora`** ♀ Lv45 (`Electric`, Spaceworld '97 `Kotora` evolution; `Agility`, `Crunch`).
 
 
 <hr>
