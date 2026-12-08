@@ -139,15 +139,17 @@
         - **Vertical Spine `(18..19, 6..19)`:** Connects `(18..19, 18)` north past the **Middle Hallway `(20..26, 12..13)`** (`containing the **Charcuterie Red Clown Car `(21..23, 11..12)`** — *"Inside the car is... A bunch of clowns eating lunch. There's an entire charcuterie board laid out. It'd be uncouth to butt in uninvited."* — re-check post-Badge #6!`) into the **North Dressing Room `(16..33, 1..5)`** (`stage doorway (18, 1)`, `Stage Guard Jester (17, 2)`, `Jester Bim (21, 2)` behind vanity stools `(20..24, 3)`, row of juggling pins `(21..31, 5)`, and `3x "Clown parking." Red Clown Cars` at `(25..33, 1..2)`).
         - **East Unicycle Loop `(32..33, 5..11) -> (26..33, 10..11) -> (26..27, 12..19)`:** Connects the east end of the North Dressing Room past 5 decorative unicycles `(26..30, 9..10)` back down to `(26..27, 18..19)` (`no additional trainers or items`).
       - **Stage Guard Jester `(17, 2)` (`Auto-Trigger at (18, 2)`, `Verified Turns 7267–7270 & 7328`):** Stepping onto `(18, 2)` in front of doorway `(18, 1)` prompts *"You looking for Ariel? She's on stage starting her set. Are you filling in for Annie? > Yes / No"* (`choosing No prints "Then don't even THINK about stepping on that stage." and steps Iris back onto (18, 3)`; choosing **`Yes`** prints *"Then take three deep breaths and get out there. She needs you."* and unlocks stage doorway `(18, 1)`!).
-      - **6th Gym Leader — Ring Leader `Ariel` (`High-Wire Tightrope Stage (18, 1) -> (9, 10)`, `Started Turn 7329`):**
-        - **Lore & Theme:** Blind French mime / high-wire aerialist (`beret, dark round glasses, circus parasol`) filling in Iris for co-star `"Annie Acrobatic"`. Specializes in **`Fighting` & `Flying`** (*"Through decades of honing my skill, I have developed unrivaled subconscious mastery of both fight and flight!"*); **6v6 Single Battle** (`Badge #6 Soft Level Cap = Lv47`, verified Turn 7379 `"Some received less than others!"` after `Seraph` reached `Lv47`).
-        - **Observed Team (`6 Pokémon`):**
-          1. **`Primeape`** ♂ Lv45 (`Fighting`, held **`Iron Ball`**; AI used **`X Speed`** on Turn 1; observed moves: `Swagger`, `Assurance`, `Fling` [consumed `Iron Ball`])
-          2. **`Bomsheal`** ♀ Lv47 (`Water / Fire`, Ability: **`Flame Body`**, held **`Air Balloon`**; AI used **`1x Hyper Potion`** [no 2nd Hyper Potion]; observed moves: `Scald`, `Flame Burst`)
-          3. **`Medicham`** ♀ Lv46 (`Fighting / Psychic`; observed moves: **`ChakraPoints`**, `ThunderPunch`)
-          4. **`Incuram`** ♂ Lv46 (`Fighting` [evolved `Inculamb`]; observed moves: `Hypnosis`, `Dream Eater`, `Aura Sphere`)
-          5. **`Balonceo`** ♂ Lv48 (`Fighting / Fairy`; outsped `76 Spe` `Athena`, outsped by `128 Spe` `Seraph`; observed move: `Acrobatics`)
-          6. **`Draclobba`** ♀ Lv47 (`Dragon / Fighting` winged dragon-brawler Fakemon, Ability: **`Mold Breaker`**; observed move: `Dual Chop` [`2x` weak to `Psychic` & `Flying` — hard-countered by `Athena`'s `FeatherDance` + `Chatter`, `Demeter`'s `Twisted Spoon` `Psychic`, & `Psyche`!])
+      - **6th Gym Leader — Ring Leader `Ariel` (`High-Wire Tightrope Stage (18, 1) -> (9, 10)`, `DEFEATED Turns 7412–7460`, `¥4,800`):**
+        - **Lore, Theme, & Rewards:** Blind French mime / high-wire aerialist (`beret, dark round glasses, circus parasol`) filling in Iris for co-star `"Annie Acrobatic"`. Specializes in **`Fighting` & `Flying`** (*"mastery of both fight and flight"*); **6v6 Single Battle** (`Badge #6 Soft Level Cap = Lv47`, verified Turn 7379). Awards **Badge #6 (`Showtime Badge`)**, **`Tightrope`** Secret Base decoration, and **PokéNav Registration**.
+        - **Verified Complete Team (`6 Pokémon`) & AI Bag (`X Speed`, `1x Lum Berry`, `1x Hyper Potion`):**
+          1. **`Primeape`** ♂ Lv45 (`Fighting`, Ability: **`Anger Point`** [`+6 Atk` on crit, `Verified Turn 7413`!], held **`Iron Ball`**; uses `X Speed` Turn 1 only if slower than player lead, otherwise attacks; moves: `Cross Chop`, `Swagger`, `Assurance`, `Fling` [130 BP w/ `Iron Ball`])
+          2. **`Bomsheal`** ♀ Lv47 (`Water / Fire`, Ability: **`Flame Body`**, held **`Air Balloon`**; Ariel used `1x Lum Berry` when confused by `Chatter` on `Turn 7433`, and `1x Hyper Potion` in Attempt #1; moves: `Scald`, `Flame Burst`)
+          3. **`Medicham`** ♀ Lv46 (`Fighting / Psychic`, `Pure Power`; outsped at `-1 Spe` [`Sticky Web`] by `63 Spe` `Demeter`; moves: `Hi Jump Kick`, `ChakraPoints`, `ThunderPunch`)
+          4. **`Incuram`** ♂ Lv46 (`Fighting` [evolved `Inculamb`], Speed `87..115` [outsped `86 Spe` `Psyche`, outsped by `116 Spe` `Electra`]; moves: `Hypnosis`, `Dream Eater` [always clicked vs sleeping foes], `Aura Sphere`)
+          5. **`Balonceo`** ♂ Lv48 (`Fighting / Fairy`, Speed `77..116` [outsped at `-1 Spe` by `78 Spe` `Athena`]; moves: `Acrobatics`, `Play Rough`)
+          6. **`Draclobba`** ♀ Lv47 (`Dragon / Fighting` winged dragon-brawler Fakemon, Ability: **`Mold Breaker`**, Speed **`<= 77`** [outsped by `78 Spe` `Athena`, `Verified Turn 7430`!]; move: `Dual Chop`)
+        - **UI Note (`Verified Turn 7416`):** When Slot 0 `(0, 0)` faints in battle, the Party menu opens with the cursor still on `(0, 0)` (`marked by a bright white PokéBall circle behind the Pokémon icon`, not the card border color).
+        - **Post-Badge Circus Cannon Launch to `Charnushka Stop` (`Turns 7462–7467`):** `Willow` joins `Ariel` and `Iris` on stage asking after `Monty`; `Ariel` reveals `Monty` demanded a pre-show badge battle, asked her to train him (`which she declined`), and headed north toward **`Charnushka Stop`**, where the likely 7th Gym Leader **`Piper`** (*"a real sharp gal... Her mother was, anyway"*) resides. Because connecting **`Route 17`** requires **`Rock Climb`** (`found *"even farther up North than Piper"*`), `Ariel` loads `Willow` and `Iris` into a giant star-spangled **Circus Cannon** and blasts them straight into snowy **`Charnushka Stop (37, 9)`** outside the Pokémon Center!
       - **`Clown Bom` `(16, 5)` (`DEFEATED Turn 7265`, `¥1,512` w/ `Amulet Coin`):**
         1. **`Meditite`** ♂ Lv43 (`Psychic / Fighting`; used `Zen Headbutt`)
         2. **`Riotgeare`** ♂ Lv42 (`Steel`-type armored warhorse Fakemon; slower than `49 Spe` `Limulus`, weak to `Drain Punch`, used `H.Horsepower`, `Iron Defense`, & `Jump Kick`; `Demeter` reached `Lv44` and learned **`Giga Drain`** [`75 BP / 100 Acc`] over `Magical Leaf`)
@@ -1463,7 +1465,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv44 `Serenight`, Verified Turn 7284 — skipped `Powder` Lv42):** HP 127/127 | Atk 56 | Def 82 | SpA 113 | SpD 81 | Spe 86
+- **Stats (Lv45 `Serenight`, Verified Turn 7436 — skipped `Powder` Lv42):** HP 130/130 | Atk 57 | Def 84 | SpA 116 | SpD 82 | Spe 88
 - **Current Moves (FULL 4 SLOTS — `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
@@ -1489,7 +1491,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; swapped over `Amulet Coin` on Turn 7319 for 6th Gym Leader `Ariel`!)
-- **Stats (Lv45 `Galvantula`, Verified Turn 7277 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 127/127 | Atk 83 | Def 70 | SpA 99 | SpD 73 | Spe 116
+- **Stats (Lv46 `Galvantula`, Verified Turn 7427 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 129/129 | Atk 85 | Def 71 | SpA 102 | SpD 74 | Spe 119
 - **Current Moves (FULL 4 SLOTS — `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
@@ -1505,7 +1507,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv45 `Acolith`, Verified Turn 7200 — skipped `Curse` Lv45):** HP 143/143 | Atk 68 | Def 95 | SpA 90 | SpD 99 | Spe 76
+- **Stats (Lv46 `Acolith`, Verified Turn 7420 — skipped `Curse` Lv45):** HP 146/146 | Atk 70 | Def 98 | SpA 92 | SpD 101 | Spe 78
 - **Current Moves (FULL 4 SLOTS — `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; `Dig` & `Rock Smash` [unlocks in field upon Badge #2, `Verified Turn 2672`] permanently in Party sub-menu!):**
   - `Chatter` (Flying, Special, 60 BP STAB + `Sharp Beak`, 100% Acc, 20 PP — **50% chance to Confuse target, scaling off higher `82 SpA`!** Taught at Saloon Move Relearner on Turn 2950 over `Rock Smash`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
