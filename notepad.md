@@ -230,7 +230,7 @@
 - **Wild Encounters (`Snowy Tall Grass`):**
   - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
   - **`Hviskinne`** (`#260` Fabric Tear Pokémon, **`Normal / Ghost`**, Lv38; caught ♀ **`Huldra`** at `(19, 57)` on Turns 7596–7614; uses `Hex`, `Double Team`)
-- **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder/Skier trainers patrolling vertical snow lanes (**Badge #7 Soft Level Cap `>= Lv49`**, `Verified Turn 7566` with `Lv48 Seraph` receiving `"Everybody got their fair share!"`):
+- **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder/Skier trainers patrolling vertical snow lanes (**Badge #7 Soft Level Cap `>= Lv50`**, `Verified Turn 7729` with `Lv49 Seraph` receiving full `1,037` EXP + `"Everybody got their fair share!"`):
   - **`Boarder Kleen` `(18, 79)` (`DEFEATED Turn 7545`, `¥1,890` w/ `Amulet Coin`):** `Albongo` ♂ Lv42 (`Ice / Normal`, `Icicle Crash` + move SE vs `Water/Fighting`), `Incuram` ♀ Lv45 (`Fighting`, `Protect`/`Detect`, `Aura Sphere`), `Snorunt` ♂ Lv47 (`Ice`, `Protect`).
   - **`Skier Karla` `(9, 71)` (`DEFEATED Turn 7569`, `¥2,160` w/ `Amulet Coin`):** `Lumitorto` ♂ Lv43 (igloo-shelled tortoise Fakemon, weak `2x+` to Fighting, slower than `52 Spe` `Limulus`; custom Ability **`Igloo`** [retracts into snow igloo form upon taking damage]; uses **`Freeze-Dry`** [`2x` SE vs `Water/Fighting`]), `Ursaring` ♀ Lv45 (`Normal`, Ability **`Quick Feet`**; `Rest`, `Snore`, `Slash`).
   - **`Boarder Sleet` `(18, 59)` (`DEFEATED Turn 7594`, `¥1,848` w/ `Amulet Coin`):** `Glalie` ♂ Lv44 (`Ice`, `Protect` + `Sheer Cold`/`Freeze-Dry`), **`Glacerpent`** Genderless Lv44 (snow-segmented antlered serpent Fakemon; **takes neutral `1x` damage from Fire** [`Ice/Dragon`, `Ice/Water`, or `Thick Fat`]), `Saigice` ♀ Lv45 (`Ice / Normal`).
@@ -245,12 +245,17 @@
     - Note: Monomyth's western battle text displays accuracy/evasion misses as `"But it's a miss!"` (still consuming 1 PP, `Verified Turns 7604–7606`).
 
 ## Barbed Cave (`South Exit: 1F (8, 46) <-> Route 17 (10, 50)`, `Entered Turn 7673`)
-- **Dungeon Hazards & Spatial Mechanics (`Verified Turns 7623 & 7674–7684`):**
-  1. **Overworld Floor Spikes** (`tiles with 3 pale vertical rock barbs, e.g. (8..9, 43), (11, 42), (15, 44..45)`): Stepping on a spike tile damages every non-`Flying` / non-`Levitate` Pokémon in your party (`explained by entrance NPC at (14, 45)`). Trace `latest_grid.png` to route strictly over smooth cave tiles!
-  2. **Thin Cracked Ice & Unstable Cracked Rock Floors (`Verified Turn 7686`):** Pale striped ice patches (`e.g. (8..10, 38..42)`) are **non-sliding thin ice** (Sootopolis-style): stepping onto a tile **once** cracks it behind you, and stepping onto an already-cracked tile a **second time** breaks through and drops you to the floor below (`diagonal hairline cracks on rock tiles like (11, 39..40) are pre-cracked fall-through tiles`).
-  3. **White 3-Rung Ramp/Rail Tiles (`e.g. (14, 42), (10, 33)` — `Verified Turn 7684`):** Walking south off `(14, 41)` onto `(14, 42)` is blocked on foot, **requiring the `Bicycle` (`Select`)** to ride down `(14, 41) -> (14, 43)`! (`(13..16, 38..41)` is an elevated cave-grass plateau bounded on `y = 38` by a one-way southward jump ledge; main path walks north across thin ice `(10, 42) -> (10, 37)`).
+- **Dungeon Hazards & Spatial Mechanics (`Verified Turns 7623 & 7674–7716`):**
+  1. **Overworld Floor Spikes** (`tiles with 3 pale vertical rock barbs, e.g. 1F (8..9, 43), (11, 42), (15, 44..45); B1F (14, 33..34), (13, 24..26), (14, 23..24)`): Inflict exact **`floor(MaxHP / 8)` (`12.5%`)** damage per step to every non-`Flying` / non-`Levitate` party member (`can faint low-HP Pokémon outside battle`, `Verified Turn 7706`). Trace `latest_grid.png` to route strictly over smooth cave tiles!
+  2. **Thin Cracked Ice & Unstable Cracked Rock Floors (`Verified Turn 7686`):** Pale striped ice patches (`e.g. 1F (8..10, 38..42)`) are **non-sliding thin ice** (Sootopolis-style): stepping onto a tile **once** cracks it behind you, and stepping onto an already-cracked tile a **second time** breaks through and drops you to `B1F` (`diagonal hairline cracks on rock tiles like 1F (11, 39..40) & black pits drop immediately`).
+  3. **White 3-Rung Ramp/Rail Tiles (`e.g. 1F (14, 42), (10, 33)` — `Verified Turn 7684`):** Walking south off `(14, 41)` or `(10, 32)` onto the white rail is blocked on foot, **requiring the `Bicycle` (`Select`)** to ride down (`2x Down` crosses the rail; dismount before navigating near spikes!). (`1F (13..16, 38..41)` is an elevated cave-grass plateau bounded on `y = 38` by a one-way southward jump ledge; main path walks north across thin ice `(10, 42) -> (10, 38)`).
+  4. **Diagonal White Staircases (`e.g. B1F (12, 31) -> (12, 30)` — `Verified Turn 7716`):** Same-floor elevation ramps (`not floor warps`).
+- **Progression Route (`1F -> B1F`, `Verified Turns 7698–7716`):**
+  - Upper `1F (8..12, 31..32)` is a **one-way southward return ledge** (`unreachable from (10, 33)`).
+  - Defeating **`Spelunker Slate` `1F (15, 36)`** shatters thin ice **`1F (12..15, 35)`** into **4 open fall-through pits**; drop intentionally through **`1F (12, 35)`** onto **`Barbed Cave B1F (12, 35)`**, then climb the same-floor elevation ramp **`B1F (12, 31) -> (12, 30)`** onto the upper `B1F` plateau `(11, 30..25)`.
 - **Trainers:**
-  - **`Spelunker Slate` `1F (15, 36)` (`DEFEATED Turn 7698`, `¥1,380` w/ `Amulet Coin`):** `Gigalith` ♀ Lv46 (`Rock`, Ability `Sand Stream`; `Cragalanche`), **`Cubizorm`** ♂ Lv46 (`Wriglime` evolution, weak `2x+` to Water; `Drill Run`). Defeating him shatters thin ice `(12..15, 35)` into fall-through holes; cross north via `(9, 37) -> (9, 34) -> (10, 34) -> (10, 32)` to avoid all spikes & holes.
+  - **`Spelunker Slate` `1F (15, 36)` (`DEFEATED Turn 7698`, `¥1,380` w/ `Amulet Coin`):** `Gigalith` ♀ Lv46 (`Rock`, Ability `Sand Stream`; **`Cragalanche`** [custom Rock-type `Avalanche`]), **`Cubizorm`** ♂ Lv46 (`Wriglime` evolution, weak `2x+` to Water; `Drill Run`).
+  - **`Ace Trainer Natalie` `B1F (11, 25)` (`Engaged Turn 7716`):** `Cinccino` ♀ Lv44 (`Normal`), `Mollusweet` ♂ Lv46 (`Bug / Fairy`), **`Raitora`** ♀ Lv45 (`Electric`, Spaceworld '97 `Kotora` evolution).
 
 
 <hr>
@@ -1518,7 +1523,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv46 `Serenight`, Verified Turn 7567 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 133/133 | Atk 59 | Def 86 | SpA 119 | SpD 85 | Spe 91
+- **Stats (Lv47 `Serenight`, Verified Turn 7730 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 135/135 | Atk 60 | Def 88 | SpA 121 | SpD 86 | Spe 93
 - **Current Moves (FULL 4 SLOTS — `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
