@@ -27,4 +27,6 @@
   - **`Boarder Sleet` `(18, 59)` (`DEFEATED Turn 7594`, `¥1,848` w/ `Amulet Coin`):** `Glalie` ♂ Lv44 (`Ice`, `Protect` + `Sheer Cold`/`Freeze-Dry`), **`Glacerpent`** Genderless Lv44 (snow-segmented antlered serpent Fakemon; **takes neutral `1x` damage from Fire** [`Ice/Dragon`, `Ice/Water`, or `Thick Fat`]), `Saigice` ♀ Lv45 (`Ice / Normal`).
 - **Items & Obstacles:**
   - **Item Ball `(8, 69)`:** `1x Ultra Ball` (`COLLECTED Turn 7571`).
+  - **Item Ball `(19, 52)`:** `1x Escape Rope` (`COLLECTED Turn 7619`).
   - **`Rock Climb` Cliff Pegs `(15, 73..75)`:** Leads to secluded red Berry tree at `(16, 71)` (`requires Rock Climb, found farther north past Piper`).
+  - **`Rock Climb` Cliff Pegs `(15, 48..51)`:** Vertical cliff shortcut north of `(15, 52)`.
