@@ -35,4 +35,5 @@
 - [Route 14, Bay of Athanto, & Wood Avens](Locations/Route_14_Wood_Avens.md) — Pine shoreline & channel crossing to North Athanto and Wood Avens (Gym #5).
 - [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens, Wormwood Borough, & East Route 16.
 - [Cascade City & Sunbleached Cliffs](Locations/Cascade_City.md) — Northern waterfall metropolis (Gym #6 Circus) and Sunbleached Cliffs.
+- [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.

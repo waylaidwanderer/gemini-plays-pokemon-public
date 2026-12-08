@@ -37,6 +37,7 @@
 - [Route 14, Bay of Athanto, & Wood Avens](Locations/Route_14_Wood_Avens.md) — Pine shoreline & channel crossing to North Athanto and Wood Avens (Gym #5).
 - [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens, Wormwood Borough, & East Route 16.
 - [Cascade City & Sunbleached Cliffs](Locations/Cascade_City.md) — Northern waterfall metropolis (Gym #6 Circus) and Sunbleached Cliffs.
+- [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -199,6 +200,21 @@
   - **South-Central House `(22, 35)` (Former Glassworks Owners):** Elderly couple who owned the old glassworks on the edge of town; **Gym Leader Bastion** was Grandpa's apprentice, and their grandson `(5, 3)` confirms **Bastion goes looking for glass scrap at the old factory all the time** (Turn 279)!
   - **South-East House `(29, 35)` (Ditto Researcher):** Helmeted researcher surrounded by 4 Ditto (`"Did you know Ditto can match any other Pokémon's breeding patterns? Unfortunately, they also happen to match each other's... What am I gonna do with all these Ditto?"` — check back after badges in case he gifts a Ditto; Turn 281).
   - **Southern Exit Roadblock `(28, 41)-(30, 41)`:** Blocked by two workers with an apple crate; Old Man `(31, 37)` advises earning our first Gym Badge before taking the arduous road south past Catsear City (Turn 280).
+
+
+<hr>
+
+<h1><code>Locations/Charnushka_Stop</code></h1>
+
+# Route 17 & Charnushka Stop
+
+## Snowy Route 17 / Charnushka Outskirts (`Circus Cannon Landing Site (37, 9)`, `Arrived Turn 7467`)
+- **Arrival & Story (`Turns 7467–7473`):** Launched alongside Rival **`Willow`** from Ring Leader `Ariel`'s Circus Cannon in Cascade City, landing at `(37, 9)` just west of the **Combined Pokémon Center & Mart `(43, 9)`**.
+  - `Willow` walks north up the snowy road `(34, 8..0)` toward **`Charnushka Stop`** (*"I need some time to think... and to walk off this concussion. I'll see you in Charnushka Stop."*).
+  - **`Otto`** approaches at `(37, 8)`, hands Iris **`HM02 Fly`** (`left at the crash site by Ariel`, `Verified Turn 7473`), and heads inside the Pokémon Center `(43, 9)` to warm up with coffee.
+- **Signpost `(40, 9)` (`Turn 7474`):** *"Icy terrain ahead! Take all precautions and stock up on supplies at the..."*
+- **Combined Pokémon Center & Mart `(43, 9)` (`Entered Turn 7475`, `Respawn Set Turn 7476`):**
+  - **1F (`exit mat (7, 15)`):** Free Nurse Joy heal counter `(7, 10)` (`talk from (7, 12)`), PC Terminal `(10, 11)`, two Mart Clerks `(1, 14)` & `(1, 15)`, **`Otto` `(11, 13)`**, white Pokémon `(14, 14)`, 2F staircase `(1..2, 10)`.
 
 
 <hr>
