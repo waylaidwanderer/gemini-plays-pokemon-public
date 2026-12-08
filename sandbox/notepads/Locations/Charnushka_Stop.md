@@ -24,7 +24,7 @@
 - **Wild Encounters (`Snowy Tall Grass`):**
   - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
   - **`Hviskinne`** (`#260` Fabric Tear Pokémon, **`Normal / Ghost`**, Lv38; caught ♀ **`Huldra`** at `(19, 57)` on Turns 7596–7614; uses `Hex`, `Double Team`)
-- **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder/Skier trainers patrolling vertical snow lanes (**Badge #7 Soft Level Cap `>= Lv50`**, `Verified Turn 7729` with `Lv49 Seraph` receiving full `1,037` EXP + `"Everybody got their fair share!"`):
+- **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder/Skier trainers patrolling vertical snow lanes (**Badge #7 Soft Level Cap `>= Lv51`**, `Verified Turn 8006` with `Lv50 Seraph` in party still yielding `"Everybody got their fair share!"`):
   - **`Boarder Kleen` `(18, 79)` (`DEFEATED Turn 7545`, `¥1,890` w/ `Amulet Coin`):** `Albongo` ♂ Lv42 (`Ice / Normal`, `Icicle Crash` + move SE vs `Water/Fighting`), `Incuram` ♀ Lv45 (`Fighting`, `Protect`/`Detect`, `Aura Sphere`), `Snorunt` ♂ Lv47 (`Ice`, `Protect`).
   - **`Skier Karla` `(9, 71)` (`DEFEATED Turn 7569`, `¥2,160` w/ `Amulet Coin`):** `Lumitorto` ♂ Lv43 (igloo-shelled tortoise Fakemon, weak `2x+` to Fighting, slower than `52 Spe` `Limulus`; custom Ability **`Igloo`** [retracts into snow igloo form upon taking damage]; uses **`Freeze-Dry`** [`2x` SE vs `Water/Fighting`]), `Ursaring` ♀ Lv45 (`Normal`, Ability **`Quick Feet`**; `Rest`, `Snore`, `Slash`).
   - **`Boarder Sleet` `(18, 59)` (`DEFEATED Turn 7594`, `¥1,848` w/ `Amulet Coin`):** `Glalie` ♂ Lv44 (`Ice`, `Protect` + `Sheer Cold`/`Freeze-Dry`), **`Glacerpent`** Genderless Lv44 (snow-segmented antlered serpent Fakemon; **takes neutral `1x` damage from Fire** [`Ice/Dragon`, `Ice/Water`, or `Thick Fat`]), `Saigice` ♀ Lv45 (`Ice / Normal`).
@@ -68,3 +68,11 @@
   - **`Spelunker Shale` `1F (10, 13)` (`DEFEATED Turn 7975`, `¥1,380` w/ `Amulet Coin`):** `Probopass` ♀ Lv46 (`Rock / Steel`, `Earth Power`), `Lampent` ♂ Lv45 (`Ghost / Fire`, `Confuse Ray`, `Inferno`, `Hex`), **`Dragtite`** ♂ Lv46 (winged stalactite dragon Fakemon, **`Rock / Dragon`** [weak `2x` to Fighting, neutral `1x` to Water, no supereffective moves vs `Water/Fighting`; uses `Cragalanche`, `Rock Slide`, `Break Swipe`]).
   - **Golden TM Ball `1F (17, 27)`:** **`TM01`** (`COLLECTED Turn 7867` via `1F (24, 15) -> (21, 17) -> (18, 17) -> (17, 20..26)` across the 1-tile round thin ice circle at `1F (17, 25)`!).
   - **Item Ball `1F (18, 14)` (`behind stalagmite tip (18, 15)`):** **`1x Hyper Potion`** (`COLLECTED Turn 7986` zero-drop via `1F (14, 13) -> (18, 13)` in and `(18, 14) -> (14, 14)` out!).
+
+## Barbed Cave 2F (`South Entry: 2F (19, 47) <-> 1F (12, 7)`, `Entered Turn 7994`)
+- **Trainers:**
+  - **`Pro Wrestler Bed O'Nails` `2F (29, 43)` (`DEFEATED Turn 8020`, `¥1,656` w/ `Amulet Coin`):**
+    1. **`Urchoxi`** ♂ Lv47 (spiky iron-barbed urchin Fakemon, **`Poison / Steel`** [neutral `1x` to Water, weak `2x` to Fire; slower than `55 Spe`; uses `Flash Cannon`])
+    2. `Glalie` ♂ Lv46 (`Ice`; uses `Freeze-Dry`, `Protect`)
+    3. **`Metto`** Genderless Lv45 (Spaceworld '97 beta liquid-metal `Ditto` evolution, **`Steel`** [weak `2x` to Fire; uses `Transform`]; custom Ability **`Backshift`**: when `Metto` would faint while Transformed and an ally remains, it hangs on at `1 HP`, undoes its transformation, and auto-pivots out to an ally!)
+    4. **`★ Shiny Urchoxi`** ♂ Lv47 (`Poison / Steel`, golden-brown variant; OHKO'd by `Lv50 Seraph` `Flame Burst`)
