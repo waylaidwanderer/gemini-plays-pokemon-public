@@ -256,6 +256,9 @@
 - **100% ZERO-SPIKE MASTER PROGRESSION ROUTE (`1F South -> B1F -> 1F East/North`, `Verified Turns 7803 & 7818–7819`):**
   1. From `1F (9, 46)` (`after defeating Spelunker Slate at 1F (15, 36)`): walk zero-spike `(9, 46) -> (10, 46) -> (10, 37) -> (9, 37) -> (9, 34) -> (15, 34)` (`across thin ice 1F (12..15, 34)`), then step **`Down` into Pit #4 `1F (15, 35)`** to drop onto **`B1F (15, 35)` (Tier 0)**! (`Pits 1F (12..14, 35) drop onto Ace Trainer Natalie's optional Rock Climb plateau, while tunnel 1F (12, 39) <-> B1F (13, 39) leads to an optional western Rock Climb room`).
   2. From `B1F (15, 35)`: walk zero-spike `(15, 35) -> (19, 35) -> (19, 41)`, jump **`Down` over one-way ledge `B1F (19, 42)`** onto `B1F (19, 43)`, step `Down` to `(19, 44)`, and walk **`Right` into tunnel warp `B1F (20, 44)`** to emerge on eastern **`1F (21, 44)`**!
+  3. **Eastern `1F` Thin Ice `(24..26, 41..28)` & Items:**
+     - **Blue Item Ball `1F (22, 32)`:** **`Black Belt`** (`+20%` Fighting move power, `COLLECTED Turn 7825` via `(24, 42..32) -> (23, 32)`, then dropping through `(24, 32)` to `B1F (24, 32)` and looping back through `B1F (20, 44)`).
+     - Main ascent crosses `(24, 44) -> (24, 42) -> (25, 42) -> (25, 27)` straight onto Northern `1F`!
 - **Trainers:**
   - **`Spelunker Slate` `1F (15, 36)` (`DEFEATED Turn 7698`, `¥1,380` w/ `Amulet Coin`):** `Gigalith` ♀ Lv46 (`Rock`, Ability `Sand Stream`; **`Cragalanche`** [custom Rock-type `Avalanche`]), **`Cubizorm`** ♂ Lv46 (`Wriglime` evolution, weak `2x+` to Water; `Drill Run`).
   - **`Ace Trainer Natalie` `B1F (11, 25)` (`DEFEATED Turn 7736`, `¥3,240` w/ `Amulet Coin`):** `Cinccino` ♀ Lv44 (`Normal`), `Mollusweet` ♂ Lv46 (`Bug / Fairy`), **`Raitora`** ♀ Lv45 (`Electric`, Spaceworld '97 `Kotora` evolution; `Agility`, `Crunch`).
