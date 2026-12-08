@@ -12,10 +12,11 @@
 - **Landmarks & Forks:**
   - **Boardwalk `(37..44, 19..20)`:** Reached by 2-tile hop `(35, 19) -> (37, 19)` east of tall grass patch `(29..34, 19..22)`. Any 1-tile water gap between land/bridge/lily-pad is an auto 2-tile hop!
     - **North Lily-Pad Branch:** `(39, 19) -> (39, 17) -> (39, 14) -> (39, 11)` reaches north bog bank (`y=6..8` tall grass strip going west toward clearing `(23, 4..6)`).
-    - **East Lily-Pad Branch (unexplored):** `(44, 20) -> (46, 20)` continuing east toward Wormwood Borough.
-  - **Giant Hollow Stump / Nest `(38..39, 4)`:** Tucked into northern tree alcove north of `(38..39, 5)`. Pressing `A` & bumping `Up` at both `(38, 5)` and `(39, 5)` gave no reaction at `12:52 AM` (Turn 8986–8987; check if decorative or daytime/Dig/Secret Power/Honey/Itemfinder spot).
-  - **Unexplored branches:** North bank west clearing `(23, 4..6)`; east boardwalk/lily pad `(46, 20)+`; west entrance north strip `(14, 12..15)`; surfable bog water north/south (`Wood Avens` Hex Maniac hint: haunted bog hides an *"incredible secret"*).
-  - **In-game clock rolled over to new day (`12:52 AM`, Turn 8978)!** Can toss another `₽100` in Wood Avens Wishing Well `(27, 35)` upon return!
+    - **East Lily-Pad Branch:** `(44, 20) -> (46, 20)` -> Clara's island `(49..53, 18..27)` -> lily pad `(55..56, 21..22)` -> former Bogrudge lily pad `(58..59, 22..23)` -> **`Wormwood Borough` (`x>=60`)**.
+    - **NE Secret Fairy Ring Grove (`(54..55, 0..7)` -> seamless sub-map!):** Surf north past Clara's island up `x=54..55` to `(54..57, 9)`, smash **Rock Smash boulder `(55, 7)`** (beside Cut bush `(54, 8)`), walk north to **`(3, 14)`** and east into a **giant pink mushroom Fairy Ring** centered on stump **`(18, 8)`**! Stepping inside auto-hops onto the stump (`"Standing on this stump feels... Ceremonial...?"` -> `Stay on the stump? Yes`). Four **`Aromatisse`** appear & dance around the stump -> static catchable **`Wild Aromatisse ♀ Lv. 35`** (pure Fairy, `GrassWhistle, Aromatherapy, Attract/Captivate` — caught Turn 9352 in Great Ball as **`Titania`**, Box 2!). Other 3 vanish afterward; grove ends at trees `(x>=26)` with no other exits.
+  - **Giant Hollow Stump / Nest `(38..39, 4)`:** Tucked into northern tree alcove north of `(38..39, 5)`. Pressing `A` & bumping `Up` gave no reaction at `12:52 AM` (Turn 8986–8987) or on the SW twin `(14..15, 28)` at `11:02 AM` (Turn 9323).
+  - **Exploration Status:** Main route, NW clearing `(20, 7)`, SW landing `(14..19, 28..30)`, entire south bog (`x=16..58, y=22..31`), NE clearing & **Fairy Ring Grove** ALL thoroughly cleared! Only minor corner unchecked: west entrance tiny strip `(14, 12..15)` & central-north open water between `x=20..48`.
+  - **In-game clock:** `11:02 AM` (Turn 9319, same Day 2 as Wishing Well `Great Ball` pickup).
 
 ## Berry Trees (Harvested Turns 8940–8945)
 - **`(7, 14)`:** **`Rindo Berry x1`** (Grass-resist berry! Harvested Turn 8942).
