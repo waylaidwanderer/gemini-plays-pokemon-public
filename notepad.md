@@ -16,7 +16,7 @@
 - Wrapped up Mandrake City's Camera Crew filming event, unlocked Mandrake Gym, and defeated **Gym Leader Augustus** (turn 4612) to earn the **Sunny-Side-Up Badge** (Badge #3!), **TM35 (Baton Pass)**, and the **Television** decoration.
 - Sneaked into **North Edelweiss** via Route 13 breach `(21, 5)` -> `The Old Town (10, 11)` -> `(58, 29)`, received **Coin Case** & met **Boss Luciano** at `La Cosa Nostra`, defeated **Capo Frankie & Capo Fripp** to open the **South Stairs `(34..35, 64)`**, passed the Museum Art Quiz (`Ukiyo-e / Modern Anxiety / Waning Crescent`), and swept **Gym Leader Fabrizia 6-0** (turn 8209) to earn the **Renaissance Badge** (Badge #4 — unlocks **HM03 Surf**!), **TM03 (Watercolor)**, **Watercolor Art** decoration, PokéNav contact, and **Edelweiss Labs** authorization.
 - Met the **Edelweiss Labs Director** on 3F with **Willow** (turns 8246–8259): he let us, Willow, and missing **Monty** keep our starters, asked us to continue the Gym Challenge toward a rumored Gym Leader in **Wood Avens** (across the channel to **North Athanto**), and gifted **`HM03 Surf`** (turn 8256)! Checked Schoolhouse, Lab NPCs (**`TM42 Reflect Type`**!), and reopened **EL DESPERADO Casino** (`Fire Stone` 3,000 Coins = ₽60k).
-- Taught **`HM03 Surf`** to **Shellie**, entered **Route 14**, and defeated **4-Badge Monty** (turn 8511, 0 items used, `+₽1,110` w/ Amulet Coin; wallet `₽8,821`). Monty's Pokémon looked weary and he stormed north angry at both Astra and Willow; Willow held off her battle and followed north. Healed at North Edelweiss PC and heading north up Route 14 & Bay of Athanto toward **Watercress Port / Wood Avens**!
+- Taught **`HM03 Surf`** to **Shellie**, entered **Route 14**, defeated **4-Badge Monty** (turn 8511, 0 items used), solved **Route 15** stepping-stump labyrinth (swept all 4 trainers, collected `Bright Powder` & `X Sp. Atk`), and reached **Wood Avens** (turn 8704). Met **Gym Leader Rinri** (needs **swamp gunk** from knocking out a huge grimy Pokémon right before **Wormwood Borough** east of town). Cleared Wood Avens side activities (`Star Piece`, `Sleep Talk/Snore` tutor, Wishing Well `₽100 -> ₽1,000` lucky bill at `(44, 26)` -> wallet **`₽16,615`**, caught secret static **Grass/Dragon `Snaptrap`** **`Nidhogg`** in Flower Shop!), healed free at Inn `(4, 4)` (4 `A`s), and entered **Route 16 (The Spirits' Bog)** on turn 8938!
 
 ## Party
 - **Caspian** (Coppeshu ♂, #008, Lv. 39, Water/Steel — evolved from Mishimizu at Lv. 20, turn 2166; watching Lv. 39–40 final evo! Holding **Leftovers**) — Nature: Adventurous | Ability: Torrent | Stats (verified turn 8924): HP 108, Atk 77, Def 67, SpA 61, SpD 68, Spe 89 | Moves: **Aqua Tail** (90 BP STAB Water, learned Lv. 33 over Bulldoze), Aqua Jet, Iron Head (80 BP STAB Steel, 30% flinch!), Hone Claws. *(Skipped Rain Dance Lv. 38. Remembers HM01 Cut & HM05 Rock Smash permanently for field use!)*
@@ -113,6 +113,7 @@
 - `Locations/Route14.md`: Pine-and-hydrangea coastal route & Bay of Athanto leading north via Surf toward Watercress Port / Wood Avens; 4-Badge Monty rival battle & cutscene (defeated turn 8511).
 - `Locations/Route15.md`: North Athanto multi-parity stepping-stump labyrinth south of Wood Avens; `Bright Powder (4, 32)`, `X Sp. Atk (4, 9)`, secret payphone `(29, 8)`, pond alcove `(29..33, 21..24)`, 4 defeated trainers (`Big Jack`, `Charlie`, `Marc`, `Jenna`).
 - `Locations/WoodAvens.md`: North Athanto 4-way chalet hub town; Gym Leader **Rinri** (witch's brew quest -> East road before **Wormwood Borough**), `INN (21, 33)` free side-bed heal `(4, 4)` & shop (`Hyper Potion`, `Quick Ball`, `Coffee`).
+- `Locations/Route16.md`: **The Spirits' Bog** east of Wood Avens toward Wormwood Borough; `Rindo Berry (7, 14)`, `Rabuta Berry x2 (8, 14)`, 2-tile hop giant lily pads, one-button auto-Surf bog water, haunted bog secret clue.
 
 
 <hr>
@@ -654,6 +655,38 @@
   - `Swalot ♂ Lv. 35` (pink color variant, Poison, `<50 Spe`, `Stockpile`, `Swallow`, `Encore` — use 1-turn `Mud Bomb` instead of 2-turn `Dig`!).
   - *Level-ups:* `Orpheus -> Lv. 36` (learned **`Hyper Voice`** over `Double Kick`!), `Vulcan -> Lv. 36`, `Caspian -> Lv. 38` (skipped `Rain Dance`; did NOT evolve at Lv. 38 -> watch Lv. 39–40!).
 - *Note:* **Match Call** rematch request received from **Sabrina (Route 6)** on turn 8551.
+
+
+<hr>
+
+<h1><code>Locations/Route16</code></h1>
+
+# Route 16 — The Spirits' Bog
+
+## Overview
+- **Banner / Sign `(7, 19)`:** `"-Route 16- The Spirits' Bog"` (verified Turns 8939 & 8946).
+- **Connections:**
+  - **West `(0, 13)`:** `Wood Avens` (`(45, 26)` east exit along `y=26` fast walkway).
+  - **East (in progress):** Leads toward **`Wormwood Borough`**; Rinri says right before Wormwood Borough is *"a real big fella covered in goop and grime"* to **knock out cold** for **swamp gunk** (required for her witch's brew / Gym #5 unlock).
+- **Atmosphere / Mechanics (Verified Turns 8947–8949):**
+  - Soft diagonal mist/fog overlay; transitions from Wood Avens pine woods (`x<=10`) to misty grey-green swampland (`x>=11`).
+  - **Giant 2-Tile Lily Pads** (e.g. `(17..18, 17)`): Stepping toward a lily pad across a 1-tile bank edge performs an automatic **2-tile hop** (`(15, 17) -> (17, 17)` and `(18, 17) -> (20, 17)`), with a normal **1-tile step** across the pad itself (`(17, 17) -> (18, 17)`). Interleave `sleep 300` between chained hops.
+  - **Bog Water IS Surfable (One-Button Auto-Surf!):** Pressing `A` facing bog water immediately mounts `HM03 Surf` (verified Turn 8949: `(20, 16)` facing `Up` -> `(20, 15)` surfing). Reeds/aquatic grass patches spotted in bog water (`(26..27, 14)`).
+  - **Unexplored branches:** North bank `(14, 12..15)` along `x=14`; surfable bog water north/south of the first island (`x=16..27+`); **Wood Avens Hex Maniac hint:** the haunted bog hides an *"incredible secret"*.
+
+## Berry Trees (Harvested Turns 8940–8945)
+- **`(7, 14)`:** **`Rindo Berry x1`** (Grass-resist berry! Harvested Turn 8942).
+- **`(8, 14)`:** **`Rabuta Berry x2`** (Harvested Turn 8944).
+- *Berry tree fanfare tip:* Confirming `Yes` to pick takes a ~2.5–3s fanfare before `"You put away..."` accepts `B`; add `sleep 3000` + multiple `B` presses before walking away.
+
+## Items Collected / Spotted
+- *(Scanning — none yet beyond Berry trees.)*
+
+## Trainers
+1. **`Channeler Steph`** (spins at **`(23, 18)`**, first island east of lily pad `(17..18, 17)` — **IN BATTLE Turn 8951**): 3 Pokémon. Lead: `Misdreavus ♂ Lv. 36` (teal/purple color variant). Lore: *"You're after herbs, hm? Don't expect me to give up my favorite foraging spot so easily!"*
+
+## Wild Encounters Observed
+- *(None yet.)*
 
 
 <hr>
