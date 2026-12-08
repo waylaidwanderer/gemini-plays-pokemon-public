@@ -18,7 +18,7 @@
   - **Truffle Girl `(18, 15)` & Slurpuff `(19, 15)`:** Gave free **`Tiny Mushroom x1`** (Turn 9421; check if daily!).
 - **Patchy (Gym Guide) `(14, 12)`:** Offers extra-curricular detective leads (*"all I have are leads on these guys... Still interested?"* `[Yes/No]`; scout chose `No` Turn 9429 — follow up!).
 - **Wandering red-haired NPC `~(25..28, 13)`:** Hint: on some days a special trader sits in the **top-left seat** of the Trade Club with the best deals!
-- **Rival Monty Cutscene `(29, 19)`:** Stepping onto **`(26, 19)`** auto-triggered cutscene (Turn 9467): `"Monty: Would you believe this useless town doesn't have a Gym?!"`
+- **Rival Monty & Willow Cutscene `(26, 19)` (COMPLETED Turns 9467–9482 — NO battle!):** Monty raged that Wormwood has no Gym, saw Astra & Willow together, accused Willow of taking his money/childhood/hometown/best friend, vowed to be #1 (*"Willow, Astra. We're over! ...stay out of my way, for good... You're gonna end up hurt."*), and stormed east. Willow apologized and asked Astra for help catching him at **Cascade City** (east, just ahead) — its Gym (#6) is a **circus run by an Athanto Gym Leader**!
 
 ## Otto's `Holistics` Shop `(20, 18)` (Verified Turns 9384–9386; Buy only)
 | Item | Price | Effect |
