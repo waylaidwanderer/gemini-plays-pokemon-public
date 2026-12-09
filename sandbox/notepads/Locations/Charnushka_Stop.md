@@ -126,7 +126,7 @@
 - **Wild Encounters (`Cave Floor`):**
   - **`Sootling`** (`#257` Obsidian Pokémon, **`Fire / Rock`**, `2'07"`, `103.8 lbs.`, Lv43; caught ♂ **`Vesuvius`** on Turns 8485–8501; uses **`Tar Shot`** [lowers Speed `-1` & makes target weaker to Fire]).
   - **`Camerupt`** (`#151`, `Fire / Ground`, Lv45; pre-evo `Tambora — Numel` already caught).
-  - **`Magcargo`** (`Fire / Rock`, Lv46 — encountered Turn 8513).
+  - **`Magcargo`** (`#042` Lava Pokémon, **`Fire / Rock`**, `2'07"`, `121.3 lbs.`, Lv46; caught ♀ **`Caldera`** on Turns 8513–8526; uses `Amnesia`, `Shell Smash`).
 - **Entrance & South Boulder Puzzle Geometry (`(7..18, 18..58)`, `Verified Turns 8476–8512`):**
   - Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
   - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`).
