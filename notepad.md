@@ -1663,7 +1663,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; swapped over `Amulet Coin` on Turn 7319 for 6th Gym Leader `Ariel`!)
-- **Stats (Lv49 `Galvantula`, Verified Turn 8280 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 138/138 | Atk 92 | Def 77 | SpA 109 | SpD 80 | Spe 127
+- **Stats (Lv50 `Galvantula`, Verified Turn 8619 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 141/141 | Atk 94 | Def 78 | SpA 112 | SpD 82 | Spe 130
 - **Current Moves (FULL 4 SLOTS — `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
