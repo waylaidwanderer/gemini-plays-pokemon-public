@@ -158,6 +158,9 @@
 - `(10, 33)`: Stairs up to small west platform `(8..12, 31..32)` — verified dead end heading north/east (T10641: `(8..12, 31)` Up cliff wall, `(13, 31..32)` is a **1-way RIGHT -> LEFT shortcut jump ledge** coming back from the east side of 1F!). Visible **Gold TM PokéBall at `1F (17, 27)`**!
 - **`(12, 35)` black pit (1F -> B1F, verified T10642):** Stepping onto glossy `(12, 34)` stayed solid; stepping into dark pit **`(12, 35)`** dropped straight into **`Barbed Cave B1F (12, 35)`**!
 - **`B1F (10, 34)` PokéBall:** Visible just west of mirrored 1-way `LEFT -> RIGHT` ledge `(11, 34..35)` (reachable by falling through `1F` west glossy glass `(8..9, 34..35)` if it breaks!).
+- **`B1F (12, 30..31)` diagonal stairs -> north wing `(11, 25)` (`Ace Trainer Natalie`) -> `(19, 24..18)` -> `(15..17, 12..15)`:** **DEAD END** alcove (checked T10676–10677; checkerboard spike trap `(15..17, 16..17)` — no exit, likely landing zone or decoy). Main `B1F` exit continues **SOUTH** from `(16..19, 36)`.
+- **Wild Encounters Seen:** `Boldore ♀ Lv. 43` (B1F, T10677).
+- **Note on Fall Damage:** Between T10637 (`Caspian 142`, hit 2 spikes `-> 106`) and T10648 (`Caspian 88`), party took a 3rd `-1/8` tick (`-18` Caspian, `-15` Vulcan) either on `1F (10, 34)` or when falling through pit `(12, 35)`. `Orpheus` (Flying) remained immune (`0` dmg).
 
 
 <hr>
