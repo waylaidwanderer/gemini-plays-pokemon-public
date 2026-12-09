@@ -156,6 +156,11 @@
   - `Scaribou ♀ Lv. 46` (armored caribou, `Take Down`, `Bounce`; revived `Orpheus` [wiped `PAR`!] during airborne `Bounce`, knocked out by `Caspian` `Aqua Tail` + `Torrent Aqua Jet`).
   - `Kecleon ♂ Lv. 47` (OHKO'd by `48/147` `Torrent`-boosted `Caspian` `Aqua Tail`!).
 
+- **`Spelunker Shale` `(10, 13)`** (1F north-west corridor; Singles, 0 faints, 0 items, T10773–10792, **`+₽1,380` prize + `+₽1,080` Copper Slash x3 = `+₽2,460`!** -> exact wallet **`₽36,324`**!):
+  - `Probopass ♀ Lv. 46` (no `Magnet Pull`, `Earth Power`; 2HKO'd by `Leftovers` `Shellie` `Earth Power`).
+  - `Dragtite ♂ Lv. 46` (floating stalactite **Rock/Dragon**, `Break Swipe`; farmed 3x `Copper Slash` by `Caspian` -> `Caspian -> Lv. 49`, `Electra -> Lv. 46`, `Vulcan -> Lv. 45` [skipped `Heat Wave`]).
+  - `Lampent ♂ Lv. 45` (Ghost/Fire, `Hex`; OHKO'd by `Shellie` crit `Earth Power`).
+
 ## Layout Notes (In Progress)
 - `(9, 46)`: Entrance from Route 17 `(10, 50)`.
 - `(14, 45)`: Friendly tip monk NPC (explains floor spikes).
