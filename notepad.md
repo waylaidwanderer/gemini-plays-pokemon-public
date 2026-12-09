@@ -346,7 +346,7 @@
     1. `Magcargo` ♂ Lv46 (`Fire / Rock`, `<58 Spe`)
     2. `Eelektrik` ♀ Lv47 (`Electric`, Ability `Levitate`, `<70 Spe`; uses Electric move, `Crunch`)
   - **Eastern & Upper-Central Blast Gates & Ramps (`Scouted Turns 8587–8608, Cleared Turn 8683`):**
-    - **Electronic Blast Gate #2 `(40..42, 30)`:** Opened by Circuit Breaker #2 `(8, 8)`. Leads to eastern ramp `(45..46, 31)`, **`Scientist Theo` `(47, 29)`**, and the eastern boulder cliff `(43..52, 18..28)` up to **Circuit Breaker #3 `(43, 17)`**.
+    - **Electronic Blast Gate #2 `(40..42, 30)`:** Opened by Circuit Breaker #2 `(8, 8)`. Leads to eastern ramp `(45..46, 31)`, **`Scientist Theo` `(47, 29)`**, and the eastern boulder cliff `(43..52, 18..28)` up to **Circuit Breaker #3 `(43, 17)`**. Just west of `(41, 32)`, vertical white 3-rung rail **`(39, 31..33)`** climbs west on foot onto dead-end/return shelf `(16..38, 31..35)` and descends east on foot without needing the `Bicycle` (`Verified Turns 8844–8846`; complete sweep of `Blazing Path` including decorative lava pool `(42..47, 6)` above Breaker #4 `(40, 8)` and post-reload stalagmites `(17, 6..7)` confirmed zero other doors in `Blazing Path`).
     - **`Scientist Theo` `(47, 28 -> 47, 29)` (`DEFEATED Turn 8682`, `¥2,700` w/ `Amulet Coin` — *"Another intruder! I was afraid that boy had an accomplice!"* / *"No! I won't allow any more damage to the plant"*, confirming `Monty` damaged the plant ahead of us! Also verified **Badge #7 soft level cap `>= Lv53`**, as `Lv52 Athena` still received full uncapped EXP!):**
       1. `Weezing` ♂ Lv47 (`Poison`; uses `Sludge Bomb`, **`Explosion`**)
       2. **`Capefrod`** ♀ Lv45 (flaming tadpole/frog Fakemon, `Water / Fire` or `Fire`-dual [neutral `1x` to Flying]; uses `Tailwind`, `Brine`)
