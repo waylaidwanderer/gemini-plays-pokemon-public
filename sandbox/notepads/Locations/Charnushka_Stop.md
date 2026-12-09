@@ -123,6 +123,8 @@
 ## Blazing Path (`South Exit: (9, 49) <-> Charnushka Stop (10, 5)`, `Entered Turn 8476`)
 - **Emergency Intercom Briefing (`Chief Engineer / 7th Gym Leader Piper`, `Turns 8477–8480`):**
   - Stepping onto `(9, 51)` triggers an emergency signal from **`Piper`** (`swirly glasses, lightning-bolt hard hat & electric glove`): *"There's been a collapse. I can't restart the power until it's cleared and all of our breakers are reset. You'll need a Pokémon that knows the HM move Strength to move the debris!"*
+- **Wild Encounters (`Cave Floor`):**
+  - **`Sootling`** (`#257` Obsidian Pokémon, **`Fire / Rock`**, `2'07"`, `103.8 lbs.`, Lv43; caught ♂ **`Vesuvius`** on Turns 8485–8501; uses **`Tar Shot`** [lowers Speed `-1` & makes target weaker to Fire]).
 - **Entrance Geometry (`(7..16, 42..58)`):** Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
   - **Bag Pocket & Held-Item Swap Mechanics (`Verified Turns 8368–8378`):**
     - `Athena`'s overworld Party sub-menu order is `[Summary, Menu Moves, Rock Smash, Switch, Item, Cancel]`.
