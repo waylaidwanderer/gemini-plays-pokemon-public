@@ -151,7 +151,9 @@
 - `(9, 46)`: Entrance from Route 17 `(10, 50)`.
 - `(14, 45)`: Friendly tip monk NPC (explains floor spikes).
 - `(14, 42)`: Stairs up to small dead-end lookout plateau `(13..16, 38..41)` (note `(12, 39)` is a decorative dark notch from `(13, 39)`, blocked going Left; still inspect from `(11, 39)` side only if needed).
-- `(10, 33)`: Stairs heading north above `Spelunker Slate`'s room (avoid pale barbs at `(10, 35)` by walking `(12,36) -> (11,36) -> (11,35) -> (11,34) -> (10,34) -> (10,33)`!).
+- `(10, 33)`: Stairs up to small west platform `(8..12, 31..32)` — verified dead end heading north/east (T10641: `(8..12, 31)` Up cliff wall, `(13, 31..32)` is a **1-way RIGHT -> LEFT shortcut jump ledge** coming back from the east side of 1F!). Visible **Gold TM PokéBall at `1F (17, 27)`**!
+- **`(12, 35)` black pit (1F -> B1F, verified T10642):** Stepping onto glossy `(12, 34)` stayed solid; stepping into dark pit **`(12, 35)`** dropped straight into **`Barbed Cave B1F (12, 35)`**!
+- **`B1F (10, 34)` PokéBall:** Visible just west of mirrored 1-way `LEFT -> RIGHT` ledge `(11, 34..35)` (reachable by falling through `1F` west glossy glass `(8..9, 34..35)` if it breaks!).
 
 
 <hr>
