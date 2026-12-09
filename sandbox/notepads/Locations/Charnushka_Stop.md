@@ -127,10 +127,12 @@
   - **`Sootling`** (`#257` Obsidian Pokémon, **`Fire / Rock`**, `2'07"`, `103.8 lbs.`, Lv43; caught ♂ **`Vesuvius`** on Turns 8485–8501; uses **`Tar Shot`** [lowers Speed `-1` & makes target weaker to Fire]).
   - **`Camerupt`** (`#151`, `Fire / Ground`, Lv45; pre-evo `Tambora — Numel` already caught).
   - **`Magcargo`** (`#042` Lava Pokémon, **`Fire / Rock`**, `2'07"`, `121.3 lbs.`, Lv46; caught ♀ **`Caldera`** on Turns 8513–8526; uses `Amnesia`, `Shell Smash`).
-- **Entrance & South Boulder Puzzle Geometry (`(7..18, 18..58)`, `Verified Turns 8476–8512`):**
+  - **`Monsmoke`** (`#240` Gila Pokémon, **`Poison`**, `1'08"`, `14.1 lbs.`, Lv40; caught ♀ **`Fumarole`** on Turns 8564–8573; uses `Dig`).
+- **Entrance & South Boulder Puzzle Geometry (`(7..18, 18..58)`, `Verified Turns 8476–8564`):**
   - Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
-  - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`).
-  - **Electronic Blast Gate `(16..18, 30)`:** Closed while power/breaker is off (`no text on A`).
+  - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511 & 8552`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`). Once activated, `Strength` **persists across wild/trainer battles and camera scrolling** for the entire map visit, whereas boulders scrolled off-screen reset to their home positions (`Verified Turn 8552`).
+  - **Electronic Blast Gate `(16..18, 30)`:** Closed initially (`no text on A`); opens after flipping **Circuit Breaker #1 `(21, 13)`** (`Verified Turn 8553`).
+  - **East 7-Boulder Snake Puzzle `(24..29, 22..28)` (`Solved in 1 push, Turns 8563–8564`):** All 6 top boulders are decoys! Walk `(17, 24) -> (23, 24..28) -> (25, 28)`, push boulder `(26, 28)` **`1x Right`** onto `(27, 28)`, and snake straight through `(26, 28..26) -> (27, 26..25) -> (28, 25..24) -> (30, 24)`.
   - **5-Boulder Underpass Puzzle `(8..11, 26..29)` (`Solved in 2 pushes, Turns 8510–8511`):** Do **NOT** push `(10, 26)` `Up` (`traps it against stalagmite (10, 23) between stalagmites (9, 25) & (11, 25)`). Instead: walk `(10, 30..27)`, push `(9, 27)` `Left` -> `(8, 27)`, step `(9, 27) -> (9, 26)`, push `(10, 26)` `Right` -> `(11, 26)`, and walk straight through `(10, 26..24) -> (9, 24..18)`!
   - **`Engineer Carl` `(15, 16)` (`DEFEATED Turn 8544`, `¥2,208` w/ `Amulet Coin`):**
     1. `Magneton` Genderless Lv47 (`Electric / Steel`, `<86 Spe`; uses `Light Screen`, `Flash Cannon`, Electric move)
