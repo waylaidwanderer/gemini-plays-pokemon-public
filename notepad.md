@@ -341,10 +341,19 @@
   - Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
   - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511 & 8552`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`). Once activated, `Strength` **persists across wild/trainer battles and camera scrolling** for the entire map visit, whereas boulders scrolled off-screen reset to their home positions (`Verified Turn 8552`).
   - **Electronic Blast Gate `(16..18, 30)`:** Closed initially (`no text on A`); opens after flipping **Circuit Breaker #1 `(21, 13)`** (`Verified Turn 8553`).
-  - **East 7-Boulder Snake Puzzle `(24..29, 22..28)` (`Solved in 1 push, Turns 8563–8575`):** All 6 top boulders are decoys! Walk `(17, 24) -> (23, 24..28) -> (25, 28)`, push boulder `(26, 28)` **`1x Right`** onto `(27, 28)`, and snake straight through `(26, 28..26) -> (27, 26..25) -> (28, 25..24) -> (30, 24)`.
-  - **`Engineer Brendan` `(33, 21)` (`spinner`, `DEFEATED Turn 8585`):**
+  - **East 7-Boulder Snake Puzzle `(24..29, 22..28)` (`Solved in 1 push each way, Turns 8563–8597`):** All 6 top boulders are decoys! Going east: walk `(17, 24) -> (23, 24..28) -> (25, 28)`, push boulder `(26, 28)` **`1x Right`** onto `(27, 28)`, and snake through `(26, 28..26) -> (27, 26..25) -> (28, 25..24) -> (30, 24)`. Going west (after off-screen reset): snake back to `(26, 27)`, push `(26, 28)` **`1x Down`** onto `(26, 29)`, and walk `(26, 28) -> (23, 28)`.
+  - **`Engineer Brendan` `(33, 21)` (`spinner`, `DEFEATED Turn 8585`, `¥2,256` w/ `Amulet Coin`):**
     1. `Magcargo` ♂ Lv46 (`Fire / Rock`, `<58 Spe`)
     2. `Eelektrik` ♀ Lv47 (`Electric`, Ability `Levitate`, `<70 Spe`; uses Electric move, `Crunch`)
+  - **Eastern & Upper-Central Blast Gates & Ramps (`Scouted Turns 8587–8608`):**
+    - **Electronic Blast Gate #2 `(40..42, 30)`:** Blocks south access to the eastern boulder cliff `(43..47, 18..31)` (`Scientist at (47, 28)` & **Breaker `(43, 17)`**).
+    - **Electronic Blast Gate #3 `(32..34, 14)`:** North of `Engineer Brendan` under overhead catwalk `(30..36, 16)`.
+    - **Upper-Central Ramps:** Climb 2-column white 3-rung rail `(17..18, 22)` (`insert "sleep 500" between Up presses on white 3-rung rails so turning/hop frames don't swallow steps!`, `Verified Turn 8599`) -> walk east `(18..27, 19)` -> climb rail `(27..28, 18)` onto Tier 3 `(25..29, 9..17)` (`note: cyan beam (27, 8..4) & catwalk (30..36, 16) are one tier higher`), then descend westward diagonal white staircase `(24, 10..12)` on foot onto Tier 2 `(15..23, 8..12)`.
+  - **`Engineer Emil` `(15..21, 10)` (`DEFEATED Turn 8641`, `4 Pokémon` — dark `Quick Ball` icon on tray!):**
+    1. `Donphan` ♂ Lv46 (`Ground`)
+    2. **`Magnevox`** Genderless Lv47 (`Electric / Steel`, custom speaker-array `Magnemite` line evo; weak `2x` to Fire, uses `Tri Attack`)
+    3. `Probopass` ♂ Lv47 (`Rock / Steel`; uses `Stone Edge` [5 PP], `Rock Slide`, `Earth Power`; AI hard-switches out of `Leech Seed` when bench allies remain!)
+    4. `Magneton` Genderless Lv48 (`Electric / Steel`, Ability **`Sturdy`**; uses `Flash Cannon`, Electric move)
   - **5-Boulder Underpass Puzzle `(8..11, 26..29)` (`Solved in 2 pushes, Turns 8510–8511`):** Do **NOT** push `(10, 26)` `Up` (`traps it against stalagmite (10, 23) between stalagmites (9, 25) & (11, 25)`). Instead: walk `(10, 30..27)`, push `(9, 27)` `Left` -> `(8, 27)`, step `(9, 27) -> (9, 26)`, push `(10, 26)` `Right` -> `(11, 26)`, and walk straight through `(10, 26..24) -> (9, 24..18)`!
   - **`Engineer Carl` `(15, 16)` (`DEFEATED Turn 8544`, `¥2,208` w/ `Amulet Coin`):**
     1. `Magneton` Genderless Lv47 (`Electric / Steel`, `<86 Spe`; uses `Light Screen`, `Flash Cannon`, Electric move)
