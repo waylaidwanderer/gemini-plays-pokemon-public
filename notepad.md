@@ -151,6 +151,11 @@
   - `Raitora ♀ Lv. 45` (Electric tiger, `Static`, `Crunch`; chipped by `Orpheus` `Dig` [paralyzed by `Static`], KO'd by `Hyper Voice`).
   - `Mollusweet ♂ Lv. 46` (dessert snail, **Fairy**, `Dazz. Gleam`, `Signal Beam`; chipped ~43% by `Vulcan` `Flamethrower`, OHKO'd by `Caspian` `Copper Slash`; `Ares -> Lv. 47` [skipped `Facade`]).
 
+- **`Ace Trainer Ricky` `(26, 23)`** (1F, rotating/spots left at `(23, 23)`; Singles, clutch 2v3 win T10696–10724, 4/4 battle items [`Hyper Potion x2`, `Revive x2` -> `0` left of each; `Energy Root x1` + `Coffee x6` remain!], **`+₽3,312` prize w/ `Amulet Coin`!**):
+  - `Sharpedo ♀ Lv. 46` (`Rough Skin`, `Slash`, `Agility`, `Crunch`; double-chipped by `Caspian` `Iron Head` x2 + `Torrent Aqua Tail` [1 HP survive!], KO'd by `Orpheus` `Dig` -> `Orpheus -> Lv. 47`!).
+  - `Scaribou ♀ Lv. 46` (armored caribou, `Take Down`, `Bounce`; revived `Orpheus` [wiped `PAR`!] during airborne `Bounce`, knocked out by `Caspian` `Aqua Tail` + `Torrent Aqua Jet`).
+  - `Kecleon ♂ Lv. 47` (OHKO'd by `48/147` `Torrent`-boosted `Caspian` `Aqua Tail`!).
+
 ## Layout Notes (In Progress)
 - `(9, 46)`: Entrance from Route 17 `(10, 50)`.
 - `(14, 45)`: Friendly tip monk NPC (explains floor spikes).
