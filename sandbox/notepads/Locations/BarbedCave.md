@@ -27,6 +27,11 @@
   - `Probopass ♀ Lv. 46` (no `Magnet Pull`, `Earth Power`; 2HKO'd by `Leftovers` `Shellie` `Earth Power`).
   - `Dragtite ♂ Lv. 46` (floating stalactite **Rock/Dragon**, `Break Swipe`; farmed 3x `Copper Slash` by `Caspian` -> `Caspian -> Lv. 49`, `Electra -> Lv. 46`, `Vulcan -> Lv. 45` [skipped `Heat Wave`]).
   - `Lampent ♂ Lv. 45` (Ghost/Fire, `Hex`; OHKO'd by `Shellie` crit `Earth Power`).
+- **`Pro Wrestler Bed O'Nails` `Room 2 (29, 43)`** (rotating/spots left at `(28, 43)`; Singles, 4 mons, 0 faints, 0 items, T10802–10826, **`+₽1,656` prize w/ `Amulet Coin`** -> exact wallet **`₽37,980`**!):
+  - `Urchoxi ♂ Lv. 47` (gray/orange; **Steel/Poison**, `Flash Cannon`; 4x OHKO'd by non-contact `Shellie` `Earth Power`).
+  - `Glalie ♂ Lv. 46` (`Crunch`, `Protect`, `Frost Breath` [guaranteed crit]; chipped by `Vulcan` `Flamethrower`, finished by `Ares` `Brick Break` -> `Moxie +1`).
+  - `Metto Lv. 45` (purple Ditto evo; **`Transform`**, **`Metaform`**, custom ability **`Backshift`** — hangs on at 1 HP once, undoes transformation, and tags straight out to an ally!; finished on re-entry by `Shellie` `Surf` while gaining free `Leftovers` heal -> ended `132/185 HP`!).
+  - `Urchoxi ♂ Lv. 47` (rust-orange color variant; **Steel/Poison**, `Toxic Spikes`; 4x OHKO'd by `Shellie` `Earth Power` -> **`Shellie -> Lv. 50`**, **`Orpheus -> Lv. 48`**!).
 
 ## Layout Notes (In Progress)
 - `(9, 46)`: Entrance from Route 17 `(10, 50)`.
@@ -44,8 +49,10 @@
   - **`1F (22, 32)` Blue PokéBall:** In a 1-wide dead-end pocket `(23, 32)` right off glass `(24, 32)` — grabbing it forces falling into `B1F (24, 32)` on exit (re-loop via `B1F (20, 44) -> 1F (21, 44)` resets all glass). *Pending pickup if desired.*
   - **North glass end `(24, 27)` -> `Ace Trainer Ricky (26, 23)` -> diagonal stairs `(23..22, 15..17)` -> `(19..21, 17..19)` glass -> `(15..17, 20..27)`:** Collected **`TM01 Laser Focus`** at **`1F (17, 27)`** (turn 10729; guarantees crit next turn). (Branch fully cleared!)
   - **MAIN PROGRESSION PATH NORTH:** Halfway up the east glass bridge at **`1F (24, 37)`**, turn **LEFT** onto solid stone `(23..22, 37)` (0 spikes!) -> **diagonal stairs `1F (20, 36..37)`** -> central ridge `x=18..19` -> diagonal stairs **`1F (17, 31)`** -> plateau `(14..16, 28..32)` -> diagonal stairs **`1F (12, 29..30)`** -> west corridor `x=11` (clean gap `(11, 21)`) -> **`Spelunker Shale (10, 13)`** -> north chamber `(12..17, 8..9)`!
-    - **`1F (12, 7)` north archway -> `Room 2 (20, 47)`** (verified T10794; huge second cracking-glass & spike cave zone with diagonal stairs left and horizontal stairs right — keep checking!).
-    - **`1F (18..19, 9..11)` east diagonal stairs -> `(20..24, 12)`** (orange-suited NPCs & cave doorway `(25, 11)` — scouting now!).
+    - **`1F (12, 7)` north archway -> `Room 2 (20, 47)`** (verified T10794 & T10800; doorway `(19, 47)` returns to `1F (12, 8)`).
+      - South-west corner `(20, 48..50)` meets a long diagonal stairway going up-left toward `(15, 47)` (not yet climbed).
+      - East cracking-glass bridge `(21..25, 47..48)` (crossed `y=47` leaving `y=48` intact!) -> lower east lane `(26+, 47..48)` (unchecked) OR horizontal stairs `(26..27, 46)` -> `(26, 45)` -> **`Pro Wrestler Bed O'Nails (29, 43)`** (defeated T10826) -> 1-way `DOWN` ledge `(25..28, 42)` below stairs `(26..27, 40)` leading north. *(East side `x=30..35, y=39..43` lined with pale floor barbs.)*
+    - **`1F (18..19, 9..11)` east diagonal stairs -> `(20..24, 10..14)`** (checked T10797–10800; spikes only on `(21..22, 10)`): **friendly mining crew** (2 orange headlamp miners + bald Spelunker) blocking **`1F (25, 11)`** doorway: *"Behind this caved in wall is a path through to the coast on **Route 24**. Because the Barbed Cave is unstable, though, it's going to take us a while to safely open the way."* (Late-game shortcut to revisit!)
 - **Wild Encounters Seen:** `Boldore ♀ Lv. 43` (T10677), `Urchoxi ♀ Lv. 40` (spiky floating urchin, T10680), `Ferroseed ♂ Lv. 40` (T10681).
 - **Visual Tip (T10685):** Inspect `screenshots/latest.png` (without grid lines) inside Barbed Cave — grid black edges hide subtle pale upright floor barbs! (`Super Repel` activated T10682 at `(15, 24)` — `x3` left.)
 - **Note on Fall Damage:** Between T10637 (`Caspian 142`, hit 2 spikes `-> 106`) and T10648 (`Caspian 88`), party took a 3rd `-1/8` tick (`-18` Caspian, `-15` Vulcan) either on `1F (10, 34)` or when falling through pit `(12, 35)`. `Orpheus` (Flying) remained immune (`0` dmg).
