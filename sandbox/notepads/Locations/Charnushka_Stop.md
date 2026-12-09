@@ -126,7 +126,12 @@
 - **Wild Encounters (`Cave Floor`):**
   - **`Sootling`** (`#257` Obsidian Pokémon, **`Fire / Rock`**, `2'07"`, `103.8 lbs.`, Lv43; caught ♂ **`Vesuvius`** on Turns 8485–8501; uses **`Tar Shot`** [lowers Speed `-1` & makes target weaker to Fire]).
   - **`Camerupt`** (`#151`, `Fire / Ground`, Lv45; pre-evo `Tambora — Numel` already caught).
-- **Entrance Geometry (`(7..16, 42..58)`):** Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
+  - **`Magcargo`** (`Fire / Rock`, Lv46 — encountered Turn 8513).
+- **Entrance & South Boulder Puzzle Geometry (`(7..18, 18..58)`, `Verified Turns 8476–8512`):**
+  - Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
+  - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`).
+  - **Electronic Blast Gate `(16..18, 30)`:** Closed while power/breaker is off (`no text on A`).
+  - **5-Boulder Underpass Puzzle `(8..11, 26..29)` (`Solved in 2 pushes, Turns 8510–8511`):** Do **NOT** push `(10, 26)` `Up` (`traps it against stalagmite (10, 23) between stalagmites (9, 25) & (11, 25)`). Instead: walk `(10, 30..27)`, push `(9, 27)` `Left` -> `(8, 27)`, step `(9, 27) -> (9, 26)`, push `(10, 26)` `Right` -> `(11, 26)`, and walk straight through `(10, 26..24) -> (9, 24..18)`!
   - **Bag Pocket & Held-Item Swap Mechanics (`Verified Turns 8368–8378`):**
     - `Athena`'s overworld Party sub-menu order is `[Summary, Menu Moves, Rock Smash, Switch, Item, Cancel]`.
     - Monomyth's 8 Bag pockets are: `1: Items`, `2: Medicine`, `3: Poké Balls`, `4: Battle Items`, `5: TMs & HMs`, `6: Berries`, `7: Key Items`, `8: Mega Stones / Treasures`.
