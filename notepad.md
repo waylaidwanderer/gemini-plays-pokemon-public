@@ -341,6 +341,9 @@
   - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`).
   - **Electronic Blast Gate `(16..18, 30)`:** Closed while power/breaker is off (`no text on A`).
   - **5-Boulder Underpass Puzzle `(8..11, 26..29)` (`Solved in 2 pushes, Turns 8510–8511`):** Do **NOT** push `(10, 26)` `Up` (`traps it against stalagmite (10, 23) between stalagmites (9, 25) & (11, 25)`). Instead: walk `(10, 30..27)`, push `(9, 27)` `Left` -> `(8, 27)`, step `(9, 27) -> (9, 26)`, push `(10, 26)` `Right` -> `(11, 26)`, and walk straight through `(10, 26..24) -> (9, 24..18)`!
+  - **`Engineer Carl` `(15, 16)` (`DEFEATED Turn 8544`, `¥2,208` w/ `Amulet Coin`):**
+    1. `Magneton` Genderless Lv47 (`Electric / Steel`, `<86 Spe`; uses `Light Screen`, `Flash Cannon`, Electric move)
+    2. **`Boruketel`** ♀ Lv46 (steaming volcanic kettle-boar Fakemon, **`Fire / Water`** [`2x` weak to Ground, neutral `1x` to Fighting, `<89 Spe`]; uses `Scald`, `Heat Crash`)
   - **Bag Pocket & Held-Item Swap Mechanics (`Verified Turns 8368–8378`):**
     - `Athena`'s overworld Party sub-menu order is `[Summary, Menu Moves, Rock Smash, Switch, Item, Cancel]`.
     - Monomyth's 8 Bag pockets are: `1: Items`, `2: Medicine`, `3: Poké Balls`, `4: Battle Items`, `5: TMs & HMs`, `6: Berries`, `7: Key Items`, `8: Mega Stones / Treasures`.
