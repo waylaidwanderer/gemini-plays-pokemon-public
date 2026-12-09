@@ -27,7 +27,8 @@
 - **`B1F (10, 34)` PokéBall:** Visible just west of mirrored 1-way `LEFT -> RIGHT` ledge `(11, 34..35)` (reachable by falling through `1F` west glossy glass `(8..9, 34..35)` if it breaks!).
 - **`B1F (12, 30..31)` diagonal stairs -> north wing `(11, 25)` (`Ace Trainer Natalie`) -> `(19, 24..18)` -> `(15..17, 12..15)`:** **DEAD END** alcove (checked T10676–10677; checkerboard spike trap `(15..17, 16..17)`).
 - **`B1F (23..26, 28..41)` east corridor:** **DEAD END** north alcove (checked T10686–10687; `x=25..26` is spike-free).
-- **`B1F (16..19, 42)` 1-way DOWN jump ledge:** Only onward exit south of `y=41` (`x=19` lane down `(19, 36..40)` is **0 spikes**!).
+- **`B1F (16..19, 42)` 1-way DOWN jump ledge -> `B1F (20, 44)` dark archway -> `1F (21, 44)` (VERIFIED T10688!):** Dark arched notches carved into cliffs facing sideways ARE **floor-change tunnel doorways**! (`B1F (19, 44) -> Right -> (20, 44)` exits straight onto **`1F (21, 44)`** east wing! Note: `B1F (12, 39)` likely loops back to **`1F (12, 39)`** near the main cave entrance.)
+- **Why B1F alcoves were empty:** `B1F (23..26, 28..41)` lies directly under `1F (24..26, 40..41)` glossy glass floor (fall-through catch room!). Same likely applies to `B1F (15..17, 12..15)`.
 - **Wild Encounters Seen:** `Boldore ♀ Lv. 43` (T10677), `Urchoxi ♀ Lv. 40` (spiky floating urchin, T10680), `Ferroseed ♂ Lv. 40` (T10681).
 - **Visual Tip (T10685):** Inspect `screenshots/latest.png` (without grid lines) inside Barbed Cave — grid black edges hide subtle pale upright floor barbs! (`Super Repel` activated T10682 at `(15, 24)` — `x3` left.)
 - **Note on Fall Damage:** Between T10637 (`Caspian 142`, hit 2 spikes `-> 106`) and T10648 (`Caspian 88`), party took a 3rd `-1/8` tick (`-18` Caspian, `-15` Vulcan) either on `1F (10, 34)` or when falling through pit `(12, 35)`. `Orpheus` (Flying) remained immune (`0` dmg).
