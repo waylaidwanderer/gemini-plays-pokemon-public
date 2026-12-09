@@ -344,6 +344,7 @@
   - **`Engineer Carl` `(15, 16)` (`DEFEATED Turn 8544`, `¥2,208` w/ `Amulet Coin`):**
     1. `Magneton` Genderless Lv47 (`Electric / Steel`, `<86 Spe`; uses `Light Screen`, `Flash Cannon`, Electric move)
     2. **`Boruketel`** ♀ Lv46 (steaming volcanic kettle-boar Fakemon, **`Fire / Water`** [`2x` weak to Ground, neutral `1x` to Fighting, `<89 Spe`]; uses `Scald`, `Heat Crash`)
+  - **Circuit Breaker #1 `(21, 13)` (`FLIPPED Turn 8548`):** Mounted on the north wall east of `Engineer Carl`. Pressing `A -> A` flips the red handle down (`"Electricity is flowing again. The path opened up somewhere!"`), triggering `Piper`'s intercom (`"Well, keep going, dag-nabbit! I've been down here for hours!"`) and opening Electronic Blast Gate #1 at `(16..18, 30)`.
   - **Bag Pocket & Held-Item Swap Mechanics (`Verified Turns 8368–8378`):**
     - `Athena`'s overworld Party sub-menu order is `[Summary, Menu Moves, Rock Smash, Switch, Item, Cancel]`.
     - Monomyth's 8 Bag pockets are: `1: Items`, `2: Medicine`, `3: Poké Balls`, `4: Battle Items`, `5: TMs & HMs`, `6: Berries`, `7: Key Items`, `8: Mega Stones / Treasures`.
