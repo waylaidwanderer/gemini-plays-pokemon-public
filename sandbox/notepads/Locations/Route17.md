@@ -14,4 +14,6 @@
 ## Items & Points of Interest
 - **`(8, 69)`:** `Ultra Ball x1` (collected turn 10555).
 - **`(15, 73..76)`:** Unclimbed **`Rock Climb`** wall south of **2 unpicked Berry/Apricorn trees** (red & yellow-green, visually confirmed T10569) at `(16..17, 70..71)` — revisit once `Rock Climb` is obtained.
+- **`(10, 50)` — `BARBED CAVE`:** Entrance north of west terrace; signpost `(9, 51)` warns: *"The Barbed Cave is dangerous and condemned. The cave floor is unstable and prone to fall-throughs. ...Despite the ominous warning, the sign is covered in graffiti from Trainers."* (Unentered yet — check if main pass north vs optional dungeon!)
+- **`(15, 48..51)`:** Unclimbed **`Rock Climb`** vertical cliff wall east of Barbed Cave entrance.
 - **Route 17 Navigation Note:** Animated snowfall makes 1-step-per-call `run_code` loops slow (~7s/step); use **batched `press_buttons` sequences** (~2s/step). Also watch for Grass drain (`Albongo`) & `Freeze-Dry` (`Lumitorto`) when leading `Shellie` (`Caspian` takes 1x neutral & prints `Copper Slash` cash!).
