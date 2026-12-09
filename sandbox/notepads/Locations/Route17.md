@@ -9,6 +9,7 @@
 ## Trainers (In Progress)
 - **`Boarder Kleen` `(18, 84)`** (Singles, defeated T10533–10549): `Albongo ♂ Lv. 42` (snow antelope, **Ice/Grass** — knows Grass draining move [`Horn Leech`/`Giga Drain`], weak to Steel `Copper Slash` OHKO!), `Incuram ♀ Lv. 45` (`Detect`, Special Fighting `Aura Sphere` — walled/KO'd by `Orpheus` `Chatter`), `Snorunt ♂ Lv. 47` (`Protect`, Ice — OHKO'd by `Caspian` `Copper Slash`).
 - **`Skier Karla` `(15, 68)`** (Singles, defeated T10557–10568, `+2x Copper Slash` bonus): `Lumitorto ♂ Lv. 43` (igloo tortoise, knows **`Freeze-Dry`** — 2x SE vs `Shellie`, 1x neutral vs `Caspian`!), `Ursaring ♀ Lv. 45` (`Slash`; `Shellie` outsped & 2HKO'd w/ `Earth Power`).
+- **`Boarder Sleet` `(11, 56)`** (Singles, hitless 3-0 OHKO sweep T10586–10602, `+3x Copper Slash` bonus w/ `Amulet Coin`!): `Glalie ♂ Lv. 44` (`Protect`), `Saigice ♀ Lv. 45` (white saiga-antelope Ice mon), `Glacerpent Lv. 44` (genderless snowball serpent, Ice). All OHKO'd by `Caspian` `Copper Slash`. (`Caspian -> Lv. 47`, `Orpheus -> Lv. 46`, `Vulcan -> Lv. 44`!)
 
 ## Items & Points of Interest
 - **`(8, 69)`:** `Ultra Ball x1` (collected turn 10555).
