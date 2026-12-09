@@ -184,6 +184,25 @@
   - **`(41..42, 28..29)` — Cotton Candy Cart:** Vendor `(42, 27)` + `Swirlix (40, 28)` (`Yes/No` price unchecked).
 - **Unchecked Pier NPCs:** Blue orb-mon `(12, 25)`, Kindler `(7, 27)`, girl `(32, 29)` + `Spritzee (33, 29)`. *(Gentleman Esteban `(15, 26)` w/ pink `Poliwhirl` & Executive `(34, 22)` already inspected!)*
 
+### Circus Tent Backstage & Gym #6 — Ring Leader Ariel (CLEARED, Turns 10354–10511!)
+- **Backstage Layout (from break room `(1, 7)` — Willow resting at `(9, 7)`, no heal):**
+  - South U-hall `(4..5, 11..19)` -> east `(5..19, 18..19)` -> north `(18..19, 5..18)` into upper east dressing room `(16..33, 2..5)` (with vanity mirrors `(20..24, 1..3)` and 3 red Clown Cars `(25..33, 1..2)`).
+  - East loop: `(32..33, 5..11)` -> west `(26..32, 11)` past stilts `(26..30, 10)` -> connects back to both `(19, 13)` (past red Clown Car `(21..23, 12)`) and `(19..27, 18..19)` — fully verified empty (no PokéBall items).
+  - **Stage Doorway `(18, 1)`:** Triggered on `(18, 2)` by stage Jester `(17, 2)` asking `"Are you filling in for Annie?"` -> `Yes` enters high-wire tightrope theater arena `(10, 11)`.
+- **Backstage Trainers (BOTH CLEARED):**
+  - **`Clown Bom` `(17, 5)` (Singles, defeated T10372–10375, `+₽1,512` w/ Amulet Coin):** `Meditite ♂ Lv. 43`, `Riotgeare ♂ Lv. 42` (armored steel/fighting? horse; both OHKO'd by `Shellie` `Earth Power`).
+  - **`Jester Bim` `(21, 2)` (Singles, defeated T10377–10398, `+₽1,512` + `₽1,012` `Copper Slash` x3 pickup!):** `Balluna ♂ Lv. 43` (`Teeter Dance, Acrobatics`), `Medicham ♀ Lv. 42` (`Zen Headbutt`), `Balluna ♀ Lv. 43`. *(Verified `Copper Slash` = `5 * Lv` per hit, `Amulet Coin` = `1.5x` -> `3 * 5 * 45 * 1.5 = ₽1,012`!)*
+- **Gym Leader #6 — `Leader Ariel` (Ring Leader, blind/sunglasses beret acrobat; tightrope Singles battle, **DEFEATED 1ST TRY T10430–10500**, 4 `Hyper Potion`s used — hit verified **4-item-per-battle Bag limit!**, 2 alive [`Vulcan 11/117`, `Ares 120/120` untouched!]):**
+  - Team (6 mons, Circus / Balancing / Fighting-heavy theme, Lv. 45–48):
+    1. `Primeape ♂ Lv. 45` (`Iron Ball` + `Fling`, `Cross Chop`).
+    2. `Bomsheal ♀ Lv. 47` (`Air Balloon`, Fire/Water, `Scald`; Ariel used 1 `Lum Berry` to cure `Chatter` confusion).
+    3. `Medicham ♀ Lv. 46` (`Hi Jump Kick`, custom **`ChakraPoints`** [high/always-crit attack]).
+    4. `Balonceo ♂ Lv. 48` (Fighting/Fairy, `Play Rough`; OHKO'd by `Caspian` crit `Iron Head`).
+    5. `Incuram ♂ Lv. 46` (new white martial-arts mountain ram; Special Fighting attacker, `Iron Head` neutral, **`Aura Sphere, Hypnosis, Dream Eater`**; Ariel used 1 `Hyper Potion`).
+    6. `Draclobba ♀ Lv. 47` (**Dragon/Fighting**, `Mold Breaker`, **`Circle Throw, Dual Chop`**; defeated by `Vulcan`'s freshly learned Lv. 43 `Play Rough`!).
+  - **Rewards:** **`Showtime Badge`** (Badge #6!), **`+₽7,200`** (w/ `Amulet Coin` -> wallet `₽30,342`), **`Tightrope`** decoration, **Gym Leader Ariel PokéNav Match Call**.
+  - **Story Debrief:** **Monty** challenged Ariel before the show demanding to become stronger, huffed off when refused. Ariel pointed Astra & Willow north via **Route 17** to **Charnushka Stop** (**`Piper`** — rumored Gym Leader #7, whose mother was a Gym Leader). Since **`Rock Climb`** is only available *farther north than Piper*, Ariel loaded Willow & Astra into a giant circus cannon to blast them up past Cascade City's northern cliff!
+
 
 <hr>
 
