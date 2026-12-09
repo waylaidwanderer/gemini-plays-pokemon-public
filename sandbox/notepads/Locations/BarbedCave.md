@@ -37,7 +37,7 @@
 - **East 1F Wing (from `1F (21, 44)`):**
   - Long 3-wide cracking glass bridge `x=24..26, y=41..28`.
   - **`1F (22, 32)` Blue PokéBall:** In a 1-wide dead-end pocket `(23, 32)` right off glass `(24, 32)` — grabbing it forces falling into `B1F (24, 32)` on exit (re-loop via `B1F (20, 44) -> 1F (21, 44)` resets all glass). *Pending pickup if desired.*
-  - **North glass end `(24, 27)` -> `Ace Trainer Ricky (26, 23)` -> diagonal stairs `(23..22, 15..17)` -> `(19..21, 17..19)` glass -> `(15..17, 20..27)`:** Leads to **`1F (17, 27)` Gold TM PokéBall** (and 2 round glass discs at `(15, 25)` & `(17, 25)`).
+  - **North glass end `(24, 27)` -> `Ace Trainer Ricky (26, 23)` -> diagonal stairs `(23..22, 15..17)` -> `(19..21, 17..19)` glass -> `(15..17, 20..27)`:** Collected **`TM01 Laser Focus`** at **`1F (17, 27)`** (turn 10729; guarantees crit next turn). (Branch fully cleared!)
   - **MAIN PROGRESSION PATH NORTH:** Halfway up the east glass bridge at **`1F (24, 37)`**, turn **LEFT** onto solid stone `(23..22, 37)` (0 spikes!) -> **diagonal stairs `1F (20, 36..37)`** -> central ridge `x=18..19` -> diagonal stairs **`1F (17, 31)`** -> plateau `(14..16, 28..32)` (shortcut jump ledge `(13, 31..32)`) -> diagonal stairs **`1F (12, 29..30)`** -> west corridor `x=9..11` heading **NORTH** to the **orange-suited NPCs at `1F (24, 12)` & exit `(25, 11)`**!
 - **Wild Encounters Seen:** `Boldore ♀ Lv. 43` (T10677), `Urchoxi ♀ Lv. 40` (spiky floating urchin, T10680), `Ferroseed ♂ Lv. 40` (T10681).
 - **Visual Tip (T10685):** Inspect `screenshots/latest.png` (without grid lines) inside Barbed Cave — grid black edges hide subtle pale upright floor barbs! (`Super Repel` activated T10682 at `(15, 24)` — `x3` left.)
