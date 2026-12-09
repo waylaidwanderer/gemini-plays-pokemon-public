@@ -41,6 +41,9 @@
   - `Starmie Lv. 46` (`Reflect`).
   - `Jolet ♀ Lv. 46` (spiky black/tan echidna w/ orange tongue; Electric, `Thunderbolt`, **`Endeavor`**! KO'd by `Orpheus` `Hyper Voice` -> **`Orpheus -> Lv. 49`**, learned `Air Slash` over `Dig`).
   - `Goostrike ♀ Lv. 47` (`Gooslett` evo, **Dark/Normal**, **outspeeds `121 Spe` `Electra`!**; `Play Rough`, `Poison Jab`; clutched by `Vulcan` priority `Hyper Potion` onto `Orpheus [38->158/160]` + `Orpheus` `Chatter` x2 -> `Orpheus` survived at `158/160`!). (`Vulcan -> Lv. 46` during battle.)
+- **`Psychic Jessie` `Room 2 (11, 26)`** (rotating random-facing trainer in west corridor; Singles, 2 mons, 2/4 items [`Revive x1` on `Caspian`, `Hyper Potion x1` on `Orpheus`], T10999–11021, **`+₽2,484` prize w/ `Amulet Coin`** -> exact wallet **`₽21,826`**!):
+  - `Clairvynx ♂ Lv. 47` (fluffy Psychic cat; `Calm Mind`, `Psychic`; chunked 88% by `Torrent` `Caspian` `Aqua Tail`, KO'd by `Orpheus` `Chatter`).
+  - `Swoobat ♀ Lv. 46` (Psychic/Flying, `Unaware`[?]; `Flatter`, `Psychic`; `Orpheus` tanked crit `Psychic` for 95 dmg surviving on **`1/160` HP** and finished with `Chatter`!).
 
 ## Layout Notes (In Progress)
 - `(9, 46)`: Entrance from Route 17 `(10, 50)`.
