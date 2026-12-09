@@ -8,3 +8,9 @@
 
 ## Trainers (In Progress)
 - **`Boarder Kleen` `(18, 84)`** (Singles, defeated T10533–10549): `Albongo ♂ Lv. 42` (snow antelope, **Ice/Grass** — knows Grass draining move [`Horn Leech`/`Giga Drain`], weak to Steel `Copper Slash` OHKO!), `Incuram ♀ Lv. 45` (`Detect`, Special Fighting `Aura Sphere` — walled/KO'd by `Orpheus` `Chatter`), `Snorunt ♂ Lv. 47` (`Protect`, Ice — OHKO'd by `Caspian` `Copper Slash`).
+- **`Skier Karla` `(15, 68)`** (Singles, defeated T10557–10568, `+2x Copper Slash` bonus): `Lumitorto ♂ Lv. 43` (igloo tortoise, knows **`Freeze-Dry`** — 2x SE vs `Shellie`, 1x neutral vs `Caspian`!), `Ursaring ♀ Lv. 45` (`Slash`; `Shellie` outsped & 2HKO'd w/ `Earth Power`).
+
+## Items & Points of Interest
+- **`(8, 69)`:** `Ultra Ball x1` (collected turn 10555).
+- **`(15, 73..76)`:** Unclimbed **`Rock Climb`** wall south of a red/yellow glowing shrine/statue at `(16, 70..71)` — revisit once `Rock Climb` is obtained (or check east opening at `(18..20, 68..70+)` right after Skier Karla!).
+- **Route 17 Navigation Note:** Animated snowfall makes 1-step-per-call `run_code` loops slow (~7s/step); use **batched `press_buttons` sequences** (~2s/step). Also watch for Grass drain (`Albongo`) & `Freeze-Dry` (`Lumitorto`) when leading `Shellie` (`Caspian` takes 1x neutral & prints `Copper Slash` cash!).
