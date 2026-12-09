@@ -18,7 +18,7 @@
 ## `Cascade City` Buildings (8 Exterior Doors)
 | Door `(x, y)` | Name | Status | Details |
 | :--- | :--- | :--- | :--- |
-| **`(21, 50)`** | **Cascade City Hotel** *(Pokéball awning)* | Visited | Clerk `(3, 17)` charges **`₽300/night`** heal/stay (sets respawn — NO free PC found in lower city!). **PC terminal at `(6, 12)`**. 2F Hiker `(9, 8)` warns *"Whatever you do, don't hike North into the swamp [west of the city]!"* (Refers to our Route 16 Fairy Ring!) |
+| **`(21, 50)`** | **Cascade City Hotel** *(Pokéball awning)* | Visited (**Respawn Set Turn 9796!**) | Clerk `(3, 17)` charges **`₽300/night`** heal/stay (warps to suite `(28, 12)` — **paid & set respawn Turn 9796!**). **PC terminal at `(6, 12)`**. 2F Hiker `(9, 8)` warns *"Whatever you do, don't hike North into the swamp [west of the city]!"* (Refers to our Route 16 Fairy Ring!) |
 | **`(36, 50)`** | **`POST` Office** | Visited | Clerk `(9, 4)`: Outgoing Code / Register Friends / Info. Clown `(16, 4)` flavor (flammable makeup + fire ring). |
 | **`(41, 50)`** | **South Apartment** | Lobby only | Units `(4, 12)`, `(9, 12)`, stairs `(11, 13)` **UNVISITED**. |
 | **`(50, 50)`** | **CCTV Surveillance House** | Locked | Plaque `(51, 50)`: `"GO AWAY / 24-7 CCTV SURVEILLANCE"`. Door: `"I only answer for delivery people."` Pushes back to `(50, 52)`. |
