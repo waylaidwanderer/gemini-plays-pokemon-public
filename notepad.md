@@ -1614,7 +1614,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Limulus` on Turn 7493 while `Electra` keeps `Magnet`; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv48 `Xiphoshell`, Verified Turn 8108 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 129/129 | Atk 129 | Def 147 | SpA 82 | SpD 91 | Spe 57
+- **Stats (Lv49 `Xiphoshell`, Verified Turn 8542 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 131/131 | Atk 132 | Def 151 | SpA 83 | SpD 93 | Spe 58
 - **Current Moves (`Surf` [`Turn 5723`] & `Strength` [`Turn 8392`] permanently unlocked in Party field sub-menu; `Knock Off` [Lv30, relearnable at Move Relearner once Charnushka Stop power is restored!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Strength` (Normal, Physical, **80 BP**, 100% Acc, 15 PP — **pushes boulders in the overworld + strong 100%-acc neutral Physical coverage off `129 Atk`!** Taught via `HM04` over `Knock Off` on Turn 8392!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
