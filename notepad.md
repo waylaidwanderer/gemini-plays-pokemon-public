@@ -327,7 +327,12 @@
   - **Outdoor Town NPCs (`Verified Turns 8383–8398`):**
     - **Wandering Lab-Coat Scientist `(11..15, 8..10)`:** Gifted **`HM04 Strength`** (`Turn 8386`, taught to `Limulus` on Turn 8392!) to clear the collapsed generator tunnel debris!
     - **Hard-Hat Worker `(10, 10)`:** Reports the route to the main generator room is completely blocked and **Chief Engineer (`Piper`)** hasn't been seen since the chaos broke out.
-    - **Other Buildings:** West building `(8, 16)` (`electronic door locked up tight`), jammed West Gate `(3, 14..22)`, Southeast building `(24, 21)` (`green-shirted glasses NPC at (21, 21)`), and three red volcanic/furnace-like overworld Pokémon (`(25, 24)`, `(13, 23)`, etc.).
+    - **Other Buildings:** West building `(8, 16)` (`electronic door locked up tight`), jammed West Gate `(3, 14..22)`, Southeast smart-home `(24, 21)` (`green-suited glasses NPC at (21, 21)` touts `"door-cloud"` via PokéGear while locked out), Southwest Scientist `(12, 20)`, and three red volcanic/furnace-like overworld Pokémon (`(25, 24)`, `(12, 23)`, etc. — note that `Charnushka Stop` has no separate red-roofed Pokémon Center; `Baba`'s cabin & `Charnushka Labs`' Automated Mart serve as the town's healing/PC & Mart!).
+
+## Blazing Path (`South Exit: (9, 49) <-> Charnushka Stop (10, 5)`, `Entered Turn 8476`)
+- **Emergency Intercom Briefing (`Chief Engineer / 7th Gym Leader Piper`, `Turns 8477–8480`):**
+  - Stepping onto `(9, 51)` triggers an emergency signal from **`Piper`** (`swirly glasses, lightning-bolt hard hat & electric glove`): *"There's been a collapse. I can't restart the power until it's cleared and all of our breakers are reset. You'll need a Pokémon that knows the HM move Strength to move the debris!"*
+- **Entrance Geometry (`(7..16, 42..58)`):** Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
   - **Bag Pocket & Held-Item Swap Mechanics (`Verified Turns 8368–8378`):**
     - `Athena`'s overworld Party sub-menu order is `[Summary, Menu Moves, Rock Smash, Switch, Item, Cancel]`.
     - Monomyth's 8 Bag pockets are: `1: Items`, `2: Medicine`, `3: Poké Balls`, `4: Battle Items`, `5: TMs & HMs`, `6: Berries`, `7: Key Items`, `8: Mega Stones / Treasures`.
