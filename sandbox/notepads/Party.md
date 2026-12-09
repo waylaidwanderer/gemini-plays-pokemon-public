@@ -65,12 +65,12 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; swapped over `Amulet Coin` on Turn 7319 for 6th Gym Leader `Ariel`!)
-- **Stats (Lv48 `Galvantula`, Verified Turn 7943 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 135/135 | Atk 90 | Def 75 | SpA 107 | SpD 78 | Spe 125
-- **Current Moves (FULL 4 SLOTS — `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Stats (Lv49 `Galvantula`, Verified Turn 8280 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 138/138 | Atk 92 | Def 77 | SpA 109 | SpD 80 | Spe 127
+- **Current Moves (FULL 4 SLOTS — `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
   - `Signal Beam` (Bug, Special, **75 BP STAB**, 100% Acc, 15 PP — **10% Confusion; hits Grass/Psychic/Dark/Ground & `Volt Absorb` foes!** Learned Lv38 on Turn 5872 over `Electroweb`!)
-  - `Electro Ball` (Electric, Special, **60–150 BP STAB + `Magnet`**, 100% Acc, 10 PP — scales up to `120–150 BP` against `Sticky Web` / `Thunder Wave`-slowed targets! Learned Lv33 on Turn 5267 over `Bug Bite`!)
+  - `Discharge` (Electric, Special, **80 BP STAB + `Magnet`**, 100% Acc, 15 PP — **30% Paralysis chance & hits both opposing foes in Doubles while `Flying / Ground` `Athena` is 100% immune!** Learned Lv49 on Turn 8282 over `Electro Ball`!)
 
 ## 6. Athena — Acolith (♀) — (#016, Bellowing Pokémon — evolved from `Leonte` `#015` at Lv25 on Turn 3240!)
 - **Nickname:** `Athena` (Greek goddess of wisdom & tactical warfare; caught Lv4 on Route 3 outside Catsear Industrial Glassworks on Turn 329–331)
