@@ -12,5 +12,5 @@
 
 ## Items & Points of Interest
 - **`(8, 69)`:** `Ultra Ball x1` (collected turn 10555).
-- **`(15, 73..76)`:** Unclimbed **`Rock Climb`** wall south of a red/yellow glowing shrine/statue at `(16, 70..71)` — revisit once `Rock Climb` is obtained (or check east opening at `(18..20, 68..70+)` right after Skier Karla!).
+- **`(15, 73..76)`:** Unclimbed **`Rock Climb`** wall south of **2 unpicked Berry/Apricorn trees** (red & yellow-green, visually confirmed T10569) at `(16..17, 70..71)` — revisit once `Rock Climb` is obtained.
 - **Route 17 Navigation Note:** Animated snowfall makes 1-step-per-call `run_code` loops slow (~7s/step); use **batched `press_buttons` sequences** (~2s/step). Also watch for Grass drain (`Albongo`) & `Freeze-Dry` (`Lumitorto`) when leading `Shellie` (`Caspian` takes 1x neutral & prints `Copper Slash` cash!).
