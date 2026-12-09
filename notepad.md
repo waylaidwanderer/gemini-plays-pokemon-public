@@ -349,11 +349,12 @@
     - **Electronic Blast Gate #2 `(40..42, 30)`:** Blocks south access to the eastern boulder cliff `(43..47, 18..31)` (`Scientist at (47, 28)` & **Breaker `(43, 17)`**).
     - **Electronic Blast Gate #3 `(32..34, 14)`:** North of `Engineer Brendan` under overhead catwalk `(30..36, 16)`.
     - **Upper-Central Ramps:** Climb 2-column white 3-rung rail `(17..18, 22)` (`insert "sleep 500" between Up presses on white 3-rung rails so turning/hop frames don't swallow steps!`, `Verified Turn 8599`) -> walk east `(18..27, 19)` -> climb rail `(27..28, 18)` onto Tier 3 `(25..29, 9..17)` (`note: cyan beam (27, 8..4) & catwalk (30..36, 16) are one tier higher`), then descend westward diagonal white staircase `(24, 10..12)` on foot onto Tier 2 `(15..23, 8..12)`.
-  - **`Engineer Emil` `(15..21, 10)` (`DEFEATED Turn 8641`, `4 Pokémon` — dark `Quick Ball` icon on tray!):**
+  - **`Engineer Emil` `(15..21, 10)` (`DEFEATED Turn 8641`, `¥2,304` w/ `Amulet Coin`, `4 Pokémon` — dark `Quick Ball` icon on tray!):**
     1. `Donphan` ♂ Lv46 (`Ground`)
     2. **`Magnevox`** Genderless Lv47 (`Electric / Steel`, custom speaker-array `Magnemite` line evo; weak `2x` to Fire, uses `Tri Attack`)
     3. `Probopass` ♂ Lv47 (`Rock / Steel`; uses `Stone Edge` [5 PP], `Rock Slide`, `Earth Power`; AI hard-switches out of `Leech Seed` when bench allies remain!)
     4. `Magneton` Genderless Lv48 (`Electric / Steel`, Ability **`Sturdy`**; uses `Flash Cannon`, Electric move)
+  - **Circuit Breaker #2 `(8, 8)` (`FLIPPED Turn 8644`):** Mounted on the northwest wall west of `Engineer Emil` (`below the upper-tier Main Generator Room Door at (14, 5)`). Pressing `A -> A` opens **Electronic Blast Gate #2 `(40..42, 30)`** and triggers `Piper`'s second intercom transmission (`"I'm going crazy watching the fish tank screensaver! If you're out there... anyone... Save me!!"`).
   - **5-Boulder Underpass Puzzle `(8..11, 26..29)` (`Solved in 2 pushes, Turns 8510–8511`):** Do **NOT** push `(10, 26)` `Up` (`traps it against stalagmite (10, 23) between stalagmites (9, 25) & (11, 25)`). Instead: walk `(10, 30..27)`, push `(9, 27)` `Left` -> `(8, 27)`, step `(9, 27) -> (9, 26)`, push `(10, 26)` `Right` -> `(11, 26)`, and walk straight through `(10, 26..24) -> (9, 24..18)`!
   - **`Engineer Carl` `(15, 16)` (`DEFEATED Turn 8544`, `¥2,208` w/ `Amulet Coin`):**
     1. `Magneton` Genderless Lv47 (`Electric / Steel`, `<86 Spe`; uses `Light Screen`, `Flash Cannon`, Electric move)
