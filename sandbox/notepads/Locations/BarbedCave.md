@@ -10,9 +10,13 @@
 - **Note on Stairs:** Descending stairs at `(14, 42)` can pause/eat 1 buffered directional press in fast batches (T10617); give a short beat or step to the tile cleanly.
 
 ## Trainers
-- **`Spelunker Slate` `(15, 36)`** (walks left to `(13, 36)` spotting `y=36`; Singles, defeated T10621–10634, **`+₽1,380` prize + `+₽705` Copper Slash x2 = `+₽2,085`!**):
+- **`Spelunker Slate` `(15, 36)`** (1F, walks left to `(13, 36)` spotting `y=36`; Singles, defeated T10621–10634, **`+₽1,380` prize + `+₽705` Copper Slash x2 = `+₽2,085`!**):
   - `Gigalith ♀ Lv. 46` (Pure Rock; 2HKO'd by `Caspian` `Copper Slash` x2, dealt 47 dmg back -> `22/144` `Torrent` range; `Electra -> Lv. 45` [skipped `Sucker Punch`]).
   - `Cubizorm ♂ Lv. 46` (crystal serpent; OHKO'd by `Torrent`-boosted `Caspian` `Aqua Tail`; `Shellie -> Lv. 49`).
+- **`Ace Trainer Natalie` `(11, 25)`** (B1F; Singles, defeated T10647–10670, 0 items, **`+₽3,240` prize + `+₽1,065` Copper Slash x3 = `+₽4,305`!!**):
+  - `Cinccino ♀ Lv. 44` (`Wake-Up Slap`, 2HKO'd by `Caspian` `Copper Slash` x2; `Caspian -> Lv. 48` [`150 Speed`!]).
+  - `Raitora ♀ Lv. 45` (Electric tiger, `Static`, `Crunch`; chipped by `Orpheus` `Dig` [paralyzed by `Static`], KO'd by `Hyper Voice`).
+  - `Mollusweet ♂ Lv. 46` (dessert snail, **Fairy**, `Dazz. Gleam`, `Signal Beam`; chipped ~43% by `Vulcan` `Flamethrower`, OHKO'd by `Caspian` `Copper Slash`; `Ares -> Lv. 47` [skipped `Facade`]).
 
 ## Layout Notes (In Progress)
 - `(9, 46)`: Entrance from Route 17 `(10, 50)`.
