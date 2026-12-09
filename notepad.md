@@ -303,6 +303,9 @@
   - **`Psychic Jessie` `2F (11, 26)` (`4-way spinner, walked north to (11, 23)`, `DEFEATED Turn 8210`, `¥1,656` base):**
     1. **`Clairvynx`** ♂ Lv47 (snow-lynx Fakemon, **`Psychic / Fairy`** [`2x` weak to Poison, `>86 Spe` & `<138 Spe`]; uses `Calm Mind`, `Psychic`, `Dazzling Gleam`).
     2. `Swoobat` ♀ Lv46 (`Psychic / Flying`, `<138 Spe`; uses `Psychic` + custom priority sound move **`Phat Sound`**).
+  - **`Ace Trainer Vivian` `2F (21, 14)` & `Ace Trainer Filip` `2F (21, 12)` (`Double Battle guarding (21, 13)`, `DEFEATED Turn 8297`, `¥6,696` w/ `Amulet Coin`):**
+    - **`Ace Trainer Vivian` (`2 Pokémon`):** `Starmie` Genderless Lv46 (`Water / Psychic`, `<125 Spe`; uses `Psychic`), **`Goostrike`** ♀ Lv47 (`#103` `Gooslett` evolution, **`Dark / Poison`** [neutral `1x` to Bug & Flying!], `<127 Spe`; uses `Crunch`).
+    - **`Ace Trainer Filip` (`2 Pokémon`):** **`Sharpion`** ♂ Lv47 (`#120` `Scorpel` evolution, **`Bug / Dark`** [weak `2x` to Flying, `<86 Spe`]; uses `Night Slash`), **`Jolet`** ♀ Lv46 (`#216` `Volet` evolution, **`Electric`** [weak `2x` to Ground, `>57 Spe`]; uses `Drill Run`, `Thunderbolt`). *(Note: unlike Singles, 2-turn `Dig` in Doubles pauses between Turn 1 `"dug a hole!"` and Turn 2, skipping `Athena`'s Round 5 command prompt straight to her partner, `Verified Turns 8295–8296`.)*
   - **`Pro Wrestler Bed O'Nails` `2F (29, 43)` (`DEFEATED Turn 8020`, `¥1,656` w/ `Amulet Coin`):**
     1. **`Urchoxi`** ♂ Lv47 (spiky iron-barbed urchin Fakemon, **`Poison / Steel`** [neutral `1x` to Water, weak `2x` to Fire; slower than `55 Spe`; uses `Flash Cannon`])
     2. `Glalie` ♂ Lv46 (`Ice`; uses `Freeze-Dry`, `Protect`)
