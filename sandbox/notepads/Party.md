@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv49 `Stalkern`, Verified Turn 8290 — skipped `Petal Blizz.` Lv47 & `Sunny Day` Lv42):** HP 127/127 | Atk 63 | Def 77 | SpA 105 | SpD 95 | Spe 70
+- **Stats (Lv50 `Stalkern`, Verified Turn 8613 — skipped `Petal Blizz.` Lv47 & `Sunny Day` Lv42):** HP 130/130 | Atk 65 | Def 78 | SpA 108 | SpD 97 | Spe 72
 - **Current Moves (FULL 4 SLOTS — `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
