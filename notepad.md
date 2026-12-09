@@ -1624,9 +1624,9 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv51 `Explobra`, Verified Turn 8543 — skipped `Explosion` Lv49 & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 151/151 | Atk 97 | Def 104 | SpA 147 | SpD 106 | Spe 140
-- **Current Moves (FULL 4 SLOTS — `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
-  - `Flame Burst` (Fire, Special, **70 BP** STAB, 100% Acc, 15 PP — splashes `1/16` HP strictly onto adjacent **opposing** Pokémon in Doubles [never hits ally, Verified Turn 6099!]; learned Lv28 on Turn 3535 over `Incinerate`!)
+- **Stats (Lv52 `Explobra`, Verified Turn 8720 — skipped `Explosion` Lv49 & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 154/154 | Atk 99 | Def 106 | SpA 150 | SpD 108 | Spe 143
+- **Current Moves (FULL 4 SLOTS — `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+  - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
   - `Acid Spray` (Poison, Special, 40 BP STAB, 100% Acc, 20 PP — **100% chance to harshly lower foe Sp. Def (`-2`), doubling follow-up Special damage!** Learned Lv22 on Turn 1911 over `Flame Wheel`!)
