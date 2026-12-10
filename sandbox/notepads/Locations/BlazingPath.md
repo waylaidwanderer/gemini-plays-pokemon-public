@@ -48,3 +48,14 @@
 
 ## Items
 - **`TM50 Overheat`** — Yellow PokéBall in NE cliff alcove **`(53, 5)`** (collected T11501; north of teal T-pipe / east of silver ramp `(50, 11..12)`). Verified T11559!
+
+## Geothermal Command Room `(14, 5)` — Gym #7 (`Leader Piper`) — CLEARED!
+- **Story (T11573–T11584, T11669–T11673):** Rescued Chief Engineer **Piper** at `(18, 6)` -> `(14, 5)`. Piper confirmed the tunnel collapse had to be deliberate; **Monty** beat her earlier and stormed off angry despite winning. She asks Astra to find Monty and hold him accountable.
+- **Battle vs `Leader Piper` (DEFEATED 1st try, T11585–T11668, 6v6 Singles, `0 / 4` items used, 2 faints [`Caspian` 10% Aqua Tail miss, `Ares` Magma Storm], **`+₽8,250`** w/ `Amulet Coin` [`₽5,500 * 1.5`] -> wallet **`₽17,460`**):**
+  1. `Magnezone Lv. 51` (copper variant, `Light Screen`) — `Shellie` `Earth Power` x2 KO.
+  2. `Rotom-Heat Lv. 55` (`White Herb`, `Overheat`, `Double Team`) — switched in on `Ares` `Crunch` (-Def popped `White Herb`!); `Shellie` resisted `Overheat` x2, `Recover`ed to full, KO'd w/ `Surf` through `+2` evasion (`1,037` EXP).
+  3. `Neurtilus ♀ Lv. 54` (`Levitate`, `Night Shade`, `Recover` [verified **5 base PP**, exhausted T11614–T11619!], slower than `Shellie` `70` Spe; `2x` weak to Water, `1x` neutral to Rock & Bug!) — `Shellie` burned all 5 `Recover`s & both of Piper's `Hyper Potion`s; `Caspian` activated `Amulet Coin`, hit `Aqua Tail` + `Torrent` `Aqua Jet` KO (`1,280` EXP). *(UI note: `Night Shade` red flash temporarily tints yellow HP bars slightly greenish mid-animation — verify HP color on settled menu frames.)*
+  4. `Fumonster ♂ Lv. 54` (`Sootling` evo, `Overheat`, regular `PSN` move, `Smokescreen`, faster than `Shellie` `70` Spe; weak to Ground) — dodged 10% `Aqua Tail` miss to KO `Caspian`; `Shellie` 2HKO'd w/ `Earth Power` (`925` EXP).
+  5. `Barbotite ♂ Lv. 53` (volcano fakemon, `Eruption`, `Power Gem`, `Magma Storm` [Gen 6+ **1/8** residual dmg!], slower than `Shellie` `70` Spe; weak to Ground) — `Shellie` outsped & chunked 88% w/ `Earth Power` before `Eruption`; `Orpheus` finished untouched w/ `Dig` (`1,370` EXP -> quad level-up: `Shellie -> 54`, `Orpheus -> 51` [declined `Defog`], `Electra -> 50`, `Vulcan -> 48`!).
+  6. `Jolet ♀ Lv. 53` (black/yellow spiky Electric echidna, `Supersonic`, faster than `Orpheus` `90` Spe; weak to Ground) — `Orpheus` (`0x` Electric/Ground) hit `Dig` (~88%) + `Hyper Voice` KO (`1,173` EXP).
+- **Rewards (T11670–T11673):** **`Industry Badge`** (Badge #7 / 8!), **`TM24 Volt Switch`** (reusable), **`Breaker Box`** decoration, & **Gym Leader Piper PokéNav** registration!
