@@ -137,6 +137,7 @@
 - `Locations/CharnushkaStop.md`: High-altitude geothermal/research station past Barbed Cave — **Baba's Cottage `(17, 8)`** (free tea/bed heal + PC `(5, 7)`!), **Charnushka Labs `(19, 17)`** (`HM04 Strength`, `TM47 Tri Attack`, `White Herb`, Automated Mart); town hit by tremor-induced power outage trapping lead tech / Gym Leader #7 (**Piper**) in the power station.
 - `Locations/BlazingPath.md`: Volcanic lava cavern north of Charnushka Stop (`(10, 5)` <-> `(9, 49)`) — Strength boulder puzzles & cliff-wall power breakers unlocking the generator facility / **Piper**.
 - `Locations/ApocryphalBastion.md`: Stenvard's ruined summit castle reached via `Route 2 (34, 13)` -> deep `Webbed Woods` & `Waterfall Gorge`; `Net Ball`, `TM45 Psych Up`, `Dusk Stone`, `Elixir`, optional side/`Rock Climb` loot, and `Boss Druddighul ♂ Lv. 60` victory log.
+- `Locations/Route19.md`: Volcanic soot-snow trail & Yellowstone prismatic springs west of `Charnushka Stop`, plus secret north **Volcano Satellite Station** (free **`Fire Stone`**!), `Iron`, `Full Heal`, defeated trainers, and alpine trunk junction.
 
 
 <hr>
@@ -1134,6 +1135,37 @@
 - **`(10, 50)` — `BARBED CAVE`:** Main pass north (east terrace ends at `(19, 53)` `Escape Rope`, and `(15, 48..51)` requires `Rock Climb`). Signpost `(9, 51)` warns: *"The Barbed Cave is dangerous and condemned. The cave floor is unstable and prone to fall-throughs. ...Despite the ominous warning, the sign is covered in graffiti from Trainers."*
 - **`(15, 48..51)`:** Unclimbed **`Rock Climb`** vertical cliff wall east of Barbed Cave entrance.
 - **Route 17 Exact Fast Path (`(33, 0)` <-> Barbed Cave `(10, 50)`):** `(33, 1)` -> `Up x 2` -> `Route 17 (13, 89)` -> `Up x 4` -> `(13, 85)` -> `Left x 3` -> `(10, 85)` -> `Up x 14` (stairs `(9..10, 74..75)`) -> `(10, 71)` -> `Right x 2` -> `(12, 71)` -> `Up x 3` -> `(12, 68)` -> `Right x 1` -> `(13, 68)` -> `Up x 2` -> `(13, 66)` -> `Right x 5` -> `(18, 66)` -> `Up x 4` (stairs `(18..19, 64)`) -> `(18, 62)` -> `Left x 6` -> `(12, 62)` -> `Up x 1` -> `(12, 61)` -> `Left x 2` -> `(10, 61)` -> `Up x 4` (dodges Sleet `(11, 58)`) -> `(10, 57)` -> `Right x 1` -> `(11, 57)` -> `Up x 6` -> `(11, 51)` -> `Left x 1, Up x 1` -> **`Barbed Cave 1F (9, 46)`**! *(Remember to use batched `press_buttons` outdoors due to snowfall frame pacing; note `(16..17, 71)` Berry trees ARE actually accessible from the east `(20, 68 -> 20, 72)` ledge above!)*
+
+
+<hr>
+
+<h1><code>Locations/Route19</code></h1>
+
+# Route 19 (Soot-Snow Trail / Prismatic Springs) & Charnushka Volcano Satellite Station
+
+## Overview & Access
+- **East Entrance:** `Charnushka Stop (2, 18)` (west blast gate unlocked after restoring power / beating Leader Piper) -> seamless entry onto volcanic ash east half (`x=104, y=9..11`).
+- **West Exit:** Transitions through geothermal **Yellowstone-style Prismatic Springs** (`x=60..48`) and frozen alpine pine tundra (`x=31..0`) -> seamless entry onto north-south alpine trunk road (`(46, 29)`).
+- **Major Cutscene (T11720–T11729):** First visit showed **Monty** (new blonde/visor look) with Champion **Stenvard** referencing the **Golden Fleece**.
+
+## Charnushka Volcano Satellite Station (Secret North Side-Area — CLEARED!)
+- **Entrance:** Solve the Strength boulder puzzle north of `Route 19 (74..76, 8)` (push `(74, 8)` `Up` twice to `(74, 6)`, step to `(75, 7)`, push `(75, 6)` `Up` past `(75, 5)`, slip up `x=76`) -> seamless transition north to `(10, 40)`. *(Note: Boulders reset when crossing back south; slow vertical metal staircases are fastest on foot via `hold Up/Down` or `Bicycle` under the cyan glass bridges.)*
+- **Summit Caldera (`y=5..13`):**
+  - Central dark-dais welder `(16, 9)` rewards Astra for clearing Piper's cave collapse with a **FREE `Fire Stone`** (**collected T12016** -> evolved **`Vulcan` `Growlithe` -> `Arcanine ♂ Lv. 48`** right atop the caldera on **T12019**!).
+  - Rim welder `(17, 5)` gazes at the mile-wide magma lake (flavor dialogue).
+
+## Items Collected & Uncollected
+- [x] **`Fire Stone`** — **FREE gift** from central caldera welder `(16, 9)` atop the Charnushka Volcano Satellite Station (T12016).
+- [x] **`Iron`** — East half west edge `(14, 12)` south of the 4 Berry trees (T12072).
+- [x] **`Full Heal`** — West half `(72, 5)` directly west of the south-jump 1-way ledge `(76..77, 5)` (T12077).
+- [ ] Optional PokéBall `(49, 5)` (east half) behind `Rock Smash` rock `(45, 5)` and two remaining scientists (`(42, 7)` & `(43, 6)`).
+- [ ] Optional vertical west-jump plateau (`(26, 7..8)` in alpine section) & orange **Payphone** at `(11, 10)` near west junction.
+
+## Trainers
+- [x] **Pro Wrestler Pyroclast** (originally `(38, 15)`, walked to `(36, 12)` pinch point — defeated T12048, `+₽1,836` w/ Amulet Coin, **PokéNav registered!** Hot-line hint: `468-5282` = `HOT-LAVA`): `Sootling ♀ Lv. 48`, `Barbotite ♂ Lv. 52` (`Drought`, `Lava Plume`), `Draclobba ♀ Lv. 51` (Dragon/Fighting — weak to Fairy `Play Rough`!). *(Note: Route north past `(35, 6)` cleanly bypasses the `(36, 12)` pinch point.)*
+- [x] **Scientist Kobe** `(39, 7)` (defeated T12068, `+₽2,940` w/ Amulet Coin): `Koffing ♂ Lv. 50` (`Destiny Bond`, `Explosion`!), `Magneton Lv. 49`.
+- [x] **Ninja Boy Haydn** `(62, 7)` (west half ash grass — defeated T12096, `+₽1,248` w/ Amulet Coin): `Vibrava ♂ Lv. 50` (`Uproar`), `Koffing ♂ Lv. 49` (`Destiny Bond`, `Explosion` — dodged w/ `Orpheus` `Dig`!), `Kabukin ♀ Lv. 52` (`PhantomForce`, weak to `Air Slash`).
+- [ ] Skipped optional trainers: elder `(66, 11)`, scientists `(42, 7)` & `(43, 6)`, climber `(24, 8)`, beanie NPC `(57, 12)` beside southern prismatic spring, spinning green-sunglasses trainer `(38, 8)`.
 
 
 <hr>
