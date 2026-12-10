@@ -12,3 +12,6 @@
 - **Main Ascent (`Verified Turns 9447–9469`):** Step east from ground flowers `(36, 44)` directly onto the marble rampart `(37, 44) -> (37, 43)`, walk west along the elevated `y = 42..43` catwalk (`passing behind foreground pillar `(32, 41..45)`) to the 3-column central marble staircase `(28..30, 42..40)`, and step north off `y = 38` (`or (17, 36) -> (17, 35)`) directly onto the **Upper Bastion Courtyard Lawn `y = 35..37`** (`y = 38` is flush with `y = 37`!).
 - **Optional SW Treasure Tunnel (`Doorway (12, 37) <-> Interior (2, 39)`, `Verified Turns 9457–9468`):**
   - `(1, 26)` has no west exit (sunlight is from an overhead roof gap); walk `(1, 39..27) -> (7, 26) -> Right` to emerge into enclosed secret alcove `(14, 24)` containing Blue-Capped Item Ball **`(15, 25)` = `1x Dusk Stone`** (`collected Turn 9466`).
+
+## Wild Encounters (`Verified Turn 9470` — Spawns Across Exterior Stone/Grass Grounds Without Tall Grass!)
+- **`Midust`** (`Lv46` ♂, dust-mite Fakemon — encountered at `(17, 34)` on Turn 9470).

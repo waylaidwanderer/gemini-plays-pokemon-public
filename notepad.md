@@ -63,6 +63,9 @@
 - **Optional SW Treasure Tunnel (`Doorway (12, 37) <-> Interior (2, 39)`, `Verified Turns 9457–9468`):**
   - `(1, 26)` has no west exit (sunlight is from an overhead roof gap); walk `(1, 39..27) -> (7, 26) -> Right` to emerge into enclosed secret alcove `(14, 24)` containing Blue-Capped Item Ball **`(15, 25)` = `1x Dusk Stone`** (`collected Turn 9466`).
 
+## Wild Encounters (`Verified Turn 9470` — Spawns Across Exterior Stone/Grass Grounds Without Tall Grass!)
+- **`Midust`** (`Lv46` ♂, dust-mite Fakemon — encountered at `(17, 34)` on Turn 9470).
+
 
 <hr>
 
