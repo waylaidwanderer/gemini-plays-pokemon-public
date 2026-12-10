@@ -17,7 +17,7 @@
   - **Eastern, 5th-Tier, & 6th-Tier Citadel Ramparts (`Verified Turns 9538–9548`):** Walk north `(41, 22..13)`, cross rubble ramp `(39, 13) -> (38, 13) -> (38, 12)` onto the 5th-tier northern rampart `(37..19, 11)`, climb final `/` rubble ramp `(19, 9) -> Right -> (20, 8) -> Right -> (21, 7) -> (22, 7)` onto the 6th-tier terrace, and walk east `(22..34, 7)` into **Citadel Doorway `(34, 6)`**.
 - **Summit Citadel Interior (`Doorway (34, 6) -> (20, 39)`, `Verified Turns 9549–9555`, also spawns wild Pokémon!):**
   - **Main North Hall:** `(20, 39) -> (20, 27)` leads to a 3-column north staircase `(19..21, 23)`.
-  - **East Side Wing:** `(20, 27) -> (37, 27)` leads to eastern chamber with Item Ball `(37, 30)` and north staircase `(36..37, 23..24)`.
+  - **East Side Wing:** `(20, 27) -> (37, 27)` leads to eastern chamber with Item Ball **`(37, 30)` = `1x Revive`** (`collected Turn 9557`) and north staircase `(36..37, 23..24)`.
 - **Optional SW Treasure Tunnel (`Doorway (12, 37) <-> Interior (2, 39)`, `Verified Turns 9457–9468`):**
   - `(1, 26)` has no west exit (sunlight is from an overhead roof gap); walk `(1, 39..27) -> (7, 26) -> Right` to emerge into enclosed secret alcove `(14, 24)` containing Blue-Capped Item Ball **`(15, 25)` = `1x Dusk Stone`** (`collected Turn 9466`).
 
