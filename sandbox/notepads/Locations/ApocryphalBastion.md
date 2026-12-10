@@ -29,6 +29,12 @@
   3. North to `(36, 24)` → climbed **NE diagonal marble stairs** `(36, 24) → (41, 22)` → north to `(41, 13)`.
   4. Climbed **diagonal white rubble ramp** up-left `(41, 13) → (28, 11)` → west along knight-statue parapet to `(18, 11)` *(saw optional item ball at **`(13, 10)`** on west ridge!)*.
   5. Stepped `Up x 2` to `(18, 9)` → climbed **top diagonal rubble ramp** up-right `(18, 9) → (28, 7)` → east to **Summit Keep Archway `(34, 6)`** → entered **Grand Colonnade Hall `(20, 39)`** (turn 11870)!
+- **Grand Colonnade Hall → Upper Battlements (Map 2):**
+  1. Straight north `(20, 39) → (20, 14)` → sunlit knight hall west to `(5, 13)` → climbed interior switchback stairs `(5, 12) → (0, 10) → (0, 8) → (13, 5)` → entered balcony doorway **`(9, 1) → Upper Battlements (12, 71)`** (turn 11875).
+  2. North along west wall `(9, 67) → (9, 55)` → descended diagonal stairs **`(9, 55) → (14, 58)`** (`Max Repel` #3 active T11879, `1` remaining).
+  3. North to `(17, 55)` → down mossy stairs `(17, 60)` → right/up `(23, 58) → (30, 58)` *(optional item ball spotted east on lawn at `(36, 58)`)* → north `(29, 46)` → west `(20, 48)` → descended diagonal stairs `(20, 48) → (13, 50)`: **`Elixir`** at **`(12, 50)`** (collected T11885!).
+  4. Climbed NW diagonal marble stairs at `(11, 43)` heading up-right.
+
 
 
 
