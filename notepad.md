@@ -461,11 +461,14 @@
   - **`White Herb`** — collected from **Dr. Rosen `(36, 20)`** (T11301).
   - Dr. Magnusson `(38, 20)` (rhetorical Lava Cookie joke, no item).
 
-## Post-Power Callbacks Checklist
-- [ ] **Charnushka Labs Fossil Reviving Room** `(11..19, 12..17)`
-- [ ] **Charnushka Labs NE Server Room** `(24, 12)` — chase/catch bizarre Pokémon!
-- [ ] **Locked smart-houses** `(8, 16)` and `(24, 21)`
-- [ ] **West exit blast gate** `x=3, y=15..22`
+## Post-Power Callbacks Checklist (Power restored T11668 after defeating Leader Piper!)
+- [x] **Charnushka Labs Lobby `(16, 33)`** — checked T11694; **Willow** already departed ahead after Monty.
+- [x] **Charnushka Labs Fossil Reviving Room `(11..19, 12..17)`** — checked T11696–T11700; **ONLINE!** Green-coat operator `(13, 16)` revives any Pokémon fossil brought to him (no free fossil gifted).
+- [x] **Charnushka Labs NE Server Room `(24, 12)`** — scouted T11701–T11707; all server aisles clear with no static sprite, **confirmed `Max Repel` ticks down inside Charnushka Labs** (wore off at T11706 — bizarre Pokémon [`Rotom`/`Porygon`] is an optional wild/repel-blocked encounter in the server room).
+- [x] **East Smart-House `(24, 21)`** — unlocked & cleared T11708–T11714! **Seated green-glasses bro `(9, 8)` gifted `Scope Lens`!** (Awesome high-crit combo with `Caspian`'s `Copper Slash` for the League!)
+- [x] **West Smart-House `(8, 16)`** — unlocked & cleared T11715–T11718! Battery smart-door scientist `(9, 10)` & Flame Body partner `(6, 9)` comedy dialogue (no item).
+- [x] **Baba's Cottage `(17, 8)`** — special post-power tea dialogue + free full heal verified T11681–T11689!
+- [ ] **West exit blast gate** `x=3, y=15..22` — heading through now!
 
 
 <hr>
