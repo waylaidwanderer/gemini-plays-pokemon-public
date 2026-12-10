@@ -240,8 +240,10 @@
   - Going north (T11377): Push `B2 (9, 27) -> (8, 27)`, push `B1 (10, 26) -> (11, 26)` -> exit north through `(10, 24)`.
   - Going south (T11404–T11405): Push `B1 (10, 26)` down 3x to `(10, 29)` -> step `Left` at `(10, 28)` -> `(9, 31)`. (Each Strength push takes 2 direction taps: 1st moves boulder, 2nd steps onto vacated tile.)
 - **Strength Puzzle #2 (`x=24..27, y=24..28`):** **1-push solve (T11413–T11414)!** Walk around south to `(25, 28)`, push `B7 (26, 28) -> (27, 28)`, then walk `(26,28)->(26,26)->(27,26)->(27,25)->(28,25)->(28,24)->(31,24)`. *(Watch subtle brown twin-pebble rocks, e.g. `(27,24)`, `(27,27)`, `(28,23)`.)*
-- **Power Breaker #1 (NW lava ledge):** **`(21, 13)`** — **FLIPPED ON (T11398)!** Piper hologram radio call triggered (*"Well, keep going, dag-nabbit! I've been down here for hours!"*). Opened Central Teal Blast Gate #1 `(16..18, 29..30)`.
-- **Power Breaker #2 (NE boulder room):** Spotted at **`(43, 17)`** behind `B1 (43, 19)` & `B2 (44, 20)` (T11417–T11420; blocked by ridge `x=42..43` from the west). **Plan once inside east room:** from `(43, 20)` push `B2 (44, 20) -> (45, 20)`, go to `(44, 19)`, push `B1 (43, 19) -> (42, 19)`, step up to `(43, 18)`!
+- **Power Breaker #1 (NW lower lava ledge):** **`(21, 13)`** — **FLIPPED ON (T11398)!** Piper hologram radio call triggered (*"Well, keep going, dag-nabbit! I've been down here for hours!"*). Opened Central Teal Blast Gate #1 `(16..18, 29..30)`.
+- **Power Breaker #2 (NW upper rim above Emil):** **`(8, 8)`** — **FLIPPED ON (T11471)!** (`"Electricity is flowing again. The path opened up somewhere!"` — unlocked Gate #2 or #3!)
+- **Power Breaker #3 (NE boulder room):** Spotted at **`(43, 17)`** behind `B1 (43, 19)` & `B2 (44, 20)` (T11417–T11420; blocked by ridge `x=42..43` from the west). **Plan once inside east room:** from `(43, 20)` push `B2 (44, 20) -> (45, 20)`, go to `(44, 19)`, push `B1 (43, 19) -> (42, 19)`, step up to `(43, 18)`!
+- **Glowing Teal Sliding Doorway (NW summit cliff):** Spotted at **`(14, 5)`** directly north of Breaker #2's ridge (likely Geothermal Power Plant entrance — reachable heading west from `(26, 6..8)`!).
 - **Active Trainers Noted:**
   - Rotating Welder at **`(33, 21)`** (slipped past along `y=22` on T11415).
   - Visored Trainer at **`(47, 28)`** facing Left (seen east of Blast Gate #2).
