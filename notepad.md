@@ -1115,6 +1115,12 @@
     - *"Monty and I are cut from the same cloth. His veins run hot with a strength scarce among young men in this age. He is strong, and will be stronger. This is what he has decided... what was decided for him far before his birth."*
     - *"He cleft the ashen earth of the mountain with his raw strength alone. If you make him... He will cut you down, too. Think carefully before you follow the footsteps he marks on this road. The path he forges with the **Golden Fleece**... it is his alone to conquer."*
   - After `???` walks west, `Willow` deduces `???` convinced `Monty` to cause the earthquake and realizes **`Fabrizia`** (`4th Gym Leader & Museum Curator in North Edelweiss City`) might recognize the folklore artifact (**"Golden Fleece"**) from her museum work. `Willow` uses **`Fly`** (`"...I'll meet you at the Museum. ...Be safe, OK?"`) to fly directly to the **North Edelweiss Museum of the Arts `(22, 56)`**!
+- **Follow-Up Briefing at North Edelweiss Museum of the Arts (`(22, 56)`, `Turns 9349–9387`):**
+  -*(Regional `Fly` Map Note: From `Route 18`, `North Edelweiss` is `-6 Left, +8 Down` cells [lands at `(53, 48)` outside the Pokémon Center; `1x A` on a blue `Fly` square flies immediately with zero `Yes/No` prompt].)*
+  - Inside the Museum, `Fabrizia` introduces her father **`Don Luciano`** (`former Athanto Elite Four member!`), who recounts the storybook legend of Athanto's **Golden Fleece Guardian Pokémon**:
+    - Long ago, when Athanto was a single landmass, a guardian Pokémon with a golden fleece carved the hills as a sanctuary. When an ancient human kingdom exploited Athanto's forests and culled thousands of Pokémon for its armies, the enraged guardian razed their cities, slew the royal family in high court, and roared so fiercely it fractured Athanto down the middle (filling the divide with the Bay of Athanto), shedding its tattered golden coat to reveal the snarling horned beast within before ascending **`Mt. Thunder` ("Peak of Kings")**.
+  - After sending `Fabrizia` out of earshot, `Luciano` reveals that the giant white-maned elder mentoring `Monty` is **`Stenvard`, the Champion of Athanto**, who preys on ambitious young Trainers to mold them into brutal successors (discarding those who fail) and uses the **`Golden Fleece`** to exert control over Athanto's real guardian Pokémon!
+  - `Luciano` directs `Iris` and `Willow` to **Stenvard's Castle / old training grounds** tucked deep within **`Webbed Woods` off `Route 2`** (`via Secret Webbed Woods Sub-Map (8, 30)`!), warning them to steer clear of `Stenvard` himself. `Willow` heads straight for **`Route 2 / Secret Webbed Woods`** (`advising Iris to stock supplies and rest up for "the long haul"`).
 
 
 <hr>
@@ -1177,7 +1183,7 @@
 - **Entrance Warp `(10, 45)`:** Returns to Route 2 eastern cliff `(35, 13)`.
 - **Paved Fork at `(20, 35)`:**
   - **East Branch:** Leads to `(26, 36) -> (31, 30)`, northern tall grass `(30, 20)..(33, 25)`, and south-east flower-tuft corridor `(32, 35)..(32, 49)`.
-  - **West Branch (`y=35` -> `(10, 35) -> (8, 31)`):** Ends at a **Cuttable Bush at `(8, 30)`** (`"This bush looks like it can be cut down!"`, Verified Turn 241) blocking access to the upper-west pond area (`x <= 24, y <= 29`, which exits via one-way ledge `(25, 27)-(25, 29)`). Return here once HM/TM **Cut** is unlocked!
+  - **West Branch (`y=35` -> `(10, 35) -> (8, 31)`):** Ends at a **Cuttable Bush at `(8, 30)`** (`"This bush looks like it can be cut down!"`, Verified Turn 241) blocking access to the upper-west pond area (`x <= 24, y <= 29`, which exits via one-way ledge `(25, 27)-(25, 29)`). **MAJOR STORY TARGET (`Unlocked Turn 9380`):** `Don Luciano` revealed at the North Edelweiss Museum that **Champion `Stenvard`'s Castle / Training Grounds** (`where Monty and Stenvard went with the Golden Fleece!`) is tucked deep within this hidden **`Webbed Woods` branch off `Route 2`**!
 - **Items & Trees Verified:**
   - `(32, 30)`: **Apricorn Tree** — yielded **1x Ylw. Apricorn** (Turn 219).
   - `(23, 31)`: **1x Awakening** item ball (Turn 220).
