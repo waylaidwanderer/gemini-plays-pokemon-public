@@ -246,7 +246,8 @@
 - **Power Breaker #1 (NW lower lava ledge):** **`(21, 13)`** — **FLIPPED ON (T11398)!** Piper hologram radio call triggered (*"Well, keep going, dag-nabbit! I've been down here for hours!"*). Opened Central Teal Blast Gate #1 `(16..18, 29..30)`.
 - **Power Breaker #2 (NW upper rim above Emil):** **`(8, 8)`** — **FLIPPED ON (T11471)!** (`"Electricity is flowing again. The path opened up somewhere!"` — unlocked Gate #2 or #3!)
 - **Power Breaker #3 (NE boulder room):** **`(43, 17)`** — **FLIPPED ON (T11488)!** 5-push 1st-try solve from `(45, 27)`: `(44,27)->(44,26)->push A(45,26) Right->(45,25)->push D(45,24) Up x2 to (45,22)->(44,23)->(44,21)->(43,21)->(43,20)->push E(44,20) Right to (45,20)->(44,19)->push F(43,19) Left to (42,19)->(43,18)`! *(Note `(43, 22)` corner is blocked; cut via `(44, 21) -> (43, 21)`.)* Opens **Teal Blast Gate #3 `(32..34, 13..14)`**!
-- **Power Breaker #4 (NE double-battle plateau above Leroy & Oliver):** **`(40, 8)`** — **FLIPPED ON (T11542)!** (`"Electricity is flowing again. The path opened up somewhere!"` — all 4 breakers flipped! Should now unlock **Teal Blast Gate #3 `(32..34, 13..14)`**!)
+- **Power Breaker #4 (NE double-battle plateau above Leroy & Oliver):** **`(40, 8)`** — **FLIPPED ON (T11542)!** (`"Electricity is flowing again. The path opened up somewhere!"` — Piper's 4th radio log plays; **ALL 4 breakers flipped!** Unlocks **Teal Blast Gate #3 `(32..34, 13..14)`**!)
+- **Glowing Teal Sliding Doorway (NW summit cliff):** Spotted at **`(14, 5)`** directly north of Breaker #2's ridge (likely Geothermal Power Plant entrance hosting Piper).
 - **Active Trainers Noted:**
   - Rotating Welder at **`(33, 21)`** (slipped past along `y=22` on T11415).
   - Visored Trainer at **`(47, 28)`** facing Left (seen east of Blast Gate #2).
