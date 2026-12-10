@@ -25,7 +25,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -342,6 +342,7 @@
   - **`Magcargo`** (`#042` Lava Pokémon, **`Fire / Rock`**, `2'07"`, `121.3 lbs.`, Lv46; caught ♀ **`Caldera`** on Turns 8513–8526; uses `Amnesia`, `Shell Smash`).
   - **`Monsmoke`** (`#240` Gila Pokémon, **`Poison`**, `1'08"`, `14.1 lbs.`, Lv40; caught ♀ **`Fumarole`** on Turns 8564–8573; uses `Dig`).
   - **`Boldore`** (`#131`, `Rock`, Lv44 — encountered on Turn 8972; pre-evo `Geode — Roggenrola` already caught).
+  - **`Darumaka`** (`#246` Zen Charm Pokémon, **`Fire`**, `2'00"`, `82.7 lbs.`, Lv42; caught ♂ **`Agni`** on Turns 9021–9030).
 - **Entrance & South Boulder Puzzle Geometry (`(7..18, 18..58)`, `Verified Turns 8476–8564`):**
   - Lava-bordered geothermal tunnel; southern lava shore `(7..14, 50..58)` is empty, while northern 2-column white 3-rung ramps at `(11..12, 48..49)` and `(11..12, 42)` climb north on foot.
   - **`HM04 Strength` Mechanics (`Verified Turns 8508–8511, 8552, & 8666–8667`):** Pressing `A` once on a `Strength` boulder triggers the instant field-move banner (`zero Yes/No prompt`) + 1 text box (`"Limulus's Strength made it possible to move boulders around!"`), requiring ~2.9s to finish printing (`use ["A", "sleep 3200", "B", "sleep 600"]` for 1-batch activation; `"sleep 2500"` drops `"B"`). Pushing a boulder slides it 1 tile while keeping the player on their current tile (`insert "sleep 800" before stepping onto the vacated tile`). Once activated, `Strength` **persists across wild/trainer battles and camera scrolling** for the entire map visit, whereas boulders scrolled off-screen reset to their home positions (`Verified Turn 8552`).
