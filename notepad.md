@@ -25,7 +25,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -75,6 +75,7 @@
 - **`Midust`** (`#286` Dust Pokémon, **`Bug / Ground`**, `0'08"`, `0.2 lbs.`, `Lv46` ♂ — caught **`Acarus`** in a `Net Ball` after `Sleep Powder` at `(17, 38)` on Turns 9470–9483; uses `Powder`).
 - **`Kurstraw`** (`#284` Pushpin Pokémon, **`Ghost`**, `1'04"`, `1.1 lbs.`, `Lv46` ♀ — caught **`Brigitte`** in an `Ultra Ball` after `Thunder Wave` + `Leech Seed` on Turns 9487–9502; uses Dark-type-adding move, `Psychic`, `Substitute` [`Substitute` does not block PokéBalls]).
 - **`Joustorn`** (`Lv43` ♂, Steel-type armored jousting-horn Fakemon — spotted Turn 9508; knows `Iron Head` + a **50%-HP self-recoil/crash move** [`Steel Beam` or `High Jump Kick` that KO'd itself from ~22% HP while dealing 0 damage to `Electra` on Turn 9517! **Capture Note:** Keep `Joustorn` above 50% HP and use `Psyche`'s `Sleep Powder`!]).
+- **`Fysover`** (`#292` Legionnaire Pokémon, **`Ghost / Fighting`**, `2'04"`, `23.6 lbs.`, `Lv42` ♂ — caught **`Leonidas`** in a `PokéBall` after `Signal Beam` inside Summit Citadel Hall on Turns 9558–9569; uses `Force Palm`).
 
 
 <hr>
@@ -1858,6 +1859,7 @@
 - **Fenrir — Wolfman (♂, Lv36, `#263` Hunter Pokémon):** **`Ice`** (`2'00"`, `44.5 lbs.`, placed in `Box 2` — Spaceworld '97 beta line evolving into `Warwolf`; caught on `Route 17 (11, 84)` on Turns 9090–9101; observed move: `Ice Fang`).
 - **Acarus — Midust (♂, Lv46, `#286` Dust Pokémon):** **`Bug / Ground`** (`0'08"`, `0.2 lbs.`, placed in `Box 2` — Original dust-mite Fakemon; PokéDex: *"Dust is this Pokémon's primary source of food and protection. It's often found in abandoned buildings, rolling up any dust it can find to place onto itself."*; caught first ball at full HP in a `Net Ball` after `Sleep Powder` at `Apocryphal Bastion (17, 34)` on Turns 9470–9483; observed move: `Powder`).
 - **Brigitte — Kurstraw (♀, Lv46, `#284` Pushpin Pokémon):** **`Ghost`** (`1'04"`, `1.1 lbs.`, rose-pink straw-doll variant, placed in `Box 2` — Spaceworld '97 beta cursed effigy Pokémon; PokéDex: *"While research into the species suggests that attacking Kurstraw brings no harm to the assailant, older Trainers across Athanto will often refuse to battle one."*; caught in an `Ultra Ball` after `Thunder Wave` + `Leech Seed` [`Substitute` did NOT block PokéBalls!] at `Apocryphal Bastion` 4th-tier rampart on Turns 9487–9502; observed moves: Dark-type-adding move [`"Dark type was added to Electra..."`], `Psychic`, `Substitute`).
+- **Leonidas — Fysover (♂, Lv42, `#292` Legionnaire Pokémon):** **`Ghost / Fighting`** (`2'04"`, `23.6 lbs.`, placed in `Box 2` — Original bronze-helmed spectral hoplite/legionnaire Fakemon; PokéDex: *"Its battle has long since ended. Fysover wanders the earth in search of new purpose for its spectral return to existence in this world."*; caught first ball in a `PokéBall` after `Signal Beam` inside `Apocryphal Bastion` Summit Citadel Hall `(37, 25)` on Turns 9558–9569; observed move: `Force Palm`).
 
 
 
