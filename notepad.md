@@ -165,8 +165,14 @@
   - Central grand front stairs **`(29..30, 40..42)`** → upper marble parapet `y=38`. Walk west to **`(11, 38)`** (another **`Rock Climb` strip** off to the left at `(8, 36..39)`).
   - **Crumbled Entrance Doorway `(12, 37)`** → interior corridor `(2, 39) → (7, 26)` → exterior alcove `(14, 24)`: **`Dusk Stone`** at **`(15, 25)`** (collected T11848! Dead end behind fallen pillars `(14, 27)` & `(15, 28)`).
 - **KEY TERRAIN RULE (T11854–T11856):** **Wide diagonal white rubble piles** (e.g. east `(38..39, 36..38)` AND west `(14..15, 36..38)`!) are **WALKABLE diagonal ramps**! Only narrow **1-tile vertical pebble tracks** are `Rock Climb` cliffs! Stone/ruin floor tiles trigger wild encounters (observed **`Joustorn ♀ Lv. 43`** T11854 — `Max Repel` #2 active T11856, `2` remaining).
-- **East Rampart `(40, 36)`:** Climbed up via east rubble ramp from `y=38`; diagonal stairs also lead down-east at `(44+, 34+)`.
-  - *(Remember to also check **West Rampart** up diagonal rubble ramp `(14..15, 36..38)` if east loops or has side loot!)*
+- **East Rampart `(40, 36)` → Summit Keep:**
+  1. Climbed east diagonal rubble ramp `(38..39, 36..38)` → `(40, 36)`.
+  2. Walked north to `(43, 32)` → descended **east diagonal marble stairs** `(43, 32) → (52, 36)` → north to `(52, 30)` → west around east pillar along `y=29` into lower lawn `(34, 29)`.
+     - *(Uncollected optional central pedestal **Gold TM Ball** at **`(29, 28)`** inside sunken square — check how to enter via West Rampart later!)*
+  3. North to `(36, 24)` → climbed **NE diagonal marble stairs** `(36, 24) → (41, 22)` → north to `(41, 13)`.
+  4. Climbed **diagonal white rubble ramp** up-left `(41, 13) → (28, 11)` → west along knight-statue parapet to `(18, 11)` *(saw optional item ball at **`(13, 10)`** on west ridge!)*.
+  5. Stepped `Up x 2` to `(18, 9)` → climbed **top diagonal rubble ramp** up-right `(18, 9) → (28, 7)` → east to **Summit Keep Archway `(34, 6)`** → entered **Grand Colonnade Hall `(20, 39)`** (turn 11870)!
+
 
 
 
