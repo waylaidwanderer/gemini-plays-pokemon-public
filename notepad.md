@@ -90,7 +90,8 @@
 - **HM03 Surf** (Edelweiss Labs Director, 3F, turn 8256 — immediately usable outside battle with Renaissance Badge! Points across channel to North Athanto -> **Wood Avens** Gym #5!).
 - **Badge #5 — Apothecary Badge** (Wood Avens Gym Leader Rinri, 1st try turn 9223–9229; **`+₽6,000`** w/ Amulet Coin, **`TM09 Magical Leaf`**, **`Alchemy Pot`** decoration, Rinri PokéNav registration; unlocks east road past Route 16 `(59, 22)` -> **`Wormwood Borough`**!). *(Note: overworld poison ticks 1 HP per 4 steps; `Knock Off` restores held items after battle; switching out & back in resets battle move cursor to Slot 1 AND Double Battle target cursor to Right foe, while staying in preserves BOTH move & target cursor — verified T9946–9950; Doubles party menu always defaults cursor to top-left active mon even when switching the Right ally — T9992; Singles party menu uses a **2x3 grid** [TL=Slot1, TR=Slot2, ML=Slot3, MR=Slot4, BL=Slot5, BR=Slot6] where active switches swap into TL — T10048; spread moves like `Hyper Voice` require an extra `A` confirmation in Doubles — T9934; self-target moves like `Roost` execute immediately without a target confirm `A` — T10009.)*
 - **Badge #6 — Showtime Badge** (Cascade Boardwalk Circus Tent Gym Leader **Ariel**, 1st try turn 10430–10500; full 6-mon Lv. 45–48 team, **`+₽7,200`** w/ `Amulet Coin`, **`Tightrope`** decoration, Ariel PokéNav registration — launched north by circus cannon to snowy upper Cascade Pokémon Center `(37, 9)`!).
-- **HM02 Fly** (Received from **Otto** at snowy upper Cascade crash site `(37, 9)`, turn 10518 — left behind by **Ariel**; unlocks fast travel across Athanto!).
+- **HM02 Fly** (Received from **Otto** at snowy upper Cascade crash site `(37, 9)`, turn 10518 — **80 BP, 100% Acc, 10 PP Physical Flying**! Verified T11157–T11183: `Orpheus` is **`Able!`**, all 5 others `Not Able!`; must be taught to `Orpheus` once to register as a permanent field move — wait until near a Move Relearner if keeping `Chatter`).
+- **HM04 Strength** (Received from white-goggles scientist in **Charnushka Stop** north courtyard `(11, 9)`, turn 11203 — clears boulder debris blocking **`Blazing Path`** toward the power station!).
 - **CRITICAL BATTLE & UI MECHANICS (verified T10479, T10915–10922, T10977):** **Only 4 Bag items can be used per battle!** (`"Only 4 items can be used per battle."` — applies to **BOTH trainer battles AND forced wild Boss encounters**!) **Blacking out costs `50%` of your wallet** (verified T10922: lost `₽20,646` of `₽41,292` -> `₽20,646` remaining; NEVER enter suspicious shrines/archways bruised!). Plan `Hyper Potion` / `Revive` usage carefully against Gyms #7–#8, wild Bosses, & the Elite Four! **Amulet Coin = `1.5x`** (verified T10398 & T10498). **Move-learn UI (T10977):** `"X is trying to learn Y. ▼"` takes ONLY **2 `A`s** (`A -> "Delete a move?" -> A -> Move Summary screen`); a 3rd `A` immediately overwrites slot 1 without extra confirmation! Always stop at 2 `A`s to inspect. **Bag UI tips:** (1) When consuming a `x1` Medicine item reduces the pocket to `<= 7` items, the list scrolls up 1 row, shifting `►` 1 row HIGHER (T10915). (2) Overworld `Bag -> Use` remembers the previously targeted Party slot across uses (T10897/T10953); always verify the highlight before confirming! **Gen 7+ X-Items:** `X Sp. Atk` boosts `+2` directly inside the Bag textbox (T10910). **`Max Repel`:** `₽700`, lasts **`300` steps** (T10931–10948).
 
 ## Index of Sub-Notepads
@@ -355,20 +356,46 @@
 ## Overview & Story
 - **Access:** Exit **`Barbed Cave Room 2 (36, 9)`** north archway (unlocked after defeating **`Boss Ferrothorn ♀ Lv. 50`**, turn 11116) -> arrives at **`Charnushka Stop (16, 41)`** (south cave entrance `(16, 40)` returns to Barbed Cave Room 2).
 - **Power Outage & Arrival Cutscene (turns 11121–11135):**
-  - Yellow-hardhat welder guard manually cranked open the **south security blast gate `(18..20, 28..29)`** (stuck due to a power outage).
-  - **Willow** caught up behind us from Barbed Cave. The guard explained: *"Someone around the station used a Pokémon to send tremors into the mountain, shutting down our power supply."* Electronic gates & doors around town are jammed (including the exit gate out of town).
-  - **Gym Leader #7 (`Piper`) Lead:** *"The lead tech at the power station is something like a Gym Leader, yeah... She's stuck in the station with her staff."*
-  - **Willow** suspects **Monty** may have triggered the tremor while seeking someone to train him stronger. She asks Astra to **clear the tunnel so we can talk to the Gym Leader**, while she questions the locals.
+  - Yellow-hardhat welder guard manually cranked open the **south security blast gate `(18..20, 28..29)`** (stuck due to a power outage; stays down/open until power returns).
+  - **Willow** caught up behind us from Barbed Cave. Someone used a Pokémon to send tremors into the mountain (*"from the outside of town"*), shutting down the power supply. Electronic gates & doors around town are jammed (including west exit gate `x=3`).
+  - **Gym Leader #7 (`Piper`) Lead:** Lead tech / Chief Engineer at the power facility is something like a Gym Leader and is stuck inside the generator/station since the chaos broke out.
+  - **Willow** (later inside **Charnushka Labs `(16, 33)`**, no battle) worries **Monty** caused the quake, stays with the science team to track signs of him, and asks Astra to **investigate and clear the tunnel (`Blazing Path`)** toward the generator/Gym Leader.
+- **Note:** Zero mentions of **Rock Climb** or **Fire Stone** anywhere in town (no evolution stones sold). Wait to check post-power callbacks once electricity returns!
 
-## Key Buildings & Landmarks (In Progress)
-- **`(16, 40)`:** South tunnel back to **Barbed Cave Room 2**.
-- **`(18..20, 28..29)`:** South security blast gate (now OPEN; metal signpost `(16, 30)`).
-- **`(17, 8)` — `Baba's Cottage` (FREE HEAL & PC!):** Yellow-thatched manual wooden door cottage (sign `(18, 9)`). Sweet elder **Baba** serves traditional tea and offers a **FREE full rest/heal in her bed `(6..7, 7)`** (turns 11143–11147), plus a **PC at `(5, 7)`**! Lore: *"Baba lived here long before busy-body science team... Big tremor from inside the land's warm heart below. More than only a heartbeat... No, something unfortunate caused such trouble."*
-- **`(19, 17)` — `Charnushka Labs — Research & Development`:** Large central teal sci-fi facility with giant blue golem/spider Pokémon (`(16, 17)`) outside (sign `(21, 17)`). *Not yet entered / check if open.*
-- **`(24, 21)`:** East teal building (green-glasses NPC `(21, 21)` outside). *Not yet entered.*
-- **`(8, 16)`:** West teal building (walking `Up` at `(8, 17)` T11139 didn't enter — check with `A` or likely jammed during outage).
-- **`(10, 5)`:** North teal building doorway above wandering scientist & welder `(8, 10)`. *Not yet checked.*
-- **`x=3`:** Vertical teal gate/fence on west edge of town. *Not yet inspected south/west.*
+## Outdoor Buildings, Doors & Signs (Full Sweep T11155–T11341)
+- **`(16, 40)` — South Cave Exit:** Returns to **Barbed Cave Room 2**.
+- **`(16, 30)` — South Town Sign:** `"- Charnushka Stop - Only Charnushka residents and personnel allowed past this point."`
+- **`(18..20, 28..29)` — South Security Blast Gate:** **OPEN** (welder `(22, 27)`).
+- **`x=3, y=15..22` — West Exit Vertical Blast Gate:** **CLOSED / SOLID** (west exit route & signpost `(-2, 15)` visible beyond — **re-check post-power!**).
+- **`(8, 16)` — West Teal Smart-House:** **LOCKED** electronically — *"The electronic door to this house is locked up tight."* (**Re-check post-power!**)
+- **`(24, 21)` — East Teal Smart-House:** **LOCKED** electronically (**Re-check post-power!**; green-glasses NPC `(21, 21)` jokes about PokéGear smart-doors).
+- **`(17, 8)` — `Baba's Cottage`** *(sign `(18, 9)`: `"The Charnushka Babushka's House"`)*: **OPEN** manual wooden door — **FREE full tea/bed heal** (`(6..7, 7)`) from **Baba** (T11143–11151, verified 100% heal!) + working **PC at `(5, 7)`**!
+- **`(16, 17)` — `Metang`:** Friendly lab guard Pokémon (*"Gararal!"*). Also 3 friendly ambient **`Sootling`** red lava-vent sprites.
+- **North Courtyard (`x=8..15, y=8..10`):**
+  - Wandering white-goggles scientist **gifted `HM04 Strength`** (T11203 at `(11, 9)`) to clear the cave collapse blocking the main generator room!
+  - Pacing welder `(8..10, 10)` reports the Chief Engineer hasn't been seen since the quake.
+- **`(10, 5)` — North Cliff Sliding Door (`MAIN PROGRESSION`):** **OPEN!** Enters **`Blazing Path (9, 50)`** (volcanic/lava cavern leading toward the generator/power station).
+- **`(19, 17)` — `Charnushka Labs — Research & Development`** *(sign `(21, 17)`)*: **OPEN!** Seamless single-floor interior (exit mat `(20, 38)` -> `(19, 18)`).
+
+## Inside Charnushka Labs `(19, 17)`
+- **Lobby `(11..28, 33..38)`:** Receptionist `(20, 34)` & **Willow `(16, 33)`** (story dialogue only, no battle).
+- **Lobby East Alcove `(25..28, 30..32)`:**
+  - **Automated Mart `(26, 30)`** *(Buy & Sell)*: `PokéBall ₽200`, `Great Ball ₽600`, `Ultra Ball ₽1,200`, `Repeat Ball ₽1,000`, `Super Potion ₽700`, `Hyper Potion ₽1,500`, `Revive ₽2,000`, `Full Heal ₽800`, `Escape Rope ₽550`, `Max Repel ₽700` (300 steps).
+  - Maintenance Man `(27, 30)` (pranked breakroom soda machine).
+- **West Chemistry Lab `(1..6, 20..35)`:** 3 scientists (lore: `Ravond` has Pickup; northern Athanto `Shellos` match East Sinnoh), **Rotom Engineer `(5, 22)`**, and **Rotom appliance storage locker `(1, 21)`** (changes Rotom forms).
+- **North-Center Fossil Reviving Room `(11..19, 12..17)`:** **Offline** until main power returns (**re-check post-power!**).
+- **North-East Server Room `(x>=23, y<=11)` (`OPTIONAL SIDEQUEST`):** Scientists `(25, 13)` & `(23, 11)` ask Astra to chase out a **"bizarre Pokémon"** loose inside the server-rack maze (strongly hints at **Rotom/Porygon** — bring PokéBalls when checking!).
+- **East Breakroom `(30..38, 17..24)`:**
+  - **Green Vending Machine `(31, 17)`:** `Fresh Water ₽500`, `Sarsaparilla ₽700`, `Lemonade ₽900`.
+  - **`TM47 Tri Attack`** — collected from scientist at **`(33, 20)`** (T11297).
+  - **`White Herb`** — collected from **Dr. Rosen `(36, 20)`** (T11301).
+  - Dr. Magnusson `(38, 20)` (rhetorical Lava Cookie joke, no item).
+
+## Post-Power Callbacks Checklist
+- [ ] **Charnushka Labs Fossil Reviving Room** `(11..19, 12..17)`
+- [ ] **Charnushka Labs NE Server Room** `(24, 12)` — chase/catch bizarre Pokémon!
+- [ ] **Locked smart-houses** `(8, 16)` and `(24, 21)`
+- [ ] **West exit blast gate** `x=3, y=15..22`
 
 
 <hr>
