@@ -47,4 +47,4 @@
   - **`Neurtilus ♀ Lv. 46`** (brain-in-nautilus fakemon; **`Levitate`**, `Zen Headbutt`, `Power Trick`) — `Electra` `Signal Beam` + `Caspian` `Iron Head` x2 KO.
 
 ## Items
-- **`TM50`** — Yellow PokéBall in NE cliff alcove **`(53, 5)`** (collected T11501; north of teal T-pipe / east of silver ramp `(50, 11..12)`). *(Verify exact move name in Bag TMs & HMs pocket.)*
+- **`TM50 Overheat`** — Yellow PokéBall in NE cliff alcove **`(53, 5)`** (collected T11501; north of teal T-pipe / east of silver ramp `(50, 11..12)`). Verified T11559!
