@@ -25,7 +25,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -235,6 +235,7 @@
 - **Wild Encounters (`Snowy Tall Grass`):**
   - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
   - **`Hviskinne`** (`#260` Fabric Tear Pokémon, **`Normal / Ghost`**, Lv38; caught ♀ **`Huldra`** at `(19, 57)` on Turns 7596–7614; uses `Hex`, `Double Team`)
+  - **`Wolfman`** (`#263` Hunter Pokémon, **`Ice`**, `2'00"`, `44.5 lbs.`, Lv36, Spaceworld '97 beta line evolving into `Warwolf`; caught ♂ **`Fenrir`** at `(11, 84)` on Turns 9090–9101; uses `Ice Fang`)
 - **Features & Trainers:** Falling snow, snowy tall grass (`(9..14, 83..86)+`), and fast-sliding Snowboarder/Skier trainers patrolling vertical snow lanes (**Badge #7 Soft Level Cap `>= Lv52`**, `Verified Turn 8541` with `Lv51 Athena` conscious still yielding `"Everybody got their fair share!"`; note also that `"<X> is trying to learn <Move>. ▼"` ignores `B` and requires `1x A` to jump directly to `"Delete a move to make room for <Move>? > Yes / No"`, where `B -> A -> A` cleanly skips learning, `Verified Turns 8535–8537`):
   - **`Boarder Kleen` `(18, 79)` (`DEFEATED Turn 7545`, `¥1,890` w/ `Amulet Coin`):** `Albongo` ♂ Lv42 (`Ice / Normal`, `Icicle Crash` + move SE vs `Water/Fighting`), `Incuram` ♀ Lv45 (`Fighting`, `Protect`/`Detect`, `Aura Sphere`), `Snorunt` ♂ Lv47 (`Ice`, `Protect`).
   - **`Skier Karla` `(9, 71)` (`DEFEATED Turn 7569`, `¥2,160` w/ `Amulet Coin`):** `Lumitorto` ♂ Lv43 (igloo-shelled tortoise Fakemon, weak `2x+` to Fighting, slower than `52 Spe` `Limulus`; custom Ability **`Igloo`** [retracts into snow igloo form upon taking damage]; uses **`Freeze-Dry`** [`2x` SE vs `Water/Fighting`]), `Ursaring` ♀ Lv45 (`Normal`, Ability **`Quick Feet`**; `Rest`, `Snore`, `Slash`).
