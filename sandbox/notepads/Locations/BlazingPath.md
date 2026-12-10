@@ -14,10 +14,12 @@
 - **Locked Central Teal Blast Gate:** `(16..18, 29..30)` — awaiting breaker resets.
 - **Strength Puzzle #1 (overhead teal pipe `(6..13, 27..28)`):**
   - **Solved T11377:** Push `B2 (9, 27) -> (8, 27)`, push `B1 (10, 26) -> (11, 26)` -> exit north through `(10, 24)`.
-- **Power Breaker #1 (NW lava ledge):** **`(21, 13)`** (red T-handle lever on north cliff wall, spotted T11380–T11381) — *PENDING FLIP (after beating Welder `(15, 16)`).*
+- **Power Breaker #1 (NW lava ledge):** **`(21, 13)`** — **FLIPPED ON (T11398)!** (`"Electricity is flowing again. The path opened up somewhere!"` — red lever drops down, likely unlocks central teal blast gate `(16..18, 29..30)`!)
 
 ## Trainers
-- **Welder at `(15, 16)`** (initially faces Right along `y=16`, lava ledge east of Puzzle #1): Battle started T11381 (in progress).
+- **Engineer Carl `(15, 16)`** (DEFEATED T11381–T11395, 0 items, **`+₽2,208`** w/ Amulet Coin -> wallet **`₽12,534`**):
+  - `Magneton Lv. 47` (no `Magnet Pull`; Electric move + `Tri Attack`) — swept by `Shellie` (`Surf` + `Earth Power`).
+  - `Boruketel ♀ Lv. 46` (steam boar fakemon; weak to Ground!) — OHKO'd by `Shellie` `Earth Power` (`Shellie -> Lv. 51`!).
 
 ## Items
 - *(None collected yet — watch carefully for TMs / PokéBalls / potential free `Fire Stone`.)*
