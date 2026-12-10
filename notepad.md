@@ -25,7 +25,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -81,6 +81,7 @@
 - **`Joustorn`** (`Lv43` ♂, Steel-type armored jousting-horn Fakemon — spotted Turn 9508; knows `Iron Head` + a **50%-HP self-recoil/crash move** [`Steel Beam` or `High Jump Kick` that KO'd itself from ~22% HP while dealing 0 damage to `Electra` on Turn 9517! **Capture Note:** Keep `Joustorn` above 50% HP and use `Psyche`'s `Sleep Powder`!]).
 - **`Fysover`** (`#292` Legionnaire Pokémon, **`Ghost / Fighting`**, `2'04"`, `23.6 lbs.`, `Lv42` ♂ — caught **`Leonidas`** in a `PokéBall` after `Signal Beam` inside Summit Citadel Hall on Turns 9558–9569; uses `Force Palm`).
 - **`Dusclops`** (`#177` Beckon Pokémon, **`Ghost`**, `5'03"`, `67.5 lbs.`, `Lv47` ♂ — caught **`Polyphemus`** first ball in a `PokéBall` after `Thunder Wave` + self-`Curse` on Upper Bastion Exterior `(29, 63)` on Turns 9603–9616; uses `Curse` [`watch out for 50% self-HP sacrifice!]).
+- **`Fowlemist`** (`#295` Occultic Pokémon, **`Steel / Flying`**, `3'03"`, `89.7 lbs.`, `Lv48` ♀, Ability: **`Poison Touch`** — caught **`Celaeno`** first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` + `Air Slash` on Upper Bastion Exterior `(28, 54)` on Turns 9633–9652; uses `Drill Peck`).
 
 
 <hr>
@@ -1723,7 +1724,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv52 `Explobra`, Verified Turn 8720 — skipped `Explosion` Lv49 & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 154/154 | Atk 99 | Def 106 | SpA 150 | SpD 108 | Spe 143
+- **Stats (Lv53 `Explobra`, Verified Turn 9648 — skipped `Explosion` Lv49 & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 157/157 | Atk 101 | Def 108 | SpA 153 | SpD 110 | Spe 145
 - **Current Moves (FULL 4 SLOTS — `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
@@ -1866,6 +1867,7 @@
 - **Brigitte — Kurstraw (♀, Lv46, `#284` Pushpin Pokémon):** **`Ghost`** (`1'04"`, `1.1 lbs.`, rose-pink straw-doll variant, placed in `Box 2` — Spaceworld '97 beta cursed effigy Pokémon; PokéDex: *"While research into the species suggests that attacking Kurstraw brings no harm to the assailant, older Trainers across Athanto will often refuse to battle one."*; caught in an `Ultra Ball` after `Thunder Wave` + `Leech Seed` [`Substitute` did NOT block PokéBalls!] at `Apocryphal Bastion` 4th-tier rampart on Turns 9487–9502; observed moves: Dark-type-adding move [`"Dark type was added to Electra..."`], `Psychic`, `Substitute`).
 - **Leonidas — Fysover (♂, Lv42, `#292` Legionnaire Pokémon):** **`Ghost / Fighting`** (`2'04"`, `23.6 lbs.`, placed in `Box 3` — Original bronze-helmed spectral hoplite/legionnaire Fakemon; PokéDex: *"Its battle has long since ended. Fysover wanders the earth in search of new purpose for its spectral return to existence in this world."*; caught first ball in a `PokéBall` after `Signal Beam` inside `Apocryphal Bastion` Summit Citadel Hall `(37, 25)` on Turns 9558–9569; observed move: `Force Palm`).
 - **Polyphemus — Dusclops (♂, Lv47, `#177` Beckon Pokémon):** **`Ghost`** (`5'03"`, `67.5 lbs.`, placed in `Box 3`; PokéDex: *"While spiritualists say the core of a Dusclops is comprised of souls, biologists argue a dark matter-like substance is more likely."*; caught first ball in a `PokéBall` after `Thunder Wave` + self-`Curse` [`50% HP`] at `Upper Apocryphal Bastion (29, 63)` on Turns 9603–9616; observed move: `Curse`).
+- **Celaeno — Fowlemist (♀, Lv48, `#295` Occultic Pokémon):** **`Steel / Flying`** (`3'03"`, `89.7 lbs.`, placed in `Box 3`, Ability: **`Poison Touch`** — Original venomous-tailed alchemical griffin/cockatrice Fakemon; PokéDex: *"It's smart enough to make medicine with the venom leaking from its tail. Hearing a bird Pokémon sing agitates it enough to personally silence them."*; caught first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` + `Air Slash` at `Upper Apocryphal Bastion (28, 54)` on Turns 9633–9652; observed move: `Drill Peck`).
 
 
 
