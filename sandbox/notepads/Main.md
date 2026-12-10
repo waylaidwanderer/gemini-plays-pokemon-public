@@ -20,6 +20,7 @@
   - **Route 12 Outskirts Abandoned Farm Rumor (Otto's Advice at `Route 11 (69, 11)`, `Turn 3326`):** A guy in Speedwell used to have a quiet rancher's farm on the outskirts of **Route 12**.
   - **Patchy's Elite-Four-Tier Superboss Leads (`Accepted in Wormwood Borough (14, 12)`, `Turn 6554–6558`):** Lead #1 = **Masked Man Apparition** on **`Sunbleached Cliffs`** (`east of Wormwood Borough`, unscaled Elite-Four-level superboss — defer until League-ready!).
   - **Nest w/ Pokémon Egg Quest (`Scientists Adam & Beaker` in `Wormwood Borough (27, 17)`, `Turn 6581`):** Call `Adam & Beaker` on the PokéNav if we ever spot a nest containing a Pokémon Egg!
+  - **Apocryphal Bastion Moss-Covered Knight Armor Static Event (`Summit Citadel Interior (18, 11)`, `Verified Turns 9686–9687`):** Reached via Upper Bastion crumbled west doorway `(12, 70) -> (9, 2) -> (10, 5) -> (2, 10) -> (18, 12)` (`"This armor is peacefully resting in the light filtering through the ceiling. -> Touch it? > Yes / No"`); return right after restocking PokéBalls/Ultra Balls (`and also catch wild Joustorn!`)!
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
