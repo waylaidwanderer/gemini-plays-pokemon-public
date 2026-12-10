@@ -1183,7 +1183,7 @@
 - **Entrance Warp `(10, 45)`:** Returns to Route 2 eastern cliff `(35, 13)`. *(Exact route from `(10, 45)` to `(20, 35)` fork: `(10, 45) -> (14, 45..48) -> (21, 48..42) -> (20, 42..35)`, `Verified Turns 9395–9398`; Regional `Fly` Map note: from `North Edelweiss`, `Catsear City` is `-5 Left, +2 Down` cells, landing at `Catsear City (29, 18)`, `Verified Turn 9390`.)*
 - **Paved Fork at `(20, 35)`:**
   - **East Branch:** Leads to `(26, 36) -> (31, 30)`, northern tall grass `(30, 20)..(33, 25)`, and south-east flower-tuft corridor `(32, 35)..(32, 49)`.
-  - **West Branch (`y=35` -> `(10, 35) -> (8, 31)`):** **Cuttable Bush at `(8, 30)` (`CUT Turn 9406`!)** opens into tall-grass corridor `(7, 27) -> (15, 27)` (`northwest grove (7..12, 20..24) is a closed pocket`) and the carved-stone **`Surf` Lake / Castle Moat `(16..24, 23..24+)`** (`enter water from open bay `(16..17, 25) -> Up` onto `(16..17, 24)` or `(23..24, 25) -> Up`; `(18..22, 24)` is a stone parapet lip; exits via one-way ledge `(25, 27)-(25, 29)`). **MAJOR STORY TARGET (`Unlocked Turn 9380`):** `Don Luciano` revealed at the North Edelweiss Museum that **Champion `Stenvard`'s Castle / Training Grounds** (`where Monty and Stenvard went with the Golden Fleece!`) is tucked deep within this hidden **`Webbed Woods` branch off `Route 2`**!
+  - **West Branch (`y=35` -> `(10, 35) -> (8, 31)`):** **Cuttable Bush at `(8, 30)` (`CUT Turn 9406`!)** opens into tall-grass corridor `(7, 27) -> (16, 27..25)` (`northwest grove (7..12, 20..24) is a closed pocket`), `Surf` across carved-stone Castle Moat `(16, 24..21) -> (20, 21) -> Up` onto `(20, 20..11) -> (30, 11) -> Right` into **Deep Webbed Woods / Stenvard's Castle Grounds `(7, 58)`** (`Verified Turn 9412`).
 - **Items & Trees Verified:**
   - `(32, 30)`: **Apricorn Tree** — yielded **1x Ylw. Apricorn** (Turn 219).
   - `(23, 31)`: **1x Awakening** item ball (Turn 220).
@@ -1191,6 +1191,15 @@
   - `(31, 49)` (down south-east flower-tuft corridor `x=32, y=35..49`): **1x PokéBall** (Turn 239).
 - **Wild Encounters (`(30, 20)..(33, 25)` tall grass):**
   - **Joltik** (`Bug / Electric`, Lv3 — encountered at `(31, 22)` on Turn 223).
+
+## Deep Webbed Woods / Stenvard's Castle Grounds (Entered via Secret Webbed Woods `(30, 11) -> Right`)
+- **West Entrance `(7, 58)`:** Connects back to Secret Webbed Woods `(30, 11)` (`Verified Turn 9412`).
+- **Route to Upper Castle Lake & Castle Island (`Verified Turns 9412–9423`):**
+  - Walk `(7, 58) -> (12, 58)`, `Surf` across lower moat `(13, 58) -> (19, 58..57) -> Right` onto `(20, 57..58) -> (25, 58)`.
+  - Climb 2-tile rail/ramp `(25, 56..55)` (`use "sleep 600" after landing on (25, 54)`).
+  - Ascend wide stone stairs `(22..23, 38..39)` (bypassing lower Waterfall `(18..19, 38..40)`) to `(22, 34)`, then `Surf` north across Upper Castle Lake `(22, 33..30) -> (16, 30..24)` (beside upper Waterfall `(13..15, 20..23)` and Castle Island `(18..20, 25..27)` -> diagonal `/` stone stairs `(21..22, 23..26)`).
+- **Items Found:**
+  - `(27, 44)` (east side of middle terrace): **1x Net Ball** (`collected Turn 9420`).
 
 
 
