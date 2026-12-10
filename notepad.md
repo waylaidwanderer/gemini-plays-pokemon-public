@@ -209,8 +209,8 @@
 
 # Route 17 & Charnushka Stop
 
-## Snowy Route 17 / Charnushka Outskirts (`Circus Cannon Landing Site (37, 9)`, `Arrived Turn 7467`)
-- **Arrival & Story (`Turns 7467–7473`):** Launched alongside Rival **`Willow`** from Ring Leader `Ariel`'s Circus Cannon in Cascade City, landing at `(37, 9)` just west of the **Combined Pokémon Center & Mart `(43, 9)`**.
+## Snowy Upper Cascade City / Route 17 Base (`Circus Cannon Landing Site (37, 9)` & `Fly` Landing `(43, 10)`, `Arrived Turn 7467`, `Mapped Turns 9103–9113`)
+- **Arrival, `Fly` Destination, & Geography (`Turns 7467–7473 & 9103–9113`):** Launched alongside Rival **`Willow`** from Ring Leader `Ariel`'s Circus Cannon in Cascade City, landing at `(37, 9)` just west of the **Combined Pokémon Center & Mart `(43, 9)`**. Verified on `Turns 9106–9113` that this snowy ridge is the northern upper tier (`y = 0..26`) of **`Cascade City`** (`above Cascade Waterfall (39..43, 13..28)`): **`Fly -> Cascade City` lands directly at `(43, 10)`** outside the Combined Pokémon Center & Mart! River `(48..49, 6..14)` east of `(43, 9)` is blocked from `Surf` by rocks `(46..47, 13..14)`, while diagonal `/` stairs `(36, 16) -> (35, 17)`, westward one-way jump ledge `(30, 17..19)`, and diagonal `/` stairs `(24, 19) -> (16, 25)` lead one-way down to Lower `Cascade City`'s park return ledge `(12..15, 27)`. Also verified on `Turn 9111` (`opening the Fly map from Cascade City`) that **`Charnushka Stop` IS ALREADY AN ACTIVE BLUE `FLY` SQUARE** (`its blue square was merely occluded by Iris's player head sprite when viewing the Fly map inside Charnushka Stop`)!
   - `Willow` walks north up the snowy road `(34, 8..0)` toward **`Charnushka Stop`** (*"I need some time to think... and to walk off this concussion. I'll see you in Charnushka Stop."*).
   - **`Otto`** approaches at `(37, 8)`, hands Iris **`HM02 Fly`** (`left at the crash site by Ariel`, `Verified Turn 7473`), and heads inside the Pokémon Center `(43, 9)` to warm up with coffee.
 - **Signpost `(40, 9)` (`Turn 7474`):** *"Icy terrain ahead! Take all precautions and stock up on supplies at the..."*
