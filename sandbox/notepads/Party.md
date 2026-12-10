@@ -24,8 +24,8 @@
   - **Weaknesses:** Flying, Grass, Electric, Psychic, Fairy
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
-- **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Limulus` on Turn 7493 while `Electra` keeps `Magnet`; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv50 `Xiphoshell`, Verified Turn 8677 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 134/134 | Atk 135 | Def 154 | SpA 86 | SpD 95 | Spe 60
+- **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
+- **Stats (Lv51 `Xiphoshell`, ~90% to Lv52; Lv50 Verified Turn 8677 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 136/136 (Lv51) | Lv50: Atk 135 | Def 154 | SpA 86 | SpD 95 | Spe 60
 - **Current Moves (`Surf` [`Turn 5723`] & `Strength` [`Turn 8392`] permanently unlocked in Party field sub-menu; `Knock Off` [Lv30, relearnable at Move Relearner once Charnushka Stop power is restored!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Strength` (Normal, Physical, **80 BP**, 100% Acc, 15 PP — **pushes boulders in the overworld + strong 100%-acc neutral Physical coverage off `129 Atk`!** Taught via `HM04` over `Knock Off` on Turn 8392!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -39,9 +39,9 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv50 `Serenight`, Verified Turn 8620 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 144/144 | Atk 65 | Def 94 | SpA 129 | SpD 92 | Spe 99
-- **Current Moves (FULL 4 SLOTS — `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
-  - `Struggle Bug` (Bug, Special, **50 BP** STAB + `Silver Powder`, 100% Acc, 20 PP — spread move in Doubles; damages & lowers foe Sp. Atk `-1`)
+- **Stats (Lv52 `Serenight`, leveled up Turns 9203 & 9274; Lv50 Verified Turn 8620 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 149/149 (Lv52) | Lv51 Spe 101 | Lv50: Atk 65 | Def 94 | SpA 129 | SpD 92 | Spe 99
+- **Current Moves (FULL 4 SLOTS — `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
+  - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
   - `Bug Buzz` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv38 on Turn 6104 over `Signal Beam`!)
   - `Psybeam` (Psychic, Special, **65 BP** STAB, 100% Acc, 20 PP — 10% Confusion; learned Lv27 on Turn 3447 over `Confusion`!)
@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv51 `Stalkern`, Verified Turn 8724 — skipped `Petal Blizz.` Lv47 & `Sunny Day` Lv42):** HP 132/132 | Atk 66 | Def 79 | SpA 110 | SpD 98 | Spe 73
+- **Stats (Lv52 `Stalkern`, leveled up Turn 9269 [skipped `Solar Beam`]; Lv51 Verified Turn 8724 — skipped `Petal Blizz.` Lv47 & `Sunny Day` Lv42):** HP 134/134 (Lv52) | Lv51: Atk 66 | Def 79 | SpA 110 | SpD 98 | Spe 73
 - **Current Moves (FULL 4 SLOTS — `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
@@ -64,8 +64,8 @@
 - **Type:** `Bug / Electric` (Verified Turn 231 PokéDex & Turn 235 Summary)
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
-- **Held Item:** `Magnet` (`+20%` Electric-type move power; swapped over `Amulet Coin` on Turn 7319 for 6th Gym Leader `Ariel`!)
-- **Stats (Lv51 `Galvantula`, Verified Turn 8731 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 143/143 | Atk 95 | Def 79 | SpA 114 | SpD 83 | Spe 133
+- **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Electra` on Turn 9177; `Magnet` stored in `Battle Items`)
+- **Stats (Lv52 `Galvantula`, leveled up Turn 9266; Lv51 Verified Turn 8731 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 146/146 (Lv52) | Lv51: Atk 95 | Def 79 | SpA 114 | SpD 83 | Spe 133
 - **Current Moves (FULL 4 SLOTS — `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv52 `Acolith`, Verified Turn 8678 — skipped `Defog` Lv51 & `Curse` Lv45):** HP 165/165 | Atk 81 | Def 111 | SpA 105 | SpD 115 | Spe 90
+- **Stats (Lv53 `Acolith`, leveled up Turn 9254 [skipped `Skull Bash`]; Lv52 Verified Turn 8678 — skipped `Defog` Lv51 & `Curse` Lv45):** HP 168/168 (Lv53) | Lv52: Atk 81 | Def 111 | SpA 105 | SpD 115 | Spe 90
 - **Current Moves (FULL 4 SLOTS — `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `99 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
