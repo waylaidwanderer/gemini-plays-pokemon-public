@@ -29,6 +29,11 @@
 - **Engineer Carl `(15, 16)`** (DEFEATED T11381–T11395, 0 items, **`+₽2,208`** w/ Amulet Coin -> wallet **`₽12,534`**):
   - `Magneton Lv. 47` (no `Magnet Pull`; Electric move + `Tri Attack`) — swept by `Shellie` (`Surf` + `Earth Power`).
   - `Boruketel ♀ Lv. 46` (steam boar fakemon; weak to Ground!) — OHKO'd by `Shellie` `Earth Power` (`Shellie -> Lv. 51`!).
+- **Engineer Emil `(10..13, 10)` patrolling NW upper rim** (DEFEATED T11433–T11470, 0 items, **5 level-ups:** `Shellie -> 52`, `Orpheus -> 50`, `Ares -> 49`, `Electra -> 48`, `Vulcan -> 47`!):
+  - `Donphan ♂ Lv. 46` (`Earthquake`, `Sturdy`?, priority move/crit) — `Orpheus` free EQ switch + `Chatter` confuse, `Caspian` `Aqua Tail` KO.
+  - **`Magnevox Lv. 47`** (custom satellite/speaker Magneton evo; **`Magnet Pull`** traps Steel-types like `Caspian`!! Knows `Parabolic Charge` [Electric drain] — **DO NOT lead `Caspian` vs Piper!!** OHKO'd by 4x `Shellie` `Earth Power`, so NOT `Levitate`!).
+  - `Magneton Lv. 48` (`Sturdy`, `Tri Attack`) — `Shellie` `Earth Power` + `Surf`.
+  - `Probopass ♂ Lv. 47` (`Magnet Rise`!) — `Shellie` outsped, healed free w/ `Recover`, 2HKO'd w/ `Surf`!
 
 ## Items
 - *(None collected yet — watch carefully for TMs / PokéBalls / potential free `Fire Stone`.)*
