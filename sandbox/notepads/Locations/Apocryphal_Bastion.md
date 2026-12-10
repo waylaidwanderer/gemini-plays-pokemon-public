@@ -5,4 +5,8 @@
 - **Story Context (`Verified Turn 9380`):** According to `Don Luciano` at the `North Edelweiss Museum`, this ruined castle is Champion **`Stenvard`**'s old training stronghold where `Monty` and `Stenvard` retreated with the **`Golden Fleece`**, and where `Willow` headed ahead of us.
 
 ## Layout, Landmarks, Trainers, & Items
-- **Southwest Approach `(7, 52) -> East`:** Crumbled white castle flagstones & purple wildflowers beginning around `(12..14, 50..53)`.
+- **Southwest Approach `(7, 52) -> East`:** Crumbled white castle flagstones & wildflowers (`pink/white`, `purple`, & `blue` flowers are all walkable) along `y = 47..52` past marble columns `(26, 46)`, `(32, 46)`, and broken pillars `(21, 47)`, `(38, 47)`.
+- **Uncollected / HM-Gated Spots:**
+  - **Blue-Capped Item Ball at `(12, 45)`:** Visible west of decorative rock `(13, 45)` and outer bastion wall `(14..19, 44..46)` (`spotted Turn 9442` — check upper rampart west branch!).
+  - **`Rock Climb` Wall at `(41, 38..39)` (`Verified Turn 9451`):** Reached via eastern diagonal `/` marble staircase `(37, 43) -> (38, 42) -> (39, 41) -> (40, 41)` (`note: (38, 44)` is a solid handrail, so step up to `(37, 43)` before climbing). Interacting with the narrow white rubble trail `(41, 39)` prints `"The cliff is steep. A Pokémon may be able to climb it."`
+- **Main Ascent:** Central vertical marble staircase `(30, 44) -> (30, 43..40)` (`entered from `y = 47 -> (30, 47..40)` below marble column `(32, 46)`).
