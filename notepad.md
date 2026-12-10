@@ -261,7 +261,7 @@
   - `Probopass ♂ Lv. 47` (`Magnet Rise`!) — `Shellie` outsped, healed free w/ `Recover`, 2HKO'd w/ `Surf`!
 
 ## Items
-- *(None collected yet — watch carefully for TMs / PokéBalls / potential free `Fire Stone`.)*
+- **`TM50`** — Yellow PokéBall in NE cliff alcove **`(53, 5)`** (collected T11501; north of teal T-pipe / east of silver ramp `(50, 11..12)`). *(Verify exact move name in Bag TMs & HMs pocket.)*
 
 
 <hr>
