@@ -468,7 +468,7 @@
 - [x] **East Smart-House `(24, 21)`** — unlocked & cleared T11708–T11714! **Seated green-glasses bro `(9, 8)` gifted `Scope Lens`!** (Awesome high-crit combo with `Caspian`'s `Copper Slash` for the League!)
 - [x] **West Smart-House `(8, 16)`** — unlocked & cleared T11715–T11718! Battery smart-door scientist `(9, 10)` & Flame Body partner `(6, 9)` comedy dialogue (no item).
 - [x] **Baba's Cottage `(17, 8)`** — special post-power tea dialogue + free full heal verified T11681–T11689!
-- [ ] **West exit blast gate** `x=3, y=15..22` — heading through now!
+- [x] **West exit blast gate** `x=3, y=15..22` — **OPEN post-power!** Crossed west on T11718 into the next route.
 
 
 <hr>
