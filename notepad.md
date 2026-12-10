@@ -139,6 +139,30 @@
 
 <hr>
 
+<h1><code>Locations/ApocryphalBastion</code></h1>
+
+# Apocryphal Bastion (Deep Webbed Woods)
+
+## Route to Reach (Verified T11796–T11834)
+1. **Fly to `Catsear City`**, head north to **`Route 2`**, climb east stairs `(22, 17)`, enter secret forest warp **`Route 2 (34, 13) → Webbed Woods Deep (10, 45)`**. *(Note: bring `Cut` & `Surf`!)*
+2. Inside **Webbed Woods Deep (Map 2)**: East/north through `(21, 43)` → `(20, 34)` → west to `(10, 35)` → north to `(8, 31)` → **`Cut` tree `(8, 30)`** → north to `(7, 21)` → east/south to `(11, 26)` → east to pond `(16..24, 21..24)` → **`Surf` north across `(21, 24) → (21, 20)`** → north to `(20, 10)` → east warp **`(30, 10) → Waterfall Gorge (7, 57)`**.
+   - *(Uncollected optional side item in Webbed Woods Deep: item ball `(23, 31)` behind 1-way ledge `(22..24, 29)` south of the pond; also east side `x=25+` past `(20, 34)`.)*
+3. Inside **Webbed Woods Waterfall Gorge (Map 3 — wild `Arakrab Lv. 43`!)**:
+   - **`Surf` north** from `(12, 57)` up to waterfall base `(16, 52)` → land east `(19, 53)` → climb diagonal stairs `(20..21, 52..54)` → `(25, 51)`.
+     - *(Checked south stairs `(25, 55)` down to lone rock `(21, 57)`: nothing visible/received.)*
+   - Head north through tall grass (`Max Repel` active T11822, `3` remaining!): **`Net Ball`** at **`(27, 44)`** (tucked in tall grass, collected T11823!).
+   - Climb north stairs `(22..23, 38)` to upper lake shore `(22, 34)`.
+   - **`Surf` east** to `(29, 33)` alcove: **`TM45 Psych Up`** at **`(30, 33)`** (collected T11826!).
+   - **`Surf` west & north** to `(17, 24)` *(west bank `(11, 23..25)` unchecked)*.
+   - Climb double diagonal mossy stairs east `(21..22, 24..26)` & `(24..25, 22..24)` → `(27, 22)` → north to `(27, 13)` → back down to `(24, 16)` → climb diagonal stairs up-left `(22..23, 14..16)` → `(18, 14)`.
+   - **`Surf` west** across high waterfall pool to `(10, 14)` → climb summit stairs `(9..10, 10)` → `(10, 5)` → **`Surf` east** along `y=5` river → warp **`(30, 5) → Apocryphal Bastion (7, 52)`**!
+
+## Layout & Progress
+- Arrived **`(7, 52)`** on turn 11834 (all 6 party Pokémon **100% HP**; `Caspian` `Aqua Tail 9/10`; `Vulcan` equipped w/ **`Scope Lens`**; `Max Repel` active ~210 steps left).
+
+
+<hr>
+
 <h1><code>Locations/BarbedCave</code></h1>
 
 # Barbed Cave (North Route 17)
