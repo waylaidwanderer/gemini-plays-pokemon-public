@@ -158,7 +158,13 @@
    - **`Surf` west** across high waterfall pool to `(10, 14)` → climb summit stairs `(9..10, 10)` → `(10, 5)` → **`Surf` east** along `y=5` river → warp **`(30, 5) → Apocryphal Bastion (7, 52)`**!
 
 ## Layout & Progress
-- Arrived **`(7, 52)`** on turn 11834 (all 6 party Pokémon **100% HP**; `Caspian` `Aqua Tail 9/10`; `Vulcan` equipped w/ **`Scope Lens`**; `Max Repel` active ~210 steps left).
+- Arrived **`(7, 52)`** on turn 11834 (all 6 party Pokémon **100% HP**; `Caspian` `Aqua Tail 9/10`; `Vulcan` equipped w/ **`Scope Lens`**; `Max Repel` active ~130 steps left).
+- **Exterior South Facade:**
+  - Broken wall gap `(20, 44)` → knight statue alcove `(20..25, 42)` (no interaction on statue `(23, 41)`).
+  - East diagonal stairs `(38..39, 41..43)` → terrace `(40..43, 40)` blocked by white **`Rock Climb` cliff** at **`(41, 38..39)`** (*"The cliff is steep. A Pokémon may be able to climb it."*).
+  - Central grand front stairs **`(29..30, 40..42)`** → upper marble parapet `y=38`. Walk west to **`(11, 38)`** (another **`Rock Climb` strip** off to the left at `(8, 36..39)`).
+  - **Crumbled Entrance Doorway `(12, 37)`** → warps into **Apocryphal Bastion Interior `(2, 39)`** (turn 11844).
+
 
 
 <hr>
