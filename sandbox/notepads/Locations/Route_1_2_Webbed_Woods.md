@@ -51,10 +51,10 @@
   - **South Exit to Catsear City:** Paved road continues south from `(17, 18)` down stairs `(17, 32)-(18, 32)` -> west along `y=34` to `(13, 34)` -> south along `x=13..14` through `(13, 44)`, seamlessly transitioning into **Catsear City `(18, 0)`** (Turn 253).
 
 ## Secret Webbed Woods Sub-Map (Entered via Route 2 `(35, 13)`)
-- **Entrance Warp `(10, 45)`:** Returns to Route 2 eastern cliff `(35, 13)`.
+- **Entrance Warp `(10, 45)`:** Returns to Route 2 eastern cliff `(35, 13)`. *(Exact route from `(10, 45)` to `(20, 35)` fork: `(10, 45) -> (14, 45..48) -> (21, 48..42) -> (20, 42..35)`, `Verified Turns 9395–9398`; Regional `Fly` Map note: from `North Edelweiss`, `Catsear City` is `-5 Left, +2 Down` cells, landing at `Catsear City (29, 18)`, `Verified Turn 9390`.)*
 - **Paved Fork at `(20, 35)`:**
   - **East Branch:** Leads to `(26, 36) -> (31, 30)`, northern tall grass `(30, 20)..(33, 25)`, and south-east flower-tuft corridor `(32, 35)..(32, 49)`.
-  - **West Branch (`y=35` -> `(10, 35) -> (8, 31)`):** Ends at a **Cuttable Bush at `(8, 30)`** (`"This bush looks like it can be cut down!"`, Verified Turn 241) blocking access to the upper-west pond area (`x <= 24, y <= 29`, which exits via one-way ledge `(25, 27)-(25, 29)`). **MAJOR STORY TARGET (`Unlocked Turn 9380`):** `Don Luciano` revealed at the North Edelweiss Museum that **Champion `Stenvard`'s Castle / Training Grounds** (`where Monty and Stenvard went with the Golden Fleece!`) is tucked deep within this hidden **`Webbed Woods` branch off `Route 2`**!
+  - **West Branch (`y=35` -> `(10, 35) -> (8, 31)`):** **Cuttable Bush at `(8, 30)` (`CUT Turn 9406`!)** opens into tall-grass corridor `(7, 27) -> (15, 27)` (`northwest grove (7..12, 20..24) is a closed pocket`) and the carved-stone **`Surf` Lake / Castle Moat `(16..24, 23..24+)`** (`enter water from open bay `(16..17, 25) -> Up` onto `(16..17, 24)` or `(23..24, 25) -> Up`; `(18..22, 24)` is a stone parapet lip; exits via one-way ledge `(25, 27)-(25, 29)`). **MAJOR STORY TARGET (`Unlocked Turn 9380`):** `Don Luciano` revealed at the North Edelweiss Museum that **Champion `Stenvard`'s Castle / Training Grounds** (`where Monty and Stenvard went with the Golden Fleece!`) is tucked deep within this hidden **`Webbed Woods` branch off `Route 2`**!
 - **Items & Trees Verified:**
   - `(32, 30)`: **Apricorn Tree** — yielded **1x Ylw. Apricorn** (Turn 219).
   - `(23, 31)`: **1x Awakening** item ball (Turn 220).
