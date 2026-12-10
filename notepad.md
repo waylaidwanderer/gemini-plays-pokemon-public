@@ -1197,7 +1197,8 @@
 - **Route to Upper Castle Lake & Castle Island (`Verified Turns 9412–9423`):**
   - Walk `(7, 58) -> (12, 58)`, `Surf` across lower moat `(13, 58) -> (19, 58..57) -> Right` onto `(20, 57..58) -> (25, 58)`.
   - Climb 2-tile rail/ramp `(25, 56..55)` (`use "sleep 600" after landing on (25, 54)`).
-  - Ascend wide stone stairs `(22..23, 38..39)` (bypassing lower Waterfall `(18..19, 38..40)`) to `(22, 34)`, then `Surf` north across Upper Castle Lake `(22, 33..30) -> (16, 30..24)` (beside upper Waterfall `(13..15, 20..23)` and Castle Island `(18..20, 25..27)` -> diagonal `/` stone stairs `(21..22, 23..26)`).
+  - Ascend wide stone stairs `(22..23, 38..39)` (bypassing lower Waterfall `(18..19, 38..40)`) to `(22, 34)`, then `Surf` north across Upper Castle Lake `(22, 33..30) -> (16, 30..24)` (west bank `(7..11, 26..30)` is an enclosed tall-grass patch; Castle Island landing is `(18..20, 25..27)`).
+  - Climb the twin diagonal `/` stone staircases `(21..22, 23..26)` & `(24..25, 21..24)` (`Spatial Mechanic Verified Turns 9427–9429`: if facing `Up`/`Down` adjacent to a diagonal `/` side-staircase, the first `"Right"` press only turns Iris `Right` without stepping; subsequent `"Right"` presses shift `+1x, -1y` across stair tiles and `+1x, 0y` onto flat ground `(23, 24)` -> `(26, 22)`).
 - **Items Found:**
   - `(27, 44)` (east side of middle terrace): **1x Net Ball** (`collected Turn 9420`).
 
