@@ -33,7 +33,21 @@
   1. Straight north `(20, 39) → (20, 14)` → sunlit knight hall west to `(5, 13)` → climbed interior switchback stairs `(5, 12) → (0, 10) → (0, 8) → (13, 5)` → entered balcony doorway **`(9, 1) → Upper Battlements (12, 71)`** (turn 11875).
   2. North along west wall `(9, 67) → (9, 55)` → descended diagonal stairs **`(9, 55) → (14, 58)`** (`Max Repel` #3 active T11879, `1` remaining).
   3. North to `(17, 55)` → down mossy stairs `(17, 60)` → right/up `(23, 58) → (30, 58)` *(optional item ball spotted east on lawn at `(36, 58)`)* → north `(29, 46)` → west `(20, 48)` → descended diagonal stairs `(20, 48) → (13, 50)`: **`Elixir`** at **`(12, 50)`** (collected T11885!).
-  4. Climbed NW diagonal marble stairs at `(11, 43)` heading up-right.
+  4. Climbed NW diagonal marble stairs `(11, 43) → (19, 35)` → east sky stairs `(41, 31)` → north to `(42, 26)` *(saw `Rock Climb` strip at `(43, 21..25)` leading to blue Evolution Stone ball `(43, 13)`)* → monumental white-marble steps to **Five-Arch Summit Gate `(29, 7)`** (Willow rests/full-heals party & saves game here — **blackout respawn checkpoint `(29, 7)`!**).
+
+## Boss Druddighul ♂ Lv. 60 (100% Verified Scout, T11900–T11926)
+- **Type:** **`Dragon / Ghost`** (`Counter` immune; `Colbur Berry` popped on `Crunch`; `Air Slash` 1x; `Discharge` 0.5x; `Earth Power` 1x; `Play Rough` 2x).
+- **Ability:** **`Cursed Body`** (30% disable move that hits it).
+- **Held Item:** **`Colbur Berry`** (halves first Dark move).
+- **Boss Aura:** **`Defense +3`** ("drastically rose" — unboosted Atk/SpA/SpD/Spe, ~280–290 effective Atk).
+- **Speed:** **`<= 70`** — **ALL 6 party mons (even `Shellie` `71` Spe!) outspeed it!**
+- **Moves (100% Physical, no status/healing/Rock/Ground):**
+  1. `Revenge` (Fighting, 60/120 BP, `-4` priority — `90` dmg vs `Shellie 102 Def`, `121` dmg SE vs `Ares 137 Def`)
+  2. `Dragon Claw` (Dragon STAB, 80 BP — `156` dmg vs `Orpheus 110 Def`)
+  3. `Crush Claw` (Normal, 75 BP, 50% `-1 Def`)
+  4. `Shadow Bone` (Ghost STAB, 85 BP, 20% `-1 Def`)
+- **Attempt 1 (T11900–T11926):** Blind scout w/ `0 / 4` items used -> chipped to `~41%` HP; blacked out (lost `₽8,730`, wallet now **`₽8,730`**; respawned right at `(29, 7)` with all items intact!).
+
 
 
 
