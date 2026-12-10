@@ -190,6 +190,11 @@
   3. `Crush Claw` (Normal, 75 BP, 50% `-1 Def`)
   4. `Shadow Bone` (Ghost STAB, 85 BP, 20% `-1 Def`)
 - **Attempt 1 (T11900–T11926):** Blind scout w/ `0 / 4` items used -> chipped to `~41%` HP; blacked out (lost `₽8,730`, wallet now **`₽8,730`**; respawned right at `(29, 7)` with all items intact!).
+- **Attempt 2 — VICTORY, `0 / 4` BATTLE ITEMS USED! (T11942–T11950):**
+  - *(Note: all 6 mons `Not Able!` for `TM45 Psych Up`; `Caspian/Orpheus/Vulcan` `Able!` for `TM01 Laser Focus`.)*
+  - Custom held items swapped at `(29, 7)` *(remember to restore post-cutscene!)*: `Electra` Lead (`Shell Bell`), `Vulcan` (`Bright Powder`), `Orpheus` (`Sticky Barb`), `Ares` (`Black Glasses`), `Shellie` (`Soft Sand`), `Caspian` (`Scope Lens`). *(Inside Bag `Battle Items`: `Amulet Coin`, `Leftovers`, `Muscle Band`, `Miracle Seed`, `Twisted Spoon`, `Absorb Bulb x3`, `Light Clay`, `Bug Gem`, `Iron Ball`, `White Herb`, `Silk Scarf`.)*
+  - Sequence: `Electra` Turn 1 `Discharge` (~22% chunk!) -> `Vulcan` `Crunch` (stripped `Colbur Berry`!) -> `Orpheus` `Air Slash` x2 (scored Turn 3 flinch!) -> `Ares` un-berried `Black Glasses` `Crunch` (`51% -> 27%`) -> `Shellie` `Soft Sand` `Earth Power` + `AncientPower` (omni-boost!) (`27% -> 3%`) -> **`Caspian` (`156/156`) untouched `Iron Head` KO (turn 11950)!**
+
 
 
 
