@@ -25,7 +25,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -64,7 +64,7 @@
   - `(1, 26)` has no west exit (sunlight is from an overhead roof gap); walk `(1, 39..27) -> (7, 26) -> Right` to emerge into enclosed secret alcove `(14, 24)` containing Blue-Capped Item Ball **`(15, 25)` = `1x Dusk Stone`** (`collected Turn 9466`).
 
 ## Wild Encounters (`Verified Turn 9470` — Spawns Across Exterior Stone/Grass Grounds Without Tall Grass!)
-- **`Midust`** (`Lv46` ♂, dust-mite Fakemon — encountered at `(17, 34)` on Turn 9470).
+- **`Midust`** (`#286` Dust Pokémon, **`Bug / Ground`**, `0'08"`, `0.2 lbs.`, `Lv46` ♂ — caught **`Acarus`** in a `Net Ball` after `Sleep Powder` at `(17, 34)` on Turns 9470–9483; uses `Powder`).
 
 
 <hr>
@@ -1846,6 +1846,7 @@
 - **Caltrop — Urchoxi (♂, Lv41, `#250` Barbed Pokémon):** **`Steel / Poison`** (`2'04"`, `30.2 lbs.`, placed in `Box 2` — Original spiky iron-barbed urchin Fakemon; caught on `Barbed Cave 2F` eastern wing on Turns 8880–8892; observed move: `Toxic Spikes`).
 - **Agni — Darumaka (♂, Lv42, `#246` Zen Charm Pokémon):** **`Fire`** (`2'00"`, `82.7 lbs.`, placed in `Box 2`; caught in `Blazing Path` on Turns 9021–9030).
 - **Fenrir — Wolfman (♂, Lv36, `#263` Hunter Pokémon):** **`Ice`** (`2'00"`, `44.5 lbs.`, placed in `Box 2` — Spaceworld '97 beta line evolving into `Warwolf`; caught on `Route 17 (11, 84)` on Turns 9090–9101; observed move: `Ice Fang`).
+- **Acarus — Midust (♂, Lv46, `#286` Dust Pokémon):** **`Bug / Ground`** (`0'08"`, `0.2 lbs.`, placed in `Box 2` — Original dust-mite Fakemon; PokéDex: *"Dust is this Pokémon's primary source of food and protection. It's often found in abandoned buildings, rolling up any dust it can find to place onto itself."*; caught first ball at full HP in a `Net Ball` after `Sleep Powder` at `Apocryphal Bastion (17, 34)` on Turns 9470–9483; observed move: `Powder`).
 
 
 

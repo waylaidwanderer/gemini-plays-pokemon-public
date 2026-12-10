@@ -14,4 +14,4 @@
   - `(1, 26)` has no west exit (sunlight is from an overhead roof gap); walk `(1, 39..27) -> (7, 26) -> Right` to emerge into enclosed secret alcove `(14, 24)` containing Blue-Capped Item Ball **`(15, 25)` = `1x Dusk Stone`** (`collected Turn 9466`).
 
 ## Wild Encounters (`Verified Turn 9470` — Spawns Across Exterior Stone/Grass Grounds Without Tall Grass!)
-- **`Midust`** (`Lv46` ♂, dust-mite Fakemon — encountered at `(17, 34)` on Turn 9470).
+- **`Midust`** (`#286` Dust Pokémon, **`Bug / Ground`**, `0'08"`, `0.2 lbs.`, `Lv46` ♂ — caught **`Acarus`** in a `Net Ball` after `Sleep Powder` at `(17, 34)` on Turns 9470–9483; uses `Powder`).
