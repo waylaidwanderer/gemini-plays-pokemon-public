@@ -163,7 +163,11 @@
   - Broken wall gap `(20, 44)` → knight statue alcove `(20..25, 42)` (no interaction on statue `(23, 41)`).
   - East diagonal stairs `(38..39, 41..43)` → terrace `(40..43, 40)` blocked by white **`Rock Climb` cliff** at **`(41, 38..39)`** (*"The cliff is steep. A Pokémon may be able to climb it."*).
   - Central grand front stairs **`(29..30, 40..42)`** → upper marble parapet `y=38`. Walk west to **`(11, 38)`** (another **`Rock Climb` strip** off to the left at `(8, 36..39)`).
-  - **Crumbled Entrance Doorway `(12, 37)`** → warps into **Apocryphal Bastion Interior `(2, 39)`** (turn 11844).
+  - **Crumbled Entrance Doorway `(12, 37)`** → interior corridor `(2, 39) → (7, 26)` → exterior alcove `(14, 24)`: **`Dusk Stone`** at **`(15, 25)`** (collected T11848! Dead end behind fallen pillars `(14, 27)` & `(15, 28)`).
+- **KEY TERRAIN RULE (T11854–T11856):** **Wide diagonal white rubble piles** (e.g. east `(38..39, 36..38)` AND west `(14..15, 36..38)`!) are **WALKABLE diagonal ramps**! Only narrow **1-tile vertical pebble tracks** are `Rock Climb` cliffs! Stone/ruin floor tiles trigger wild encounters (observed **`Joustorn ♀ Lv. 43`** T11854 — `Max Repel` #2 active T11856, `2` remaining).
+- **East Rampart `(40, 36)`:** Climbed up via east rubble ramp from `y=38`; diagonal stairs also lead down-east at `(44+, 34+)`.
+  - *(Remember to also check **West Rampart** up diagonal rubble ramp `(14..15, 36..38)` if east loops or has side loot!)*
+
 
 
 
