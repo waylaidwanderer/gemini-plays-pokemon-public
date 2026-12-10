@@ -150,6 +150,7 @@
 - **Agni — Darumaka (♂, Lv42, `#246` Zen Charm Pokémon):** **`Fire`** (`2'00"`, `82.7 lbs.`, placed in `Box 2`; caught in `Blazing Path` on Turns 9021–9030).
 - **Fenrir — Wolfman (♂, Lv36, `#263` Hunter Pokémon):** **`Ice`** (`2'00"`, `44.5 lbs.`, placed in `Box 2` — Spaceworld '97 beta line evolving into `Warwolf`; caught on `Route 17 (11, 84)` on Turns 9090–9101; observed move: `Ice Fang`).
 - **Acarus — Midust (♂, Lv46, `#286` Dust Pokémon):** **`Bug / Ground`** (`0'08"`, `0.2 lbs.`, placed in `Box 2` — Original dust-mite Fakemon; PokéDex: *"Dust is this Pokémon's primary source of food and protection. It's often found in abandoned buildings, rolling up any dust it can find to place onto itself."*; caught first ball at full HP in a `Net Ball` after `Sleep Powder` at `Apocryphal Bastion (17, 34)` on Turns 9470–9483; observed move: `Powder`).
+- **Brigitte — Kurstraw (♀, Lv46, `#284` Pushpin Pokémon):** **`Ghost`** (`1'04"`, `1.1 lbs.`, rose-pink straw-doll variant, placed in `Box 2` — Spaceworld '97 beta cursed effigy Pokémon; PokéDex: *"While research into the species suggests that attacking Kurstraw brings no harm to the assailant, older Trainers across Athanto will often refuse to battle one."*; caught in an `Ultra Ball` after `Thunder Wave` + `Leech Seed` [`Substitute` did NOT block PokéBalls!] at `Apocryphal Bastion` 4th-tier rampart on Turns 9487–9502; observed moves: Dark-type-adding move [`"Dark type was added to Electra..."`], `Psychic`, `Substitute`).
 
 
 
