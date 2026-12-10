@@ -45,6 +45,20 @@
 
 <hr>
 
+<h1><code>Locations/Apocryphal_Bastion</code></h1>
+
+# Apocryphal Bastion (Champion Stenvard's Castle — Deep Webbed Woods)
+
+## Overview & Access
+- **Southwest Entrance `(7, 52)` (`warp arrow at (6, 52)`):** Connects from **Deep Webbed Woods `(30, 5) -> (31, 5)`** (`entered via Route 2 (35, 13) -> Secret Webbed Woods (10, 45) -> Cut (8, 30) -> (30, 11) -> Deep Webbed Woods (7, 58) -> (31, 5)`, `Verified Turn 9439`).
+- **Story Context (`Verified Turn 9380`):** According to `Don Luciano` at the `North Edelweiss Museum`, this ruined castle is Champion **`Stenvard`**'s old training stronghold where `Monty` and `Stenvard` retreated with the **`Golden Fleece`**, and where `Willow` headed ahead of us.
+
+## Layout, Landmarks, Trainers, & Items
+- **Southwest Approach `(7, 52) -> East`:** Crumbled white castle flagstones & purple wildflowers beginning around `(12..14, 50..53)`.
+
+
+<hr>
+
 <h1><code>Locations/Cascade_City</code></h1>
 
 # Cascade City & Sunbleached Cliffs
@@ -1200,7 +1214,7 @@
   - Ascend wide stone stairs `(22..23, 38..39)` (bypassing lower Waterfall `(18..19, 38..40)`) to `(22, 34)`, then `Surf` north across Upper Castle Lake `(22, 33..30) -> (16, 30..24)` (west bank `(7..11, 26..30)` is an enclosed tall-grass patch; Castle Island landing is `(18..20, 25..27)`).
   - Climb the twin diagonal `/` stone staircases `(21..22, 23..26)` & `(24..25, 21..24)` (`Spatial Mechanic Verified Turns 9427–9429`: if facing `Up`/`Down` adjacent to a diagonal `/` side-staircase, the first `"Right"` press only turns Iris `Right` without stepping; subsequent `"Right"` presses shift `+1x, -1y` across stair tiles and `+1x, 0y` onto flat ground `(23, 24)` -> `(26, 22)`).
   - Walk north `(26, 22..18) -> (24, 17..16)` (`(25, 19..20)` is a solid cliff edge; northeast `(27..30, 13..14)` is a closed cliff wall), climb the diagonal `\` stone staircase `(23, 15) -> (22, 14) -> (21, 14)` (`enter from `(24, 16)`), walk to `(18, 14)`, and `Surf` west across the 3rd waterfall pool `(17, 14) -> (12, 14) -> Left` onto `(11, 14)`.
-  - Climb north stairs `(9..10, 10)` to `(10, 9) -> (10, 6) -> (12, 6)`, `Surf` east across the summit river `(13, 6) -> (17, 6) -> Right` onto `(18, 6)` (`submerged rocks at (13..15, 4)` block surfing further north), and walk east across `(18..29, 5..7)` into the **Northeast Forest/Castle Warp `(30, 5)-(30, 6)`** (`Verified Turn 9437`).
+  - Climb north stairs `(9..10, 10)` to `(10, 9) -> (10, 6) -> (12, 6)`, `Surf` east across the summit river `(13, 6) -> (17, 6) -> Right` onto `(18, 6)` (`submerged rocks at (13..15, 4)` block surfing further north), and walk east across `(18..30, 5..7)` through the **Northeast Red Warp Arrow `(31, 5)`** into **`Apocryphal Bastion (7, 52)`** (`Verified Turn 9439`; see `Locations/Apocryphal_Bastion.md`).
 - **Items Found:**
   - `(27, 44)` (east side of middle terrace): **1x Net Ball** (`collected Turn 9420`).
 
