@@ -3,18 +3,27 @@
 - **Region / Connection:** Volcanic lava cavern north of **Charnushka Stop** (`Charnushka Stop (10, 5)` open cliff sliding door <-> `Blazing Path (9, 49)` landing at `(9, 50)`). **Baba's Cottage** free tea/bed heal `(17, 8)` + PC `(5, 7)` is ~15 steps outside the entrance.
 - **Mechanic:** Smooth volcanic floors (**NO overworld floor barbs**), lava pools, metal vertical stairs, overhead teal pipes, **Strength boulders** (push via `HM04 Strength`, resets on leaving map), **power breaker switches** mounted on cliff walls (big grey box with red T-handle lever), and locked teal blast gate(s).
 - **Piper Radio Call (T11357–T11360):** Chief Engineer / rumored Gym Leader #7 (swirl glasses, yellow hard-hat with lightning-bolt emblem) asks Astra to clear debris using `HM04 Strength` and reset **all power breakers** so she can restart power.
-- **Wild Encounters Observed (Lv. 42–43):**
+- **Wild Encounters Observed (Lv. 40–43):**
   - `Magcargo` (Lv. 42) — 4x weak to Water (`Flame Body` burn risk on contact moves like `Aqua Tail`).
   - `Camerupt` (Lv. 43) — 4x weak to Water.
+  - `Sootling` (Lv. 40–42) — chimney/soot volcano fakemon.
 
 ## Map Landmarks & Progress
 - **Entrance / Exit:** Sliding door `(9, 49)` <-> `Charnushka Stop (10, 5)`.
 - **South lava shoreline `(9, 56)`:** Checked (T11360s), empty.
 - **Metal stairs:** `(11..12, 48..49)` -> `(11..12, 42)`. *(Note: check minor east/west side branch near `(5..17, 43..47)` later if needed for items.)*
-- **Locked Central Teal Blast Gate:** `(16..18, 29..30)` — awaiting breaker resets.
-- **Strength Puzzle #1 (overhead teal pipe `(6..13, 27..28)`):**
-  - **Solved T11377:** Push `B2 (9, 27) -> (8, 27)`, push `B1 (10, 26) -> (11, 26)` -> exit north through `(10, 24)`.
-- **Power Breaker #1 (NW lava ledge):** **`(21, 13)`** — **FLIPPED ON (T11398)!** (`"Electricity is flowing again. The path opened up somewhere!"` — red lever drops down, likely unlocks central teal blast gate `(16..18, 29..30)`!)
+- **Central Teal Blast Gate #1 `(16..18, 29..30)`:** **UNLOCKED & OPEN (T11398, by Breaker #1)!**
+- **Silver horizontal/vertical barrier gates:** Observed at `(17..18, 22)`, `(24, 11..12)`, `(27..28, 18)`, `(39, 32)`, `(45..46, 31)`.
+- **Locked Teal Blast Gate #2 `(40..42, 29..30)`:** Spotted T11422 (east wing south).
+- **Strength Puzzle #1 (overhead teal pipe `(6..13, 27..28)`):** Note boulders respawn when walking off-camera distance.
+  - Going north (T11377): Push `B2 (9, 27) -> (8, 27)`, push `B1 (10, 26) -> (11, 26)` -> exit north through `(10, 24)`.
+  - Going south (T11404–T11405): Push `B1 (10, 26)` down 3x to `(10, 29)` -> step `Left` at `(10, 28)` -> `(9, 31)`. (Each Strength push takes 2 direction taps: 1st moves boulder, 2nd steps onto vacated tile.)
+- **Strength Puzzle #2 (`x=24..27, y=24..28`):** **1-push solve (T11413–T11414)!** Walk around south to `(25, 28)`, push `B7 (26, 28) -> (27, 28)`, then walk `(26,28)->(26,26)->(27,26)->(27,25)->(28,25)->(28,24)->(31,24)`. *(Watch subtle brown twin-pebble rocks, e.g. `(27,24)`, `(27,27)`, `(28,23)`.)*
+- **Power Breaker #1 (NW lava ledge):** **`(21, 13)`** — **FLIPPED ON (T11398)!** Piper hologram radio call triggered (*"Well, keep going, dag-nabbit! I've been down here for hours!"*). Opened Central Teal Blast Gate #1 `(16..18, 29..30)`.
+- **Power Breaker #2 (NE boulder room):** Spotted at **`(43, 17)`** behind `B1 (43, 19)` & `B2 (44, 20)` (T11417–T11420; blocked by ridge `x=42..43` from the west). **Plan once inside east room:** from `(43, 20)` push `B2 (44, 20) -> (45, 20)`, go to `(44, 19)`, push `B1 (43, 19) -> (42, 19)`, step up to `(43, 18)`!
+- **Active Trainers Noted:**
+  - Rotating Welder at **`(33, 21)`** (slipped past along `y=22` on T11415).
+  - Visored Trainer at **`(47, 28)`** facing Left (seen east of Blast Gate #2).
 
 ## Trainers
 - **Engineer Carl `(15, 16)`** (DEFEATED T11381–T11395, 0 items, **`+₽2,208`** w/ Amulet Coin -> wallet **`₽12,534`**):
