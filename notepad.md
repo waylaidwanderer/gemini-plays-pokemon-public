@@ -227,7 +227,8 @@
 - **Wild Encounters Observed (Lv. 40–43):**
   - `Magcargo` (Lv. 42) — 4x weak to Water (`Flame Body` burn risk on contact moves like `Aqua Tail`).
   - `Camerupt` (Lv. 43) — 4x weak to Water.
-  - `Sootling` (Lv. 40–42) — chimney/soot volcano fakemon.
+  - `Sootling` (Lv. 40–42) — chimney/soot volcano fakemon (knows `Self-Destruct`!).
+  - `Boldore` (Lv. 44–46) — emerald/amethyst variants (`Power Gem`). *(Flee tip: `sleep 3500` works with live lead `Caspian`; use `sleep 4800` if slot 1 is fainted and slot 2 auto-enters.)*
 
 ## Map Landmarks & Progress
 - **Entrance / Exit:** Sliding door `(9, 49)` <-> `Charnushka Stop (10, 5)`.
@@ -259,6 +260,11 @@
   - **`Magnevox Lv. 47`** (custom satellite/speaker Magneton evo; **`Magnet Pull`** traps Steel-types like `Caspian`!! Knows `Parabolic Charge` [Electric drain] — **DO NOT lead `Caspian` vs Piper!!** OHKO'd by 4x `Shellie` `Earth Power`, so NOT `Levitate`!).
   - `Magneton Lv. 48` (`Sturdy`, `Tri Attack`) — `Shellie` `Earth Power` + `Surf`.
   - `Probopass ♂ Lv. 47` (`Magnet Rise`!) — `Shellie` outsped, healed free w/ `Recover`, 2HKO'd w/ `Surf`!
+- **Scientist Leroy `(44, 9)` & Engineer Oliver `(44, 13)` — forced Double Battle** (DEFEATED T11504–T11541, **1 `Revive`** on `Caspian`, **`+₽4,920`** w/ Amulet Coin; mistook Astra for Monty who dropped the boulders! `Electra -> Lv. 49`, learned **`Discharge`** over `Thunder Wave`!):
+  - `Magneton Lv. 47` (`Flash Cannon`) — `Ares` `Brick Break` KO.
+  - **`Gunkluster Lv. 47`** (neon-green toxic slime fakemon; morphs into giant form; **dangerous!** Knows `Giga Drain`, Water/Ground SE spread vs Fire/Flying, `Sludge Wave` [PSN] — gives `1,443` EXP!) — `Electra` `Electro Ball` x2 KO.
+  - `Darmanitan ♀ Lv. 45` — `Caspian` `Aqua Tail` OHKO.
+  - **`Neurtilus ♀ Lv. 46`** (brain-in-nautilus fakemon; **`Levitate`**, `Zen Headbutt`, `Power Trick`) — `Electra` `Signal Beam` + `Caspian` `Iron Head` x2 KO.
 
 ## Items
 - **`TM50`** — Yellow PokéBall in NE cliff alcove **`(53, 5)`** (collected T11501; north of teal T-pipe / east of silver ramp `(50, 11..12)`). *(Verify exact move name in Bag TMs & HMs pocket.)*
