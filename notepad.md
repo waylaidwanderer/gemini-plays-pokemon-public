@@ -1199,6 +1199,8 @@
   - Climb 2-tile rail/ramp `(25, 56..55)` (`use "sleep 600" after landing on (25, 54)`).
   - Ascend wide stone stairs `(22..23, 38..39)` (bypassing lower Waterfall `(18..19, 38..40)`) to `(22, 34)`, then `Surf` north across Upper Castle Lake `(22, 33..30) -> (16, 30..24)` (west bank `(7..11, 26..30)` is an enclosed tall-grass patch; Castle Island landing is `(18..20, 25..27)`).
   - Climb the twin diagonal `/` stone staircases `(21..22, 23..26)` & `(24..25, 21..24)` (`Spatial Mechanic Verified Turns 9427–9429`: if facing `Up`/`Down` adjacent to a diagonal `/` side-staircase, the first `"Right"` press only turns Iris `Right` without stepping; subsequent `"Right"` presses shift `+1x, -1y` across stair tiles and `+1x, 0y` onto flat ground `(23, 24)` -> `(26, 22)`).
+  - Walk north `(26, 22..18) -> (24, 17..16)` (`(25, 19..20)` is a solid cliff edge; northeast `(27..30, 13..14)` is a closed cliff wall), climb the diagonal `\` stone staircase `(23, 15) -> (22, 14) -> (21, 14)` (`enter from `(24, 16)`), walk to `(18, 14)`, and `Surf` west across the 3rd waterfall pool `(17, 14) -> (12, 14) -> Left` onto `(11, 14)`.
+  - Climb north stairs `(9..10, 10)` to `(10, 9) -> (10, 6) -> (12, 6)`, `Surf` east across the summit river `(13, 6) -> (17, 6) -> Right` onto `(18, 6)` (`submerged rocks at (13..15, 4)` block surfing further north), and walk east across `(18..29, 5..7)` into the **Northeast Forest/Castle Warp `(30, 5)-(30, 6)`** (`Verified Turn 9437`).
 - **Items Found:**
   - `(27, 44)` (east side of middle terrace): **1x Net Ball** (`collected Turn 9420`).
 
