@@ -14,7 +14,9 @@
 - **Metal stairs:** `(11..12, 48..49)` -> `(11..12, 42)`. *(Note: check minor east/west side branch near `(5..17, 43..47)` later if needed for items.)*
 - **Central Teal Blast Gate #1 `(16..18, 29..30)`:** **UNLOCKED & OPEN (T11398, by Breaker #1)!**
 - **White horizontal/vertical metallic pipes (WALKABLE! Verified T11426 at `(17..18, 22)`!):** NOT barriers — you walk cleanly under/over them! Observed at `(17..18, 22)`, `(24, 11..12)`, `(27..28, 18)`, `(39, 32)`, `(45..46, 31)`. *(Check `Blazing Path` for subtle dark shadow horizontal cliff edges too, e.g. `y=30` south of Puzzle #2, and check why `(41,22)->(42,22)` was solid.)*
-- **Locked Teal Blast Gate #2 `(40..42, 29..30)`:** Spotted T11422 (east wing south).
+- **Locked Teal Blast Gate #2 `(40..42, 29..30)`:** **UNLOCKED & OPEN (T11471, by Breaker #2)!** Leads east right around the cliff base `(42..45, 32..34)` to silver metal ramp `(45..46, 31)` -> visored Scientist `(47, 28)` -> Strength Puzzle #3 -> **Power Breaker #3 `(43, 17)`**. *(West branch past `(39, 32..33)` ramp -> `(26, 31)` -> `(26, 34)` -> `(16, 37)` is an empty scenic dead-end overlooking the entrance.)*
+- **Locked Teal Blast Gate #3 `(32..34, 13..14)`:** Still locked after Breaker #2 (verified T11472); opened by Breaker #3 `(43, 17)`.
+- **Visual Tip (T11474–T11482):** Always read clean **`screenshots/latest.png`** for 3D cliff walls, ridges, and silver metal ramps (grid lines in `latest_grid.png` can make flat tiles look like walls, e.g. `(43, 32..34)`); pair with `latest_grid.png` only for exact boulder coordinates. Also note **crossing vertical silver ramps** shifts `y` by 1 tile and horizontal ramps absorb 1 tick.
 - **Strength Puzzle #1 (overhead teal pipe `(6..13, 27..28)`):** Note boulders respawn when walking off-camera distance.
   - Going north (T11377): Push `B2 (9, 27) -> (8, 27)`, push `B1 (10, 26) -> (11, 26)` -> exit north through `(10, 24)`.
   - Going south (T11404–T11405): Push `B1 (10, 26)` down 3x to `(10, 29)` -> step `Left` at `(10, 28)` -> `(9, 31)`. (Each Strength push takes 2 direction taps: 1st moves boulder, 2nd steps onto vacated tile.)
