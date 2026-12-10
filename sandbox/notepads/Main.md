@@ -37,4 +37,5 @@
 - [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens, Wormwood Borough, & East Route 16.
 - [Cascade City & Sunbleached Cliffs](Locations/Cascade_City.md) — Northern waterfall metropolis (Gym #6 Circus) and Sunbleached Cliffs.
 - [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
+- [Route 18 & 19 — Soot-Snow Trail](Locations/Route_18_19.md) — Volcanic soot-snow mountain trail west of Charnushka Stop.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.

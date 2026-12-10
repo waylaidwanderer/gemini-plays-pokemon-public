@@ -39,6 +39,7 @@
 - [Route 16 & Wormwood Borough](Locations/Route_16_Wormwood.md) — The Spirits' Bog east of Wood Avens, Wormwood Borough, & East Route 16.
 - [Cascade City & Sunbleached Cliffs](Locations/Cascade_City.md) — Northern waterfall metropolis (Gym #6 Circus) and Sunbleached Cliffs.
 - [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
+- [Route 18 & 19 — Soot-Snow Trail](Locations/Route_18_19.md) — Volcanic soot-snow mountain trail west of Charnushka Stop.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -1097,6 +1098,17 @@
   - **Gold TM Item Ball `(41, 10)` (`COLLECTED Turn 6724`, via landing pocket `(41, 13)`):** **`TM18 Rain Dance`**!
 - **Wild Pokémon (`East Route 16`):**
   - **`#224 Tangela`** (`Grass` — Vine Pokémon, `Lv37`, caught **`Medusa`** ♀ at `(10, 16)` on `Turns 6694–6711`; observed move: `Giga Drain`).
+
+
+<hr>
+
+<h1><code>Locations/Route_18_19</code></h1>
+
+# Route 18 & 19 — Soot-Snow Trail
+
+## Route 18 (`East Entry: (105, 11) <-> Charnushka Stop (-1, 18)`, `Entered Turn 9331`)
+- **Signpost `(104, 8)` (`Verified Turn 9331`):** `"- Route 18 & 19 - / Soot-Snow Trail"`
+- **Environment:** Ash-covered volcanic mountainside dusted with falling soot-snow west of `Charnushka Stop`.
 
 
 <hr>
