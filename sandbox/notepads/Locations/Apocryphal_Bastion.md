@@ -32,3 +32,4 @@
 - **`Fysover`** (`#292` Legionnaire Pokémon, **`Ghost / Fighting`**, `2'04"`, `23.6 lbs.`, `Lv42` ♂ — caught **`Leonidas`** in a `PokéBall` after `Signal Beam` inside Summit Citadel Hall on Turns 9558–9569; uses `Force Palm`).
 - **`Dusclops`** (`#177` Beckon Pokémon, **`Ghost`**, `5'03"`, `67.5 lbs.`, `Lv47` ♂ — caught **`Polyphemus`** first ball in a `PokéBall` after `Thunder Wave` + self-`Curse` on Upper Bastion Exterior `(29, 63)` on Turns 9603–9616; uses `Curse` [`watch out for 50% self-HP sacrifice!]).
 - **`Fowlemist`** (`#295` Occultic Pokémon, **`Steel / Flying`**, `3'03"`, `89.7 lbs.`, `Lv48` ♀, Ability: **`Poison Touch`** — caught **`Celaeno`** first ball in a `PokéBall` after `Thunder Wave` + `Signal Beam` + `Air Slash` on Upper Bastion Exterior `(28, 54)` on Turns 9633–9652; uses `Drill Peck`).
+- **`Misdreavus`** (`Lv47` ♀ — spotted on Upper Bastion Exterior `(13, 60)` on Turn 9696; catch on return once PokéBalls are restocked!).
