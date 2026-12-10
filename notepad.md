@@ -68,6 +68,7 @@
 ## Wild Encounters (`Verified Turn 9470` — Spawns Across Exterior Stone/Grass Grounds Without Tall Grass!)
 - **`Midust`** (`#286` Dust Pokémon, **`Bug / Ground`**, `0'08"`, `0.2 lbs.`, `Lv46` ♂ — caught **`Acarus`** in a `Net Ball` after `Sleep Powder` at `(17, 38)` on Turns 9470–9483; uses `Powder`).
 - **`Kurstraw`** (`#284` Pushpin Pokémon, **`Ghost`**, `1'04"`, `1.1 lbs.`, `Lv46` ♀ — caught **`Brigitte`** in an `Ultra Ball` after `Thunder Wave` + `Leech Seed` on Turns 9487–9502; uses Dark-type-adding move, `Psychic`, `Substitute` [`Substitute` does not block PokéBalls]).
+- **`Joustorn`** (`Lv43` ♂, Steel-type armored jousting-horn Fakemon — spotted Turn 9508; knows `Iron Head` + a **50%-HP self-recoil/crash move** [`Steel Beam` or `High Jump Kick` that KO'd itself from ~22% HP while dealing 0 damage to `Electra` on Turn 9517! **Capture Note:** Keep `Joustorn` above 50% HP and use `Psyche`'s `Sleep Powder`!]).
 
 
 <hr>
