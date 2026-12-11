@@ -1,0 +1,43 @@
+# Route 20 (Deep Glacier Valley)
+
+## Overview & Entry
+- Seamless exit west from alpine **Route 19** via 1-way vertical west ledge `(14, 12)` -> **Route 20 `(46, 29)`**.
+- Signpost `(44, 24)`: `"- Route 20 - Deep Glacier Valley"`.
+- Weather: permanent overworld & battle **Hail**.
+
+## Spatial Mechanics & Verified Quirks
+- **Thin pale-blue horizontal snow bluffs** (e.g., `y=19.5` across `x=28..37`) block stepping `Up` directly (verified T12107/T12109).
+- **1-tile pale vertical stone ramps/stairs** through cliff edges act as diagonal elevation shifts (`\` shifts `y+1` when moving `Right`, e.g. `(26, 49)` -> `(27, 50)` verified T12184; `/` shifts `y-1` when moving `Right`, e.g. `(35, 74)` -> `(36, 73)` verified T12198).
+- **Wide diagonal silver staircases** shift elevation continuously tile-by-tile (`/` shifts `y-1` per `Right`, `y+1` per `Left`).
+- **Grand North Staircase `(24..25, 0..3)`:** Reached base `(24, 5)` on T12117; blocked stepping `Up` by a **2-tile dark curved 1-way jump-down ledge `(24..25, 4)`** (likely exit drop from north).
+- **Pickable Cyan `Shoal Salt`-style Shard Mounds (HUGE DISCOVERY, T12192–T12193!):** Glowing pale-cyan crystalline snow rocks blocking the narrow tree gap at **`(26, 67)`** are **collectible item tiles**, NOT decorative rocks or Rock Smash boulders! Pressing `A` on `(26, 67)` picked up a **`Green Shard`** (Items pocket) and cleared the passage straight east!
+
+## Main Path Traveled (High-Level)
+1. **NE Entry -> Upper Highway & Ramparts:** `(46, 29)` -> east diagonal stairs `(32, 28) -> (26, 30)` -> ruined asphalt highway `x=22..24` -> overpass `(23, 18)` -> east plateau stairs `(27, 18..19) -> (32, 18)` -> north stairs `(36, 10) -> (36, 9)` -> upper west stairs `(29, 7..8) -> (27, 6)` -> grand north stairs blocked at `(24, 5)`.
+2. **West Terraces (`x=12`):** West to `(12, 5)`, balcony `(11, 6..7)` -> **`Snowball`** `(9, 6)` (T12120); descended west staircase corridor `x=12, y=13 -> 51` past **Boarder Slopez**.
+3. **Lower Central -> SW Grass -> SE Grand Glacier Stairs:**
+   - Crossed west stair `(19, 49..50) -> (22, 49)` past **Ace Trainer Ahmad** `(23, 48)`.
+   - Crossed east stair `(26, 49) -> (27, 50)` (T12184) -> south to `(27, 56)` (unvisited open terrace also stretches east around `(32..34, 50..57)`).
+   - Descended SW diagonal stair `/` `(25, 56..57) -> (23, 58)` (T12186) -> looped through tall grass around big pine trees to **`(28, 62)` `Max Potion`** (T12189).
+   - South to `(24, 67)` (unvisited SW tall-grass opening at `x=19..22, y=70+`); picked up **`Green Shard`** blocking `(26, 67)` (T12192–T12193; two adjacent uncollected mounds remain at **`(27, 66)`** and **`(27, 68)`**!).
+   - Headed east & south to fork **`(32, 74)`**:
+     - South gap `(33, 78)` hits a dead-end snow boulder at `(33, 81)` (T12197).
+     - East ramp `(35, 74) -> (36, 73)` (T12198) reaches a **7-tier grand diagonal silver staircase `/` `(39, 73) -> (45, 66)`** (climbed T12199–T12200).
+     - *(Also note: from `(36, 73)`, an unvisited **south horizontal staircase** lies directly below at **`(35..36, 82)`**!)*
+4. **Upper SE Plateau `(46, 66)+`:** Currently scouting east from `(46, 66)` (T12200).
+
+## Trainers Defeated
+- **Boarder Slopez** `(12, 12)` (T12139, `+₽2,226`): `Primeape ♀ Lv. 54` (`Stomping Tantrum`, `Thrash`), `Lumitorto ♀ Lv. 53` (`Protect`, Hail `Blizzard`).
+- **Ace Trainer Ahmad** `(23, 48)` (T12180, `+₽4,032`, **PokéNav registered T12183!**): `Ithaquil ♂ Lv. 57` (weak to Water), `Sunflora ♂ Lv. 55` (Grass/Psychic, `Psychic`), `Tangela ♀ Lv. 56` (`Sleep Powder`, `Sunny Day`), `Uvbeard ♀ Lv. 54` (Fire).
+
+## Unfought / Noted Trainers & Branches
+- Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
+- Horizontal metal stair `(30..31, 33)` and trainer spotted south of `(26, 30)` (T12111).
+- Unvisited **south horizontal stairs `(35..36, 82)`** reachable straight south from `(36, 73)`.
+- Unvisited **SW tall-grass opening** south of `(19..22, 70)`.
+- Unvisited **side branch off Route 19**: wide north metal stairs **`Route 19 (25..26, 7)`** beside Climber `(24, 8)` (matches Fly-map red cave/shrine dot north of Route 19!).
+
+## Items Collected
+- **`Snowball`** — `(9, 6)` (T12120)
+- **`Max Potion`** — `(28, 62)` (T12189)
+- **`Green Shard`** — `(26, 67)` (T12192–T12193, cyan mound; **`(27, 66)`** & **`(27, 68)`** uncollected)
