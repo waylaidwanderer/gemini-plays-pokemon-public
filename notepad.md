@@ -1263,10 +1263,11 @@
 - **Sage Dalet** `(35, 108)` (T12774, `Caspian` 2-0 OHKO solo w/ `Aqua Tail`, 0 items!): `Darmanitan ♂ Lv. 54`, `Darmanitan`.
 - **Skier Aisha** `(18, 108)` (T12816, `Caspian` 2-0 solo w/ 4x `Copper Slash`, 0 items, **`+₽2,592` + `₽1,680` copper = `+₽4,272`!**): `Glacerpent Lv. 53` (`Dragon Rage`), `Togetic ♂ Lv. 54` (`Wish`).
 - **Boarder Slushy** `(24, 99)` (T12845, 0 items, 1 faint [`Shellie` to end-turn Hail after living at 8/214!], **`+₽2,268` + `₽420` copper = `+₽2,688`!** — 5 level-ups!): `Snorunt ♂ Lv. 51` (`Protect`), `Albongo ♂ Lv. 55` (Ice/Normal, **`Slush Rush`**, `Icicle Crash`, `Double-Edge` — hits hard!), `Scrafty ♀ Lv. 54` (`Crunch`).
+- **Biker Antony & Biker Nikhil** `(21/24, 9)` Double Battle (T12988, 0 items, **`+₽3,960`** w/ Amulet Coin; `Vulcan` -> **Lv. 54**!): `Pinsir ♂ Lv. 55` (`Mold Breaker`, `Superpower`, `Thrash`), `Weezing ♂ Lv. 55` (`Sludge Wave`), `Ferrothorn ♀ Lv. 55` (`Occa Berry`), `Needeless ♀ Lv. 55`. *(Broken overpass `y=10..16` below them holds only 1 patrolling 3rd Biker, ending at cliff `y=17` — T12959.)*
 
 ## Unfought / Noted Trainers & Branches
-- Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
-- Horizontal metal stair `(30..31, 33)` and trainer spotted south of `(26, 30)` (T12111).
+- Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`. **[DEFEATED T12988!]**
+- Horizontal stone stair `(33..34, 33)` south of `(26, 30)` **[CLEARED T12927–T12952!]**: descends to diagonal stair `/` `(29, 37)` -> underpass `(24, 39)` holding secret catchable static **`Draclobba` (`Grendel`)** -> west side `(18, 39)` (1-way west jump ledge `(16, 36..38)`, south dead-end `y=44`). Also noted vertical **`Rock Climb`** handholds at **`(19, 33..35)`** west of the broken south highway (T12957).
 5. **South Canyon & Crashed Red Railcar/Bus (`(36, 73)` -> `(47, 88)+`, T12218–T12221):**
    - Straight south from `(36, 73)` down wide horizontal staircase **`(35..36, 83)`** (weather softens from hail to gentle snowflakes!).
    - Noted **horizontal `Rock Climb` cliff** on west wall **`(33, 87..88)`**.
