@@ -14,7 +14,7 @@
   - **Thick Snow Heap Static Encounter `(21, 56)` (`CLEARED & CAUGHT Turns 10271–10282`):** Interacting from `(21, 57)` prompts `"Feels like something might be hiding under this heap of thick snow... -> Maybe a Pokémon with a hot ability could melt it away! Wanna give it a shot? > Yes / No"`. Selecting `Seraph` (`Blaze`) melted the snow heap into a static **`#247 Darmanitan` ♂ `Lv40`** (`Zen Mode` lore! Caught first `Level Ball` & nicknamed **`Hanuman`**!).
   - **Item Ball `(28, 62)` (`interacted from (27, 62)`, `COLLECTED Turn 10283`):** **`1x Max Potion`** (`Medicine` Pocket).
   - **Frozen `HM01 Cut` Trail `(26, 67)` -> Secret `Cut` Grove (`Route 20 (47, 65) <-> Grove (0, 21)`, `CLEARED Turns 10284–10294`):**
-    - Bright cyan snow-covered bushes (`(26, 67)`, `(27, 66)`, `(27, 68)`) and snow-topped bonsai shrubs (`(7..11, 7..11)`) are `HM01 Cut` bushes (`chopped on a single A press`).
+    - Bright cyan snow-covered bushes (`(26, 67)`, `(27, 66)`, `(27, 68)`) and snow-topped bonsai shrubs (`(7..11, 7..11)`) are `HM01 Cut` bushes (`chopped on a single A press`; **hidden `1x Steel Gem` directly on tile `(26, 67)` underneath the chopped bush, `COLLECTED Turn 10297`!**).
     - Behind `(26, 67)`, climb side-stairs `(35, 74)` (`optional 2nd Blaze snow heap at (37, 71)`) and the 7-tier diagonal stone staircase `(39, 71) -> (46, 65)` east across `Route 20 (47, 65)` <-> **Secret `Cut` Grove `(0, 21)`** (`vertical offset -44`), then zig-zag north via stairs `(9..10, 21)` -> `(1..2, 16)`:
       - **Blue Item Ball `(9, 9)` (`behind Cut shrub (9, 10)`, `COLLECTED Turn 10293`):** **`1x Lucky Egg`** (`+50% EXP` Held Item, stored in `Battle Items` Pocket!).
       - **Secret Base Vine Tree `(5, 6)`** & **Trapped NPC `(10, 7)`**.
