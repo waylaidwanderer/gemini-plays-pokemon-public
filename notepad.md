@@ -138,6 +138,7 @@
 - `Locations/BlazingPath.md`: Volcanic lava cavern north of Charnushka Stop (`(10, 5)` <-> `(9, 49)`) — Strength boulder puzzles & cliff-wall power breakers unlocking the generator facility / **Piper**.
 - `Locations/ApocryphalBastion.md`: Stenvard's ruined summit castle reached via `Route 2 (34, 13)` -> deep `Webbed Woods` & `Waterfall Gorge`; `Net Ball`, `TM45 Psych Up`, `Dusk Stone`, `Elixir`, optional side/`Rock Climb` loot, and `Boss Druddighul ♂ Lv. 60` victory log.
 - `Locations/Route19.md`: Volcanic soot-snow trail & Yellowstone prismatic springs west of `Charnushka Stop`, plus secret north **Volcano Satellite Station** (free **`Fire Stone`**!), `Iron`, `Full Heal`, defeated trainers, and alpine trunk junction.
+- `Locations/Route20.md`: Deep Glacier Valley (permanent hail, diagonal/1-tile elevation stairs, pickable cyan `Green Shard` cluster at `(26, 67)` opening SE 7-tier glacier staircase `(39, 73) -> (45, 66)` to seamless east map `(1, 22)`!). `Snowball`, `Max Potion`, `Boarder Slopez`, `Ace Trainer Ahmad` (PokéNav).
 
 
 <hr>
