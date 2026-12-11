@@ -13,9 +13,11 @@
   - **Odd-Indented Rock Shrine `(35, 55)` (`Verified Turns 10267–10269`):** Ceremonial ring of 8 pine trees and blue flowers surrounding a snow-capped stone mound at `(35, 55)`: `"It's a rock with an odd indent."` (`Keystone / Shrine hook — return when matching item is found!`).
   - **Thick Snow Heap Static Encounter `(21, 56)` (`CLEARED & CAUGHT Turns 10271–10282`):** Interacting from `(21, 57)` prompts `"Feels like something might be hiding under this heap of thick snow... -> Maybe a Pokémon with a hot ability could melt it away! Wanna give it a shot? > Yes / No"`. Selecting `Seraph` (`Blaze`) melted the snow heap into a static **`#247 Darmanitan` ♂ `Lv40`** (`Zen Mode` lore! Caught first `Level Ball` & nicknamed **`Hanuman`**!).
   - **Item Ball `(28, 62)` (`interacted from (27, 62)`, `COLLECTED Turn 10283`):** **`1x Max Potion`** (`Medicine` Pocket).
-  - **Frozen `HM01 Cut` Trail `(26, 67)` -> `Onsen Bathhouse` Switchback (`Verified Turns 10284–10290`):**
-    - Bright cyan snow-covered bushes (`(26, 67)`, `(27, 66)`, `(27, 68)`) are `HM01 Cut` bushes (`chopped on a single A press`).
-    - Behind `(26, 67)`, climb side-stairs `(35, 74)` (`optional 2nd Blaze snow heap at (37, 71)`) and the 7-tier diagonal stone staircase `(39, 71) -> (46, 65)` east across `Route 20 (47, 65)` <-> **`Onsen Bathhouse` Approach `(0, 21)`** (`vertical offset -44`), then zig-zag north via stairs `(9..10, 21)` -> `(1..2, 16)`.
+  - **Frozen `HM01 Cut` Trail `(26, 67)` -> Secret `Cut` Grove (`Route 20 (47, 65) <-> Grove (0, 21)`, `CLEARED Turns 10284–10294`):**
+    - Bright cyan snow-covered bushes (`(26, 67)`, `(27, 66)`, `(27, 68)`) and snow-topped bonsai shrubs (`(7..11, 7..11)`) are `HM01 Cut` bushes (`chopped on a single A press`).
+    - Behind `(26, 67)`, climb side-stairs `(35, 74)` (`optional 2nd Blaze snow heap at (37, 71)`) and the 7-tier diagonal stone staircase `(39, 71) -> (46, 65)` east across `Route 20 (47, 65)` <-> **Secret `Cut` Grove `(0, 21)`** (`vertical offset -44`), then zig-zag north via stairs `(9..10, 21)` -> `(1..2, 16)`:
+      - **Blue Item Ball `(9, 9)` (`behind Cut shrub (9, 10)`, `COLLECTED Turn 10293`):** **`1x Lucky Egg`** (`+50% EXP` Held Item, stored in `Battle Items` Pocket!).
+      - **Secret Base Vine Tree `(5, 6)`** & **Trapped NPC `(10, 7)`**.
   - **Northern Valley Ascent & NW Alcove Item Ball `(9, 6)` (`COLLECTED Turn 10238`):**
     - From the central valley floor `(26, 18)`, climb side-stairs `(27, 18)` -> east around `(36, 16)` -> up stone stairs `(36..37, 11)` -> up side-stairs `(29, 7)` onto the northern summit `(12..28, 5..8)` (`passing north behind the inward-facing Cyclist pair at (21, 9) & (24, 9); note (24..25, 4) is a one-way southward ledge below northern return stairs (24..25, 1..3)`).
     - Climb NW side-stairs `(11, 6)` -> `(10, 5)` to collect Item Ball **`(9, 6)` = `1x Snowball`** (`Battle Items` Pocket), then descend `(11, 6)` to follow the Western Plateau (`x = 12..15`) southward.
