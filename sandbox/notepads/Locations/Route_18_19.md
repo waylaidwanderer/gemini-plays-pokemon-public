@@ -17,9 +17,14 @@
   - **Volcanic Berry Patch `(62..63, 7)` & Berry Researcher Scientist `(61, 7)` (`HARVESTED Turn 9853`):**
     - `(63, 7)` = **`2x Leppa Berries`**; `(62, 7)` = **`2x Sitrus Berries`**. Friendly Scientist `(61, 7)` warns that past here the terrain turns dense and wintery (`"last berries you'll see for a while"`).
   - **Sighted Item Balls (`Pending Collection`):** **Blue-Capped Item Ball at `(54, 18)`** (`approached from west`) and **`Rock Smash`-Gated Item Ball at `(49, 5)`** (`behind Rock Smash boulder (45, 5)`).
-  - **`Scientist Kobe` `(39, 7)` (`4-way spinner`, flanked 1v1 from `(39, 9)`, `2 Pokémon`):**
+  - **`Scientist Kobe` `(39, 7)` (`4-way spinner`, flanked 1v1 from `(39, 9)`, `DEFEATED Turn 9873`, `+¥2,940` w/ `Amulet Coin`, `2 Pokémon`):**
     1. `Koffing` ♂ `Lv50` (`Poison` — OHKO'd by `Lv53 Electra` `Discharge`)
-    2. `Magneton` Genderless `Lv49` (`Electric / Steel`)
+    2. `Magneton` Genderless `Lv49` (`Electric / Steel` — OHKO'd by `Lv53 Seraph` `Flamethrower`; `Psyche` hit `Lv53`, and `Lv54 Athena` conscious still yielded `"Everybody got their fair share!"`)
+  - **`Scientist Hamza` `(42, 7 -> 41, 7)` (`4-way spinner`, flanked 1v1 from `(40, 7)`, `DEFEATED Turn 9884`, `+¥2,940` w/ `Amulet Coin`, `2 Pokémon`):**
+    1. `Koffing` ♀ `Lv50` (`Poison`; uses **`Destiny Bond`** + **`Explosion`** — countered cleanly by stalling `Destiny Bond` with `Sticky Web`)
+    2. **`Psudust`** ♀ `Lv49` (`#287 Midust` evolution, `Bug / Ground` [weak `2x` to Fire, grounded for `Sticky Web`]; uses `Sleep Powder`, `Pollen Puff`, and priority `+1` **`Powder`** [completely negated by `Seraph`'s `SafetyGoggles`, allowing `Flamethrower` to OHKO!])
+  - **`MadScientist Romeo` `(43, 6)` facing `Right` (`3 Pokémon`, in progress):**
+    1. `Rotom` (`Fan Form`) Genderless `Lv51` (`Electric / Flying`; uses `Hex`, `Will-O-Wisp` — KO'd by `Seraph` `Acid Spray` + `Flamethrower`, leveling `Electra` to `Lv54`)
 - **Story Cutscene — `Monty`, Giant Bearded Elder (`???`), & `Willow` (`(98, 9) -> (91..93, 12)`, `Turns 9332–9346`):**
   - Interacting with **`Willow`** crouching behind boulder `(98, 9)` from `(99, 9)` leads Iris to spy on **`Monty`** speaking with a towering white-maned bearded elder (`???`, wearing a red-and-blue tunic with a golden ram fleece over his shoulder and iron wrist cuffs) between two lava pools at `(91, 12)`.
   - After `Monty` departs westward, `Willow` and Iris confront `???`, who warns them:
