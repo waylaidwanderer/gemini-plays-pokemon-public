@@ -1395,9 +1395,10 @@
     1. `Pangshi` ♂ `Lv55` (`Ghost`-type Spaceworld '97 Jiangshi panda; `Phantom Force`, `Destiny Bond`)
     2. `Chandelure` ♂ `Lv53` (`Fire / Ghost`; `Shadow Ball`, high-power Special coverage)
     3. `Neurtilus` ♂ `Lv55` (`Electric`-type Fakemon w/ **`Levitate`**; `Amnesia`, `Barrier`, `Recover` [5 PP], `Thunderbolt` — walled 100% by `Leech Seed` + `Flying / Ground` `Athena`!)
-  - **`Sage Dalet` `(35, 108)`** (`Bathrobe Onsen monk facing Left below Eastern Flank stairs (33..34, 107)`; **2 Pokémon** — dark specialty Ball in slot 5!):
+  - **`Sage Dalet` `(35, 108)`** (`Bathrobe Onsen monk facing Left below Eastern Flank stairs (33..34, 107)`, `DEFEATED Turn 10456` 2-0, `+¥2,016` w/ `Amulet Coin`; **2 Pokémon** — dark specialty Ball in slot 5!):
     1. `Darmanitan` ♂ `Lv54` (`Fire`; `Flare Blitz`)
     2. `Darmanitan` ♀ `Lv56` (`Fire`; `Superpower`)
+  - **North Wind Ice-Type Move Tutor `(34, 102)` (`Verified Turns 10460–10462`):** Meditating Sage above `(33..34, 107)` offers: *"To any one Ice-type Pokémon of your choosing, I will teach the breath technique to summon the North Wind. Do you accept? > Yes / No"* (saved unused for an Ice-type Pokémon).
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
   - **Observed Wild Encounters (`Route 20`):**
     - `Wolfman` ♂ `Lv49` (`#263`, already caught as `Fenrir`)
