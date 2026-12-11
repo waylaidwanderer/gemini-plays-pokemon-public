@@ -2,7 +2,9 @@
 
 ## Route 18 (`East Entry: (105, 11) <-> Charnushka Stop (-1, 18)`, `Entered Turn 9331`)
 - **Signpost `(104, 8)` (`Verified Turn 9331`):** `"- Route 18 & 19 - / Soot-Snow Trail"`
-- **Environment:** Ash-covered volcanic mountainside dusted with falling soot-snow and bordered by molten lava pools (`(88..95, 8..16)+`) west of `Charnushka Stop`.
+- **Environment (`Verified Turns 9331 & 9804–9807`):** Ash-covered volcanic mountainside dusted with falling soot-snow (`overworld particle animation only — zero in-battle weather banner, so standard 5800ms Unnerve-lead flee timing applies!`) and bordered by molten lava pools (`(88..95, 8..16)`). Cracked brown volcanic rock `(85..103, 9..13)` is normal non-encounter ground; wild encounters spawn in the soot-dusted snowy tall-grass tufts (`(78..83, 9..16)+`).
+- **Wild Encounters (`Soot-Snow Tall Grass`):**
+  - **`Monsmoke`** (`#240`, `Poison`, ♂ `Lv42` — spotted `Turn 9806`; already caught as `Fumarole`).
 - **Story Cutscene — `Monty`, Giant Bearded Elder (`???`), & `Willow` (`(98, 9) -> (91..93, 12)`, `Turns 9332–9346`):**
   - Interacting with **`Willow`** crouching behind boulder `(98, 9)` from `(99, 9)` leads Iris to spy on **`Monty`** speaking with a towering white-maned bearded elder (`???`, wearing a red-and-blue tunic with a golden ram fleece over his shoulder and iron wrist cuffs) between two lava pools at `(91, 12)`.
   - After `Monty` departs westward, `Willow` and Iris confront `???`, who warns them:
