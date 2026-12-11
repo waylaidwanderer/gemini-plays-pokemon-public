@@ -1201,6 +1201,7 @@
 - [x] **`Fire Stone`** — **FREE gift** from central caldera welder `(16, 9)` atop the Charnushka Volcano Satellite Station (T12016).
 - [x] **`Iron`** — East half west edge `(14, 12)` south of the 4 Berry trees (T12072).
 - [x] **`Full Heal`** — West half `(72, 5)` directly west of the south-jump 1-way ledge `(76..77, 5)` (T12077).
+- [x] **`Charcoal`** — South lava ledge `(54, 18)` dark-blue rare item ball (collected T12908!).
 - [ ] Optional PokéBall `(49, 5)` (east half) behind `Rock Smash` rock `(45, 5)` and two remaining scientists (`(42, 7)` & `(43, 6)`).
 - [x] **`Red Shard`** — Smashed rock `(18, 12)` in **Fossil Stratum / Shard Quarry** north of `Route 18 (25..26, 7)` (T12279; miner `(18, 8)` explains surface rocks yield Type Gems while deep quarry rocks yield Shards/Fossils — `Miner (18, 8)` sits in the narrow north gap; no further exit north-west).
 - [x] **`Onsen Bathhouse` Entrance FOUND (T12345–T12351!):** Hop west across the vertical 1-way ledge **`Route 19 (14, 11..14)`** (just east of orange Payphone `(11, 10)`), walk north to `(5..10, 6..7)` *above* the Payphone pine trees, head east to **`(19..21, 6)`**, and climb the **3-tile-wide double grand stone staircase `(19..21, 2..5)`**! *(The vertical ledge at `(26, 6..8)` is a 1-way drop going EAST returning from the staircase back toward `Route 18`!)*
