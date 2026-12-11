@@ -33,6 +33,7 @@
 - **Boarder Slopez** `(12, 12)` (T12139, `+₽2,226`): `Primeape ♀ Lv. 54` (`Stomping Tantrum`, `Thrash`), `Lumitorto ♀ Lv. 53` (`Protect`, Hail `Blizzard`).
 - **Ace Trainer Ahmad** `(23, 48)` (T12180, `+₽4,032`, **PokéNav registered T12183!**): `Ithaquil ♂ Lv. 57` (weak to Water), `Sunflora ♂ Lv. 55` (Grass/Psychic, `Psychic`), `Tangela ♀ Lv. 56` (`Sleep Powder`, `Sunny Day`), `Uvbeard ♀ Lv. 54` (Fire).
 - **Ace Trainer Tessa** `(19, 73)` (T12603, `+₽4,104` w/ Amulet Coin, 0 items, PokéNav registration): `Elemink ♀ Lv. 57` (Terrain-Castform, `TerrainPulse`, `Psychic Terrain` -> Psychic form), `Vinccino ♂ Lv. 57` (`Bulldoze`, `Bullet Seed`), `Rockem Lv. 56` (Ice type, Hail-immune, `Ice Shard`, `Icicle Crash`, weak to Fighting & Fire).
+- **Skier Freya** `(12, 93)` (T12632, `Caspian` 3-0 solo + 3x `Copper Slash` cash!): `Clefable ♀ Lv. 55` (`Meteor Mash`), `Cephalpalm Lv. 54` (OHKO'd by `Copper Slash`), `Snowtyv` (OHKO'd by `Copper Slash`).
 
 ## Unfought / Noted Trainers & Branches
 - Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
