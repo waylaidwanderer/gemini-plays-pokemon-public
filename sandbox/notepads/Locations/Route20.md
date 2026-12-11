@@ -48,7 +48,10 @@
    - Continues east across ramp `(26, 18) -> (27, 17)` and stairs `(32..33, 17) -> (33, 15)` to a **surfable alpine river `(46, 10..18)`**. Both east river branches are sealed by solid 2x2 submerged rocks at **`(49..50, 10..11)`** and **`(49..50, 17..18)`** (both verified impassable T12231–T12233; south bank `(48, 19)` is a sheer white snow drop-off).
 - **SW Trail -> `Otto's Base Camp` `(25, 122)` (T12570–T12649!):**
   - South from `(21, 62)` through SW snow clearing past **Ace Trainer Tessa** `(19, 73)` -> wide double horizontal staircase **`(18..19, 79..80)`** -> between two non-triggering skaters `(15, 83)` & `(23, 83)` -> curve SW `(13, 88)` -> south down canyon past **Skier Freya** `(12, 93)` -> south past unvisited tall-grass west opening `(4..8, 106..109)` -> double horizontal staircase **`(11..12, 117..118)`** -> wrap around bottom pines `(8, 126) -> (17, 126)` -> north to `(17, 116)` -> east to **`Otto's Campsite (25, 122)`** (yurt + grumpy `Togepi` `(26, 121)`): offers **FREE FULL HP/PP HEAL (`Rest`)**, **`Holistics`** herbal shop, and **`Advice`**!
-  - Double horizontal staircases continue just east-south of Otto's camp around `x=33, y=121..123`.
+  - Double horizontal staircases continue just east-south of Otto's camp around **`(33..34, 123)` & `(33..34, 121)`** going north (still unvisited!).
+  - **SOUTH Exit -> Upper `Wood Avens` Snow Plateau -> NEW WEST ROUTE (VERIFIED T12705–T12711!!):**
+    - From Otto's tent `(25, 123)`: east to `(32, 124)` -> straight south through defeated **Ace Trainers Alec & Josie** `(31/33, 133)` -> SW open snow `(26, 138) -> (18, 138)` -> descend double horizontal stairs **`(17..18, 142)`** -> seamless **`Wood Avens (18, 3)`** upper snow plateau (weather clears from Hail to gentle snow!).
+    - Head west `(18, 3) -> (10, 3)` -> note unvisited south opening `(7..10, 7)` (probably above `Wood Avens (8, 13)` `Rock Climb` cliff!) -> climb west stair **`(6, 3..4)`** -> cross **`Wood Avens (0, 2)`** into massive new western frozen-lake route at **`(84, 8)`**!
 - *(Explored T12273–T12285: `Route 18 (25..26, 7)` metal stairs = `Fossil Stratum / Shard Quarry`, see `Locations/Route19.md`.)*
 
 ## Items Collected
