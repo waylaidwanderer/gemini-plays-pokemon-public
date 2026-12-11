@@ -1153,7 +1153,7 @@
 
 ## Route 18 (`East Entry: (105, 11) <-> Charnushka Stop (-1, 18)`, `Entered Turn 9331`)
 - **Signpost `(104, 8)` (`Verified Turn 9331`):** `"- Route 18 & 19 - / Soot-Snow Trail"`
-- **Environment (`Verified Turns 9331 & 9804–9807`):** Ash-covered volcanic mountainside dusted with falling soot-snow (`overworld particle animation only — zero in-battle weather banner, so standard 5800ms Unnerve-lead flee timing applies!`) and bordered by molten lava pools (`(88..95, 8..16)`). Cracked brown volcanic rock `(85..103, 9..13)` is normal non-encounter ground; wild encounters spawn in the soot-dusted snowy tall-grass tufts (`(78..83, 9..16)+`).
+- **Environment (`Verified Turns 9331, 9804–9807, & 9921–9925`):** Ash-covered volcanic mountainside dusted with falling soot-snow (`overworld particle animation only — zero in-battle weather banner, so standard 5800ms Unnerve-lead flee timing applies!`) and bordered by molten lava pools (`(88..95, 8..16)`). Both cracked brown volcanic rock (`(85..103, 9..13)+`) AND smooth wavy white snow (`(25..36, 5..11)+`) are **normal non-encounter ground**; wild encounters ONLY spawn in the eastern soot-dusted ash-tuft patches (`(78..83, 9..16)+`) and the western criss-crossed dead winter bramble thickets (`(22..36, 9..16)+`).
 - **Wild Encounters (`Soot-Snow & Winter Bramble Tall Grass`):**
   - **`Monsmoke`** (`#240`, `Poison`, ♂ `Lv42` — spotted `Turn 9806`; already caught as `Fumarole`).
   - **`Darumaka`** (`#246`, `Fire`, ♂ `Lv43` — spotted `Turn 9924`; already caught as `Agni`).
