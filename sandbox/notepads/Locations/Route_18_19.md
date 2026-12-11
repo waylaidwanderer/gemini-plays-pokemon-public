@@ -31,6 +31,10 @@
     1. `Rotom` (`Fan Form`) Genderless `Lv51` (`Electric / Flying`; uses `Hex`, `Will-O-Wisp` — KO'd by `Seraph` `Acid Spray` + `Flamethrower`, leveling `Electra` to `Lv54`)
     2. `★ Boombanite` (`#082` Shiny `Boomboom` evolution) Genderless `Lv53` (`Fire / Steel`; uses `Flamethrower`, **`Explosion`** [KO'd `Limulus`]; `Seraph` hit `Lv54`)
     3. `Weezing` ♂ `Lv51` (`Poison` — OHKO'd by `Lv53 Psyche` `Psybeam`)
+  - **`Pro Wrestler Pyroclast` `(31..37, 12..15)` (`wandering`, `DEFEATED Turn 9953`, `+¥1,836` w/ `Amulet Coin`, `3 Pokémon` [dark Ball in Slot 4!], registers in PokéNav Match Call; leveled `Athena -> Lv55`, `Demeter -> Lv54`, & `Limulus -> Lv53`):**
+    1. `Sootling` ♀ `Lv48` (`Fire / Rock`; uses **`Magma Storm`**, `Lava Plume`)
+    2. **`Draclobba`** ♀ `Lv51` (`#253 Dragtite` evolution, **`Dragon / Fighting`**, Ability **`Mold Breaker`**, `<94 Spe`; uses `Dragon Rush`, `Submission` [recoil], `Circle Throw` [priority `-6` phazing])
+    3. **`Barbotite`** ♂ `Lv52` (`#258 Sootling` evolution, **`Fire / Rock`**, Ability **`Drought`**, `<94 Spe`; uses `Lava Plume`)
 - **Story Cutscene — `Monty`, Giant Bearded Elder (`???`), & `Willow` (`(98, 9) -> (91..93, 12)`, `Turns 9332–9346`):**
   - Interacting with **`Willow`** crouching behind boulder `(98, 9)` from `(99, 9)` leads Iris to spy on **`Monty`** speaking with a towering white-maned bearded elder (`???`, wearing a red-and-blue tunic with a golden ram fleece over his shoulder and iron wrist cuffs) between two lava pools at `(91, 12)`.
   - After `Monty` departs westward, `Willow` and Iris confront `???`, who warns them:
