@@ -57,3 +57,11 @@
   - `Luciano` directs `Iris` and `Willow` to **Stenvard's Castle / old training grounds** tucked deep within **`Webbed Woods` off `Route 2`** (`via Secret Webbed Woods Sub-Map (8, 30)`!), warning them to steer clear of `Stenvard` himself. `Willow` heads straight for **`Route 2 / Secret Webbed Woods`** (`advising Iris to stock supplies and rest up for "the long haul"`).
 - **Post-`Apocryphal Bastion` Directive (`Verified Turns 9762–9771`):**
   - After `Monty` takes the **`Golden Fleece`** from `Apocryphal Bastion` and flies to **`Mt. Thunder` ("Peak of Kings")**, `Willow` directs Iris to start the hike to `Mt. Thunder` from **`Charnushka Stop` and `Route 19`**, find a **`Tarragon` encampment** (`"They know the mountains"`), and meet her at **`Fort Elderflower`** (`a settlement about halfway up the mountain`).
+
+---
+
+## Route 19 (`South Entry: (13, 25) <-> Route 18 (25, 0)`, `Entered Turn 10010`)
+- **Environment (`Verified Turns 10010–10014`):** Clear alpine snow and stepped mountain cliff terraces (`no falling soot-snow particle animation, so overworld steps settle instantaneously!`). Three parallel north-facing paths rise from the southern base (`(6..18, 17..25)`):
+  1. **West Base Trail `(5, 13)`:** Gated by `Rock Smash` boulder `(5, 12)` (`spawned wild Rock-Smash Monsmoke ♂ Lv41 on Turn 10014`).
+  2. **Center Diagonal Staircase `(12..14, 13..14)`:** Gated by `Rock Smash` boulder `(13, 14)` below `Ruin Maniac` at `(11, 12)`.
+  3. **East Base Trail `(18, 13)`:** Gated by `Rock Smash` boulder `(18, 12)`.
