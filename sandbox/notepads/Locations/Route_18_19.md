@@ -79,6 +79,7 @@
   - **Prismatic Geothermal Geysers `(87..90, 5..8)`, `(58..61, 11..14)`, & `(50..53, 5..8)` (`Verified Turns 10058 & 10119–10122`):** Turquoise-yellow-orange bubbling geothermal hot-spring geysers (`"A geyser with scalding hot water. / Steam floats high into the air."`). Confirmed **real fishing metatiles** (`casting Good Rod from (59, 10) facing Down casts into the geyser, returning 3/3 "Not even a nibble..." — return with Super Rod to fish up Burincod / Capefrod, as hinted by Fisherman Ruben at (57, 12)!`).
   - **Embedded Cliff Mineral Nodule `(83, 8)` (`interacted from (83, 9)`, `COLLECTED Turn 10060`):** **`1x Irn. Apricore`** (`3rd Irn. Apricore`, stored in `PokéBalls` Pocket).
   - **Item Ball `(72, 5)` (`COLLECTED Turn 10085`):** **`1x Full Heal`** (`stored in Medicine Pocket`).
+  - **Hidden Item Snow Mound `(27, 5)` (`interacted from (28, 5)`, `COLLECTED Turn 10162`):** **`1x Revive`** (`stored in Medicine Pocket`; visual tell: standalone round white snow boulder tucked in a cliff corner!).
 - **Wild Encounters (`Winter Bramble Tall Grass`):**
   - **`Darmanitan`** (`#247`, `Fire`, ♂ `Lv47` — spotted `Turn 10083`; pre-evo `Agni — Darumaka` already caught).
 - **Trainers:**
