@@ -89,3 +89,8 @@
     1. `Vibrava` ♂ `Lv50` (`Ground / Dragon`; uses `Rock Slide`)
     2. **`Kabukin`** ♀ `Lv52` (`Bug`-type kabuki/cocoon Fakemon — OHKO'd by `Lv55 Seraph` `Flamethrower`; uses `Bug Buzz`)
     3. `Koffing` ♂ `Lv49` (`Poison` — OHKO'd by `Lv55 Seraph` `Flamethrower`)
+  - **`Fisherman Ruben` `(57, 12)` facing `Right` into geyser (`DEFEATED Turn 10113`, `+¥1,320` w/ `Amulet Coin`, `4 Pokémon`, registers in PokéNav Match Call; leveled `Limulus -> Lv54`):**
+    1. **`Burincod`** ♂ `Lv52` (`Water / Fire` or `Fire / Flying` flaming cod Fakemon — weak `2x` to `Electric` `Discharge`)
+    2. **`Capefrod`** ♀ `Lv55` (`Burincod` evolution; uses `Searing Shot`)
+    3. **`Burincod`** ♀ `Lv52` (OHKO'd by `Seraph` `Sludge Bomb`)
+    4. **`Burincod`** ♂ `Lv52` (OHKO'd by `Seraph` `Sludge Bomb`)
