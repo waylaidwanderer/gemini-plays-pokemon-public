@@ -1391,6 +1391,10 @@
     2. `Doedicrush` ♀ `Lv55` (`Rock / Dragon` [or `Rock / ...`] club-tailed glyptodont Fakemon w/ **`Lightningrod`**; `DragonHammer`, `Thunder`)
     3. `Overgrove` ♀ `Lv55` (`Pelagecko` final evolution, `Grass / ...`; OHKO'd by `Psyche`'s `Pollen Puff`)
     4. `Starmie` `Lv54` (`Water / Psychic`; `Hydro Pump`, `Psychic`)
+  - **`Sage Gimel` `(32, 115)`** (`Bathrobe Onsen monk facing Right below Eastern Flank stairs (33..34, 114)`; **3 Pokémon** — watch for dark specialty Ball in slot 4 of his tray!):
+    1. `Pangshi` ♂ `Lv55` (`Ghost`-type Spaceworld '97 Jiangshi panda; `Phantom Force`, `Destiny Bond`)
+    2. `Chandelure` ♂ `Lv53` (`Fire / Ghost`; `Shadow Ball`, high-power Special coverage)
+    3. `Neurtilus` ♂ `Lv55` (`Electric`-type Fakemon w/ **`Levitate`**; `Amnesia`, `Barrier`, `Recover` [5 PP], `Thunderbolt` — walled 100% by `Leech Seed` + `Flying / Ground` `Athena`!)
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
 
 
