@@ -1371,6 +1371,12 @@
   - **`Boarder Slopez` `(13, 7..14)`** (`patrolling vertical snow-rail x = 13`, `DEFEATED Turn 10253`, `+¥1,484`):
     1. `Primeape` ♀ `Lv54` (`Fighting`; physical hit dealt 84 dmg to `85 Def` `Demeter`, OHKO'd by `Psychic`)
     2. `Lumitorto` ♀ `Lv53` (`Ice`-type igloo tortoise Fakemon; `Freeze-Dry`, `Ice Beam`, `Protect`)
+  - **`Boarder Svalbard & Skier Danielle` `(17, 83) & (23, 83)`** (`Double Battle below stairs (18..19, 79)`, `DEFEATED Turn 10315` 5-0 w/ 0 items used!):
+    1. `Froslass` ♀ `Lv54` (`Ice / Ghost`, OHKO'd Turn 1 by `Seraph`'s `Flamethrower`)
+    2. `Incuram` ♂ `Lv55` (`Inculamb` evolution; `Aura Sphere`, `Protect`, status move)
+    3. `Cinccino` ♀ `Lv53` (`Normal`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
+    4. `Glalie` ♀ `Lv53` (`Ice`, OHKO'd by `+2` `Psyche`'s `Pollen Puff`)
+    5. `Heracross` ♀ `Lv52` (`Bug / Fighting`, OHKO'd by `+2` `Psyche`'s `Psybeam`)
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
 
 
@@ -1850,7 +1856,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv56 `Explobra`, Verified Turn 10159 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 165/165 | Atk 106 | Def 114 | SpA 161 | SpD 116 | Spe 153
+- **Stats (Lv57 `Explobra`, Verified Turn 10315 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 168/168 | Atk 108 | Def 116 | SpA 164 | SpD 118 | Spe 156
 - **Current Moves (FULL 4 SLOTS — `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)

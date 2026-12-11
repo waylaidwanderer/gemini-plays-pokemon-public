@@ -25,4 +25,10 @@
   - **`Boarder Slopez` `(13, 7..14)`** (`patrolling vertical snow-rail x = 13`, `DEFEATED Turn 10253`, `+¥1,484`):
     1. `Primeape` ♀ `Lv54` (`Fighting`; physical hit dealt 84 dmg to `85 Def` `Demeter`, OHKO'd by `Psychic`)
     2. `Lumitorto` ♀ `Lv53` (`Ice`-type igloo tortoise Fakemon; `Freeze-Dry`, `Ice Beam`, `Protect`)
+  - **`Boarder Svalbard & Skier Danielle` `(17, 83) & (23, 83)`** (`Double Battle below stairs (18..19, 79)`, `DEFEATED Turn 10315` 5-0 w/ 0 items used!):
+    1. `Froslass` ♀ `Lv54` (`Ice / Ghost`, OHKO'd Turn 1 by `Seraph`'s `Flamethrower`)
+    2. `Incuram` ♂ `Lv55` (`Inculamb` evolution; `Aura Sphere`, `Protect`, status move)
+    3. `Cinccino` ♀ `Lv53` (`Normal`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
+    4. `Glalie` ♀ `Lv53` (`Ice`, OHKO'd by `+2` `Psyche`'s `Pollen Puff`)
+    5. `Heracross` ♀ `Lv52` (`Bug / Fighting`, OHKO'd by `+2` `Psyche`'s `Psybeam`)
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
