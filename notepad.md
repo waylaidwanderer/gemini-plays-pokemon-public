@@ -1817,7 +1817,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv53 `Xiphoshell`, Verified Turn 9953 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 141/141 | Atk 144 | Def 165 | SpA 94 | SpD 101 | Spe 63
+- **Stats (Lv54 `Xiphoshell`, Verified Turn 10115 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 144/144 | Atk 147 | Def 170 | SpA 96 | SpD 103 | Spe 64
 - **Current Moves (`Cut` [`Turn 9405`], `Surf` [`Turn 5723`], & `Strength` [`Turn 8392`] ALL permanently unlocked in Party field sub-menu; `Strength` [replaced Lv51], `Knock Off` [Lv30, relearnable at Move Relearner!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Cut` (Normal, Physical, 20 PP — **cuts down trees/bushes in the overworld while `Strength` & `Surf` remain permanently unlocked in field usage!** Taught via `HM01` over `Strength` on Turn 9405!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
