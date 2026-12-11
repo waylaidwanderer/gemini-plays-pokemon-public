@@ -1231,6 +1231,7 @@
   - **Embedded Cliff Mineral Nodule `(83, 8)` (`interacted from (83, 9)`, `COLLECTED Turn 10060`):** **`1x Irn. Apricore`** (`3rd Irn. Apricore`, stored in `PokéBalls` Pocket).
   - **Item Ball `(72, 5)` (`COLLECTED Turn 10085`):** **`1x Full Heal`** (`stored in Medicine Pocket`).
   - **Hidden Item Snow Mound `(27, 5)` (`interacted from (28, 5)`, `COLLECTED Turn 10162`):** **`1x Revive`** (`stored in Medicine Pocket`; visual tell: standalone round white snow boulder tucked in a cliff corner!).
+  - **Hidden Item Snow Mound `(5, 14)` (`interacted from (5, 13)`, `COLLECTED Turn 10178`):** **`1x Nugget`** (`worth ¥5,000`, stored in `Items` Pocket).
   - **Snowfield Payphone `(11, 10)` (`interacted from (11, 11)`, `Verified Turns 10169–10176`):** Calls back home for `¥50` — **Big Bro** answers, reacts to Monty's situation, evaluates Iris's PokéDex (`210 seen / 77 caught`), remarks that Iris has been on the road for 10 months, and gets caught bickering with Mom in the background.
 - **Wild Encounters (`Winter Bramble Tall Grass`):**
   - **`Darmanitan`** (`#247`, `Fire`, ♂ `Lv47` — spotted `Turn 10083`; pre-evo `Agni — Darumaka` already caught).
