@@ -41,6 +41,7 @@
 - [Cascade City & Sunbleached Cliffs](Locations/Cascade_City.md) — Northern waterfall metropolis (Gym #6 Circus) and Sunbleached Cliffs.
 - [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
 - [Route 18 & 19 — Soot-Snow Trail](Locations/Route_18_19.md) — Volcanic soot-snow mountain trail west of Charnushka Stop.
+- [Route 20, Onsen Bathhouse, & Fort Elderflower](Locations/Route_20_Elderflower.md) — Deep Glacier Valley connecting Route 19 and Wood Avens north to Onsen Bathhouse, Fort Elderflower, & Mt. Thunder.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
@@ -1336,6 +1337,18 @@
   - `(27, 44)` (east side of middle terrace): **1x Net Ball** (`collected Turn 9420`).
 
 
+
+
+<hr>
+
+<h1><code>Locations/Route_20_Elderflower</code></h1>
+
+# Route 20 — Deep Glacier Valley, Onsen Bathhouse, & Fort Elderflower
+
+## Route 20 — Deep Glacier Valley (`East Entry: (47, 25) <-> Route 19 (0, 8)`, `Entered Turn 10180`)
+- **Signpost `(44, 24)` (`Verified Turn 10181`):** `"- Route 20 - / Deep Glacier Valley"`
+- **Regional Map Topology (`Verified Turn 10048 via PokéNav -> Athanto Map`):**
+  - Spans Regional Map cells `(9, 3..5)`, connecting **`Wood Avens (9, 6)`** on the south, **`Route 19 (10, 4)`** & **`Onsen Bathhouse (10, 3)`** on the east, **`Fort Elderflower (9, 2)`** (`where Willow is waiting`) on the north, and **`Mt. Thunder`** on the west.
 
 
 <hr>
