@@ -37,7 +37,10 @@
 5. **South Canyon & Crashed Red Railcar/Bus (`(36, 73)` -> `(47, 88)+`, T12218–T12221):**
    - Straight south from `(36, 73)` down wide horizontal staircase **`(35..36, 83)`** (weather softens from hail to gentle snowflakes!).
    - Noted **horizontal `Rock Climb` cliff** on west wall **`(33, 87..88)`**.
-   - Climbed diagonal silver stair `/` `(38..39, 90..91) -> (40, 88)` past a **crashed red railcar/bus** buried in snowdrifts `(40..44, 83..86)`, then east across **`(47, 88)`** toward diagonal stair `\` crossing east into the next map!
+   - Climbed diagonal silver stair `/` `(38..39, 90..91) -> (40, 88)` past a **crashed red railcar/bus** buried in snowdrifts `(40..44, 83..86)`, then east across `(47, 88)` and down diagonal stair `\` `(2, 13)` into **`Quiet Valley`** (secret bright-snow sunlit valley nestled NE of `Wood Avens`, name verified on Fly Map T12237!).
+6. **`Quiet Valley` (Optional Side Valley East of South `Route 20`, T12222–T12237):**
+   - Contains a mysterious **Relic Shrine** at **`(17..18, 13)`** (dark mossy/furry stone pedestal with a **glowing cyan sword & golden branched antler/crest** — **UNINSPECTED**, return at full HP!).
+   - Continues east across ramp `(26, 18) -> (27, 17)` and stairs `(32..33, 17) -> (33, 15)` to a **surfable alpine river `(46, 10..18)`**. Both east river branches are sealed by solid 2x2 submerged rocks at **`(49..50, 10..11)`** and **`(49..50, 17..18)`** (both verified impassable T12231–T12233; south bank `(48, 19)` is a sheer white snow drop-off).
 - Unvisited **SW tall-grass opening** south of `(19..22, 70)`.
 - Unvisited **side branch off Route 19**: wide north metal stairs **`Route 19 (25..26, 7)`** beside Climber `(24, 8)` (matches Fly-map red cave/shrine dot north of Route 19!).
 
