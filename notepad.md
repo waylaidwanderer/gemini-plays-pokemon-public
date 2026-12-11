@@ -75,6 +75,7 @@
 - **Nidhogg** (Snaptrap ♂, #217, Lv. 35, **Grass/Dragon**, **`Arena Trap`** — Bug Trap Pokémon) — Secret static encounter caught in **Wood Avens Magical Leaf Flower Shop `(2, 7)`** (watered w/ `Phanpy Pail` + fed Mrs. Valentine's `Haban Berry`) in Great Ball (turn 8921; knows `Dual Chop` + Grass move!). *(Box 2)*
 - **Titania** (Aromatisse ♀, #058, Lv. 35, **Fairy** — Fragrance Pokémon) — Secret **Fairy Ring** ritual encounter in hidden NE **Route 16** grove `(18, 8)` (behind Rock Smash rock `(55, 7)` / Cut bush `(54, 8)` north of Clara), caught in Great Ball (turn 9352; knows `GrassWhistle, Aromatherapy, Attract/Captivate`; *54th Dex entry!*). *(Box 2)*
 - **Brigid** (Darmanitan ♀, #247, Lv. 40, **Fire / Zen Mode [Fire/Psychic]** — Blazing Pokémon) — Secret hidden thick snow heap encounter on **Route 20 `(23, 89)`** (melted with `Vulcan`'s `Flash Fire`), caught 1st ball in **Ultra Ball** (turn 12860; Dex #247!). *(Box 2)*
+- **Grendel** (Draclobba ♂, #280, Lv. 50, **Dragon/Fighting** — Wallop Pokémon) — Secret bridge-troll static boss hiding underneath **Route 20** ruined highway overpass `(22, 39)` (custom EarthBound battle text, held `Fighting Gem`, knows `Submission`, `Dragon Rush`), caught paralyzed in **Ultra Ball** (turn 12945; Dex #280!). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)
@@ -1290,6 +1291,7 @@
 - **`NeverMeltIce`** — `(32, 96)` dark-blue rare item ball (T12869; reached via north corridor above Otto's camp -> diagonal silver stair `/` `(25, 90..91)` -> `(31, 89)` -> south to `(31, 96)`!).
 - **`Whispering Tundra` — West Cliff Monolith Overlook (`Route 20 (0, 107)` -> seamless `(22, 10)`, gentle snow, Fly Map red dot `(col 8, row 4)`, T12878–T12885):** Scenic enclosed overlook west of the SW tall-grass gap `(4..8, 106..109)`. Contains 4 dark weathered holey standing stones (`(10..11, 11)`, `(14, 10)`, `(17, 10)`, `(20, 11)`) curving north of a flat 3x3 pale frost square `(14..16, 13..15)` bordered by 4 yellow clover plants (non-sliding; `(14, 10)` & `(11, 11)` gave no dialogue prompt T12882–T12883). Sealed west (`x=6` triple cliff) & south (`y=16..18` ridge). *(Likely future/legendary or Glaceon evolution landmark!)*
 - **Secret Static `Zen Mode Darmanitan ♀ Lv. 40` (`Brigid` — Box 2):** Hidden under thick snow heap at **`(23, 89)`** (north corridor above Otto's camp via `(18, 117)` past `Skier Aisha (18, 108)` & `Boarder Slushy (24, 99)`). Melted with `Vulcan`'s `Flash Fire` and caught 1st ball in Ultra Ball (T12860)!
+- **Secret Under-Bridge Static Boss `Draclobba ♂ Lv. 50` (`Grendel` — Box 2):** Hidden underneath the ruined highway overpass at **`(22, 39)`** (reached via double horizontal stairs `(33..34, 33)` -> diagonal silver stair `/` `(29, 37)` -> underpass `(24, 39)`). Held `Fighting Gem`, custom battle text (`"Brawl under the bridge!"`); caught paralyzed in Ultra Ball (T12945), unblocking the west passage under the highway!
 
 
 <hr>
