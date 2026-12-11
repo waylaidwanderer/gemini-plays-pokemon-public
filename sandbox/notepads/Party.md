@@ -39,7 +39,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv52 `Serenight`, leveled up Turns 9203 & 9274; Lv50 Verified Turn 8620 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 149/149 (Lv52) | Lv51 Spe 101 | Lv50: Atk 65 | Def 94 | SpA 129 | SpD 92 | Spe 99
+- **Stats (Lv53 `Serenight`, Verified Turn 9873 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 152/152 | Atk 68 | Def 99 | SpA 136 | SpD 97 | Spe 105
 - **Current Moves (FULL 4 SLOTS — `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
