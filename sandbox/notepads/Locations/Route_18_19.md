@@ -9,10 +9,17 @@
   - **4-Boulder `Strength` Solution (`(74..76, 6..8)`, `Solved in 4 pushes Turns 9809–9810`):** From `(74, 9)`, activate `Strength` and push `(74, 8)` `Up` twice (`(74, 8) -> (74, 7) -> (74, 6)`) — do **not** push `(75, 8)` `Up`! Then step `(74, 7) -> (75, 7)` and push `(75, 6)` `Up` twice (`(75, 6) -> (75, 5) -> (75, 4)`), opening `(75, 5) -> (76, 5..0)` across the seamless north border onto the Volcano Satellite Station slope `(10, 41)`.
   - **Volcano Satellite Station (`(10, 41) -> Caldera Summit (12..19, 5..13)`, `Turns 9811–9827`):** Ascend white 3-rung rails `(9..10, 41)`, `(10..11, 38)`, `(10..11, 29)` (`under geothermal pipes y = 31 & 34`), `(13..14, 24)`, `(13..14, 23)` (`past discreetly napping Engineer at (7, 21)`), and `(18..19, 19..14)` (`requires Bicycle to descend south; note standard directional taps on Bicycle both turn and step 1 tile!`). At the mile-wide magma caldera summit, Engineer `(16, 9)` thanks Iris for clearing the `Blazing Path` collapse and gifts **`1x Fire Stone`** (`COLLECTED Turn 9824`!), while Engineer `(17, 5)` gazes out over the magma pool (`no indoor entrance`). *(Returning southbound onto `Route 18 (76, 6)`: reactivate `Strength`, push `(75, 6)` `Left` -> `(74, 6)`, walk `(75, 6) -> (75, 7) -> (74, 7)`, and push `(74, 8)` `Down` -> `(74, 9)`, `Verified Turn 9833`.)*
 - **Trainers & Landmarks (`West of Strength Pass x <= 73`):**
-  - **`Kindler Nikodem` `(66, 11)` facing `Down` (`DEFEATED Turn 9849`, `3 Pokémon` — note dark `Dusk Ball` in Slot 3!):**
+  - **Zero-Grass East-West Bypass (`(80, 9) <-> (44, 11)`, `Verified Turns 9864–9865`):** Aside from the 5-tile soot-grass gap `(83..80, 11) -> (80, 10)`, snow/volcanic rock runs 100% encounter-free along `(80..68, 9) -> (68, 12) -> (64, 12..14) -> (60, 14..13) -> (53, 13..9) -> (47, 9..10) -> (44, 10..11)`! *(On the Regional `Fly` Map, `Route 18` sits at `(13, 3)`, exact `3` cells `Left` of `Charnushka Stop (16, 3)`, `Verified Turn 9860`.)*
+  - **`Kindler Nikodem` `(66, 11)` facing `Down` (`DEFEATED Turn 9849`, `+¥1,500` w/ `Amulet Coin`, `3 Pokémon` — note dark `Dusk Ball` in Slot 3!):**
     1. `Camerupt` ♀ `Lv49` (`Fire / Ground`; uses `Yawn`, custom move **`Super Singe`**)
     2. `Boruketel` ♀ `Lv50` (`Fire / Water`, Ability `Flame Body`; uses `Scald`)
     3. `Fumonster` ♂ `Lv49` (`Poison`; uses `Body Slam`, `AncientPower`)
+  - **Volcanic Berry Patch `(62..63, 7)` & Berry Researcher Scientist `(61, 7)` (`HARVESTED Turn 9853`):**
+    - `(63, 7)` = **`2x Leppa Berries`**; `(62, 7)` = **`2x Sitrus Berries`**. Friendly Scientist `(61, 7)` warns that past here the terrain turns dense and wintery (`"last berries you'll see for a while"`).
+  - **Sighted Item Balls (`Pending Collection`):** **Blue-Capped Item Ball at `(54, 18)`** (`approached from west`) and **`Rock Smash`-Gated Item Ball at `(49, 5)`** (`behind Rock Smash boulder (45, 5)`).
+  - **`Scientist Kobe` `(39, 7)` (`4-way spinner`, flanked 1v1 from `(39, 9)`, `2 Pokémon`):**
+    1. `Koffing` ♂ `Lv50` (`Poison` — OHKO'd by `Lv53 Electra` `Discharge`)
+    2. `Magneton` Genderless `Lv49` (`Electric / Steel`)
 - **Story Cutscene — `Monty`, Giant Bearded Elder (`???`), & `Willow` (`(98, 9) -> (91..93, 12)`, `Turns 9332–9346`):**
   - Interacting with **`Willow`** crouching behind boulder `(98, 9)` from `(99, 9)` leads Iris to spy on **`Monty`** speaking with a towering white-maned bearded elder (`???`, wearing a red-and-blue tunic with a golden ram fleece over his shoulder and iron wrist cuffs) between two lava pools at `(91, 12)`.
   - After `Monty` departs westward, `Willow` and Iris confront `???`, who warns them:
