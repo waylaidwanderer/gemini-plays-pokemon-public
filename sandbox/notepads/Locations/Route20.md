@@ -24,7 +24,7 @@
      - South gap `(33, 78)` hits a dead-end snow boulder at `(33, 81)` (T12197).
      - East ramp `(35, 74) -> (36, 73)` (T12198) reaches a **7-tier grand diagonal silver staircase `/` `(39, 73) -> (45, 66)`** (climbed T12199–T12200).
      - *(Also note: from `(36, 73)`, an unvisited **south horizontal staircase** lies directly below at **`(35..36, 82)`**!)*
-4. **Upper SE Plateau `(46, 66)+`:** Currently scouting east from `(46, 66)` (T12200).
+4. **Secret East Cliff (`Route 20 (47, 66)` -> seamless map `(0, 22)`, gentle snow, T12201–T12215):** Switchback stone stairs `(9..10, 21)` & `(1..2, 16)` climb to a secluded dead-end clearing (**"Cuttable Garden"** joke NPC at `(10, 7)`) holding a **`Lucky Egg`** at **`(9, 9)`** behind snowy `Cut` bushes (collected T12209!). South ledge `(2..8, 26)` is enclosed by stone cliffs (verified T12214–T12215).
 
 ## Trainers Defeated
 - **Boarder Slopez** `(12, 12)` (T12139, `+₽2,226`): `Primeape ♀ Lv. 54` (`Stomping Tantrum`, `Thrash`), `Lumitorto ♀ Lv. 53` (`Protect`, Hail `Blizzard`).
@@ -41,3 +41,4 @@
 - **`Snowball`** — `(9, 6)` (T12120)
 - **`Max Potion`** — `(28, 62)` (T12189)
 - **`Green Shard`** — `(26, 67)` (T12192–T12193, cyan mound; **`(27, 66)`** & **`(27, 68)`** uncollected)
+- **`Lucky Egg`** — Secret East Cliff `(9, 9)` inside Cuttable Garden (dark-blue Ball behind `Cut` bushes, T12209!)
