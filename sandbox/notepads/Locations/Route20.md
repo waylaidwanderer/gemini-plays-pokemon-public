@@ -44,7 +44,7 @@
    - Contains a 2-tree rare **Berry patch** on dark grey soil at **`(17..18, 13)`** *(initially mistook its dark round soil mound for a shrine until matching `Route 18 (16..19, 9)`'s identical 4-tree Berry patch on T12308!)*.
    - Continues east across ramp `(26, 18) -> (27, 17)` and stairs `(32..33, 17) -> (33, 15)` to a **surfable alpine river `(46, 10..18)`**. Both east river branches are sealed by solid 2x2 submerged rocks at **`(49..50, 10..11)`** and **`(49..50, 17..18)`** (both verified impassable T12231–T12233; south bank `(48, 19)` is a sheer white snow drop-off).
 - Unvisited **SW tall-grass opening** south of `(19..22, 70)`.
-- Unvisited **side branch off Route 19**: wide north metal stairs **`Route 19 (25..26, 7)`** beside Climber `(24, 8)` (matches Fly-map red cave/shrine dot north of Route 19!).
+- *(Explored T12273–T12285: `Route 18 (25..26, 7)` metal stairs = `Fossil Stratum / Shard Quarry`, see `Locations/Route19.md`.)*
 
 ## Items Collected
 - **`Snowball`** — `(9, 6)` (T12120)
