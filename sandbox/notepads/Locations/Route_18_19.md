@@ -78,6 +78,9 @@
 - **Environment & Landmarks:**
   - **Prismatic Geothermal Geyser `(87..90, 5..8)` (`Verified Turn 10058`):** Turquoise-yellow-orange bubbling geothermal hot-spring geyser in the northeast volcanic basin (`"A geyser with scalding hot water. / Steam floats high into the air."`; eastern shore `(93..95, 0..7)` is bounded by a closed mountain cliff wall).
   - **Embedded Cliff Mineral Nodule `(83, 8)` (`interacted from (83, 9)`, `COLLECTED Turn 10060`):** **`1x Irn. Apricore`** (`3rd Irn. Apricore`, stored in `PokéBalls` Pocket).
+  - **Item Ball `(72, 5)` (`COLLECTED Turn 10085`):** **`1x Full Heal`** (`stored in Medicine Pocket`).
+- **Wild Encounters (`Winter Bramble Tall Grass`):**
+  - **`Darmanitan`** (`#247`, `Fire`, ♂ `Lv47` — spotted `Turn 10083`; pre-evo `Agni — Darumaka` already caught).
 - **Trainers:**
   - **`Ninja Boy Connor` `(80, 10)` (`camouflaged between rocks, pops out at (80, 11)`, `DEFEATED Turn 10081`, `+¥1,248` w/ `Amulet Coin`, `2 Pokémon`; leveled `Electra -> Lv55` w/ `Bug Buzz`):**
     1. `Dragtite` ♀ `Lv51` (`Rock / Dragon`; uses `Cragalanche`, `Rock Slide`, `Break Swipe`)
