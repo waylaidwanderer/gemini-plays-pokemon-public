@@ -14,7 +14,7 @@
 ## Interior Layout (`(6, 24)` entrance)
 1. **Lobby (`y = 18–24`):**
    - Left desk `(3, 19)`: Old Lady (`₽100` overnight full heal).
-   - Right desk `(9, 19)` (near `Darmanitan-Zen`): Pending quick check (likely Camerupt Milk vendor).
+   - Right desk `(9, 19)` (near `Darmanitan-Zen`): Verified T12523 — offers a complimentary bottle of **`Lava Milk`** once sick Camerupt **`Moo-Moo` `(10, 5)`** in the north barn is cured with Berries.
 2. **Mid Hallway (`y = 13–15`):**
    - Lower-left door `(2, 13)`: Player's guest room (`(3, 17)`, ninja brother #1).
    - Apron guest `(8, 15)`: Vacationing friend of Ace Trainers (mentions Mandrake City).
