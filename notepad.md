@@ -1348,8 +1348,9 @@
 
 ## Route 20 — Deep Glacier Valley (`East Entry: (47, 25) <-> Route 19 (0, 8)`, `Entered Turn 10180`)
 - **Signpost `(44, 24)` (`Verified Turn 10181`):** `"- Route 20 - / Deep Glacier Valley"`
-- **Regional Map Topology (`Verified Turn 10048 via PokéNav -> Athanto Map`):**
-  - Spans Regional Map cells `(9, 3..5)`, connecting **`Wood Avens (9, 6)`** on the south, **`Route 19 (10, 4)`** & **`Onsen Bathhouse (10, 3)`** on the east, **`Fort Elderflower (9, 2)`** (`where Willow is waiting`) on the north, and **`Mt. Thunder`** on the west.
+- **Regional Map Topology (`Verified Turns 10048 & 10470 via PokéNav -> Athanto Map`):**
+  - **`Onsen Bathhouse (10, 3)`** connects exclusively **SOUTH** into **Western `Route 19 (10, 4)`** (`1` cell east of `Route 20`!), rather than directly off `Route 20`.
+  - **`Route 20`** spans Regional Map cells `(9, 3..5)`, connecting **`Wood Avens (9, 6)`** on the south (`stairs (17..18, 142)`), **`Route 19 (10, 4)`** (`(47, 25)`) & **`Cuttable Garden`** (`(47, 65)`) on the east, and **`Fort Elderflower (9, 2)`** on the north. Note that on the Eastern Flank above `North Wind Sage (34, 102)`, a one-way southward snow ledge `(31..35, 98)` blocks climbing north from `(33, 99)` (`with an uncollected Blue Item Ball visible above the ledge at (32, 96)`, `Verified Turn 10464`).
 - **Items & Landmarks:**
   - **Terrain, Snowfall Settling, & Elevation Contour Rules (`Verified Turns 10185 & 10196–10201`):**
     - **Snowfall Batching & Alpine Natural `Hail` Zone (`Verified Turns 10236–10248, 10349, & 10392`):** `Route 20` has continuous falling snow particles causing `~4.5s [SETTLE]` per `press_buttons` call, and both the high western summit (`x <= 18`) AND the Eastern Flank ascent (`e.g. (33, 115)` vs `Sage Gimel`) trigger active **in-battle `Hail` weather** (`buffeting non-Ice/non-SafetyGoggles Pokémon for 1/16 Max HP each turn; only the low southern Wood Avens border around (32, 133) had clear weather!`). Always batch verified multi-tile stretches into a single `press_buttons([...])` list rather than looping individual button calls inside `run_code`.
