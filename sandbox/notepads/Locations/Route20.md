@@ -13,7 +13,7 @@
 - **Wide diagonal silver staircases** shift elevation continuously tile-by-tile (`/` shifts `y-1` per `Right`, `y+1` per `Left`).
 - **Grand North Staircase `(24..25, 0..3)`:** Reached base `(24, 5)` on T12117 & re-tested T12541–T12542 (walking `Up`, pressing `A`, and full-speed `Bicycle` dash all blocked with no prompt) — confirmed **2-tile dark curved 1-way jump-down ledge `(24..25, 4)`** (likely exit drop shortcut from north).
 - **Broken Highway Overpass `(21..24, 9..17)`:** Walking `Up` between the concrete pillars at `(23, 18)` passes *under* the overpass (`(23, 13)`, verified T12536), ending at the solid horizontal cliff wall `y=12`.
-- **Pickable Cyan `Shoal Salt`-style Shard Mounds (HUGE DISCOVERY, T12192–T12193!):** Glowing pale-cyan crystalline snow rocks blocking the narrow tree gap at **`(26, 67)`** are **collectible item tiles**, NOT decorative rocks or Rock Smash boulders! Pressing `A` on `(26, 67)` picked up a **`Green Shard`** (Items pocket) and cleared the passage straight east!
+- **Pickable Cyan `Shoal Salt`-style Shard Mounds (HUGE DISCOVERY, T12192–T12193!):** Glowing pale-cyan crystalline snow rocks blocking the narrow tree gap at **`(26, 67)`** are **collectible item tiles**, NOT decorative rocks or Rock Smash boulders! Pressing `A` on `(26, 67)` picked up a **`Green Shard`** (Items pocket) and cleared the passage straight east! They **respawn** on map reload (verified T12570: `(26, 67)` regrew!).
 
 ## Main Path Traveled (High-Level)
 1. **NE Entry -> Upper Highway & Ramparts:** `(46, 29)` -> east diagonal stairs `(32, 28) -> (26, 30)` -> ruined asphalt highway `x=22..24` -> overpass `(23, 18)` -> east plateau stairs `(27, 18..19) -> (32, 18)` -> north stairs `(36, 10) -> (36, 9)` -> upper west stairs `(29, 7..8) -> (27, 6)` -> grand north stairs blocked at `(24, 5)`.
@@ -32,6 +32,7 @@
 ## Trainers Defeated
 - **Boarder Slopez** `(12, 12)` (T12139, `+₽2,226`): `Primeape ♀ Lv. 54` (`Stomping Tantrum`, `Thrash`), `Lumitorto ♀ Lv. 53` (`Protect`, Hail `Blizzard`).
 - **Ace Trainer Ahmad** `(23, 48)` (T12180, `+₽4,032`, **PokéNav registered T12183!**): `Ithaquil ♂ Lv. 57` (weak to Water), `Sunflora ♂ Lv. 55` (Grass/Psychic, `Psychic`), `Tangela ♀ Lv. 56` (`Sleep Powder`, `Sunny Day`), `Uvbeard ♀ Lv. 54` (Fire).
+- **Ace Trainer Tessa** `(19, 73)` (T12603, `+₽4,104` w/ Amulet Coin, 0 items, PokéNav registration): `Elemink ♀ Lv. 57` (Terrain-Castform, `TerrainPulse`, `Psychic Terrain` -> Psychic form), `Vinccino ♂ Lv. 57` (`Bulldoze`, `Bullet Seed`), `Rockem Lv. 56` (Ice type, Hail-immune, `Ice Shard`, `Icicle Crash`, weak to Fighting & Fire).
 
 ## Unfought / Noted Trainers & Branches
 - Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
