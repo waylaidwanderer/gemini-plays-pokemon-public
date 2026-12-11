@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv52 `Stalkern`, leveled up Turn 9269 [skipped `Solar Beam`]; Lv51 Verified Turn 8724 — skipped `Petal Blizz.` Lv47 & `Sunny Day` Lv42):** HP 134/134 (Lv52) | Lv51: Atk 66 | Def 79 | SpA 110 | SpD 98 | Spe 73
+- **Stats (Lv53 `Stalkern`, Verified Turn 9845 — skipped `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 137/137 | Atk 68 | Def 82 | SpA 114 | SpD 102 | Spe 76
 - **Current Moves (FULL 4 SLOTS — `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv53 `Acolith`, leveled up Turn 9254 [skipped `Skull Bash`]; Lv52 Verified Turn 8678 — skipped `Defog` Lv51 & `Curse` Lv45):** HP 168/168 (Lv53) | Lv52: Atk 81 | Def 111 | SpA 105 | SpD 115 | Spe 90
+- **Stats (Lv54 `Acolith`, Verified Turn 9850 — skipped `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 171/171 | Atk 84 | Def 115 | SpA 109 | SpD 119 | Spe 94
 - **Current Moves (FULL 4 SLOTS — `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `99 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Dig` (Ground, Physical, 80 BP STAB, 100% Acc, 10 PP — **strong Physical Ground STAB + cave escape utility!** Learned Lv19 on Turn 1897 over `Fury Cutter`!)
