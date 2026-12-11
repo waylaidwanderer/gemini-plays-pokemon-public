@@ -45,7 +45,9 @@
 6. **`Quiet Valley` (Optional Side Valley East of South `Route 20`, T12222–T12237):**
    - Contains a 2-tree rare **Berry patch** on dark grey soil at **`(17..18, 13)`** *(initially mistook its dark round soil mound for a shrine until matching `Route 18 (16..19, 9)`'s identical 4-tree Berry patch on T12308!)*.
    - Continues east across ramp `(26, 18) -> (27, 17)` and stairs `(32..33, 17) -> (33, 15)` to a **surfable alpine river `(46, 10..18)`**. Both east river branches are sealed by solid 2x2 submerged rocks at **`(49..50, 10..11)`** and **`(49..50, 17..18)`** (both verified impassable T12231–T12233; south bank `(48, 19)` is a sheer white snow drop-off).
-- Unvisited **SW tall-grass opening** south of `(19..22, 70)`.
+- **SW Trail -> `Otto's Base Camp` `(25, 122)` (T12570–T12649!):**
+  - South from `(21, 62)` through SW snow clearing past **Ace Trainer Tessa** `(19, 73)` -> wide double horizontal staircase **`(18..19, 79..80)`** -> between two non-triggering skaters `(15, 83)` & `(23, 83)` -> curve SW `(13, 88)` -> south down canyon past **Skier Freya** `(12, 93)` -> south past unvisited tall-grass west opening `(4..8, 106..109)` -> double horizontal staircase **`(11..12, 117..118)`** -> wrap around bottom pines `(8, 126) -> (17, 126)` -> north to `(17, 116)` -> east to **`Otto's Campsite (25, 122)`** (yurt + grumpy `Togepi` `(26, 121)`): offers **FREE FULL HP/PP HEAL (`Rest`)**, **`Holistics`** herbal shop, and **`Advice`**!
+  - Double horizontal staircases continue just east-south of Otto's camp around `x=33, y=121..123`.
 - *(Explored T12273–T12285: `Route 18 (25..26, 7)` metal stairs = `Fossil Stratum / Shard Quarry`, see `Locations/Route19.md`.)*
 
 ## Items Collected
