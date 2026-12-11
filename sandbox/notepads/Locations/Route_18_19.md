@@ -75,6 +75,8 @@
 ---
 
 ## Route 19 (`Northeast Entry: (85, 0) <-> Route 18 (17, 25)`, `Entered Turn 10055`)
+- **Northern Terrace Entrance to `Onsen Bathhouse` (`Route 19 (19..21, 5..0) <-> Onsen Bathhouse (12, 45)`, `Verified Turns 10524–10531`):**
+  - Reached by walking west along `Route 19 (28, 12..10) -> (22, 12..14) -> (16, 14)`, hopping **WEST** across vertical snow ledge `(14, 11..14)` (`visual tell: crisp vertical shadow line on the RIGHT and scalloped rock teeth on the LEFT = westward hop!`), walking `(13..10, 14) -> (10, 10) -> (8, 10..6) -> (18..20, 6)` behind the `(10..27, 9..10)` pine line, and ascending the grand stone staircases at `(19..21, 5..0)` into **`Onsen Bathhouse` `(12, 45)`** (`twin Cut trees sit on elevated side shelves at (16, 4) & (24, 4); vertical snow ledge (26, 6..8) has its crisp line on the LEFT and scalloped rock teeth on the RIGHT = eastward one-way return hop!`).
 - **Environment & Landmarks:**
   - **Prismatic Geothermal Geysers `(87..90, 5..8)`, `(58..61, 11..14)`, & `(50..53, 5..8)` (`Verified Turns 10058 & 10119–10122`):** Turquoise-yellow-orange bubbling geothermal hot-spring geysers (`"A geyser with scalding hot water. / Steam floats high into the air."`). Confirmed **real fishing metatiles** (`casting Good Rod from (59, 10) facing Down casts into the geyser, returning 3/3 "Not even a nibble..." — return with Super Rod to fish up Burincod / Capefrod, as hinted by Fisherman Ruben at (57, 12)!`).
   - **Embedded Cliff Mineral Nodule `(83, 8)` (`interacted from (83, 9)`, `COLLECTED Turn 10060`):** **`1x Irn. Apricore`** (`3rd Irn. Apricore`, stored in `PokéBalls` Pocket).
