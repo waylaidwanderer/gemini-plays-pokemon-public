@@ -31,7 +31,8 @@
     3. `Cinccino` ♀ `Lv53` (`Normal`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
     4. `Glalie` ♀ `Lv53` (`Ice`, OHKO'd by `+2` `Psyche`'s `Pollen Puff`)
     5. `Heracross` ♀ `Lv52` (`Bug / Fighting`, OHKO'd by `+2` `Psyche`'s `Psybeam`)
-  - **`Skier Freya` `(12, 101)`** (`DEFEATED Turn 10322` 2-0 w/ 0 damage taken!):
+  - **`Skier Freya` `(12, 101)`** (`DEFEATED Turn 10325` 3-0!):
     1. `Clefable` ♀ `Lv55` (`Fairy`, OHKO'd by `Seraph`'s `Sludge Bomb`)
     2. `Cephalpalm` `Lv54` (`Ice`-type squid Fakemon w/ `Ice Body`; `Hail`)
+    3. `Snowtyv` ♂ `Lv53` (`Ice / Dark` bandit Fakemon, >156 Spe, OHKO'd by `Flamethrower`)
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
