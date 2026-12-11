@@ -7,7 +7,8 @@
 
 ## Spatial Mechanics & Verified Quirks
 - **Thin pale-blue horizontal snow bluffs** (e.g., `y=19.5` across `x=28..37`) block stepping `Up` directly (verified T12107/T12109).
-- **1-tile pale vertical stone ramps/stairs** through cliff edges act as diagonal elevation shifts (`\` shifts `y+1` when moving `Right`, e.g. `(26, 49)` -> `(27, 50)` verified T12184; `/` shifts `y-1` when moving `Right`, e.g. `(35, 74)` -> `(36, 73)` verified T12198).
+- **1-tile pale vertical stone ramps/stairs** through cliff edges act as diagonal elevation shifts (`\` shifts `y+1` when moving `Right`, e.g. `(26, 49)` -> `(27, 50)` verified T12184; `/` shifts `y-1` when moving `Right`, e.g. `(35, 74)` -> `(36, 73)` verified T12198). You cannot move `Up`/`Down` while standing ON an east-west diagonal stair tile (step off `Left`/`Right` first; verified T12217).
+- **`Cut` Overworld Timing & Scripting:** Permanent `HM01 Cut` auto-triggers with 1 `A` press on snowy diamond `Cut` shrubs, taking ~1.8–2.0s to finish animating before accepting movement (T12210–T12211). Batch directional moves into single `press_buttons` arrays rather than 1-button `mgba.get_coordinates()` loops (~5s settle overhead/call caused 120s timeout on T12214).
 - **Wide diagonal silver staircases** shift elevation continuously tile-by-tile (`/` shifts `y-1` per `Right`, `y+1` per `Left`).
 - **Grand North Staircase `(24..25, 0..3)`:** Reached base `(24, 5)` on T12117; blocked stepping `Up` by a **2-tile dark curved 1-way jump-down ledge `(24..25, 4)`** (likely exit drop from north).
 - **Pickable Cyan `Shoal Salt`-style Shard Mounds (HUGE DISCOVERY, T12192–T12193!):** Glowing pale-cyan crystalline snow rocks blocking the narrow tree gap at **`(26, 67)`** are **collectible item tiles**, NOT decorative rocks or Rock Smash boulders! Pressing `A` on `(26, 67)` picked up a **`Green Shard`** (Items pocket) and cleared the passage straight east!
@@ -33,7 +34,10 @@
 ## Unfought / Noted Trainers & Branches
 - Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
 - Horizontal metal stair `(30..31, 33)` and trainer spotted south of `(26, 30)` (T12111).
-- Unvisited **south horizontal stairs `(35..36, 82)`** reachable straight south from `(36, 73)`.
+5. **South Canyon & Crashed Red Railcar/Bus (`(36, 73)` -> `(47, 88)+`, T12218–T12221):**
+   - Straight south from `(36, 73)` down wide horizontal staircase **`(35..36, 83)`** (weather softens from hail to gentle snowflakes!).
+   - Noted **horizontal `Rock Climb` cliff** on west wall **`(33, 87..88)`**.
+   - Climbed diagonal silver stair `/` `(38..39, 90..91) -> (40, 88)` past a **crashed red railcar/bus** buried in snowdrifts `(40..44, 83..86)`, then east across **`(47, 88)`** toward diagonal stair `\` crossing east into the next map!
 - Unvisited **SW tall-grass opening** south of `(19..22, 70)`.
 - Unvisited **side branch off Route 19**: wide north metal stairs **`Route 19 (25..26, 7)`** beside Climber `(24, 8)` (matches Fly-map red cave/shrine dot north of Route 19!).
 
