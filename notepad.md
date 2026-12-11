@@ -27,7 +27,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -1396,6 +1396,9 @@
     2. `Chandelure` ♂ `Lv53` (`Fire / Ghost`; `Shadow Ball`, high-power Special coverage)
     3. `Neurtilus` ♂ `Lv55` (`Electric`-type Fakemon w/ **`Levitate`**; `Amnesia`, `Barrier`, `Recover` [5 PP], `Thunderbolt` — walled 100% by `Leech Seed` + `Flying / Ground` `Athena`!)
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
+  - **Observed Wild Encounters (`Route 20`):**
+    - `Wolfman` ♂ `Lv49` (`#263`, already caught as `Fenrir`)
+    - **`Jolet` ♂ `Lv48`** (`#216`, Thunder Pokémon, **`Electric`**, Ability: **`Volt Absorb`**, signature move: `Bolt Chain`, immune to `Hail` chip?! — `CAUGHT Turn 10434` & nicknamed **`Ampere`**!)
 
 
 <hr>
@@ -2021,6 +2024,7 @@
 - **Mephitis — Koffing (♀, Lv44, `#238` Poison Gas Pokémon):** **`Poison`** (`2'00"`, `2.2 lbs.`, placed in `Box 3`; PokéDex: *"Koffing enjoy their own company, creating territories marked with their toxic stench to ward off others. Sulfuric environments are their favorite."*; caught first ball at full HP in an `Ultra Ball` after `Sleep Powder` on `Route 18 (14, 15)` on Turns 9996–10004; observed move on species: `Explosion`).
 - **Bellona — Draclobba (♀, Lv50, `#280` Wallop Pokémon):** **`Dragon / Fighting`** (`4'07"`, `15.9 lbs.`, placed in `Box 3` — Original fist-winged brawler dragon Fakemon; PokéDex: *"Draclobba glides through the air before descending onto unsuspecting prey. Its wings function like hands that curl up to grab or smack its foes."*; ambushed from the shattered highway overpass at `Route 20 (23, 39)` & caught first ball in an `Ultra Ball` after `Glare` + `Acid Spray` + `Leech Seed` on Turns 10201–10218; observed moves: `Seismic Toss`, `Taunt`).
 - **Hanuman — Zen Mode Darmanitan (♂, Lv40, `#247` Blazing Pokémon):** **`Fire`** (`-> Fire / Psychic` in `Zen Mode`, `4'03"`, `204.8 lbs.`, placed in `Box 3`; PokéDex: *"Darmanitan in North Athanto can be found buried in the snow in their Zen Form. The harsh winters require them to conserve heat carefully."*; melted out of the giant snowball heap at `Route 20 (21, 56)` using `Seraph`'s `Blaze` & caught first ball in a `Level Ball` after `Glare` on Turns 10271–10282; observed move: `Flare Blitz`).
+- **Ampere — Jolet (♂, Lv48, `#216` Thunder Pokémon):** **`Electric`** (`2'07"`, `65.5 lbs.`, placed in `Box 3`, Ability: **`Volt Absorb`** — Original power-surge-detecting mole Fakemon, evolved form of `#215 Volet`; PokéDex: *"Its nose ornaments are incredibly sensitive to underground currents. It can detect a power surge 16 km away and dig its way there in 15 minutes flat."*; caught in an `Ultra Ball` after `Air Slash` at `Route 20 (34, 118)` on Turns 10422–10438; observed signature move: `Bolt Chain`).
 
 
 
