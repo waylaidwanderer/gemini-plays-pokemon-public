@@ -39,11 +39,11 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv54 `Serenight`, Verified Turn 9973 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 155/155 | Atk 69 | Def 101 | SpA 139 | SpD 99 | Spe 107
-- **Current Moves (FULL 4 SLOTS — `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
+- **Stats (Lv55 `Serenight`, Verified Turn 10143 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 157/157 | Atk 71 | Def 102 | SpA 141 | SpD 101 | Spe 108
+- **Current Moves (FULL 4 SLOTS — `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
-  - `Bug Buzz` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv38 on Turn 6104 over `Signal Beam`!)
+  - `Quiver Dance` (Bug, Status, 20 PP — **raises user's Sp. Atk, Sp. Def, and Speed `+1` stage each (`211 SpA / 151 SpD / 162 Spe` after 1 dance)!** Learned Lv55 on Turn 10145 over `Bug Buzz`!)
   - `Psybeam` (Psychic, Special, **65 BP** STAB, 100% Acc, 20 PP — 10% Confusion; learned Lv27 on Turn 3447 over `Confusion`!)
 
 ## 4. Demeter — Stalkern (♀) — (#013, Eyestalk Pokémon — evolved from `Kernut` `#012` at Lv19 on Turn 1568!)
@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv54 `Stalkern`, Verified Turn 9952 — skipped `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 139/139 | Atk 69 | Def 84 | SpA 116 | SpD 104 | Spe 77
+- **Stats (Lv55 `Stalkern`, Verified Turn 10142 — skipped `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 142/142 | Atk 71 | Def 85 | SpA 118 | SpD 106 | Spe 78
 - **Current Moves (FULL 4 SLOTS — `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
