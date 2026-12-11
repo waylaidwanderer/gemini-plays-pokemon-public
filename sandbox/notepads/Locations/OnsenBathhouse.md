@@ -9,7 +9,7 @@
 ## Notable Cutscenes & Characters
 - **Hidden Ninja Brothers Gag:** First check-in triggers *"You feel as if you're being watched..."* — a Ninja Boy pops out in guest room `(3, 17)` playing hide-and-seek; his brother stands in the north bathhouse hall `(7, 4)`.
 - **Willow Hallway Cutscene `(6, 14)` (T12373–T12377):** Custom green spa-outfit portrait! Willow admits she needed to de-stress between Monty and the hike to `Fort Elderflower`, awkwardly warns the baths are gender-separated, and departs back toward the trail.
-- **Gym Leader Fabrizia `(33, 2)` (Women's Bath — active T12509):** Custom portrait cameo inside the steaming pool (*"Oh my goodness, if it isn't Astra after all these months!"*).
+- **Gym Leader Fabrizia `(33, 2)` (Women's Bath — T12509–T12518):** Custom yellow-top portrait cameo inside the steaming pool! Encourages Astra about reaching Monty (saw Willow briefly right before and noted how remorseful she seems), remarks her dad (Luciano) doesn't like Stenvard over *"some kinda work dispute"*, and recommends soaking/renting a room. (Heartwarming lore cameo; no item/battle.)
 
 ## Interior Layout (`(6, 24)` entrance)
 1. **Lobby (`y = 18–24`):**
