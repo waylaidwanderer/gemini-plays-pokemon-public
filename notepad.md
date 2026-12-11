@@ -1167,7 +1167,10 @@
     3. `Fumonster` ♂ `Lv49` (`Poison`; uses `Body Slam`, `AncientPower`)
   - **Volcanic Berry Patch `(62..63, 7)` & Berry Researcher Scientist `(61, 7)` (`HARVESTED Turn 9853`):**
     - `(63, 7)` = **`2x Leppa Berries`**; `(62, 7)` = **`2x Sitrus Berries`**. Friendly Scientist `(61, 7)` warns that past here the terrain turns dense and wintery (`"last berries you'll see for a while"`).
-  - **Sighted Item Balls (`Pending Collection`):** **Blue-Capped Item Ball at `(54, 18)`** (`approached from west`) and **`Rock Smash`-Gated Item Ball at `(49, 5)`** (`behind Rock Smash boulder (45, 5)`).
+  - **Item Balls (`Central Route 18`):**
+    - **`Rock Smash`-Gated Item Ball `(49, 5)` (`behind Rock Smash boulder (45, 5)`, `COLLECTED Turn 9905`):** **`1x Yellow Flute`** (`stored in Medicine Pocket`).
+    - **Blue-Capped Item Ball `(54, 18)` (`Pending Collection`):** Approached from the west.
+    - **Suspicious Gray Cliff Stone `(37, 6)` (`Pending Check`):** Embedded in cliff wall north of walkable `(37, 7)`.
   - **`Scientist Kobe` `(39, 7)` (`4-way spinner`, flanked 1v1 from `(39, 9)`, `DEFEATED Turn 9873`, `+¥2,940` w/ `Amulet Coin`, `2 Pokémon`):**
     1. `Koffing` ♂ `Lv50` (`Poison` — OHKO'd by `Lv53 Electra` `Discharge`)
     2. `Magneton` Genderless `Lv49` (`Electric / Steel` — OHKO'd by `Lv53 Seraph` `Flamethrower`; `Psyche` hit `Lv53`, and `Lv54 Athena` conscious still yielded `"Everybody got their fair share!"`)
