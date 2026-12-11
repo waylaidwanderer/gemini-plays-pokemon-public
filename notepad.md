@@ -1245,6 +1245,10 @@
     2. **`Capefrod`** ♀ `Lv55` (`Burincod` evolution; uses `Searing Shot`)
     3. **`Burincod`** ♀ `Lv52` (OHKO'd by `Seraph` `Sludge Bomb`)
     4. **`Burincod`** ♂ `Lv52` (OHKO'd by `Seraph` `Sludge Bomb`)
+  - **`MadScientist Rodney` `(38, 8)` (`4-way spinner`, `DEFEATED Turn 10157`, `3 Pokémon`; leveled `Demeter -> Lv55`, `Psyche -> Lv55` w/ **`Quiver Dance`**, & `Seraph -> Lv56`):**
+    1. **`Optoad`** ♀ `Lv54` (`Psychic`-type multi-eyed mutant toad Fakemon — OHKO'd by `Lv55 Electra` `Bug Buzz`)
+    2. **`★ Gunkluster`** Genderless `Lv52` (Shiny colony Fakemon with **`Multicell`** Ability [`Schooling`-style form change collapsing back to single-cell form at `<=25% HP`]; `1x` neutral to `Discharge` & `Dig`, `<95 Spe`; uses `Sludge Bomb`, `Muddy Water`)
+    3. **`Mayflyro`** ♂ `Lv54` (`#116 Scaypalm` glass-cannon evolution, `Bug / Fire`, `<151 Spe` [outsped by `151-Spe Seraph`!], triggers `Anticipation` on `Water / Fighting` `Limulus`; uses `Flamethrower`)
 
 
 <hr>
@@ -1807,7 +1811,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv55 `Explobra`, Verified Turn 9982 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 162/162 | Atk 105 | Def 112 | SpA 159 | SpD 114 | Spe 151
+- **Stats (Lv56 `Explobra`, Verified Turn 10159 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 165/165 | Atk 106 | Def 114 | SpA 161 | SpD 116 | Spe 153
 - **Current Moves (FULL 4 SLOTS — `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)

@@ -94,3 +94,7 @@
     2. **`Capefrod`** ♀ `Lv55` (`Burincod` evolution; uses `Searing Shot`)
     3. **`Burincod`** ♀ `Lv52` (OHKO'd by `Seraph` `Sludge Bomb`)
     4. **`Burincod`** ♂ `Lv52` (OHKO'd by `Seraph` `Sludge Bomb`)
+  - **`MadScientist Rodney` `(38, 8)` (`4-way spinner`, `DEFEATED Turn 10157`, `3 Pokémon`; leveled `Demeter -> Lv55`, `Psyche -> Lv55` w/ **`Quiver Dance`**, & `Seraph -> Lv56`):**
+    1. **`Optoad`** ♀ `Lv54` (`Psychic`-type multi-eyed mutant toad Fakemon — OHKO'd by `Lv55 Electra` `Bug Buzz`)
+    2. **`★ Gunkluster`** Genderless `Lv52` (Shiny colony Fakemon with **`Multicell`** Ability [`Schooling`-style form change collapsing back to single-cell form at `<=25% HP`]; `1x` neutral to `Discharge` & `Dig`, `<95 Spe`; uses `Sludge Bomb`, `Muddy Water`)
+    3. **`Mayflyro`** ♂ `Lv54` (`#116 Scaypalm` glass-cannon evolution, `Bug / Fire`, `<151 Spe` [outsped by `151-Spe Seraph`!], triggers `Anticipation` on `Water / Fighting` `Limulus`; uses `Flamethrower`)
