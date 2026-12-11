@@ -1259,6 +1259,7 @@
 - **Sage Gimel** `(32, 115)` (T12764, 0 items, +1x `Copper Slash` `₽420`!): `Pangshi ♂ Lv. 55` (Ghost/Fighting, `Drain Punch`, `PhantomForce`), `Chandelure ♂ Lv. 53` (OHKO'd by `Ares` `Crunch`), `Neurtilus ♂ Lv. 55` (`Thunderbolt`).
 - **Sage Dalet** `(35, 108)` (T12774, `Caspian` 2-0 OHKO solo w/ `Aqua Tail`, 0 items!): `Darmanitan ♂ Lv. 54`, `Darmanitan`.
 - **Skier Aisha** `(18, 108)` (T12816, `Caspian` 2-0 solo w/ 4x `Copper Slash`, 0 items, **`+₽2,592` + `₽1,680` copper = `+₽4,272`!**): `Glacerpent Lv. 53` (`Dragon Rage`), `Togetic ♂ Lv. 54` (`Wish`).
+- **Boarder Slushy** `(24, 99)` (T12845, 0 items, 1 faint [`Shellie` to end-turn Hail after living at 8/214!], **`+₽2,268` + `₽420` copper = `+₽2,688`!** — 5 level-ups!): `Snorunt ♂ Lv. 51` (`Protect`), `Albongo ♂ Lv. 55` (Ice/Normal, **`Slush Rush`**, `Icicle Crash`, `Double-Edge` — hits hard!), `Scrafty ♀ Lv. 54` (`Crunch`).
 
 ## Unfought / Noted Trainers & Branches
 - Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
