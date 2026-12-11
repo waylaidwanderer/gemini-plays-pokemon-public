@@ -4,7 +4,7 @@
 - Seamless exit west from upper snowy **`Wood Avens`** plateau (`Wood Avens (0, 2)` -> `Route 21 (84, 8)`, verified T12711).
 - Reached from south **Route 20** via `Otto's Base Camp (25, 122)` -> south past defeated `Ace Trainers Alec & Josie (31/33, 133)` -> SW `(26, 138) -> (18, 138)` -> double horizontal stairs `(17..18, 142)` -> `Wood Avens (18, 3)` -> west across stair `(6, 3..4)`.
 - Signpost `(80, 5)`: `"- Route 21 - Tarragon Game Lands"`.
-- Weather: gentle snowfall (wild `Saigice ♀ Lv. 48` seen).
+- Note: South edges of the upper `Wood Avens` snow plateau are sealed (`(0..1, 6)` cliff `y=7`, `(7..10, 7)` top of **`Wood Avens (8, 8..13)` `Rock Climb` cliff**, verified T12739–T12740). The upper-NE shelf of `Route 21` (`x=44..88, y=4..18`) only contains `Ether (71, 15)` and the **`Gamusnipe` Camp** north annex `(49, 4)`; its western snow/grass `(39, 9..12)` and lower terrace `(44..72, 20+)` are separated by solid pine/cliff borders (likely approached from the other side later).
 
 ## Sliding Ice Lakes
 1. **First Frozen Lake (`x=70..78, y=5..10`):** Enter west along **`y=8`** from `(79, 8)` for a direct 1-slide crossing to `(69, 8)` (verified T12716).
