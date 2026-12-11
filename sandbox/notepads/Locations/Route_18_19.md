@@ -77,3 +77,4 @@
 ## Route 19 (`Northeast Entry: (85, 0) <-> Route 18 (17, 25)`, `Entered Turn 10055`)
 - **Environment & Landmarks:**
   - **Prismatic Geothermal Geyser `(87..90, 5..8)` (`Verified Turn 10058`):** Turquoise-yellow-orange bubbling geothermal hot-spring geyser in the northeast volcanic basin (`"A geyser with scalding hot water. / Steam floats high into the air."`; eastern shore `(93..95, 0..7)` is bounded by a closed mountain cliff wall).
+  - **Embedded Cliff Mineral Nodule `(83, 8)` (`interacted from (83, 9)`, `COLLECTED Turn 10060`):** **`1x Irn. Apricore`** (`3rd Irn. Apricore`, stored in `PokéBalls` Pocket).
