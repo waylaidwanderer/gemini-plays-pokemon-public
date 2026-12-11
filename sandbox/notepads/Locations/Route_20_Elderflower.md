@@ -58,3 +58,19 @@
   - **Observed Wild Encounters (`Route 20`):**
     - `Wolfman` ♂ `Lv49` (`#263`, already caught as `Fenrir`)
     - **`Jolet` ♂ `Lv48`** (`#216`, Thunder Pokémon, **`Electric`**, Ability: **`Volt Absorb`**, signature move: `Bolt Chain`, immune to `Hail` chip?! — `CAUGHT Turn 10434` & nicknamed **`Ampere`**!)
+
+
+---
+
+## Onsen Bathhouse (`Regional Map (10, 3)`, `South Entry: (11..13, 48) <-> Route 19 (19..21, 1)`, `Entered Turn 10531`)
+- **Exterior Courtyard & Side Trails (`y = 6..48`):**
+  - **Basalt `Boruketel` Statue `(11..13, 8..10)` (`Verified Turn 10537`):** *"A basalt statue of Boruketel guards this inn. It looks ready for a tussle!"* Four `Boruketel` soak with white towels on their heads in outdoor hot springs `(6..7, 4..5)` & `(17..18, 4..5)`.
+  - **`HM01 Cut` Side Lanes:** Multiple `Cut` bushes (`(7, 11)`, `(9, 20)`, `(17, 26)`, `(9, 29)`, `(10, 40)`, `(14, 42)`) and snow mounds (`(8, 26)`, `(7, 28)`, `(19, 25)`, `(19, 27)`, `(8, 34)`, `(16, 38)`, `(18, 41)`, `(6, 45)`) flank the grand stone staircase.
+- **Main Ryokan Bathhouse Interior (`South Entry: (6, 24) <-> Exterior (12, 6)`):**
+  - **Left Receptionist `(3, 19)` (`interacted from (5, 19)`, `Verified Turns 10541–10545`):** Offers **`"Would you like to stay the night? It will be ¥100."`** Heals party and warps into **Guest Room #1 `(3, 17)`** (`exits to (2, 14)`), where a camouflaged **Ninja Boy `(3, 16)`** ambushes with *"You feel as if you're being watched... -> Kiiiya! -> Did I surprise you? I'm honing my ninja skills with my brother. I guess our ninjutsu is too good if this room was listed as vacant!"* (`ukiyo-e painting (3, 14) depicts Mount Thunder`).
+  - **Right Receptionist `(9, 19)` (`interacted from (7, 19)`, `Verified Turn 10574`):** *"Normally, I'd offer you a complimentary bottle of Lava Milk, but I'm afraid our dear Moo-Moo has fallen ill."*
+  - **`Willow` Hallway Cutscene `(6, 14)` (`CLEARED Turns 10558–10563`):** Stepping onto `(6, 14)` triggers **`Willow`** (`in a green bath outfit`), who admits she needed to de-stress from Monty and the hike to `Fort Elderflower`, warns Iris that the baths are gender-separated, and heads back out onto the trail toward `Fort Elderflower`.
+  - **Hallway Maid `(8, 15)`:** Vacationing friend of Route 20 Ace Trainers (`Alec & Josie`).
+  - **Guest Room #2 (`Lower-Right Door (10..11, 13)`, `Verified Turns 10565–10569`):** **`Kotora` Fanatic `(18, 16)`** (`with 3 Kotora cubs`) asks *"Have you happened to come across my precious Raitora, Kot? > Yes / No"* (`in-game trade / Raitora showcase hook!`).
+  - **Guest Room #3 (`Upper-Left Door (1..2, 8)`, `Verified Turns 10576–10581`):** Vacationing ragtag hiking party (`"little hidden pro-Trainer spot"`).
+  - **Guest Room #4 (`Upper-Right Door (10..11, 8)`, `Verified Turns 10582–10584`):** Off-duty `Charnushka Labs` Scientist `(17, 5)` & Engineer `(18, 3)`.
