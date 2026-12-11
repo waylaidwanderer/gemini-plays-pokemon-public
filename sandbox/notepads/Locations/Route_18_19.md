@@ -20,7 +20,7 @@
     - `(63, 7)` = **`2x Leppa Berries`**; `(62, 7)` = **`2x Sitrus Berries`**. Friendly Scientist `(61, 7)` warns that past here the terrain turns dense and wintery (`"last berries you'll see for a while"`).
   - **Item Balls (`Central Route 18`):**
     - **`Rock Smash`-Gated Item Ball `(49, 5)` (`behind Rock Smash boulder (45, 5)`, `COLLECTED Turn 9905`):** **`1x Yellow Flute`** (`stored in Medicine Pocket`).
-    - **Blue-Capped Item Ball `(54, 18)` (`Pending Collection`):** Approached from the west.
+    - **Blue-Capped Item Ball `(54, 18)` (`reached via southern lava pass (40, 14) -> (45, 14..16) -> (47, 17..18) -> (51..53, 18..19)`, `COLLECTED Turn 9963`):** **`1x Charcoal`** (`+20%` Fire-type move power, stored in `Battle Items` Pocket).
     - **Embedded Cliff Mineral Nodule `(37, 6)` (`interacted from (37, 7)`, `COLLECTED Turn 9919`):** **`1x Irn. Apricore`** (`stored in PokéBalls Pocket` — `"There's some sort of mineral embedded in the stone wall..."`, visual tell: pale metallic oval pebble embedded at the base of a cliff wall; watch for more `Apricore` veins across `Route 18 / 19 / Mt. Thunder`!).
   - **`Scientist Kobe` `(39, 7)` (`4-way spinner`, flanked 1v1 from `(39, 9)`, `DEFEATED Turn 9873`, `+¥2,940` w/ `Amulet Coin`, `2 Pokémon`):**
     1. `Koffing` ♂ `Lv50` (`Poison` — OHKO'd by `Lv53 Electra` `Discharge`)
