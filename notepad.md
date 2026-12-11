@@ -1160,7 +1160,7 @@
 - [x] **`Iron`** — East half west edge `(14, 12)` south of the 4 Berry trees (T12072).
 - [x] **`Full Heal`** — West half `(72, 5)` directly west of the south-jump 1-way ledge `(76..77, 5)` (T12077).
 - [ ] Optional PokéBall `(49, 5)` (east half) behind `Rock Smash` rock `(45, 5)` and two remaining scientists (`(42, 7)` & `(43, 6)`).
-- [ ] Optional vertical west-jump plateau (`(26, 7..8)` in alpine section) & orange **Payphone** at `(11, 10)` near west junction.
+- [ ] **`Onsen Bathhouse` (North Branch — Fly Map red dot, verified T12238!):** On the Fly Map, east half of this corridor is named **`Route 18`** (west of `Charnushka Stop`) and west half is **`Route 19`**, branching north to **`Onsen Bathhouse`** (just east of `Route 20` / SE of **`Fort Elderflower`**!). Check north stairs **`(25..26, 7)`** beside climber `(24, 8)` (east/west half) & vertical west-jump plateau `(26, 7..8)` + orange **Payphone** at `(11, 10)`.
 
 ## Trainers
 - [x] **Pro Wrestler Pyroclast** (originally `(38, 15)`, walked to `(36, 12)` pinch point — defeated T12048, `+₽1,836` w/ Amulet Coin, **PokéNav registered!** Hot-line hint: `468-5282` = `HOT-LAVA`): `Sootling ♀ Lv. 48`, `Barbotite ♂ Lv. 52` (`Drought`, `Lava Plume`), `Draclobba ♀ Lv. 51` (Dragon/Fighting — weak to Fairy `Play Rough`!). *(Note: Route north past `(35, 6)` cleanly bypasses the `(36, 12)` pinch point.)*
