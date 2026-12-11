@@ -138,7 +138,8 @@
 - `Locations/BlazingPath.md`: Volcanic lava cavern north of Charnushka Stop (`(10, 5)` <-> `(9, 49)`) — Strength boulder puzzles & cliff-wall power breakers unlocking the generator facility / **Piper**.
 - `Locations/ApocryphalBastion.md`: Stenvard's ruined summit castle reached via `Route 2 (34, 13)` -> deep `Webbed Woods` & `Waterfall Gorge`; `Net Ball`, `TM45 Psych Up`, `Dusk Stone`, `Elixir`, optional side/`Rock Climb` loot, and `Boss Druddighul ♂ Lv. 60` victory log.
 - `Locations/Route19.md`: Volcanic soot-snow trail & Yellowstone prismatic springs west of `Charnushka Stop`, plus secret north **Volcano Satellite Station** (free **`Fire Stone`**!), `Iron`, `Full Heal`, defeated trainers, and alpine trunk junction.
-- `Locations/Route20.md`: Deep Glacier Valley (permanent hail, diagonal/1-tile elevation stairs, pickable cyan `Green Shard` cluster at `(26, 67)` opening SE 7-tier glacier staircase `(39, 73) -> (45, 66)` to seamless east map `(1, 22)`!). `Snowball`, `Max Potion`, `Boarder Slopez`, `Ace Trainer Ahmad` (PokéNav).
+- `Locations/Route20.md`: Deep Glacier Valley (permanent hail, diagonal/elevation stairs, respawning cyan `Green Shard` cluster `(26, 67)`, **Otto's Base Camp `(25, 122)`** free heal & `Holistics`, `rock with an odd indent (35, 55)`, east-glacier Sage staircase, south exit `(17..18, 142)` -> upper `Wood Avens (18, 3)`).
+- `Locations/Route21.md`: `Tarragon Game Lands` west of upper `Wood Avens (6, 3..4)` -> `(84, 8)`; two frozen ice lakes (incl. 2nd-lake slide solution to secret `Gamusnipe` Camp `(9, 38)`), `Ether (71, 15)`, enclosed upper-NE shelf.
 - `Locations/OnsenBathhouse.md`: Hidden Japanese hot-spring resort north of alpine `Route 19 (19..21, 2..5)` — **`₽100` full heal**, Willow hallway cutscene, **Gym Leader Fabrizia** cameo in Women's Bath, plus optional `Raitora` fan & sick Camerupt `Moo-Moo` berry sidequests.
 
 
