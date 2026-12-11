@@ -1763,8 +1763,8 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv54 `Explobra`, Verified Turn 9896 — skipped `Explosion` Lv49 & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 160/160 | Atk 103 | Def 110 | SpA 156 | SpD 112 | Spe 148
-- **Current Moves (FULL 4 SLOTS — `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv55 `Explobra`, Verified Turn 9982 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 162/162 | Atk 105 | Def 112 | SpA 159 | SpD 114 | Spe 151
+- **Current Moves (FULL 4 SLOTS — `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
