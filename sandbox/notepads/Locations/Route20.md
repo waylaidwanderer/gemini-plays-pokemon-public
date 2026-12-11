@@ -3,7 +3,8 @@
 ## Overview & Entry
 - Seamless exit west from alpine **Route 19** via 1-way vertical west ledge `(14, 12)` -> **Route 20 `(46, 29)`**.
 - Signpost `(44, 24)`: `"- Route 20 - Deep Glacier Valley"`.
-- Weather: permanent overworld & battle **Hail**.
+- Weather: permanent overworld & battle **Hail** (wild battle flee timing needs **`sleep 5800`** after `"Wild X appeared!"` to clear the Hail banner before `Down, Right, A`, verified T12557; `4200ms` gets eaten T12546).
+- Decorative small diagonal **blue snow-flowers** & **yellow clover clumps** are walkable scenery (verified T12564).
 
 ## Spatial Mechanics & Verified Quirks
 - **Thin pale-blue horizontal snow bluffs** (e.g., `y=19.5` across `x=28..37`) block stepping `Up` directly (verified T12107/T12109).
@@ -16,10 +17,10 @@
 
 ## Main Path Traveled (High-Level)
 1. **NE Entry -> Upper Highway & Ramparts:** `(46, 29)` -> east diagonal stairs `(32, 28) -> (26, 30)` -> ruined asphalt highway `x=22..24` -> overpass `(23, 18)` -> east plateau stairs `(27, 18..19) -> (32, 18)` -> north stairs `(36, 10) -> (36, 9)` -> upper west stairs `(29, 7..8) -> (27, 6)` -> grand north stairs blocked at `(24, 5)`.
-2. **West Terraces (`x=12`):** West to `(12, 5)`, balcony `(11, 6..7)` -> **`Snowball`** `(9, 6)` (T12120); descended west staircase corridor `x=12, y=13 -> 51` past **Boarder Slopez**.
+2. **West Terraces (`x=12`, 100% enclosed `x=1..19, y=1..55`, verified T12548–T12561):** West to `(12, 5)`, balcony `(11, 6)` -> **`Snowball`** `(9, 6)` (dead-end: boulder `(9..10, 9..10)`, pine `(8, 11)`, cliff `x=7`, verified T12549); descended west staircase corridor `x=12, y=13 -> 51` past **Boarder Slopez** `(13, 16)` (cliffs `x=7..8` & `x=16..17` solid, south cliff `y=52` sealed; exit east at `(19, 49..50)`).
 3. **Lower Central -> SW Grass -> SE Grand Glacier Stairs:**
-   - Crossed west stair `(19, 49..50) -> (22, 49)` past **Ace Trainer Ahmad** `(23, 48)`.
-   - Crossed east stair `(26, 49) -> (27, 50)` (T12184) -> south to `(27, 56)` (unvisited open terrace also stretches east around `(32..34, 50..57)`).
+   - Crossed west stair `(19, 49)` -> shifts `Up` 1 to `(22, 48)` (T12562) past **Ace Trainer Ahmad** `(23, 48)`.
+   - Crossed east stair `(26, 49) -> (27, 50)` (T12184/T12563) -> **Lower-East Terrace `(30..39, 49..60)`** is enclosed east (`x=39..40`) and south (`y=60..61`), housing a symmetrical 8-pine clearing with a **`rock with an odd indent`** at **`(35, 55)`** (no item prompt yet, T12566 — future socket/sidequest/legendary landmark!).
    - Descended SW diagonal stair `/` `(25, 56..57) -> (23, 58)` (T12186) -> looped through tall grass around big pine trees to **`(28, 62)` `Max Potion`** (T12189).
    - South to `(24, 67)` (unvisited SW tall-grass opening at `x=19..22, y=70+`); picked up **`Green Shard`** blocking `(26, 67)` (T12192–T12193; two adjacent uncollected mounds remain at **`(27, 66)`** and **`(27, 68)`**!).
    - Headed east & south to fork **`(32, 74)`**:
