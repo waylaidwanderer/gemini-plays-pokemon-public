@@ -1174,8 +1174,10 @@
   - **`Scientist Hamza` `(42, 7 -> 41, 7)` (`4-way spinner`, flanked 1v1 from `(40, 7)`, `DEFEATED Turn 9884`, `+¥2,940` w/ `Amulet Coin`, `2 Pokémon`):**
     1. `Koffing` ♀ `Lv50` (`Poison`; uses **`Destiny Bond`** + **`Explosion`** — countered cleanly by stalling `Destiny Bond` with `Sticky Web`)
     2. **`Psudust`** ♀ `Lv49` (`#287 Midust` evolution, `Bug / Ground` [weak `2x` to Fire, grounded for `Sticky Web`]; uses `Sleep Powder`, `Pollen Puff`, and priority `+1` **`Powder`** [completely negated by `Seraph`'s `SafetyGoggles`, allowing `Flamethrower` to OHKO!])
-  - **`MadScientist Romeo` `(43, 6)` facing `Right` (`3 Pokémon`, in progress):**
+  - **`MadScientist Romeo` `(43, 6)` facing `Right` (`DEFEATED Turn 9900`, `+¥4,590` w/ `Amulet Coin`, `3 Pokémon`, registers in PokéNav Match Call; verified **Badge #7 Soft Level Cap `>= Lv55`** as conscious `Lv54 Athena`, `Lv54 Electra`, & `Lv54 Seraph` still earned `"Everybody got their fair share!"`):**
     1. `Rotom` (`Fan Form`) Genderless `Lv51` (`Electric / Flying`; uses `Hex`, `Will-O-Wisp` — KO'd by `Seraph` `Acid Spray` + `Flamethrower`, leveling `Electra` to `Lv54`)
+    2. `★ Boombanite` (`#082` Shiny `Boomboom` evolution) Genderless `Lv53` (`Fire / Steel`; uses `Flamethrower`, **`Explosion`** [KO'd `Limulus`]; `Seraph` hit `Lv54`)
+    3. `Weezing` ♂ `Lv51` (`Poison` — OHKO'd by `Lv53 Psyche` `Psybeam`)
 - **Story Cutscene — `Monty`, Giant Bearded Elder (`???`), & `Willow` (`(98, 9) -> (91..93, 12)`, `Turns 9332–9346`):**
   - Interacting with **`Willow`** crouching behind boulder `(98, 9)` from `(99, 9)` leads Iris to spy on **`Monty`** speaking with a towering white-maned bearded elder (`???`, wearing a red-and-blue tunic with a golden ram fleece over his shoulder and iron wrist cuffs) between two lava pools at `(91, 12)`.
   - After `Monty` departs westward, `Willow` and Iris confront `???`, who warns them:
