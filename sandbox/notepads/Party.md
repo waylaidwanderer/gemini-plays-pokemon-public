@@ -25,7 +25,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv51 `Xiphoshell`, ~90% to Lv52; Lv50 Verified Turn 8677 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 136/136 (Lv51) | Lv50: Atk 135 | Def 154 | SpA 86 | SpD 95 | Spe 60
+- **Stats (Lv52 `Xiphoshell`, Verified Turn 9753 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 139/139 | Atk 141 | Def 162 | SpA 90 | SpD 99 | Spe 62
 - **Current Moves (`Cut` [`Turn 9405`], `Surf` [`Turn 5723`], & `Strength` [`Turn 8392`] ALL permanently unlocked in Party field sub-menu; `Strength` [replaced Lv51], `Knock Off` [Lv30, relearnable at Move Relearner!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Cut` (Normal, Physical, 20 PP — **cuts down trees/bushes in the overworld while `Strength` & `Surf` remain permanently unlocked in field usage!** Taught via `HM01` over `Strength` on Turn 9405!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Electra` on Turn 9177; `Magnet` stored in `Battle Items`)
-- **Stats (Lv52 `Galvantula`, leveled up Turn 9266; Lv51 Verified Turn 8731 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 146/146 (Lv52) | Lv51: Atk 95 | Def 79 | SpA 114 | SpD 83 | Spe 133
+- **Stats (Lv53 `Galvantula`, Verified Turn 9752 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 148/148 | Atk 99 | Def 82 | SpA 118 | SpD 86 | Spe 138
 - **Current Moves (FULL 4 SLOTS — `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Sticky Web` (Bug, Status, 20 PP — **weaves a sticky net around the opposing team that lowers every grounded switch-in's Speed `-1`!** Learned upon evolving into `Galvantula` on Turn 3248 over `Screech`!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
