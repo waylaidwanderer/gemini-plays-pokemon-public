@@ -21,6 +21,7 @@
   - **Patchy's Elite-Four-Tier Superboss Leads (`Accepted in Wormwood Borough (14, 12)`, `Turn 6554–6558`):** Lead #1 = **Masked Man Apparition** on **`Sunbleached Cliffs`** (`east of Wormwood Borough`, unscaled Elite-Four-level superboss — defer until League-ready!).
   - **Nest w/ Pokémon Egg Quest (`Scientists Adam & Beaker` in `Wormwood Borough (27, 17)`, `Turn 6581`):** Call `Adam & Beaker` on the PokéNav if we ever spot a nest containing a Pokémon Egg!
   - **Apocryphal Bastion Moss-Covered Knight Armor Static Event (`Summit Citadel Interior (18, 11)`, `Verified Turns 9686–9687`):** Reached via Upper Bastion crumbled west doorway `(12, 70) -> (9, 2) -> (10, 5) -> (2, 10) -> (18, 12)` (`"This armor is peacefully resting in the light filtering through the ceiling. -> Touch it? > Yes / No"`); return right after restocking PokéBalls/Ultra Balls (`and also catch wild Joustorn!`)!
+  - **Route 20 Odd-Indented Rock Shrine `(35, 55)` (`Verified Turn 10268`):** Ceremonial circle of 8 pine trees & blue flowers in southern `Route 20` around `"It's a rock with an odd indent."` (check if an Odd Keystone / artifact fits here later!).
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
