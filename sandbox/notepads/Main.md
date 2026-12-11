@@ -72,6 +72,7 @@
 - **Demeter** (Caroot ♀, #023, Lv. 21, Grass — Produce Pokémon) — Caught in Route 7 South underground lily-pad cavern mossy island in Friend Ball (turn 6580; knows `Razor Leaf`; 51st Pokédex catch!). *(Box 2)*
 - **Nidhogg** (Snaptrap ♂, #217, Lv. 35, **Grass/Dragon**, **`Arena Trap`** — Bug Trap Pokémon) — Secret static encounter caught in **Wood Avens Magical Leaf Flower Shop `(2, 7)`** (watered w/ `Phanpy Pail` + fed Mrs. Valentine's `Haban Berry`) in Great Ball (turn 8921; knows `Dual Chop` + Grass move!). *(Box 2)*
 - **Titania** (Aromatisse ♀, #058, Lv. 35, **Fairy** — Fragrance Pokémon) — Secret **Fairy Ring** ritual encounter in hidden NE **Route 16** grove `(18, 8)` (behind Rock Smash rock `(55, 7)` / Cut bush `(54, 8)` north of Clara), caught in Great Ball (turn 9352; knows `GrassWhistle, Aromatherapy, Attract/Captivate`; *54th Dex entry!*). *(Box 2)*
+- **Brigid** (Darmanitan ♀, #247, Lv. 40, **Fire / Zen Mode [Fire/Psychic]** — Blazing Pokémon) — Secret hidden thick snow heap encounter on **Route 20 `(23, 89)`** (melted with `Vulcan`'s `Flash Fire`), caught 1st ball in **Ultra Ball** (turn 12860; Dex #247!). *(Box 2)*
 
 ## Rivals' Starters
 - **Monty:** Marmroot ♂ (Groundhog Pokémon)

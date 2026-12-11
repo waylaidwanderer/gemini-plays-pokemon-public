@@ -65,3 +65,4 @@
 - **`Max Potion`** — `(28, 62)` (T12189)
 - **`Green Shard`** — `(26, 67)` (T12192–T12193, cyan mound; **`(27, 66)`** & **`(27, 68)`** uncollected)
 - **`Lucky Egg`** — Secret East Cliff `(9, 9)` inside Cuttable Garden (dark-blue Ball behind `Cut` bushes, T12209!)
+- **Secret Static `Zen Mode Darmanitan ♀ Lv. 40` (`Brigid` — Box 2):** Hidden under thick snow heap at **`(23, 89)`** (north corridor above Otto's camp via `(18, 117)` past `Skier Aisha (18, 108)` & `Boarder Slushy (24, 99)`). Melted with `Vulcan`'s `Flash Fire` and caught 1st ball in Ultra Ball (T12860)!
