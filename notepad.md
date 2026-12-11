@@ -1168,7 +1168,8 @@
 - [x] **Scientist Kobe** `(39, 7)` (defeated T12068, `+₽2,940` w/ Amulet Coin): `Koffing ♂ Lv. 50` (`Destiny Bond`, `Explosion`!), `Magneton Lv. 49`.
 - [x] **Ninja Boy Haydn** `(62, 7)` (west half ash grass — defeated T12096, `+₽1,248` w/ Amulet Coin): `Vibrava ♂ Lv. 50` (`Uproar`), `Koffing ♂ Lv. 49` (`Destiny Bond`, `Explosion` — dodged w/ `Orpheus` `Dig`!), `Kabukin ♀ Lv. 52` (`PhantomForce`, weak to `Air Slash`).
 - [x] **Kindler Nikodem** `(66, 11)` (east half / `Route 18` — defeated T12264, `Caspian` 3-0 solo, `Electra` -> **Lv. 51**): `Camerupt ♀ Lv. 49`, `Fumonster ♂ Lv. 49`, `Boruketel ♀ Lv. 50`.
-- [ ] Skipped optional trainers: scientists `(42, 7)` & `(43, 6)`, climber `(24, 8)`, beanie NPC `(57, 12)` beside southern prismatic spring, spinning green-sunglasses trainer `(38, 8)`.
+- [x] **Ruin Maniac Oskar** `(24, 8)` (`Route 18` — defeated T12304, 0 items; `Caspian` -> **Lv. 54**, `Shellie` -> **Lv. 56**, `Orpheus` -> **Lv. 53** [skipped `Skull Bash`], `Ares` -> **Lv. 53**): `Ferrothorn ♂ Lv. 50`, `Ontomb Lv. 51` (`Earth Power`), `Nosepass ♂ Lv. 50`.
+- [ ] Skipped optional trainers: scientists `(42, 7)` & `(43, 6)`, beanie NPC `(57, 12)` beside southern prismatic spring, spinning green-sunglasses trainer `(38, 8)`.
 
 
 <hr>
