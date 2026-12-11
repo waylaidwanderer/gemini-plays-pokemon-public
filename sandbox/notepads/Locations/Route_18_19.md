@@ -36,6 +36,10 @@
     1. `Sootling` ♀ `Lv48` (`Fire / Rock`; uses **`Magma Storm`**, `Lava Plume`)
     2. **`Draclobba`** ♀ `Lv51` (`#253 Dragtite` evolution, **`Dragon / Fighting`**, Ability **`Mold Breaker`**, `<94 Spe`; uses `Dragon Rush`, `Submission` [recoil], `Circle Throw` [priority `-6` phazing])
     3. **`Barbotite`** ♂ `Lv52` (`#258 Sootling` evolution, **`Fire / Rock`**, Ability **`Drought`**, `<94 Spe`; uses `Lava Plume`)
+  - **`Ruin Maniac Oskar` `(24, 8)` (`spinner`, `DEFEATED Turn 9988`, `+¥2,142` w/ `Amulet Coin`, `3 Pokémon` [dark Ball in Slot 4!]; leveled `Psyche -> Lv54` & `Seraph -> Lv55` [skipped signature `Grand Finale`]):**
+    1. `Ferrothorn` ♂ `Lv50` (`Grass / Steel`; uses `Power Whip`, **`SelfDestruct`**)
+    2. `Ontomb` Genderless `Lv51` (`Ground / Ghost`; uses **`Kings Shield`**, `Psyshock`)
+    3. `Nosepass` ♂ `Lv50` (`Rock`, Ability **`Sturdy`**; uses `Zap Cannon`)
 - **Story Cutscene — `Monty`, Giant Bearded Elder (`???`), & `Willow` (`(98, 9) -> (91..93, 12)`, `Turns 9332–9346`):**
   - Interacting with **`Willow`** crouching behind boulder `(98, 9)` from `(99, 9)` leads Iris to spy on **`Monty`** speaking with a towering white-maned bearded elder (`???`, wearing a red-and-blue tunic with a golden ram fleece over his shoulder and iron wrist cuffs) between two lava pools at `(91, 12)`.
   - After `Monty` departs westward, `Willow` and Iris confront `???`, who warns them:
