@@ -85,3 +85,7 @@
   - **`Ninja Boy Connor` `(80, 10)` (`camouflaged between rocks, pops out at (80, 11)`, `DEFEATED Turn 10081`, `+¥1,248` w/ `Amulet Coin`, `2 Pokémon`; leveled `Electra -> Lv55` w/ `Bug Buzz`):**
     1. `Dragtite` ♀ `Lv51` (`Rock / Dragon`; uses `Cragalanche`, `Rock Slide`, `Break Swipe`)
     2. `Fumonster` ♂ `Lv52` (`Poison`; uses `Venoshock`, `Fire Fang`)
+  - **`Ninja Boy Haydn` `(62, 7)` (`camouflaged as winter bramble, pops out at (62, 8)`, `DEFEATED Turn 10096`, `+¥1,248` w/ `Amulet Coin`, `3 Pokémon`):**
+    1. `Vibrava` ♂ `Lv50` (`Ground / Dragon`; uses `Rock Slide`)
+    2. **`Kabukin`** ♀ `Lv52` (`Bug`-type kabuki/cocoon Fakemon — OHKO'd by `Lv55 Seraph` `Flamethrower`; uses `Bug Buzz`)
+    3. `Koffing` ♂ `Lv49` (`Poison` — OHKO'd by `Lv55 Seraph` `Flamethrower`)
