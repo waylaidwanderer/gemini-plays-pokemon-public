@@ -1255,6 +1255,7 @@
 - **Skier Freya** `(12, 93)` (T12632, `Caspian` 3-0 solo + 3x `Copper Slash` cash = `+₽1,230`, PokéNav registered T12635): `Clefable ♀ Lv. 55` (`Meteor Mash`), `Cephalpalm Lv. 54` (OHKO'd by `Copper Slash`), `Snowtyv` (OHKO'd by `Copper Slash`).
 - **Ace Trainers Alec & Josie** `(31/33, 133)` Double Battle (T12702, **`+₽7,848` + `₽412` copper = `+₽8,260`**, 2 Revives used): `Politoed ♀ Lv. 55` (`Water Absorb`, `Hydro Pump`), `Doedicrush ♀ Lv. 55` (Ground, held `Passho Berry`, `Protect`, `Thunder`, `DragonHammer`), `Overgrove ♀ Lv. 55` (Grass/Rock, `Seed Bomb`, `Rock Slide`), `Starmie Lv. 54` (`Hydro Pump`, `Recover`). *(Doubles UI note: **white-flashing** sprite = selected target; default single-target = **Foe Right**, `Left` = **Foe Left**; multi-target spread moves [`Surf`, `Discharge`, `Hyper Voice`] also require 1 confirmation `A` on the target pulse. Party switcher always starts on Left Top in Doubles.)*
 - **Sage Gimel** `(32, 115)` (T12764, 0 items, +1x `Copper Slash` `₽420`!): `Pangshi ♂ Lv. 55` (Ghost/Fighting, `Drain Punch`, `PhantomForce`), `Chandelure ♂ Lv. 53` (OHKO'd by `Ares` `Crunch`), `Neurtilus ♂ Lv. 55` (`Thunderbolt`).
+- **Sage Dalet** `(35, 108)` (T12774, `Caspian` 2-0 OHKO solo w/ `Aqua Tail`, 0 items!): `Darmanitan ♂ Lv. 54`, `Darmanitan`.
 
 ## Unfought / Noted Trainers & Branches
 - Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`.
