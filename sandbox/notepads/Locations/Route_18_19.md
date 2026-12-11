@@ -62,6 +62,6 @@
 
 ## Route 19 (`South Entry: (13, 25) <-> Route 18 (25, 0)`, `Entered Turn 10010`)
 - **Environment (`Verified Turns 10010–10014`):** Clear alpine snow and stepped mountain cliff terraces (`no falling soot-snow particle animation, so overworld steps settle instantaneously!`). Three parallel north-facing paths rise from the southern base (`(6..18, 17..25)`):
-  1. **West Base Trail `(5, 13)`:** Gated by `Rock Smash` boulder `(5, 12)` (`spawned wild Rock-Smash Monsmoke ♂ Lv41 on Turn 10014`).
+  1. **West Base Trail `(5, 13)` (`CLEARED Turns 10014–10021`):** Gated by `Rock Smash` boulder `(5, 12)` (`spawned wild Rock-Smash Monsmoke ♂ Lv41 on Turn 10014`). Dead-end alcove at `(4..7, 8)` with friendly Fossil Researcher NPC `(4, 7)` explaining that prehistoric volcanic ash & pyroclastic eruptions created `Route 19`'s volcanic fossil beds (`blocked on the east by cliff step (8, 8) and rock pillar (9, 7)`).
   2. **Center Diagonal Staircase `(12..14, 13..14)`:** Gated by `Rock Smash` boulder `(13, 14)` below `Ruin Maniac` at `(11, 12)`.
   3. **East Base Trail `(18, 13)`:** Gated by `Rock Smash` boulder `(18, 12)`.
