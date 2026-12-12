@@ -9,6 +9,10 @@
 - **Environment & Level Cap (`Verified Turns 10754–10776`):** Drifting snowball particle animation (`batch overworld movements!`), **clear in-battle weather** (`no Hail!`), and **Badge #7 Soft Level Cap `>= Lv60`** (`Seraph` and `Psyche` both leveled up cleanly to `Lv59` on `Turns 10772 & 10775`!).
 - **Landmarks & Puzzles:**
   - **Sliding Ice Pond #1 `(70..78, 5..10)` (`Solved Turn 10756`):** Step onto `(78, 8)` from eastern grass shore `(79, 8)` and slide `1x Left` straight across boulder-free row `y = 8` onto western snow shore `(69, 8)` (`snow boulder (73, 6) checked empty`).
+  - **Sliding Ice Lake #2 `(44..55, 5..17+)` (`Northern 7-Bounce Exit Solved Turns 10779–10781`):**
+    - From eastern entry chute `(56, 12)`, slide: `Left` -> `(53, 12)` (`against boulder (52, 12)`), `Up` -> `(53, 8)` (`below boulder (53, 7)`), `Left` -> `(46, 8)` (`right of boulder (45, 8)`), `Down` -> `(46, 10)` (`above boulder (46, 11)`), `Right` -> `(50, 10)` (`left of boulder (51, 10)`), `Down` -> `(50, 14)` (`above boulder (50, 15)`), `Left` -> `(49, 14)` (`right of boulder (48, 14)`), and `Up` straight out northern exit **`(49, 4) -> (49, 0)`** (`note: sliding Down from (49, 4) down boulder-free column x = 49 crosses the entire lake straight south!`).
+  - **Northern `Gamusnipe` Hunting Camp Sub-Map (`South Entry: (9, 38) <-> Route 21 (49, 0)`, `Entered Turn 10782`):**
+    - Yurt campsite (`(3..15, 28..35)`) where camper `(8, 34)` tips Iris off to her buddy `(9, 21)` at the northern treeline, who offers `"Go hunting for 'snipes? > Yes / No"` (`explaining to stand around with a flashlight in the forest clearing (9, 10) for Gamusnipe`). Each `"Wait for a couple minutes? > Yes / No"` cycle shines a flashlight at `(9, 9)` for **120 real seconds (`7200` frames)**.
 - **Trainers (`Route 21`):**
   - **`Hunter Chaviv` `(67, 13 -> 67, 10)`** (`4-way spinner`, `DEFEATED Turn 10766`, `2 Pokémon`):
     1. `Scaribou` ♂ `Lv59` (`Normal / Steel`; `Double-Edge` [huge STAB recoil!], weak `2x` to `Fire` & `2.5x` to `Fighting`)
