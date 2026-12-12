@@ -702,7 +702,15 @@
     - **Upper Northeast Temple Sanctum `(46..55, 8..14)` (`Reached via 4-tier Grand Staircase (52..53, 19 -> 14)`, `Verified Turns 11310–11313`):**
       - Contains purple votive candles `(52, 10)` & two pink prayer mats `(50..51, 10)` and `(53, 10..11)`.
       - **Gold TM Ball `(55, 9)`:** **`TM04 Dual Chop`** (`collected Turn 11313`!).
-      - **North Decorative Brick Wall `(51..53, 7)`** & **West High Wooden Suspension Bridge `(45, 9 -> 26, 9)`** (`spans high above the lower central cavern & sunlit cave exit (43, 7)`).
+      - **North Decorative Brick Wall `(51..53, 7)`** & **West High Wooden Suspension Bridge `(45, 9 -> 29, 9)`** (`spans high above the lower central basin & sunlit cave exit (43, 7)`).
+    - **Upper Ring Loop Completion (`Northwest Plateau -> Western Mid-Plateau -> Central North Staircase (19..20, 40)`, `Verified Turns 11326–11341`):**
+      - Optional `Dragon Tamer` at `(16, 10)` (`facing Right; y = 8 passes behind him`).
+      - **West 4-tier Grand Staircase `(13..14, 14 -> 19)`** descends to Western Mid-Plateau `(8..26, 20..38)`:
+        - East pocket `(22..26, 20..22)` is an empty dead end.
+        - **Southbound One-Way `Strength` Shortcut `(9..12, 39..41)`:** Leads down `(12..13, 43)` toward the `Route 22` west entrance `(9, 57)`.
+        - **West Twin Archways `(13, 31..32)` & `(17, 31..32)`:** Connect east onto the Central Upper Ridge `(18..25, 29..39)` directly above the **Central North Staircase `(19..20, 40)`** (`completing the full 1F upper ring loop!`).
+      - **Blue Item Ball `(24, 33)` (`behind Rock Smash rocks (23, 33) & (24, 32)`):** **`Macho Brace`** (`collected Turn 11340`!).
+      - **Inner Basin (`North of cliff wall (18..22, 28..29)`):** Low-elevation inner basin containing a **Glowing Cyan Crystal `(16, 27)`** (`+ Rock Smash rock (15, 26)`) and the **Northern Sunlit Cave Doorway `(43, 7)`** (`entered from exterior Mt. Thunder via sunlit doorway (31, 41)`!).
 - **Wild Pokémon (`1F`):**
   - `Ursaring` (`Lv53–54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
   - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
