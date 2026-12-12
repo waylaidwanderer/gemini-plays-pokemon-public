@@ -44,6 +44,7 @@
 - [Route 18 & 19 — Soot-Snow Trail](Locations/Route_18_19.md) — Volcanic soot-snow mountain trail west of Charnushka Stop.
 - [Route 20, Onsen Bathhouse, & Fort Elderflower](Locations/Route_20_Elderflower.md) — Deep Glacier Valley connecting Route 19 and Wood Avens north to Onsen Bathhouse, Fort Elderflower, & Mt. Thunder.
 - [Route 21, Camp Tarragon, & Route 22](Locations/Route_21_Camp_Tarragon.md) — Snowy mountain highway west of Upper Wood Avens leading to Camp Tarragon and Route 22.
+- [Mt. Thunder](Locations/Mt_Thunder.md) — Sacred storm-peak dungeon north of Route 22 leading to Peak of Kings and Route 23 / Fort Elderflower.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
@@ -673,6 +674,27 @@
   - Won Rock-Paper-Scissors with **Paper** (both Monty and Willow threw Rock!), earning first pick of the three custom Monomyth starters.
 
 
+
+
+<hr>
+
+<h1><code>Locations/Mt_Thunder</code></h1>
+
+# Mt. Thunder (`Peak of Kings`)
+
+## Regional & Story Context
+- **Regional Map Position:** `(4, 2)` on `Athanto Map` (`connected via Route 22 (18, 6) <-> Mt. Thunder 1F (8, 57) -> (9, 57)`; `Peak of Kings` sits west at `(2, 2)`, and `Route 23 (5..8, 2)` leads east to `Fort Elderflower (9, 2)`).
+- **Warnings & Customs (`Verified in Camp Tarragon Turns 10871 & 11152`):**
+  - Certain Pokémon have special location-based evolutions/behaviors on `Mt. Thunder`.
+  - A sect of guardian monks & Dragon Tamers protects the sanctity of `Mt. Thunder` (**show respect and peace whenever prompted!**).
+
+## 1F — Lower Candlelit Temple Cavern (`West Entry: (8, 57) -> (9, 57) <-> Route 22 (18, 6)`, `Entered Turn 11225`)
+- **Topology (`Verified Turns 11225–11229`):**
+  - Zero snowfall particle delay indoors.
+  - East corridor `(9..25, 55..57)` leads to a `Rock Climb` wall at `(27..29, 60)` and a carved stone brick temple walkway `(21..23, 52..54)` flanked by purple votive candles `(22, 52)`.
+- **Trainers (`1F`):**
+  - **`Dragon Tamer Victor` `(23, 50 -> 23, 53)`** (`scripted ambush when stepping onto y = 54 along the temple brick walkway`, `"Halt, knave! This mountain is sacred land!"`, **`3 Pokémon`**):
+    - *(In Progress Turn 11230)*
 
 
 <hr>
