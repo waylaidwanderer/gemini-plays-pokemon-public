@@ -27,7 +27,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`, `Phanes`, `Hestia`, `Arcturus`, `Erato`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`, `Phanes`, `Hestia`, `Arcturus`, `Erato`, `Glypta`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -707,7 +707,7 @@
   - `Ursaring` (`Lv53–54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
   - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
   - `Swoobat` (`Lv53`, Psychic/Flying — encountered & caught **`Erato`** `Turns 11301–11308`)
-  - `Doedicrush` (`Lv53`, Original glyptodont Fakemon — encountered `Turn 11316`; knows `Hammer Arm`)
+  - `Doedicrush` (`Lv53`, `#074` Electric/Ground Pylon Pokémon — encountered & caught **`Glypta`** `Turns 11316–11326`; knows `Hammer Arm`, `Electric Terrain`)
 - **Trainers (`1F`):**
   - **`Dragon Tamer Victor` `(23, 50 -> 23, 53)`** (`scripted ambush when stepping onto y = 54 along the temple brick walkway`, `"Halt, knave! This mountain is sacred land!"`, **`3 Pokémon`**, defeated `3-0` w/ `0` damage & `0` items on `Turn 11248`, `¥2,280`, defeat quote: `"You seem to know respect!"`, post-battle chivalry quote: `"I'm glad to know a chivalrous Trainer such as yourself. We must duel again!"` -> **registered `Dragon Tamer Victor` in `PokéNav` on `Turn 11251`!**):
     1. `Druddigon` ♀ `Lv58` (`Dragon`)
@@ -2224,6 +2224,7 @@
 - **Hestia — Thatchoof (♀, Lv49, `#302` Warmth Pokémon):** **`Ice / Ground`** (`4'07"`, `282.0 lbs.` [`127.9 kg`, `+0` Heavy Ball tier], placed in `Box 3` — Original warm thatched-yurt ungulate/sauropod Fakemon; PokéDex: *"Thatchoof eats enormous amounts of food to upkeep its tremendous body-heat. Prey Pokémon in the tundra often hide in Thatchoof herds for warmth."*; caught in an `Ultra Ball` after `Sleep Powder` + `Psybeam` on `Route 22 — Thunder's Foothills (13, 67)` & nicknamed **`Hestia`** on Turns 10946–10965; observed moves on species: `Earth Power`, `Blizzard`, `Haze`).
 - **Arcturus — Ursaring (♂, Lv54, `#277` Hibernator Pokémon):** **`Normal`** (`5'11"`, `277.3 lbs.`, placed in `Box 3`; PokéDex: *"Ursaring draws a large boundary circle around its territory. Any person or Pokémon unfortunate enough to be caught is in serious danger."*; caught first ball in an `Ultra Ball` after `Spore` + `Psybeam` inside `Mt. Thunder` 1F `(40, 38)` & nicknamed **`Arcturus`** on Turns 11256–11266; check if `Mt. Thunder` has a location-based evolution into `Ursaluna`!).
 - **Erato — Swoobat (♀, Lv53, `#134` Courting Pokémon):** **`Psychic / Flying`** (`2'11"`, `23.1 lbs.`, placed in `Box 3`; PokéDex: *"The ultrasonic waves emitted by a courting male resonate at binaural frequencies, which are believed to help uplift moods."*; caught first ball in an `Ultra Ball` after `Spore` + `Psybeam` inside `Mt. Thunder` 1F `(51, 23)` & nicknamed **`Erato`** on Turns 11301–11308; observed move: `Psychic`).
+- **Glypta — Doedicrush (♀, Lv53, `#074` Pylon Pokémon):** **`Electric / Ground`** (`4'07"`, `152.3 lbs.`, placed in `Box 3` — Original traffic-pylon-shelled glyptodont Fakemon; PokéDex: *"Doedicrush's favorite attack method is to spin in its shell against prey at high speeds, rapidly pressing and unpressing its shocking back plates."*; caught in an `Ultra Ball` after `Spore` + `Psybeam` inside `Mt. Thunder` 1F west of the upper suspension bridge & nicknamed **`Glypta`** on Turns 11316–11326; observed moves: `Hammer Arm`, `Electric Terrain`).
 
 
 
