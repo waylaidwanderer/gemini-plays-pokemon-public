@@ -1521,9 +1521,15 @@
     3. `Boldore` ♀ `Lv56` (`Rock`, Ability: `Weak Armor`; `Stomping Tantrum`, `Cragalanche`)
     4. `Baskoil` ♀ `Lv56` (`Electric` basking-shark/Tesla-coil Fakemon, ~320 HP; `Thunderbolt`, `Stockpile`, `Spit Up`)
     5. `Glalie` ♀ `Lv56` (`Ice`; `Crunch`, **`Cryo Mouth`** [custom Ice biting move])
-  - **`Hunter Zuriel` `(18, 52)`** (`crouched in eastern ridge grass, 4-way spinner`, `DEFEATED Turn 10986`, `2 Pokémon`):
+  - **`Hunter Zuriel` `(18, 52)`** (`crouched in eastern ridge grass, 4-way spinner`, `DEFEATED Turn 10986` for `¥2,088`, `2 Pokémon`):
     1. `Wolfman` ♂ `Lv55` (`Ice`)
     2. `Albongo` ♀ `Lv58` (`Ice / Normal`; `Double-Edge`, Ice move — zero SE moves vs `Water/Fighting` `Limulus`!)
+  - **`Hunter Samson` `(20, 39)`** (`4-way spinner in lower central basin, reached via upper ridge (25, 48) -> (18, 46) -> (13, 43) -> diagonal stairs (15..16, 39..40) -> (17, 41)`, `DEFEATED Turn 11014`, `3 Pokémon` — celestial/bioluminescent theme):
+    1. `Bulboyant` ♂ `Lv55` (`Electric` floating lightbulb-belly pre-evo of `Baskoil`, `1x` to `Bug`; `Thunderbolt`)
+    2. `Hirameken` ♂ `Lv56` (`Water` [or `Water/Ground` / `Water/Rock`] starry flatfish Fakemon, `>150 Spe` [or Choice Scarf], **`2x+` weak to `Grass`**; `Hydro Pump`)
+    3. Regional `Staryu` `Lv58` (amber-core variant, **`1x` neutral to `Grass`** [non-Water!]; `Light Screen`)
+- **Spatial Mechanics (`Route 22` Multi-Elevation Snow Bevels, `Verified Turns 10990–10997`):**
+  - Subtle horizontal cyan snow-bevel lines (e.g., `(18..22, 44/45)` and `(25..27, 41/42)`) mark solid elevation step differences between adjacent snow terraces; route around them via diagonal staircases (`(15, 54)` climbing east, `(15..16, 39..40)` descending southeast, `(23, 40..41)` climbing east).
 
 
 <hr>
@@ -2044,7 +2050,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv58 `Stalkern`, Verified Turn 10914 — skipped `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 149/149 | Atk 74 | Def 90 | SpA 124 | SpD 111 | Spe 82
+- **Stats (Lv59 `Stalkern`, Verified Turn 11012 — skipped `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 151/151 | Atk 75 | Def 91 | SpA 126 | SpD 113 | Spe 84
 - **Current Moves (FULL 4 SLOTS — `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
