@@ -694,7 +694,7 @@
   - East corridor `(9..25, 55..57)` leads to a `Rock Climb` wall at `(27..29, 60)` and a carved stone brick temple walkway `(21..23, 52..54)` flanked by purple votive candles `(22, 52)`.
 - **Trainers (`1F`):**
   - **`Dragon Tamer Victor` `(23, 50 -> 23, 53)`** (`scripted ambush when stepping onto y = 54 along the temple brick walkway`, `"Halt, knave! This mountain is sacred land!"`, **`3 Pokémon`**):
-    - *(In Progress Turn 11230)*
+    1. `Druddigon` ♀ `Lv58` (`Dragon`)
 
 
 <hr>
