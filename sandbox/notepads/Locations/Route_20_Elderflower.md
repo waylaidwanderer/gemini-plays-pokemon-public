@@ -42,6 +42,10 @@
     2. `Uvbeard` ♀ `Lv54` (`Fire / ...` solar-panel horned dragon Fakemon, `2x+` weak to `Ground`; `Heat Crash`)
     3. `Sunflora` ♂ `Lv55` (`Grass`, `2x` weak to `Flying`)
     4. `Tangela` ♀ `Lv56` (`Grass`, OHKO'd by `Athena`'s `Air Slash`)
+  - **`Ace Trainer Tessa` `(19, 73)`** (`facing Up/4-way above stairs (18..19, 79)`, `DEFEATED Turn 10734` w/ 0 items used & `Amulet Coin`, `3 Pokémon`):
+    1. `Elemink` ♀ `Lv57` (`Normal` -> transforms to match Terrain via **`Terraincast`** Ability; used `Psychic Terrain` -> `Psychic`-form + `TerrainPulse`; `<159 Spe`)
+    2. `Rockem` Genderless `Lv56` (`Ice`-type [immune to `Hail`, `2x+` weak to `Fighting`] boxing ice-golem Fakemon w/ **`Mold Breaker`**; `Icicle Crash`)
+    3. `Vinccino` ♂ `Lv57` (`Cinccino` evolution, immune to `Hail` [`Normal / Ground` or `Ice / Ground` or `Overcoat`], `<114 Spe`; `Bullet Seed` [non-`Skill Link`], `Bulldoze`)
   - **`Boarder Svalbard & Skier Danielle` `(17, 83) & (23, 83)`** (`Double Battle below stairs (18..19, 79)`, `DEFEATED Turn 10315` 5-0 w/ 0 items used!):
     1. `Froslass` ♀ `Lv54` (`Ice / Ghost`, OHKO'd Turn 1 by `Seraph`'s `Flamethrower`)
     2. `Incuram` ♂ `Lv55` (`Inculamb` evolution; `Aura Sphere`, `Protect`, status move)
