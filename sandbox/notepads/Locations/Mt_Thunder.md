@@ -19,7 +19,7 @@
       - **Southeast Ascension Exit `(54..55, 41) -> (53..54, 35) -> (57, 31)` (`Verified Turns 11354–11357`):**
         - Reached from `(31, 43)` by walking east along `y = 43` to `(47, 43) -> (51, 42) -> (54, 42)` and climbing stairs `(54..55, 41)`.
         - **Blue Item Ball `(50, 38)`:** **`Moon Stone`** (`collected Turn 11356`!).
-        - Climbing stairs `(53..54, 35)` leads directly to the **Eastern Sunlit Cave Exit `(56, 31) -> (57, 31)`** (`with a northward one-way return ledge at (52..55, 29)`).
+        - Climbing stairs `(53..54, 35)` leads directly to the **Eastern Sunlit Cave Exit `(56, 31) -> (57, 31)`** (`with a northward one-way return ledge at (52..55, 29)`), which warps into a **Secret Furnished TV-Creature Den `(6, 15) -> (7, 15)`** (`Verified Turns 11358–11361`: filled with refrigerators, couches, mirror cabinets, cardboard boxes, and houseplants; stepping onto `y = 10` below the purple antennaed creature at `(11, 7)` watching TV `(11, 5)` triggers `"This creature is... Watching television? -> Grab the creature's attention? > Yes / No"` — return at 100% 6/6 HP with restocked Ultra Balls!).
     - **Upper Northeast Temple Sanctum `(46..55, 8..14)` (`Reached via 4-tier Grand Staircase (52..53, 19 -> 14)`, `Verified Turns 11310–11313`):**
       - Contains purple votive candles `(52, 10)` & two pink prayer mats `(50..51, 10)` and `(53, 10..11)`.
       - **Gold TM Ball `(55, 9)`:** **`TM04 Dual Chop`** (`collected Turn 11313`!).

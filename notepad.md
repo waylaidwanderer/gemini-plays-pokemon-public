@@ -24,6 +24,7 @@
   - **Nest w/ Pokémon Egg Quest (`Scientists Adam & Beaker` in `Wormwood Borough (27, 17)`, `Turn 6581`):** Call `Adam & Beaker` on the PokéNav if we ever spot a nest containing a Pokémon Egg!
   - **Apocryphal Bastion Moss-Covered Knight Armor Static Event (`Summit Citadel Interior (18, 11)`, `Verified Turns 9686–9687`):** Reached via Upper Bastion crumbled west doorway `(12, 70) -> (9, 2) -> (10, 5) -> (2, 10) -> (18, 12)` (`"This armor is peacefully resting in the light filtering through the ceiling. -> Touch it? > Yes / No"`); return right after restocking PokéBalls/Ultra Balls (`and also catch wild Joustorn!`)!
   - **Route 20 Odd-Indented Rock Shrine `(35, 55)` (`Verified Turn 10268`):** Ceremonial circle of 8 pine trees & blue flowers in southern `Route 20` around `"It's a rock with an odd indent."` (check if an Odd Keystone / artifact fits here later!).
+  - **Mt. Thunder Secret Furnished TV-Creature Den (`Mt. Thunder 1F (57, 31) -> Den (11, 7)`, `Verified Turns 11358–11361`):** Reached directly along the lower floor of `Mt. Thunder 1F` (`(21, 43) -> (54, 42) -> stairs (54, 41) & (53, 35) -> (57, 31)`, zero puzzles required!); stepping onto `(10, 10)` prompts `"This creature is... Watching television? -> Grab the creature's attention? > Yes / No"`. Return right after restocking Ultra Balls & healing 6/6 in `Fort Elderflower`!
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
@@ -701,7 +702,7 @@
       - **Southeast Ascension Exit `(54..55, 41) -> (53..54, 35) -> (57, 31)` (`Verified Turns 11354–11357`):**
         - Reached from `(31, 43)` by walking east along `y = 43` to `(47, 43) -> (51, 42) -> (54, 42)` and climbing stairs `(54..55, 41)`.
         - **Blue Item Ball `(50, 38)`:** **`Moon Stone`** (`collected Turn 11356`!).
-        - Climbing stairs `(53..54, 35)` leads directly to the **Eastern Sunlit Cave Exit `(56, 31) -> (57, 31)`** (`with a northward one-way return ledge at (52..55, 29)`).
+        - Climbing stairs `(53..54, 35)` leads directly to the **Eastern Sunlit Cave Exit `(56, 31) -> (57, 31)`** (`with a northward one-way return ledge at (52..55, 29)`), which warps into a **Secret Furnished TV-Creature Den `(6, 15) -> (7, 15)`** (`Verified Turns 11358–11361`: filled with refrigerators, couches, mirror cabinets, cardboard boxes, and houseplants; stepping onto `y = 10` below the purple antennaed creature at `(11, 7)` watching TV `(11, 5)` triggers `"This creature is... Watching television? -> Grab the creature's attention? > Yes / No"` — return at 100% 6/6 HP with restocked Ultra Balls!).
     - **Upper Northeast Temple Sanctum `(46..55, 8..14)` (`Reached via 4-tier Grand Staircase (52..53, 19 -> 14)`, `Verified Turns 11310–11313`):**
       - Contains purple votive candles `(52, 10)` & two pink prayer mats `(50..51, 10)` and `(53, 10..11)`.
       - **Gold TM Ball `(55, 9)`:** **`TM04 Dual Chop`** (`collected Turn 11313`!).
