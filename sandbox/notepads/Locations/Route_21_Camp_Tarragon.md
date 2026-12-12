@@ -45,8 +45,10 @@
     - Bearded Elder `(2, 3)`: Explains the Tarragon have found harmony with the **guardian spirit of `Mt. Thunder`**, though the Sages whisper the mountain has had a strange aura for some time.
   - **Southeast Lodge `(38, 14)` (`Entered Turns 10880–10883`):**
     - Mother `(2, 3)` & Parka Child `(3, 4)`: Explain how Tarragon trackers follow warm `Thatchoof` herd migrations across the mountains.
-  - **Great Longhouse `(31, 6)` (`Checked Turns 10884–10885`):**
-    - Currently locked during an active meeting (`"Huh? It looks like some kind of village meeting is going on inside. -> Probably not wise to interrupt now."`).
+  - **Great Longhouse `(31, 6)` (`Unlocked via Route 22 Summit Pocozuna Cutscene Turns 11074–11109`):**
+    - Initially locked during an active village meeting (`Turns 10884–10885`) until triggering **`Pocozuna`** at `Route 22 (18, 14)`.
+    - Interior (`13x13` hall, exit mat at bottom): **Village Chief `Esau` `(6, 5)`**, **`Khan` `(4, 8)`**, and **Tarragon Champion `Adriel` `(7, 6)`** (`horned beast-helm custom portrait boss`).
+    - **`Tarragon War-Drum` Trial:** `Khan` vouches for Iris after hunters carry her back from `Pocozuna`'s sumo ring; Chief `Esau` explains that `Pocozuna` is the first of `Mt. Thunder`'s rites of passage and only answers a challenge sounded on a **`Tarragon War-Drum`**, ordering Iris to defeat **`Adriel`** (`"Are ya ready?! > Yes / No"`) to claim his newly crafted war-drum!
   - **Central Firepit Rest Healer `(29, 10)` (`Verified Turns 10886 & 11030–11032`):**
     - Woman sitting on log `(29, 10)` offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`, moves player onto log `(29, 11)` with `"sleep 8500"` fade + jingle, followed by **5** poetic post-heal text boxes ending on `"Just keep moving."`, and sets `Camp Tarragon` respawn checkpoint!).
   - **Western Coastline (`x = 14..22, y = 6..14`):**
@@ -86,5 +88,7 @@
     1. `Zoroark` ♂ `Lv57` (`Dark`, Ability: `Illusion` [disguised as `Hviskinne Lv54`]; `Night Daze`, custom move **`Crisis Claw`** [`Electric` or `Flying` claw move — triggered `Anticipation` on `Water/Fighting` `Limulus` and hit `Fire/Poison` `Seraph` for `1x` neutral])
     2. `Hviskinne` ♂ `Lv54` (`Normal / Ghost`; `Shadow Ball`)
     3. `Frigidier` ♂ `Lv55` (`Ice` [likely `Ice / Ghost` chest-hole yeti/wendigo Fakemon]; `2x` weak to `Fire`, OHKO'd by `Seraph`'s `Flamethrower`)
-- **Spatial Mechanics (`Route 22` Multi-Elevation Snow Bevels, `Verified Turns 10990–10997`):**
+- **Spatial Mechanics & Summit Event (`Route 22`, `Verified Turns 10990–11106`):**
   - Subtle horizontal cyan snow-bevel lines (e.g., `(18..22, 44/45)` and `(25..27, 41/42)`) mark solid elevation step differences between adjacent snow terraces; route around them via diagonal staircases (`(15, 54)` climbing east, `(15..16, 39..40)` descending southeast, `(23, 40..41)` climbing east).
+  - **Empty Apricore Wall Socket `(16, 20)` (`Verified Turn 11073`):** `"There's a small indent in the wall."`
+  - **Summit `Pocozuna` Sumo Ring `(18..20, 10..14)` (`Triggered at (18, 14) Turn 11074`):** Guarded by **`Pocozuna`** (giant sumo-bear footsoldier of `Mt. Thunder`). Stepping onto `(18, 14)` without a **`Tarragon War-Drum`** causes `Pocozuna` to shove Iris out of the ring and triggers an automatic rescue to **`Camp Tarragon`'s Great Longhouse `(6, 6)`**. Also note an unexplored round white snow mound on the western summit rim at **`(4, 18)`** past `Pocozuna`'s ring!
