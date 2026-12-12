@@ -92,3 +92,16 @@
   - **Guest Room #2 (`Lower-Right Door (10..11, 13)`, `Verified Turns 10565–10569`):** **`Kotora` Fanatic `(18, 16)`** (`with 3 Kotora cubs`) asks *"Have you happened to come across my precious Raitora, Kot? > Yes / No"* (`in-game trade / Raitora showcase hook!`).
   - **Guest Room #3 (`Upper-Left Door (1..2, 8)`, `Verified Turns 10576–10581`):** Vacationing ragtag hiking party (`"little hidden pro-Trainer spot"`).
   - **Guest Room #4 (`Upper-Right Door (10..11, 8)`, `Verified Turns 10582–10584`):** Off-duty `Charnushka Labs` Scientist `(17, 5)` & Engineer `(18, 3)`.
+
+---
+
+## Route 23 (`West Entry: (25, 47) <-> Mt. Thunder 1F (43, 7)`, `Entered Turn 11371`)
+- **Topology & Progression Gates (`Verified Turns 11371–11382`):**
+  - **Western `Peak of Kings` `Rock Climb` Cliff `(24, 48..49) -> (21, 45..46)` (`Verified Turn 11371`):** Immediately west of the `Mt. Thunder 1F (43, 7)` exit `(25, 47)`, a 4-tier `Rock Climb` cliff ascends west toward `Peak of Kings (2, 2)` (`requiring Fort Elderflower's 8th Gym Badge + Rock Climb unlock first`).
+  - **Eastbound Chokepoint `(51, 32..35)` (`Verified Turns 11378–11382`):** `Route 23` features continuous snowfall particles (`///`-hatched snow ground is walkable; batch verified multi-tile steps). Both the northern cliff wall `(33..55, 30..31)` and the southern cliff ridge `(44..45, 38..45)` channel eastbound traffic through the 2-tile Double Battle pass `(51, 33..34)` between a downward-facing Sage `(51, 32)` and an upward-facing Trainer `(51, 35)`, continuing east along `(52..55+, 32..33)`. An elevated western terrace is visible above `(34, 32..33)` / `(33, 30..31)` with a stone arch at `(29..31, 28)`.
+- **Items & Landmarks:**
+  - **Gold TM Ball `(25, 52)` (`COLLECTED Turn 11373`):** **`TM44 Rest`**. *(Snow mound `(39, 45)` inside stone arch `(38..40, 44..45)` checked empty `Turn 11375`.)*
+  - **Berry Rockplanter `(35..36, 31..32)` (`HARVESTED Turns 11380–11382` from `(36, 32)` facing UP at `(36, 31)`):** **`1x Kebia Berry`** (`halves super-effective Poison-type damage`).
+- **Trainers (`Route 23`):**
+  - **Upward-Facing Sage `(42, 49)`** (`bypassed via x = 41 on Turn 11376`; sweep after unlocking `Fort Elderflower` Pokémon Center).
+  - **Eastbound Chokepoint Double Battle `(51, 32) & (51, 35)`** (`Sage facing DOWN at (51, 32) + Trainer facing UP at (51, 35)` across `y = 33..34`).
