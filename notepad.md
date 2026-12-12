@@ -1305,6 +1305,7 @@
 - **Secret Static `Zen Mode Darmanitan ♀ Lv. 40` (`Brigid` — Box 2):** Hidden under thick snow heap at **`(23, 89)`** (north corridor above Otto's camp via `(18, 117)` past `Skier Aisha (18, 108)` & `Boarder Slushy (24, 99)`). Melted with `Vulcan`'s `Flash Fire` and caught 1st ball in Ultra Ball (T12860)!
 - **Secret Under-Bridge Static Boss `Draclobba ♂ Lv. 50` (`Grendel` — Box 2):** Hidden underneath the ruined highway overpass at **`(22, 39)`** (reached via double horizontal stairs `(33..34, 33)` -> diagonal silver stair `/` `(29, 37)` -> underpass `(24, 39)`). Held `Fighting Gem`, custom battle text (`"Brawl under the bridge!"`); caught paralyzed in Ultra Ball (T12945), unblocking the west passage under the highway!
 - **NE Overlook `(39, 9)` & Otto's `Advice` & `Quiet Valley` North Verified (T13163, T13191, T13570):** NE plateau above `Route 19 (2, 7) -> Route 20 (47, 24)` is sealed east by solid triple cliff (`x=40..46`) and north (`y=4`). Otto's `Advice` gives encouraging Monty story lore only; `Route 19 (11, 10)` Payphone call home (Big Bro, `₽50`, T13542–T13550) gives Pokédex check + Save prompt only. `Quiet Valley` alpine river north `(46, 9)` verified sealed by solid stone cliff at `y=8` (T13570).
+- **West & SW Border Exhaustively Verified Sealed (T13804–T13813):** West cliff `x=7..8, y=62..101` sealed; SW pine corner `x=0..6, y=117..130` and south edge `y=128..130, x=2..16` sealed. Collected **`Cop. Apricore`** embedded in stone wall at **`(7, 119)`** (T13812, reached via walkable pine-tip tile `(7, 121)` -> `(7, 120)`).
 
 
 <hr>
@@ -2046,7 +2047,7 @@
   - Day 2 (`03:04 AM`, `₽100`, turn 9082) -> tripped at `(44, 26)` finding **`Great Ball x1`** (turn 9084)!
 - *Inn 1F tip (turn 9112):* Vertical wooden pillar between `x=5..6` is an overhead arch walkable at **`y=12`** (walk `Up x6` from `(9,18)` -> `(9,12)` -> `Left x4` `(5,12)` -> `Up x2` `(5,10)` -> `Left` `(4,10)` -> `Up x6` `(4,4)`!). Inn bed heals **DO set blackout respawn** (`(21, 34)`, verified turn 9070!).
 - **Hex Maniac `(5..10, 35)`:** East of town is a **bog haunted by malevolent spirits** with an *"incredible secret"*.
-- **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier.
+- **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier. *(Upper snow plateau `(18, 3)` entered from Route 20 `(17..18, 142)` is sealed east by solid stone cliff `x=19, y=1..7`, verified T13822!)*
 - Overworld mons: `Teddiursa (26, 29)`, `Tangela (31, 25)`, `Tangela (12, 31)`.
 
 

@@ -64,5 +64,5 @@
   - Day 2 (`03:04 AM`, `₽100`, turn 9082) -> tripped at `(44, 26)` finding **`Great Ball x1`** (turn 9084)!
 - *Inn 1F tip (turn 9112):* Vertical wooden pillar between `x=5..6` is an overhead arch walkable at **`y=12`** (walk `Up x6` from `(9,18)` -> `(9,12)` -> `Left x4` `(5,12)` -> `Up x2` `(5,10)` -> `Left` `(4,10)` -> `Up x6` `(4,4)`!). Inn bed heals **DO set blackout respawn** (`(21, 34)`, verified turn 9070!).
 - **Hex Maniac `(5..10, 35)`:** East of town is a **bog haunted by malevolent spirits** with an *"incredible secret"*.
-- **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier.
+- **Rock Climb wall `(8, 13)` [PENDING]:** Needs Rock Climb to ascend north tier. *(Upper snow plateau `(18, 3)` entered from Route 20 `(17..18, 142)` is sealed east by solid stone cliff `x=19, y=1..7`, verified T13822!)*
 - Overworld mons: `Teddiursa (26, 29)`, `Tangela (31, 25)`, `Tangela (12, 31)`.
