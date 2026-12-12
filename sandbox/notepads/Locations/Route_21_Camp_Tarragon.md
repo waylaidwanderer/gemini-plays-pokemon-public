@@ -55,3 +55,8 @@
   - **Northeast Pine Alcove `(38, 4)` (`Reached via overhead fish-rack row (41, 10) -> (41, 8) -> (39, 8) -> (39, 4)`, `Verified Turns 10904–10905`):**
     - **`Double-Edge` Move Tutor `(38, 4)`** (`free repeatable tutor!`).
   - **North Exit to `Route 22`:** **`(22..23, 0)`** (`packed-snow trail west of the Great Longhouse`).
+
+## Route 22 (`South Entry: (14..15, 81) <-> Camp Tarragon (22..23, 0)`, `Entered Turn 10906`)
+- **Signpost `(14, 75)` (`Verified Turn 10908`):** `"- Route 22 - / Thunder's Foothills"`
+- **Regional Map Position:** `(4, 3..5)` on `Athanto Map` (`connecting Camp Tarragon (4, 6) north to Mt. Thunder (4, 2)`).
+- **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`).
