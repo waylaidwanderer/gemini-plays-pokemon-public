@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Electra` on Turn 9177; `Magnet` stored in `Battle Items`)
-- **Stats (Lv58 `Galvantula`, Verified Turn 10935 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 161/161 | Atk 108 | Def 90 | SpA 129 | SpD 94 | Spe 150
+- **Stats (Lv59 `Galvantula`, Verified Turn 11064 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 164/164 | Atk 110 | Def 91 | SpA 131 | SpD 95 | Spe 153
 - **Current Moves (FULL 4 SLOTS — `Sticky Web` [relearn free over `Signal Beam` at next Pokémon Center Move Relearner!], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
