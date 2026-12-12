@@ -30,4 +30,4 @@
    - Right orange curtain `(10, 3)` -> **Women's Hot Spring Bath `(31, 12)`** (`x = 24..38, y = 0..12`, fully tiled dead end, no item balls): Ace Trainer `(34, 10)`, woman `(28, 7)`, `Boomboom (25, 2)`, **Gym Leader Fabrizia `(33, 2)`**. *(Pool exit path from `(32, 2)`: west to `(28, 3)` -> `Up` `(28, 2)` -> `Left x2` `(26, 2)` -> `Down` `(26, 6)` -> `Right` `(31, 6)` -> `Down` to green exit mat `(31, 13)`.)*
 
 ## Exterior Notes
-- Steaming outdoor boar pools flank front doors `(12, 6)`. Exterior side perimeter pending quick check on exit.
+- Steaming outdoor boar pools flank front doors `(12, 6)`. Exterior side perimeter verified 100% cliff-enclosed on both sides & north on T13157 (no hidden side path).
