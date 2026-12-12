@@ -1480,6 +1480,12 @@
     1. `Warwolf` ♂ `Lv55` (`Ice` weak `2x` to `Fire` — OHKO'd by `Seraph`'s `Flamethrower`)
     2. `Albongo` ♂ `Lv56` (`snowy alpine bongo/saiga Fakemon`, weak `2x` to `Fire` — OHKO'd by `Seraph`'s `Flamethrower`)
 
+## Camp Tarragon (`East Entry: (45, 25) <-> Route 21 (0, 13)`, `Entered Turn 10852`)
+- **Signpost `(33, 24)` (`Verified Turn 10854`):** `"Tarragon People's Village / \"Camp Tarragon\""`
+- **Regional Map Position:** `(4, 6)` on `Athanto Map` (`zero snowfall particle delay indoors/outdoors`).
+- **Village Layout & Lodges (`Entered through Mammoth-Tusk Gate (31, 18..20)`):**
+  - **Southwest Lodge `(26, 14)` (`Entered Turn 10856`):** Campfire `(2, 4)`, bedroll `(1, 3)`, and named NPC `(2, 3)`.
+
 
 <hr>
 
