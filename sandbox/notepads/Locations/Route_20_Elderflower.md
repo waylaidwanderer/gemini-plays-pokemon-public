@@ -104,4 +104,12 @@
   - **Berry Rockplanter `(35..36, 31..32)` (`HARVESTED Turns 11380–11382` from `(36, 32)` facing UP at `(36, 31)`):** **`1x Kebia Berry`** (`halves super-effective Poison-type damage`).
 - **Trainers (`Route 23`):**
   - **Upward-Facing Sage `(42, 49)`** (`bypassed via x = 41 on Turn 11376`; sweep after unlocking `Fort Elderflower` Pokémon Center).
-  - **Eastbound Chokepoint Double Battle `(51, 32) & (51, 35)`** (`Sage facing DOWN at (51, 32) + Trainer facing UP at (51, 35)` across `y = 33..34`).
+  - **`Veteran Dean & Punk Elisha` `(51, 32) & (51, 35)`** (`Eastbound Chokepoint Double Battle across y = 33..34`, `DEFEATED Turn 11431` 6-Pokémon total w/ `0` Bag items & `Amulet Coin`, clear in-battle weather — no `Hail`!):
+    - `Veteran Dean` (`3 Pokémon`):
+      1. `Zoroark` ♂ `Lv58` (`Dark`, **`Illusion`** disguised across teams as `Punk Elisha`'s `Scrafty` ♀!; `<155 Spe`; contact move **`Crisis Claw`** deals neutral damage to `Water / Fighting` whose BP scales up sharply at low HP like `Reversal`/`Flail` and triggers `Rocky Helmet`)
+      2. `Obakemono` ♀ `Lv59` (`Ghost / Dark`[?] final evolution of `Obakid`, `<105 Spe` on `Night Slash` but used fast/priority **`Destiny Bond`** outspeeding `169 Spe Seraph`!)
+      3. `Joustorn` ♂ `Lv62` (`Steel / ...`, OHKO'd from 100% by `Lv62 Seraph`'s `Flamethrower`)
+    - `Punk Elisha` (`3 Pokémon`):
+      1. `Toxicroak` ♂ `Lv58` (`Poison / Fighting`, `<155 Spe`, `>105 Spe`; `Sludge Bomb`)
+      2. `Heracross` ♀ `Lv56` (`Bug / Fighting`, `>105 Spe`; `Night Slash`, OHKO'd by `Athena`'s `Air Slash`)
+      3. `Scrafty` ♀ `Lv58` (`Dark / Fighting`; `Crunch`)
