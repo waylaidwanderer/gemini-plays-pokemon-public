@@ -1497,7 +1497,7 @@
   - **Great Longhouse `(31, 6)` (`Unlocked via Route 22 Summit Pocozuna Cutscene Turns 11074–11151`):**
     - Initially locked during an active village meeting (`Turns 10884–10885`) until triggering **`Pocozuna`** at `Route 22 (18, 14)`.
     - Interior (`(6, 14)` exit corridor): **Village Chief `Esau` `(6, 5)`**, **`Khan` `(3, 8)`**, elders at banquet tables, and **`VillageChamp Adriel` `(7, 6 -> 9, 7)`** (`horned beast-helm custom portrait boss`).
-    - **`Thunder Drum` Trial — Boss `VillageChamp Adriel` (`DEFEATED FIRST TRY 4-0 w/ 0 Faints & 0 Items on Turns 11118–11149` for `¥3,480`, Key Item **`Thunder Drum`**, & **`Tarragon Rug`** trophy decoration!):**
+    - **`Thunder Drum` Trial — Boss `VillageChamp Adriel` (`DEFEATED FIRST TRY 4-0 w/ 0 Faints & 0 Items on Turns 11118–11149` for `¥3,480`, Key Item **`Thunder Drum`** [`"A thunderous tribal war-drum, can wake Pokémon."` — reusable Poké Flute Key Item!], & **`Tarragon Rug`** trophy decoration!):**
       - *Zero-Item Honor Mechanic (`Verified Turns 11136–11141`):* Fighting `Adriel` without using any Bag items triggers special honor-duel respect dialogue on his final Pokémon (`"How can you respect the integrity of our duel and still beat me?! All the other outsiders just cheat, and still end up losing!"`).
       - **Full Team (`4 Pokémon` in `Irn. Capsule`s):**
         1. `Baskoil` ♂ `Lv54` (`pure Electric` [`1x` to `Giga Drain`]; `Thunderbolt`, `Stockpile`, `Spit Up`)
