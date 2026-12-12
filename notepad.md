@@ -1509,9 +1509,10 @@
 - **Items & Landmarks:**
   - **Gold TM Ball `(25, 52)` (`COLLECTED Turn 11373`):** **`TM44 Rest`**. *(Snow mound `(39, 45)` inside stone arch `(38..40, 44..45)` checked empty `Turn 11375`.)*
   - **Berry Rockplanter `(35..36, 31..32)` (`HARVESTED Turns 11380–11382` from `(36, 32)` facing UP at `(36, 31)`):** **`1x Kebia Berry`** (`halves super-effective Poison-type damage`).
+  - **Trail Signpost `(64, 41)` (`Verified Turn 11440`):** `"- Route 23 - / KEEP OUT"` -> `"What an odd thing to write on a trail marking sign."`
 - **Trainers (`Route 23`):**
   - **Upward-Facing Sage `(42, 49)`** (`bypassed via x = 41 on Turn 11376`; sweep after unlocking `Fort Elderflower` Pokémon Center).
-  - **`Veteran Dean & Punk Elisha` `(51, 32) & (51, 35)`** (`Eastbound Chokepoint Double Battle across y = 33..34`, `DEFEATED Turn 11431` 6-Pokémon total w/ `0` Bag items & `Amulet Coin`, clear in-battle weather — no `Hail`!):
+  - **`Veteran Dean & Punk Elisha` `(51, 32) & (51, 35)`** (`Eastbound Chokepoint Double Battle across y = 33..34`, `DEFEATED Turn 11431` 6-Pokémon total w/ `0` Bag items & `Amulet Coin`, `+¥5,628`, clear in-battle weather — no `Hail`!):
     - `Veteran Dean` (`3 Pokémon`):
       1. `Zoroark` ♂ `Lv58` (`Dark`, **`Illusion`** disguised across teams as `Punk Elisha`'s `Scrafty` ♀!; `<155 Spe`; contact move **`Crisis Claw`** deals neutral damage to `Water / Fighting` whose BP scales up sharply at low HP like `Reversal`/`Flail` and triggers `Rocky Helmet`)
       2. `Obakemono` ♀ `Lv59` (`Ghost / Dark`[?] final evolution of `Obakid`, `<105 Spe` on `Night Slash` but used fast/priority **`Destiny Bond`** outspeeding `169 Spe Seraph`!)
@@ -1520,6 +1521,11 @@
       1. `Toxicroak` ♂ `Lv58` (`Poison / Fighting`, `<155 Spe`, `>105 Spe`; `Sludge Bomb`)
       2. `Heracross` ♀ `Lv56` (`Bug / Fighting`, `>105 Spe`; `Night Slash`, OHKO'd by `Athena`'s `Air Slash`)
       3. `Scrafty` ♀ `Lv58` (`Dark / Fighting`; `Crunch`)
+  - **`Veteran Siobhan` `(61, 44)`** (`facing LEFT beside rock pile (63..69, 42..44)`, `DEFEATED Turn 11458` 3-Pokémon w/ `0` Bag items):
+    1. `Togekiss` ♂ `Lv59` (`Fairy / Flying`, `<122 Spe`)
+    2. `Slepnolly` ♀ `Lv58` (`Psychic`-type 3-headed 8-legged sheep Fakemon; `Psychic`)
+    3. `Shivor` ♀ `Lv58` (`Ice / Dark`[?] dark-cloaked snow maiden Fakemon, Ability: **`Snow Warning`**, `>122 Spe`, `<183 Spe`; `Night Slash`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
+  - **Left-Facing Dragon Tamers `(71, 40)` & `(71, 46)`** (`stationed outside Fort Elderflower's west stone rampart wall x = 72`, plus a Dragon Tamer atop the battlements `(74, 32)`).
 
 
 <hr>
