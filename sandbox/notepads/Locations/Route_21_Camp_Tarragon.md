@@ -43,3 +43,9 @@
   - **Northeast Lodge `(37, 9)` (`Entered Turns 10872–10878`):**
     - Left Hunter `(1, 4)`: Gifts **`1x Focus Sash`** (`Turn 10874`) to prepare Iris for `Mt. Thunder`.
     - Bearded Elder `(2, 3)`: Explains the Tarragon have found harmony with the **guardian spirit of `Mt. Thunder`**, though the Sages whisper the mountain has had a strange aura for some time.
+  - **Southeast Lodge `(38, 14)` (`Entered Turns 10880–10883`):**
+    - Mother `(2, 3)` & Parka Child `(3, 4)`: Explain how Tarragon trackers follow warm `Thatchoof` herd migrations across the mountains.
+  - **Great Longhouse `(31, 6)` (`Checked Turns 10884–10885`):**
+    - Currently locked during an active meeting (`"Huh? It looks like some kind of village meeting is going on inside. -> Probably not wise to interrupt now."`).
+  - **Central Firepit Rest Healer `(29, 10)` (`Verified Turn 10886`):**
+    - Woman sitting on log `(29, 10)` offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`, `"sleep 8500"` fade + jingle, sets `Camp Tarragon` respawn checkpoint!).
