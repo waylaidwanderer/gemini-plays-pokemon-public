@@ -1510,10 +1510,11 @@
 - **Regional Map Position:** `(4, 3..5)` on `Athanto Map` (`connecting Camp Tarragon (4, 6) north to Mt. Thunder (4, 2)`).
 - **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`), **clear in-battle weather**.
 - **Trainers (`Route 22`):**
-  - **`Hunter Elan` `(10, 68 -> 10, 70)`** (`4-way spinner`, `DEFEATED Turn 10926`, `3 Pokémon`):
+  - **`Hunter Elan` `(10, 68 -> 10, 70)`** (`4-way spinner`, `DEFEATED Turn 10933`, `4 Pokémon`):
     1. `Snorunt` ♀ `Lv56` (`Ice`)
     2. `Scaribou` ♂ `Lv58` (`Normal / Steel`; `Double-Edge`, `Bounce` [verified via `Anticipation`])
     3. `Boldore` ♀ `Lv56` (`Rock`, Ability: `Weak Armor`; `Stomping Tantrum`, `Cragalanche`)
+    4. `Baskoil` ♀ `Lv56` (`Electric` basking-shark/Tesla-coil Fakemon, ~320 HP; `Thunderbolt`, `Stockpile`, `Spit Up`)
 
 
 <hr>
