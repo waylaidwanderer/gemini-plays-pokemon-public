@@ -1513,6 +1513,7 @@
   - Decorative golden bush `(15, 65)` (`non-interactive shrub, Verified Turn 10969`).
   - **`Cop. Apricore` Cliff Vein `(17, 60)`** (`COLLECTED Turn 10971` — `"There's some sort of mineral embedded in the stone wall... Iris found one Cop. Apricore!"`).
   - **Red Item Ball `(28, 36)`** (`on isolated eastern balcony above (27, 38) stairs`): **`1x Revive`** (`COLLECTED Turn 11041`).
+  - **Hidden Snow Mound `(22, 31)`** (`below southwest diagonal stairs (23..22, 27..28)`): **`1x Cop. Capsule`** (`COLLECTED Turn 11046`).
 - **Wild Encounters (`Route 22` Tall Grass):**
   - `#302 Thatchoof` (`Lv49`, `Ice / Ground`, Warmth Pokémon, `4'07"`, `282.0 lbs.` [`127.9 kg`, `+0` Heavy Ball tier]; caught & nicknamed **`Hestia`** at `(18, 67)` on `Turns 10946–10966`!). Note: `Irn. Capsule` (`PokéBalls` pocket description: `"A Capsule to catch Pokémon, made by Tarragon's Tribe."`, dark iron sphere icon with red stopper — identical to Tarragon Hunters' party-tray PokéBall icons) achieved 2 shakes twice at 100% HP + `SLP`.
 - **Trainers (`Route 22`):**
