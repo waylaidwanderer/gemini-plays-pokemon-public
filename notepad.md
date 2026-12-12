@@ -1530,6 +1530,10 @@
     1. `Bulboyant` ♂ `Lv55` (`Electric` floating lightbulb-belly pre-evo of `Baskoil`, `1x` to `Bug`; `Thunderbolt`)
     2. `Hirameken` ♂ `Lv56` (`Water` [or `Water/Ground` / `Water/Rock`] starry flatfish Fakemon, `>150 Spe` [or Choice Scarf], **`2x+` weak to `Grass`**; `Hydro Pump`)
     3. Regional `Staryu` `Lv58` (amber-core variant, **`1x` neutral to `Grass`** [non-Water!]; `Light Screen`)
+  - **`Hunter Mordecai` `(12, 26)`** (`crouched in western upper grass branch above (13, 30) stairs`, `DEFEATED Turn 11067` w/ `0` faints — `Psyche -> Lv60` [learned **`Spore`** over `Sleep Powder`!], `Electra -> Lv59`, `Limulus -> Lv58`!, `3 Pokémon` — illusion/apparition theme):
+    1. `Zoroark` ♂ `Lv57` (`Dark`, Ability: `Illusion` [disguised as `Hviskinne Lv54`]; `Night Daze`, custom move **`Crisis Claw`** [`Electric` or `Flying` claw move — triggered `Anticipation` on `Water/Fighting` `Limulus` and hit `Fire/Poison` `Seraph` for `1x` neutral])
+    2. `Hviskinne` ♂ `Lv54` (`Normal / Ghost`; `Shadow Ball`)
+    3. `Frigidier` ♂ `Lv55` (`Ice` [likely `Ice / Ghost` chest-hole yeti/wendigo Fakemon]; `2x` weak to `Fire`, OHKO'd by `Seraph`'s `Flamethrower`)
 - **Spatial Mechanics (`Route 22` Multi-Elevation Snow Bevels, `Verified Turns 10990–10997`):**
   - Subtle horizontal cyan snow-bevel lines (e.g., `(18..22, 44/45)` and `(25..27, 41/42)`) mark solid elevation step differences between adjacent snow terraces; route around them via diagonal staircases (`(15, 54)` climbing east, `(15..16, 39..40)` descending southeast, `(23, 40..41)` climbing east).
 
