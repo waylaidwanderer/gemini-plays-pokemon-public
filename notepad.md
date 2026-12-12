@@ -1455,13 +1455,16 @@
 ## Route 21 (`East Entry: (89, 8) <-> Upper Wood Avens (0, 2)`, `Entered Turn 10752`)
 - **Signpost `(80, 5)` (`Verified Turn 10754`):** `"- Route 21 - / Tarragon Game Lands"`
 - **Regional Map Position:** `(5..8, 6)` on `Athanto Map` (`connecting Wood Avens (9, 6) west to Camp Tarragon (4, 6)`).
-- **Environment & Level Cap (`Verified Turns 10754–10766`):** Drifting snowball particle animation (`batch overworld movements!`), **clear in-battle weather** (`no Hail!`), and **Badge #7 Soft Level Cap = `Lv58`** (`Lv58 Seraph` capped 1 pixel below `Lv59` against `Hunter Chaviv`, while `Lv55 Limulus` gained full uncapped EXP to `Lv56`).
+- **Environment & Level Cap (`Verified Turns 10754–10776`):** Drifting snowball particle animation (`batch overworld movements!`), **clear in-battle weather** (`no Hail!`), and **Badge #7 Soft Level Cap `>= Lv60`** (`Seraph` and `Psyche` both leveled up cleanly to `Lv59` on `Turns 10772 & 10775`!).
 - **Landmarks & Puzzles:**
   - **Sliding Ice Pond #1 `(70..78, 5..10)` (`Solved Turn 10756`):** Step onto `(78, 8)` from eastern grass shore `(79, 8)` and slide `1x Left` straight across boulder-free row `y = 8` onto western snow shore `(69, 8)` (`snow boulder (73, 6) checked empty`).
 - **Trainers (`Route 21`):**
   - **`Hunter Chaviv` `(67, 13 -> 67, 10)`** (`4-way spinner`, `DEFEATED Turn 10766`, `2 Pokémon`):
     1. `Scaribou` ♂ `Lv59` (`Normal / Steel`; `Double-Edge` [huge STAB recoil!], weak `2x` to `Fire` & `2.5x` to `Fighting`)
     2. `Glalie` ♂ `Lv54` (`Ice`, OHKO'd by `Seraph`'s `Flamethrower`)
+  - **`Hunter Absalom` `(63, 9 -> 66, 9)`** (`4-way spinner`, `DEFEATED Turn 10776`, `2 Pokémon`):
+    1. `Ursaring` ♀ `Lv56` (`Normal`; `Leer`/`Scary Face`, `Slash` — OHKO'd by `Limulus`'s `Close Combat`)
+    2. `Snowtyv` ♀ `Lv55` (`Ice / Dark`; `Hammer Arm` — OHKO'd by `Limulus`'s `Drain Punch`)
 
 
 <hr>
@@ -1940,7 +1943,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv58 `Explobra`, Verified Turn 10667 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 171/171 | Atk 110 | Def 118 | SpA 167 | SpD 120 | Spe 159
+- **Stats (Lv59 `Explobra`, Verified Turn 10773 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 174/174 | Atk 112 | Def 120 | SpA 170 | SpD 122 | Spe 161
 - **Current Moves (FULL 4 SLOTS — `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
@@ -1969,7 +1972,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv58 `Serenight`, Verified Turn 10450 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 166/166 | Atk 74 | Def 108 | SpA 149 | SpD 106 | Spe 114
+- **Stats (Lv59 `Serenight`, Verified Turn 10776 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 168/168 | Atk 75 | Def 110 | SpA 151 | SpD 108 | Spe 116
 - **Current Moves (FULL 4 SLOTS — `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Sleep Powder` (Grass, Status, 75% Acc, 15 PP — puts foe to Sleep! Learned upon evolving into `Serenight` on Turn 1925 over `String Shot`!)
