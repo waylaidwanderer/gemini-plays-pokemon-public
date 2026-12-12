@@ -32,6 +32,11 @@
   - **`Boarder Slopez` `(13, 7..14)`** (`patrolling vertical snow-rail x = 13`, `DEFEATED Turn 10253`, `+¥1,484`):
     1. `Primeape` ♀ `Lv54` (`Fighting`; physical hit dealt 84 dmg to `85 Def` `Demeter`, OHKO'd by `Psychic`)
     2. `Lumitorto` ♀ `Lv53` (`Ice`-type igloo tortoise Fakemon; `Freeze-Dry`, `Ice Beam`, `Protect`)
+  - **`Ace Trainer Ahmad` `(23, 48)`** (`4-way spinner between Western Plateau side-stairs (19, 50) & (26, 49)`, `DEFEATED Turn 10681` 6-0 w/ 0 items used & `Amulet Coin`; keeps Pokémon in `Dusk Balls` whose green particle burst looks like sparkles!):
+    1. `Ithaquil` ♂ `Lv57` (`Fire / Fighting` [or `Fire / ...`] Fakemon holding **`Quick Claw`**; `Blaze Kick`, `Flying Press`)
+    2. `Uvbeard` ♀ `Lv54` (`Fire / ...` solar-panel horned dragon Fakemon, `2x+` weak to `Ground`; `Heat Crash`)
+    3. `Sunflora` ♂ `Lv55` (`Grass`, `2x` weak to `Flying`)
+    4. `Tangela` ♀ `Lv56` (`Grass`, OHKO'd by `Athena`'s `Air Slash`)
   - **`Boarder Svalbard & Skier Danielle` `(17, 83) & (23, 83)`** (`Double Battle below stairs (18..19, 79)`, `DEFEATED Turn 10315` 5-0 w/ 0 items used!):
     1. `Froslass` ♀ `Lv54` (`Ice / Ghost`, OHKO'd Turn 1 by `Seraph`'s `Flamethrower`)
     2. `Incuram` ♂ `Lv55` (`Inculamb` evolution; `Aura Sphere`, `Protect`, status move)
