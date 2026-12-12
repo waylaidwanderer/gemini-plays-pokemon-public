@@ -1525,7 +1525,14 @@
     1. `Togekiss` ♂ `Lv59` (`Fairy / Flying`, `<122 Spe`)
     2. `Slepnolly` ♀ `Lv58` (`Psychic`-type 3-headed 8-legged sheep Fakemon; `Psychic`)
     3. `Shivor` ♀ `Lv58` (`Ice / Dark`[?] dark-cloaked snow maiden Fakemon, Ability: **`Snow Warning`**, `>122 Spe`, `<183 Spe`; `Night Slash`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
-  - **Left-Facing Dragon Tamers `(71, 40)` & `(71, 46)`** (`stationed outside Fort Elderflower's west stone rampart wall x = 72`, plus a Dragon Tamer atop the battlements `(74, 32)`).
+  - **Left-Facing Dragon Tamers `(71, 40)` & `(71, 46)`** (`stationed outside Fort Elderflower's west stone rampart wall x = 72`, plus a Dragon Tamer atop the battlements `(74, 32)`; bypassed cleanly between `y = 44..45` through the overhead West Gateway Arch `(72..73, 42..44)`, `Verified Turn 11463`).
+
+---
+
+## Fort Elderflower (`Regional Map (9, 2)`, `West Entry: (0, 48) <-> Route 23 (71, 43)`, `Entered Turn 11463`)
+- **Entry & Story Cutscene (`(7, 47)`, `CLEARED Turns 11464–11468`):**
+  - Round dark-gray stone clusters (`e.g. (5..14, 46..49)`) are **walkable cobblestone roads** (`continuous snowfall particles active`).
+  - Stepping onto `(7, 47)` triggers **`Willow`**, who notes that the locals are cold toward outsiders, deduces that Fort Elderflower must hold Athanto's **8th Gym Badge** and the secret to climbing `Mt. Thunder`, and splits up with Iris: `Willow` investigates the **North side**, while directing Iris to **ask the Tavernkeeper if they know anything about a Gym Leader**.
 
 
 <hr>
