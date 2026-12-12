@@ -3,7 +3,7 @@
 ## Access & Landmarks
 - **Snowy Upper Cascade Plateau:** Reached via **Ariel's circus cannon** after earning Badge #6 (`Showtime Badge`), landing at `(37, 9)` right beside **Otto** (gifts **`HM02 Fly`**, left behind by Ariel, turn 10518!).
   - **Snowy Pokémon Center `(43, 9)`:** Free Nurse Joy heal `(7, 12)`, PC `(10, 11)`, **Name Rater `(1, 14)`**, **Move Relearner `(1, 15)`** *(note: `"Teach X? ►Yes"` opens the replace screen in 1 `A`, T11057)*, **Otto `(11, 13)`** (flavor). **2F Poké Mart `(4, 3)` facing Left `(2, 3)`:** `Coffee ₽600` (**restores 20 HP AND raises Speed +1!**), `PokéBall ₽200`, `Great Ball ₽600`, `Ultra Ball ₽1200`, `Timer Ball ₽1000`, `Super Potion ₽700`, `Hyper Potion ₽1500`, `Revive ₽2000`, `Full Heal ₽800`, `Escape Rope ₽550`, **`Max Repel ₽700` (300 steps each in Monomyth!)**. *(T11064–11065 restock: bought `Hyper Potion x5` + `Revive x2` [`₽11,500`] -> wallet **`₽10,326`**; Bag has `Hyper Potion x5`, `Revive x3`, `Full Heal x4`, `Coffee x4`, `Max Repel x3`.)*
-  - **Water Channel `(39..49, 13..14)`:** Curves north at `(48..49, 6..13)` east of the Pokémon Center (Surf check pending if desired).
+  - **Water Channel `(39..49, 13..14)`:** Verified T13439 — rock at `(46..47, 13..14)` seals east river branch; south edge drops over Cascade waterfall.
   - **Route 17 North Exit:** `(33, 0)` -> `Up` -> **`Route 17 (13, 90)`**.
 
 ## Trainers (In Progress)
