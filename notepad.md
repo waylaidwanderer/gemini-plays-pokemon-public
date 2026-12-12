@@ -1508,7 +1508,12 @@
 ## Route 22 (`South Entry: (14..15, 81) <-> Camp Tarragon (22..23, 0)`, `Entered Turn 10906`)
 - **Signpost `(14, 75)` (`Verified Turn 10908`):** `"- Route 22 - / Thunder's Foothills"`
 - **Regional Map Position:** `(4, 3..5)` on `Athanto Map` (`connecting Camp Tarragon (4, 6) north to Mt. Thunder (4, 2)`).
-- **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`).
+- **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`), **clear in-battle weather**.
+- **Trainers (`Route 22`):**
+  - **`Hunter Elan` `(10, 68 -> 10, 70)`** (`4-way spinner`, `DEFEATED Turn 10926`, `3 Pokémon`):
+    1. `Snorunt` ♀ `Lv56` (`Ice`)
+    2. `Scaribou` ♂ `Lv58` (`Normal / Steel`; `Double-Edge`, `Bounce` [verified via `Anticipation`])
+    3. `Boldore` ♀ `Lv56` (`Rock`, Ability: `Weak Armor`; `Stomping Tantrum`, `Cragalanche`)
 
 
 <hr>
