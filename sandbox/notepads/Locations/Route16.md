@@ -35,7 +35,7 @@
   - **`(14, 15)`:** Working **Payphone** (`₽50` to call home).
   - **`(41, 10)`:** **`TM18 Rain Dance`** (yellow TM ball on north alcove reachable by surfing the open-water northern lane `y=10..14` around the aquatic reeds — **0 wild encounters**, infinite use! Collected Turn 9512).
   - **`(53, 16)` Sign:** `"-Route 16- The Spirits' Bog | Cascade City ahead, Sunbleached Cliffs South."`
-    - **South `(53..55, 22+)`:** Leads to **`Sunbleached Cliffs`** (local training hotspot + Patchy's E4-tier masked-man superboss lead — defer masked man!).
+    - **South `(53..55, 22+)` -> `Sunbleached Cliffs` (Explored T13639–T13721):** Optional training loop (Lv. 37–40 trainers: `Ace Trainer Clark`, `Ninja Boy Kensuke`, `Ninja Boy Jobin`, `Ace Trainer Savanna`; `Electra` reached Lv. 55 & learned **`Bug Buzz`** over `Signal Beam`; `Vulcan` reached Lv. 56!). White chalk cliffs hold **`Max Revive`** at `(30, 42)`, mysterious cold-eyed dragon head statue at `(8, 40)`, 3 Berry trees `(22..24, 17)`, and **`HP Up`** at `(27, 6)`. Tall vertical striped cliff face `(25..28, 36..38)` is impassable (no Rock Climb prompt, no Bike dash). Confirmed optional cul-de-sac (no main-story exit east/south).
     - **East `(y=18..19)`:** Leads directly to **`Cascade City`** (Circus Gym #6!).
   - *(Auto-Surf timing note: use `sleep 2500` after pressing `A` facing water so subsequent directional steps aren't eaten by the mount animation.)*
 - *Hollow stumps / giant nests (3 found — non-interactive to `A`/bump at both `12:52 AM` & `11:02 AM`):* `(20..21, 4)`, `(38..39, 4)`, **`(14..15, 28)`** (each seems paired w/ nearby bog clearing; check later if Secret Power / postgame / Honey).
