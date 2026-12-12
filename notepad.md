@@ -1453,8 +1453,15 @@
 - **Topology (`Verified Turns 10750–10752`):** Isolated snowy northern plateau of `Wood Avens` (`y = 0..6`, zero snowfall particles) separated from lower Badge #5 `Wood Avens` (`y >= 13`) by multi-tier `Rock Climb` cliffs (`(12..25, 4..13)`). Walking west across `(18, 3) -> (8, 3)` and ascending 1-column diagonal stair `(6, 3)` onto `(5..0, 2)` crosses seamlessly onto **`Route 21` `(89, 8)`**.
 
 ## Route 21 (`East Entry: (89, 8) <-> Upper Wood Avens (0, 2)`, `Entered Turn 10752`)
+- **Signpost `(80, 5)` (`Verified Turn 10754`):** `"- Route 21 - / Tarragon Game Lands"`
 - **Regional Map Position:** `(5..8, 6)` on `Athanto Map` (`connecting Wood Avens (9, 6) west to Camp Tarragon (4, 6)`).
-- **Environment:** Clear alpine snowfield (`zero falling snow particle settle overhead`).
+- **Environment & Level Cap (`Verified Turns 10754–10766`):** Drifting snowball particle animation (`batch overworld movements!`), **clear in-battle weather** (`no Hail!`), and **Badge #7 Soft Level Cap = `Lv58`** (`Lv58 Seraph` capped 1 pixel below `Lv59` against `Hunter Chaviv`, while `Lv55 Limulus` gained full uncapped EXP to `Lv56`).
+- **Landmarks & Puzzles:**
+  - **Sliding Ice Pond #1 `(70..78, 5..10)` (`Solved Turn 10756`):** Step onto `(78, 8)` from eastern grass shore `(79, 8)` and slide `1x Left` straight across boulder-free row `y = 8` onto western snow shore `(69, 8)` (`snow boulder (73, 6) checked empty`).
+- **Trainers (`Route 21`):**
+  - **`Hunter Chaviv` `(67, 13 -> 67, 10)`** (`4-way spinner`, `DEFEATED Turn 10766`, `2 Pokémon`):
+    1. `Scaribou` ♂ `Lv59` (`Normal / Steel`; `Double-Edge` [huge STAB recoil!], weak `2x` to `Fire` & `2.5x` to `Fighting`)
+    2. `Glalie` ♂ `Lv54` (`Ice`, OHKO'd by `Seraph`'s `Flamethrower`)
 
 
 <hr>
@@ -1948,7 +1955,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv55 `Xiphoshell`, Verified Turn 10454 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 147/147 | Atk 150 | Def 173 | SpA 97 | SpD 106 | Spe 66
+- **Stats (Lv56 `Xiphoshell`, Verified Turn 10766 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 150/150 | Atk 153 | Def 177 | SpA 100 | SpD 108 | Spe 67
 - **Current Moves (`Cut` [`Turn 9405`], `Surf` [`Turn 5723`], & `Strength` [`Turn 8392`] ALL permanently unlocked in Party field sub-menu; `Cut` [replaced Lv55], `Strength` [replaced Lv51], `Knock Off` [Lv30, relearnable at Move Relearner!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Close Combat` (Fighting, Physical, **120 BP STAB**, 100% Acc, 5 PP — **180 effective BP boss-breaker off `150 Atk` [lowers user's Def & SpD `-1`]; `Cut`, `Surf`, & `Strength` remain permanently unlocked in field usage!** Learned Lv55 on Turn 10456 over `Cut`!)
   - `Surf` (Water, Special, **70 BP STAB** [`Verified Turn 6256`], 100% Acc, 15 PP — **spread move in Doubles + hits high-Defense Rock/Ground foes specially!** Taught via `HM03` over `Double Hit` on Turn 5723!)
