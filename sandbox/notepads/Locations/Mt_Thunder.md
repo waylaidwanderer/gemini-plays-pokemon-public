@@ -20,12 +20,12 @@
     - **Upper Northeast Temple Sanctum `(46..55, 8..14)` (`Reached via 4-tier Grand Staircase (52..53, 19 -> 14)`, `Verified Turns 11310–11313`):**
       - Contains purple votive candles `(52, 10)` & two pink prayer mats `(50..51, 10)` and `(53, 10..11)`.
       - **Gold TM Ball `(55, 9)`:** **`TM04 Dual Chop`** (`collected Turn 11313`!).
-      - **North `Rock Climb` Cliff `(51..53, 7) -> (50..51, 5)`** & **West Wooden Rope Bridge `(45, 10)`**.
+      - **North Decorative Brick Wall `(51..53, 7)`** & **West High Wooden Suspension Bridge `(45, 9 -> 26, 9)`** (`spans high above the lower central cavern & sunlit cave exit (43, 7)`).
 - **Wild Pokémon (`1F`):**
   - `Ursaring` (`Lv53–54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
   - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
   - `Swoobat` (`Lv53`, Psychic/Flying — encountered & caught **`Erato`** `Turns 11301–11308`)
-  - `Doedicrush` (`Lv53`, Original glyptodont Fakemon — encountered `Turn 11316`)
+  - `Doedicrush` (`Lv53`, Original glyptodont Fakemon — encountered `Turn 11316`; knows `Hammer Arm`)
 - **Trainers (`1F`):**
   - **`Dragon Tamer Victor` `(23, 50 -> 23, 53)`** (`scripted ambush when stepping onto y = 54 along the temple brick walkway`, `"Halt, knave! This mountain is sacred land!"`, **`3 Pokémon`**, defeated `3-0` w/ `0` damage & `0` items on `Turn 11248`, `¥2,280`, defeat quote: `"You seem to know respect!"`, post-battle chivalry quote: `"I'm glad to know a chivalrous Trainer such as yourself. We must duel again!"` -> **registered `Dragon Tamer Victor` in `PokéNav` on `Turn 11251`!**):
     1. `Druddigon` ♀ `Lv58` (`Dragon`)
