@@ -33,7 +33,7 @@
       - **Blue Item Ball `(24, 33)` (`behind Rock Smash rocks (23, 33) & (24, 32)`):** **`Macho Brace`** (`collected Turn 11340`!).
       - **Inner Basin (`Entered via Sage He's Left 2-Step Diagonal Stairway (43, 22) -> (42, 22) -> (41, 23) -> (40, 23)`, `Verified Turns 11366–11369`):**
         - **Glowing Cyan Crystal `(16, 27)`:** **`Steel Gem`** (`collected Turn 11369`!).
-        - **Grand Inner Staircase `(34..35, 20 -> north)`:** Climbs north toward the **Northern Sunlit Cave Doorway `(43, 7)`** under the high suspension bridge.
+        - **Grand Inner Staircase `(34..35, 20 -> 16)`:** Climbs north under the high suspension bridge (`avoid small rocks at (36, 7)` by walking along `y = 8`) directly to the **Northern Sunlit Cave Doorway `(42, 7) -> (43, 7)`**, which exits onto **`Route 23` `(25, 46) -> (25, 47)`** (`Verified Turn 11371`! Note `Route 23` immediately features a 4-tier western **`Rock Climb` cliff staircase `(24, 48..49) -> (21, 45..46)`** ascending toward `Peak of Kings` once `Rock Climb` is unlocked!).
 - **Wild Pokémon (`1F`):**
   - `Ursaring` (`Lv53–54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
   - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
