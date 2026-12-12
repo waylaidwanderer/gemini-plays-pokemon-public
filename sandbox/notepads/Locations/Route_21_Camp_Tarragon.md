@@ -49,3 +49,5 @@
     - Currently locked during an active meeting (`"Huh? It looks like some kind of village meeting is going on inside. -> Probably not wise to interrupt now."`).
   - **Central Firepit Rest Healer `(29, 10)` (`Verified Turn 10886`):**
     - Woman sitting on log `(29, 10)` offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`, `"sleep 8500"` fade + jingle, sets `Camp Tarragon` respawn checkpoint!).
+  - **Western Coastline (`x = 14..22, y = 6..14`):**
+    - **Coastal Angler `(14, 10)` (`Verified Turns 10897–10898`):** Gifts Key Item **`Super Rod`**!
