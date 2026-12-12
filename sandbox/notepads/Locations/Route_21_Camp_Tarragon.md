@@ -45,10 +45,16 @@
     - Bearded Elder `(2, 3)`: Explains the Tarragon have found harmony with the **guardian spirit of `Mt. Thunder`**, though the Sages whisper the mountain has had a strange aura for some time.
   - **Southeast Lodge `(38, 14)` (`Entered Turns 10880–10883`):**
     - Mother `(2, 3)` & Parka Child `(3, 4)`: Explain how Tarragon trackers follow warm `Thatchoof` herd migrations across the mountains.
-  - **Great Longhouse `(31, 6)` (`Unlocked via Route 22 Summit Pocozuna Cutscene Turns 11074–11109`):**
+  - **Great Longhouse `(31, 6)` (`Unlocked via Route 22 Summit Pocozuna Cutscene Turns 11074–11151`):**
     - Initially locked during an active village meeting (`Turns 10884–10885`) until triggering **`Pocozuna`** at `Route 22 (18, 14)`.
-    - Interior (`13x13` hall, exit mat at bottom): **Village Chief `Esau` `(6, 5)`**, **`Khan` `(4, 8)`**, and **Tarragon Champion `Adriel` `(7, 6)`** (`horned beast-helm custom portrait boss`).
-    - **`Tarragon War-Drum` Trial:** `Khan` vouches for Iris after hunters carry her back from `Pocozuna`'s sumo ring; Chief `Esau` explains that `Pocozuna` is the first of `Mt. Thunder`'s rites of passage and only answers a challenge sounded on a **`Tarragon War-Drum`**, ordering Iris to defeat **`Adriel`** (`"Are ya ready?! > Yes / No"`) to claim his newly crafted war-drum!
+    - Interior (`(6, 14)` exit corridor): **Village Chief `Esau` `(6, 5)`**, **`Khan` `(3, 8)`**, elders at banquet tables, and **`VillageChamp Adriel` `(7, 6 -> 9, 7)`** (`horned beast-helm custom portrait boss`).
+    - **`Thunder Drum` Trial — Boss `VillageChamp Adriel` (`DEFEATED FIRST TRY 4-0 w/ 0 Faints & 0 Items on Turns 11118–11149` for `¥3,480`, Key Item **`Thunder Drum`**, & **`Tarragon Rug`** trophy decoration!):**
+      - *Zero-Item Honor Mechanic (`Verified Turns 11136–11141`):* Fighting `Adriel` without using any Bag items triggers special honor-duel respect dialogue on his final Pokémon (`"How can you respect the integrity of our duel and still beat me?! All the other outsiders just cheat, and still end up losing!"`).
+      - **Full Team (`4 Pokémon` in `Irn. Capsule`s):**
+        1. `Baskoil` ♂ `Lv54` (`pure Electric` [`1x` to `Giga Drain`]; `Thunderbolt`, `Stockpile`, `Spit Up`)
+        2. `Warwolf` ♂ `Lv58` (`Ice`; `Crush Claw`, confusion move)
+        3. Regional Winged `Pinsir` ♂ `Lv56` (`Bug` [`2x` weak to `Flying`], Ability: `Mold Breaker`; `Thrash`)
+        4. Regional Green-Crystal `Boldore` ♂ `Lv56` (`Rock`; `Sandstorm`, `Stone Edge`)
   - **Central Firepit Rest Healer `(29, 10)` (`Verified Turns 10886, 11030–11032, & 11113–11114`):**
     - Woman sitting on log `(29, 10)` (west of solid stone firepit `(31, 11)`) offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`; `"sleep 8500"` walks onto log `(29, 11)` + plays heal jingle; `3x B` dismisses `"The crackling fire..." -> "your face." -> "You and your Pokémon feel much better!"`, then wait `~3000ms` for screen fade-in before `3x B` dismisses `"Remember..." -> "Walk." -> "Just keep moving."`, ending at `(30, 11)` and setting `Camp Tarragon` respawn checkpoint!).
   - **Western Coastline (`x = 14..22, y = 6..14`):**
