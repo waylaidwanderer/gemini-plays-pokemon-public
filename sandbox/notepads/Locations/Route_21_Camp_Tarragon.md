@@ -51,3 +51,7 @@
     - Woman sitting on log `(29, 10)` offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`, `"sleep 8500"` fade + jingle, sets `Camp Tarragon` respawn checkpoint!).
   - **Western Coastline (`x = 14..22, y = 6..14`):**
     - **Coastal Angler `(14, 10)` (`Verified Turns 10897–10898`):** Gifts Key Item **`Super Rod`**!
+    - **Elder w/ `Snorunt` & `Wolfman` `(18, 8)` + Giant Sleeping `Warwolf` `(18, 13)` (`Verified Turns 10900–10901`):** Lore on Tarragon hunting partnerships.
+  - **Northeast Pine Alcove `(38, 4)` (`Reached via overhead fish-rack row (41, 10) -> (41, 8) -> (39, 8) -> (39, 4)`, `Verified Turns 10904–10905`):**
+    - **`Double-Edge` Move Tutor `(38, 4)`** (`free repeatable tutor!`).
+  - **North Exit to `Route 22`:** **`(22..23, 0)`** (`packed-snow trail west of the Great Longhouse`).
