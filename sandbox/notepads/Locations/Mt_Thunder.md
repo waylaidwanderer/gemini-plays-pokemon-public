@@ -25,3 +25,7 @@
     1. `Druddigon` ♀ `Lv58` (`Dragon`)
     2. `Druddigon` ♂ `Lv56` (`Dragon`)
     3. `Brekyasaur` ♀ `Lv57` (`Rock / Dragon` [verified non-Grass via `Spore` & `1x` neutral to `Pollen Puff` `Bug`])
+  - **`Sage He` `(46, 24)`** (`atop the northeast Strength + Rock Smash gauntlet between two crystal waterfalls`, `"Wandering Trainer, assist me in the anointing of this space."`, **`3 Pokémon`**, defeated `3-0` w/ `0` faints & `0` items on `Turn 11294`, `¥1,344`, defeat quote: `"A fine job indeed, thank you"`):
+    1. `Nicto` ♀ `Lv58` (`Dark` / `Ghost`, `>104 Spe <167 Spe`, no Psychic/Fairy/Flying/Grass/Electric moves per `Limulus`'s `Anticipation`; `Dark Pulse`)
+    2. `Medicham` ♂ `Lv56` (`Fighting / Psychic`, `<120 Spe`; `Zen Headbutt`)
+    3. `Metang` `Lv56` (`Steel / Psychic`, `1x` neutral to `Pollen Puff`)
