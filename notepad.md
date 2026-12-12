@@ -698,7 +698,7 @@
     - **Northeast `Strength` + `Rock Smash` Gauntlet `(45..47, 27..36)` (`Solved First Try Turns 11270–11274`):**
       - `Strength` boulders in `Mt. Thunder` use giant smooth brown sphere sprites (`(45..47, 30..34)`), and **CAN be pushed onto staircase tiles** (`e.g. pushing B5 onto (45, 29)`!).
       - **Exact 7-Boulder Solution from `(46, 35)`:** Walk to `(47, 34)` -> push `B1 (46, 34)` **Left** to `(45, 34)` -> walk to `(46, 33)` -> push `B4 (46, 32)` **Up** to `(46, 31)` -> walk to `(45, 32)` -> push `B5 (45, 31)` **Up x2** onto left stairs `(45, 29)` -> step onto `(45, 30)` -> push `B7 (46, 30)` **Right** to `(47, 30)` -> climb open right stairs `(46, 29)` to `(46, 28)` and smash `Rock Smash` rock `(46, 27)`!
-      - **Blue Item Ball `(50, 38)`:** Located on the lower southeast alcove (`accessible from below via (48..51, 41..42)` or from the upper east sunlit cave exit `(57, 31)` -> stairs `(53, 35)`).
+      - **Blue Item Ball `(50, 38)`:** Located on a sealed elevated southeast balcony (`(49..52, 37..39)`, reachable ONLY from the upper east sunlit cave exit `(57, 31)` -> stairs `(53, 35)`).
     - **Upper Northeast Temple Sanctum `(46..55, 8..14)` (`Reached via 4-tier Grand Staircase (52..53, 19 -> 14)`, `Verified Turns 11310–11313`):**
       - Contains purple votive candles `(52, 10)` & two pink prayer mats `(50..51, 10)` and `(53, 10..11)`.
       - **Gold TM Ball `(55, 9)`:** **`TM04 Dual Chop`** (`collected Turn 11313`!).
