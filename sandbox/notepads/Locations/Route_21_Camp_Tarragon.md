@@ -60,6 +60,9 @@
 - **Signpost `(14, 75)` (`Verified Turn 10908`):** `"- Route 22 - / Thunder's Foothills"`
 - **Regional Map Position:** `(4, 3..5)` on `Athanto Map` (`connecting Camp Tarragon (4, 6) north to Mt. Thunder (4, 2)`).
 - **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`), **clear in-battle weather**.
+- **Items & Apricore Veins (`Route 22`):**
+  - Decorative golden bush `(15, 65)` (`non-interactive shrub, Verified Turn 10969`).
+  - **`Cop. Apricore` Cliff Vein `(17, 60)`** (`COLLECTED Turn 10971` — `"There's some sort of mineral embedded in the stone wall... Iris found one Cop. Apricore!"`).
 - **Wild Encounters (`Route 22` Tall Grass):**
   - `#302 Thatchoof` (`Lv49`, `Ice / Ground`, Warmth Pokémon, `4'07"`, `282.0 lbs.` [`127.9 kg`, `+0` Heavy Ball tier]; caught & nicknamed **`Hestia`** at `(18, 67)` on `Turns 10946–10966`!). Note: `Irn. Capsule` (`PokéBalls` pocket description: `"A Capsule to catch Pokémon, made by Tarragon's Tribe."`, dark iron sphere icon with red stopper — identical to Tarragon Hunters' party-tray PokéBall icons) achieved 2 shakes twice at 100% HP + `SLP`.
 - **Trainers (`Route 22`):**
@@ -69,3 +72,6 @@
     3. `Boldore` ♀ `Lv56` (`Rock`, Ability: `Weak Armor`; `Stomping Tantrum`, `Cragalanche`)
     4. `Baskoil` ♀ `Lv56` (`Electric` basking-shark/Tesla-coil Fakemon, ~320 HP; `Thunderbolt`, `Stockpile`, `Spit Up`)
     5. `Glalie` ♀ `Lv56` (`Ice`; `Crunch`, **`Cryo Mouth`** [custom Ice biting move])
+  - **`Hunter Zuriel` `(18, 52)`** (`crouched in eastern ridge grass, 4-way spinner`, `DEFEATED Turn 10986`, `2 Pokémon`):
+    1. `Wolfman` ♂ `Lv55` (`Ice`)
+    2. `Albongo` ♀ `Lv58` (`Ice / Normal`; `Double-Edge`, Ice move — zero SE moves vs `Water/Fighting` `Limulus`!)

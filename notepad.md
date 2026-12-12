@@ -1509,6 +1509,9 @@
 - **Signpost `(14, 75)` (`Verified Turn 10908`):** `"- Route 22 - / Thunder's Foothills"`
 - **Regional Map Position:** `(4, 3..5)` on `Athanto Map` (`connecting Camp Tarragon (4, 6) north to Mt. Thunder (4, 2)`).
 - **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`), **clear in-battle weather**.
+- **Items & Apricore Veins (`Route 22`):**
+  - Decorative golden bush `(15, 65)` (`non-interactive shrub, Verified Turn 10969`).
+  - **`Cop. Apricore` Cliff Vein `(17, 60)`** (`COLLECTED Turn 10971` — `"There's some sort of mineral embedded in the stone wall... Iris found one Cop. Apricore!"`).
 - **Wild Encounters (`Route 22` Tall Grass):**
   - `#302 Thatchoof` (`Lv49`, `Ice / Ground`, Warmth Pokémon, `4'07"`, `282.0 lbs.` [`127.9 kg`, `+0` Heavy Ball tier]; caught & nicknamed **`Hestia`** at `(18, 67)` on `Turns 10946–10966`!). Note: `Irn. Capsule` (`PokéBalls` pocket description: `"A Capsule to catch Pokémon, made by Tarragon's Tribe."`, dark iron sphere icon with red stopper — identical to Tarragon Hunters' party-tray PokéBall icons) achieved 2 shakes twice at 100% HP + `SLP`.
 - **Trainers (`Route 22`):**
@@ -1518,6 +1521,9 @@
     3. `Boldore` ♀ `Lv56` (`Rock`, Ability: `Weak Armor`; `Stomping Tantrum`, `Cragalanche`)
     4. `Baskoil` ♀ `Lv56` (`Electric` basking-shark/Tesla-coil Fakemon, ~320 HP; `Thunderbolt`, `Stockpile`, `Spit Up`)
     5. `Glalie` ♀ `Lv56` (`Ice`; `Crunch`, **`Cryo Mouth`** [custom Ice biting move])
+  - **`Hunter Zuriel` `(18, 52)`** (`crouched in eastern ridge grass, 4-way spinner`, `DEFEATED Turn 10986`, `2 Pokémon`):
+    1. `Wolfman` ♂ `Lv55` (`Ice`)
+    2. `Albongo` ♀ `Lv58` (`Ice / Normal`; `Double-Edge`, Ice move — zero SE moves vs `Water/Fighting` `Limulus`!)
 
 
 <hr>
@@ -1996,8 +2002,8 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv59 `Explobra`, Verified Turn 10773 — skipped `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 174/174 | Atk 112 | Def 120 | SpA 170 | SpD 122 | Spe 161
-- **Current Moves (FULL 4 SLOTS — `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
+- **Stats (Lv60 `Explobra`, Verified Turn 10984 — skipped `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 176/176 | Atk 114 | Def 122 | SpA 173 | SpD 124 | Spe 164
+- **Current Moves (FULL 4 SLOTS — `Coil` [skipped Lv60], `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
   - `Glare` (Normal, Status, 30 PP — **100% Acc Paralysis that even hits Ground- and Ghost-types!** Learned Lv16 on Turn 898 over `Wrap`!)
