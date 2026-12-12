@@ -41,5 +41,6 @@
 - [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
 - [Route 18 & 19 — Soot-Snow Trail](Locations/Route_18_19.md) — Volcanic soot-snow mountain trail west of Charnushka Stop.
 - [Route 20, Onsen Bathhouse, & Fort Elderflower](Locations/Route_20_Elderflower.md) — Deep Glacier Valley connecting Route 19 and Wood Avens north to Onsen Bathhouse, Fort Elderflower, & Mt. Thunder.
+- [Route 21, Camp Tarragon, & Route 22](Locations/Route_21_Camp_Tarragon.md) — Snowy mountain highway west of Upper Wood Avens leading to Camp Tarragon and Route 22.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.

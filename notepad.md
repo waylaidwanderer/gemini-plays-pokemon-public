@@ -43,6 +43,7 @@
 - [Route 17 & Charnushka Stop](Locations/Charnushka_Stop.md) — Snowy northern mountain route, rest-stop Pokémon Center, and Charnushka Stop (Gym #7).
 - [Route 18 & 19 — Soot-Snow Trail](Locations/Route_18_19.md) — Volcanic soot-snow mountain trail west of Charnushka Stop.
 - [Route 20, Onsen Bathhouse, & Fort Elderflower](Locations/Route_20_Elderflower.md) — Deep Glacier Valley connecting Route 19 and Wood Avens north to Onsen Bathhouse, Fort Elderflower, & Mt. Thunder.
+- [Route 21, Camp Tarragon, & Route 22](Locations/Route_21_Camp_Tarragon.md) — Snowy mountain highway west of Upper Wood Avens leading to Camp Tarragon and Route 22.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
@@ -1440,6 +1441,20 @@
   - **Guest Room #2 (`Lower-Right Door (10..11, 13)`, `Verified Turns 10565–10569`):** **`Kotora` Fanatic `(18, 16)`** (`with 3 Kotora cubs`) asks *"Have you happened to come across my precious Raitora, Kot? > Yes / No"* (`in-game trade / Raitora showcase hook!`).
   - **Guest Room #3 (`Upper-Left Door (1..2, 8)`, `Verified Turns 10576–10581`):** Vacationing ragtag hiking party (`"little hidden pro-Trainer spot"`).
   - **Guest Room #4 (`Upper-Right Door (10..11, 8)`, `Verified Turns 10582–10584`):** Off-duty `Charnushka Labs` Scientist `(17, 5)` & Engineer `(18, 3)`.
+
+
+<hr>
+
+<h1><code>Locations/Route_21_Camp_Tarragon</code></h1>
+
+# Route 21, Camp Tarragon, & Route 22
+
+## Upper Wood Avens (`North Entry: (17..18, 0) <-> Route 20 (17..18, 142)`, `Entered Turn 10750`)
+- **Topology (`Verified Turns 10750–10752`):** Isolated snowy northern plateau of `Wood Avens` (`y = 0..6`, zero snowfall particles) separated from lower Badge #5 `Wood Avens` (`y >= 13`) by multi-tier `Rock Climb` cliffs (`(12..25, 4..13)`). Walking west across `(18, 3) -> (8, 3)` and ascending 1-column diagonal stair `(6, 3)` onto `(5..0, 2)` crosses seamlessly onto **`Route 21` `(89, 8)`**.
+
+## Route 21 (`East Entry: (89, 8) <-> Upper Wood Avens (0, 2)`, `Entered Turn 10752`)
+- **Regional Map Position:** `(5..8, 6)` on `Athanto Map` (`connecting Wood Avens (9, 6) west to Camp Tarragon (4, 6)`).
+- **Environment:** Clear alpine snowfield (`zero falling snow particle settle overhead`).
 
 
 <hr>
