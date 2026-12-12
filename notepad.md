@@ -689,9 +689,15 @@
   - A sect of guardian monks & Dragon Tamers protects the sanctity of `Mt. Thunder` (**show respect and peace whenever prompted!**).
 
 ## 1F — Lower Candlelit Temple Cavern (`West Entry: (8, 57) -> (9, 57) <-> Route 22 (18, 6)`, `Entered Turn 11225`)
-- **Topology (`Verified Turns 11225–11229`):**
-  - Zero snowfall particle delay indoors.
+- **Topology (`Verified Turns 11225–11256`):**
+  - Zero snowfall particle delay indoors; floor wild encounters active across 1F (`lower encounter rate per step than tall grass`).
   - East corridor `(9..25, 55..57)` leads to a `Rock Climb` wall at `(27..29, 60)` and a carved stone brick temple walkway `(21..23, 52..54)` flanked by purple votive candles `(22, 52)`.
+  - North of `(21, 50)`:
+    - **Central North Staircase `(19..20, 40)`:** Climbs up onto the central upper ridge `(19..22, 38..39)`.
+    - **Eastern `Strength`-Gated Sunlit Cave Exit `(31, 41)`:** Blocked from the south by a pushable dark **`Strength` boulder at `(31, 43)`**, flanked by solid rocks at `(30, 42)` and `(32, 42)` (**WARNING:** push `(31, 43)` **horizontally** from `(30, 43)` or `(32, 43)` — NEVER push `Up` into `(31, 42)` or it will wedge in front of the doorway!).
+    - **Northeast Wing `(36..41, 44 -> 36)`:** Open corridor heading north past `(40, 40)` to two staircases and a visible **Item Ball** on the upper northeast ledge!
+- **Wild Pokémon (`1F`):**
+  - `Ursaring` (`Lv54`, Normal — encountered `Turn 11256`)
 - **Trainers (`1F`):**
   - **`Dragon Tamer Victor` `(23, 50 -> 23, 53)`** (`scripted ambush when stepping onto y = 54 along the temple brick walkway`, `"Halt, knave! This mountain is sacred land!"`, **`3 Pokémon`**, defeated `3-0` w/ `0` damage & `0` items on `Turn 11248`, `¥2,280`, defeat quote: `"You seem to know respect!"`, post-battle chivalry quote: `"I'm glad to know a chivalrous Trainer such as yourself. We must duel again!"` -> **registered `Dragon Tamer Victor` in `PokéNav` on `Turn 11251`!**):
     1. `Druddigon` ♀ `Lv58` (`Dragon`)
