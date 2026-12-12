@@ -697,7 +697,8 @@
     - **Eastern `Strength`-Gated Sunlit Cave Exit `(31, 41)`:** Blocked from the south by a pushable dark **`Strength` boulder at `(31, 43)`**, flanked by solid rocks at `(30, 42)` and `(32, 42)` (**WARNING:** push `(31, 43)` **horizontally** from `(30, 43)` or `(32, 43)` — NEVER push `Up` into `(31, 42)` or it will wedge in front of the doorway!).
     - **Northeast Wing `(36..41, 44 -> 36)`:** Open corridor heading north past `(40, 40)` to two staircases and a visible **Item Ball** on the upper northeast ledge!
 - **Wild Pokémon (`1F`):**
-  - `Ursaring` (`Lv54`, Normal — encountered `Turn 11256`)
+  - `Ursaring` (`Lv54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
+  - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
 - **Trainers (`1F`):**
   - **`Dragon Tamer Victor` `(23, 50 -> 23, 53)`** (`scripted ambush when stepping onto y = 54 along the temple brick walkway`, `"Halt, knave! This mountain is sacred land!"`, **`3 Pokémon`**, defeated `3-0` w/ `0` damage & `0` items on `Turn 11248`, `¥2,280`, defeat quote: `"You seem to know respect!"`, post-battle chivalry quote: `"I'm glad to know a chivalrous Trainer such as yourself. We must duel again!"` -> **registered `Dragon Tamer Victor` in `PokéNav` on `Turn 11251`!**):
     1. `Druddigon` ♀ `Lv58` (`Dragon`)
