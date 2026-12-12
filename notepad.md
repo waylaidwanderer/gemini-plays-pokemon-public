@@ -1509,6 +1509,8 @@
 - **Signpost `(14, 75)` (`Verified Turn 10908`):** `"- Route 22 - / Thunder's Foothills"`
 - **Regional Map Position:** `(4, 3..5)` on `Athanto Map` (`connecting Camp Tarragon (4, 6) north to Mt. Thunder (4, 2)`).
 - **Environment:** Drifting snowball particle animation (`batch movements & use "sleep 250" on staircases`), **clear in-battle weather**.
+- **Wild Encounters (`Route 22` Tall Grass):**
+  - `#302 Thatchoof` (`Lv49`, `Ice / Ground`, Warmth Pokémon, `4'07"`, `282.0 lbs.` [`127.9 kg`, `+0` Heavy Ball tier]; caught & nicknamed **`Hestia`** at `(18, 67)` on `Turns 10946–10966`!). Note: `Irn. Capsule` (`PokéBalls` pocket description: `"A Capsule to catch Pokémon, made by Tarragon's Tribe."`, dark iron sphere icon with red stopper — identical to Tarragon Hunters' party-tray PokéBall icons) achieved 2 shakes twice at 100% HP + `SLP`.
 - **Trainers (`Route 22`):**
   - **`Hunter Elan` `(10, 68 -> 10, 70)`** (`4-way spinner`, `DEFEATED Turn 10941`, `5 Pokémon` — theme: branching evolutions):
     1. `Snorunt` ♀ `Lv56` (`Ice`)
