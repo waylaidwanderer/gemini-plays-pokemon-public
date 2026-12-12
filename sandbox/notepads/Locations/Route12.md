@@ -35,3 +35,12 @@
 - **Sailor Stanley (north of stairs `(18, 45)`; defeated turn 4172, 0 faints):**
   - Team: `Shellos ♂ Lv. 25` (West Sea, `Water Pulse`), `Geckgrande ♀ Lv. 26` (`Stockpile`, 2x weak to Fighting — evolved Pelagecko/gecko!), `Shellos ♀ Lv. 25` (East Sea, SE move vs Dark/Fighting).
   - Triple level-up: Shellie Lv. 29, Electra Lv. 26, Ares Lv. 26!
+
+## Eastern Sea & Islands (Mapped T13580–T13621 via Surf)
+- **Mandrake Beach East Sea -> Route 12 Sea:** North-east Mandrake sea `(88, 11)` is sealed by rocks (`y=6..12`) and 3 giant docked white ferries (`x=92..95, y=11..19`). Reef curves SW past Mandrake Pier `(79, 26)` -> cross border south along `x=80` into `Route 12` sea `(31, 3)`.
+- **Enclosed Basin (100% SEALED East & South):**
+  - North rock arch `y=0..3` -> vertical east reef `x=49..51, y=11..25` -> solid brown rocky cliff `x=40..54, y=26..63` -> solid southern cliff `y=62..63` curving SW to Route 12 Beach `(18, 63)`!
+  - Contains:
+    1. **Tropical Palm Island `(30..45, 8..23)`:** Central cross-shaped lagoon `(36..39, 13..16)`, golden flowers, tall grass, and red-cap NPC/Trainer `(40, 14)`.
+    2. **Central Sand Island `(24..36, 31..55)`** (sand/grass) & **Enclosed East Cliff-Beach `(39..44, 48..60)`** (tall grass/golden flowers, ringed by cliffs N/E/S; no caves/items).
+    3. **West Shoreline `(15, 56..57)`:** Flavor romantic couple on Route 12 Beach.
