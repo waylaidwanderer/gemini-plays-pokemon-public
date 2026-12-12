@@ -714,7 +714,9 @@
         - **Southbound One-Way `Strength` Shortcut `(9..12, 39..41)`:** Leads down `(12..13, 43)` toward the `Route 22` west entrance `(9, 57)`.
         - **West Twin Archways `(13, 31..32)` & `(17, 31..32)`:** Connect east onto the Central Upper Ridge `(18..25, 29..39)` directly above the **Central North Staircase `(19..20, 40)`** (`completing the full 1F upper ring loop!`).
       - **Blue Item Ball `(24, 33)` (`behind Rock Smash rocks (23, 33) & (24, 32)`):** **`Macho Brace`** (`collected Turn 11340`!).
-      - **Inner Basin (`North of cliff wall (18..22, 28..29)`):** Low-elevation inner basin containing a **Glowing Cyan Crystal `(16, 27)`** (`+ Rock Smash rock (15, 26)`) and the **Northern Sunlit Cave Doorway `(43, 7)`** (`entered from exterior Mt. Thunder via sunlit doorway (31, 41)`!).
+      - **Inner Basin (`Entered via Sage He's Left 2-Step Diagonal Stairway (43, 22) -> (42, 22) -> (41, 23) -> (40, 23)`, `Verified Turns 11366–11369`):**
+        - **Glowing Cyan Crystal `(16, 27)`:** **`Steel Gem`** (`collected Turn 11369`!).
+        - **Grand Inner Staircase `(34..35, 20 -> north)`:** Climbs north toward the **Northern Sunlit Cave Doorway `(43, 7)`** under the high suspension bridge.
 - **Wild Pokémon (`1F`):**
   - `Ursaring` (`Lv53–54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
   - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
