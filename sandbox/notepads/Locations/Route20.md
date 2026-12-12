@@ -46,7 +46,7 @@
 ## Unfought / Noted Trainers & Branches
 - Hidden west snow bypass **`(15, 58) -> (11, 72) -> (18, 72)`** (verified T12995–T12997): connects west tall-grass gap near `(25, 55)` straight south to `Ace Trainer Tessa (19, 73)`'s clearing. A 2nd thick snow heap (like `Brigid`'s at `(23, 89)`) sits at **`(21, 56)`**.
 - Two purple-helmet Bikers facing each other on the upper overpass `(21, 9)` & `(24, 9)`. **[DEFEATED T12988!]**
-- Horizontal stone stair `(33..34, 33)` south of `(26, 30)` **[CLEARED T12927–T12952!]**: descends to diagonal stair `/` `(29, 37)` -> underpass `(24, 39)` holding secret catchable static **`Draclobba` (`Grendel`)** -> west side `(18, 39)` (1-way west jump ledge `(16, 36..38)`, south dead-end `y=44`). Also noted vertical **`Rock Climb`** handholds at **`(19, 33..35)`** west of the broken south highway (T12957).
+- Horizontal stone stair `(33..34, 33)` south of `(26, 30)` **[CLEARED T12927–T12952!]**: descends to diagonal stair `/` `(29, 37)` -> underpass `(24, 39)` holding secret catchable static **`Draclobba` (`Grendel`)** -> west side `(18, 39)` (1-way **west-to-east** jump ledge `(16, 36..38)`, south dead-end `y=44`). Also noted vertical **`Rock Climb`** handholds at **`(19, 33..35)`** west of the broken south highway (T12957).
 5. **South Canyon & Crashed Red Railcar/Bus (`(36, 73)` -> `(47, 88)+`, T12218–T12221):**
    - Straight south from `(36, 73)` down wide horizontal staircase **`(35..36, 83)`** (weather softens from hail to gentle snowflakes!).
    - Noted **horizontal `Rock Climb` cliff** on west wall **`(33, 87..88)`**.
