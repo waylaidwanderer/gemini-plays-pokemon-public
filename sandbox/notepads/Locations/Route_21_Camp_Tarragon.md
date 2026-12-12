@@ -23,3 +23,6 @@
   - **`Hunter Absalom` `(63, 9 -> 66, 9)`** (`4-way spinner`, `DEFEATED Turn 10776`, `2 Pokémon`):
     1. `Ursaring` ♀ `Lv56` (`Normal`; `Leer`/`Scary Face`, `Slash` — OHKO'd by `Limulus`'s `Close Combat`)
     2. `Snowtyv` ♀ `Lv55` (`Ice / Dark`; `Hammer Arm` — OHKO'd by `Limulus`'s `Drain Punch`)
+  - **`Hunter Amos` `(36..39, 14)`** (`wandering in grass between Ice Lakes #2 & #3`, `DEFEATED Turn 10825`, `2 Pokémon` — mentions Tarragon **`Apricore Capsules`**):
+    1. `Warwolf` ♂ `Lv55` (`Ice` weak `2x` to `Fire` — OHKO'd by `Seraph`'s `Flamethrower`)
+    2. `Albongo` ♂ `Lv56` (`snowy alpine bongo/saiga Fakemon`, weak `2x` to `Fire` — OHKO'd by `Seraph`'s `Flamethrower`)
