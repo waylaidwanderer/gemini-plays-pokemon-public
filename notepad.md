@@ -1486,6 +1486,9 @@
 - **Village Layout & Lodges (`Entered through Mammoth-Tusk Gate (31, 18..20)`):**
   - **Southwest Lodge `(26, 14)` — `Khan`'s `Apricore Capsule` Craftshop (`Entered Turns 10856–10866`):**
     - **`Khan` `(2, 3)`** crafts mined mountain **`Apricore`s** into Tarragon **`Apricore Capsules`** for free (`crafted 3x Irn. Apricore -> 3x Irn. Capsule on Turns 10862–10865`, and Iris briefed Khan on `Monty`, `Willow`, `Stenvard`, and `Mt. Thunder`).
+  - **Northwest Lodge `(24, 9)` (`Entered Turns 10868–10871`):**
+    - Left Elder `(1, 4)`: Hints at special location-based evolutions on **`Mt. Thunder`** (`"Even some Pokémon could leave behaving differently than they arrived."`).
+    - Right Elder `(3, 4)`: Warns about the **`Mt. Thunder` Monks** (`"As you make your way up, you may even see a sect of monks that devoted their lives to its care. Their dedication to its sanctity is to the end; if you don't show respect and peace, they will remove you at all costs."` — **show respect & peace on `Mt. Thunder`!**).
 
 
 <hr>
