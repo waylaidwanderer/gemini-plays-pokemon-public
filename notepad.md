@@ -1524,7 +1524,7 @@
   - **`Hunter Zuriel` `(18, 52)`** (`crouched in eastern ridge grass, 4-way spinner`, `DEFEATED Turn 10986` for `¥2,088`, `2 Pokémon`):
     1. `Wolfman` ♂ `Lv55` (`Ice`)
     2. `Albongo` ♀ `Lv58` (`Ice / Normal`; `Double-Edge`, Ice move — zero SE moves vs `Water/Fighting` `Limulus`!)
-  - **`Hunter Samson` `(20, 39)`** (`4-way spinner in lower central basin, reached via upper ridge (25, 48) -> (18, 46) -> (13, 43) -> diagonal stairs (15..16, 39..40) -> (17, 41)`, `DEFEATED Turn 11014`, `3 Pokémon` — celestial/bioluminescent theme):
+  - **`Hunter Samson` `(20, 39)`** (`4-way spinner in lower central basin, reached via upper ridge (25, 48) -> (18, 46) -> (13, 43) -> diagonal stairs (15..16, 39..40) -> (17, 41)`, `DEFEATED Turn 11014` for `¥2,088` & auto-registered in `PokéNav` on `Turn 11019`!, `3 Pokémon` — celestial/bioluminescent theme):
     1. `Bulboyant` ♂ `Lv55` (`Electric` floating lightbulb-belly pre-evo of `Baskoil`, `1x` to `Bug`; `Thunderbolt`)
     2. `Hirameken` ♂ `Lv56` (`Water` [or `Water/Ground` / `Water/Rock`] starry flatfish Fakemon, `>150 Spe` [or Choice Scarf], **`2x+` weak to `Grass`**; `Hydro Pump`)
     3. Regional `Staryu` `Lv58` (amber-core variant, **`1x` neutral to `Grass`** [non-Water!]; `Light Screen`)
