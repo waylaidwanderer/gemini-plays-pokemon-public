@@ -1489,6 +1489,9 @@
   - **Northwest Lodge `(24, 9)` (`Entered Turns 10868–10871`):**
     - Left Elder `(1, 4)`: Hints at special location-based evolutions on **`Mt. Thunder`** (`"Even some Pokémon could leave behaving differently than they arrived."`).
     - Right Elder `(3, 4)`: Warns about the **`Mt. Thunder` Monks** (`"As you make your way up, you may even see a sect of monks that devoted their lives to its care. Their dedication to its sanctity is to the end; if you don't show respect and peace, they will remove you at all costs."` — **show respect & peace on `Mt. Thunder`!**).
+  - **Northeast Lodge `(37, 9)` (`Entered Turns 10872–10878`):**
+    - Left Hunter `(1, 4)`: Gifts **`1x Focus Sash`** (`Turn 10874`) to prepare Iris for `Mt. Thunder`.
+    - Bearded Elder `(2, 3)`: Explains the Tarragon have found harmony with the **guardian spirit of `Mt. Thunder`**, though the Sages whisper the mountain has had a strange aura for some time.
 
 
 <hr>
