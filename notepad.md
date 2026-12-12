@@ -1455,7 +1455,9 @@
 ## Route 21 (`East Entry: (89, 8) <-> Upper Wood Avens (0, 2)`, `Entered Turn 10752`)
 - **Signpost `(80, 5)` (`Verified Turn 10754`):** `"- Route 21 - / Tarragon Game Lands"`
 - **Regional Map Position:** `(5..8, 6)` on `Athanto Map` (`connecting Wood Avens (9, 6) west to Camp Tarragon (4, 6)`).
-- **Environment & Level Cap (`Verified Turns 10754–10776`):** Drifting snowball particle animation (`batch overworld movements!`), **clear in-battle weather** (`no Hail!`), and **Badge #7 Soft Level Cap `>= Lv60`** (`Seraph` and `Psyche` both leveled up cleanly to `Lv59` on `Turns 10772 & 10775`!).
+- **Environment & Level Cap (`Verified Turns 10754–10823`):** Drifting snowball particle animation (`batch overworld movements!`), **clear in-battle weather** (`no Hail!`), and **Badge #7 Soft Level Cap `>= Lv60`** (`even with Lv59 Seraph & Lv59 Psyche conscious, EXP still awarded full "Everybody got their fair share!" on Turn 10823`!).
+- **Items:**
+  - **Blue Item Ball `(37, 8)` (`Collected Turn 10819`):** **`1x Grip Claw`** (`in clearing between Sliding Ice Lakes #2 & #3`).
 - **Landmarks & Puzzles:**
   - **Sliding Ice Pond #1 `(70..78, 5..10)` (`Solved Turn 10756`):** Step onto `(78, 8)` from eastern grass shore `(79, 8)` and slide `1x Left` straight across boulder-free row `y = 8` onto western snow shore `(69, 8)` (`snow boulder (73, 6) checked empty`).
   - **Sliding Ice Lake #2 `(44..55, 5..18)` (`Northern & Western Exits Solved Turns 10779–10781 & 10810–10814`):**
