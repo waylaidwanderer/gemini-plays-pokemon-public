@@ -694,8 +694,11 @@
   - East corridor `(9..25, 55..57)` leads to a `Rock Climb` wall at `(27..29, 60)` and a carved stone brick temple walkway `(21..23, 52..54)` flanked by purple votive candles `(22, 52)`.
   - North of `(21, 50)`:
     - **Central North Staircase `(19..20, 40)`:** Climbs up onto the central upper ridge `(19..22, 38..39)`.
-    - **Eastern `Strength`-Gated Sunlit Cave Exit `(31, 41)`:** Blocked from the south by a pushable dark **`Strength` boulder at `(31, 43)`**, flanked by solid rocks at `(30, 42)` and `(32, 42)` (**WARNING:** push `(31, 43)` **horizontally** from `(30, 43)` or `(32, 43)` — NEVER push `Up` into `(31, 42)` or it will wedge in front of the doorway!).
-    - **Northeast Wing `(36..41, 44 -> 36)`:** Open corridor heading north past `(40, 40)` to two staircases and a visible **Item Ball** on the upper northeast ledge!
+    - **Eastern `Rock Smash`-Gated Sunlit Cave Exit `(31, 41)`:** Blocked from the south by a breakable dark **`Rock Smash` rock at `(31, 43)`**, flanked by solid rocks at `(30, 42)` and `(32, 42)`.
+    - **Northeast `Strength` + `Rock Smash` Gauntlet `(45..47, 27..36)` (`Solved First Try Turns 11270–11274`):**
+      - `Strength` boulders in `Mt. Thunder` use giant smooth brown sphere sprites (`(45..47, 30..34)`), and **CAN be pushed onto staircase tiles** (`e.g. pushing B5 onto (45, 29)`!).
+      - **Exact 7-Boulder Solution from `(46, 35)`:** Walk to `(47, 34)` -> push `B1 (46, 34)` **Left** to `(45, 34)` -> walk to `(46, 33)` -> push `B4 (46, 32)` **Up** to `(46, 31)` -> walk to `(45, 32)` -> push `B5 (45, 31)` **Up x2** onto left stairs `(45, 29)` -> step onto `(45, 30)` -> push `B7 (46, 30)` **Right** to `(47, 30)` -> climb open right stairs `(46, 29)` to `(46, 28)` and smash `Rock Smash` rock `(46, 27)`!
+      - **Blue Item Ball `(50, 38)`:** Located on the eastern ledge accessible via stairs `(53, 35)` descending from the upper east ridge `(51..53, 24..34)`.
 - **Wild Pokémon (`1F`):**
   - `Ursaring` (`Lv54`, Normal — encountered & caught **`Arcturus`** `Turn 11256–11266`)
   - `Twinz` (`Lv53`, Ghost/Dark — encountered `Turn 11268`, owned)
