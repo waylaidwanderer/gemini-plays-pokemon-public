@@ -49,8 +49,8 @@
     - Initially locked during an active village meeting (`Turns 10884–10885`) until triggering **`Pocozuna`** at `Route 22 (18, 14)`.
     - Interior (`13x13` hall, exit mat at bottom): **Village Chief `Esau` `(6, 5)`**, **`Khan` `(4, 8)`**, and **Tarragon Champion `Adriel` `(7, 6)`** (`horned beast-helm custom portrait boss`).
     - **`Tarragon War-Drum` Trial:** `Khan` vouches for Iris after hunters carry her back from `Pocozuna`'s sumo ring; Chief `Esau` explains that `Pocozuna` is the first of `Mt. Thunder`'s rites of passage and only answers a challenge sounded on a **`Tarragon War-Drum`**, ordering Iris to defeat **`Adriel`** (`"Are ya ready?! > Yes / No"`) to claim his newly crafted war-drum!
-  - **Central Firepit Rest Healer `(29, 10)` (`Verified Turns 10886 & 11030–11032`):**
-    - Woman sitting on log `(29, 10)` offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`, moves player onto log `(29, 11)` with `"sleep 8500"` fade + jingle, followed by **5** poetic post-heal text boxes ending on `"Just keep moving."`, and sets `Camp Tarragon` respawn checkpoint!).
+  - **Central Firepit Rest Healer `(29, 10)` (`Verified Turns 10886, 11030–11032, & 11113–11114`):**
+    - Woman sitting on log `(29, 10)` (west of solid stone firepit `(31, 11)`) offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`; `"sleep 8500"` walks onto log `(29, 11)` + plays heal jingle; `3x B` dismisses `"The crackling fire..." -> "your face." -> "You and your Pokémon feel much better!"`, then wait `~3000ms` for screen fade-in before `3x B` dismisses `"Remember..." -> "Walk." -> "Just keep moving."`, ending at `(30, 11)` and setting `Camp Tarragon` respawn checkpoint!).
   - **Western Coastline (`x = 14..22, y = 6..14`):**
     - **Coastal Angler `(14, 10)` (`Verified Turns 10897–10898`):** Gifts Key Item **`Super Rod`**!
     - **Elder w/ `Snorunt` & `Wolfman` `(18, 8)` + Giant Sleeping `Warwolf` `(18, 13)` (`Verified Turns 10900–10901`):** Lore on Tarragon hunting partnerships.
