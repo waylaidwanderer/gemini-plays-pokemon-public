@@ -1546,10 +1546,10 @@
     1. `Zoroark` ♂ `Lv57` (`Dark`, Ability: `Illusion` [disguised as `Hviskinne Lv54`]; `Night Daze`, custom move **`Crisis Claw`** [`Electric` or `Flying` claw move — triggered `Anticipation` on `Water/Fighting` `Limulus` and hit `Fire/Poison` `Seraph` for `1x` neutral])
     2. `Hviskinne` ♂ `Lv54` (`Normal / Ghost`; `Shadow Ball`)
     3. `Frigidier` ♂ `Lv55` (`Ice` [likely `Ice / Ghost` chest-hole yeti/wendigo Fakemon]; `2x` weak to `Fire`, OHKO'd by `Seraph`'s `Flamethrower`)
-- **Spatial Mechanics & Summit Event (`Route 22`, `Verified Turns 10990–11106`):**
-  - Subtle horizontal cyan snow-bevel lines (e.g., `(18..22, 44/45)` and `(25..27, 41/42)`) mark solid elevation step differences between adjacent snow terraces; route around them via diagonal staircases (`(15, 54)` climbing east, `(15..16, 39..40)` descending southeast, `(23, 40..41)` climbing east).
+- **Spatial Mechanics & Summit Event (`Route 22`, `Verified Turns 10990–11193`):**
+  - Subtle horizontal cyan snow-bevel lines (e.g., `(18..22, 44/45)` and `(25..27, 41/42)`) mark solid elevation step differences between adjacent snow terraces; route around them via diagonal staircases (`(15, 54)` climbing east, `(15..16, 39..40)` descending southeast, `(23..24, 35..34)` climbing northeast, `(23..22, 27..28)` descending southwest, then **straight up the central staircase `(18..19, 26 -> 15)`** without needing the western `Mordecai` loop!).
   - **Empty Apricore Wall Socket `(16, 20)` (`Verified Turn 11073`):** `"There's a small indent in the wall."`
-  - **Summit `Pocozuna` Sumo Ring `(18..20, 10..14)` (`Triggered at (18, 14) Turn 11074`):** Guarded by **`Pocozuna`** (giant sumo-bear footsoldier of `Mt. Thunder`). Stepping onto `(18, 14)` without a **`Tarragon War-Drum`** causes `Pocozuna` to shove Iris out of the ring and triggers an automatic rescue to **`Camp Tarragon`'s Great Longhouse `(6, 6)`**. Also note an unexplored round white snow mound on the western summit rim at **`(4, 18)`** past `Pocozuna`'s ring!
+  - **Summit `Pocozuna` Sumo Ring `(18..20, 10..14)` (`Triggered at (18..19, 14) Turns 11074 & 11186`):** Guarded by **`Pocozuna`** (giant sumo-bear/tanuki footsoldier of `Mt. Thunder`). Stepping onto `y = 14` without the **`Thunder Drum`** causes `Pocozuna` to shove Iris out of the ring and triggers an automatic rescue to **`Camp Tarragon`'s Great Longhouse `(6, 6)`**. Returning with the **`Thunder Drum`** starts **`"The Boss Pocozuna approaches..."`** (**Totem Boss `Pocozuna` ♂ `Lv64`**, `>118 Spe` w/ `+2 Atk` + Speed/bulk Totem Aura, battle prompt `"Hakkeyoi!"`; verified moves: `Knock Off`). Also note two unexplored round white snow mounds behind/west of `Pocozuna`'s ring (`near north exit and at (4, 18)`)!
 
 
 <hr>
