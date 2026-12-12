@@ -35,4 +35,5 @@
 - **Signpost `(33, 24)` (`Verified Turn 10854`):** `"Tarragon People's Village / \"Camp Tarragon\""`
 - **Regional Map Position:** `(4, 6)` on `Athanto Map` (`zero snowfall particle delay indoors/outdoors`).
 - **Village Layout & Lodges (`Entered through Mammoth-Tusk Gate (31, 18..20)`):**
-  - **Southwest Lodge `(26, 14)` (`Entered Turn 10856`):** Campfire `(2, 4)`, bedroll `(1, 3)`, and named NPC `(2, 3)`.
+  - **Southwest Lodge `(26, 14)` — `Khan`'s `Apricore Capsule` Craftshop (`Entered Turns 10856–10866`):**
+    - **`Khan` `(2, 3)`** crafts mined mountain **`Apricore`s** into Tarragon **`Apricore Capsules`** for free (`crafted 3x Irn. Apricore -> 3x Irn. Capsule on Turns 10862–10865`, and Iris briefed Khan on `Monty`, `Willow`, `Stenvard`, and `Mt. Thunder`).
