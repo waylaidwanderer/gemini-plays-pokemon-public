@@ -1535,7 +1535,12 @@
   - Stepping onto `(7, 47)` triggers **`Willow`**, who notes that the locals are cold toward outsiders, deduces that Fort Elderflower must hold Athanto's **8th Gym Badge** and the secret to climbing `Mt. Thunder`, and splits up with Iris: `Willow` investigates the **North side**, while directing Iris to **ask the Tavernkeeper if they know anything about a Gym Leader**.
 - **Lower Fort Elderflower Layout & Tavern Entrance (`Verified Turns 11470–11505`):**
   - **Locked Town Houses:** Regular residential doors in Lower Fort Elderflower (`e.g. (27, 54)`) are initially barred (`"The door is tightly locked. Seems they don't want visitors."`) until **`Townsfolk Bouncer & Townsfolk Patron`** at the Tavern entrance `(40, 47)` are defeated (`"I'll tell the barkeep you're with me, and tell folks around town to give you a real chance. Welcome to Fort Elderflower, young'in."`, `Verified Turn 11508`).
-  - **Key Gates & Stairways (`Verified Turns 11586–11592`):** **West Gate `(0, 48)`** (`<-> Route 23 (71, 43)`), **South Gate `(33, 63)`** (`leads one-way south to Route 20`), **North Citadel Stairway `(33, 36..33)`** (`bricked-up / sealed at (33, 32)` from below), and **Overhead East Gate `(44, 39..41)`** (`walk straight east through (44, 39..41) into the Eastern Courtyard to ascend the Eastern Courtyard Stairs (48..49, 35)`!).
+  - **Key Gates & Stairways (`Verified Turns 11586–11613`):**
+    - **West Gate `(0, 48)`** (`<-> Route 23 (71, 43)`).
+    - **South Gate `(33, 63)`** (`leads one-way south to Route 20`).
+    - **West-Central Northern Avenue `(23..25, 45..41+)`** (`between Hall (19, 44) and House (30, 45)` — open northern street heading up toward the North Citadel where `Willow` stood at `(28, 28)`!).
+    - **North Citadel Stairway `(33, 36..33)`** (`bricked-up / sealed at (33, 32)` from below).
+    - **Overhead East Gate `(44, 39..41)` -> Eastern Mountain Pass -> Northern Flower-Meadow Sub-Map (`Fort Elderflower (49, 0) <-> Sub-Map (11, 45)`, `Verified Turns 11592–11613`):** Walk east under `(44, 39..41)` (`snow mound (52, 43) checked empty`), climb steep stairs `(48..49, 35..33)`, and follow `x = 47..49` north (`around impassable pale-blue ice troughs; blue winter ground flowers are 100% walkable!`) across `(49, 0) <-> Sub-Map (11, 45)` up `x = 9..11` to **Secluded Flower Cabin `(13, 11)`** (`currently locked: "The door to this cabin is locked up tightly."`).
   - **Fort Elderflower Tavern `(40, 46)` — Doorway Double Battle (`(40, 47)`, `CLEARED Turn 11505`):**
     - Stepping onto `(40, 47)` between the two guards `(39, 47)` & `(41, 47)` triggers **`Townsfolk Bouncer & Townsfolk Patron`** (`4 Pokémon total`, `2 + 2`):
       1. `Druddigon` ♂ `Lv59` (`Dragon`; `Night Slash`, `Dragon Tail`)
