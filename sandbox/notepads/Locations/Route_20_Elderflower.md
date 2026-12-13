@@ -140,3 +140,6 @@
     - **Right Bartender `(16, 2)` (`from (16, 4)`):** **7-Badge Mart** (`Buy / Quit` — `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Revive ¥2,000`, `Full Heal ¥800`, `Full Restore ¥5,000`+; no `Sell` option).
     - **PC Box Server `(17, 3)` (`from (17, 4)`).**
     - **Free Move Relearner `(12, 4)` (`from (13, 4)`):** Uses `< Pokémon >` `Left`/`Right` switcher; confirming `"Teach <Move>? > Yes"` opens the 5-row Move Summary screen immediately on that `A` press (`relearned Sticky Web on Electra over Signal Beam on Turn 11526`).
+    - **Name Rater `(9, 4)` (`from (10, 4)`).**
+    - **`DynamicPunch` Move Tutor `(5, 4)` (`from (6, 4)`, `Verified Turn 11530`):** Offers to teach **`DynamicPunch`** (`saved unused`).
+    - **Retired Coal Miner `(4, 6)` (`from (4, 5)`, `COLLECTED Turn 11539`):** Listening to his story (`confirm "Care for an old sod to talk ye' ear off? > Yes"`) reveals that Elderflower was a coal town until the late 70s, after which roads were neglected and a foreign-backed Route 20 highway project a decade ago was mysteriously shut down overnight (`hinting at someone "at the top"`); also mentions `"that prancer Hem"` and gifts **`1x Ground Gem`** (`Battle Items` Pocket)!
