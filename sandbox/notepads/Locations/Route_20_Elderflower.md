@@ -135,3 +135,8 @@
       2. `Needeless` ♂ `Lv60` (`Ghost / Steel` [or `Ghost / Bug`/`Grass`, `2x+` weak to Fire, OHKO'd from 100% by `Lv62 Seraph`'s `Flamethrower`], `<75 Spe`, `Kurstraw` evolution; `Fell Stinger`)
       3. `Praxe` ♂ `Lv59` (`Bug / Steel` Spaceworld '97 `Pinsir` evolution; OHKO'd from 100% by `Seraph`'s `Flamethrower`)
       4. `Draclobba` ♂ `Lv60` (`Dragon / Fighting`; KO'd by `Seraph`'s `Sludge Bomb` + `Demeter`'s `Psychic`)
+  - **Fort Elderflower Tavern Interior (`South Exit: (10..11, 9) <-> Exterior (40, 46)`, `Verified Turns 11510–11526` — serves as Fort Elderflower's combined Pokémon Center / Mart / Move Relearner hub!):**
+    - **Left Bartender `(10, 2)` (`from (10, 4)`):** **Free 6/6 Full Rest Healer** (`sets respawn point`).
+    - **Right Bartender `(16, 2)` (`from (16, 4)`):** **7-Badge Mart** (`Buy / Quit` — `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Revive ¥2,000`, `Full Heal ¥800`, `Full Restore ¥5,000`+; no `Sell` option).
+    - **PC Box Server `(17, 3)` (`from (17, 4)`).**
+    - **Free Move Relearner `(12, 4)` (`from (13, 4)`):** Uses `< Pokémon >` `Left`/`Right` switcher; confirming `"Teach <Move>? > Yes"` opens the 5-row Move Summary screen immediately on that `A` press (`relearned Sticky Web on Electra over Signal Beam on Turn 11526`).

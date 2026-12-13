@@ -66,10 +66,10 @@
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Electra` on Turn 9177; `Magnet` stored in `Battle Items`)
 - **Stats (Lv61 `Galvantula`, Verified Turn 11425 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 169/169 | Atk 113 | Def 94 | SpA 135 | SpD 98 | Spe 158
-- **Current Moves (FULL 4 SLOTS — `Sticky Web` [relearn free over `Signal Beam` at next Pokémon Center Move Relearner!], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Signal Beam` [replaced w/ `Sticky Web` Turn 11526], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
-  - `Signal Beam` (Bug, Special, **75 BP STAB**, 100% Acc, 15 PP — **10% Confusion; replace with `Sticky Web` at next Free Move Relearner!** Learned Lv38 on Turn 5872 over `Electroweb`!)
+  - `Sticky Web` (Bug, Status, 20 PP — **entry hazard lowering opposing grounded switch-ins' Speed `-1` stage [requires `3x A` in Double Battles]!** Relearned free over `Signal Beam` at Fort Elderflower Tavern `(12, 4)` on Turn 11526!)
   - `Discharge` (Electric, Special, **80 BP STAB + `Magnet`**, 100% Acc, 15 PP — **30% Paralysis chance & hits both opposing foes in Doubles while `Flying / Ground` `Athena` is 100% immune!** Learned Lv49 on Turn 8282 over `Electro Ball`!)
 
 ## 6. Athena — Acolith (♀) — (#016, Bellowing Pokémon — evolved from `Leonte` `#015` at Lv25 on Turn 3240!)

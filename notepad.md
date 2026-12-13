@@ -1542,6 +1542,11 @@
       2. `Needeless` ♂ `Lv60` (`Ghost / Steel` [or `Ghost / Bug`/`Grass`, `2x+` weak to Fire, OHKO'd from 100% by `Lv62 Seraph`'s `Flamethrower`], `<75 Spe`, `Kurstraw` evolution; `Fell Stinger`)
       3. `Praxe` ♂ `Lv59` (`Bug / Steel` Spaceworld '97 `Pinsir` evolution; OHKO'd from 100% by `Seraph`'s `Flamethrower`)
       4. `Draclobba` ♂ `Lv60` (`Dragon / Fighting`; KO'd by `Seraph`'s `Sludge Bomb` + `Demeter`'s `Psychic`)
+  - **Fort Elderflower Tavern Interior (`South Exit: (10..11, 9) <-> Exterior (40, 46)`, `Verified Turns 11510–11526` — serves as Fort Elderflower's combined Pokémon Center / Mart / Move Relearner hub!):**
+    - **Left Bartender `(10, 2)` (`from (10, 4)`):** **Free 6/6 Full Rest Healer** (`sets respawn point`).
+    - **Right Bartender `(16, 2)` (`from (16, 4)`):** **7-Badge Mart** (`Buy / Quit` — `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Revive ¥2,000`, `Full Heal ¥800`, `Full Restore ¥5,000`+; no `Sell` option).
+    - **PC Box Server `(17, 3)` (`from (17, 4)`).**
+    - **Free Move Relearner `(12, 4)` (`from (13, 4)`):** Uses `< Pokémon >` `Left`/`Right` switcher; confirming `"Teach <Move>? > Yes"` opens the 5-row Move Summary screen immediately on that `A` press (`relearned Sticky Web on Electra over Signal Beam on Turn 11526`).
 
 
 <hr>
@@ -2185,10 +2190,10 @@
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Amulet Coin` (`2x` Trainer prize money; equipped onto Lead `Electra` on Turn 9177; `Magnet` stored in `Battle Items`)
 - **Stats (Lv61 `Galvantula`, Verified Turn 11425 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 169/169 | Atk 113 | Def 94 | SpA 135 | SpD 98 | Spe 158
-- **Current Moves (FULL 4 SLOTS — `Sticky Web` [relearn free over `Signal Beam` at next Pokémon Center Move Relearner!], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
+- **Current Moves (FULL 4 SLOTS — `Signal Beam` [replaced w/ `Sticky Web` Turn 11526], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
-  - `Signal Beam` (Bug, Special, **75 BP STAB**, 100% Acc, 15 PP — **10% Confusion; replace with `Sticky Web` at next Free Move Relearner!** Learned Lv38 on Turn 5872 over `Electroweb`!)
+  - `Sticky Web` (Bug, Status, 20 PP — **entry hazard lowering opposing grounded switch-ins' Speed `-1` stage [requires `3x A` in Double Battles]!** Relearned free over `Signal Beam` at Fort Elderflower Tavern `(12, 4)` on Turn 11526!)
   - `Discharge` (Electric, Special, **80 BP STAB + `Magnet`**, 100% Acc, 15 PP — **30% Paralysis chance & hits both opposing foes in Doubles while `Flying / Ground` `Athena` is 100% immune!** Learned Lv49 on Turn 8282 over `Electro Ball`!)
 
 ## 6. Athena — Acolith (♀) — (#016, Bellowing Pokémon — evolved from `Leonte` `#015` at Lv25 on Turn 3240!)
