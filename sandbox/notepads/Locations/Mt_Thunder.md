@@ -94,7 +94,9 @@
   - **`Mercenary Soldier` #2 `(19, 20)`** (`rotating atop eastbound diagonal stairs (17, 23)`, `"Be advised. Target has entered the AO."`, **`2 Pokémon`**, defeated `Turn 12230`, `+¥2,048`, `"Man down! All other units, be ready!"`, vanishes upon defeat):
     1. `Mayflyro` ♂ `Lv63` (`Bug / Fire`, Ability: **`Speed Boost`** / setup + **`Lock-On`** [`"took aim at <X>! It won't miss..."`] + `Blaze`-boosted `Fire Blast` [never stall with Bag items while low HP; attack into its `Lock-On` turn!]; `1,485` EXP)
     2. `Hydroskito` ♀ `Lv64` (`Bug / Water`, `<125 Spe`; `Hydro Pump`; `1,508` EXP)
-  - **`Mercenary Soldier` #3 `(42, 37)`** (`rotating east of pink Tarragon prayer rug (38, 36..37)` — bypassable along `y = 35` or `y = 40`).
+  - **`Mercenary Soldier` #3 (`"Oscar Six"`) `(42, 37)`** (`rotating east of pink Tarragon prayer rug (38, 36..37)`, `"This is Oscar Six to Control... Currently engaging hostiles."`, **`2 Pokémon`**, defeated `6-0` w/ `0` Bag items on `Turn 12336`, `+¥2,144`, `"This is Oscar Six. I need a medevac, Control..."`, vanishes upon defeat):
+    1. `Skarmory` ♀ `Lv67` (`Steel / Flying`, `Brave Bird` [recoil breaks `Sturdy`!]; OHKO'd by `Seraph`'s `Flamethrower`, `1,560` EXP)
+    2. `Boombomb` `Lv67` (`Fire / Steel`, `<112 Spe`; `Charge`, `Flamethrower`; `1,560` EXP)
   - **`Mercenary Soldier` #4 (`Exterior Summit Slope Shrine Exit (57, 12)`)** (`ambushes immediately upon exiting 3F (61, 59) -> (57, 11)`, `"Alert to all units! Target is ripping through our frontline!"`, **`3 Pokémon`**, defeated `Turn 12288`, `+¥2,016`, `"Damnit! All units, prepare for contact!"`, vanishes upon defeat):
     1. `Boombanite` `Lv63` (`Fire / Steel`, `<112 Spe`; `Flamethrower`; `2,169` EXP)
     2. `Capefrod` ♀ `Lv63` (`Fire / Water` with **`Levitate`** [immune to `Earth Power`!], `>112 Spe <163 Spe`; `Scald`; OHKO'd by `Electra`'s `2x` `Discharge`, `1,530` EXP)
