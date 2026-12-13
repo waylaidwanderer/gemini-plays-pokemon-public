@@ -787,6 +787,7 @@
   - `Nosepass` ♂/♀ `Lv60` (`3F Floor`, owned)
   - `Boldore` ♀ `Lv61` (`3F Floor`, owned line)
   - `Dragtite` ♂ `Lv59` (`3F Floor`, owned)
+  - **`Larvitar` ♂ `Lv25`** (`3F Floor` rare pseudo-legendary spawn! `#321` `Rock / Ground` — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Enceladus` on Turns 12318–12326!**)
 
 ---
 
