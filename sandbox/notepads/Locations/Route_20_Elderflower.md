@@ -103,8 +103,12 @@
   - **Gold TM Ball `(25, 52)` (`COLLECTED Turn 11373`):** **`TM44 Rest`**. *(Snow mound `(39, 45)` inside stone arch `(38..40, 44..45)` checked empty `Turn 11375`.)*
   - **Berry Rockplanter `(35..36, 31..32)` (`HARVESTED Turns 11380–11382` from `(36, 32)` facing UP at `(36, 31)`):** **`1x Kebia Berry`** (`halves super-effective Poison-type damage`).
   - **Trail Signpost `(64, 41)` (`Verified Turn 11440`):** `"- Route 23 - / KEEP OUT"` -> `"What an odd thing to write on a trail marking sign."`
+  - **Southern `Rock Climb` Ledge `(51, 48)` (`Verified Turn 11709`):** Single-tier `Rock Climb` handhold north of the southern tall-grass strip `(45..55, 49..52)` (`leads to snow mound (52, 47)`). The cliff wall along `y = 52..53` is the impassable southern map border.
 - **Trainers (`Route 23`):**
-  - **Upward-Facing Sage `(42, 49)`** (`bypassed via x = 41 on Turn 11376`; sweep after unlocking `Fort Elderflower` Pokémon Center).
+  - **`Veteran Gene` `(42, 49)`** (`spinning monk sprite, DEFEATED Turn 11727` 3-0 w/ `0` Bag items, `+¥2,320`):
+    1. `Fowlemist` ♂ `Lv56` (`Steel / Flying`, `Blindside`; OHKO'd by `Seraph`'s `Flamethrower`)
+    2. `Exploud` ♂ `Lv57` (`Normal`, fast/priority `Phat Sound` outspeeding `172 Spe Seraph`; 2HKO'd by `Flamethrower`)
+    3. `Swalot` ♂ `Lv58` (`Poison`, `-1 Atk` status move, `Wring Out`; 2HKO'd by `Athena`'s `Earth Power`)
   - **`Veteran Dean & Punk Elisha` `(51, 32) & (51, 35)`** (`Eastbound Chokepoint Double Battle across y = 33..34`, `DEFEATED Turn 11431` 6-Pokémon total w/ `0` Bag items & `Amulet Coin`, `+¥5,628`, clear in-battle weather — no `Hail`!):
     - `Veteran Dean` (`3 Pokémon`):
       1. `Zoroark` ♂ `Lv58` (`Dark`, **`Illusion`** disguised across teams as `Punk Elisha`'s `Scrafty` ♀!; `<155 Spe`; contact move **`Crisis Claw`** deals neutral damage to `Water / Fighting` whose BP scales up sharply at low HP like `Reversal`/`Flail` and triggers `Rocky Helmet`)
