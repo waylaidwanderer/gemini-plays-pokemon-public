@@ -35,6 +35,9 @@
     - From the central valley floor `(26, 18)`, climb side-stairs `(27, 18)` -> east around `(36, 16)` -> up stone stairs `(36..37, 11)` -> up side-stairs `(29, 7)` onto the northern summit `(12..28, 5..8)` (`passing north behind the inward-facing Cyclist pair at (21, 9) & (24, 9); note (24..25, 4) is a one-way southward ledge below northern return stairs (24..25, 1..3)`).
     - Climb NW side-stairs `(11, 6)` -> `(10, 5)` to collect Item Ball **`(9, 6)` = `1x Snowball`** (`Battle Items` Pocket), then descend `(11, 6)` to follow the Western Plateau (`x = 12..15`) southward.
 - **Trainers (`Route 20`):**
+  - **`Biker Antony & Biker Nikhil` `(21, 9) & (24, 9)` + `Biker Jak` `(23, 10)`** (`Black Ice Gang back-to-back gauntlet atop the northern highway overpass (23, 9), DEFEATED Turns 11778 & 11796` w/ `0` Bag items, `+¥2,640` + `+¥1,980` & PokéNav registration):
+    - `Biker Antony & Biker Nikhil` (`2 + 2` Double Battle): `Pinsir` ♂ `Lv55` (`Mold Breaker`), `Weezing` ♂ `Lv55`, `Needeless` ♀ `Lv55` (`Flash Cannon`), `Ferrothorn` ♀ `Lv55`.
+    - `Biker Jak` (`4 Pokémon` Single Battle immediately after): `Jolet` ♂ `Lv56` (`Drill Run`), `Skarmory` ♂ `Lv55` (`Falchiondive`), `Forretress` ♀ `Lv55` (`Sturdy`, `Explosion`), `Boombomb` `Lv53` (`Flamethrower`).
   - **`Boarder Slopez` `(13, 7..14)`** (`patrolling vertical snow-rail x = 13`, `DEFEATED Turn 10253`, `+¥1,484`):
     1. `Primeape` ♀ `Lv54` (`Fighting`; physical hit dealt 84 dmg to `85 Def` `Demeter`, OHKO'd by `Psychic`)
     2. `Lumitorto` ♀ `Lv53` (`Ice`-type igloo tortoise Fakemon; `Freeze-Dry`, `Ice Beam`, `Protect`)
