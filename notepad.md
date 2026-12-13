@@ -1532,7 +1532,7 @@
     1. `Togekiss` ♂ `Lv59` (`Fairy / Flying`, `<122 Spe`)
     2. `Slepnolly` ♀ `Lv58` (`Psychic`-type 3-headed 8-legged sheep Fakemon; `Psychic`)
     3. `Shivor` ♀ `Lv58` (`Ice / Dark`[?] dark-cloaked snow maiden Fakemon, Ability: **`Snow Warning`**, `>122 Spe`, `<183 Spe`; `Night Slash`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
-  - **Left-Facing Dragon Tamers `(71, 40)` & `(71, 46)`** (`stationed outside Fort Elderflower's west stone rampart wall x = 72`, plus a Dragon Tamer atop the battlements `(74, 32)`; bypassed cleanly between `y = 44..45` through the overhead West Gateway Arch `(72..73, 42..44)`, `Verified Turn 11463`).
+  - **Elderflower West Gate Dragon Guards `(71, 40)` & `(71, 46)`** (`stationed outside Fort Elderflower's west stone rampart wall x = 72`, plus a guard atop the battlements `(74, 32)`; verified `Turn 11833` that they are non-hostile town guards saying `"Hail. Be well."`, not trainers, and `(67..71, 47..52)` is a closed elevated snow mound).
 
 ---
 
