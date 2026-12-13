@@ -84,16 +84,22 @@
     - Below the 4-Tier Grand Staircase `(57..58, 27..30)`, `(59..60, 34..38)` forms a **two-way walkaround** bypassing the curved snow ridge `(56..58, 34..37)` onto `y = 35` (`passing north of Mercenary Soldier #3 at (42, 37) and pink Tarragon prayer rug (38, 36..37)`).
     - **Blue Item Ball `(51, 32)`:** Sits on an enclosed shore `(51..52, 31..33)` east of the lower waterfall pool `(40..50, 31..34)` (`entered by using Rock Climb while Surfing across the upper-to-lower waterfall cliff (39..40, 29), then exiting via Rock Climb (53, 33) -> eastbound ledge (55, 33)`).
     - **SE Red Item Ball `(34, 48)`:** **`Calcium`** (`collected Turn 12257`).
-    - **8-Boulder `Strength` Puzzle `(43..46, 45..49)` (`Solved First Try in 2 Pushes, Turn 12263`):** Activate `Strength` at `(44, 45)` facing `Down` (`2 dialogue boxes`), push **`B2 (44, 46)` `Down`** to `(44, 47)`, walk `(44, 46) -> (43, 46..48) -> (44, 48)`, and push **`B6 (45, 48)` `Right`** to `(46, 48)`, opening a two-way corridor through `(45, 48..57)` to the southeast temple brick walkway `(48+, 59..60)`!
-- **Trainers (`3F`):**
+    - **8-Boulder `Strength` Puzzle `(43..46, 45..49)` (`Solved First Try in 2 Pushes, Turn 12263`):** Activate `Strength` at `(44, 45)` facing `Down` (`2 dialogue boxes`), push **`B2 (44, 46)` `Down`** to `(44, 47)`, walk `(44, 46) -> (43, 46..48) -> (44, 48)`, and push **`B6 (45, 48)` `Right`** to `(46, 48)`, opening a two-way corridor through `(45, 48..57)` to the southeast temple brick walkway `(48..60, 59)` and the **Southeast Sunlit Cave Doorway `(61, 59)`** (`exiting outdoors to the **Upper `Route 23` Golden-Rook Shrine Pavilion `(57, 10) -> (57, 11)`**!).
+- **Trainers (`3F` & Upper Shrine Exit):**
   - **`Mercenary Soldier` #1 `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**, defeated `Turn 12186`, `+¥2,080`, `"Just a dud... as usual..."`, **vanishes from overworld upon defeat**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
     1. `Boombomb` `Lv64` (`Fire / Steel`, holds **`Quick Claw`**, uses **`Explosion`** Turn 1; `1,490` EXP)
     2. `Boombanite` `Lv65` (`Fire / Steel` 3rd-stage giant bomb golem, `<110 Spe`; `Flash Cannon`; `2,237` EXP)
   - **`Mercenary Soldier` #2 `(19, 20)`** (`rotating atop eastbound diagonal stairs (17, 23)`, `"Be advised. Target has entered the AO."`, **`2 Pokémon`**, defeated `Turn 12230`, `+¥2,048`, `"Man down! All other units, be ready!"`, vanishes upon defeat):
     1. `Mayflyro` ♂ `Lv63` (`Bug / Fire`, Ability: **`Speed Boost`** / setup + **`Lock-On`** [`"took aim at <X>! It won't miss..."`] + `Blaze`-boosted `Fire Blast` [never stall with Bag items while low HP; attack into its `Lock-On` turn!]; `1,485` EXP)
     2. `Hydroskito` ♀ `Lv64` (`Bug / Water`, `<125 Spe`; `Hydro Pump`; `1,508` EXP)
+  - **`Mercenary Soldier` #3 `(42, 37)`** (`rotating east of pink Tarragon prayer rug (38, 36..37)` — bypassable along `y = 35` or `y = 40`).
+  - **`Mercenary Soldier` #4 (`Upper Route 23 Shrine Exit (57, 12)`)** (`ambushes immediately upon exiting 3F (61, 59) -> (57, 11)`, `"Alert to all units! Target is ripping through our frontline!"`, **`2 Pokémon`**, defeated `Turn 12282`):
+    1. `Boombanite` `Lv63` (`Fire / Steel`, `<112 Spe`; `Flamethrower`; `2,169` EXP)
+    2. `Capefrod` ♀ `Lv63` (`Fire / Water` with **`Levitate`** [immune to `Earth Power`!], `>112 Spe <163 Spe`; `Scald`; OHKO'd by `Electra`'s `2x` `Discharge`, `1,530` EXP)
 - **Wild Pokémon (`3F Floor & Surf`):**
   - `Medicham` ♀ `Lv57` (`3F Floor`, owned line)
-  - `Nosepass` ♀ `Lv60` (`3F Floor`, owned)
+  - `Nosepass` ♂/♀ `Lv60` (`3F Floor`, owned)
+  - `Boldore` ♀ `Lv61` (`3F Floor`, owned line)
+  - `Dragtite` ♂ `Lv59` (`3F Floor`, owned)
   - `Poliwhirl` ♀ `Lv58` (`owned line`)
   - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
