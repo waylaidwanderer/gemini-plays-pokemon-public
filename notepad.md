@@ -1555,6 +1555,7 @@
     - **Hall `(19, 44)` (`Verified Turns 11548–11559`):**
       - Elderly woman `(3, 2)` reveals that twins **`Hem and Locke`** (`from an ancient lineage`) guard Fort Elderflower's solemn, secretive **`"archive"`** (`"far more than just some dusty old tomes"`).
       - Retired coal miner `(1, 6)` recalls how the **Tarragon Tribe** used to march into town annually warning that blasting the mines open would incur the wrath of the guardian Pokémon of `Mt. Thunder`—until decades ago they stopped coming, and a Tarragon Sage hauntingly told him: **`"Our guardian is in chains."`**
+    - **West House `(8, 44)` (`Verified Turns 11565–11569`):** **`Combee Guru`** `(3, 4)` (`surrounded by 6 Combee`): *"Heed! I am the Combee Guru. Should ye' be the Trainer of a well cared for male Combee, then I can unlock the power seated deep within him!"* (`high-friendship male Combee potential/evolution unlock`). *(Outdoor woman at `(13, 44)` thanks Iris for coming to Elderflower with good intentions.)*
 
 
 <hr>
