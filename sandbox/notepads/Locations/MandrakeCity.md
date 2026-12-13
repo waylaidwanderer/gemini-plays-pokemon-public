@@ -43,7 +43,7 @@
   - Sunburned patron in tanning room `(5, 11)` gives free **`Burn Heal`**.
   - Chief hairdresser `(11, 12)` reveals **Mandrake City's Gym Leader is Augustus** (receives misdirected shipments of flour, frying oil, and chocolate dipping intended for Mandrake's Gym!) and offers custom "choco-mousse styling" for **Swirlix or Slurpuff**.
   - **Pogotropica Cafe Counter `(8, 15)`** (east room via `(6, 13)`): Sells `Coffee (₽600 — +20 HP & Speed)`, `Cacnea Juice (₽200)`, `Fresh Water (₽500)`, `Casteliacone (₽700)`, `WhippedDream (₽2,000)`, `Burn Heal (₽200)`. Barista at `(11, 17)` shares stories if visited again tomorrow.
-  - **Mandrake Cliff Overlook (`(54, 25..26)`, east of Pogotropica):** 2 NPCs share lore about **Old Bay Island** (Surf east from Mandrake Beach; verified turns 5958–5962).
+  - **Mandrake Cliff Overlook (`(54, 25..26)`, east of Pogotropica):** 2 NPCs explain **Old Bay Island** (re-verified T13924–T13928): used to be Surf-reachable from Mandrake Beach, but ~10 years ago developers built cities there and their separate government closed the border with hired muscle (explaining the 3 blocking docked ferries at `(92..95, 11..19)` — late-game unlock!).
 - **Mandrake Beach (east, down diagonal stairs `(55..58, 31..34)`):**
   - **Beach House (`(60, 43)`):** Old craftsman sailor **COMPLETED!** Traded all **5/5 Shoal Salts** for **`Shell Bell`** (Battle Items pocket, turns 7002–7341!).
   - **Shoal Salts collected (ALL 5/5):** `#1–#3` prior (`(60, 37)` [non-respawning], `(67, 22)`, etc.), **`#4` at `(63, 35)`** (hidden under top half of red/white-umbrella lounger behind lounger girl `(63, 36)`), **`#5` at `(59, 30)`** (hidden under top half of left lounger beside blue/white umbrella) — both located via `Itemfinder`!
