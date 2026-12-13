@@ -78,11 +78,18 @@
     1. Land at `(18, 57)`, walk west along `y = 58` to climb staircase **`(8..9, 57)`** -> second staircase **`(12..13, 49)`** -> north along brick walkway `(12, 47..40)` (`snow mound (13, 38) empty; north passage (11..13, 37) sealed by rocks`).
     2. Descend eastbound diagonal staircase **`(14, 42)`** (`shifts y +1 -> (15, 43)`), follow causeway `(15..24, 43) -> (24, 37 -> 29)` to collect **NW Red Item Ball `(30, 29)` = `Revive`** (`Turn 12196`).
     3. Return to `(24, 37)`, descend westbound diagonal staircase **`(23, 37)`** onto NW Cove Surf Dock `(22, 36..38)` (`let diagonal step finish before pressing A to Surf`), Surf `(21, 36) -> (17, 35) -> Up` onto `(17, 34)`, and interact `Left + A` on **`(16, 34)`** to auto-chain both `Rock Climb` tiers straight to **`(14, 33)`** (`field Rock Climb works even while Athena is fainted!`).
-  - Visible eastern landmarks: SE Item Ball `(34, 48)` and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+    4. Walk north up the upper brick walkway `(12, 33 -> 26) -> (14, 21)`, climb eastbound diagonal staircase **`(17, 23)`** -> `(18, 22)` (`Mercenary Soldier #2 at (19, 20)`), then walk east along `y = 24` (`note: north/south-facing Rock Climb walls use carved pale-blue horizontal brick steps embedded in dark cliff faces, e.g. (25..31, 22)`).
+    5. At **`(37, 24)`**, Surf east across the **Eastern Waterfall Basin** (`(38, 24) -> (47, 26) -> (48, 26)` -> `(50, 27)`) and scale the 2-tier eastbound `Rock Climb` wall **`(51, 27) -> (53, 26)`**, splitting between the **North-East Temple Walkway `(57, 25..20)`** and the **South-East 4-Tier Grand Staircase `(57..58, 27..30)`** (`above a one-way west/southbound ledge guarding Blue Item Ball (51, 32)`).
+  - Visible lower-east landmarks: **Blue Item Ball `(51, 32)`**, SE Item Ball `(34, 48)`, and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
 - **Trainers (`3F`):**
-  - **`Mercenary Soldier` `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**, defeated `Turn 12186`, `+¥2,080`, `"Just a dud... as usual..."`, **vanishes from overworld upon defeat**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
+  - **`Mercenary Soldier` #1 `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**, defeated `Turn 12186`, `+¥2,080`, `"Just a dud... as usual..."`, **vanishes from overworld upon defeat**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
     1. `Boombomb` `Lv64` (`Fire / Steel`, holds **`Quick Claw`**, uses **`Explosion`** Turn 1; `1,490` EXP)
-    2. `Boombanite` `Lv65` (`Fire / Steel` 3rd-stage giant bomb golem, `<110 Spe`; `Flash Cannon`)
-- **Wild Pokémon (`3F Surf`):**
+    2. `Boombanite` `Lv65` (`Fire / Steel` 3rd-stage giant bomb golem, `<110 Spe`; `Flash Cannon`; `2,237` EXP)
+  - **`Mercenary Soldier` #2 `(19, 20)`** (`rotating atop eastbound diagonal stairs (17, 23)`, `"Be advised. Target has entered the AO."`, **`2 Pokémon`**, defeated `Turn 12230`, `+¥2,048`, `"Man down! All other units, be ready!"`, vanishes upon defeat):
+    1. `Mayflyro` ♂ `Lv63` (`Bug / Fire`, Ability: **`Speed Boost`** / setup + **`Lock-On`** [`"took aim at <X>! It won't miss..."`] + `Blaze`-boosted `Fire Blast` [never stall with Bag items while low HP; attack into its `Lock-On` turn!]; `1,485` EXP)
+    2. `Hydroskito` ♀ `Lv64` (`Bug / Water`, `<125 Spe`; `Hydro Pump`; `1,508` EXP)
+- **Wild Pokémon (`3F Floor & Surf`):**
+  - `Medicham` ♀ `Lv57` (`3F Floor`, owned line)
+  - `Nosepass` ♀ `Lv60` (`3F Floor`, owned)
   - `Poliwhirl` ♀ `Lv58` (`owned line`)
   - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
