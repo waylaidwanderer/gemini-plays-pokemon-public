@@ -66,3 +66,14 @@
   - **`Sage Vav & Sage Waw` `(14, 5) & (14, 7)`** (`scripted Double Battle ambush immediately upon scaling (22, 13) -> (14, 6)`, `2 + 2 = 4 Pokémon`, `DEFEATED 6-0 w/ 0 Bag items on Turn 12138`; note self-target `Roost` confirms on `2nd A` in Double Battles):
     - `Sage Vav`: `Hviskinne` ♂ `Lv57` (`Normal / Ghost`, `Overcoat`, `Phantom Force`), `Medicham` ♂ `Lv58` (`Fighting / Psychic`).
     - `Sage Waw`: `Spiritomb` ♀ `Lv57` (`Ghost / Dark`, `Curse`), `Medicham` ♂ `Lv58` (`Fighting / Psychic`).
+    - Post-battle (`+¥2,784`), `Sage Vav & Sage Waw` realize Iris is not one of the **Mercenaries** invading `Mt. Thunder` and send up a signal to the Tarragon Sages ahead to assist Iris; climb the rope ladder at **`(13, 9)`** (`interacted/stepped onto from (14, 9) -> Left`) to **`Mt. Thunder 3F (35, 32)`**.
+
+---
+
+## 3F — Underground Crystal Lake & Mercenary Invasion (`Entered via 2F Ladder (13, 9) -> 3F (35, 32)`, `Entered Turn 12150`)
+- **Topology (`Verified Turns 12150–12158`):**
+  - Spawns on a 2x2 stone island `(34..35, 32..33)` surrounded by **`HM03 Surf`** crystal water (`Surf west from (34, 32) -> (33, 32)`).
+  - Visible landmarks: NW Item Ball `(30, 29)` (`reached via SW channel around (20..24, 44) -> staircase (23, 36..38)`), SW snow-mound island `(21, 50)`, SE Item Ball `(34, 48)` (`reached by landing on the east shore (32, 39) and walking south`), and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+- **Wild Pokémon (`3F Surf`):**
+  - `Poliwhirl` ♀ `Lv58` (`owned line`)
+  - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
