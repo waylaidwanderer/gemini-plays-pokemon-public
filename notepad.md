@@ -1552,6 +1552,9 @@
     - **Retired Coal Miner `(4, 6)` (`from (4, 5)`, `COLLECTED Turn 11539`):** Listening to his story (`confirm "Care for an old sod to talk ye' ear off? > Yes"`) reveals that Elderflower was a coal town until the late 70s, after which roads were neglected and a foreign-backed Route 20 highway project a decade ago was mysteriously shut down overnight (`hinting at someone "at the top"`); also mentions `"that prancer Hem"` and gifts **`1x Ground Gem`** (`Battle Items` Pocket)!
   - **Lower Fort Elderflower Residential Buildings (`Unlocked after Turn 11508`):**
     - **House `(30, 45)` (`COLLECTED Turn 11545`):** Elderly woman at `(7, 3)` gifts **`1x Wise Glasses`** (`+10%` Special move power, `Battle Items` Pocket).
+    - **Hall `(19, 44)` (`Verified Turns 11548–11559`):**
+      - Elderly woman `(3, 2)` reveals that twins **`Hem and Locke`** (`from an ancient lineage`) guard Fort Elderflower's solemn, secretive **`"archive"`** (`"far more than just some dusty old tomes"`).
+      - Retired coal miner `(1, 6)` recalls how the **Tarragon Tribe** used to march into town annually warning that blasting the mines open would incur the wrath of the guardian Pokémon of `Mt. Thunder`—until decades ago they stopped coming, and a Tarragon Sage hauntingly told him: **`"Our guardian is in chains."`**
 
 
 <hr>
