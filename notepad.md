@@ -1334,6 +1334,19 @@
 - **Verified Upper-East `Route 21` Boundaries (T13055–T13199, T13824–T13850, subagent):** East border `x=87`, north border `y=4..5` solid pines, south border `y=12..19` solid cliffs/pines, `Gamusnipe Camp` perimeter (W/N/NE/E) all solid pines. Only western progression exit is `(43..42, 16)`! Long 12-tile ice slides across the 2nd lake require **`sleep 1400`**.
 - **Gamusnipe Camp Verified (T13095–T13113):** Stepping on `(10, 21)` triggers `"Go hunting for 'snipes? ►Yes/No"`. Choosing `Yes` walks to enclosed pine clearing `(9, 10)` and loops `"Wait for a couple minutes?"` (tested 3 waits: ~15s, ~25s, ~50s — classic snipe-hunt gag; `No` returns `"Maybe another time."` to `(10, 22)`). Shivering bald NPC `(6, 28)` wanted to spelunk caves in the far North; unlit campfire `(6, 34)` non-interactive.
 
+## Western Route 21 (`x=0..41`)
+- **Hunter Amos `(39, 16)` (DEFEATED T14607–T14622; `Caspian -> Lv. 60`, `Shellie -> Lv. 62`, `Electra -> Lv. 57`):** `Warwolf ♂ Lv. 55` (Ice wolf: `Confuse Ray`, `Night Slash`, `Ice Shard`), `Albongo ♂ Lv. 56`.
+- **Item:** **`Grip Claw`** (dark-blue rare item ball, Battle Items) at **`(37, 8)`** (collected T14624).
+- **Third Frozen Lake (`x=18..32, y=9..18`, solved T14625–T14627):**
+  - **1-Shot Solution from `(32, 17)`:** `Up -> (32, 11)` -> `Left -> (31, 11)` -> `Up -> (31, 9)` -> `Left -> (30, 9)` -> `Down -> (30, 10)` -> `Left` -> **`(17, 10)`** (west exit!).
+- **Forced Wild Boss Ambush — `Boss Thatchoof ♂ Lv. 60` at `(7, 14)` (discovered T14628, right above Acro-Bike stones heading south/west toward `Camp Tarragon`):**
+  - **Type:** Pure **`Ground`** (`Water` = 2x SE; `Ground`/`Fighting`/`Dark` = 1x neutral; `Electric` = immune).
+  - **Ability:** **`Flash Fire`** (verified T14651: `Flare Blitz` activated `Flash Fire` — immune to Fire!).
+  - **Boss Aura:** **`Defense +3` & `Sp. Def +3`** (`drastically rose` Turn 1). **Crits completely ignore `+3 Def / +3 SpD`!**
+  - **Speed:** Slow base (`<= 46` at `+0`: outsped by `Shellie 81` at `+0` and by `Ares 93` / `Orpheus 101` at `+2`).
+  - **Known Moveset:** `Earth Power` (10 PP, huge SpA), `Blizzard` (5 PP, 70% Acc, no Hail), `Forage Fire` (heals ~50% HP + `+1 Speed`; clicks even at 62–78% HP), 4th move unknown.
+  - **Best Counters:** `Scope Lens` + `Copper Slash` on `Caspian` (50% crit ignores `+3 Def`!), `Dire Hit` / `X Sp. Atk` (sold at Mandrake Dept Store 2F!) on `Shellie` (`Surf` + `Recover`), `Orpheus` (`Earth Power` immune!).
+
 
 <hr>
 
