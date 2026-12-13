@@ -732,6 +732,19 @@
     2. `Medicham` ♂ `Lv56` (`Fighting / Psychic`, `<120 Spe`; `Zen Headbutt`)
     3. `Metang` `Lv56` (`Steel / Psychic`, `1x` neutral to `Pollen Puff`)
 
+---
+
+## 2F — Frozen Summit Temple Cavern (`Entered via Route 23 (9, 42) <-> Mt. Thunder 2F (31, 33) -> (31, 34)`, `Entered Turn 12106`)
+- **Approach from `Route 23` (`Verified Turns 12101–12106`):**
+  - Interact with the 4-tier `Rock Climb` cliff at **`Route 23 (24, 48)`** (`from (25, 48)`): **a single `A` press automatically scales all 4 tiers in one chain straight to `(20, 45)`** (`snow mounds (18, 48) & (15, 49) checked empty`).
+  - Walk west across clear snow `(20, 46) -> (18, 47) -> (11, 47) -> (11, 44)` (`Tarragon Sages warning signpost at (11, 43)`) into **`Mt. Thunder 2F` `(9, 42)`**.
+- **2F Topology & Multi-Tier `Rock Climb` Visual Tell (`Verified Turns 12106–12117`):**
+  - Zero snowfall particle delay indoors; wild encounters (`e.g. Dragtite Lv61`) active on floor.
+  - On `2F`'s icy vertical cliff walls, **white 4-dot diamond clusters** (`as opposed to plain dark cliff ribs`) mark climbable/descendable `Rock Climb` handholds (`scaling all connected tiers automatically on 1x A`):
+    1. From entry `(31, 34)` -> walk `(31, 37) -> (26, 37) -> (26, 36)` and climb west wall **`(25, 36) -> (20, 32)`**.
+    2. Step to `(19, 31)` and climb west wall **`(18, 31) -> (15, 29)`** onto the western temple brick walkway `(12, 35..15)` (`southern end y>=36 is an empty one-way ledge rim`).
+    3. Walk north along `(12, 29 -> 15) -> (17, 15 -> 17)` and descend east wall **`(18, 17) -> (21, 19)`** (`passing a carved floor rune at (24..26, 19..21)`).
+
 
 <hr>
 
