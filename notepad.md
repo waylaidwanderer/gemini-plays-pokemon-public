@@ -1563,7 +1563,7 @@
       3. `Praxe` ♂ `Lv59` (`Bug / Steel` Spaceworld '97 `Pinsir` evolution; OHKO'd from 100% by `Seraph`'s `Flamethrower`)
       4. `Draclobba` ♂ `Lv60` (`Dragon / Fighting`; KO'd by `Seraph`'s `Sludge Bomb` + `Demeter`'s `Psychic`)
   - **Fort Elderflower Tavern Interior (`South Exit: (10..11, 9) <-> Exterior (40, 46)`, `Verified Turns 11510–11526` — serves as Fort Elderflower's combined Pokémon Center / Mart / Move Relearner hub!):**
-    - **Left Bartender `(10, 2)` (`from (10, 4)`):** **Free 6/6 Full Rest Healer** (`sets respawn point`).
+    - **Left Bartender `(10, 2)` (`from (10, 4)`):** **Free 6/6 Full Rest Healer** (`sets respawn point`; two manual-dismiss boxes around the fade: `"Sitting down at the pub..."` after `~2.8s` + `"You're looking warmed up..."` `~3.2s` later, `Verified Turn 11914`; also perform Bag/Party edits inside the snow-free Tavern to save `~4.3s` snowfall settle — `8` Bag pockets `1=Items, 2=Medicine, 3=PokéBalls, 4=Battle Items, 5=TMs&HMs, 6=Berries, 7=Key Items, 8=Free Space` w/ `2x3` item popup `(1, 1) = Give` swapping held items directly, `Verified Turns 11916–11923`).
     - **Right Bartender `(16, 2)` (`from (16, 4)`):** **7-Badge Mart** (`Buy / Quit` — `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Revive ¥2,000`, `Full Heal ¥800`, `Full Restore ¥5,000`+; no `Sell` option).
     - **PC Box Server `(17, 3)` (`from (17, 4)`).**
     - **Free Move Relearner `(12, 4)` (`from (13, 4)`):** Uses `< Pokémon >` `Left`/`Right` switcher; confirming `"Teach <Move>? > Yes"` opens the 5-row Move Summary screen immediately on that `A` press (`relearned Sticky Web on Electra over Signal Beam on Turn 11526`).
