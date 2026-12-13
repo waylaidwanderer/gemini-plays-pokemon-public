@@ -29,5 +29,5 @@
   - **Ability:** **`Flash Fire`** (verified T14651: `Flare Blitz` activated `Flash Fire` — immune to Fire!).
   - **Boss Aura:** **`Defense +3` & `Sp. Def +3`** (`drastically rose` Turn 1). **Crits completely ignore `+3 Def / +3 SpD`!**
   - **Speed:** Slow base (`<= 46` at `+0`: outsped by `Shellie 81` at `+0` and by `Ares 93` / `Orpheus 101` at `+2`).
-  - **Known Moveset:** `Earth Power` (10 PP, huge SpA), `Blizzard` (5 PP, 70% Acc, no Hail), `Forage Fire` (heals ~50% HP + `+1 Speed`; clicks even at 62–78% HP), 4th move unknown.
-  - **Best Counters:** `Scope Lens` + `Copper Slash` on `Caspian` (50% crit ignores `+3 Def`!), `Dire Hit` / `X Sp. Atk` (sold at Mandrake Dept Store 2F!) on `Shellie` (`Surf` + `Recover`), `Orpheus` (`Earth Power` immune!).
+  - **Known Moveset:** `Earth Power` (**USED 11+ TIMES** in Attempt 1 T14630–T14679 — either 15–16 PP or Boss PP boost! Do NOT attempt to PP-stall!), `Blizzard` (70% Acc, no Hail), `Forage Fire` (heals ~50% HP + `+1 Speed`; clicks even at 62–78% HP), 4th move unknown.
+  - **Guaranteed Rematch Counter:** Give **`Scope Lens`** (`+1` crit) to **`Shellie`** (or **`Caspian`**) and use **`Dire Hit`** (`+2` crit -> **`+3` = `100%` GUARANTEED CRITICAL HITS!!**), which completely ignores `+3 Def / +3 SpD` (`3.75x` damage -> `Shellie` `Surf` deals **`~90–105%` 1–2HKO**!). Also owns reusable **`TM01 Laser Focus`**!
