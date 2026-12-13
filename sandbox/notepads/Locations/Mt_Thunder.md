@@ -74,10 +74,13 @@
 - **Topology & Lake Shoreline Visual Tell (`Verified Turns 12150–12174`):**
   - Spawns on a 2x2 stone island `(34..35, 32..33)` surrounded by **`HM03 Surf`** crystal water (`Surf west from (34, 32) -> (33, 32)`).
   - **Shoreline Geometry:** Straight dark square borders (`e.g. starter island (34..35, 32..33)` and southern dock **`(15..21, 57)`**) are **flat walkable shorelines** where `Surf` can launch/disembark; curved rocky shadow borders (`e.g. SW snow-mound island (20..23, 49)` and east ledge `(31..34, 39)`) are **elevated cliff walls** (`cannot disembark directly from water`).
-  - **Southern Dock `(15..21, 57)` -> Western Temple Walkway Staircase `(8..9, 57)`:** Landing at `(18, 57)` and walking west along `y = 58` reaches staircase **`(8..9, 57)`**, climbing north onto the western carved temple brick walkway `(9..10, 52..55)`.
-  - Visible upper landmarks: NW Item Ball `(30, 29)` (`reached via western land corridor -> staircase (23, 36..38)`), SW snow-mound island `(21, 50)`, SE Item Ball `(34, 48)`, and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+  - **Southern Dock `(15..21, 57)` -> Western Temple Walkway & NW Cove `Rock Climb` Route (`Verified Turns 12189–12201`):**
+    1. Land at `(18, 57)`, walk west along `y = 58` to climb staircase **`(8..9, 57)`** -> second staircase **`(12..13, 49)`** -> north along brick walkway `(12, 47..40)` (`snow mound (13, 38) empty; north passage (11..13, 37) sealed by rocks`).
+    2. Descend eastbound diagonal staircase **`(14, 42)`** (`shifts y +1 -> (15, 43)`), follow causeway `(15..24, 43) -> (24, 37 -> 29)` to collect **NW Red Item Ball `(30, 29)` = `Revive`** (`Turn 12196`).
+    3. Return to `(24, 37)`, descend westbound diagonal staircase **`(23, 37)`** onto NW Cove Surf Dock `(22, 36..38)` (`let diagonal step finish before pressing A to Surf`), Surf `(21, 36) -> (17, 35) -> Up` onto `(17, 34)`, and interact `Left + A` on **`(16, 34)`** to auto-chain both `Rock Climb` tiers straight to **`(14, 33)`** (`field Rock Climb works even while Athena is fainted!`).
+  - Visible eastern landmarks: SE Item Ball `(34, 48)` and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
 - **Trainers (`3F`):**
-  - **`Mercenary Soldier` `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
+  - **`Mercenary Soldier` `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**, defeated `Turn 12186`, `+¥2,080`, `"Just a dud... as usual..."`, **vanishes from overworld upon defeat**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
     1. `Boombomb` `Lv64` (`Fire / Steel`, holds **`Quick Claw`**, uses **`Explosion`** Turn 1; `1,490` EXP)
     2. `Boombanite` `Lv65` (`Fire / Steel` 3rd-stage giant bomb golem, `<110 Spe`; `Flash Cannon`)
 - **Wild Pokémon (`3F Surf`):**
