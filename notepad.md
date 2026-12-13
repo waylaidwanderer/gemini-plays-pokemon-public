@@ -141,7 +141,8 @@
 - `Locations/ApocryphalBastion.md`: Stenvard's ruined summit castle reached via `Route 2 (34, 13)` -> deep `Webbed Woods` & `Waterfall Gorge`; `Net Ball`, `TM45 Psych Up`, `Dusk Stone`, `Elixir`, optional side/`Rock Climb` loot, and `Boss Druddighul ♂ Lv. 60` victory log.
 - `Locations/Route19.md`: Volcanic soot-snow trail & Yellowstone prismatic springs west of `Charnushka Stop`, plus secret north **Volcano Satellite Station** (free **`Fire Stone`**!), `Iron`, `Full Heal`, defeated trainers, and alpine trunk junction.
 - `Locations/Route20.md`: Deep Glacier Valley (permanent hail, diagonal/elevation stairs, respawning cyan `Green Shard` cluster `(26, 67)`, **Otto's Base Camp `(25, 122)`** free heal & `Holistics`, `rock with an odd indent (35, 55)`, east-glacier Sage staircase, south exit `(17..18, 142)` -> upper `Wood Avens (18, 3)`).
-- `Locations/Route21.md`: `Tarragon Game Lands` west of upper `Wood Avens (6, 3..4)` -> `(84, 8)`; two frozen ice lakes (incl. 2nd-lake slide solution to secret `Gamusnipe` Camp `(9, 38)`), `Ether (71, 15)`, enclosed upper-NE shelf.
+- `Locations/Route21.md`: `Tarragon Game Lands` west of upper `Wood Avens (6, 3..4)` -> `(84, 8)`; 3 frozen ice lakes (incl. 2nd-lake `y=16` pine-top tunnel `(43..42, 16)` to Western Route 21), `Grip Claw (37, 8)`, `Boss Thatchoof ♂ Lv. 60` defeated (T14915, 3 turns, 1 `Dire Hit`).
+- `Locations/CampTarragon.md`: Nomadic Tarragon tribal village west of Route 21 (Fly point registered!); free outdoor campfire healer `(29, 10)`, `Super Rod (14, 10)`, `Focus Sash` (NE yurt `(37, 9)`), Khan Apricore crafter (SW yurt `(26, 14)`), hidden `Double-Edge` tutor `(38, 4)`, North Exit `(22..23, 0)` toward `Mt. Thunder`, and Chief's Longhouse `(31, 6)`.
 - `Locations/OnsenBathhouse.md`: Hidden Japanese hot-spring resort north of alpine `Route 19 (19..21, 2..5)` — **`₽100` full heal**, Willow hallway cutscene, **Gym Leader Fabrizia** cameo in Women's Bath, plus optional `Raitora` fan & sick Camerupt `Moo-Moo` berry sidequests.
 
 
@@ -359,6 +360,32 @@
   5. `Barbotite ♂ Lv. 53` (volcano fakemon, `Eruption`, `Power Gem`, `Magma Storm` [Gen 6+ **1/8** residual dmg!], slower than `Shellie` `70` Spe; weak to Ground) — `Shellie` outsped & chunked 88% w/ `Earth Power` before `Eruption`; `Orpheus` finished untouched w/ `Dig` (`1,370` EXP -> quad level-up: `Shellie -> 54`, `Orpheus -> 51` [declined `Defog`], `Electra -> 50`, `Vulcan -> 48`!).
   6. `Jolet ♀ Lv. 53` (black/yellow spiky Electric echidna, `Supersonic`, faster than `Orpheus` `90` Spe; weak to Ground) — `Orpheus` (`0x` Electric/Ground) hit `Dig` (~88%) + `Hyper Voice` KO (`1,173` EXP).
 - **Rewards (T11670–T11673):** **`Industry Badge`** (Badge #7 / 8!), **`TM24 Volt Switch`** (reusable), **`Breaker Box`** decoration, & **Gym Leader Piper PokéNav** registration!
+
+
+<hr>
+
+<h1><code>Locations/CampTarragon</code></h1>
+
+# Camp Tarragon (`Tarragon People's Village`)
+
+## Overview & Access
+- Reached seamlessly west from **Western `Route 21 (0, 13)` -> `Camp Tarragon (42, 25)`** after defeating **`Boss Thatchoof ♂ Lv. 60`** (T14915–T14919). Registered as a blue Fly point!
+- Southern signpost `(33, 24)`: `Tarragon People's Village / "Camp Tarragon"`.
+- **Wide-open North Exit:** 2-tile snowy trail at **`(22..23, 0)`** heading north toward **`Mt. Thunder` / Northern Tundra**!
+- **West Border:** Open snowy shoreline (`x <= 13..15`, Surf/fishing access).
+
+## Town Services & Gifts
+- **FREE Outdoor Healer:** Elder woman on the left log at **`(29, 10)`** beside the central campfire pit `(31, 11)` — full party heal (`Yes/No`). *(No PC or Poké Mart in Camp Tarragon.)*
+- **`Super Rod` (Key Items — collected!):** Western shoreline fisherman at `(14, 10)`.
+- **`Focus Sash` (Battle Items — collected!):** Left elder man inside **NE Yurt `(37, 9)`**.
+- **Khan — Apricore Capsule Crafter:** Inside **SW Yurt `(26, 14)`** at `(2, 3)` — crafts custom Poké Ball-analog capsules from mountain Apricores (`Cop. Apricore`, etc.).
+- **Hidden `Double-Edge` Move Tutor (`(38, 4)`):** Walk around east of NE yurt `(41, 10) -> (41, 8)`, slide Left behind the top bar of the hanging drying rack `(40, 8) -> (39, 8)`, then north to `(39, 4)`.
+
+## Yurts & Lore
+- **NW Yurt `(24, 9)`:** Mt. Thunder causes strange changes/evolutions in Pokémon; devoted **sect of monks** guards Mt. Thunder's sanctity fiercely.
+- **SE Yurt `(38, 14)`:** Thatchoof herds have `Thick Fat` (or `Flash Fire` for Boss!) and guide the tribe's seasonal migrations.
+- **NE Yurt `(37, 9)`:** Tarragon tribe lives in harmony with the **guardian spirit of Mt. Thunder**; whispers of the Sages say the mountain has had a **strange aura** lately.
+- **Big Mammoth-Tusk Longhouse `(31, 6)`:** Stepping onto `(31, 7)` triggers a **village meeting** story event!
 
 
 <hr>
