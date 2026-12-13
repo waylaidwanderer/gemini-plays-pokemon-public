@@ -24,10 +24,9 @@
 - **Item:** **`Grip Claw`** (dark-blue rare item ball, Battle Items) at **`(37, 8)`** (collected T14624).
 - **Third Frozen Lake (`x=18..32, y=9..18`, solved T14625–T14627):**
   - **1-Shot Solution from `(32, 17)`:** `Up -> (32, 11)` -> `Left -> (31, 11)` -> `Up -> (31, 9)` -> `Left -> (30, 9)` -> `Down -> (30, 10)` -> `Left` -> **`(17, 10)`** (west exit!).
-- **Forced Wild Boss Ambush — `Boss Thatchoof ♂ Lv. 60` at `(7, 14)` (discovered T14628, right above Acro-Bike stones heading south/west toward `Camp Tarragon`):**
-  - **Type:** Pure **`Ground`** (`Water` = 2x SE; `Ground`/`Fighting`/`Dark` = 1x neutral; `Electric` = immune).
-  - **Ability:** **`Flash Fire`** (verified T14651: `Flare Blitz` activated `Flash Fire` — immune to Fire!).
-  - **Boss Aura:** **`Defense +3` & `Sp. Def +3`** (`drastically rose` Turn 1). **Crits completely ignore `+3 Def / +3 SpD`!**
-  - **Speed:** Slow base (`<= 46` at `+0`: outsped by `Shellie 81` at `+0` and by `Ares 93` / `Orpheus 101` at `+2`).
-  - **Known Moveset:** `Earth Power` (**USED 11+ TIMES** in Attempt 1 T14630–T14679 — either 15–16 PP or Boss PP boost! Do NOT attempt to PP-stall!), `Blizzard` (70% Acc, no Hail), `Forage Fire` (heals ~50% HP + `+1 Speed`; clicks even at 62–78% HP), 4th move unknown.
-  - **Guaranteed Rematch Counter:** Give **`Scope Lens`** (`+1` crit) to **`Shellie`** (or **`Caspian`**) and use **`Dire Hit`** (`+2` crit -> **`+3` = `100%` GUARANTEED CRITICAL HITS!!**), which completely ignores `+3 Def / +3 SpD` (`3.75x` damage -> `Shellie` `Surf` deals **`~90–105%` 1–2HKO**!). Also owns reusable **`TM01 Laser Focus`**!
+- **Forced Wild Boss Ambush — `Boss Thatchoof ♂ Lv. 60` (DEFEATED T14915! Triggered on `(11, 11)`, auto-walks into clearing):**
+  - **Type:** Pure **`Ground`** (`Water` = 2x SE; `Bug`/`Ground`/`Fighting`/`Dark` = 1x neutral; `Electric` = immune).
+  - **Ability:** **`Flash Fire`** (verified T14651: immune to Fire!).
+  - **Boss Aura:** **`Defense +3` & `Sp. Def +3`** (`drastically rose` Turn 1).
+  - **Known Moveset:** `Earth Power` (11+ PP), `Blizzard` (70% Acc), `Forage Fire` (~50% heal + `+1 Spe`).
+  - **Victory Log (T14908–T14916, 3 turns, 1 `Dire Hit`):** `Shellie Lv. 62` holding `Scope Lens` used `Dire Hit` Turn 1 (`+3` crit = `100%` guaranteed crits!), tanked `Earth Power` (`228 -> 77`), landed a `100%` crit `Surf` Turn 2 (`100% -> ~15%` HP straight through `+3 SpD`!), and `Caspian Lv. 60` finished with `Aqua Tail` Turn 3 (`+1,671 EXP`). Boss fled north; path west & south (Acro-Bike stones at `(11, 14..15)`) toward `Camp Tarragon` is now clear!
