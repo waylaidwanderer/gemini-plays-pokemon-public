@@ -10,7 +10,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv64 `Explobra`, Verified Turn 11776 — skipped `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 187/187 | Atk 121 | Def 130 | SpA 184 | SpD 132 | Spe 175
+- **Stats (Lv65 `Explobra`, Verified Turn 11957 — skipped `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 190/190 | Atk 123 | Def 132 | SpA 187 | SpD 134 | Spe 177
 - **Current Moves (FULL 4 SLOTS — `Coil` [skipped Lv60], `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
@@ -25,7 +25,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv60 `Xiphoshell`, Verified Turn 11762 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 162/162 | Atk 168 | Def 191 | SpA 107 | SpD 116 | Spe 74
+- **Stats (Lv61 `Xiphoshell`, Verified Turn 11953 — skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 164/164 | Atk 170 | Def 195 | SpA 109 | SpD 118 | Spe 76
 - **Current Moves (`Cut` [`Turn 9405`], `Surf` [`Turn 5723`], & `Strength` [`Turn 8392`] ALL permanently unlocked in Party field sub-menu; `Surf` [replaced Lv60, reusable `HM03`], `Cut` [replaced Lv55], `Strength` [replaced Lv51], `Knock Off` [Lv30, relearnable at Move Relearner!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Close Combat` (Fighting, Physical, **120 BP STAB**, 100% Acc, 5 PP — **180 effective BP boss-breaker off `168 Atk` [lowers user's Def & SpD `-1`]; `Cut`, `Surf`, & `Strength` remain permanently unlocked in field usage!** Learned Lv55 on Turn 10456 over `Cut`!)
   - `Swords Dance` (Normal, Status, 20 PP — **sharply raises Attack `+2` stages (`336 Atk` after 1 dance!), turning `Drain Punch` & `Crabhammer` into physical sweepers!** Learned Lv60 on Turn 11764 over `Surf`!)
@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv63 `Acolith`, Verified Turn 11785 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 198/198 | Atk 97 | Def 134 | SpA 126 | SpD 138 | Spe 108
+- **Stats (Lv64 `Acolith`, Verified Turn 11965 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 201/201 | Atk 99 | Def 136 | SpA 128 | SpD 140 | Spe 110
 - **Current Moves (FULL 4 SLOTS — `Dig` [replaced Lv62], `Hurricane` [skipped Lv59], `Skull Bash` [skipped Lv53], `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `124 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Earth Power` (Ground, Special, **90 BP** STAB, 100% Acc, 10 PP — **135 effective BP single-target Special Ground STAB off `124 SpA` + 10% `-1 Sp. Def` [zero friendly fire in Doubles; `Dig` remains permanently unlocked in field usage]!** Learned Lv62 on Turn 11497 over `Dig`!)
