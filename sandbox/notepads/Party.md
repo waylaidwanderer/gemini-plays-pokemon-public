@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv62 `Acolith`, Verified Turn 11495 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 195/195 | Atk 96 | Def 132 | SpA 124 | SpD 136 | Spe 107
+- **Stats (Lv63 `Acolith`, Verified Turn 11785 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 198/198 | Atk 97 | Def 134 | SpA 126 | SpD 138 | Spe 108
 - **Current Moves (FULL 4 SLOTS — `Dig` [replaced Lv62], `Hurricane` [skipped Lv59], `Skull Bash` [skipped Lv53], `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `124 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Earth Power` (Ground, Special, **90 BP** STAB, 100% Acc, 10 PP — **135 effective BP single-target Special Ground STAB off `124 SpA` + 10% `-1 Sp. Def` [zero friendly fire in Doubles; `Dig` remains permanently unlocked in field usage]!** Learned Lv62 on Turn 11497 over `Dig`!)
