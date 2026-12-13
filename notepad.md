@@ -385,7 +385,7 @@
 - **NW Yurt `(24, 9)`:** Mt. Thunder causes strange changes/evolutions in Pokémon; devoted **sect of monks** guards Mt. Thunder's sanctity fiercely.
 - **SE Yurt `(38, 14)`:** Thatchoof herds have `Thick Fat` (or `Flash Fire` for Boss!) and guide the tribe's seasonal migrations.
 - **NE Yurt `(37, 9)`:** Tarragon tribe lives in harmony with the **guardian spirit of Mt. Thunder**; whispers of the Sages say the mountain has had a **strange aura** lately.
-- **Big Mammoth-Tusk Longhouse `(31, 6)`:** Stepping onto `(31, 7)` triggers a **village meeting** story event!
+- **Big Mammoth-Tusk Longhouse `(31, 6)`:** Stepping onto `(31, 7)` says *"Huh? It looks like some kind of village meeting is going on inside. Probably not wise to interrupt now."* (Locked until after Mt. Thunder / Fort Elderflower progression!)
 
 
 <hr>
