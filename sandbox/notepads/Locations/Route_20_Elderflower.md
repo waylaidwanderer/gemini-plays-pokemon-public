@@ -126,3 +126,12 @@
 - **Entry & Story Cutscene (`(7, 47)`, `CLEARED Turns 11464–11468`):**
   - Round dark-gray stone clusters (`e.g. (5..14, 46..49)`) are **walkable cobblestone roads** (`continuous snowfall particles active`).
   - Stepping onto `(7, 47)` triggers **`Willow`**, who notes that the locals are cold toward outsiders, deduces that Fort Elderflower must hold Athanto's **8th Gym Badge** and the secret to climbing `Mt. Thunder`, and splits up with Iris: `Willow` investigates the **North side**, while directing Iris to **ask the Tavernkeeper if they know anything about a Gym Leader**.
+- **Lower Fort Elderflower Layout & Tavern Entrance (`Verified Turns 11470–11505`):**
+  - **Locked Town Houses:** Regular residential doors in Lower Fort Elderflower (`e.g. (27, 54)`) are barred (`"The door is tightly locked. Seems they don't want visitors."`).
+  - **Key Gates & Stairways:** **West Gate `(0, 48)`** (`<-> Route 23 (71, 43)`), **South Gate `(33..35, 59+)`** (`flanked by 4 bikers at (36..37, 56..58)`), **North Citadel Stairway `(33, 36)`**, and **East Gate `(44, 39..41)`** (`leading to eastern courtyard stairs (48..49, 35)`).
+  - **Fort Elderflower Tavern `(40, 46)` — Doorway Double Battle (`(40, 47)`, `CLEARED Turn 11505`):**
+    - Stepping onto `(40, 47)` between the two guards `(39, 47)` & `(41, 47)` triggers **`Townsfolk Bouncer & Townsfolk Patron`** (`4 Pokémon total`, `2 + 2`):
+      1. `Druddigon` ♂ `Lv59` (`Dragon`; `Night Slash`, `Dragon Tail`)
+      2. `Needeless` ♂ `Lv60` (`Ghost / Steel` [or `Ghost / Bug`/`Grass`, `2x+` weak to Fire, OHKO'd from 100% by `Lv62 Seraph`'s `Flamethrower`], `<75 Spe`, `Kurstraw` evolution; `Fell Stinger`)
+      3. `Praxe` ♂ `Lv59` (`Bug / Steel` Spaceworld '97 `Pinsir` evolution; OHKO'd from 100% by `Seraph`'s `Flamethrower`)
+      4. `Draclobba` ♂ `Lv60` (`Dragon / Fighting`; KO'd by `Seraph`'s `Sludge Bomb` + `Demeter`'s `Psychic`)
