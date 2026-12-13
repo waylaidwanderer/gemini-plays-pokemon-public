@@ -61,3 +61,8 @@
     1. From entry `(31, 34)` -> walk `(31, 37) -> (26, 37) -> (26, 36)` and climb west wall **`(25, 36) -> (20, 32)`**.
     2. Step to `(19, 31)` and climb west wall **`(18, 31) -> (15, 29)`** onto the western temple brick walkway `(12, 35..15)` (`southern end y>=36 is an empty one-way ledge rim`).
     3. Walk north along `(12, 29 -> 15) -> (17, 15 -> 17)` and descend east wall **`(18, 17) -> (21, 19)`** (`passing a carved floor rune at (24..26, 19..21)`).
+    4. Walk east to `(29, 21)`, descend east wall **`(30, 21) -> (32, 22)`** (`wild Doedicrush Lv53`), loop north-west `(32, 22 -> 14) -> (23, 14 -> 13)`, and scale the 5-tier diagonal `Rock Climb` wall **`(22, 13) -> (14, 6)`** onto the highest summit sanctum!
+- **Trainers (`2F`):**
+  - **`Sage Vav & Sage Waw` `(14, 5) & (14, 7)`** (`scripted Double Battle ambush immediately upon scaling (22, 13) -> (14, 6)`, `2 + 2 = 4 Pokémon`, `DEFEATED 6-0 w/ 0 Bag items on Turn 12138`; note self-target `Roost` confirms on `2nd A` in Double Battles):
+    - `Sage Vav`: `Hviskinne` ♂ `Lv57` (`Normal / Ghost`, `Overcoat`, `Phantom Force`), `Medicham` ♂ `Lv58` (`Fighting / Psychic`).
+    - `Sage Waw`: `Spiritomb` ♀ `Lv57` (`Ghost / Dark`, `Curse`), `Medicham` ♂ `Lv58` (`Fighting / Psychic`).
