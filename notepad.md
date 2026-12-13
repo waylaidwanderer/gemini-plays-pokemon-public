@@ -754,9 +754,15 @@
 ---
 
 ## 3F — Underground Crystal Lake & Mercenary Invasion (`Entered via 2F Ladder (13, 9) -> 3F (35, 32)`, `Entered Turn 12150`)
-- **Topology (`Verified Turns 12150–12158`):**
+- **Topology & Lake Shoreline Visual Tell (`Verified Turns 12150–12174`):**
   - Spawns on a 2x2 stone island `(34..35, 32..33)` surrounded by **`HM03 Surf`** crystal water (`Surf west from (34, 32) -> (33, 32)`).
-  - Visible landmarks: NW Item Ball `(30, 29)` (`reached via SW channel around (20..24, 44) -> staircase (23, 36..38)`), SW snow-mound island `(21, 50)`, SE Item Ball `(34, 48)` (`reached by landing on the east shore (32, 39) and walking south`), and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+  - **Shoreline Geometry:** Straight dark square borders (`e.g. starter island (34..35, 32..33)` and southern dock **`(15..21, 57)`**) are **flat walkable shorelines** where `Surf` can launch/disembark; curved rocky shadow borders (`e.g. SW snow-mound island (20..23, 49)` and east ledge `(31..34, 39)`) are **elevated cliff walls** (`cannot disembark directly from water`).
+  - **Southern Dock `(15..21, 57)` -> Western Temple Walkway Staircase `(8..9, 57)`:** Landing at `(18, 57)` and walking west along `y = 58` reaches staircase **`(8..9, 57)`**, climbing north onto the western carved temple brick walkway `(9..10, 52..55)`.
+  - Visible upper landmarks: NW Item Ball `(30, 29)` (`reached via western land corridor -> staircase (23, 36..38)`), SW snow-mound island `(21, 50)`, SE Item Ball `(34, 48)`, and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+- **Trainers (`3F`):**
+  - **`Mercenary Soldier` `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
+    1. `Boombomb` `Lv64` (`Fire / Steel`, holds **`Quick Claw`**, uses **`Explosion`** Turn 1; `1,490` EXP)
+    2. `Boombanite` `Lv65` (`Fire / Steel` 3rd-stage giant bomb golem, `<110 Spe`; `Flash Cannon`)
 - **Wild Pokémon (`3F Surf`):**
   - `Poliwhirl` ♀ `Lv58` (`owned line`)
   - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
@@ -2236,7 +2242,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv63 `Serenight`, Verified Turn 11727 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 179/179 | Atk 80 | Def 117 | SpA 161 | SpD 115 | Spe 124
+- **Stats (Lv64 `Serenight`, Verified Turn 12181 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 182/182 | Atk 81 | Def 118 | SpA 164 | SpD 117 | Spe 125
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)

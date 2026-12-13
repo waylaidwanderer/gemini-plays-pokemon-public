@@ -71,9 +71,15 @@
 ---
 
 ## 3F — Underground Crystal Lake & Mercenary Invasion (`Entered via 2F Ladder (13, 9) -> 3F (35, 32)`, `Entered Turn 12150`)
-- **Topology (`Verified Turns 12150–12158`):**
+- **Topology & Lake Shoreline Visual Tell (`Verified Turns 12150–12174`):**
   - Spawns on a 2x2 stone island `(34..35, 32..33)` surrounded by **`HM03 Surf`** crystal water (`Surf west from (34, 32) -> (33, 32)`).
-  - Visible landmarks: NW Item Ball `(30, 29)` (`reached via SW channel around (20..24, 44) -> staircase (23, 36..38)`), SW snow-mound island `(21, 50)`, SE Item Ball `(34, 48)` (`reached by landing on the east shore (32, 39) and walking south`), and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+  - **Shoreline Geometry:** Straight dark square borders (`e.g. starter island (34..35, 32..33)` and southern dock **`(15..21, 57)`**) are **flat walkable shorelines** where `Surf` can launch/disembark; curved rocky shadow borders (`e.g. SW snow-mound island (20..23, 49)` and east ledge `(31..34, 39)`) are **elevated cliff walls** (`cannot disembark directly from water`).
+  - **Southern Dock `(15..21, 57)` -> Western Temple Walkway Staircase `(8..9, 57)`:** Landing at `(18, 57)` and walking west along `y = 58` reaches staircase **`(8..9, 57)`**, climbing north onto the western carved temple brick walkway `(9..10, 52..55)`.
+  - Visible upper landmarks: NW Item Ball `(30, 29)` (`reached via western land corridor -> staircase (23, 36..38)`), SW snow-mound island `(21, 50)`, SE Item Ball `(34, 48)`, and a **Masked Tactical Mercenary at `(42, 36)`** beside a pink Tarragon prayer rug `(38, 36)`.
+- **Trainers (`3F`):**
+  - **`Mercenary Soldier` `(13, 60)`** (`patrolling southern dock corridor`, `"Frag out! Deploying Boombomb!"`, **`2 Pokémon`**; note post-Badge #8 soft level cap verified **`>= Lv67`** on Turn 12179 as `Lv66 Seraph` still earned `"Everybody got their fair share!"`):
+    1. `Boombomb` `Lv64` (`Fire / Steel`, holds **`Quick Claw`**, uses **`Explosion`** Turn 1; `1,490` EXP)
+    2. `Boombanite` `Lv65` (`Fire / Steel` 3rd-stage giant bomb golem, `<110 Spe`; `Flash Cannon`)
 - **Wild Pokémon (`3F Surf`):**
   - `Poliwhirl` ♀ `Lv58` (`owned line`)
   - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
