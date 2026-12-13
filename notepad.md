@@ -1538,8 +1538,7 @@
   - **Key Gates & Stairways (`Verified Turns 11586–11613`):**
     - **West Gate `(0, 48)`** (`<-> Route 23 (71, 43)`).
     - **South Gate `(33, 63)`** (`leads one-way south to Route 20`).
-    - **West-Central Northern Avenue `(23..25, 45..41+)`** (`between Hall (19, 44) and House (30, 45)` — open northern street heading up toward the North Citadel where `Willow` stood at `(28, 28)`!).
-    - **North Citadel Stairway `(33, 36..33)`** (`bricked-up / sealed at (33, 32)` from below).
+    - **North Citadel Stairway `(33, 36..32)` (`VERIFIED OPEN Turn 11624`):** Climbs directly onto the Upper North Citadel dark-brick courtyard `(33, 31)` (`use "hold Up 2500" rather than unspaced ["Up"]*6, which drops 2 steps on slow-animating stairs!`). `Willow` waits on the Upper North Citadel Courtyard at `(30, 28)` (`with Upper Citadel Hall at (39, 29)`).
     - **Overhead East Gate `(44, 39..41)` -> Eastern Mountain Pass -> Northern Flower-Meadow Sub-Map (`Fort Elderflower (49, 0) <-> Sub-Map (11, 45)`, `Verified Turns 11592–11613`):** Walk east under `(44, 39..41)` (`snow mound (52, 43) checked empty`), climb steep stairs `(48..49, 35..33)`, and follow `x = 47..49` north (`around impassable pale-blue ice troughs; blue winter ground flowers are 100% walkable!`) across `(49, 0) <-> Sub-Map (11, 45)` up `x = 9..11` to **Secluded Flower Cabin `(13, 11)`** (`currently locked: "The door to this cabin is locked up tightly."`).
   - **Fort Elderflower Tavern `(40, 46)` — Doorway Double Battle (`(40, 47)`, `CLEARED Turn 11505`):**
     - Stepping onto `(40, 47)` between the two guards `(39, 47)` & `(41, 47)` triggers **`Townsfolk Bouncer & Townsfolk Patron`** (`4 Pokémon total`, `2 + 2`):
