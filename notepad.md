@@ -916,7 +916,15 @@
   - Soldier #19: `Magnezone` `Lv64` (`Electric / Steel`, Ability: `Sturdy`; `Zap Cannon`; `2,203` EXP), `Darmanitan` ♀ `Lv63` (`Fire`; `Overheat`; `1,512` EXP)
   - Soldier #20: `Ursaring` ♀ `Lv63` (`Normal`; `1,575` EXP), `Boombanite` `Lv62` (`Fire / Rock`, Ability: `Sturdy` or `Aftermath` [`Aftermath` verified!]; `2,134` EXP)
 - **Northeast `Rock Smash` Alcove `(16, 6)` (`behind Rock Smash rock (16, 7) atop 3-tier staircase (14..15, 12 -> 10)`):** Red Item Ball = **`Full Restore`** (`collected Turn 12860`).
-- **Northern Glowing Frost Exit `(10, 6) -> Up into (10, 5)`:** Exits `Mt. Thunder 6F` onto **`Peak of Kings`**.
+- **Northern Glowing Frost Exit `(10, 6) -> Up into (10, 5)`:** Exits `Mt. Thunder 6F` onto the **Upper Summit Rim `(10, 28)`** (`Golden-Rook Shrine Pavilion (10, 27)`).
+
+## Upper Summit Rim (`Above 6F`, `Turns 12861+`, Outdoors — Above the Clouds, Still Labeled `Mt. Thunder (2, 3)` on Regional Map)
+- **Entry Shrine Pavilion `(10, 27)` (spawns at `(10, 28)`):** Connects back to `Mt. Thunder 6F (10, 6)` (`snow mound (9, 29)` empty; note blue sky parallax triggers ~42 `[THINKING]` frames so batch steps in single `press_buttons` arrays).
+- **`Mercenary Soldier` #21 `(15, 24 -> 15, 27)`** (`"Only an idiot panics when Control isn't holding their hand."`, **`4 Pokémon`**, defeated `6-0` w/ `0` faints & `0` items on `Turn 12888`):
+  1. `Forretress` ♂ `Lv63` (`Bug / Steel`, Ability: `Sturdy`; `Zap Cannon`, `Iron Head`; `1,467` EXP)
+  2. `Cubizorm` ♀ `Lv63` (`Ice / Bug` or `Ice / Rock` — weak `2x` to Fighting `Drain Punch`, resists `Head Smash` recoil; `Head Smash`; `1,602` EXP)
+  3. `Weezing` ♂ `Lv64` (`Poison`; `Explosion`; `1,572` EXP)
+  4. `Praxe` ♂ `Lv63` (`Bug / Steel` Spaceworld '97 Pinsir evolution, `<117 Spe`; `Iron Head`, `Swords Dance`; `1,800` EXP)
 
 
 <hr>
@@ -2437,7 +2445,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv68 `Acolith`, Verified Turn 12786 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 213/213 | Atk 104 | Def 144 | SpA 136 | SpD 149 | Spe 117
+- **Stats (Lv69 `Acolith`, Verified Turn 12890 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 216/216 | Atk 106 | Def 146 | SpA 138 | SpD 151 | Spe 118
 - **Current Moves (FULL 4 SLOTS — `Rock Climb` [learned & forgotten Turn 12085], `Dig` [replaced Lv62], `Hurricane` [skipped Lv59], `Skull Bash` [skipped Lv53], `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], **`Rock Climb`** [`unlocked via HM08 + Badge #8 on Turn 12079`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `124 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Earth Power` (Ground, Special, **90 BP** STAB, 100% Acc, 10 PP — **135 effective BP single-target Special Ground STAB off `124 SpA` + 10% `-1 Sp. Def` [zero friendly fire in Doubles; `Dig` remains permanently unlocked in field usage]!** Learned Lv62 on Turn 11497 over `Dig`!)
