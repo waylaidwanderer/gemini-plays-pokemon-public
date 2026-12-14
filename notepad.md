@@ -885,6 +885,9 @@
     - Reached down staircase `(14..15, 22)` (`note purple candles (15, 27..28) are solid, whereas the upper spire tip (14, 31) of the 2-tile stalagmite (14, 31..32) is walkable ground!`).
     - **Verified 4-Push Two-Way Solution (`Turns 12718–12719`):** From `(13, 28)`, push `(13, 29) -> (13, 30)`, step to `(13, 29)` and push `(14, 29) -> (15, 29)`, step to `(14, 29)` and push `(14, 30) -> (14, 31)` (`behind stalagmite spire tip!`), then step to `(14, 30)` and push `(13, 30) -> (12, 30)` to walk `(13, 30) -> (13, 32)` and collect `Sun Stone` at `(12, 32)`.
   - **Northwest Upper Shrine Alcove `(19..21, 6..11)` — Red Item Ball `(21, 8)` = `PP Up` (`collected Turn 12726`):** Reached via staggered 2-tier `Rock Climb` wall `(16, 10) -> Right + A -> (19, 9)`.
+  - **2-Stage Eastern `Rock Climb` & Grand Summit Staircase (`Turns 12727–12733`):**
+    - Scale `(22, 20) -> Right + A -> (25, 21)`, then take the **lower** `Rock Climb` track `(25, 21) -> Right + A -> (29, 23)` (`note upper track (25, 20) -> (28, 20) is a dead-end pocket`; snow mound `(34, 19)` empty).
+    - Climb the 7-tier **Grand Summit Staircase `(31..32, 18 -> 11)`** (`space steps with "sleep 450"`) to reach the **5F Triple-Shrine Sanctum & Repeatable Tarragon Sage Healer at `(33, 6)`** (`"Allow me to mend your party, heroic Trainer... The mercenaries are still numerous ahead of here. The road will be arduous as well. Pray and take heed."`, `Verified Turn 12733`)!
 
 
 <hr>
