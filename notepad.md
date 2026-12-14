@@ -791,6 +791,7 @@
   - `Boldore` ♀ `Lv61` (`3F Floor`, owned line)
   - `Dragtite` ♂ `Lv59` (`3F Floor`, owned)
   - **`Larvitar` ♂ `Lv25`** (`3F Floor` rare pseudo-legendary spawn! `#321` `Rock / Ground` — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Enceladus` on Turns 12318–12326!**)
+  - **`Dokei` ♂ `Lv56`** (`3F Floor` rare late-dex Fakemon! `#310` `Fairy`, Chronos Pokémon — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Kairos` on Turns 12352–12362!**)
 
 ---
 
@@ -2407,6 +2408,7 @@
 
 - **Clione — Cilozon (♂, Lv57, `#190` Latching Pokémon):** **`Ghost / Fairy`** (`2'07"`, `6.6 lbs.`, placed in `Box 3` — Original sea-angel pteropod Fakemon with 3 immunities [Normal/Fighting/Dragon]!; PokéDex: *"In icy cold waters, it searches for another creature to attach to. The emotional warmth of its new friend sustains Cilozon."*; caught first ball at full HP in an `Ultra Ball` after `Glare` while Surfing on `Mt. Thunder 3F (30, 46)` & nicknamed **`Clione`** on Turns 12155–12164; observed move: `Grudge`).
 - **Enceladus — Larvitar (♂, Lv25, `#321` Rock Skin Pokémon):** **`Rock / Ground`** (`2'00"`, `158.7 lbs.`, placed in `Box 3` — pseudo-legendary baby mountain titan!; PokéDex: *"Larvitar is born deep underground, where it must eat its way through several miles of rock and dirt to reach its parents on the surface."*; caught first ball at full HP in an `Ultra Ball` after `Spore` inside `Mt. Thunder 3F` & nicknamed **`Enceladus`** on Turns 12318–12326!).
+- **Kairos — Dokei (♂, Lv56, `#310` Chronos Pokémon):** **`Fairy`** (`2'04"`, `19.2 lbs.`, placed in `Box 3` — Original galactic-core timepiece Fakemon; PokéDex: *"Dokei's core is theorized to contain anything from antimatter to a galaxy. One thing is known: gazing into it is so enchanting that time will seemingly stop."*; caught first ball at full HP in an `Ultra Ball` after `Spore` inside `Mt. Thunder 3F` & nicknamed **`Kairos`** on Turns 12352–12362!).
 
 
 <hr>

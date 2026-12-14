@@ -108,6 +108,7 @@
   - `Boldore` ♀ `Lv61` (`3F Floor`, owned line)
   - `Dragtite` ♂ `Lv59` (`3F Floor`, owned)
   - **`Larvitar` ♂ `Lv25`** (`3F Floor` rare pseudo-legendary spawn! `#321` `Rock / Ground` — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Enceladus` on Turns 12318–12326!**)
+  - **`Dokei` ♂ `Lv56`** (`3F Floor` rare late-dex Fakemon! `#310` `Fairy`, Chronos Pokémon — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Kairos` on Turns 12352–12362!**)
 
 ---
 
