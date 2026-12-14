@@ -157,4 +157,8 @@
     - **Verified 5-Push Two-Way Solution (`Turns 12521–12524`):** From `(44, 10)`, push `(44, 11) -> (44, 12)`, step to `(45, 11)` and push `(46, 11) -> (47, 11)`, step to `(46, 10)` and push `(47, 10) -> (48, 10) -> (49, 10)`, then push `(48, 11) -> (48, 12)` and exit east via `(48, 11) -> (51, 11)`.
   - **Eastern Golden-Rook Shrine Sanctum (`(51..60, 5..12)`):**
     - **Tarragon Sage Healer `(54, 8)`:** Repeatable **free full-party HP/PP healer** (`"Lo, I have received the signal from the sages on the lower floor. Allow me to assist you."`, verified `Turns 12525–12531`); notes that the mercenaries are keeping the sages from the mountain's *"upper floors"*.
-    - Golden-Rook Shrine Pavilion at `(51..53, 7..9)` and glowing frost/blizzard opening in the east wall at **`(60, 9)`**.
+    - Ornate Tarragon Shrine Altar `(51..53, 7..9)` (`solid flavor text at (52, 9): "Lilac-colored flags and talismans hang from the ornately decorated shrine..."`, verified `Turns 12532–12533`).
+    - **Eastern Exit `(60, 9) -> Right into (61, 9)`:** Glowing frost/blizzard cave exit warping out onto the **Upper Summit Slope `(9, 52)`** (`Golden-Rook Shrine Pavilion (9, 51)`, verified `Turn 12537`; snow mound `(12, 51)` empty).
+
+## Upper Summit Slope (`Turns 12537+`, Outdoors — Active Snowfall)
+- **Entry Shrine Pavilion `(9, 51)` (spawns at `(9, 52)`):** Connects directly back to `Mt. Thunder 4F (60, 9)` (`6 tiles east of the repeatable Tarragon Sage Healer at (54, 8)`!).
