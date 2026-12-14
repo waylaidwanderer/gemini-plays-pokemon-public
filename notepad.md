@@ -966,7 +966,9 @@
   - **Observed Team (`6 Pokémon`):**
     1. `Cassowar` ♂ `Lv68` (`Fighting / Flying`, Ability: `Intimidate`, `>178 Spe`, `+1 Atk` from `Golden Fleece`; `Blindside`, `Swagger`, `Hi Jump Kick`; OHKO'd by `Electra`'s `Discharge` after laying `Sticky Web`, `1,768` EXP; **`Athena` -> `Lv70`**, **`Limulus` -> `Lv69`**)
     2. `Exploud` ♀ `Lv66` (`Normal`, `+1 Sp. Atk` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe` [`<135 Spe`]; `Hyper Voice`, `Shadow Ball`; `2,083` EXP)
-    3. `Nicto` ♂ `Lv66` (`Dark` [`or Dark / Psychic`], `+1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`)
+    3. `Nicto` ♂ `Lv66` (`Dark` [`or Dark / Psychic`], `+1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; OHKO'd by `+1 Psyche`'s `Pollen Puff`, `1,565` EXP; **`Psyche` -> `Lv70`**)
+    4. `Raitora` ♂ `Lv67` (`Electric`, `+1 Def & +1 Sp. Atk` from `Golden Fleece` [stage-2 escalation!], caught in `Sticky Web` `-1 Spe`; `Crunch`; `1,713` EXP)
+    5. `Brekyasaur` ♀ `Lv67` (`Dragon`, `+1 Atk & +1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; Monty warns `"I can hear it, ripping at the inside of Stenvard's Capsule! Savage claws and teeth barely held back by bare metal! Iris, after this, I don't know what might happen!"`)
 
 
 <hr>
