@@ -4,7 +4,10 @@
 - Alpine mountain climb directly north of **`Camp Tarragon (22..23, 0)` -> `Route 22 (14, 81)`** leading north to **`Mt. Thunder`** (which connects east to **`Fort Elderflower`**!).
 - Signpost `(14, 75)`: `"- Route 22 - Thunder's Foothills"`.
 - Vertical N/S staircases take 2 presses per tile; horizontal E/W vertical-striped staircases (`(15, 54..55)`, `(15..16, 39..41)`, `(23, 40..41)`, `(23..24, 34..35)`, `(22..23, 27..28)`, `(16, 32..33)`) shift Y by ±1 along the slope.
-- **Summit Blocker — `Pocozuna` (`(18..20, 10..11)`):** Giant sumo-bear guardian blocking the north exit above the main stairway `(18..19, 20..15)`. Stepping onto `(18, 14)` without the `Thunder Drum` triggers a scripted sumo toss down the stairs -> Tarragon hunters carry Astra into **Chief Esau's Longhouse** in Camp Tarragon (unlocking the `VillageChamp Adriel` battle & **`Thunder Drum`** Key Item!). Return with the **`Thunder Drum`** to properly challenge `Pocozuna`.
+- **Summit Boss — `Boss Pocozuna ♂ Lv. 64` (DEFEATED T15612 — 3 turns, `0 / 4` items used!):**
+  - First visit without `Thunder Drum` triggered a scripted sumo toss down the stairs into **Chief Esau's Longhouse** (Camp Tarragon), unlocking `VillageChamp Adriel` & **`Thunder Drum`**.
+  - **Boss Intel (`Fighting / Electric`, `Unburden`, held `Fighting Gem`):** Aura `+2 Attack`, `+2/+3 Defense`, `+3 Sp. Def`. Moves: `Vital Throw` (`-1` priority STAB Fighting), `Knock Off` (Dark), `Spark` (STAB Electric). Consuming `Fighting Gem` triggers `Unburden` (~152 Speed).
+  - **Victory (Attempt 2, T15607–T15616, `0 / 4` items, `+1,746 EXP`, `Electra -> Lv. 59`):** Lead `Vulcan Lv. 59` (`Charcoal`) opened Turn 1 with `Flare Blitz` (~28% HP) and baited out `Fighting Gem` `Vital Throw`; `Shellie Lv. 64` (`Sticky Hold` weakened `Knock Off` to 76 dmg!) finished in 2 `2x SE` `Earth Power`s! Unlocks north exit into **`Mt. Thunder`**.
 
 ## Items & Landmarks
 - **`Cop. Apricore` (collected T15126):** Glowing orange mineral vein embedded in cliff wall at **`(17, 60)`**.
