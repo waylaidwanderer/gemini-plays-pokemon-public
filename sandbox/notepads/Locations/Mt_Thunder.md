@@ -213,4 +213,7 @@
 - **Bypassing `Mercenary Soldier` #16 `(16, 54)` (`Verified Turns 12743–12744`):** Walk `(8, 55) -> (9, 55) -> (9, 58) -> (14, 58) -> (14, 49) -> (18, 49) -> (18, 48)` between the twin Tarragon cairn pillars `(16, 48)` & `(20, 48)`.
 - **Willow Story Scene & Gift `(18, 47 -> 23, 43)` (`Verified Turns 12745–12751`):**
   - Stepping north onto `(18, 47)` triggers a heartfelt summit scene with **Willow** (`whose green beanie blows off into the mountain wind!`).
-  - Willow wonders why mercenaries are blocking the mountain (`"Is Monty really so cutthroat he would hire soldiers to try and keep us away from the peak...?"`), gifts **`1x Max Revive`** (`"We're almost there, Iris. I'm lucky to have you with me."`), and heads ahead to wait just before the **`Peak of Kings`**.
+  - Willow wonders why mercenaries are blocking the mountain (`"Is Monty really so cutthroat he would hire soldiers to try and keep us away from the peak...?"`), gifts **`1x Max Revive`** (`"We're almost there, Iris. I'm lucky to have you with me."`), and heads ahead to wait just before the **`Peak of Kings`** (`snow mounds (18, 38) & (16, 39)` empty).
+- **`Mercenary Soldier` #17 `(patrolling (14..19, 26..33))`** (`"I'm gonna chew you up, runt."`, **`2 Pokémon`**, swept `6-0` w/ `0` damage taken & `0` items on `Turn 12764`):
+  1. `Ditto` `Lv62` (`Normal`, holds `Quick Powder`; `Transform` -> OHKO'd by `Psyche`'s `Pollen Puff`; `1,576` EXP)
+  2. `Metto` `Lv64` (`Steel` Spaceworld '97 Metal-Coat Ditto evolution, Ability: **`Backshift`** [survives a fatal hit while transformed at ~10% HP and reverts transformation!]; signature move **`Metaform`** [transforms into target while retaining Steel typing]; `1,334` EXP)
