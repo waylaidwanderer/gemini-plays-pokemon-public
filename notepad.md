@@ -961,14 +961,15 @@
 
 ## Peak of Kings (`Above 7F`, `Turns 13048+`, Moonlit Summit Climax)
 - **Lower Entry Terrace `(13, 20)`:** Connects back to `Mt. Thunder 7F (20, 6)` (`golden embedded mineral visible in cliff wall at (20, 19)` — collect right after climax!).
-- **Climax Boss Battle — `Your Friend Monty` (`Turns 13049+`, coached by 8th Gym Leader `Stenvard`!):**
-  - `Monty` wears **`The Golden Fleece`** (`"Behold the true power contained within the Golden Fleece! Upon this hallowed ground, I shall erase you from the face of Athanto! As is... my BIRTHRIGHT!"`), which grants each of Monty's 6 Pokémon an automatic stat boost on entry (`"Foe <X> drew power from the Golden Fleece!"`), and replaces `"What will <Pokémon> do?"` with dynamic emotional battle prompts (`"Your Friend Monty."`, `"Cassowar trembles with rage."`, `"Cassowar's feathers are falling out."`).
-  - **Observed Team (`6 Pokémon`):**
-    1. `Cassowar` ♂ `Lv68` (`Fighting / Flying`, Ability: `Intimidate`, `>178 Spe`, `+1 Atk` from `Golden Fleece`; `Blindside`, `Swagger`, `Hi Jump Kick`; OHKO'd by `Electra`'s `Discharge` after laying `Sticky Web`, `1,768` EXP; **`Athena` -> `Lv70`**, **`Limulus` -> `Lv69`**)
-    2. `Exploud` ♀ `Lv66` (`Normal`, `+1 Sp. Atk` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe` [`<135 Spe`]; `Hyper Voice`, `Shadow Ball`; `2,083` EXP)
-    3. `Nicto` ♂ `Lv66` (`Dark` [`or Dark / Psychic`], `+1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; OHKO'd by `+1 Psyche`'s `Pollen Puff`, `1,565` EXP; **`Psyche` -> `Lv70`**)
-    4. `Raitora` ♂ `Lv67` (`Electric`, `+1 Def & +1 Sp. Atk` from `Golden Fleece` [stage-2 escalation!], caught in `Sticky Web` `-1 Spe`; `Crunch`; `1,713` EXP)
-    5. `Brekyasaur` ♀ `Lv67` (`Dragon`, `+1 Atk & +1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; Monty warns `"I can hear it, ripping at the inside of Stenvard's Capsule! Savage claws and teeth barely held back by bare metal! Iris, after this, I don't know what might happen!"`)
+  - **Climax Boss Battle — `Your Friend Monty` (`Turns 13049–13146`, coached by Champion `Stenvard`!):**
+    - `Monty` wears **`The Golden Fleece`** (`"Behold the true power contained within the Golden Fleece! Upon this hallowed ground, I shall erase you from the face of Athanto! As is... my BIRTHRIGHT!"`), which grants each of Monty's 6 Pokémon escalating automatic stat boosts on entry (`"Foe <X> drew power from the Golden Fleece!"`), and replaces `"What will <Pokémon> do?"` with dynamic emotional battle prompts (`"Your Friend Monty."`, `"Cassowar trembles with rage."`, `"Cassowar's feathers are falling out."`, `"The beast attacks."`, `"...!"`).
+    - **Full Verified Team (`6 Pokémon`, DEFEATED FIRST TRY on `Turns 13054–13146` w/ ALL `6/6` Party Conscious!):**
+      1. `Cassowar` ♂ `Lv68` (`Fighting / Flying`, Ability: `Intimidate`, `>178 Spe`, `+1 Atk` from `Golden Fleece`; `Blindside`, `Swagger`, `Hi Jump Kick`; OHKO'd by `Electra`'s `Discharge` after laying `Sticky Web`, `1,768` EXP; **`Athena` -> `Lv70`**, **`Limulus` -> `Lv69`**)
+      2. `Exploud` ♀ `Lv66` (`Normal`, `+1 Sp. Atk` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe` [`<135 Spe`]; `Hyper Voice`, `Shadow Ball`; `2,083` EXP)
+      3. `Nicto` ♂ `Lv66` (`Dark` [`or Dark / Psychic`], `+1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; OHKO'd by `+1 Psyche`'s `Pollen Puff`, `1,565` EXP; **`Psyche` -> `Lv70`**)
+      4. `Raitora` ♂ `Lv67` (`Electric`, `+1 Def & +1 Sp. Atk` from `Golden Fleece` [stage-2 escalation!], caught in `Sticky Web` `-1 Spe`; `Crunch`; `1,713` EXP)
+      5. `Brekyasaur` ♀ `Lv67` (`Dragon`, `+1 Atk & +1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; `Iron Tail`, `Dragon Rush`, `Strength`; `1,856` EXP)
+      6. **`Weildrhide` `Lv65`** (`Genderless Legendary Guardian Beast of the Golden Fleece` — `"Fallen guardian of the Fleece relinquished! Once slayer of kings, now beast of burden! Embody the scorching sands of the South! I call thee to battle, WEILDRHIDE!"`; emerges in silver-and-black base wolf-beast form [grounded — caught in `Sticky Web` `-1 Spe`!], then triggers **`"Weildrhide assumed its Southpaw Form!"`** [`1x` neutral to Bug `Pollen Puff`], gaining **`+1 Def & +1 Sp. Def`** from `Golden Fleece`; dropping to `~32%` HP causes the `Golden Fleece` to fall off Monty [`"Monty has lost control of Weildrhide..."`, verified non-catchable via both `Ultra Ball` & `Irn. Capsule` reporting `"PokéBalls cannot be used right now!"`], and attacking triggers `"Weildrhide is charging a devastating attack!"` until **`Stenvard's Frigidier`** enters from a Golden Tarragon Capsule alongside `Psyche` and KOs `Weildrhide` [`"Stenvard: Hmph. -> The battle is over."`, `Turns 13125–13146`])!
 
 
 <hr>
