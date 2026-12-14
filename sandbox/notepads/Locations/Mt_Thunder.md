@@ -125,3 +125,16 @@
   - `Poliwhirl` ♀ `Lv58` (`owned line`)
   - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
   - **`Skarmory` ♀ `Lv58`** (`Exterior Summit Slope` snowy tall grass; `#315` `Steel / Flying`, knows custom `+1 Spe` **`Falchiondive`**, `Iron Defense`, `Brave Bird` — **CAUGHT in an `Ultra Ball` & nicknamed `Valkyrie` on Turns 12427–12453!**)
+
+---
+
+## Peak of Kings / Upper Western Summit (`Entered seamlessly west from Exterior Summit Slope (0, 11) -> (31, 47)`, `Entered Turn 12456`)
+- **Topology (`Verified Turns 12456–12466`):**
+  - Outdoor snowy summit trail (`continuous snowfall particles active`).
+  - Decorative sacred stone pillar `(30..31, 45)` near east border; south pocket `(30..35, 50..53)` is a tree-ringed dead end.
+  - Jump **`Left`** across the **westbound one-way ledge `(27, 45..49)`** (`e.g. (28, 46) -> (26, 46)`) and climb the westbound diagonal stairs **`(24, 46) -> (23, 45)`** (`snow mound (19, 44) checked empty`).
+  - Walk north through snowy tall grass `(22, 43..38)` onto clear snow `(22, 37)` (`rotating Mercenary Soldier #6 at (21, 36)` guarding **`Red Item Ball (23, 33)`**, plus snow mounds `(18, 37)` & `(24, 35)`).
+- **Trainers (`Peak of Kings` Approach):**
+  - **`Mercenary Soldier` #6 `(21, 36)`** (`rotating`, `"You haven't got the stones for this, kid."`, **`2 Pokémon`**, swept `6-0` w/ `0` Bag items by `Athena` on `Turns 12467–12475`):
+    1. `Gunkluster` `Lv68` (`Poison` [2x weak to `Earth Power`], Ability: **`Multicell`** [transforms from single-cell into giant cluster form on entry!], `<112 Spe`; `Gunk Shot`; `2,088` EXP)
+    2. `Gunkluster` `Lv67` (`Poison`, Ability: **`Multicell`**, `<112 Spe`; `Sludge Wave`)
