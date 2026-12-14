@@ -956,8 +956,15 @@
   3. `Arcanine` ♂ `Lv67` (`Fire`, no `Intimidate`; `Outrage`; `1,856` EXP; **`Electra` -> `Lv69`**, **`Demeter` -> `Lv69`**)
   4. `Spiritomb` ♂ `Lv67` (`Ghost / Dark`, Ability: `Pressure`; `Dark Pulse`, `Shadow Ball`; `1,608` EXP)
 - **9-Tier Northern Summit Stairway `(9..10, 20 -> 12)` & Willow Pre-Peak Healer `(19, 6)` (`Verified Turns 13038–13045`):**
-  - **Willow `(19, 6)`** stands right beside the glowing frost exit `(20, 6) -> Up into (20, 5)` and **fully heals & revives all 6/6 party Pokémon** (`"Here... let's rest for a second. Whatever happens up there... It's gonna be a big deal."`, `"Alright... go ahead. I'll follow you out. Let's do it."`).
-  - **7F Summit Exit `(20, 6) -> Up into (20, 5)`:** Exits `Mt. Thunder 7F` out onto the **`Peak of Kings`**!
+  - **Willow `(19, 6)`** stands right beside the glowing frost exit `(20, 6) -> Up into (20, 5)` and **fully heals & revives all 6/6 party Pokémon** + prompts an **in-game Save** (`"Here... let's rest for a second. Whatever happens up there... It's gonna be a big deal."`, `"Alright... go ahead. I'll follow you out. Let's do it."`).
+  - **7F Summit Exit `(20, 6) -> Up into (20, 5)`:** Exits `Mt. Thunder 7F` out onto **`Peak of Kings` `(13, 20)`**!
+
+## Peak of Kings (`Above 7F`, `Turns 13048+`, Moonlit Summit Climax)
+- **Lower Entry Terrace `(13, 20)`:** Connects back to `Mt. Thunder 7F (20, 6)` (`golden embedded mineral visible in cliff wall at (20, 19)` — collect right after climax!).
+- **Climax Boss Battle — `Your Friend Monty` (`Turns 13049+`, coached by 8th Gym Leader `Stenvard`!):**
+  - `Monty` wears **`The Golden Fleece`** (`"Behold the true power contained within the Golden Fleece! Upon this hallowed ground, I shall erase you from the face of Athanto! As is... my BIRTHRIGHT!"`), which grants each of Monty's 6 Pokémon an automatic stat boost on entry (`"Foe <X> drew power from the Golden Fleece!"`), and replaces `"What will <Pokémon> do?"` with dynamic emotional battle prompts (`"Your Friend Monty."`, `"Cassowar trembles with rage."`, `"Cassowar's feathers are falling out."`).
+  - **Observed Team (`6 Pokémon`):**
+    1. `Cassowar` ♂ `Lv68` (`Flying` [`/ Dark` or `/ Fighting`], Ability: `Intimidate`, `+1 Atk` from `Golden Fleece`; `Blindside`, `Swagger`)
 
 
 <hr>
