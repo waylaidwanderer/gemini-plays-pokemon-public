@@ -735,6 +735,7 @@
 2. **Dragon Tamer Kane `(14, 10)`** (upper hall north of grand stairs `(13..14, 14..19)`, `+₽3,420` + `₽1,860` copper = **`+₽5,280`**, T15763–T15789, `0` items used; `Orpheus -> Lv. 61`): `Draclobba ♂ Lv. 57` (`Dragon/Fighting`, `Circle Throw`, `Dragon Rush`), `Flygon ♀ Lv. 57` (`Levitate`, `Earthquake`, `Dragon Claw`), `Vakontite ♀ Lv. 56` (`Rock/Dragon`, `Cragalanche`).
 3. **Sage He `(46, 20)`** (west of east grand stairs `(52..53, 14..19)` via `(49, 22)`, `+₽2,016` + `₽465` copper = **`+₽2,481`**, T15808–T15824, `0` items used; `Shellie -> Lv. 65`, `Caspian -> Lv. 63`): `Nicto ♀ Lv. 58` (`Dark/Psychic`, `Dark Pulse`), `Medicham ♂ Lv. 56` (`Reversal`), `Metang Lv. 56` (`Agility`).
 4. **Veteran Dean `(51, 32)`** (snowy exterior top of facing pair, flanked 1v1 from `(50, 32)`, **`+₽3,540`**, T15846–T15865, `0` items used; `Ares -> Lv. 62`): `Zoroark ♂ Lv. 58` (`Illusion` as `Obakemono`, `Night Slash`, `Crisis Claw`), `Obakemono ♀ Lv. 59` (**`Prankster` `Destiny Bond`**!), `Joustorn ♂ Lv. 62` (`Iron Head`, `4x` weak to Ground).
+5. **Punk Elisha `(51, 35)`** (snowy exterior bottom of facing pair, 1v1 after Dean, **`+₽2,088`**, T15869–T15886, 1 `Revive` on `Vulcan`): `Toxicroak ♂ Lv. 58` (`Drain Punch`), `Heracross ♀ Lv. 56` (`Megahorn`), `Scrafty ♀ Lv. 58` (`Crunch`).
 
 
 <hr>
