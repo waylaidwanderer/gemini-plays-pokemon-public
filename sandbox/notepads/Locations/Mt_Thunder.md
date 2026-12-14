@@ -85,7 +85,7 @@
     - Below the 4-Tier Grand Staircase `(57..58, 27..30)`, `(59..60, 34..38)` forms a **two-way walkaround** bypassing the curved snow ridge `(56..58, 34..37)` onto `y = 35` (`passing north of Mercenary Soldier #3 at (42, 37) and pink Tarragon prayer rug (38, 36..37)`).
     - **Blue Item Ball `(51, 32)`:** **`Electric Gem`** (`collected Turn 12372`! Sits on an enclosed shore `(51..52, 31..33)` east of the lower waterfall pool `(40..50, 31..34)`, entered directly by Surfing DOWN the Eastern Waterfall Basin's southern waterfall crest `(42..43, 28) -> Down -> (42..43, 33)` without needing `HM07 Waterfall` [`Verified Turn 12368`], then Surfing east to `(51, 33)` and exiting via 1-tier `Rock Climb (53, 33)` -> eastbound ledge `(55, 33)`).
     - **SE Red Item Ball `(34, 48)`:** **`Calcium`** (`collected Turn 12257`).
-    - **8-Boulder `Strength` Puzzle `(43..46, 45..49)` (`Solved First Try Both Directions, Turns 12263 & 12317`):**
+    - **8-Boulder `Strength` Puzzle `(43..46, 45..49)` (`Solved First Try Both Directions, Turns 12263 & 12317`; note boulders reset when scrolled ~20+ tiles off-screen, `Verified Turn 12376`):**
       - **North-to-South (`2 Pushes`):** Activate `Strength` at `(44, 45)` facing `Down` (`2 dialogue boxes`), push **`B2 (44, 46)` `Down`** to `(44, 47)`, walk `(44, 46) -> (43, 46..48) -> (44, 48)`, and push **`B6 (45, 48)` `Right`** to `(46, 48)`, opening `(45, 48..57)` to the southeast temple brick walkway `(48..60, 59)` and the **Southeast Sunlit Cave Doorway `(61, 59)`** (`exiting outdoors to the **`Mt. Thunder` Exterior Summit Slope `(57, 10) -> (57, 11)`** [`Regional Map (3, 3)`, Golden-Rook Shrine Pavilion; Red Item Ball `(53, 17)` = **`Full Heal`**, collected `Turn 12292`; note `Exterior Summit Slope` western terraces `(26..40, 13..15)` & `(29, 18..21)` are one-way descent ledges coming down from the upper summit]!).
       - **South-to-North (`5 Pushes` after map re-entry reset):** Walk `(60, 59) -> (46, 59) -> (46, 48)`, activate `Strength`, push **`B6 (45, 48)` `Left` x2** to `(43, 48)`, step to `(44, 47)`, and push **`B2 (44, 46)` `Up` x3** to `(44, 43)`, exiting via `(44, 44) -> (45, 44 -> 42)`!
 - **Trainers (`3F` & Exterior Summit Slope):**
@@ -109,6 +109,7 @@
   - `Dragtite` ♂ `Lv59` (`3F Floor`, owned)
   - **`Larvitar` ♂ `Lv25`** (`3F Floor` rare pseudo-legendary spawn! `#321` `Rock / Ground` — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Enceladus` on Turns 12318–12326!**)
   - **`Dokei` ♂ `Lv56`** (`3F Floor` rare late-dex Fakemon! `#310` `Fairy`, Chronos Pokémon — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Kairos` on Turns 12352–12362!**)
+  - **`Cubizorm` ♀ `Lv62`** (`3F Floor` evolved Fakemon! `#214` `Ground / Rock`, Quartz Pokémon [evolved `#213 Wriglime`] — **CAUGHT first `Ultra Ball` after `Spore` & nicknamed `Citrine` on Turns 12380–12388!**)
 
 ---
 
