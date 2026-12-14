@@ -848,7 +848,10 @@
 - **Trainers:**
   - **`Mercenary Soldier` #9 `(23..25, 54..55)`** (`patrolling loop; "Don't worry, Control. We're wearing them down."`, **`2 Pokémon`**, defeated w/ `0` Bag items on `Turn 12556`):
     1. `Magnezone` `Lv62` (`Electric / Steel`; `Gyro Ball`, OHKO'd by `Athena`'s `Earth Power`; `2,134` EXP)
-    2. `Magnevox` `Lv63` (`Electric / Steel` custom loudspeaker Magneton evolution [grounded on entry — affected by `Sticky Web`!]; `Protect`, `Lock-On`; OHKO'd by `Seraph`'s `Flamethrower`; `1,899` EXP)
+    2. `Magnevox` `Lv63` (`Electric / Steel` custom loudspeaker Magneton evolution [grounded on entry — affected by `Sticky Web`!]; `Protect`, `Lock-On`; OHKO'd by `Seraph`'s `Flamethrower`; `1,899` EXP; `+¥2,016`, snow mounds `(26, 52)` & `(55, 45)` empty)
+  - **`Mercenary Soldier` #10 `(24, 44)`** (`stationary 4-way spinner inside grass patch west of upper alpine river — bypassed cleanly along pure snow y = 48 -> x = 16..19 on Turns 12569–12571`).
+- **Items & Landmarks:**
+  - **Tarragon 5-Totem Circle `(18..22, 34..38)` — Dark Item Ball `(20, 37)`:** **`Metronome`** (`Battle Items Pocket`, collected `Turn 12572`).
 
 
 <hr>
