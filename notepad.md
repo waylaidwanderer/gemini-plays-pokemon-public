@@ -925,6 +925,13 @@
   2. `Cubizorm` ♀ `Lv63` (`Ice / Bug` or `Ice / Rock` — weak `2x` to Fighting `Drain Punch`, resists `Head Smash` recoil; `Head Smash`; `1,602` EXP)
   3. `Weezing` ♂ `Lv64` (`Poison`; `Explosion`; `1,572` EXP)
   4. `Praxe` ♂ `Lv63` (`Bug / Steel` Spaceworld '97 Pinsir evolution, `<117 Spe`; `Iron Head`, `Swords Dance`; `1,800` EXP)
+- **Middle Terrace Ice `Rock Smash` Crystals & Item Alcove (`(20..22, 28..30)`, `Turns 12893–12895`):**
+  - Light-blue `Rock Smash` ice crystal `(21, 29)` -> **`Dark Gem`** (`Battle Items`).
+  - Light-blue `Rock Smash` ice crystal `(22, 28)` -> **`Ice Gem`** (`Battle Items`).
+  - **Red Item Ball `(22, 30)`:** **`Max Elixir`** (`Medicine`, `collected Turn 12895`; snow mounds `(17, 29)` & `(20, 30)` empty).
+- **`Mercenary Soldier` #22 `(patrolling (26, 22..26) before diagonal Rock Climb wall (28..31, 18..22))`** (`"I'll smoke you, you snot."`, **`2 Pokémon`**, defeated w/ `0` items on `Turn 12912`):
+  1. `Zoroark` ♂ `Lv63` (`Dark`, Ability: `Illusion` [disguised as `Riotgeare` ♀ `Lv64`!]; `Crisis Claw`, `Foul Play`; `1,611` EXP)
+  2. `Riotgeare` ♀ `Lv64` (`Fighting / Steel` or `Steel`, `<133 Spe`; `Mega Kick`; `1,636` EXP)
 
 
 <hr>
@@ -2403,7 +2410,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv68 `Serenight`, Verified Turn 12843 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 192/192 | Atk 86 | Def 126 | SpA 174 | SpD 124 | Spe 133
+- **Stats (Lv69 `Serenight`, Verified Turn 12914 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 195/195 | Atk 87 | Def 127 | SpA 176 | SpD 125 | Spe 135
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)

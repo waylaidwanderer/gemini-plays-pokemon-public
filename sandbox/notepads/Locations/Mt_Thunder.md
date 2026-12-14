@@ -242,3 +242,10 @@
   2. `Cubizorm` ♀ `Lv63` (`Ice / Bug` or `Ice / Rock` — weak `2x` to Fighting `Drain Punch`, resists `Head Smash` recoil; `Head Smash`; `1,602` EXP)
   3. `Weezing` ♂ `Lv64` (`Poison`; `Explosion`; `1,572` EXP)
   4. `Praxe` ♂ `Lv63` (`Bug / Steel` Spaceworld '97 Pinsir evolution, `<117 Spe`; `Iron Head`, `Swords Dance`; `1,800` EXP)
+- **Middle Terrace Ice `Rock Smash` Crystals & Item Alcove (`(20..22, 28..30)`, `Turns 12893–12895`):**
+  - Light-blue `Rock Smash` ice crystal `(21, 29)` -> **`Dark Gem`** (`Battle Items`).
+  - Light-blue `Rock Smash` ice crystal `(22, 28)` -> **`Ice Gem`** (`Battle Items`).
+  - **Red Item Ball `(22, 30)`:** **`Max Elixir`** (`Medicine`, `collected Turn 12895`; snow mounds `(17, 29)` & `(20, 30)` empty).
+- **`Mercenary Soldier` #22 `(patrolling (26, 22..26) before diagonal Rock Climb wall (28..31, 18..22))`** (`"I'll smoke you, you snot."`, **`2 Pokémon`**, defeated w/ `0` items on `Turn 12912`):
+  1. `Zoroark` ♂ `Lv63` (`Dark`, Ability: `Illusion` [disguised as `Riotgeare` ♀ `Lv64`!]; `Crisis Claw`, `Foul Play`; `1,611` EXP)
+  2. `Riotgeare` ♀ `Lv64` (`Fighting / Steel` or `Steel`, `<133 Spe`; `Mega Kick`; `1,636` EXP)
