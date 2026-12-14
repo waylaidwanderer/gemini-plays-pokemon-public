@@ -39,7 +39,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv65 `Serenight`, Verified Turn 12412 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 184/184 | Atk 83 | Def 120 | SpA 166 | SpD 118 | Spe 127
+- **Stats (Lv66 `Serenight`, Verified Turn 12605 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 187/187 | Atk 84 | Def 122 | SpA 169 | SpD 120 | Spe 129
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)
@@ -81,7 +81,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv66 `Acolith`, Verified Turn 12477 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 207/207 | Atk 102 | Def 140 | SpA 132 | SpD 144 | Spe 113
+- **Stats (Lv67 `Acolith`, Verified Turn 12604 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 210/210 | Atk 103 | Def 142 | SpA 134 | SpD 147 | Spe 115
 - **Current Moves (FULL 4 SLOTS — `Rock Climb` [learned & forgotten Turn 12085], `Dig` [replaced Lv62], `Hurricane` [skipped Lv59], `Skull Bash` [skipped Lv53], `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], **`Rock Climb`** [`unlocked via HM08 + Badge #8 on Turn 12079`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `124 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Earth Power` (Ground, Special, **90 BP** STAB, 100% Acc, 10 PP — **135 effective BP single-target Special Ground STAB off `124 SpA` + 10% `-1 Sp. Def` [zero friendly fire in Doubles; `Dig` remains permanently unlocked in field usage]!** Learned Lv62 on Turn 11497 over `Dig`!)
