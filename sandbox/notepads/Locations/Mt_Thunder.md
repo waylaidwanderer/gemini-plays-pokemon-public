@@ -169,6 +169,7 @@
   - **`Mercenary Soldier` #10 `(24, 44)`** (`stationary 4-way spinner inside grass patch west of upper alpine river — bypassed cleanly along pure snow y = 48 -> x = 16..19 on Turns 12569–12571`).
 - **Items & Landmarks:**
   - **Tarragon 5-Totem Circle `(18..22, 34..38)` — Dark Item Ball `(20, 37)`:** **`Metronome`** (`Battle Items Pocket`, collected `Turn 12572`).
+  - **Basin 4 West Shore Alcove `(24, 17)` — Red Item Ball:** **`Iron`** (`Medicine Pocket`, collected `Turn 12581` via `Surf` across `(29..25, 18)`).
 - **Verified 3-Basin `Surf` & Sky-Staircase Summit Route (`Turns 12560–12579`):**
   1. From `(9, 52)` (`outside 4F (61, 9)`), walk southeast along `y = 57` to `(26, 53)`, then `Surf` east across **Basin 1 `(32..35, 53) -> (36, 53)`** (`use "sleep 550"` after disembarking onto shore).
   2. Walk east to staircase `(51..52, 51)`, climb north to `(50, 42)` -> west along `y = 43..44` to `(36, 44)`, and `Surf` west/south across **Basin 2 `(35, 44) -> (30, 48) -> (29, 48)`**.
