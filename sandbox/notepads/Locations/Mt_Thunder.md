@@ -162,3 +162,7 @@
 
 ## Upper Summit Slope (`Turns 12537+`, Outdoors — Active Snowfall)
 - **Entry Shrine Pavilion `(9, 51)` (spawns at `(9, 52)`):** Connects directly back to `Mt. Thunder 4F (60, 9)` (`6 tiles east of the repeatable Tarragon Sage Healer at (54, 8)`!).
+- **Trainers:**
+  - **`Mercenary Soldier` #9 `(23..25, 54..55)`** (`patrolling loop; "Don't worry, Control. We're wearing them down."`, **`2 Pokémon`**, defeated w/ `0` Bag items on `Turn 12556`):
+    1. `Magnezone` `Lv62` (`Electric / Steel`; `Gyro Ball`, OHKO'd by `Athena`'s `Earth Power`; `2,134` EXP)
+    2. `Magnevox` `Lv63` (`Electric / Steel` custom loudspeaker Magneton evolution [grounded on entry — affected by `Sticky Web`!]; `Protect`, `Lock-On`; OHKO'd by `Seraph`'s `Flamethrower`; `1,899` EXP)

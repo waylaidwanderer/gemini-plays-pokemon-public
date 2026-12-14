@@ -845,6 +845,10 @@
 
 ## Upper Summit Slope (`Turns 12537+`, Outdoors — Active Snowfall)
 - **Entry Shrine Pavilion `(9, 51)` (spawns at `(9, 52)`):** Connects directly back to `Mt. Thunder 4F (60, 9)` (`6 tiles east of the repeatable Tarragon Sage Healer at (54, 8)`!).
+- **Trainers:**
+  - **`Mercenary Soldier` #9 `(23..25, 54..55)`** (`patrolling loop; "Don't worry, Control. We're wearing them down."`, **`2 Pokémon`**, defeated w/ `0` Bag items on `Turn 12556`):
+    1. `Magnezone` `Lv62` (`Electric / Steel`; `Gyro Ball`, OHKO'd by `Athena`'s `Earth Power`; `2,134` EXP)
+    2. `Magnevox` `Lv63` (`Electric / Steel` custom loudspeaker Magneton evolution [grounded on entry — affected by `Sticky Web`!]; `Protect`, `Lock-On`; OHKO'd by `Seraph`'s `Flamethrower`; `1,899` EXP)
 
 
 <hr>
@@ -2307,7 +2311,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv63 `Xiphoshell`, Verified Turn 12413 — `+1x Protein` Turn 12093 + `+1x Iron` [`510` EV cap reached!] Turn 12303; skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 170/170 | Atk 179 | Def 204 | SpA 115 | SpD 122 | Spe 79
+- **Stats (Lv64 `Xiphoshell`, Verified Turn 12552 — `+1x Protein` Turn 12093 + `+1x Iron` [`510` EV cap reached!] Turn 12303; skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 173/173 | Atk 182 | Def 207 | SpA 118 | SpD 124 | Spe 81
 - **Current Moves (`Cut` [`Turn 9405`], `Surf` [`Turn 5723`], & `Strength` [`Turn 8392`] ALL permanently unlocked in Party field sub-menu; `Surf` [replaced Lv60, reusable `HM03`], `Cut` [replaced Lv55], `Strength` [replaced Lv51], `Knock Off` [Lv30, relearnable at Move Relearner!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Close Combat` (Fighting, Physical, **120 BP STAB**, 100% Acc, 5 PP — **180 effective BP boss-breaker off `168 Atk` [lowers user's Def & SpD `-1`]; `Cut`, `Surf`, & `Strength` remain permanently unlocked in field usage!** Learned Lv55 on Turn 10456 over `Cut`!)
   - `Swords Dance` (Normal, Status, 20 PP — **sharply raises Attack `+2` stages (`336 Atk` after 1 dance!), turning `Drain Punch` & `Crabhammer` into physical sweepers!** Learned Lv60 on Turn 11764 over `Surf`!)
