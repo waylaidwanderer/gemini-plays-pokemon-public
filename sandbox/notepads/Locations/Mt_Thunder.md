@@ -217,3 +217,7 @@
 - **`Mercenary Soldier` #17 `(patrolling (14..19, 26..33))`** (`"I'm gonna chew you up, runt."`, **`2 Pokémon`**, swept `6-0` w/ `0` damage taken & `0` items on `Turn 12764`):
   1. `Ditto` `Lv62` (`Normal`, holds `Quick Powder`; `Transform` -> OHKO'd by `Psyche`'s `Pollen Puff`; `1,576` EXP)
   2. `Metto` `Lv64` (`Steel` Spaceworld '97 Metal-Coat Ditto evolution, Ability: **`Backshift`** [survives a fatal hit while transformed at ~10% HP and reverts transformation!]; signature move **`Metaform`** [transforms into target while retaining Steel typing]; `1,334` EXP)
+- **`Mercenary Soldier` #18 `(patrolling (17..22, 10) before Northern Shrine Pavilion (18, 7))`** (`"Control, don't tell me we haven't got any more backup...?"`, **`3 Pokémon`**, defeated `6-0` w/ `0` faints & `0` items on `Turn 12793`; snow mound `(15, 25)` empty):
+  1. `Gliscor` ♀ `Lv64` (`Ground / Flying`, `>115 Spe`; `X-Scissor`, `Poison Jab`, `Sky Uppercut`; `1,636` EXP)
+  2. `Grafilthy` ♀ `Lv65` (`Poison / Dark` evolved form of `#044 Tagling`, `>115 Spe`; `Dark Pulse`; `2,061` EXP)
+  3. `Goostrike` ♀ `Lv66` (`Dark / Normal` evolved form of `#102 Gooslett`; `ExtremeSpeed` [`+2` priority], `Gunk Shot`; `1,725` EXP)

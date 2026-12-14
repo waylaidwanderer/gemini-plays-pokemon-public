@@ -900,6 +900,10 @@
 - **`Mercenary Soldier` #17 `(patrolling (14..19, 26..33))`** (`"I'm gonna chew you up, runt."`, **`2 Pokémon`**, swept `6-0` w/ `0` damage taken & `0` items on `Turn 12764`):
   1. `Ditto` `Lv62` (`Normal`, holds `Quick Powder`; `Transform` -> OHKO'd by `Psyche`'s `Pollen Puff`; `1,576` EXP)
   2. `Metto` `Lv64` (`Steel` Spaceworld '97 Metal-Coat Ditto evolution, Ability: **`Backshift`** [survives a fatal hit while transformed at ~10% HP and reverts transformation!]; signature move **`Metaform`** [transforms into target while retaining Steel typing]; `1,334` EXP)
+- **`Mercenary Soldier` #18 `(patrolling (17..22, 10) before Northern Shrine Pavilion (18, 7))`** (`"Control, don't tell me we haven't got any more backup...?"`, **`3 Pokémon`**, defeated `6-0` w/ `0` faints & `0` items on `Turn 12793`; snow mound `(15, 25)` empty):
+  1. `Gliscor` ♀ `Lv64` (`Ground / Flying`, `>115 Spe`; `X-Scissor`, `Poison Jab`, `Sky Uppercut`; `1,636` EXP)
+  2. `Grafilthy` ♀ `Lv65` (`Poison / Dark` evolved form of `#044 Tagling`, `>115 Spe`; `Dark Pulse`; `2,061` EXP)
+  3. `Goostrike` ♀ `Lv66` (`Dark / Normal` evolved form of `#102 Gooslett`; `ExtremeSpeed` [`+2` priority], `Gunk Shot`; `1,725` EXP)
 
 
 <hr>
@@ -2347,7 +2351,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv68 `Explobra`, Verified Turn 12603 — skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 199/199 | Atk 128 | Def 138 | SpA 195 | SpD 140 | Spe 185
+- **Stats (Lv69 `Explobra`, Verified Turn 12793 — skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 201/201 | Atk 130 | Def 140 | SpA 198 | SpD 142 | Spe 188
 - **Current Moves (FULL 4 SLOTS — `Coil` [skipped Lv60], `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
