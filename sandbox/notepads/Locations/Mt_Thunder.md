@@ -272,3 +272,6 @@
   2. `Alchetrice` ♂ `Lv66` (`Poison / Flying` evolved form of `#295 Fowlemist`, `<191 Spe`; `Iron Tail`, status/Poison move; `1,970` EXP)
   3. `Arcanine` ♂ `Lv67` (`Fire`, no `Intimidate`; `Outrage`; `1,856` EXP; **`Electra` -> `Lv69`**, **`Demeter` -> `Lv69`**)
   4. `Spiritomb` ♂ `Lv67` (`Ghost / Dark`, Ability: `Pressure`; `Dark Pulse`, `Shadow Ball`; `1,608` EXP)
+- **9-Tier Northern Summit Stairway `(9..10, 20 -> 12)` & Willow Pre-Peak Healer `(19, 6)` (`Verified Turns 13038–13045`):**
+  - **Willow `(19, 6)`** stands right beside the glowing frost exit `(20, 6) -> Up into (20, 5)` and **fully heals & revives all 6/6 party Pokémon** (`"Here... let's rest for a second. Whatever happens up there... It's gonna be a big deal."`, `"Alright... go ahead. I'll follow you out. Let's do it."`).
+  - **7F Summit Exit `(20, 6) -> Up into (20, 5)`:** Exits `Mt. Thunder 7F` out onto the **`Peak of Kings`**!
