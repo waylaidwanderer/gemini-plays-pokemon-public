@@ -201,3 +201,4 @@
   - **Southwest 6-Boulder `Strength` Chamber `(11..15, 28..32)` — Item Ball `(12, 32)` = `Sun Stone` (`collected Turn 12720`):**
     - Reached down staircase `(14..15, 22)` (`note purple candles (15, 27..28) are solid, whereas the upper spire tip (14, 31) of the 2-tile stalagmite (14, 31..32) is walkable ground!`).
     - **Verified 4-Push Two-Way Solution (`Turns 12718–12719`):** From `(13, 28)`, push `(13, 29) -> (13, 30)`, step to `(13, 29)` and push `(14, 29) -> (15, 29)`, step to `(14, 29)` and push `(14, 30) -> (14, 31)` (`behind stalagmite spire tip!`), then step to `(14, 30)` and push `(13, 30) -> (12, 30)` to walk `(13, 30) -> (13, 32)` and collect `Sun Stone` at `(12, 32)`.
+  - **Northwest Upper Shrine Alcove `(19..21, 6..11)` — Red Item Ball `(21, 8)` = `PP Up` (`collected Turn 12726`):** Reached via staggered 2-tier `Rock Climb` wall `(16, 10) -> Right + A -> (19, 9)`.
