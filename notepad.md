@@ -936,7 +936,9 @@
 - **`Mercenary Soldier` #23 `(patrolling (40, 12..16))`** (`"You know, I thought you'd be taller."`, **`3 Pokémon`**, swept `6-0` w/ `0` faints & `0` items on `Turn 12941`):
   1. `Ariados` ♂ `Lv66` (`Bug / Poison`; `Toxic Thread`; `1,320` EXP)
   2. `Gastrodon` ♀ `Lv63` (`Water / Ground` custom orange-gold Athanto variant; Ground move, `Muddy Water`; `1,584` EXP)
-  3. `Acolith` ♀ `Lv63` (`Flying / Ground`; `Hurricane`)
+  3. `Acolith` ♀ `Lv63` (`Flying / Ground`; `Hurricane`; `1,530` EXP)
+- **`Mercenary Soldier` #24 `(patrolling (44..50, 15) before final summit staircase (49..50, 10..11))`** (`"Oh, no."`, **`1 Pokémon`**, swept `6-0` w/ `0` faints & `0` items on `Turn 12951`; snow mound `(41, 22)` empty):
+  1. `Shivor` ♀ `Lv68` (`Ice` shroud Fakemon, Ability: `Snow Warning`; `Blizzard`)
 
 
 <hr>
