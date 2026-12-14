@@ -964,7 +964,9 @@
 - **Climax Boss Battle — `Your Friend Monty` (`Turns 13049+`, coached by 8th Gym Leader `Stenvard`!):**
   - `Monty` wears **`The Golden Fleece`** (`"Behold the true power contained within the Golden Fleece! Upon this hallowed ground, I shall erase you from the face of Athanto! As is... my BIRTHRIGHT!"`), which grants each of Monty's 6 Pokémon an automatic stat boost on entry (`"Foe <X> drew power from the Golden Fleece!"`), and replaces `"What will <Pokémon> do?"` with dynamic emotional battle prompts (`"Your Friend Monty."`, `"Cassowar trembles with rage."`, `"Cassowar's feathers are falling out."`).
   - **Observed Team (`6 Pokémon`):**
-    1. `Cassowar` ♂ `Lv68` (`Flying` [`/ Dark` or `/ Fighting`], Ability: `Intimidate`, `+1 Atk` from `Golden Fleece`; `Blindside`, `Swagger`)
+    1. `Cassowar` ♂ `Lv68` (`Fighting / Flying`, Ability: `Intimidate`, `>178 Spe`, `+1 Atk` from `Golden Fleece`; `Blindside`, `Swagger`, `Hi Jump Kick`; OHKO'd by `Electra`'s `Discharge` after laying `Sticky Web`, `1,768` EXP; **`Athena` -> `Lv70`**, **`Limulus` -> `Lv69`**)
+    2. `Exploud` ♀ `Lv66` (`Normal`, `+1 Sp. Atk` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe` [`<135 Spe`]; `Hyper Voice`, `Shadow Ball`; `2,083` EXP)
+    3. `Nicto` ♂ `Lv66` (`Dark` [`or Dark / Psychic`], `+1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`)
 
 
 <hr>
