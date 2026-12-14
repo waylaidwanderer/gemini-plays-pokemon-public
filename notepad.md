@@ -959,8 +959,13 @@
   - **Willow `(19, 6)`** stands right beside the glowing frost exit `(20, 6) -> Up into (20, 5)` and **fully heals & revives all 6/6 party Pokémon** + prompts an **in-game Save** (`"Here... let's rest for a second. Whatever happens up there... It's gonna be a big deal."`, `"Alright... go ahead. I'll follow you out. Let's do it."`).
   - **7F Summit Exit `(20, 6) -> Up into (20, 5)`:** Exits `Mt. Thunder 7F` out onto **`Peak of Kings` `(13, 20)`**!
 
-## Peak of Kings (`Above 7F`, `Turns 13048+`, Moonlit Summit Climax)
-- **Lower Entry Terrace `(13, 20)`:** Connects back to `Mt. Thunder 7F (20, 6)` (`golden embedded mineral visible in cliff wall at (20, 19)` — collect right after climax!).
+## Peak of Kings (`Above 7F`, `Turns 13048–13163`, Moonlit Summit Climax — COMPLETED!)
+- **Lower Entry Terrace `(13, 20)`:** Connects back to `Mt. Thunder 7F (20, 6)`.
+- **Embedded Golden Cliff Mineral `(20, 19)` (`interacted from (20, 20)`):** **`Gld. Apricore`** (`PokéBalls Pocket`, `"There's some sort of mineral embedded in the stone wall... Iris found one Gld. Apricore!"`, `collected Turn 13163`!).
+- **Post-Battle Summit Resolution (`Turns 13146–13162`):**
+  - After `Stenvard's Frigidier` halts the rampaging `Weildrhide`, Champion **`Stenvard`** reclaims **`The Golden Fleece`** from the snow (`"Such weakness. The first and last time you will disappoint me. Worthless boy."`), confronts Iris directly (`"The potential to define eras... ...is oft misplaced in this wretched world. You, Iris... You understand. ... I will wait for you there."`), and departs down the mountain for the **Athanto Pokémon League**.
+  - Ashamed (`"Monty: I'm... I'm sorry..."`), **`Monty`** flies off from the northern cliff edge before `Willow` can stop him.
+  - **`Willow`** concludes Monty needs time to think (`"I think he knows. We'll see him again."`), thanks Iris (`"Thank you... Iris. I wouldn't have been able to do any of this without you."`), and asks Iris to meet her and **Uncle `Luciano`** at the **North Edelweiss Museum** (`"We should tell Luciano what's happened. I'll see you at the museum?"`) before flying off.
   - **Climax Boss Battle — `Your Friend Monty` (`Turns 13049–13146`, coached by Champion `Stenvard`!):**
     - `Monty` wears **`The Golden Fleece`** (`"Behold the true power contained within the Golden Fleece! Upon this hallowed ground, I shall erase you from the face of Athanto! As is... my BIRTHRIGHT!"`), which grants each of Monty's 6 Pokémon escalating automatic stat boosts on entry (`"Foe <X> drew power from the Golden Fleece!"`), and replaces `"What will <Pokémon> do?"` with dynamic emotional battle prompts (`"Your Friend Monty."`, `"Cassowar trembles with rage."`, `"Cassowar's feathers are falling out."`, `"The beast attacks."`, `"...!"`).
     - **Full Verified Team (`6 Pokémon`, DEFEATED FIRST TRY on `Turns 13054–13146` w/ ALL `6/6` Party Conscious!):**
