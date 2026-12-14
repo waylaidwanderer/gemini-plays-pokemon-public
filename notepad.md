@@ -390,6 +390,7 @@
   - **Chief Esau** explains `Pocozuna` only respects a challenge made with a Tarragon war-drum and orders Astra to humble **`VillageChamp Adriel`** for his drum.
   - **Defeated `VillageChamp Adriel` 6–0 (`0` items, T15413–T15441, `+₽3,480` + `₽1,372` copper = `+₽4,852`):** `Baskoil ♂ Lv. 54`, `Warwolf ♂ Lv. 58` (`Confuse Ray`, `Night Slash`), `Boldore ♂ Lv. 56` (`Sturdy`, `Stm. Tantrum`, `Cragalanche`), `Pinsir ♂ Lv. 56` (`Mold Breaker`, `Thrash`).
   - **Rewards (T15442–T15444):** **`Thunder Drum`** (Key Item — lets us legitimately challenge `Pocozuna` on Route 22!) and **`Tarragon Rug`** (decorations inventory).
+  - **Post-Battle Adriel Chat (T15452–T15460):** Registered **Adriel** on **PokéNav Match Call**! Revealed crucial lore: **the previous Tarragon Village Champion abandoned the village leaving only a note in his mask** wanting to become a "real" Champion and change the world — strongly implying **Champion Stenvard** was Tarragon's former Village Champion!
 
 
 <hr>
