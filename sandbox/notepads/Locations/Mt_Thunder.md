@@ -223,3 +223,9 @@
   1. `Gliscor` ♀ `Lv64` (`Ground / Flying`, `>115 Spe`; `X-Scissor`, `Poison Jab`, `Sky Uppercut`; `1,636` EXP)
   2. `Grafilthy` ♀ `Lv65` (`Poison / Dark` evolved form of `#044 Tagling`, `>115 Spe`; `Dark Pulse`; `2,061` EXP)
   3. `Goostrike` ♀ `Lv66` (`Dark / Normal` evolved form of `#102 Gooslett`; `ExtremeSpeed` [`+2` priority], `Gunk Shot`; `1,725` EXP)
+- **Western `Strength` Shortcut `(13, 17)` & `(14, 18..20)` (`Verified Turns 12822–12830`):** Allows cutting around the eastern tall grass `(20..23, 16..23)` (`note the top canopy row y = 20 of 3-tile large snow pines like (15, 20) accepts both the player and Strength boulders, whereas 2-tile small snow pines like (13, 22..23) block both rows!`).
+- **Embedded Cliff Mineral `(14, 6)` (`west of Northern Shrine Pavilion (18, 7)`):** **`Slv. Apricore`** (`PokéBalls Pocket`, `"There's some sort of mineral embedded in the stone wall..."`, `collected Turn 12826`).
+- **Northern Shrine Pavilion `(18, 7)`:** Enters **`Mt. Thunder 6F` `(9, 30)`** (`Verified Turn 12831`).
+
+## Mt. Thunder 6F (`Turns 12831+`, Final Summit Cavern Before `Peak of Kings`)
+- **Southern Entry `(9, 30)`:** Connects back to `High Summit Pass` Northern Shrine Pavilion `(18, 7)`.
