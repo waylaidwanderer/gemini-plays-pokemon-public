@@ -2389,7 +2389,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv67 `Serenight`, Verified Turn 12712 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 190/190 | Atk 85 | Def 124 | SpA 171 | SpD 122 | Spe 131
+- **Stats (Lv68 `Serenight`, Verified Turn 12843 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 192/192 | Atk 86 | Def 126 | SpA 174 | SpD 124 | Spe 133
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)
@@ -2415,7 +2415,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; equipped over `Amulet Coin` on Turn 11923 before 8th Gym; `Amulet Coin` & `Wise Glasses` stored in `Battle Items`)
-- **Stats (Lv66 `Galvantula`, Verified Turn 12665 — skipped `Sucker Punch` Lv45 & `Agility` Lv41):** HP 182/182 | Atk 122 | Def 102 | SpA 146 | SpD 106 | Spe 170
+- **Stats (Lv67 `Galvantula`, Verified Turn 12844 — skipped `Thunder` Lv67, `Sucker Punch` Lv45, & `Agility` Lv41):** HP 185/185 | Atk 124 | Def 103 | SpA 148 | SpD 108 | Spe 173
 - **Current Moves (FULL 4 SLOTS — `Signal Beam` [replaced w/ `Sticky Web` Turn 11526], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
