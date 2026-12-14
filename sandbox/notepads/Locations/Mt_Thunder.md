@@ -182,4 +182,9 @@
   - **`Mercenary Soldier` #12 `(24, 53 -> 20, 53)`** (`"You better thank any God listening that the big boys from HQ aren't here."`, **`3 Pokémon`**, defeated w/ `0` Bag items & `0` faints on `Turn 12607`):
     1. `Zoroark` ♂ `Lv60` (`Dark`, Ability: **`Illusion`** [disguised as `Fuloderma` on Turn 1, switched out vs `Limulus` after triggering `Anticipation`, returned disguised as `Weezing`]; `Crisis Claw`; `1,534` EXP)
     2. `Fuloderma` ♂ `Lv60` (`Fire / Poison` Gila-monster skull Fakemon, `>81 Spe <113 Spe`; **`Fumethrower`** [Special Poison move, `0.5x` vs `Athena`]; `1,971` EXP)
-    3. `Weezing` ♀ `Lv60` (`Poison`; `Heat Wave`, `Explosion`; `1,474` EXP)
+    3. `Weezing` ♀ `Lv60` (`Poison`; `Heat Wave`, `Explosion`; `1,474` EXP; `+¥1,920`, snow mounds `(20, 50)`, `(54, 56)`, `(37, 44)`, & `(43, 40)` empty)
+  - **`Mercenary Soldier` #13 `(48, 29)`** (`rotating spinner; "All the other cadinks? Well, they're just not cut out for this."`, **`2 Pokémon`**, defeated w/ `0` Bag items & `0` faints on `Turn 12649`):
+    1. `Dusclops` ♀ `Lv64` (`Ghost` w/ high Def/SpD [`Eviolite`-like bulk]; **`Soul Rend`** [Physical contact Ghost move that drains `50%` of damage dealt — triggers `Rocky Helmet`!]; `1,453` EXP)
+    2. `Nicto` ♂ `Lv63` (`Dark`-type kappa-cloak Fakemon; OHKO'd by `+1` `Psyche`'s `Pollen Puff`; `1,494` EXP)
+- **5F Lower-to-Upper Spiral Route (`Turns 12587–12650`):**
+  - Cross east over the 3D rope suspension bridge `(32..37, 54) -> (38, 54)`, then climb the alternating temple staircases: `(49..50, 50) -> (39..40, 41) -> (39..40, 39) -> (52..53, 36) -> (42..43, 33) -> (51..52, 27)`.
