@@ -169,3 +169,8 @@
   - **`Mercenary Soldier` #10 `(24, 44)`** (`stationary 4-way spinner inside grass patch west of upper alpine river — bypassed cleanly along pure snow y = 48 -> x = 16..19 on Turns 12569–12571`).
 - **Items & Landmarks:**
   - **Tarragon 5-Totem Circle `(18..22, 34..38)` — Dark Item Ball `(20, 37)`:** **`Metronome`** (`Battle Items Pocket`, collected `Turn 12572`).
+- **Verified 3-Basin `Surf` & Sky-Staircase Summit Route (`Turns 12560–12579`):**
+  1. From `(9, 52)` (`outside 4F (61, 9)`), walk southeast along `y = 57` to `(26, 53)`, then `Surf` east across **Basin 1 `(32..35, 53) -> (36, 53)`** (`use "sleep 550"` after disembarking onto shore).
+  2. Walk east to staircase `(51..52, 51)`, climb north to `(50, 42)` -> west along `y = 43..44` to `(36, 44)`, and `Surf` west/south across **Basin 2 `(35, 44) -> (30, 48) -> (29, 48)`**.
+  3. Bypass spinner `Mercenary Soldier` #10 `(24, 44)` along pure snow `y = 48 -> (16, 45)`, climb staircase `(16..17, 42)`, circle east of the 5-Totem Circle to `(24, 35)`, and `Surf` east across **Basin 3 `(25, 35) -> (33, 37) -> (34, 37)`**.
+  4. Climb the multi-tier summit sky-staircases (`bypassing Mercenary Soldier #11 at (45, 35)`): `(38..39, 35..33) -> (36, 30..29) -> (35, 26..22) -> (31, 20..19)` (`note: steep multi-tier stairs step slower than flat snow, so space stair climbs with "sleep 400–450"`).
