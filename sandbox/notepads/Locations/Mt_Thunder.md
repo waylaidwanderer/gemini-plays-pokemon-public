@@ -133,8 +133,8 @@
   - Outdoor snowy summit trail (`continuous snowfall particles active`).
   - Decorative sacred stone pillar `(30..31, 45)` near east border; south pocket `(30..35, 50..53)` is a tree-ringed dead end.
   - Jump **`Left`** across the **westbound one-way ledge `(27, 45..49)`** (`e.g. (28, 46) -> (26, 46)`) and climb the westbound diagonal stairs **`(24, 46) -> (23, 45)`** (`snow mound (19, 44) checked empty`).
-  - Walk north through snowy tall grass `(22, 43..38)` onto clear snow `(22, 37)` (`rotating Mercenary Soldier #6 at (21, 36)` guarding **`Red Item Ball (23, 33)`**, plus snow mounds `(18, 37)` & `(24, 35)`).
+  - Walk north through snowy tall grass `(22, 43..38)` onto clear snow `(22, 37)` (`rotating Mercenary Soldier #6 at (21, 36)` guarding **`Red Item Ball (23, 33)` = `Max Repel`** [`collected Turn 12480`!], snow mound `(24, 35)` empty).
 - **Trainers (`Peak of Kings` Approach):**
-  - **`Mercenary Soldier` #6 `(21, 36)`** (`rotating`, `"You haven't got the stones for this, kid."`, **`2 Pokémon`**, swept `6-0` w/ `0` Bag items by `Athena` on `Turns 12467–12475`):
+  - **`Mercenary Soldier` #6 `(21, 36)`** (`rotating`, `"You haven't got the stones for this, kid."`, **`2 Pokémon`**, swept `6-0` w/ `0` Bag items by `Athena` on `Turns 12467–12478`, `+¥2,144`, `"...I'm not getting paid for this, am I?"`, vanishes upon defeat):
     1. `Gunkluster` `Lv68` (`Poison` [2x weak to `Earth Power`], Ability: **`Multicell`** [transforms from single-cell into giant cluster form on entry!], `<112 Spe`; `Gunk Shot`; `2,088` EXP)
-    2. `Gunkluster` `Lv67` (`Poison`, Ability: **`Multicell`**, `<112 Spe`; `Sludge Wave`)
+    2. `Gunkluster` `Lv67` (`Poison`, Ability: **`Multicell`**, `<112 Spe`; `Sludge Wave`; `2,057` EXP)
