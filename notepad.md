@@ -143,7 +143,8 @@
 - `Locations/Route20.md`: Deep Glacier Valley (permanent hail, diagonal/elevation stairs, respawning cyan `Green Shard` cluster `(26, 67)`, **Otto's Base Camp `(25, 122)`** free heal & `Holistics`, `rock with an odd indent (35, 55)`, east-glacier Sage staircase, south exit `(17..18, 142)` -> upper `Wood Avens (18, 3)`).
 - `Locations/Route21.md`: `Tarragon Game Lands` west of upper `Wood Avens (6, 3..4)` -> `(84, 8)`; 3 frozen ice lakes (incl. 2nd-lake `y=16` pine-top tunnel `(43..42, 16)` to Western Route 21), `Grip Claw (37, 8)`, `Boss Thatchoof ♂ Lv. 60` defeated (T14915, 3 turns, 1 `Dire Hit`).
 - `Locations/CampTarragon.md`: Nomadic Tarragon tribal village west of Route 21 (Fly point registered!); free outdoor campfire healer `(29, 10)`, `Super Rod (14, 10)`, `Focus Sash` (NE yurt `(37, 9)`), Khan Apricore crafter (SW yurt `(26, 14)`), hidden `Double-Edge` tutor `(38, 4)`, North Exit `(22..23, 0)` toward `Mt. Thunder`, and Chief's Longhouse `(31, 6)`.
-- `Locations/Route22.md`: `Thunder's Foothills` alpine ascent north of Camp Tarragon `(22..23, 0)` -> `(14, 81)`; 4 Hunters defeated (`Elan`, `Zuriel`, `Samson` [PokéNav], `Mordecai`), `Cop. Apricore (17, 60)`, `Revive (28, 36)`, `PP Up (11, 16)`, leading to the summit Bear Boss arena `(18..20, 10..11)` before `Mt. Thunder`.
+- `Locations/Route22.md`: `Thunder's Foothills` alpine ascent north of Camp Tarragon `(22..23, 0)` -> `(14, 81)`; 4 Hunters defeated (`Elan`, `Zuriel`, `Samson` [PokéNav], `Mordecai`), `Cop. Apricore (17, 60)`, `Revive (28, 36)`, `PP Up (11, 16)`, and **`Boss Pocozuna ♂ Lv. 64`** defeated (T15612, 3 turns, 0 items!) unlocking `Mt. Thunder (18, 6)`.
+- `Locations/MtThunder.md`: Frozen cavern north of `Route 22 (18, 6)` -> `(9, 57)` leading to `Fort Elderflower` & the `Peak of Kings`; `Dragon Tamer Victor` (PokéNav!), `Electric Gem (31, 43)`, and secret snowy ledge **`TM14 Icicle Spear`** (`(7, 14)`).
 - `Locations/OnsenBathhouse.md`: Hidden Japanese hot-spring resort north of alpine `Route 19 (19..21, 2..5)` — **`₽100` full heal**, Willow hallway cutscene, **Gym Leader Fabrizia** cameo in Women's Bath, plus optional `Raitora` fan & sick Camerupt `Moo-Moo` berry sidequests.
 
 
@@ -701,6 +702,27 @@
   - **Pyukumuku chucked (ALL 5 COMPLETE!):** `(60, 29)` (behind blue/white umbrella), `(70, 21)`, `(65, 37)`, `(63, 41)`, and `(56, 46)` (wild Lv. 20 Pyukumuku battle -> caught & nicknamed **Proteus** -> Box 2!).
   - **South Beach Exit (`x=58, y=54`):** Connects directly south into **Route 12 Beach** (Tirtouga by the shoreline `(12, 5)`, stairs west up cliffs — check for remaining 2 Shoal Salts!).
   - **Mandrake Pier (`(70..76+, 24..26)`):** 2 Tubers and a sunbathing `Geckgrande`.
+
+
+<hr>
+
+<h1><code>Locations/MtThunder</code></h1>
+
+# Mt. Thunder (Lower Cavern / Exterior Ledges)
+
+## Overview & Access
+- Entered north of **`Route 22 (18, 6)`** after defeating **`Boss Pocozuna ♂ Lv. 64`** (T15612, 3 turns, 0 items used!) -> arrives at **`Mt. Thunder 1F (9, 57)`** (exit mat left at `(8, 57)`).
+- Frozen snowy/icy cave leading upward and eastward toward **`Fort Elderflower`** (where **Willow** awaits) and the **Mt. Thunder Summit ("Peak of Kings")**.
+- **Wild Encounters:** `Boldore` (Athantoan Ice-spiked, Lv. 54).
+
+## Landmarks & Items Collected
+- **Purple Shrine Candles `(22, 52)`** on tiled temple path `(21..23, 50..54)`.
+- **`Electric Gem` (collected T15662):** Dropped by Rock-Smash boulder at `(31, 43)` blocking a sunlit side exit `(31, 41)` (boulder respawns on re-entry!).
+- **Sunlit Exterior Snowy Ledge (`(31, 41)` <-> `(9, 6)`):** Grassy ridge containing **`TM14 Icicle Spear`** at **`(7, 14)`** (collected T15665! Do not drop off ledges south at `(9..10, 14)`).
+- **Hub `(21, 44)`:** North staircase up at `(19..20, 40)`, west gap `(15, 40)`, east wing `(28..42, 42..45)` continuing north past `(40, 40)`.
+
+## Trainers Defeated
+1. **Dragon Tamer Victor `(21..23, 50)`** (`+₽3,420` + `₽457` copper = **`+₽3,877`**, **PokéNav Match Call registered!**, T15635–T15657, `0` items used; `Caspian -> Lv. 62`, `Ares -> Lv. 61` learned **`Hi Jump Kick`** over `Jump Kick`): `Druddigon ♀ Lv. 58` (`Superpower`), `Druddigon ♂ Lv. 56` (`Superpower`), `Brekyasaur ♀ Lv. 57` (weak to Fairy & Ground).
 
 
 <hr>
