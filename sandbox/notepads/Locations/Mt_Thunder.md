@@ -186,5 +186,10 @@
   - **`Mercenary Soldier` #13 `(48, 29)`** (`rotating spinner; "All the other cadinks? Well, they're just not cut out for this."`, **`2 Pokémon`**, defeated w/ `0` Bag items & `0` faints on `Turn 12649`):
     1. `Dusclops` ♀ `Lv64` (`Ghost` w/ high Def/SpD [`Eviolite`-like bulk]; **`Soul Rend`** [Physical contact Ghost move that drains `50%` of damage dealt — triggers `Rocky Helmet`!]; `1,453` EXP)
     2. `Nicto` ♂ `Lv63` (`Dark`-type kappa-cloak Fakemon; OHKO'd by `+1` `Psyche`'s `Pollen Puff`; `1,494` EXP)
-- **5F Lower-to-Upper Spiral Route (`Turns 12587–12650`):**
+  - **`Mercenary Soldier` #14 `(30, 40 -> 30, 44)`** (`5-tile downward sight range down central trench; **`3 Pokémon`**, defeated on `Turn 12681`, `"Medic..."`, `+¥2,144`, vanishes upon defeat`):
+    1. `Skarmory` ♀ `Lv66` (`Steel / Flying`, `<129 Spe`; put to sleep by `Psyche` & OHKO'd by `Electra`'s `Discharge`)
+    2. `Rockem` `Lv67` (`Rock / Ice` genderless boxing golem Fakemon [no super-effective moves vs `Water / Fighting`]; `Icicle Crash`, `Head Smash`; `1,627` EXP)
+    3. `Ferrothorn` ♀ `Lv63` (`Grass / Steel`, Ability: `Iron Barbs`; OHKO'd by `+2 Limulus`'s `Close Combat`; `1,539` EXP)
+- **5F Lower-to-Upper Spiral Route (`Turns 12587–12682`):**
   - Cross east over the 3D rope suspension bridge `(32..37, 54) -> (38, 54)`, then climb the alternating temple staircases: `(49..50, 50) -> (39..40, 41) -> (39..40, 39) -> (52..53, 36) -> (42..43, 33) -> (51..52, 27)`.
+  - Descend the **5-tier staggered diagonal `Rock Climb` wall `(42, 24) -> Left + A -> (36, 28)`** (`verified Turn 12653`; `Blue Item Ball (46, 18)` visible on northern upper tier above `y = 19`), walk south down the central trench `(32, 30..45)` (`snow mound (32, 46)` empty), and scale the **2-tier westbound `Rock Climb` wall `(24..25, 44..46)`** from `(26, 45)` up to `(23, 45)`.
