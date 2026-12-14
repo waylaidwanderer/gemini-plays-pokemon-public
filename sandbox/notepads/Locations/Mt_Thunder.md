@@ -149,4 +149,6 @@
 - **Entry Sanctum (`(7..12, 6..12)`):**
   - Entered from Western Summit Approach Golden-Rook Shrine Pavilion `(20, 6)` into `4F` entry sanctum (`(7, 9)` / north wall mat `(9, 6)`).
   - **Red Item Ball `(9, 7)`:** **`Max Potion`** (`collected Turn 12508`).
-  - **2-Tier Eastbound `Rock Climb` Wall `(13..14, 9..10)`:** Scales from `(12, 10)` up to `(15, 10)` (`verified Turn 12508`).
+  - **2-Tier Eastbound `Rock Climb` Wall `(13..14, 9..10)`:** Scales from `(12, 10)` up to `(15, 10)` (`verified Turn 12508`; snow mound `(15, 14)` verified empty `Turn 12510`).
+- **Upper Eastern Walkway (`(15..39+, 5..13)`):**
+  - **Staggered 2-Tier Eastbound `Rock Climb` Wall `(30, 7..8) -> (31, 6..7)`:** Interacting `Right + A` from `(29, 7)` climbs diagonally onto **`(32, 6)`** (`verified Turn 12517`; note 2-tile tall stalagmites like `(32, 7..8)` block both tiles).
