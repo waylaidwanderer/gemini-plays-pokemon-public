@@ -888,6 +888,8 @@
   - **2-Stage Eastern `Rock Climb` & Grand Summit Staircase (`Turns 12727–12733`):**
     - Scale `(22, 20) -> Right + A -> (25, 21)`, then take the **lower** `Rock Climb` track `(25, 21) -> Right + A -> (29, 23)` (`note upper track (25, 20) -> (28, 20) is a dead-end pocket`; snow mound `(34, 19)` empty).
     - Climb the 7-tier **Grand Summit Staircase `(31..32, 18 -> 11)`** (`space steps with "sleep 450"`) to reach the **5F Triple-Shrine Sanctum & Repeatable Tarragon Sage Healer at `(33, 6)`** (`"Allow me to mend your party, heroic Trainer... The mercenaries are still numerous ahead of here. The road will be arduous as well. Pray and take heed."`, `Verified Turn 12733`)!
+    - **Northeast `Rock Smash` Alcove `(46, 18)` — Blue Item Ball:** **`Nugget`** (`collected Turn 12737` after smashing `Rock Smash` rock `(46, 17)`; snow mound `(44, 14)` empty).
+    - **5F Northern Glowing Frost Exit `(48, 6) -> Up into (48, 5)`:** Exits `Mt. Thunder 5F` (`15 tiles east of the repeatable 5F Tarragon Sage Healer at (33, 6)`).
 
 
 <hr>
