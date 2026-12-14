@@ -889,7 +889,14 @@
     - Scale `(22, 20) -> Right + A -> (25, 21)`, then take the **lower** `Rock Climb` track `(25, 21) -> Right + A -> (29, 23)` (`note upper track (25, 20) -> (28, 20) is a dead-end pocket`; snow mound `(34, 19)` empty).
     - Climb the 7-tier **Grand Summit Staircase `(31..32, 18 -> 11)`** (`space steps with "sleep 450"`) to reach the **5F Triple-Shrine Sanctum & Repeatable Tarragon Sage Healer at `(33, 6)`** (`"Allow me to mend your party, heroic Trainer... The mercenaries are still numerous ahead of here. The road will be arduous as well. Pray and take heed."`, `Verified Turn 12733`)!
     - **Northeast `Rock Smash` Alcove `(46, 18)` — Blue Item Ball:** **`Nugget`** (`collected Turn 12737` after smashing `Rock Smash` rock `(46, 17)`; snow mound `(44, 14)` empty).
-    - **5F Northern Glowing Frost Exit `(48, 6) -> Up into (48, 5)`:** Exits `Mt. Thunder 5F` (`15 tiles east of the repeatable 5F Tarragon Sage Healer at (33, 6)`).
+    - **5F Northern Glowing Frost Exit `(48, 6) -> Up into (48, 5)`:** Exits `Mt. Thunder 5F` (`15 tiles east of the repeatable 5F Tarragon Sage Healer at (33, 6)`) out onto the **High Summit Pass `(8, 55)`** (`Golden-Rook Shrine Pavilion (8, 54)`).
+
+## High Summit Pass (`Above 5F`, `Turns 12739+`, Outdoors — Sunlit Above-the-Clouds Slope, Zero Snowfall Delay)
+- **Entry Shrine Pavilion `(8, 54)` (spawns at `(8, 55)`):** Connects directly back to `Mt. Thunder 5F (48, 6)` (`15 tiles east of the repeatable 5F Tarragon Sage Healer at (33, 6)`).
+- **Bypassing `Mercenary Soldier` #16 `(16, 54)` (`Verified Turns 12743–12744`):** Walk `(8, 55) -> (9, 55) -> (9, 58) -> (14, 58) -> (14, 49) -> (18, 49) -> (18, 48)` between the twin Tarragon cairn pillars `(16, 48)` & `(20, 48)`.
+- **Willow Story Scene & Gift `(18, 47 -> 23, 43)` (`Verified Turns 12745–12751`):**
+  - Stepping north onto `(18, 47)` triggers a heartfelt summit scene with **Willow** (`whose green beanie blows off into the mountain wind!`).
+  - Willow wonders why mercenaries are blocking the mountain (`"Is Monty really so cutthroat he would hire soldiers to try and keep us away from the peak...?"`), gifts **`1x Max Revive`** (`"We're almost there, Iris. I'm lucky to have you with me."`), and heads ahead to wait just before the **`Peak of Kings`**.
 
 
 <hr>
