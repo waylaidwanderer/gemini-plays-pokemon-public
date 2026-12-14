@@ -144,3 +144,9 @@
     1. `Toxicroak` ♀ `Lv63` (`Poison / Fighting`, `<168 Spe`; `Sludge Bomb`; `1,548` EXP)
     2. `Hviskinne` ♂ `Lv63` (`Normal / Ghost`, `<183 Spe`; OHKO'd by `Seraph`'s `Blaze` `Flamethrower`, `1,404` EXP)
     3. `Needeless` ♀ `Lv64` (`Steel / Grass` or `Steel`-type naval sea-mine Fakemon [super-effective weak to Fire], `<183 Spe`; OHKO'd by `Seraph`'s `Blaze` `Flamethrower`)
+
+## 4F (`Turns 12507+`, Indoors — No Snowfall Delay)
+- **Entry Sanctum (`(7..12, 6..12)`):**
+  - Entered from Western Summit Approach Golden-Rook Shrine Pavilion `(20, 6)` into `4F` entry sanctum (`(7, 9)` / north wall mat `(9, 6)`).
+  - **Red Item Ball `(9, 7)`:** **`Max Potion`** (`collected Turn 12508`).
+  - **2-Tier Eastbound `Rock Climb` Wall `(13..14, 9..10)`:** Scales from `(12, 10)` up to `(15, 10)` (`verified Turn 12508`).
