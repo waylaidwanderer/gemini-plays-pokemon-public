@@ -817,10 +817,16 @@
   - Decorative sacred stone pillar `(30..31, 45)` near east border; south pocket `(30..35, 50..53)` is a tree-ringed dead end.
   - Jump **`Left`** across the **westbound one-way ledge `(27, 45..49)`** (`e.g. (28, 46) -> (26, 46)`) and climb the westbound diagonal stairs **`(24, 46) -> (23, 45)`** (`snow mound (19, 44) checked empty`).
   - Walk north through snowy tall grass `(22, 43..38)` onto clear snow `(22, 37)` (`rotating Mercenary Soldier #6 at (21, 36)` guarding **`Red Item Ball (23, 33)` = `Max Repel`** [`collected Turn 12480`!], snow mound `(24, 35)` empty).
+  - Walk north `(21, 30) -> (22, 24)`, jump **`Left`** across the **westbound one-way ledge `(20, 24) -> (19, 24)`** (`snow mound (20, 22) empty`), climb westbound diagonal stairs **`(18, 24) -> (17, 24)`**, and walk straight north along `x = 16` `(16, 24 -> 15)` bypassing patrolling Mercenary #7 (`(13..16, 16..24)`).
 - **Trainers (`Peak of Kings` Approach):**
   - **`Mercenary Soldier` #6 `(21, 36)`** (`rotating`, `"You haven't got the stones for this, kid."`, **`2 Pokémon`**, swept `6-0` w/ `0` Bag items by `Athena` on `Turns 12467–12478`, `+¥2,144`, `"...I'm not getting paid for this, am I?"`, vanishes upon defeat):
     1. `Gunkluster` `Lv68` (`Poison` [2x weak to `Earth Power`], Ability: **`Multicell`** [transforms from single-cell into giant cluster form on entry!], `<112 Spe`; `Gunk Shot`; `2,088` EXP)
     2. `Gunkluster` `Lv67` (`Poison`, Ability: **`Multicell`**, `<112 Spe`; `Sludge Wave`; `2,057` EXP)
+  - **`Mercenary Soldier` #7 `(13..16, 16..24)`** (`real-time patrolling loop — bypassed cleanly along x = 16 on Turn 12490`).
+  - **`Mercenary Soldier` #8 `(15, 10 -> 15, 12)`** (`"Contact. Engaging hostile."`, **`3 Pokémon`**, defeated w/ `0` Bag items on `Turn 12500`):
+    1. `Toxicroak` ♀ `Lv63` (`Poison / Fighting`, `<168 Spe`; `Sludge Bomb`; `1,548` EXP)
+    2. `Hviskinne` ♂ `Lv63` (`Normal / Ghost`, `<183 Spe`; OHKO'd by `Seraph`'s `Blaze` `Flamethrower`, `1,404` EXP)
+    3. `Needeless` ♀ `Lv64` (`Steel / Grass` or `Steel`-type naval sea-mine Fakemon [super-effective weak to Fire], `<183 Spe`; OHKO'd by `Seraph`'s `Blaze` `Flamethrower`)
 
 
 <hr>
