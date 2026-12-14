@@ -857,7 +857,15 @@
   1. From `(9, 52)` (`outside 4F (61, 9)`), walk southeast along `y = 57` to `(26, 53)`, then `Surf` east across **Basin 1 `(32..35, 53) -> (36, 53)`** (`use "sleep 550"` after disembarking onto shore).
   2. Walk east to staircase `(51..52, 51)`, climb north to `(50, 42)` -> west along `y = 43..44` to `(36, 44)`, and `Surf` west/south across **Basin 2 `(35, 44) -> (30, 48) -> (29, 48)`**.
   3. Bypass spinner `Mercenary Soldier` #10 `(24, 44)` along pure snow `y = 48 -> (16, 45)`, climb staircase `(16..17, 42)`, circle east of the 5-Totem Circle to `(24, 35)`, and `Surf` east across **Basin 3 `(25, 35) -> (33, 37) -> (34, 37)`**.
-  4. Climb the multi-tier summit sky-staircases (`bypassing Mercenary Soldier #11 at (45, 35)`): `(38..39, 35..33) -> (36, 30..29) -> (35, 26..22) -> (31, 20..19)` (`note: steep multi-tier stairs step slower than flat snow, so space stair climbs with "sleep 400–450"`).
+  4. Climb the multi-tier summit sky-staircases (`bypassing Mercenary Soldier #11 at (45, 35)`): `(38..39, 35..33) -> (36, 30..29) -> (35, 26..22) -> (31, 20..19) -> (32, 13..10) -> (32, 9)` (`note: steep multi-tier stairs step slower than flat snow, so space stair climbs with "sleep 450–500"`), and enter the **Golden-Rook Shrine Pavilion `(32, 8)`** into **`Mt. Thunder 5F` `(7, 56)`** (`western Basin 5 terrace (20..24, 8..10) verified item-free Turn 12585`).
+
+## 5F (`Turns 12586+`, Indoors — No Snowfall Delay)
+- **Entry Sanctum (`(7..18, 51..57)`):** Entered from Upper Summit Slope Shrine Pavilion `(32, 8)` into `(7, 56)` (`exit warp Left into (6, 56)`).
+- **Trainers:**
+  - **`Mercenary Soldier` #12 `(24, 53 -> 20, 53)`** (`"You better thank any God listening that the big boys from HQ aren't here."`, **`3 Pokémon`**, defeated w/ `0` Bag items & `0` faints on `Turn 12607`):
+    1. `Zoroark` ♂ `Lv60` (`Dark`, Ability: **`Illusion`** [disguised as `Fuloderma` on Turn 1, switched out vs `Limulus` after triggering `Anticipation`, returned disguised as `Weezing`]; `Crisis Claw`; `1,534` EXP)
+    2. `Fuloderma` ♂ `Lv60` (`Fire / Poison` Gila-monster skull Fakemon, `>81 Spe <113 Spe`; **`Fumethrower`** [Special Poison move, `0.5x` vs `Athena`]; `1,971` EXP)
+    3. `Weezing` ♀ `Lv60` (`Poison`; `Heat Wave`, `Explosion`; `1,474` EXP)
 
 
 <hr>
@@ -2305,7 +2313,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv67 `Explobra`, Verified Turn 12420 — skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 196/196 | Atk 126 | Def 136 | SpA 192 | SpD 138 | Spe 183
+- **Stats (Lv68 `Explobra`, Verified Turn 12603 — skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 199/199 | Atk 128 | Def 138 | SpA 195 | SpD 140 | Spe 185
 - **Current Moves (FULL 4 SLOTS — `Coil` [skipped Lv60], `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
