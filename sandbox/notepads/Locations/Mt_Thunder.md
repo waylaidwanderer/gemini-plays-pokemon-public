@@ -152,3 +152,8 @@
   - **2-Tier Eastbound `Rock Climb` Wall `(13..14, 9..10)`:** Scales from `(12, 10)` up to `(15, 10)` (`verified Turn 12508`; snow mound `(15, 14)` verified empty `Turn 12510`).
 - **Upper Eastern Walkway (`(15..39+, 5..13)`):**
   - **Staggered 2-Tier Eastbound `Rock Climb` Wall `(30, 7..8) -> (31, 6..7)`:** Interacting `Right + A` from `(29, 7)` climbs diagonally onto **`(32, 6)`** (`verified Turn 12517`; note 2-tile tall stalagmites like `(32, 7..8)` block both tiles).
+  - **7-Boulder `Strength` Lattice (`(44..48, 10..12)`):**
+    - Initial boulders: `(45, 10)`, `(47, 10)`, `(44, 11)`, `(46, 11)`, `(48, 11)`, `(45, 12)`, `(47, 12)` (`note: pink vertical rug on cliff face (46, 9) is a decorative wall tapestry, NOT a warp mat — verified Turn 12523`).
+    - **Verified 5-Push Two-Way Solution (`Turns 12521–12524`):** From `(44, 10)`, push `(44, 11) -> (44, 12)`, step to `(45, 11)` and push `(46, 11) -> (47, 11)`, step to `(46, 10)` and push `(47, 10) -> (48, 10) -> (49, 10)`, then push `(48, 11) -> (48, 12)` and exit east via `(48, 11) -> (51, 11)`.
+  - **Eastern Golden-Rook Shrine Sanctum (`(51..58+, 5..12)`):**
+    - Golden-Rook Shrine Pavilion door at **`(52, 9)`**; **Tarragon Sage** standing at **`(54, 8)`**.
