@@ -732,6 +732,7 @@
 ## Trainers Defeated
 1. **Dragon Tamer Victor `(21..23, 50)`** (`+₽3,420` + `₽457` copper = **`+₽3,877`**, **PokéNav Match Call registered!**, T15635–T15657, `0` items used; `Caspian -> Lv. 62`, `Ares -> Lv. 61` learned **`Hi Jump Kick`** over `Jump Kick`): `Druddigon ♀ Lv. 58` (`Superpower`), `Druddigon ♂ Lv. 56` (`Superpower`), `Brekyasaur ♀ Lv. 57` (weak to Fairy & Ground).
 2. **Dragon Tamer Kane `(14, 10)`** (upper hall north of grand stairs `(13..14, 14..19)`, `+₽3,420` + `₽1,860` copper = **`+₽5,280`**, T15763–T15789, `0` items used; `Orpheus -> Lv. 61`): `Draclobba ♂ Lv. 57` (`Dragon/Fighting`, `Circle Throw`, `Dragon Rush`), `Flygon ♀ Lv. 57` (`Levitate`, `Earthquake`, `Dragon Claw`), `Vakontite ♀ Lv. 56` (`Rock/Dragon`, `Cragalanche`).
+3. **Sage He `(46, 20)`** (west of east grand stairs `(52..53, 14..19)` via `(49, 22)`, `+₽2,016` + `₽465` copper = **`+₽2,481`**, T15808–T15824, `0` items used; `Shellie -> Lv. 65`, `Caspian -> Lv. 63`): `Nicto ♀ Lv. 58` (`Dark/Psychic`, `Dark Pulse`), `Medicham ♂ Lv. 56` (`Reversal`), `Metang Lv. 56` (`Agility`).
 
 
 <hr>
