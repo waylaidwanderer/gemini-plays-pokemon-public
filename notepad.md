@@ -785,6 +785,9 @@
     1. `Boombanite` `Lv63` (`Fire / Steel`, `<112 Spe`; `Flamethrower`; `2,169` EXP)
     2. `Capefrod` ♀ `Lv63` (`Fire / Water` with **`Levitate`** [immune to `Earth Power`!], `>112 Spe <163 Spe`; `Scald`; OHKO'd by `Electra`'s `2x` `Discharge`, `1,530` EXP)
     3. `Bomsheal` ♂ `Lv64` (`Fire / Water` Spaceworld '97 bomb-juggling seal, `<165 Spe`; OHKO'd by `Electra`'s `2x` `Discharge`, `1,508` EXP)
+  - **`Mercenary Soldier` #5 (`Exterior Summit Slope North Stairs (13, 17)`)** (`"I'm not like the other ones. These Pokémon are OSP."`, **`2 Pokémon`**, defeated w/ `0` Bag items on `Turn 12420`):
+    1. `Cubizorm` ♂ `Lv65` (`Ground / Rock`, `>78 Spe <125 Spe`, no moves SE vs `Water / Fighting`; `Head Smash` [no recoil -> `Rock Head`], `Flail`; `1,652` EXP)
+    2. `Albongo` ♀ `Lv63` (`Ice / Normal`, `>127 Spe <180 Spe`; `Double-Edge`; OHKO'd by `Seraph`'s `2x` `Flamethrower`, `1,737` EXP)
 - **Wild Pokémon (`3F Floor & Surf`):**
   - `Medicham` ♀ `Lv57` (`3F Floor`, owned line)
   - `Nosepass` ♂/♀ `Lv60` (`3F Floor`, owned)
@@ -2251,7 +2254,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `SafetyGoggles` (weather & powder immunity; re-equipped Turn 5379)
-- **Stats (Lv66 `Explobra`, Verified Turn 12160 — skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 193/193 | Atk 125 | Def 134 | SpA 189 | SpD 136 | Spe 180
+- **Stats (Lv67 `Explobra`, Verified Turn 12420 — skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 196/196 | Atk 126 | Def 136 | SpA 192 | SpD 138 | Spe 183
 - **Current Moves (FULL 4 SLOTS — `Coil` [skipped Lv60], `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Flamethrower` (Fire, Special, **90 BP** STAB, 100% Acc, 15 PP — **10% Burn chance (`135` effective BP, `270` effective BP after `Acid Spray` `-2 SpD`)!** Learned Lv52 on Turn 8722 over `Flame Burst`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)

@@ -102,6 +102,9 @@
     1. `Boombanite` `Lv63` (`Fire / Steel`, `<112 Spe`; `Flamethrower`; `2,169` EXP)
     2. `Capefrod` ♀ `Lv63` (`Fire / Water` with **`Levitate`** [immune to `Earth Power`!], `>112 Spe <163 Spe`; `Scald`; OHKO'd by `Electra`'s `2x` `Discharge`, `1,530` EXP)
     3. `Bomsheal` ♂ `Lv64` (`Fire / Water` Spaceworld '97 bomb-juggling seal, `<165 Spe`; OHKO'd by `Electra`'s `2x` `Discharge`, `1,508` EXP)
+  - **`Mercenary Soldier` #5 (`Exterior Summit Slope North Stairs (13, 17)`)** (`"I'm not like the other ones. These Pokémon are OSP."`, **`2 Pokémon`**, defeated w/ `0` Bag items on `Turn 12420`):
+    1. `Cubizorm` ♂ `Lv65` (`Ground / Rock`, `>78 Spe <125 Spe`, no moves SE vs `Water / Fighting`; `Head Smash` [no recoil -> `Rock Head`], `Flail`; `1,652` EXP)
+    2. `Albongo` ♀ `Lv63` (`Ice / Normal`, `>127 Spe <180 Spe`; `Double-Edge`; OHKO'd by `Seraph`'s `2x` `Flamethrower`, `1,737` EXP)
 - **Wild Pokémon (`3F Floor & Surf`):**
   - `Medicham` ♀ `Lv57` (`3F Floor`, owned line)
   - `Nosepass` ♂/♀ `Lv60` (`3F Floor`, owned)
