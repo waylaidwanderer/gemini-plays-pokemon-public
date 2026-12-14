@@ -146,7 +146,8 @@
 - `Locations/Route21.md`: `Tarragon Game Lands` west of upper `Wood Avens (6, 3..4)` -> `(84, 8)`; 3 frozen ice lakes (incl. 2nd-lake `y=16` pine-top tunnel `(43..42, 16)` to Western Route 21), `Grip Claw (37, 8)`, `Boss Thatchoof ♂ Lv. 60` defeated (T14915, 3 turns, 1 `Dire Hit`).
 - `Locations/CampTarragon.md`: Nomadic Tarragon tribal village west of Route 21 (Fly point registered!); free outdoor campfire healer `(29, 10)`, `Super Rod (14, 10)`, `Focus Sash` (NE yurt `(37, 9)`), Khan Apricore crafter (SW yurt `(26, 14)`), hidden `Double-Edge` tutor `(38, 4)`, North Exit `(22..23, 0)` toward `Mt. Thunder`, and Chief's Longhouse `(31, 6)`.
 - `Locations/Route22.md`: `Thunder's Foothills` alpine ascent north of Camp Tarragon `(22..23, 0)` -> `(14, 81)`; 4 Hunters defeated (`Elan`, `Zuriel`, `Samson` [PokéNav], `Mordecai`), `Cop. Apricore (17, 60)`, `Revive (28, 36)`, `PP Up (11, 16)`, and **`Boss Pocozuna ♂ Lv. 64`** defeated (T15612, 3 turns, 0 items!) unlocking `Mt. Thunder (18, 6)`.
-- `Locations/MtThunder.md`: Frozen cavern north of `Route 22 (18, 6)` -> `(9, 57)` leading to `Fort Elderflower` & the `Peak of Kings`; `Dragon Tamer Victor` (PokéNav!), `Electric Gem (31, 43)`, and secret snowy ledge **`TM14 Icicle Spear`** (`(7, 14)`).
+- `Locations/MtThunder.md`: Frozen cavern north of `Route 22 (18, 6)` -> `(9, 57)` & snowy exterior **`Route 23`** leading to `Fort Elderflower` & the `Peak of Kings`; `Alien Ogo` (**`Metatron`**), `TM14 Icicle Spear`, `TM04 Dual Chop`, `TM44 Rest`, `Macho Brace`, and `Rock Climb` cliff staircase `(21..24, 45..49)`.
+- `Locations/FortElderflower.md`: Walled alpine fortress town entered via `Route 23 (71, 42..44)` west gate; Willow briefing, Tavern `(40, 46)` bouncer ambush cleared (T16017), Gym #8 & `HM Rock Climb` hub.
 - `Locations/OnsenBathhouse.md`: Hidden Japanese hot-spring resort north of alpine `Route 19 (19..21, 2..5)` — **`₽100` full heal**, Willow hallway cutscene, **Gym Leader Fabrizia** cameo in Women's Bath, plus optional `Raitora` fan & sick Camerupt `Moo-Moo` berry sidequests.
 
 
@@ -581,6 +582,31 @@
 - [x] **West Smart-House `(8, 16)`** — unlocked & cleared T11715–T11718! Battery smart-door scientist `(9, 10)` & Flame Body partner `(6, 9)` comedy dialogue (no item).
 - [x] **Baba's Cottage `(17, 8)`** — special post-power tea dialogue + free full heal verified T11681–T11689!
 - [x] **West exit blast gate** `x=3, y=15..22` — **OPEN post-power!** Crossed west on T11718 into the next route.
+
+
+<hr>
+
+<h1><code>Locations/FortElderflower</code></h1>
+
+# Fort Elderflower
+
+## Overview & Access
+- Entered from snowy **`Route 23 (71, 42..44)`** by stepping **`Right`** under the sunlit portcullis gateway in the western stone fort wall -> arrives at **`Fort Elderflower (0..2, 47..49)`** (T15973).
+- Walled mountain fortress town halfway up `Mt. Thunder`; initially hostile to outsiders (doors tightly locked until proving yourself outside the Tavern).
+
+## Story Progression & Events
+1. **Willow Arrival Cutscene (`(7, 47)`, T15974–T15978):**
+   - **Willow** greets Astra on the western cobblestone road: locals refuse to help outsiders, and since there is nowhere else left in mainland Athanto for Badge #8, **Fort Elderflower's Gym Leader** must be here and know how to climb `Mt. Thunder` (**`HM Rock Climb`** lead!).
+   - Plan: Willow checks the **North side** of town; Astra asks the **Tavernkeeper** about the Gym Leader.
+2. **Tavern Entrance Ambush (`(40, 47)`, T15984–T16017):**
+   - Stepping up to the **Tavern `(40, 46)`** triggers a forced **2v2 Double Battle** vs **`Townsfolk Bouncer & Townsfolk Patron`** (4 Pokémon total: `Needeless ♂ Lv. 60` [weak to Fire, neutral to Water], `Praxe ♂ Lv. 59` [evolved Pinsir, OHKO'd by `Charcoal Flamethrower`], `Druddigon ♂ Lv. 59` [`Rough Skin`, `Superpower`, `Dragon Tail`, `Night Slash`], `Draclobba ♂ Lv. 60` [`Dragon/Fighting`]).
+   - **DEFEATED 1st try** with 3 fainted mons entering & 0 healing items (1 `X Sp. Atk` on `Shellie` -> `+2 SpA` `Surf`/`Earth Power` sweep + `Vulcan` 2 KOs, **`+₽2,142`** -> wallet `~₽46,558`!).
+   - Post-battle: Patron & Bouncer vouch for Astra to the **barkeep** and the entire town (`"Welcome to Fort Elderflower, young'in."`), walking off and unlocking the Tavern & town doors!
+
+## Landmarks & Buildings
+- **West Gate `(0, 47..49)`:** Connects seamlessly west to `Route 23 (71, 42..44)`.
+- **Houses (West Road):** `(8, 44)`, `(19, 44)`, `(30, 45)` (initially locked before beating Tavern bouncers — recheck now!).
+- **Fort Elderflower Tavern `(40, 46)`:** Grand multi-story timber lodge east of the main intersection `(33..34, 47)`.
 
 
 <hr>
