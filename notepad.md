@@ -879,7 +879,11 @@
     3. `Ursaring` ♀ `Lv64` (`Normal`, `<93 Spe`; `Thrash`, stat-drop move; `1,600` EXP)
 - **5F Lower-to-Upper Spiral Route (`Turns 12587–12682`):**
   - Cross east over the 3D rope suspension bridge `(32..37, 54) -> (38, 54)`, then climb the alternating temple staircases: `(49..50, 50) -> (39..40, 41) -> (39..40, 39) -> (52..53, 36) -> (42..43, 33) -> (51..52, 27)`.
-  - Descend the **5-tier staggered diagonal `Rock Climb` wall `(42, 24) -> Left + A -> (36, 28)`** (`verified Turn 12653`; `Blue Item Ball (46, 18)` visible on northern upper tier above `y = 19`), walk south down the central trench `(32, 30..45)` (`snow mound (32, 46)` empty), and scale the **2-tier westbound `Rock Climb` wall `(24..25, 44..46)`** from `(26, 45)` up to `(23, 45)`.
+  - Descend the **5-tier staggered diagonal `Rock Climb` wall `(42, 24) -> Left + A -> (36, 28)`** (`verified Turn 12653`; `Item Ball (46, 18)` visible on northern upper tier above `y = 19`), walk south down the central trench `(32, 30..45)` (`snow mound (32, 46)` empty), and scale the **2-tier westbound diagonal `Rock Climb` wall `(26, 45) -> Left + A -> (23, 44)`** (`verified Turn 12688`; snow mound `(23, 46)` empty).
+  - Climb western stairs `(11..12, 39) -> (12, 36)` and `(20..21, 32) -> (20, 29)` (`past Mercenary Soldier #15 at (20, 23)`).
+  - **Southwest 6-Boulder `Strength` Chamber `(11..15, 28..32)` — Item Ball `(12, 32)` = `Sun Stone` (`collected Turn 12720`):**
+    - Reached down staircase `(14..15, 22)` (`note purple candles (15, 27..28) are solid, whereas the upper spire tip (14, 31) of the 2-tile stalagmite (14, 31..32) is walkable ground!`).
+    - **Verified 4-Push Two-Way Solution (`Turns 12718–12719`):** From `(13, 28)`, push `(13, 29) -> (13, 30)`, step to `(13, 29)` and push `(14, 29) -> (15, 29)`, step to `(14, 29)` and push `(14, 30) -> (14, 31)` (`behind stalagmite spire tip!`), then step to `(14, 30)` and push `(13, 30) -> (12, 30)` to walk `(13, 30) -> (13, 32)` and collect `Sun Stone` at `(12, 32)`.
 
 
 <hr>
