@@ -52,7 +52,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv68 `Stalkern`, Verified Turn 12937 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 173/173 | Atk 86 | Def 104 | SpA 145 | SpD 130 | Spe 96
+- **Stats (Lv69 `Stalkern`, Verified Turn 13028 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 175/175 | Atk 87 | Def 106 | SpA 147 | SpD 131 | Spe 97
 - **Current Moves (FULL 4 SLOTS — `Leaf Storm` [skipped Lv64], `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `Unnerve` (Prevents opposing Pokémon from eating held Berries — Verified Turn 3252 `Galvantula` Summary!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; equipped over `Amulet Coin` on Turn 11923 before 8th Gym; `Amulet Coin` & `Wise Glasses` stored in `Battle Items`)
-- **Stats (Lv68 `Galvantula`, Verified Turn 12943 — skipped `Thunder` Lv67, `Sucker Punch` Lv45, & `Agility` Lv41):** HP 188/188 | Atk 126 | Def 104 | SpA 150 | SpD 109 | Spe 175
+- **Stats (Lv69 `Galvantula`, Verified Turn 13027 — skipped `Thunder` Lv67, `Sucker Punch` Lv45, & `Agility` Lv41):** HP 190/190 | Atk 127 | Def 106 | SpA 152 | SpD 111 | Spe 178
 - **Current Moves (FULL 4 SLOTS — `Signal Beam` [replaced w/ `Sticky Web` Turn 11526], `Electro Ball`, `Sucker Punch` [skipped Lv45], `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Thunder Wave` (Electric, Status, 20 PP — paralyzes foe, halving Speed & 25% full-para; learned Lv12 on Turn 774 over `String Shot`!)
