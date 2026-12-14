@@ -227,5 +227,10 @@
 - **Embedded Cliff Mineral `(14, 6)` (`west of Northern Shrine Pavilion (18, 7)`):** **`Slv. Apricore`** (`PokéBalls Pocket`, `"There's some sort of mineral embedded in the stone wall..."`, `collected Turn 12826`).
 - **Northern Shrine Pavilion `(18, 7)`:** Enters **`Mt. Thunder 6F` `(9, 30)`** (`Verified Turn 12831`).
 
-## Mt. Thunder 6F (`Turns 12831+`, Final Summit Cavern Before `Peak of Kings`)
-- **Southern Entry `(9, 30)`:** Connects back to `High Summit Pass` Northern Shrine Pavilion `(18, 7)`.
+## Mt. Thunder 6F (`Turns 12831–12861`, Final Summit Cavern Before `Peak of Kings`)
+- **Southern Entry `(9, 30)`:** Connects back to `High Summit Pass` Northern Shrine Pavilion `(18, 7)` (`snow mound (16, 23)` empty).
+- **`Mercenary Soldier` #19 `(14, 20)` & `Mercenary Soldier` #20 `(8, 20)` Double Battle (`at top of staircase (11..12, 21)`, `"Control isn't responding now. What's going on?"` / `"I swear this place is cursed. Comm's completely FUBAR."`, **`4 Pokémon` total**, swept `6-0` w/ `0` items on `Turn 12854`, `+¥4,000`):**
+  - Soldier #19: `Magnezone` `Lv64` (`Electric / Steel`, Ability: `Sturdy`; `Zap Cannon`; `2,203` EXP), `Darmanitan` ♀ `Lv63` (`Fire`; `Overheat`; `1,512` EXP)
+  - Soldier #20: `Ursaring` ♀ `Lv63` (`Normal`; `1,575` EXP), `Boombanite` `Lv62` (`Fire / Rock`, Ability: `Sturdy` or `Aftermath` [`Aftermath` verified!]; `2,134` EXP)
+- **Northeast `Rock Smash` Alcove `(16, 6)` (`behind Rock Smash rock (16, 7) atop 3-tier staircase (14..15, 12 -> 10)`):** Red Item Ball = **`Full Restore`** (`collected Turn 12860`).
+- **Northern Glowing Frost Exit `(10, 6) -> Up into (10, 5)`:** Exits `Mt. Thunder 6F` onto **`Peak of Kings`**.
