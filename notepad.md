@@ -949,7 +949,12 @@
 - **`Mercenary Soldier` #25 `(20, 38)` & `Mercenary Soldier` #26 `(23, 38)` Double Battle (`at top of 3-tier staircase (21..22, 39..41)`, `"Orders are orders, kid. Whatever it takes to stop you."` / `"You're getting lucky a lot. Time for a reality check."`, **`4 Pokémon` total**, defeated w/ `0` Bag items on `Turn 12990`, `"What are you?"` / `"I'm gonna get flunked out for sure."`, `+¥4,288`):**
   - Soldier #25: `Tripowoodo` ♂ `Lv67` (`Rock` three-eyed/three-legged Sudowoodo evolution, `<85 Spe`, triggers `Limulus`'s `Anticipation` [likely `Wood Hammer`]; `Stone Edge`; `1,292` EXP), `Fuloderma` ♂ `Lv67` (`Fire / Poison`, `>85 Spe <118 Spe`; `Fumethrower`; `2,201` EXP)
   - Soldier #26: `Lunkahrgo` ♂ `Lv67` (`Fire / Steel` or `Fire / Rock` armored Magcargo evolution, `<85 Spe`; `Heavy Slam`, `Earth Power`; `1,914` EXP), `Brekyasaur` ♂ `Lv67` (`Dragon` [`or Dragon / Rock`] evolved sauropod form of `#261 Oviisaur`; `Dragon Rush` [contact — triggers `Rocky Helmet`!]; `1,856` EXP)
-- **7F Grand Offering Shrine `(22, 20)` (`prayed from (22, 21)`):** **`Choice Band`** (`Battle Items Pocket`, `"The sages have been completely driven from this shrine. Still, this is a holy place. Respects should be paid. Pray at the shrine? > Yes -> You prayed alone. ...Looking up, you notice something hanging from the shrine's rafter. Obtained the Choice Band!"`, `collected Turn 13003`!).
+- **7F Grand Offering Shrine `(22, 20)` (`prayed from (22, 21)`):** **`Choice Band`** (`Battle Items Pocket`, `"The sages have been completely driven from this shrine. Still, this is a holy place. Respects should be paid. Pray at the shrine? > Yes -> You prayed alone. ...Looking up, you notice something hanging from the shrine's rafter. Obtained the Choice Band!"`, `collected Turn 13003`!; middle shrine `(15..16, 21)`: `"Lilac-colored flags and talismans hang from the ornately decorated shrine..."`).
+- **`Mercenary Soldier` #27 (`Alpha Leader`) `(11, 21)` (`"You've gotten a lot farther than you should have. Good thing I'm here, isn't it?"`, **`4 Pokémon`**, defeated w/ `0` Bag items on `Turn 13035`, `"Alpha Leader to all units, the mission is a failure. Pull out"`, `+¥2,112`, vanishes upon defeat`):**
+  1. `Hyaligao` `Lv66` (`Rock / Psychic` or `Rock` guardian stone lion Fakemon, `>96 Spe`; `Psycho Cut`, `Stone Edge`; `1,951` EXP)
+  2. `Alchetrice` ♂ `Lv66` (`Poison / Flying` evolved form of `#295 Fowlemist`, `<191 Spe`; `Iron Tail`, status/Poison move; `1,970` EXP)
+  3. `Arcanine` ♂ `Lv67` (`Fire`, no `Intimidate`; `Outrage`; `1,856` EXP; **`Electra` -> `Lv69`**, **`Demeter` -> `Lv69`**)
+  4. `Spiritomb` ♂ `Lv67` (`Ghost / Dark`, Ability: `Pressure`; `Dark Pulse`, `Shadow Ball`; `1,608` EXP)
 
 
 <hr>
