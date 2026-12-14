@@ -254,6 +254,12 @@
   1. `Ariados` ♂ `Lv66` (`Bug / Poison`; `Toxic Thread`; `1,320` EXP)
   2. `Gastrodon` ♀ `Lv63` (`Water / Ground` custom orange-gold Athanto variant; Ground move, `Muddy Water`; `1,584` EXP)
   3. `Acolith` ♀ `Lv63` (`Flying / Ground`; `Hurricane`; `1,530` EXP)
-- **`Mercenary Soldier` #24 `(patrolling (44..50, 15) before final summit staircase (49..50, 10..11))`** (`"Oh, no."`, **`2 Pokémon`**, swept `6-0` w/ `0` faints & `0` items on `Turn 12958`; snow mound `(41, 22)` empty):
+- **`Mercenary Soldier` #24 `(patrolling (44..50, 15) before final summit staircase (49..50, 10..11))`** (`"Oh, no."`, **`2 Pokémon`**, swept `6-0` w/ `0` faints & `0` items on `Turn 12958`, `+¥2,144`; snow mounds `(41, 22)` & `(44, 12)` empty):
   1. `Shivor` ♀ `Lv68` (`Ice` shroud Fakemon, Ability: `Snow Warning`; `Blizzard`; `1,554` EXP)
-  2. `Arakrab` ♂ `Lv67` (`Bug` spider-crab Fakemon; `1st Impress`, `Sticky Web`, `U-turn`)
+  2. `Arakrab` ♂ `Lv67` (`Bug` spider-crab Fakemon; `1st Impress`, `Sticky Web`, `U-turn`; `1,818` EXP)
+- **Apex Terrace `(47..51, 5..8)` (`atop 3-tier staircase (49..50, 11 -> 9)`):**
+  - **Red Item Ball `(47, 5)`:** **`Max Revive`** (`2nd Max Revive!`, `collected Turn 12964`).
+  - **Northern Shrine Pavilion `(50, 6)`:** Enters **`Mt. Thunder 7F` `(8, 46)`** (`Verified Turn 12964`).
+
+## Mt. Thunder 7F (`Turns 12964+`, Upper Sanctum Cavern Before `Peak of Kings`)
+- **Southern Entry `(8, 46)`:** Connects back to `Upper Summit Rim` Northern Shrine Pavilion `(50, 6)` (`snow mound (9, 50)` empty).
