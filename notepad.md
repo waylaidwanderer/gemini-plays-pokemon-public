@@ -801,7 +801,7 @@
   - Outdoor snowy mountain slope (`continuous snowfall particles active` — batch 6–9 verified steps per `press_buttons` call; `///`-hatched snow tiles are 100% walkable ground, and fainted `Athena` can still open the Regional `Fly` Map from the Party sub-menu, `Verified Turn 12298`).
   - Exits outdoors from `3F (61, 59)` via a **Golden-Rook Shrine Pavilion `(57, 10) -> (57, 11)`** (`guarded by Mercenary Soldier #4 at (57, 12)`).
   - **Red Item Ball `(53, 17)`:** **`Full Heal`** (`collected Turn 12292`).
-  - Walk south-west `(57, 11) -> (53, 18) -> (47, 21)` and climb the **2-tier westbound ascending diagonal staircase `(44..43, 21..19)`** (`shifts y by -2 -> (42, 19)`) toward `Peak of Kings (2, 2)`.
+  - Walk south-west `(57, 11) -> (57, 21) -> (45, 21)` and climb the **1st 2-tier westbound ascending diagonal staircase `(44..43, 21..19)`** (`shifts y by -2 -> (42, 19)`), walk west along `y = 19` into snowy tall grass `(30, 19)`, jump **`Left`** across the **westbound one-way ledge `(29, 19) -> (28, 19)`** (`Verified Turn 12402`), and climb the **2nd westbound diagonal staircase `(25, 20) -> (24, 21) -> (23, 21)`** toward `4F` / `Peak of Kings (2, 2)`.
   - `Poliwhirl` ♀ `Lv58` (`owned line`)
   - **`Cilozon` ♂ `Lv57`** (`Original sea-angel Fakemon; knows Grudge — CAUGHT first Ultra Ball after Glare on Turn 12158 & nicknaming Clione!`)
 
