@@ -932,6 +932,11 @@
 - **`Mercenary Soldier` #22 `(patrolling (26, 22..26) before diagonal Rock Climb wall (28..31, 18..22))`** (`"I'll smoke you, you snot."`, **`2 Pokémon`**, defeated w/ `0` items on `Turn 12912`):
   1. `Zoroark` ♂ `Lv63` (`Dark`, Ability: `Illusion` [disguised as `Riotgeare` ♀ `Lv64`!]; `Crisis Claw`, `Foul Play`; `1,611` EXP)
   2. `Riotgeare` ♀ `Lv64` (`Fighting / Steel` or `Steel`, `<133 Spe`; `Mega Kick`; `1,636` EXP)
+- **11-Tier Staggered Diagonal `Rock Climb` Cliff `(27, 22) -> Right + A -> (39, 12)` (`Verified Turn 12925`; snow mound `(27, 28)` empty):** Ascends into the stratospheric indigo upper rim (`verified Turn 12931 that Lv70 is the official Peak of Kings soft level cap!`).
+- **`Mercenary Soldier` #23 `(patrolling (40, 12..16))`** (`"You know, I thought you'd be taller."`, **`3 Pokémon`**, swept `6-0` w/ `0` faints & `0` items on `Turn 12941`):
+  1. `Ariados` ♂ `Lv66` (`Bug / Poison`; `Toxic Thread`; `1,320` EXP)
+  2. `Gastrodon` ♀ `Lv63` (`Water / Ground` custom orange-gold Athanto variant; Ground move, `Muddy Water`; `1,584` EXP)
+  3. `Acolith` ♀ `Lv63` (`Flying / Ground`; `Hurricane`)
 
 
 <hr>
