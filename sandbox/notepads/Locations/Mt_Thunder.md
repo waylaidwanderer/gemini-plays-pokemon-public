@@ -263,3 +263,6 @@
 
 ## Mt. Thunder 7F (`Turns 12964+`, Upper Sanctum Cavern Before `Peak of Kings`)
 - **Southern Entry `(8, 46)`:** Connects back to `Upper Summit Rim` Northern Shrine Pavilion `(50, 6)` (`snow mound (9, 50)` empty).
+- **`Mercenary Soldier` #25 `(20, 38)` & `Mercenary Soldier` #26 `(23, 38)` Double Battle (`at top of 3-tier staircase (21..22, 39..41)`, `"Orders are orders, kid. Whatever it takes to stop you."` / `"You're getting lucky a lot. Time for a reality check."`, **`4 Pokémon` total**, defeated w/ `0` Bag items on `Turn 12990`, `"What are you?"` / `"I'm gonna get flunked out for sure."`, `+¥4,288`):**
+  - Soldier #25: `Tripowoodo` ♂ `Lv67` (`Rock` three-eyed/three-legged Sudowoodo evolution, `<85 Spe`, triggers `Limulus`'s `Anticipation` [likely `Wood Hammer`]; `Stone Edge`; `1,292` EXP), `Fuloderma` ♂ `Lv67` (`Fire / Poison`, `>85 Spe <118 Spe`; `Fumethrower`; `2,201` EXP)
+  - Soldier #26: `Lunkahrgo` ♂ `Lv67` (`Fire / Steel` or `Fire / Rock` armored Magcargo evolution, `<85 Spe`; `Heavy Slam`, `Earth Power`; `1,914` EXP), `Brekyasaur` ♂ `Lv67` (`Dragon` [`or Dragon / Rock`] evolved sauropod form of `#261 Oviisaur`; `Dragon Rush` [contact — triggers `Rocky Helmet`!]; `1,856` EXP)
