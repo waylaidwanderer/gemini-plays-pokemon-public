@@ -4,7 +4,7 @@
 - Alpine mountain climb directly north of **`Camp Tarragon (22..23, 0)` -> `Route 22 (14, 81)`** leading north to **`Mt. Thunder`** (which connects east to **`Fort Elderflower`**!).
 - Signpost `(14, 75)`: `"- Route 22 - Thunder's Foothills"`.
 - Vertical N/S staircases take 2 presses per tile; horizontal E/W vertical-striped staircases (`(15, 54..55)`, `(15..16, 39..41)`, `(23, 40..41)`, `(23..24, 34..35)`, `(22..23, 27..28)`, `(16, 32..33)`) shift Y by ±1 along the slope.
-- **Summit Blocker:** Large brown bear-like **Wild Boss** guarding the enclosed icy summit arena at **`(18..20, 10..11)`** right above the main north stairway `(18..19, 20..15)`.
+- **Summit Blocker — `Pocozuna` (`(18..20, 10..11)`):** Giant sumo-bear guardian blocking the north exit above the main stairway `(18..19, 20..15)`. Stepping onto `(18, 14)` without the `Thunder Drum` triggers a scripted sumo toss down the stairs -> Tarragon hunters carry Astra into **Chief Esau's Longhouse** in Camp Tarragon (unlocking the `VillageChamp Adriel` battle & **`Thunder Drum`** Key Item!). Return with the **`Thunder Drum`** to properly challenge `Pocozuna`.
 
 ## Items & Landmarks
 - **`Cop. Apricore` (collected T15126):** Glowing orange mineral vein embedded in cliff wall at **`(17, 60)`**.

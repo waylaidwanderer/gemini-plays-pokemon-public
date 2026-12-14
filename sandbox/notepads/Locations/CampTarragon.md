@@ -17,4 +17,7 @@
 - **NW Yurt `(24, 9)`:** Mt. Thunder causes strange changes/evolutions in Pokémon; devoted **sect of monks** guards Mt. Thunder's sanctity fiercely.
 - **SE Yurt `(38, 14)`:** Thatchoof herds have `Thick Fat` (or `Flash Fire` for Boss!) and guide the tribe's seasonal migrations.
 - **NE Yurt `(37, 9)`:** Tarragon tribe lives in harmony with the **guardian spirit of Mt. Thunder**; whispers of the Sages say the mountain has had a **strange aura** lately.
-- **Big Mammoth-Tusk Longhouse `(31, 6)`:** Stepping onto `(31, 7)` says *"Huh? It looks like some kind of village meeting is going on inside. Probably not wise to interrupt now."* (Locked until after Mt. Thunder / Fort Elderflower progression!)
+- **Big Mammoth-Tusk Longhouse `(31, 6)`:** Initially locked (*"village meeting going on inside"*), unlocked automatically after stepping onto `Route 22 (18, 14)` and getting yeeted by **`Pocozuna`** (hunters carry Astra inside and restore HP/PP!).
+  - **Chief Esau** explains `Pocozuna` only respects a challenge made with a Tarragon war-drum and orders Astra to humble **`VillageChamp Adriel`** for his drum.
+  - **Defeated `VillageChamp Adriel` 6–0 (`0` items, T15413–T15441, `+₽3,480` + `₽1,372` copper = `+₽4,852`):** `Baskoil ♂ Lv. 54`, `Warwolf ♂ Lv. 58` (`Confuse Ray`, `Night Slash`), `Boldore ♂ Lv. 56` (`Sturdy`, `Stm. Tantrum`, `Cragalanche`), `Pinsir ♂ Lv. 56` (`Mold Breaker`, `Thrash`).
+  - **Rewards (T15442–T15444):** **`Thunder Drum`** (Key Item — lets us legitimately challenge `Pocozuna` on Route 22!) and **`Tarragon Rug`** (decorations inventory).
