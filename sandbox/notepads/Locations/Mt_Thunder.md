@@ -210,7 +210,9 @@
 
 ## High Summit Pass (`Above 5F`, `Turns 12739+`, Outdoors — Sunlit Above-the-Clouds Slope, Zero Snowfall Delay)
 - **Entry Shrine Pavilion `(8, 54)` (spawns at `(8, 55)`):** Connects directly back to `Mt. Thunder 5F (48, 6)` (`15 tiles east of the repeatable 5F Tarragon Sage Healer at (33, 6)`).
-- **Bypassing `Mercenary Soldier` #16 `(16, 54)` (`Verified Turns 12743–12744`):** Walk `(8, 55) -> (9, 55) -> (9, 58) -> (14, 58) -> (14, 49) -> (18, 49) -> (18, 48)` between the twin Tarragon cairn pillars `(16, 48)` & `(20, 48)`.
+- **`Mercenary Soldier` #16 `(16, 54)`** (`4-way spinner w/ 5-tile sight range; "You're only halfway there, bucko. You'll never make it to the top."`, **`2 Pokémon`**, defeated w/ `0` items on `Turn 12803`):
+  1. `Sharpion` ♂ `Lv65` (`Bug / Steel` evolved form of `#119 Scorpel`; `X-Scissor` -> OHKO'd by `Seraph`'s `Flamethrower`; `1,392` EXP)
+  2. `Needeless` ♂ `Lv64` (`Steel / Grass` or `Steel`, Ability: `Sturdy`; `Explosion`; `1,563` EXP)
 - **Willow Story Scene & Gift `(18, 47 -> 23, 43)` (`Verified Turns 12745–12751`):**
   - Stepping north onto `(18, 47)` triggers a heartfelt summit scene with **Willow** (`whose green beanie blows off into the mountain wind!`).
   - Willow wonders why mercenaries are blocking the mountain (`"Is Monty really so cutthroat he would hire soldiers to try and keep us away from the peak...?"`), gifts **`1x Max Revive`** (`"We're almost there, Iris. I'm lucky to have you with me."`), and heads ahead to wait just before the **`Peak of Kings`** (`snow mounds (18, 38) & (16, 39)` empty).
