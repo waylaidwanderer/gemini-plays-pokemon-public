@@ -44,13 +44,13 @@
   - **Wild Sea Encounter (`Route 25`, `x = 102..119`):**
     - `#304 Bulboyant` (`Lv57`, **`Ice / Electric`**, `3'11"`, `715.4 lbs.`, `Illuminate Pokémon` — observed `Haze`; **CAUGHT & NICKNAMED `Fresnel` Turn 13479!**)
 
-## Route 26 (`West Sea Border: Route 25 (119, y) <-> Route 26 (0, y + 38)`, `Entered Turn 13481`)
+## East Route 25 — Ocean Current Maze (`West Sea Border: Route 25 (119, y) <-> East Route 25 (0, y + 38)`, `Entered Turn 13481`)
 - **Entry Pool (`x = -2..0, y = 65..77`):**
   - Middle gap `(2..6, 70..71)` (`>>>` East) is a rejection trap that hits `(7, 70..76)` (`vvv` South) -> `y = 77` (`<<<` West) back to `(0, 77)`.
   - Real entry currents are the northern eastward lanes **`(0, 67)`** and **`(0, 66)`** (`>>>` East past `x = 7`).
-- **Wild Sea Encounters (`Route 26`):**
-  - `#098 Hirameken` (`Lv58`, **`Water`**, `3'11"`, `66.4 lbs.`, `Shuriken Pokémon`, `>139 Spe`; **CAUGHT & NICKNAMED `Kusanagi` Turn 13494!**)
-- **Verified Ocean Current Routing (`Turns 13483–13489+`):**
+- **Wild Sea Encounters (`East Route 25`):**
+  - `#098 Hirameken` (`Lv54–58`, **`Water`**, `3'11"`, `66.4 lbs.`, `Shuriken Pokémon`, `>139 Spe`; **CAUGHT & NICKNAMED `Kusanagi` Turn 13494!**)
+- **Verified Ocean Current Routing (`Turns 13483–13541`):**
   1. Step `Up` onto **`(0, 67)`** -> lands in `3x3` calm pocket **`(15, 60)`** (`(15..17, 60..62)`; note `(18, 62)` is `<<<` West pushing back onto `(17, 62)`).
   2. From `(15, 60)`, surf to `(16, 60)` and step `Up` onto **`(16, 59)`** (`^^^` North) -> lands in calm **`HM07 Dive` trench cove `(22, 52)`** (`Dive spot at (21..23, 49..51)`).
   3. Surf north across calm Dive cove to `(22, 48)` (`note: right lane (23, 47) is a trap into x=26 vvv South!`) and step `Up` onto middle lane **`(22, 47)`** (`^^^` North) -> lands at **`(8, 46)`**.
@@ -58,6 +58,10 @@
      `(8, 46) -> (8, 45) -> (16, 45) -> (16, 43) -> (20, 43) -> (20, 41) -> (26, 41) -> (26, 37) -> (24, 37)`.
   5. From `(24, 37)`, follow the hidden westward calm wraparound tunnel:
      `(24, 37) -> (24, 39) -> (18, 39) -> (18, 41) -> (14, 41) -> (14, 43) -> (8, 43) -> (8, 42)`, then step `Up` onto **`(8, 41)`** (`>>>` East / `^^^` North chain) -> launches to northern calm basin **`(27, 34)`** (`around 2nd HM07 Dive trench (17..21, 32..33)`).
-  6. From `(27, 34)`, surf `(27, 32) -> (22, 32) -> (22, 31) -> (15, 31) -> (15, 34) -> (8, 34) -> (10, 34)`, step `Up` onto **`(10, 33)`** (`^^^` North elevator) -> lands at **`(10, 27)`**, and disembark `Up` x3 onto the **snowy northern shore of `Route 26` at `(10, 24)`** (`Completed Turn 13541!`).
-- **Northern Snowy Island (`Route 26`, `x = 9..22+, y = 1..24`):**
+  6. From `(27, 34)`, surf `(27, 32) -> (22, 32) -> (22, 31) -> (15, 31) -> (15, 34) -> (8, 34) -> (10, 34)`, step `Up` onto **`(10, 33)`** (`^^^` North elevator) -> lands at **`(10, 27)`**, and disembark `Up` x3 onto the **snowy northern island at `(10, 24)`** (`Completed Turn 13541!`).
+- **Northern Snowy Island (`East Route 25`, `x = 9..24, y = 1..24`):**
   - **Red Item Ball `(13, 5)`:** `Max Repel` (`Collected Turn 13547`).
+  - **Exit to `Route 26` (`Turns 13552–13555`):** Climb `(12, 24) -> (12, 7) -> (17, 7) -> (18, 10)`, descend diagonal cliff staircase `(19, 10..11) -> (22, 12)` (`above one-way jump ledge y=14->15`), mount `Surf` onto calm eastern channel `(23..27, 12..0)`, and surf straight north across `(25, 0) <-> Route 26 (25, 35)`.
+
+## Route 26 (`South Sea Entry: (25, 35)`, `Entered Turn 13555`)
+- **Southern Shore Landing:** Disembark at `(23, 23)`.
