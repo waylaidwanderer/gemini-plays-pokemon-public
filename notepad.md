@@ -2044,7 +2044,8 @@
 - **Southern Icy Boulder Puzzle (`(21..24, 55..58)`, `Solved Turns 13677–13684`):**
   - Smash icy rock `(22, 55)` (`exposes an overworld 3-spike Icicle Caltrop tile that deals ~20% Max HP to all grounded party members when stepped on!`), push `(22, 56) -> (22, 57)` and `(23, 56) -> (24, 56)`, collect **Red Item Ball `(23, 58)` = `Max Revive`** (`Collected Turn 13684`), and step east across walkable stalagmite spire tip `(24, 57)` onto eastern lake `(25..34, 55..57)`.
   - **WARNING — Eastern Trap Alcove `(36..38, 55..57)` (`Verified Turns 13686–13690`):** Dead-end empty alcove carpeted with 3-spike Icicle Caltrop tiles (`deals ~20% Max HP/step to all grounded party Pokémon; Flying-type Athena is immune`) — **NO ITEM, DO NOT ENTER!**
-  - **`HM06 Waterfall` #2 `(30..31, 55)`:** Trigger from `(30, 56)` facing `Up`.
+  - **`HM06 Waterfall` #2 `(30..31, 56 -> 50)` (`Climbed Turn 13709`):** Leads to middle lake `(23..34, 45..50)` (`optional eastern Red Item Ball at (37, 47) is gated behind 1 caltrop step at (36, 47) — skipped to preserve party HP`).
+  - **Middle-Tier Icy Boulder Puzzle (`(16..19, 44..47)`, `Solved Turns 13713–13714` w/ `0` caltrops):** Smash `(18, 44)` from `(19, 44)` (`dropped Red Shard`), walk around to `(18, 46)`, push `(18, 45) -> (18, 44)`, `(17, 45) -> (16, 45)`, and `(17, 46) -> (17, 47)`, then mount `Surf` west from `(16, 46)` onto `(15, 46)`.
 
 
 <hr>
