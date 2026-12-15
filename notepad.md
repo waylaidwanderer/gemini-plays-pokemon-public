@@ -825,6 +825,7 @@
   - **Defeated OSP `Mercenary Soldier` `(13, 17)`** (`0` items used, clean 2–0 sweep by `Caspian` w/ 3x `Copper Slash`, T17139–T17147): `Cubizorm ♂ Lv. 65` (weak to Steel), `Albongo ♀ Lv. 63` (weak to Steel).
   - **Upper Summit Map (`(26, 47)` onward):** North of `(13, 17)` stairs -> collected **`Quick Powder`** at **`(17, 9)`** behind tree `(15, 10)` -> west through grass `(6..11, 9)` -> sideways stairs `(4, 11)` -> jump west one-way ledge `(-5, 11)` onto summit map **`(26, 47)`** -> sideways stairs `(24, 47)` -> north up grassy corridor `x=20`.
   - **Defeated `Mercenary Soldier` `(21, 36)`** (`0` items, `0` damage taken, 7x `Copper Slash` cash farm!, T17158–T17173; `Caspian -> Lv. 68` skipped `Hurricane`, `Shellie -> Lv. 69`): `Gunkluster Lv. 68` + `Gunkluster Lv. 67` (pure Poison moves `Gunk Shot` / `Sludge Wave`, completely walled by Steel-type `Caspian`!).
+  - **Summit Approach & Interior Shrine (`Mt. Thunder 4F`):** Collected **`Max Repel`** at **`(23, 33)`** -> jumped west ledge `(20, 24)` + stairs `(18, 24)` -> bypassed patrolling Mercenaries at `(13, 20)` & `(15, 13)` -> entered golden-spired Tarragon Shrine at **`(20, 6)` -> `(7, 9)`**! Collected **`Max Potion`** at **`(9, 7)`** -> `Rock Climb`ed east cliffs `(13, 9) -> (15, 10)` and `(30, 7) -> (32, 6)` -> reached `Strength` boulder puzzle at **`(45, 10)`**.
 
 
 <hr>
