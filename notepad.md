@@ -823,6 +823,8 @@
   - **Items & Easter Eggs:** Collected **`Full Heal`** at **`(53, 17)`** (T17115). Found frozen **Payphone** at **`(32, 9)`** (`₽50` to call Mom & Big Bro — EarthBound/Celeste reflection easter egg, *"It's been over 11 months since you left Chamomile."*).
   - **Navigation Route:** South from `(57, 11)` -> `(53, 18)` -> `(48, 20)` -> climb sideways stairs `(44, 20) -> (42, 18)` -> west across snowy grass along `y=19` -> **jump west-facing one-way ledge at `(29, 19)`** -> `(28, 19)` -> descend sideways stairs `(25, 20) -> (24, 21)` -> west across snowy clearing to north stone stairs at **`(12..13, 17)`**. *(Note: `(28, 10..13)` is an east-facing one-way return shortcut back to the payphone; `(29..34, 14)` is a solid snow cliff rim.)*
   - **Defeated OSP `Mercenary Soldier` `(13, 17)`** (`0` items used, clean 2–0 sweep by `Caspian` w/ 3x `Copper Slash`, T17139–T17147): `Cubizorm ♂ Lv. 65` (weak to Steel), `Albongo ♀ Lv. 63` (weak to Steel).
+  - **Upper Summit Map (`(26, 47)` onward):** North of `(13, 17)` stairs -> collected **`Quick Powder`** at **`(17, 9)`** behind tree `(15, 10)` -> west through grass `(6..11, 9)` -> sideways stairs `(4, 11)` -> jump west one-way ledge `(-5, 11)` onto summit map **`(26, 47)`** -> sideways stairs `(24, 47)` -> north up grassy corridor `x=20`.
+  - **Defeated `Mercenary Soldier` `(21, 36)`** (`0` items, `0` damage taken, 7x `Copper Slash` cash farm!, T17158–T17173; `Caspian -> Lv. 68` skipped `Hurricane`, `Shellie -> Lv. 69`): `Gunkluster Lv. 68` + `Gunkluster Lv. 67` (pure Poison moves `Gunk Shot` / `Sludge Wave`, completely walled by Steel-type `Caspian`!).
 
 
 <hr>
