@@ -2080,6 +2080,9 @@
     - **`Totem Boss Venggal` ♀ `Lv70`** (`Ghost / Fighting` or `Ghost / Flying` floating bat-eared lynx martial-arts Fakemon, Totem Aura: **`+2 Speed`** [verified Turn 13951 Frame #14!]; observed moves: **`Poltergeist`** [110 BP Physical Ghost — **FAILS FOR `0` DAMAGE IF TARGET HOLDS NO ITEM!**], **`Hex`** [65 BP Special Ghost — `66` dmg to `Limulus`], **`Crisis Claw`** [non-contact move `2x` super-effective vs `Water / Fighting` — `141` dmg to `Seraph`, `~130` dmg at `2x` to `230-Def Limulus`]).
     - **Verified Hard-Counter (`Turns 13950–13955`):** Unequipping held items (`Item -> Take`) on `Seraph`, `Athena`, & `Limulus` completely locks `Venggal` out of `110 BP Poltergeist`, letting `210/210 HP Seraph` survive Turn-1 `Crisis Claw` (`69/210 HP` -> `Blaze`!), land Turn-1 `Glare` (`+2 Spe * 0.25x PAR = 0.5x Spe`), outspeed on Turn 2 for `88%` HP `Blaze Fiery Dance`, and let `183-Spe Electra` finish cleanly with `100%`-Acc `Discharge`.
   - **Bonus `Rock Smash` Drops (`Verified Turn 13942`):** Ice Cavern `(18, 44)` can also drop **`Steel Gem`** (`Battle Items`), and `(23, 26)` can drop **`Blue Shard`** (`Items`).
+  - **Eastern Exit Corridor (`x = 34..50+, y = 16..40`):**
+    - **Red Item Ball `(50, 19)`:** **`Max Elixir`** (`Collected Turn 13968`).
+    - Main path turns south through `(37, 20..36)` (`with shortcut stairs `(30..31, 31..33)` back to Eastern River Basin`) and descends diagonal stairs `(41..42, 36..38)` to `(43, 38)`.
 
 
 <hr>
