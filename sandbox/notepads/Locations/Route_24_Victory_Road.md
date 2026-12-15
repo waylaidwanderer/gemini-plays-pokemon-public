@@ -83,3 +83,8 @@
     - **East Diagonal Staircase Down `(47, 30) -> (50, 33)`:** Leads north past broken fences `(50..59, 24..29)` to the **Eastern River Lake (`x = 60..66, y = 23..36`)** (`contains HM07 Dive trench at (62..64, 31..33)` and northern shore strip `(50..59, 23)` holding **Red Item Ball `(50, 23)` = `Dive Ball`**, `Collected Turn 13660`):
       - **`HM06 Waterfall` #1 `(62..63, 24 -> 14)`:** Climbs to upper lake `(57..65, 5..14)` -> upper northern plateau `(26..57, 6..10)` -> **Cave Archway Door `(46, 5)`** (`note: on Turn 13639 we stopped at (46, 6) 1 tile short of stepping Up into (46, 5)!`) & stairs `(27..28, 10..13)` -> **Red Item Ball `(25, 14)` = `HP Up`** (`Collected Turn 13644`).
       - **East Lake Diagonal Staircase `(66, 28) -> (69, 26)`:** Leads to a **one-way WESTWARD return ledge `(70, 26..28)`** (`x = 71 -> x = 69`, blocked going east — shortcut back from the eastern half of Victory Ruin!).
+
+### Victory Ruin — Icy Crystal Sub-Cavern (`Entry: 1F (46, 5) <-> Ice Cavern (10, 52)`, `Entered Turn 13662`)
+- **Totem Boss Ambush (`(18, 55)`, `Triggered Turn 13666`, `DEFEATED FIRST TRY Turn 13673` w/ `0` Bag items & `0` faints, `1,724` EXP — `Psyche` -> `Lv72`!):**
+  - **`Totem Boss Rockem` `Lv71`** (Genderless `Ice / Rock` snowman/boxing golem Fakemon, Ability: **`Mold Breaker`**, Speed `89..138`, Totem Aura: **`+2 Attack` & `+2 Sp. Atk`**; no super-effective move vs `Water / Fighting` per `Anticipation`; observed moves: `Stone Edge`, `Ice Hammer`).
+- **Southern Icy Boulder Puzzle (`(21..24, 55..58)`):** Guards Red Item Ball `(23, 58)` and eastern lake `(25+, 55..57)`.

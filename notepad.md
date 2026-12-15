@@ -2038,6 +2038,11 @@
       - **`HM06 Waterfall` #1 `(62..63, 24 -> 14)`:** Climbs to upper lake `(57..65, 5..14)` -> upper northern plateau `(26..57, 6..10)` -> **Cave Archway Door `(46, 5)`** (`note: on Turn 13639 we stopped at (46, 6) 1 tile short of stepping Up into (46, 5)!`) & stairs `(27..28, 10..13)` -> **Red Item Ball `(25, 14)` = `HP Up`** (`Collected Turn 13644`).
       - **East Lake Diagonal Staircase `(66, 28) -> (69, 26)`:** Leads to a **one-way WESTWARD return ledge `(70, 26..28)`** (`x = 71 -> x = 69`, blocked going east — shortcut back from the eastern half of Victory Ruin!).
 
+### Victory Ruin — Icy Crystal Sub-Cavern (`Entry: 1F (46, 5) <-> Ice Cavern (10, 52)`, `Entered Turn 13662`)
+- **Totem Boss Ambush (`(18, 55)`, `Triggered Turn 13666`, `DEFEATED FIRST TRY Turn 13673` w/ `0` Bag items & `0` faints, `1,724` EXP — `Psyche` -> `Lv72`!):**
+  - **`Totem Boss Rockem` `Lv71`** (Genderless `Ice / Rock` snowman/boxing golem Fakemon, Ability: **`Mold Breaker`**, Speed `89..138`, Totem Aura: **`+2 Attack` & `+2 Sp. Atk`**; no super-effective move vs `Water / Fighting` per `Anticipation`; observed moves: `Stone Edge`, `Ice Hammer`).
+- **Southern Icy Boulder Puzzle (`(21..24, 55..58)`):** Guards Red Item Ball `(23, 58)` and eastern lake `(25+, 55..57)`.
+
 
 <hr>
 
@@ -2550,7 +2555,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv71 `Serenight`, Verified Turn 13328 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 200/200 | Atk 90 | Def 131 | SpA 181 | SpD 129 | Spe 139
+- **Stats (Lv72 `Serenight`, Verified Turn 13675 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 203/203 | Atk 91 | Def 133 | SpA 184 | SpD 131 | Spe 141
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)
