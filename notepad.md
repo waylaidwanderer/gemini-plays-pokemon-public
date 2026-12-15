@@ -1975,10 +1975,14 @@
     2. Drew's #1: `Acolith` ♀ `Lv63` (`Flying / Ground`, `Unnerve`; `Earth Power`; `1,530` EXP)
     3. Hana's #2: `Whiplace` ♂ `Lv65` (`Grass / Poison`, `Unnerve`; `Spiky Shield`, OHKO'd by `Seraph`'s `Blaze` `Fiery Dance`; `1,532` EXP)
     4. Drew's #2: `Jolet` ♀ `Lv64` (`Electric`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,417` EXP)
-  - **`Clown Levity` `(33, 27)`** (`stationary at eastern cliff edge`, `DEFEATED Turn 13335` w/ `0` Bag items & `0` faints, `3 Pokémon` — `Psyche` -> `Lv71`, `Athena` -> `Lv71`, `Limulus` -> `Lv70`!):
+  - **`Clown Levity` `(33, 27)`** (`stationary at eastern cliff edge, infinitely rematchable`, `DEFEATED Turn 13335` w/ `0` Bag items & `0` faints, `+¥1,512`, `3 Pokémon` — `Psyche` -> `Lv71`, `Athena` -> `Lv71`, `Limulus` -> `Lv70`!):
     1. `Whimsicott` ♀ `Lv62` (`Grass / Fairy`, `>137 Spe`; `Hurricane`; `1,488` EXP)
     2. `Balonceo` ♀ `Lv63` (`Fighting / Fairy`, `<193 Spe`; **`Mat Block`** [has positive priority on Turn 1 in Monomyth, `Verified Turn 13329 vs 13330`!]; `1,692` EXP)
     3. `Clefairy` ♀ `Lv64` (`Fairy`; `1,033` EXP)
+  - **`Veteran Isabelle` `(25, 33)`** (`4-way spinner`, `DEFEATED Turn 13356` w/ `0` Bag items, `3 Pokémon`):
+    1. `Cinccino` ♂ `Lv63` (`Normal`; `Fake Out` / `Sucker Punch`, `Hyper Voice`; `1,485` EXP)
+    2. `Thatchoof` ♀ `Lv62` (`Ice / Ground`; OHKO'd by `Limulus`'s `Close Combat`; `1,727` EXP)
+    3. `Mismagius` ♀ `Lv64` (`Ghost`; `Power Gem`, `Phantom Force`, `MysticalFire`)
 
 
 <hr>
