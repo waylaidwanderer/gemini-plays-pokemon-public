@@ -48,6 +48,7 @@
 - [Route 21, Camp Tarragon, & Route 22](Locations/Route_21_Camp_Tarragon.md) — Snowy mountain highway west of Upper Wood Avens leading to Camp Tarragon and Route 22.
 - [Mt. Thunder](Locations/Mt_Thunder.md) — Sacred storm-peak dungeon north of Route 22 leading to Peak of Kings and Route 23 / Fort Elderflower.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
+- [Route 24, Victory Road, & Ironbark Plateau](Locations/Route_24_Victory_Road.md) — Northeastern coastal highway & waterfall ruins leading from Barbed Cave to the Athanto Pokémon League.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -1945,6 +1946,18 @@
   - Subtle horizontal cyan snow-bevel lines (e.g., `(18..22, 44/45)` and `(25..27, 41/42)`) mark solid elevation step differences between adjacent snow terraces; route around them via diagonal staircases (`(15, 54)` climbing east, `(15..16, 39..40)` descending southeast, `(23..24, 35..34)` climbing northeast, `(23..22, 27..28)` descending southwest, then **straight up the central staircase `(18..19, 26 -> 15)`** without needing the western `Mordecai` loop!).
   - **Empty Apricore Wall Socket `(16, 20)` (`Verified Turn 11073`):** `"There's a small indent in the wall."`
   - **Summit `Pocozuna` Sumo Ring `(18..20, 9..14)` (`Triggered at (18..19, 14) Turns 11074 & 11186`, `DEFEATED FIRST TRY w/ 0 Items Turn 11209`):** Guarded by **`Pocozuna`** (giant sumo-bear/tanuki footsoldier of `Mt. Thunder`). Stepping onto `y = 14` without the **`Thunder Drum`** causes `Pocozuna` to shove Iris out of the ring and triggers an automatic rescue to **`Camp Tarragon`'s Great Longhouse `(6, 6)`**. Returning with the **`Thunder Drum`** starts **`"The Boss Pocozuna approaches..."`** (**Totem Boss `Pocozuna` ♂ `Lv64`**, `>118 Spe` w/ `+2 Atk` + Speed/bulk Totem Aura, held **`Fighting Gem`**, **`1x` neutral to `Flying`** [`Air Slash`], battle prompts `"Hakkeyoi!"` / `"Pocozuna is fighting like a Yokozuna."` / `"Pocozuna tucks its mawashi back."` / `"Pocozuna is losing its nerve!"`; verified moves: `Knock Off`, `Vital Throw`; defeated first try w/ `0` Bag items via `Lv60 Athena`'s `3x FeatherDance` + `2x Roost` + `8x Air Slash`, after which Iris tosses `Pocozuna` out of the dohyo and `Pocozuna` bows its head in respect, unlocking the **`Mt. Thunder`** cave entrance at `(18, 6)`!).
+
+
+<hr>
+
+<h1><code>Locations/Route_24_Victory_Road</code></h1>
+
+# Route 24, Victory Road, & Ironbark Plateau (Athanto Pokémon League)
+
+## Route 24 (`West Cave Entry: (7, 28) <-> Barbed Cave 1F (25, 11)`, `Entered Turn 13249`)
+- **Environment:** Clear snowy alpine coastline (`zero snowfall particle settle delay!`).
+- **Entry Point `(7, 29)`:** Emerges directly outside cave mouth `(7, 28)` (`connected to excavated eastern tunnel Barbed Cave 1F (25, 11)`).
+- **Signpost `(9, 29)`:** *(Checking Turn 13250)*
 
 
 <hr>
