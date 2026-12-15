@@ -2019,6 +2019,7 @@
 
 ## Route 26 (`South Sea Entry: (25, 35)`, `Entered Turn 13555`)
 - **Southern Shore Landing:** Disembark at `(23, 23)`.
+- **Eastern Snowy Plateau (`Turns 13560–13566`):** Climb stairs at `(26, 20..21)` and walk straight east along dry snow row `y = 19` (`(27..57, 19)`, bypassing the slippery ice patches on `y = 20..22`) to reach the **Cave Entrance `(57, 18)`** & **Signpost `(58, 19)`**.
 
 
 <hr>
