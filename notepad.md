@@ -2083,6 +2083,11 @@
   - **Eastern Exit Corridor (`x = 34..50+, y = 16..40`):**
     - **Red Item Ball `(50, 19)`:** **`Max Elixir`** (`Collected Turn 13968`).
     - Main path turns south through `(37, 20..36)` (`with shortcut stairs `(30..31, 31..33)` back to Eastern River Basin`) and descends diagonal stairs `(41..42, 36..38)` to `(43, 38)`.
+    - **Totem Boss Ambush #5 (`(46, 38)`, `Scouted Turns 13972–14010`):**
+      - **`Totem Boss Baskoil` ♀ `Lv72`** (Basking-shark + electric-coil Fakemon, Ability: **`Soundproof`** [`Verified Turn 13985 Frame #16`: completely blocks `Bug Buzz`!], massive boss HP pool [`~1,200` HP], Totem Aura: **`+1 Speed`, `+3 Defense`, `+3 Sp. Atk`, `+0 Sp. Def`** [`Verified Turn 13973`]).
+      - **Exact Speed Tier (`Verified Turns 13982, 13985, 13990, & 14005`):** **`123..140` Speed** at `+1 Speed`! **OUTSPED by `141-Spe Psyche`, `183-Spe Electra`, & `196-Spe Seraph`**, and faster than `122-Spe Athena`!
+      - **Verified Moveset:** **`Thunderbolt`** (`90 BP Special Electric` — `~186` dmg vs `131 SpD` at `+0 SpD`, `93–103` dmg at `+2 SpD`), **`Ice Beam`** (`90 BP Special Ice` — `87` dmg at `0.5x` vs `137-SpD Limulus`, `92` dmg at `0.5x` vs `148-SpD Seraph`), **`Dive`** (`80 BP Physical Water` at `+0 Atk` — `59` dmg vs `133-Def Psyche`), and a `0`-damage Round-1 status debuff (`used when facing 210/210 HP Seraph`).
+      - **100% Hard-Counter Plan:** Stock **`Full Restores`** (`heals 100% HP + cures PAR in 1 action!`), lead **`Focus Sash` `196-Spe Seraph`** for `1–2x Acid Spray` (`-2 / -4 Sp. Def`), then send in **`141-Spe Psyche`** (`outspeeds `+1 Spe Baskoil`!) for `100%`-Acc **`Spore` -> `Quiver Dance` (`+2/+3/+4`) -> non-sound `Pollen Puff`** sweep (`using 1x Full Restore if Thunderbolt ever inflicts 10% PAR`).
 
 
 <hr>
