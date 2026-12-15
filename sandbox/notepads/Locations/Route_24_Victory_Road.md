@@ -87,4 +87,7 @@
 ### Victory Ruin — Icy Crystal Sub-Cavern (`Entry: 1F (46, 5) <-> Ice Cavern (10, 52)`, `Entered Turn 13662`)
 - **Totem Boss Ambush (`(18, 55)`, `Triggered Turn 13666`, `DEFEATED FIRST TRY Turn 13673` w/ `0` Bag items & `0` faints, `1,724` EXP — `Psyche` -> `Lv72`!):**
   - **`Totem Boss Rockem` `Lv71`** (Genderless `Ice / Rock` snowman/boxing golem Fakemon, Ability: **`Mold Breaker`**, Speed `89..138`, Totem Aura: **`+2 Attack` & `+2 Sp. Atk`**; no super-effective move vs `Water / Fighting` per `Anticipation`; observed moves: `Stone Edge`, `Ice Hammer`).
-- **Southern Icy Boulder Puzzle (`(21..24, 55..58)`):** Guards Red Item Ball `(23, 58)` and eastern lake `(25+, 55..57)`.
+- **Southern Icy Boulder Puzzle (`(21..24, 55..58)`, `Solved Turns 13677–13684`):**
+  - Smash icy rock `(22, 55)` (`exposes an overworld 3-spike Icicle Caltrop tile that deals ~20% Max HP to all grounded party members when stepped on!`), push `(22, 56) -> (22, 57)` and `(23, 56) -> (24, 56)`, collect **Red Item Ball `(23, 58)` = `Max Revive`** (`Collected Turn 13684`), and step east across walkable stalagmite spire tip `(24, 57)` onto eastern lake `(25..34, 55..57)`.
+  - **WARNING — Eastern Trap Alcove `(36..38, 55..57)` (`Verified Turns 13686–13690`):** Dead-end empty alcove carpeted with 3-spike Icicle Caltrop tiles (`deals ~20% Max HP/step to all grounded party Pokémon; Flying-type Athena is immune`) — **NO ITEM, DO NOT ENTER!**
+  - **`HM06 Waterfall` #2 `(30..31, 55)`:** Trigger from `(30, 56)` facing `Up`.
