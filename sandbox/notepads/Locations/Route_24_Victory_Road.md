@@ -6,7 +6,12 @@
 - **Signpost `(9, 29)` (`Verified Turns 13250–13252`):** `"- Route 24 to 26 - / The Cliff of Journey's End"` -> `"WARNING: Strong currents are beyond sea Route 25. Your Pokémon CANNOT outswim the current, no matter how strong it is. For Trainers' safety, do not travel beyond Route 25's waters."` (`Hoenn-style one-way ocean current puzzle ahead on Route 25!`)
 - **Level Cap (`Verified Turns 13258 & 13261`):** **`Lv70` Peak of Kings soft cap is OFFICIALLY LIFTED** (`"Everybody got their fair share!"` with three `Lv70` Pokémon conscious; **`Seraph` -> `Lv71`** & learned **`Fiery Dance`** [80 BP / 100% Acc / 10 PP Special Fire, 50% `+1 Sp. Atk`] over `Flamethrower`!).
 - **Trainers (`Route 24`):**
-  - **`Veteran Harris` `(15, 31)`** (`4-way spinner`, `DEFEATED Turn 13268` w/ `0` Bag items & `0` faints, `3 Pokémon`):
+  - **`Veteran Harris` `(15, 31)`** (`4-way spinner`, `DEFEATED Turn 13268` w/ `0` Bag items & `0` faints, `+¥2,480`, `3 Pokémon`):
     1. `Chandelure` ♂ `Lv60` (`Ghost / Fire` blue-flame sprite; `Shadow Ball`, accuracy<100 Fire/status move; `1,800` EXP)
     2. `Swoobat` ♀ `Lv63` (`Psychic / Flying`, `<178 Spe`; `Flatter`; `1,341` EXP)
     3. `Ursaring` ♀ `Lv62` (`Normal`; `Thrash`; `1,550` EXP)
+  - **`Ace Trainer Drew & Ace Trainer Hana` `(19, 27) & (21, 27)`** (`Double Battle ambush at (20, 27)`, `DEFEATED Turn 13299` w/ `0` Bag items & `0` faints, **`+¥6,192`**, `4 Pokémon` — `Electra` & `Demeter` both grew to `Lv70`!):
+    1. Hana's #1: `Pineova` ♂ `Lv63` (`Rock / Dark` or `Rock / Psychic` — resists Fire & Poison, `2x` weak to Bug; `Dazz. Gleam`)
+    2. Drew's #1: `Acolith` ♀ `Lv63` (`Flying / Ground`, `Unnerve`; `Earth Power`; `1,530` EXP)
+    3. Hana's #2: `Whiplace` ♂ `Lv65` (`Grass / Poison`, `Unnerve`; `Spiky Shield`, OHKO'd by `Seraph`'s `Blaze` `Fiery Dance`; `1,532` EXP)
+    4. Drew's #2: `Jolet` ♀ `Lv64` (`Electric`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,417` EXP)
