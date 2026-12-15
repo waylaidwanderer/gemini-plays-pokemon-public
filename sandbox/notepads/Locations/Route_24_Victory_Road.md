@@ -30,5 +30,10 @@
     2. `Thatchoof` ♀ `Lv62` (`Ice / Ground`; OHKO'd by `Limulus`'s `Close Combat`; `1,727` EXP)
     3. `Mismagius` ♀ `Lv64` (`Ghost`; `Power Gem`, `Phantom Force`, `MysticalFire`)
 - **Eastern Cliff Staircase (`(34, 29..30)` -> `(44, 38)`) & `Don Luciano` Shoreline Boss Battle (`(49, 39) / (53, 39)`, `Triggered Turn 13362–13367`):**
-  - Stepping onto the coastal beach at the base of `"The Cliff of Journey's End"` triggers a mandatory **`6v6` Boss Battle against Former Elite Four `Don Luciano`**:
-    - Revealed Pokémon so far: `Sharpedo` ♂ `Lv66` (`Water / Dark`, `<180 Spe`, no `Speed Boost`; `Watercolor`, `Ice Fang` [KO'd]), `Gliscor` ♀ `Lv67` (`Ground / Flying`, `Hyper Cutter`, `Flying Gem` [consumed Turn 13372], `Stealth Rock`, `Acrobatics` [KO'd]), `Monstria` ♀ `Lv68` (`Poison / Dragon` Medusa Gorgon Fakemon, `<139 Spe` [`<=87 Spe` at `-1 Spe`], `Shed Skin`, `White Herb`, `Draco Meteor`, `Venoshock`, `Poison Gas` [KO'd; `2,010` EXP]), `Drawhide` ♂ `Lv70` (`Dark / ...` Poker Card-Suit Alligator Fakemon, `-1 Spe` is `99..121 Spe`, no `Defiant`/`Moxie`; `Jaw Lock`, confusion move, + move triggering `Limulus`'s `Anticipation`).
+  - Stepping onto the coastal beach at the base of `"The Cliff of Journey's End"` triggers a mandatory **`6v6` Boss Battle against Former Elite Four `Don Luciano`** (`DEFEATED FIRST TRY Turn 13436!`):
+    1. `Sharpedo` ♂ `Lv66` (`Water / Dark`, `<180 Spe`, no `Speed Boost`; `Watercolor`, `Ice Fang`; `1,518` EXP)
+    2. `Gliscor` ♀ `Lv67` (`Ground / Flying`, `Hyper Cutter`, `Flying Gem`, `Stealth Rock`, `Acrobatics`; `1,713` EXP)
+    3. `Monstria` ♀ `Lv68` (`Poison / Dragon` Medusa Gorgon Fakemon, `<139 Spe` [`<=87 Spe` at `-1 Spe`], `Shed Skin`, `White Herb`, `Draco Meteor`, `Venoshock`, `Poison Gas`; `2,010` EXP)
+    4. `Drawhide` ♂ `Lv70` (`Dark / Fairy` Poker Card-Suit Alligator Fakemon, `-1 Spe` is `99..121 Spe`, `Red Card`, `Jaw Lock`, confusion move, + Fairy move; `2,010` EXP)
+    5. `Dusknoir` ♂ `Lv68` (`Ghost`; `Soul Rend`; `2,292` EXP)
+    6. `Girafarig` ♂ `Lv67` (Spaceworld '97 twin-headed evolved form of `Twinz`; OHKO'd from `100%` HP by `+2 Seraph`'s `Fiery Dance`!)
