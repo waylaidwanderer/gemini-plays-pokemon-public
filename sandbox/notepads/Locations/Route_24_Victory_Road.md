@@ -105,4 +105,6 @@
 - **Tier 4 — Lower Ruin Basin (`y = 67..72+`):**
   - Calm pool `(9..18, 67..71)` & south bank `(8..18, 72)` fronting an eastern wooden barricade choke-point `(19..21, 69)`.
   - **Wild Encounters (`Lower Ruin Basin`):**
-    - `Gastrodon` ♀ `Lv63` (emerald-and-amethyst Athanto variant; **WARNING: carries `Memento`**, so throw `Ultra Ball` immediately after Turn-1 `Spore` rather than stalling past Sleep Turn 3!; `1,494` EXP).
+    - `Gastrodon` ♀ `Lv63` (`dry floor`, emerald-and-amethyst Athanto variant; **WARNING: carries `Memento`**, so throw `Ultra Ball` immediately after Turn-1 `Spore` rather than stalling past Sleep Turn 3!; `1,494` EXP).
+    - `Boldore` ♀ `Lv62–65` (`dry floor`, standard red-crystal variant; `1,272` EXP).
+    - `Hirameken` ♀ `Lv65` (`Surf`, `>141 Spe`; **WARNING: carries `Final Gambit`**, dealing fixed damage equal to its current HP and fainting itself — **DO NOT** stall/farm wild `Hirameken` for `Leech Seed` healing!).
