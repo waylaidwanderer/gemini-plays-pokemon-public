@@ -2013,6 +2013,8 @@
   5. From `(24, 37)`, follow the hidden westward calm wraparound tunnel:
      `(24, 37) -> (24, 39) -> (18, 39) -> (18, 41) -> (14, 41) -> (14, 43) -> (8, 43) -> (8, 42)`, then step `Up` onto **`(8, 41)`** (`>>>` East / `^^^` North chain) -> launches to northern calm basin **`(27, 34)`** (`around 2nd HM07 Dive trench (17..21, 32..33)`).
   6. From `(27, 34)`, surf `(27, 32) -> (22, 32) -> (22, 31) -> (15, 31) -> (15, 34) -> (8, 34) -> (10, 34)`, step `Up` onto **`(10, 33)`** (`^^^` North elevator) -> lands at **`(10, 27)`**, and disembark `Up` x3 onto the **snowy northern shore of `Route 26` at `(10, 24)`** (`Completed Turn 13541!`).
+- **Northern Snowy Island (`Route 26`, `x = 9..22+, y = 1..24`):**
+  - **Red Item Ball `(13, 5)`:** `Max Repel` (`Collected Turn 13547`).
 
 
 <hr>
