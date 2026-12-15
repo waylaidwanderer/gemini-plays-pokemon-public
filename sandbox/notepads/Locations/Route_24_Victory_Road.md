@@ -9,6 +9,8 @@
   - **`Rest`:** Free full `6/6` HP/PP/status heal!
   - **`Holistics` Shop:** `Energy Powder ¥900` (60 HP), `Energy Root ¥1700`, `Heal Powder ¥1000`, `Mental Herb ¥100`, `White Herb ¥100`, `Power Herb ¥200`, `Stick ¥200`, `Kelpsy / Qualot / Rabuta Berry ¥500`.
   - **`Advice`:** Explains `"Old '24"` was historically the final training stretch before heading east to the Athanto League, with old ruins, turbulent waters, and frozen wastes past the shoreline.
+- **Secret Northern Cove (`Cut` Bush at `(20, 23)` -> `Surf` North at `(20, 20)`, `Verified Turns 13312–13315`):**
+  - **Claw-Marked Lure Boulder `(19..20, 16)` (inspected from `(20, 18)`):** `"This boulder in the water is covered in claw marks, as if something's been feeding here. If you had treats for Pokémon, maybe you could use them as a lure, here."` (`Special Legendary/Event encounter spot requiring specific Pokémon Treats!`).
 - **Trainers (`Route 24`):**
   - **`Veteran Harris` `(15, 31)`** (`4-way spinner`, `DEFEATED Turn 13268` w/ `0` Bag items & `0` faints, `+¥2,480`, `3 Pokémon`):
     1. `Chandelure` ♂ `Lv60` (`Ghost / Fire` blue-flame sprite; `Shadow Ball`, accuracy<100 Fire/status move; `1,800` EXP)
