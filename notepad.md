@@ -602,6 +602,9 @@
    - Met **Willow** watching red-haired twins **Hem** (Mayor, pink jacket) and **Locke** (dark blue jacket), **co-Gym Leaders #8** of Fort Elderflower.
    - **Locke** stormed off west to get dinner at the **Tavern** (`"Can you do me a favor and not follow me?"`).
    - **Hem** confirmed **`HM Rock Climb`** is likely recorded in the **Elderflower Archives `(30, 17)`**, and **both Archives access & Gym Battle #8 require Locke**. Hem left `"just outside of town"` to study a non-native Pokémon; **Willow** headed to the **Tavern** to confront Locke!
+4. **Tavern Dinner Cutscene (`(11, 8)` -> `(16, 5)`, T16623–T16643):**
+   - Ate Battered Baskoil & beans with **Willow**; **Locke** arrived and opened up in tears: Athanto's League is dysfunctional (Champion hasn't even sent a letter in years), cities are isolated without roads/infrastructure, and Locke feels trapped typing into his dad's computer while unable to tell Hem how he feels.
+   - **Willow** told Astra to **find Hem `"just outside of town"`** so they can get Hem & Locke into the same room for some family therapy!
 4. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
    - Mother in `(27, 54)` asks to rescue her daughter from biker **Rahul**; exiting triggers a chase to South Gate where a fleeing biker drops **`[OLD BAY ISLAND FERRY] One-way trip from the Mandrake dock`**!
 
