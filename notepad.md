@@ -2007,7 +2007,9 @@
 - **Verified Ocean Current Routing (`Turns 13483–13489+`):**
   1. Step `Up` onto **`(0, 67)`** -> lands in `3x3` calm pocket **`(15, 60)`** (`(15..17, 60..62)`; note `(18, 62)` is `<<<` West pushing back onto `(17, 62)`).
   2. From `(15, 60)`, surf to `(16, 60)` and step `Up` onto **`(16, 59)`** (`^^^` North) -> lands in calm **`HM07 Dive` trench cove `(22, 52)`** (`Dive spot at (21..23, 49..51)`).
-  3. Surf north across calm Dive cove to `(22, 48)` (`note: right lane (23, 47) is a trap into x=26 vvv South!`) and step `Up` onto middle lane **`(22, 47)`** (`^^^` North) -> lands at **`(8, 46)`**, connecting directly into calm channel `(8..16, 45) -> (16, 44)`.
+  3. Surf north across calm Dive cove to `(22, 48)` (`note: right lane (23, 47) is a trap into x=26 vvv South!`) and step `Up` onto middle lane **`(22, 47)`** (`^^^` North) -> lands at **`(8, 46)`**.
+  4. From `(8, 46)`, follow the calm-water labyrinth (`always verify diagonal \ diamond-chain mesh on calm tiles — 1 frame of the 8-frame current animation appears flat solid blue without diagonal chains!`):
+     `(8, 46) -> (8, 45) -> (16, 45) -> (16, 43) -> (20, 43) -> (20, 41) -> (26, 41) -> (26, 37) -> (25, 37) -> (25, 35)` (`note: (17, 43) has stationary current graphics with calm passable behavior, whereas (24, 36) is a >>> East rejection current back to (14, 79) -> (10, 78) <<< -> (0, 78)`).
 
 
 <hr>
