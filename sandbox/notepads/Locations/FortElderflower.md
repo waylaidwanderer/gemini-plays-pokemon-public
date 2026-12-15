@@ -26,7 +26,12 @@
    - Flew back to `Fort Elderflower (40, 48)` -> entered Tavern -> Guard burst in warning **Hem is in trouble** -> exited Tavern into **Multi Battle alongside `PKMN Trainer Willow`** (`Scrafty ♀ Lv. 67`, `Druddigon ♀ Lv. 66`, `Acolith ♂ Lv. 66`) vs **`Boss Gallagore ♂ Lv. 67`** (`+3 Defense` aura, massive Boss HP pool, Steel-type — resists Dragon, weak to Ground & Fire, knows `Iron Head`, `Megahorn`, `Chip Away`) & **`Joustorn ♀ Lv. 67`** (weak to Fighting, Ground, & Fire; knows `Iron Head`, `Megahorn`).
    - **DEFEATED FIRST TRY (`T16719`, `0 / 4` battle items used!):** `Shellie` chipped `Gallagore` with `Earth Power` before double `Megahorn` fainted her -> `Vulcan` (`Charcoal` `Flamethrower`) outsped & KO'd `Joustorn` (`832 EXP`), then roasted `Boss Gallagore` (`1,962 EXP`) alongside `Druddigon`'s crit `Dragon Claw` + `Rough Skin`!
    - **Reconciliation (`T16721–T16726`):** Willow caught the aura-shattered `Gallagore`; Locke confessed his dream to become a **Pokémon Ranger** to protect Athanto's roads & people; Hem reconciled and invited us to **meet them in the fortress to the North (`Elderflower Archives (30, 17)`)** for **Gym Battle #8** & **`HM Rock Climb`**!
-6. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
+6. **Gym Battle #8 — `Leader Hem & Leader Locke` (`Fort Elderflower Fortress (30, 17)`, `T16763–T16812`):**
+   - **6v6 Solo Double Battle (declined Willow tag-in):**
+     - **Locke (Poison):** `Scolipede ♀ Lv. 66` (`Megahorn`, `Iron Tail`, `Cross Poison`), `Toxicroak ♂ Lv. 67` (`Cross Poison`, `Swagger`), **`Grafilthy ♂ Lv. 66`** (Ace, Poison/Dark, `Dark Pulse`).
+     - **Hem (Poison/Archive):** `Dexcon Lv. 66` (`Life Orb`, `Shadow Bone`, outspeeds `160 Spe`!), `Whiplace ♂ Lv. 67` (Grass, Hem used `Max Potion`), **`Weezing ♂ Lv. 66`** (Ace, `Black Sludge`).
+   - **DEFEATED FIRST TRY WITH `0 / 4` BATTLE ITEMS USED (`T16805` — 8/8 Gyms beaten on 1st try!):** Earned **`Legacy Badge`** (Badge #8 / 8!), **`TM36 Cross Poison`**, **`+₽20,100`** (w/ `Amulet Coin`!), and **`Gym Leader Hem`** PokéNav registration! Unlocked access to the **Elderflower Archives computer in the basement below** for **`HM Rock Climb`**!
+7. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
    - Mother in `(27, 54)` asks to rescue her daughter from biker **Rahul**; exiting triggers a chase to South Gate where a fleeing biker drops **`[OLD BAY ISLAND FERRY] One-way trip from the Mandrake dock`**!
 
 ## Tavern Interior (`(40, 46)` -> single room `x=4..17, y=1..9`, exit `(10..11, 9)`)
