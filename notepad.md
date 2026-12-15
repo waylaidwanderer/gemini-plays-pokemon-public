@@ -611,9 +611,11 @@
 4. **Tavern Dinner Cutscene (`(11, 8)` -> `(16, 5)`, T16623–T16643):**
    - Ate Battered Baskoil & beans with **Willow**; **Locke** arrived and opened up in tears: Athanto's League is dysfunctional (Champion hasn't even sent a letter in years), cities are isolated without roads/infrastructure, and Locke feels trapped typing into his dad's computer while unable to tell Hem how he feels.
    - **Willow** told Astra to **find Hem `"just outside of town"`** so they can get Hem & Locke into the same room for some family therapy!
-5. **Upper `Route 23 (49, 16)` Hem Cutscene & Tavern Rescue (`T16654–T16698`):**
+5. **Upper `Route 23 (49, 16)` Hem Cutscene & Tavern Rescue (`T16654–T16726`):**
    - Found **Hem** at upper `Route 23 (49, 16)` beside the `Rock Climb` cliff; Hem refused to return until Locke listens and climbed down the cliff after the non-native Pokémon.
-   - Flew back to `Fort Elderflower (40, 48)` -> entered Tavern -> Guard burst in warning **Hem is in trouble** -> exited Tavern into **Multi Battle alongside `PKMN Trainer Willow`** vs **`Boss Gallagore ♂ Lv. 67`** (`+3 Defense` aura, Boss HP pool, knows `Iron Head`, weak to Ground) & **`Joustorn ♀ Lv. 67`** (`Iron Head`, weak to Fighting/Ground)!
+   - Flew back to `Fort Elderflower (40, 48)` -> entered Tavern -> Guard burst in warning **Hem is in trouble** -> exited Tavern into **Multi Battle alongside `PKMN Trainer Willow`** (`Scrafty ♀ Lv. 67`, `Druddigon ♀ Lv. 66`, `Acolith ♂ Lv. 66`) vs **`Boss Gallagore ♂ Lv. 67`** (`+3 Defense` aura, massive Boss HP pool, Steel-type — resists Dragon, weak to Ground & Fire, knows `Iron Head`, `Megahorn`, `Chip Away`) & **`Joustorn ♀ Lv. 67`** (weak to Fighting, Ground, & Fire; knows `Iron Head`, `Megahorn`).
+   - **DEFEATED FIRST TRY (`T16719`, `0 / 4` battle items used!):** `Shellie` chipped `Gallagore` with `Earth Power` before double `Megahorn` fainted her -> `Vulcan` (`Charcoal` `Flamethrower`) outsped & KO'd `Joustorn` (`832 EXP`), then roasted `Boss Gallagore` (`1,962 EXP`) alongside `Druddigon`'s crit `Dragon Claw` + `Rough Skin`!
+   - **Reconciliation (`T16721–T16726`):** Willow caught the aura-shattered `Gallagore`; Locke confessed his dream to become a **Pokémon Ranger** to protect Athanto's roads & people; Hem reconciled and invited us to **meet them in the fortress to the North (`Elderflower Archives (30, 17)`)** for **Gym Battle #8** & **`HM Rock Climb`**!
 6. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
    - Mother in `(27, 54)` asks to rescue her daughter from biker **Rahul**; exiting triggers a chase to South Gate where a fleeing biker drops **`[OLD BAY ISLAND FERRY] One-way trip from the Mandrake dock`**!
 
