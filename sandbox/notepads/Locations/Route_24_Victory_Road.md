@@ -5,6 +5,10 @@
 - **Entry Point `(7, 29)`:** Emerges directly outside cave mouth `(7, 28)` (`connected to excavated eastern tunnel Barbed Cave 1F (25, 11)`).
 - **Signpost `(9, 29)` (`Verified Turns 13250–13252`):** `"- Route 24 to 26 - / The Cliff of Journey's End"` -> `"WARNING: Strong currents are beyond sea Route 25. Your Pokémon CANNOT outswim the current, no matter how strong it is. For Trainers' safety, do not travel beyond Route 25's waters."` (`Hoenn-style one-way ocean current puzzle ahead on Route 25!`)
 - **Level Cap (`Verified Turns 13258 & 13261`):** **`Lv70` Peak of Kings soft cap is OFFICIALLY LIFTED** (`"Everybody got their fair share!"` with three `Lv70` Pokémon conscious; **`Seraph` -> `Lv71`** & learned **`Fiery Dance`** [80 BP / 100% Acc / 10 PP Special Fire, 50% `+1 Sp. Atk`] over `Flamethrower`!).
+- **Santana's Rest Camp `(26, 28)` (`Verified Turns 13301–13311`):**
+  - **`Rest`:** Free full `6/6` HP/PP/status heal!
+  - **`Holistics` Shop:** `Energy Powder ¥900` (60 HP), `Energy Root ¥1700`, `Heal Powder ¥1000`, `Mental Herb ¥100`, `White Herb ¥100`, `Power Herb ¥200`, `Stick ¥200`, `Kelpsy / Qualot / Rabuta Berry ¥500`.
+  - **`Advice`:** Explains `"Old '24"` was historically the final training stretch before heading east to the Athanto League, with old ruins, turbulent waters, and frozen wastes past the shoreline.
 - **Trainers (`Route 24`):**
   - **`Veteran Harris` `(15, 31)`** (`4-way spinner`, `DEFEATED Turn 13268` w/ `0` Bag items & `0` faints, `+¥2,480`, `3 Pokémon`):
     1. `Chandelure` ♂ `Lv60` (`Ghost / Fire` blue-flame sprite; `Shadow Ball`, accuracy<100 Fire/status move; `1,800` EXP)
