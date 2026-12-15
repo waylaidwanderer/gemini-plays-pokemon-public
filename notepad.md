@@ -592,8 +592,14 @@
 
 ## Overview & Access
 - Entered from snowy **`Route 23 (71, 42..44)`** by stepping **`Right`** under the sunlit portcullis gateway in the western stone fort wall -> arrives at **`Fort Elderflower (0..2, 47..49)`** (T15973).
+- **Registered Blue Fly Point (verified T16679–T16680):** Lands directly at **`Fort Elderflower (40, 48)`** right outside the Tavern!
 - Walled 3-tier alpine fortress town halfway up `Mt. Thunder`; initially hostile to outsiders until defeating the Tavern entrance bouncers.
-- **Exits:** West Gate `(0, 47..49)` <-> `Route 23 (71, 42..44)`; **South Gate `(32..35, 60..63)`**; **NW Upper Exit `(0, 15..20)`** (via Staircase 1 `(33, 36..32)` -> Staircase 2 `(11, 30..27)` -> NW stairs `(4, 10..14)` -> snowy trailhead & Skier/Ranger NPC west of `x=0`).
+- **Exits:**
+  - **West Gate `(0, 47..49)`** <-> `Route 23 (71, 42..44)`.
+  - **South Gate `(32..35, 60..63)`:** Stairs lead south to a **one-way ledge down onto `Route 20`** (do not jump accidentally!).
+  - **NW Upper Exit `(0, 15..20)`** (via Staircase 1 `(33, 36..32)` -> Staircase 2 `(11, 30..27)` -> NW stairs `(4, 10..14)` [takes 2 presses per stair tile!]) -> **Upper `Route 23 (70, 13)`** minecart rail trail:
+    - **Unexplored Coal Mine Entrance at `Route 23 (54, 7)`** (wild `Koffing Lv. 53`, Rock Smash boulders inside; pop `Max Repel` if exploring later!).
+    - **`Rock Climb` Cliff at `Route 23 (48..49, 16..17)`** (where Hem climbed down after the non-native wild Pokémon!).
 
 ## Story Progression & Events
 1. **Willow Arrival Cutscene (`(7, 47)`, T15974–T15978):** Willow notes Badge #8 must be here and Gym Leader #8 should know how to climb `Mt. Thunder` (`HM Rock Climb`).
@@ -605,7 +611,10 @@
 4. **Tavern Dinner Cutscene (`(11, 8)` -> `(16, 5)`, T16623–T16643):**
    - Ate Battered Baskoil & beans with **Willow**; **Locke** arrived and opened up in tears: Athanto's League is dysfunctional (Champion hasn't even sent a letter in years), cities are isolated without roads/infrastructure, and Locke feels trapped typing into his dad's computer while unable to tell Hem how he feels.
    - **Willow** told Astra to **find Hem `"just outside of town"`** so they can get Hem & Locke into the same room for some family therapy!
-4. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
+5. **Upper `Route 23 (49, 16)` Hem Cutscene & Tavern Rescue (`T16654–T16698`):**
+   - Found **Hem** at upper `Route 23 (49, 16)` beside the `Rock Climb` cliff; Hem refused to return until Locke listens and climbed down the cliff after the non-native Pokémon.
+   - Flew back to `Fort Elderflower (40, 48)` -> entered Tavern -> Guard burst in warning **Hem is in trouble** -> exited Tavern into **Multi Battle alongside `PKMN Trainer Willow`** vs **`Boss Gallagore ♂ Lv. 67`** (`+3 Defense` aura, Boss HP pool, knows `Iron Head`, weak to Ground) & **`Joustorn ♀ Lv. 67`** (`Iron Head`, weak to Fighting/Ground)!
+6. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
    - Mother in `(27, 54)` asks to rescue her daughter from biker **Rahul**; exiting triggers a chase to South Gate where a fleeing biker drops **`[OLD BAY ISLAND FERRY] One-way trip from the Mandrake dock`**!
 
 ## Tavern Interior (`(40, 46)` -> single room `x=4..17, y=1..9`, exit `(10..11, 9)`)
