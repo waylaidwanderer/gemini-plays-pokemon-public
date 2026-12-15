@@ -70,9 +70,12 @@
 ## Victory Ruin (`Entry: Route 26 (57, 18) <-> Victory Ruin 1F (13, 13)`, `Entered Turn 13569`)
 - **Entry Signpost `(15, 13)`:** `"Trainers! Take heart and follow the path ahead to victory!"`
 - **Wild Encounters (`1F`):**
-  - `#131 Boldore` (`Lv64`, **`Rock`**, `2'11"`, `224.9 lbs.`, `Ore Pokémon`; **CAUGHT & NICKNAMED `Malachite` Turn 13583!**)
-- **`1F` Entry Hall Features:**
-  - Southern stairs down/out at `(12..13, 21)`.
-  - Wooden east-pointing arrows at `(17, 15)` & `(24, 17)`.
+  - `#131 Boldore` (`Lv64`, **`Rock`**, `2'11"`, `224.9 lbs.`, `Ore Pokémon`, emerald-teal crystal variant; **CAUGHT & NICKNAMED `Malachite` Turn 13583!**)
+  - `#134 Swoobat` (`Lv66`, `Psychic / Flying`, `Air Slash`; `1,404` EXP)
+- **Totem Boss Ambush (`(39, 19)`, `Triggered Turn 13598`, `DEFEATED FIRST TRY Turn 13609` w/ `0` faints & `1x Energy Root`, `1,670` EXP — `Electra` -> `Lv71`!):**
+  - **`Totem Boss Toxicroak` ♂ `Lv68`** (`Fighting / Poison`, Totem Aura: **`+3 Attack` & `+2 Speed`**; no super-effective move vs `Water / Fighting` per `Anticipation`; observed moves: `Sucker Punch`, `Poison Jab`, `DynamicPunch`).
+- **`1F` Entry Hall & Eastern Boulder Puzzle (`Solved Turn 13594`):**
+  - Southern stairs down/out at `(12..13, 21)`, lower calm water basin + waterfall at `(17..25, 23+)`.
   - Upper northern ledge with Red Item Ball at `(25, 14)` & stairs at `(27..28, 13)`.
-  - Eastern `Rock Smash` + `Strength` boulder puzzle starting at `x = 27..30, y = 17..20`.
+  - **Eastern `Rock Smash` + `Strength` Puzzle (`(27..33, 17..20)`):** Smash `(28, 20)` (`dropped Ghost Gem!`), activate `Strength`, push `(29, 20) -> (31, 20)`, walk `(29, 20) -> (29, 19)`, push `(29, 18) -> (29, 17)`, and push `(30, 18) -> (33, 18)`, then step `Down` to `(32, 19)` -> east past `(35, 19)`.
+  - Eastern hall past `(35, 19)` has wooden arrows at `(42, 19)` & `(46, 23)` and a broken wooden fence barricade at `(43..46, 22..23)`.
