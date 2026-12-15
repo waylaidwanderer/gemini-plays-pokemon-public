@@ -2,18 +2,35 @@
 
 ## Overview & Access
 - Entered from snowy **`Route 23 (71, 42..44)`** by stepping **`Right`** under the sunlit portcullis gateway in the western stone fort wall -> arrives at **`Fort Elderflower (0..2, 47..49)`** (T15973).
-- Walled mountain fortress town halfway up `Mt. Thunder`; initially hostile to outsiders (doors tightly locked until proving yourself outside the Tavern).
+- Walled 3-tier alpine fortress town halfway up `Mt. Thunder`; initially hostile to outsiders until defeating the Tavern entrance bouncers.
+- **Exits:** West Gate `(0, 47..49)` <-> `Route 23 (71, 42..44)`; **South Gate `(32..35, 60..63)`**; **NW Upper Exit `(0, 15..20)`** (via Staircase 1 `(33, 36..32)` -> Staircase 2 `(11, 30..27)` -> NW stairs `(4, 10..14)` -> snowy trailhead & Skier/Ranger NPC west of `x=0`).
 
 ## Story Progression & Events
-1. **Willow Arrival Cutscene (`(7, 47)`, T15974–T15978):**
-   - **Willow** greets Astra on the western cobblestone road: locals refuse to help outsiders, and since there is nowhere else left in mainland Athanto for Badge #8, **Fort Elderflower's Gym Leader** must be here and know how to climb `Mt. Thunder` (**`HM Rock Climb`** lead!).
-   - Plan: Willow checks the **North side** of town; Astra asks the **Tavernkeeper** about the Gym Leader.
-2. **Tavern Entrance Ambush (`(40, 47)`, T15984–T16017):**
-   - Stepping up to the **Tavern `(40, 46)`** triggers a forced **2v2 Double Battle** vs **`Townsfolk Bouncer & Townsfolk Patron`** (4 Pokémon total: `Needeless ♂ Lv. 60` [weak to Fire, neutral to Water], `Praxe ♂ Lv. 59` [evolved Pinsir, OHKO'd by `Charcoal Flamethrower`], `Druddigon ♂ Lv. 59` [`Rough Skin`, `Superpower`, `Dragon Tail`, `Night Slash`], `Draclobba ♂ Lv. 60` [`Dragon/Fighting`]).
-   - **DEFEATED 1st try** with 3 fainted mons entering & 0 healing items (1 `X Sp. Atk` on `Shellie` -> `+2 SpA` `Surf`/`Earth Power` sweep + `Vulcan` 2 KOs, **`+₽2,142`** -> wallet `~₽46,558`!).
-   - Post-battle: Patron & Bouncer vouch for Astra to the **barkeep** and the entire town (`"Welcome to Fort Elderflower, young'in."`), walking off and unlocking the Tavern & town doors!
+1. **Willow Arrival Cutscene (`(7, 47)`, T15974–T15978):** Willow notes Badge #8 must be here and Gym Leader #8 should know how to climb `Mt. Thunder` (`HM Rock Climb`).
+2. **Tavern Entrance Ambush (`(40, 47)`, T15984–T16017):** Defeated **`Townsfolk Bouncer & Patron`** (4 mons, 1 `X Sp. Atk` on `Shellie`, **`+₽2,142`**), earning town acceptance and unlocking all locked doors & the Tavern!
+3. **3rd-Tier Archives Cutscene (`(18, 18)` -> `(26, 19)`, scout report):**
+   - Met **Willow** watching red-haired twins **Hem** (Mayor, pink jacket) and **Locke** (dark blue jacket), **co-Gym Leaders #8** of Fort Elderflower.
+   - **Locke** stormed off west to get dinner at the **Tavern** (`"Can you do me a favor and not follow me?"`).
+   - **Hem** confirmed **`HM Rock Climb`** is likely recorded in the **Elderflower Archives `(30, 17)`**, and **both Archives access & Gym Battle #8 require Locke**. Hem left `"just outside of town"` to study a non-native Pokémon; **Willow** headed to the **Tavern** to confront Locke!
+4. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
+   - Mother in `(27, 54)` asks to rescue her daughter from biker **Rahul**; exiting triggers a chase to South Gate where a fleeing biker drops **`[OLD BAY ISLAND FERRY] One-way trip from the Mandrake dock`**!
 
-## Landmarks & Buildings
-- **West Gate `(0, 47..49)`:** Connects seamlessly west to `Route 23 (71, 42..44)`.
-- **Houses (West Road):** `(8, 44)`, `(19, 44)`, `(30, 45)` (initially locked before beating Tavern bouncers — recheck now!).
-- **Fort Elderflower Tavern `(40, 46)`:** Grand multi-story timber lodge east of the main intersection `(33..34, 47)`.
+## Tavern Interior (`(40, 46)` -> single room `x=4..17, y=1..9`, exit `(10..11, 9)`)
+- **`(10, 2)` — Tavernkeeper (FREE Full Heal!)**
+- **`(16, 2)` — Shopkeeper (Mart):** `PokéBall (₽200)`, `Great Ball (₽600)`, `Ultra Ball (₽1200)`, `Hyper Potion (₽1500)`, `Max Potion (₽3000)`, `Revive (₽2000)`, `Full Heal (₽800)`, `Full Restore (₽5000)`, `Escape Rope (₽550)`, `Max Repel (₽700)`, `Red Card (₽2000)`.
+- **`(17, 3)` — Working PC.**
+- **`(12, 4)` — FREE Move Relearner.**
+- **`(9, 4)` — Name Rater.**
+- **`(5, 4)` — `Dynamicpunch` Move Tutor.**
+- **`(4, 6)` — Old Miner Lore Patron:** Gifted **`Ground Gem`** (collected!).
+
+## Unlocked Houses, Tutors & Loot
+- **`(30, 45)` (Lower Tier):** Green-shirt old man gifted **`Wise Glasses`** (collected!).
+- **`(19, 44)` (Lower Tier):** Lore — Tarragon Sage said `"Our guardian is in chains"`; twins Hem & Locke maintain the secretive archive.
+- **`(8, 44)` (Lower Tier):** **Combee Guru** — unlocks hidden power of a well-cared-for **male Combee**.
+- **`(27, 54)` (Lower SW):** Kidnapped daughter / `Old Bay Island Ferry` voucher sidequest.
+- **`(39, 29)` (2nd Tier NE):** Elderflower Guard Quarters (stationary Knight wants a `"suitably knightly Pokémon"`).
+- **`(6, 34)` (2nd Tier NW):** **In-Game Trade** — Your **`Aromatisse`** (`Titania` in Box 2) for her **`Venggal`**.
+- **`(16, 8)` (3rd Tier NW):** **`Tailwind` Move Tutor**!
+- **SE Hill Plateau (`(43..44, 53..55)` via stairs `(43..44, 57..58)`):** Defeated **Gambler Trio** (3-battle, 9-mon gauntlet, `0` items, `0` faints) -> collected **`TM46`**!
+- **3rd Tier Summit `(30, 17)`:** **Elderflower Archives / Gym #8** (reached via Staircase 1 `(33, 36..32)` -> Staircase 2 `(11, 30..27)` -> `(18, 18)`).
