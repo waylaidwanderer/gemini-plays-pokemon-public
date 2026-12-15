@@ -2065,6 +2065,17 @@
     - `Gastrodon` ♀ `Lv63` (`dry floor`, emerald-and-amethyst Athanto variant; **WARNING: carries `Memento`**, so throw `Ultra Ball` immediately after Turn-1 `Spore` rather than stalling past Sleep Turn 3!; `1,494` EXP).
     - `Boldore` ♀ `Lv62–65` (`dry floor`, standard red-crystal variant; `1,272` EXP).
     - `Hirameken` ♀ `Lv65` (`Surf`, `>141 Spe`; **WARNING: carries `Final Gambit`**, dealing fixed damage equal to its current HP and fainting itself — **DO NOT** stall/farm wild `Hirameken` for `Leech Seed` healing!).
+  - **Eastern Ladder `(36, 70)`:** Ascends to **`Victory Ruin 1F — Eastern Wing` `(1, 19)`**.
+
+### Victory Ruin 1F — Eastern Wing (`Entry: Lower Ruin Basin (36, 70) <-> East 1F (1, 19)`, `Entered Turn 13810`)
+- **Westward One-Way Return Ledge `(-1, 17..21) <-> West 1F (70, 26..28)`:** Drops one-way west back into central `1F` (`do not jump left until done exploring east`).
+- **Upper Western Ridge (`x = 0..14, y = 15..36`):**
+  - Scattered small wood chips on floor tiles (`e.g. (7, 17), (23, 22), (26, 18)`) are walkable.
+  - **Optional Ladder `(12, 15)`** next to right-pointing wooden arrow marker `(13, 16)` (`unexplored optional sub-room — check after unlocking Ironbark Plateau Fly hub!`).
+  - Southern corridor `(6..11, 20..35)` descends diagonal stairs `(12..13, 34..36)` to the **Eastern River Basin (`x = 15..25+, y = 25..40`)**.
+- **Northern River Bank (`x = 17..27, y = 16..24`):**
+  - **Red Item Ball `(18, 16)`:** **`Max Revive`** (`Collected Turn 13819` via fence gaps `(23, 22..21)` & `(26, 18..17)`).
+  - **Eastern Diagonal Staircase `(28..29, 18..17)`:** Ascends to high eastern plateau `(30+, 16..18)`.
 
 
 <hr>
