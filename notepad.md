@@ -2056,8 +2056,11 @@
 - **Tier 1 (`y = 6..11`):** Wide blue frost-grass corridor `(8..27, 6..10)` (`normal walkable encounter carpet, not thin/slippery ice`) leading to eastern upper pool `(24..36, 6..11)` -> **Descending Waterfall #1 `(30..31, 12 -> 17)`**.
 - **Tier 2 (`y = 16..23`):** Wide middle lake `(12..34, 16..23)` with **Descending Waterfall #2 `(13..14, 24 -> 31)`** on the west (`plus an empty overland staircase bypass loop `(30..31, 23..25) <-> (36..37, 30..32)` on the east`).
 - **Tier 3 (`y = 30..36`):** River `(11..33, 30..36)` leading to **Descending Waterfall #3 `(13..14, 35 -> 68)`** (`34-tile plunge into the lower stone ruin basin; note waterfall rides do not consume Repel steps`).
-- **Tier 4 — Lower Ruin Basin (`y = 67..72+`):**
+- **Tier 4 — Lower Ruin Basin (`y = 67..73+`):**
   - Calm pool `(9..18, 67..71)` & south bank `(8..18, 72)` fronting an eastern wooden barricade choke-point `(19..21, 69)`.
+  - **Blue Item Ball `(23, 72)`:** **`Razor Fang`** (`Collected Turn 13803` by looping along south bank `(18..22, 72)` below the south fence).
+  - **Totem Boss Ambush #3 (`(26, 69)`, `Triggered Turn 13804`, `DEFEATED FIRST TRY Turn 13807` in 2 turns w/ `0` Bag items & `0` faints, `1,704` EXP):**
+    - **`Totem Boss Glalie` ♂ `Lv71`** (Custom black-horned skull sprite, `<196 Spe`, Totem Aura: **`+3 Defense` & `+2 Sp. Atk`**; holding **`Ice Gem`**; observed signature move: **`Cryo Mouth`** [Ice]; 2HKO'd solo by `Seraph`'s `Fiery Dance`).
   - **Wild Encounters (`Lower Ruin Basin`):**
     - `Gastrodon` ♀ `Lv63` (`dry floor`, emerald-and-amethyst Athanto variant; **WARNING: carries `Memento`**, so throw `Ultra Ball` immediately after Turn-1 `Spore` rather than stalling past Sleep Turn 3!; `1,494` EXP).
     - `Boldore` ♀ `Lv62–65` (`dry floor`, standard red-crystal variant; `1,272` EXP).
