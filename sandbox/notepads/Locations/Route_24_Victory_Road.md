@@ -37,3 +37,4 @@
     4. `Drawhide` ♂ `Lv70` (`Dark / Fairy` Poker Card-Suit Alligator Fakemon, `-1 Spe` is `99..121 Spe`, `Red Card`, `Jaw Lock`, confusion move, + Fairy move; `2,010` EXP)
     5. `Dusknoir` ♂ `Lv68` (`Ghost`; `Soul Rend`; `2,292` EXP)
     6. `Girafarig` ♂ `Lv67` (Spaceworld '97 twin-headed evolved form of `Twinz`; OHKO'd from `100%` HP by `+2 Seraph`'s `Fiery Dance`!)
+  - **Post-Battle Cutscene (`Turns 13437–13444`):** Does NOT auto-heal party (`Santana's Rest Camp (26, 28)` is right back up the cliff staircase for a free `6/6` heal); registers **`Uncle Luciano`** in the `PokéNav` and wishes Iris luck defeating Stenvard (`"Look me up when it's all over."` -> `"Arrivederci."`).
