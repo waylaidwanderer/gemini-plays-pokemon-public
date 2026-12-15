@@ -1985,7 +1985,7 @@
     3. `Mismagius` ♀ `Lv64` (`Ghost`; `Power Gem`, `Phantom Force`, `MysticalFire`)
 - **Eastern Cliff Staircase (`(34, 29..30)` -> `(44, 38)`) & `Don Luciano` Shoreline Boss Battle (`(49, 39) / (53, 39)`, `Triggered Turn 13362–13367`):**
   - Stepping onto the coastal beach at the base of `"The Cliff of Journey's End"` triggers a mandatory **`6v6` Boss Battle against Former Elite Four `Don Luciano`**:
-    - Revealed Pokémon so far: `Sharpedo` ♂ `Lv66` (`Water / Dark`), `Gliscor` ♀ `Lv67` (`Ground / Flying`, `Hyper Cutter`, `Flying Gem` [consumed Turn 13372], `Stealth Rock`, `Acrobatics`).
+    - Revealed Pokémon so far: `Sharpedo` ♂ `Lv66` (`Water / Dark`, `<180 Spe`, no `Speed Boost`; `Watercolor`, `Ice Fang`), `Gliscor` ♀ `Lv67` (`Ground / Flying`, `Hyper Cutter`, `Flying Gem` [consumed Turn 13372], `Stealth Rock`, `Acrobatics`), `Monstria` ♀ `Lv68` (`Poison / Dragon` Medusa Gorgon Fakemon, `<139 Spe`, `Shed Skin`, `White Herb` [consumed off-frame Turn 13392], `Draco Meteor`, `Venoshock`).
 
 
 <hr>
