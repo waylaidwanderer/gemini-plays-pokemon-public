@@ -30,8 +30,12 @@
    - **6v6 Solo Double Battle (declined Willow tag-in):**
      - **Locke (Poison):** `Scolipede ♀ Lv. 66` (`Megahorn`, `Iron Tail`, `Cross Poison`), `Toxicroak ♂ Lv. 67` (`Cross Poison`, `Swagger`), **`Grafilthy ♂ Lv. 66`** (Ace, Poison/Dark, `Dark Pulse`).
      - **Hem (Poison/Archive):** `Dexcon Lv. 66` (`Life Orb`, `Shadow Bone`, outspeeds `160 Spe`!), `Whiplace ♂ Lv. 67` (Grass, Hem used `Max Potion`), **`Weezing ♂ Lv. 66`** (Ace, `Black Sludge`).
-   - **DEFEATED FIRST TRY WITH `0 / 4` BATTLE ITEMS USED (`T16805` — 8/8 Gyms beaten on 1st try!):** Earned **`Legacy Badge`** (Badge #8 / 8!), **`TM36 Cross Poison`**, **`+₽20,100`** (w/ `Amulet Coin`!), and **`Gym Leader Hem`** PokéNav registration! Unlocked access to the **Elderflower Archives computer in the basement below** for **`HM Rock Climb`**!
-7. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
+   - **DEFEATED FIRST TRY WITH `0 / 4` BATTLE ITEMS USED (`T16805` — 8/8 Gyms beaten on 1st try!):** Earned **`Legacy Badge`** (Badge #8 / 8!), **`TM36 Cross Poison`**, **`Flower Vase`** decoration, **`+₽20,100`** (w/ `Amulet Coin`!), and **`Gym Leader Hem`** PokéNav registration! Unlocked access to the **Elderflower Archives computer in the basement below** for **`HM08 Rock Climb`**!
+7. **Elderflower Archives Basement — `Ancient Monolith` Firewall & `HM08 Rock Climb` (`T16818–T16876`):**
+   - Descended stairs `(4, 11)` in Hem & Locke's Fortress home -> front of giant retro computer at `(7, 14)` facing Up.
+   - Triggered surprise 5v1 Singles security battle vs **`Ancient Monolith`** (`Dyalex ♀ Lv. 61`, `Magnezone Lv. 64` [`Life Orb`], `Magnevox Lv. 62` [`Magnet Pull`], `Dyalex ♀ Lv. 63`, `Dyalex ♂ Lv. 65` [`Moonblast`, `Psychic`, `Focus Blast`]). **Defeated 1st try (`T16861`)** entering bruised right after Gym #8 (used `2 Revive` + `1 Hyper Potion`, `+₽495` scrap copper).
+   - Monolith revealed it is an ancient surveillance AI tapping Athanto's PC Network & comms (`"WELCOME TO OUR TOMB, INTERFACER"`), complimented our 1st-try victory, and burned/ejected **`HM08 Rock Climb`** (collected `T16876`)!
+8. **Optional Kidnapping / Old Bay Island Sidequest (`(27, 54)` -> South Gate `(33, 63)`):**
    - Mother in `(27, 54)` asks to rescue her daughter from biker **Rahul**; exiting triggers a chase to South Gate where a fleeing biker drops **`[OLD BAY ISLAND FERRY] One-way trip from the Mandrake dock`**!
 
 ## Tavern Interior (`(40, 46)` -> single room `x=4..17, y=1..9`, exit `(10..11, 9)`)
