@@ -121,4 +121,7 @@
   - Southern corridor `(6..11, 20..35)` descends diagonal stairs `(12..13, 34..36)` to the **Eastern River Basin (`x = 15..25+, y = 25..40`)**.
 - **Northern River Bank (`x = 17..27, y = 16..24`):**
   - **Red Item Ball `(18, 16)`:** **`Max Revive`** (`Collected Turn 13819` via fence gaps `(23, 22..21)` & `(26, 18..17)`).
-  - **Eastern Diagonal Staircase `(28..29, 18..17)`:** Ascends to high eastern plateau `(30+, 16..18)`.
+  - **Eastern Diagonal Staircase `(28..29, 18..17)`:** Ascends to high eastern plateau `(30+, 16..18)` with readable signpost `(33, 15)`.
+  - **Totem Boss Ambush #4 (`(33, 16)`, `Triggered Turn 13821`):**
+    - **`Totem Boss Venggal` ♀ `Lv70`** (`Ghost / Fighting` or `Ghost / Flying` floating bat-eared lynx martial-arts Fakemon, `>196 Spe`, Totem Aura: **`+2 Attack`**; observed moves: **`Poltergeist`** [110 BP Physical Ghost — **FAILS FOR `0` DAMAGE IF TARGET HOLDS NO ITEM!**], **`Hex`** [65 BP Special Ghost — only `66` dmg to `Limulus`], **`Crisis Claw`** [non-contact Physical/Special move `2x` super-effective vs `Water / Fighting` — `~130` dmg at `2x`]; took `~68%` HP from 1 unboosted `Lv71 Limulus` `Waterfall`!).
+    - **100% Deterministic Hard-Counter:** Unequip held items (`Take` into Bag) on **`Limulus`**, **`Athena`**, & **`Seraph`** (`or equip Focus Sash on 196-Spe Seraph for Turn-1 Glare!`) before stepping onto `(33, 16..19)` — with no held item, `110 BP Poltergeist` automatically fails while `Hex` (`66` dmg) cannot 2HKO `Athena` (`Roost + FeatherDance + Air Slash`) or `Limulus` (`2x Waterfall` 2HKO)!
