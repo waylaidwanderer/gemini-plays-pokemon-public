@@ -78,4 +78,8 @@
   - Southern stairs down/out at `(12..13, 21)`, lower calm water basin + waterfall at `(17..25, 23+)`.
   - Upper northern ledge with Red Item Ball at `(25, 14)` & stairs at `(27..28, 13)`.
   - **Eastern `Rock Smash` + `Strength` Puzzle (`(27..33, 17..20)`):** Smash `(28, 20)` (`dropped Ghost Gem!`), activate `Strength`, push `(29, 20) -> (31, 20)`, walk `(29, 20) -> (29, 19)`, push `(29, 18) -> (29, 17)`, and push `(30, 18) -> (33, 18)`, then step `Down` to `(32, 19)` -> east past `(35, 19)`.
-  - Eastern hall past `(35, 19)` has wooden arrows at `(42, 19)` & `(46, 23)` and a broken wooden fence barricade at `(43..46, 22..23)`.
+  - Eastern hall past `(35, 19)` leads south past broken barricade `(43..46, 22..23)` to a central fork (`x = 37..46, y = 26..36`):
+    - **West Diagonal Staircase Down `(36, 28)`** (unexplored western lower loop toward `(17..25, 23+)`).
+    - **East Diagonal Staircase Down `(47, 30) -> (50, 33)`:** Leads north past broken fences `(50..59, 24..29)` to the **Eastern River Lake (`x = 60..66, y = 23..36`)** (`contains HM07 Dive trench at (62..64, 31..33)`):
+      - **`HM06 Waterfall` #1 `(62..63, 24 -> 14)`:** Climbs to upper lake `(57..65, 5..14)` -> upper northern plateau `(26..57, 6..10)` -> `Secret Power` indent `(46, 5)` -> stairs `(27..28, 10..13)` -> **Red Item Ball `(25, 14)` = `HP Up`** (`Collected Turn 13644`).
+      - **East Lake Diagonal Staircase `(66, 28) -> (69, 26)`:** Climbs to one-way eastward jump ledge `(70, 26..28)` rejoining the main wooden-fenced Victory Ruin highway at `(71+, 26..27)`.
