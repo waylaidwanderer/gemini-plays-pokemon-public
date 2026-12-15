@@ -29,7 +29,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`, `Phanes`, `Hestia`, `Arcturus`, `Erato`, `Glypta`, `Clione`, `Enceladus`, `Kairos`, `Citrine`, `Valkyrie`, `Fresnel`, `Kusanagi`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`, `Phanes`, `Hestia`, `Arcturus`, `Erato`, `Glypta`, `Clione`, `Enceladus`, `Kairos`, `Citrine`, `Valkyrie`, `Fresnel`, `Kusanagi`, `Malachite`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -2019,7 +2019,17 @@
 
 ## Route 26 (`South Sea Entry: (25, 35)`, `Entered Turn 13555`)
 - **Southern Shore Landing:** Disembark at `(23, 23)`.
-- **Eastern Snowy Plateau (`Turns 13560–13566`):** Climb stairs at `(26, 20..21)` and walk straight east along dry snow row `y = 19` (`(27..57, 19)`, bypassing the slippery ice patches on `y = 20..22`) to reach the **Cave Entrance `(57, 18)`** & **Signpost `(58, 19)`**.
+- **Eastern Snowy Plateau (`Turns 13560–13566`):** Climb stairs at `(26, 20..21)` and walk straight east along dry snow row `y = 19` (`(27..57, 19)`, bypassing the slippery ice patches on `y = 20..22`) to reach the **Cave Entrance `(57, 18)`** & **Signpost `(58, 19)`** (`"- Victory Road -"`).
+
+## Victory Ruin (`Entry: Route 26 (57, 18) <-> Victory Ruin 1F (13, 13)`, `Entered Turn 13569`)
+- **Entry Signpost `(15, 13)`:** `"Trainers! Take heart and follow the path ahead to victory!"`
+- **Wild Encounters (`1F`):**
+  - `#131 Boldore` (`Lv64`, **`Rock`**, `2'11"`, `224.9 lbs.`, `Ore Pokémon`; **CAUGHT & NICKNAMED `Malachite` Turn 13583!**)
+- **`1F` Entry Hall Features:**
+  - Southern stairs down/out at `(12..13, 21)`.
+  - Wooden east-pointing arrows at `(17, 15)` & `(24, 17)`.
+  - Upper northern ledge with Red Item Ball at `(25, 14)` & stairs at `(27..28, 13)`.
+  - Eastern `Rock Smash` + `Strength` boulder puzzle starting at `x = 27..30, y = 17..20`.
 
 
 <hr>
@@ -2667,6 +2677,7 @@
 - **Valkyrie — Skarmory (♀, Lv58, `#315` Armor Bird Pokémon):** **`Steel / Flying`** (`5'07"`, `111.3 lbs.`, placed in `Box 3`; PokéDex: *"Skarmory nest upon treacherous cliff faces. Many can be seen circling Mt. Thunder in the distant sky, gatekeeping the weak from the mountain."*; observed moves: custom signature **`Falchiondive`** [Flying, raises Speed `+1` stage], `Iron Defense`, `Brave Bird`; caught in an `Ultra Ball` after `Spore` + `Psybeam` + `Glare` + `FeatherDance` on `Mt. Thunder Exterior Summit Slope` & nicknamed **`Valkyrie`** on Turns 12427–12453!).
 - **Fresnel — Bulboyant (♀, Lv57, `#304` Illuminate Pokémon):** **`Ice / Electric`** (`3'11"`, `715.4 lbs.` — Original glowing hard-bulb iceberg fish Fakemon with BoltBeam dual STAB!; PokéDex: *"The bulb in this creature's chest is hard. It will allow Pokémon to get close before quickly turning and latching on with its tight jaw."*; observed move: `Haze`; caught at full HP in an `Ultra Ball` after `Spore` while Surfing at `Route 25 (116, 34)` & nicknamed **`Fresnel`** on Turns 13468–13479!).
 - **Kusanagi — Hirameken (♀, Lv58, `#098` Shuriken Pokémon):** **`Water`** (`3'11"`, `66.4 lbs.`, fast [`>139 Spe` at `Lv58`] — Original shuriken-spinning flounder Fakemon; PokéDex: *"Hirameken swim faster by spinning their whole bodies, slicing prey in their path. They're prideful above all else, and insist on 'one-upping' each other."*; caught first ball at full HP in an `Ultra Ball` after `Spore` while Surfing on `Route 26 (10, 45)` & nicknamed **`Kusanagi`** on Turns 13489–13494!).
+- **Malachite — Boldore (♀, Lv64, `#131` Ore Pokémon):** **`Rock`** (`2'11"`, `224.9 lbs.`, emerald-teal crystal variant, placed in `Box 3`; PokéDex: *"The core in a Roggenrola focuses into high-strength protrusions when it evolves. The spikes on a Boldore are said to be tougher than 1000-fold steel."*; caught first ball at full HP in an `Ultra Ball` after `Spore` inside `Victory Ruin 1F (25, 18)` & nicknamed **`Malachite`** on Turns 13578–13583!).
 
 
 <hr>

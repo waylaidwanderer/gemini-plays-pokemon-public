@@ -65,4 +65,14 @@
 
 ## Route 26 (`South Sea Entry: (25, 35)`, `Entered Turn 13555`)
 - **Southern Shore Landing:** Disembark at `(23, 23)`.
-- **Eastern Snowy Plateau (`Turns 13560–13566`):** Climb stairs at `(26, 20..21)` and walk straight east along dry snow row `y = 19` (`(27..57, 19)`, bypassing the slippery ice patches on `y = 20..22`) to reach the **Cave Entrance `(57, 18)`** & **Signpost `(58, 19)`**.
+- **Eastern Snowy Plateau (`Turns 13560–13566`):** Climb stairs at `(26, 20..21)` and walk straight east along dry snow row `y = 19` (`(27..57, 19)`, bypassing the slippery ice patches on `y = 20..22`) to reach the **Cave Entrance `(57, 18)`** & **Signpost `(58, 19)`** (`"- Victory Road -"`).
+
+## Victory Ruin (`Entry: Route 26 (57, 18) <-> Victory Ruin 1F (13, 13)`, `Entered Turn 13569`)
+- **Entry Signpost `(15, 13)`:** `"Trainers! Take heart and follow the path ahead to victory!"`
+- **Wild Encounters (`1F`):**
+  - `#131 Boldore` (`Lv64`, **`Rock`**, `2'11"`, `224.9 lbs.`, `Ore Pokémon`; **CAUGHT & NICKNAMED `Malachite` Turn 13583!**)
+- **`1F` Entry Hall Features:**
+  - Southern stairs down/out at `(12..13, 21)`.
+  - Wooden east-pointing arrows at `(17, 15)` & `(24, 17)`.
+  - Upper northern ledge with Red Item Ball at `(25, 14)` & stairs at `(27..28, 13)`.
+  - Eastern `Rock Smash` + `Strength` boulder puzzle starting at `x = 27..30, y = 17..20`.
