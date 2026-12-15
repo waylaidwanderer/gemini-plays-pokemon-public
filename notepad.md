@@ -1975,6 +1975,10 @@
     2. Drew's #1: `Acolith` ♀ `Lv63` (`Flying / Ground`, `Unnerve`; `Earth Power`; `1,530` EXP)
     3. Hana's #2: `Whiplace` ♂ `Lv65` (`Grass / Poison`, `Unnerve`; `Spiky Shield`, OHKO'd by `Seraph`'s `Blaze` `Fiery Dance`; `1,532` EXP)
     4. Drew's #2: `Jolet` ♀ `Lv64` (`Electric`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,417` EXP)
+  - **`Clown Levity` `(33, 27)`** (`stationary at eastern cliff edge`, `DEFEATED Turn 13335` w/ `0` Bag items & `0` faints, `3 Pokémon` — `Psyche` -> `Lv71`, `Athena` -> `Lv71`, `Limulus` -> `Lv70`!):
+    1. `Whimsicott` ♀ `Lv62` (`Grass / Fairy`, `>137 Spe`; `Hurricane`; `1,488` EXP)
+    2. `Balonceo` ♀ `Lv63` (`Fighting / Fairy`, `<193 Spe`; **`Mat Block`** [has positive priority on Turn 1 in Monomyth, `Verified Turn 13329 vs 13330`!]; `1,692` EXP)
+    3. `Clefairy` ♀ `Lv64` (`Fairy`; `1,033` EXP)
 
 
 <hr>
@@ -2473,7 +2477,7 @@
 - **Nature:** `Roguish` (Verified Turn 5709 Summary)
 - **Ability:** `Anticipation` (Senses supereffective and OHKO moves upon `Limulus`'s own entry — note that it does **not** re-trigger when a new opposing Pokémon switches in while `Limulus` is already active, `Verified Turn 7841` vs `Scaribou`'s `Bounce`)
 - **Held Item:** `Rocky Helmet` (damages attackers on contact; equipped over `Amulet Coin` on Turn 9176; `Muscle Band` stored in `Battle Items`)
-- **Stats (Lv69 `Xiphoshell`, Verified Turn 13069 — `+1x Protein` Turn 12093 + `+1x Iron` [`510` EV cap reached!] Turn 12303; skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 185/185 | Atk 196 | Def 223 | SpA 128 | SpD 133 | Spe 87
+- **Stats (Lv70 `Xiphoshell`, Verified Turn 13335 — `+1x Protein` Turn 12093 + `+1x Iron` [`510` EV cap reached!] Turn 12303; skipped `Quick Guard` Lv47, `Iron Defense` Lv45, & `Taunt` Lv35):** HP 188/188 | Atk 199 | Def 226 | SpA 130 | SpD 135 | Spe 88
 - **Current Moves (`Waterfall` [`Turn 13215`], `Cut` [`Turn 9405`], `Surf` [`Turn 5723`], & `Strength` [`Turn 8392`] ALL permanently unlocked in Party field sub-menu; `Crabhammer` [100 BP / 90% Acc, replaced w/ `Waterfall` Turn 13215, free at Move Relearner!], `Surf` [replaced Lv60, reusable `HM03`], `Cut` [replaced Lv55], `Strength` [replaced Lv51], `Knock Off` [Lv30, relearnable at Move Relearner!], `Quick Guard` [skipped Lv47], `Iron Defense` [skipped Lv45], `Razor Shell`, `Brick Break`, `Taunt` [skipped Lv35], `Revenge`, `Pursuit`, `Detect` [skipped Lv25], & `Double Hit` available at Move Relearner!):**
   - `Close Combat` (Fighting, Physical, **120 BP STAB**, 100% Acc, 5 PP — **180 effective BP boss-breaker off `196 Atk` [lowers user's Def & SpD `-1`]; `Cut`, `Surf`, `Strength`, & `Waterfall` remain permanently unlocked in field usage!** Learned Lv55 on Turn 10456 over `Cut`!)
   - `Swords Dance` (Normal, Status, 20 PP — **sharply raises Attack `+2` stages (`392 Atk` after 1 dance!), turning `Drain Punch` & `Waterfall` into physical sweepers!** Learned Lv60 on Turn 11764 over `Surf`!)
