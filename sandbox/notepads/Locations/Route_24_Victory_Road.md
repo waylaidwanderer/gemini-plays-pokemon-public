@@ -48,3 +48,9 @@
 - **Entry Pool (`x = -2..0, y = 65..77`):**
   - Middle gap `(2..6, 70..71)` (`>>>` East) is a rejection trap that hits `(7, 70..76)` (`vvv` South) -> `y = 77` (`<<<` West) back to `(0, 77)`.
   - Real entry currents are the northern eastward lanes **`(0, 67)`** and **`(0, 66)`** (`>>>` East past `x = 7`).
+- **Wild Sea Encounters (`Route 26`):**
+  - `#098 Hirameken` (`Lv58`, **`Water`**, `3'11"`, `66.4 lbs.`, `Shuriken Pokémon`, `>139 Spe`; **CAUGHT & NICKNAMED `Kusanagi` Turn 13494!**)
+- **Verified Ocean Current Routing (`Turns 13483–13489+`):**
+  1. Step `Up` onto **`(0, 67)`** -> lands in `3x3` calm pocket **`(15, 60)`** (`(15..17, 60..62)`; note `(18, 62)` is `<<<` West pushing back onto `(17, 62)`).
+  2. From `(15, 60)`, surf to `(16, 60)` and step `Up` onto **`(16, 59)`** (`^^^` North) -> lands in calm **`HM07 Dive` trench cove `(22, 52)`** (`Dive spot at (21..23, 49..51)`).
+  3. Surf north across calm Dive cove to `(22, 48)` (`note: right lane (23, 47) is a trap into x=26 vvv South!`) and step `Up` onto middle lane **`(22, 47)`** (`^^^` North) -> lands at **`(8, 46)`**, connecting directly into calm channel `(8..16, 45) -> (16, 44)`.

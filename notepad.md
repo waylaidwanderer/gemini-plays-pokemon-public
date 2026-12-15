@@ -29,7 +29,7 @@
 
 ## Notepad Index
 - [Mechanics Overview](Mechanics/Overview.md) — Verified game settings, Athanto survival/attrition & economy rules, Naming Screen grid, dialogue & AI battle laws.
-- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`, `Phanes`, `Hestia`, `Arcturus`, `Erato`, `Glypta`, `Clione`, `Enceladus`, `Kairos`, `Citrine`, `Valkyrie`, `Fresnel`).
+- [Party Roster](Party.md) — Active team types, custom natures, abilities, movesets, and boxed Pokémon (`Chroma`, `Aegis`, `Vulcan`, `Hecate`, `Raiju`, `Nectar`, `Aurora`, `Morrigan`, `Thalia`, `Atlas`, `Apophis`, `Saguaro`, `Serket`, `Catrina`, `Pazuzu`, `Simoom`, `Vostok`, `Geode`, `Klaatu`, `Cupid`, `Selene`, `Urania`, `Polaris`, `Bodhi`, `Ganesha`, `Gort`, `Ishhara`, `Thoth`, `Tambora`, `Vesuvius`, `Caldera`, `Fumarole`, `Tiamat`, `Caltrop`, `Agni`, `Fenrir`, `Acarus`, `Brigitte`, `Leonidas`, `Polyphemus`, `Celaeno`, `Mephitis`, `Bellona`, `Hanuman`, `Ampere`, `Phanes`, `Hestia`, `Arcturus`, `Erato`, `Glypta`, `Clione`, `Enceladus`, `Kairos`, `Citrine`, `Valkyrie`, `Fresnel`, `Kusanagi`).
 - [Home Town (Chamomile Town)](Locations/Home_Town.md) — Starting town notes, Iris's house, Pokémon Center/Mart, NPC gifts.
 - [Routes 1 & 2 / Webbed Woods](Locations/Route_1_2_Webbed_Woods.md) — Route layout, wild encounters, trainers, items, Secret Webbed Woods Sub-Map (`Cut`-gated pond at `(8, 30)`).
 - [Catsear City](Locations/Catsear_City.md) — First Gym city layout, Post Office, Pokémon Center/Mart, NPCs, Catsear Gym (cleared!).
@@ -2002,6 +2002,12 @@
 - **Entry Pool (`x = -2..0, y = 65..77`):**
   - Middle gap `(2..6, 70..71)` (`>>>` East) is a rejection trap that hits `(7, 70..76)` (`vvv` South) -> `y = 77` (`<<<` West) back to `(0, 77)`.
   - Real entry currents are the northern eastward lanes **`(0, 67)`** and **`(0, 66)`** (`>>>` East past `x = 7`).
+- **Wild Sea Encounters (`Route 26`):**
+  - `#098 Hirameken` (`Lv58`, **`Water`**, `3'11"`, `66.4 lbs.`, `Shuriken Pokémon`, `>139 Spe`; **CAUGHT & NICKNAMED `Kusanagi` Turn 13494!**)
+- **Verified Ocean Current Routing (`Turns 13483–13489+`):**
+  1. Step `Up` onto **`(0, 67)`** -> lands in `3x3` calm pocket **`(15, 60)`** (`(15..17, 60..62)`; note `(18, 62)` is `<<<` West pushing back onto `(17, 62)`).
+  2. From `(15, 60)`, surf to `(16, 60)` and step `Up` onto **`(16, 59)`** (`^^^` North) -> lands in calm **`HM07 Dive` trench cove `(22, 52)`** (`Dive spot at (21..23, 49..51)`).
+  3. Surf north across calm Dive cove to `(22, 48)` (`note: right lane (23, 47) is a trap into x=26 vvv South!`) and step `Up` onto middle lane **`(22, 47)`** (`^^^` North) -> lands at **`(8, 46)`**, connecting directly into calm channel `(8..16, 45) -> (16, 44)`.
 
 
 <hr>
@@ -2647,6 +2653,7 @@
 - **Citrine — Cubizorm (♀, Lv62, `#214` Quartz Pokémon):** **`Ground / Rock`** (`4'11"`, `153.7 lbs.`, placed in `Box 3` — Original crystal-helmed evolved form of `#213 Wriglime`; PokéDex: *"Cubizorm sleeps for long periods of time. Its fierce helmet is made of polished stone or crystal, and wards off other cave-dwelling Pokémon."*; caught first ball at full HP in an `Ultra Ball` after `Spore` inside `Mt. Thunder 3F (43, 48)` & nicknamed **`Citrine`** on Turns 12380–12388!).
 - **Valkyrie — Skarmory (♀, Lv58, `#315` Armor Bird Pokémon):** **`Steel / Flying`** (`5'07"`, `111.3 lbs.`, placed in `Box 3`; PokéDex: *"Skarmory nest upon treacherous cliff faces. Many can be seen circling Mt. Thunder in the distant sky, gatekeeping the weak from the mountain."*; observed moves: custom signature **`Falchiondive`** [Flying, raises Speed `+1` stage], `Iron Defense`, `Brave Bird`; caught in an `Ultra Ball` after `Spore` + `Psybeam` + `Glare` + `FeatherDance` on `Mt. Thunder Exterior Summit Slope` & nicknamed **`Valkyrie`** on Turns 12427–12453!).
 - **Fresnel — Bulboyant (♀, Lv57, `#304` Illuminate Pokémon):** **`Ice / Electric`** (`3'11"`, `715.4 lbs.` — Original glowing hard-bulb iceberg fish Fakemon with BoltBeam dual STAB!; PokéDex: *"The bulb in this creature's chest is hard. It will allow Pokémon to get close before quickly turning and latching on with its tight jaw."*; observed move: `Haze`; caught at full HP in an `Ultra Ball` after `Spore` while Surfing at `Route 25 (116, 34)` & nicknamed **`Fresnel`** on Turns 13468–13479!).
+- **Kusanagi — Hirameken (♀, Lv58, `#098` Shuriken Pokémon):** **`Water`** (`3'11"`, `66.4 lbs.`, fast [`>139 Spe` at `Lv58`] — Original shuriken-spinning flounder Fakemon; PokéDex: *"Hirameken swim faster by spinning their whole bodies, slicing prey in their path. They're prideful above all else, and insist on 'one-upping' each other."*; caught first ball at full HP in an `Ultra Ball` after `Spore` while Surfing on `Route 26 (10, 45)` & nicknamed **`Kusanagi`** on Turns 13489–13494!).
 
 
 <hr>
