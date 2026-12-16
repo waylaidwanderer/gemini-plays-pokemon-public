@@ -56,6 +56,8 @@
       2. **`Uvbeard`** ♂ Lv40 (`Fire / Dragon` solar-panel bearded dragon Fakemon — Ability: **`Solar Power`**, resists Bug & Electric, `2x` weak to Ground, `Sunny Day`, `DragonBreath`, `Heat Wave`)
       3. `Lampent` ♂ Lv40 (`Ghost / Fire`, `Flame Burst`)
     - **`Ace Trainer Kevin` `(5, 4)` (`CLEARED Turn 14250`, `4 Pokémon`, prize **`¥5,760`** w/ `Amulet Coin`!):** `Pyukumuku` ♂ `Lv40` + `Darmanitan` ♂ `Lv40`, **`Saturadon`** ♂ `Lv40` (`crimson kaiju dinosaur Fakemon`) + **`Optoad`** ♀ `Lv40` (`many-eyed Psychic-type toad Fakemon`).
+    - **`Ace Trainer Alita` `(5, 6)` (`CLEARED Turn 14260`, `4 Pokémon`, prize **`¥5,760`** w/ `Amulet Coin`, `Psyche -> Lv73`!):** `Tangela` ♀ `Lv40` + **`Upbrute`** ♂ `Lv40` (`Grass / Fighting` Caroot evolution), `Swalot` ♀ `Lv40` + `Scrafty` ♂ `Lv40`.
+    - **`Pokémaniac Marco` `(10, 6)` (`CLEARED Turn 14269`, `4 Pokémon`, prize **`¥2,400`** w/ `Amulet Coin`):** `Raitora` ♂ `Lv40` + `Whimsicott` ♂ `Lv40` (`Protect`), **`Baalanci`** ♀ `Lv40` + `Jolet` ♂ `Lv40`.
   - **`Patchy` `(14, 12)` (`Elite-Four-Tier Superboss Questline`, `Accepted Turn 6554–6558`):**
     - **Lead #1 (`Sunbleached Cliffs`):** Just east of `Wormwood Borough` lies **`Sunbleached Cliffs`** (`a local training hotspot near Cascade`). When the sun glares just right on the cliffside, trainers have seen the **apparition of a Masked Man**.
     - **CRITICAL LEVEL WARNING:** Patchy explicitly warns that these marks once held their own against **Athanto's Elite Four** (*"They WILL NOT hold back even slightly, and will NOT fight fairly at your Level. If you aren't completely prepared, you'll be crushed"*). Defer challenging the Masked Man apparition until League-ready endgame levels!
