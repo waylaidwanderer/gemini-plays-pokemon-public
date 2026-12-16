@@ -2090,6 +2090,11 @@
 
 ## East Route 26 (`Victory Ruin Exit: (114, 19) -> (114, 20)`, `Entered Turn 14134`)
 - **PokéNav Warning Call (`Patchy`, `Triggered at (123, 23)` on `Turn 14136–14138`):** Warns Iris that she is nearly at **`Ironbark Plateau`**, advising that if she wants extra training or to finish his strong-Trainer questline (`Wormwood Borough`), now might be her last chance before taking on the League challenge.
+- **Grand Summit Staircases (`(140..163, 24..0)`, `Climbed Turns 14141–14148`):** Multi-tier marble staircases ascending northeast to the alpine **Ironbark League Lodge** entrance at **`East Route 26 (162, 0)`** (`warps to Ironbark League Lodge 1F (14, 25)`).
+
+## Ironbark League Lodge & Ironbark Plateau (`Entry: East Route 26 (162, 0) <-> Lodge 1F (14, 25)`, `Entered Turn 14148`)
+- **Lodgekeeper Briefing & Full Party Heal (`1F (14, 24) -> Fireplace Armchair (16, 21)`, `Verified Turns 14149–14159`):**
+  - Stepping onto `1F (14, 24)` triggers the **Ironbark League Lodgekeeper**, who inspects all **8 Athanto Gym Badges**, serves warm earthy tea by the fireplace (`fully healing all 6/6 party Pokémon HP/PP/faint status on Turn 14157!`), warns Iris (`age 17`) of **Champion `Stenvard`**'s ruthlessness (`and that the Elite Four's relationship with Stenvard is strained, though they still uphold their League duties`), learns that `Monty` is Iris's friend, and escorts Iris past the sleeping Elite Four's 2F quarters up to the **3F Challenger Hallway `(20, 9)`** outside her room **`(20, 8)`** (`"Quiet, now... the Elite Four are asleep above us. By the time you wake, they'll be waiting for you, on the mountain."`).
 
 
 <hr>
