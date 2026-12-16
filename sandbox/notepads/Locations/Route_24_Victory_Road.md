@@ -188,4 +188,4 @@
   - **Team (`6v6` — Flying + stealth-jet `Dragapult`, in progress):**
     1. `Minneraph` ♂ `Lv73` (`Ghost / Flying` cherub-winged `Minior` evolution, Ability: **`Cloud Nine`**, Speed `126..184`, holding **`Wacan Berry`** [consumed]; observed full 4-move set: `Shadow Ball`, **`Cloudburst`** [`~100 BP` Special Flying STAB], `Tailwind`, `Wish`)
     2. `Acolith` ♀ `Lv75` (`Flying / Ground`, Ability: **`Unnerve`**, `<125 Spe`, holding **`Leftovers`**; observed full 4-move set: Ground move [`0x` vs Flying], `Air Slash`, `Sing`, `Roost`)
-    3. `Dragapult` ♂ `Lv74` (`Dragon / Ghost` stealth-fighter pseudo-legendary — switched in at `~70%` HP on `Athena`'s `Air Slash`)
+    3. `Dragapult` ♂ `Lv74` (`Dragon / Ghost` stealth-fighter pseudo-legendary, `>201 Spe`, `0` super-effective moves vs `Water / Fighting` per `Anticipation`; observed moves: `Dragon Darts` [high crit rate / `Scope Lens`], `Phantom Force` [2-turn physical Ghost contact move])
