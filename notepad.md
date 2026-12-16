@@ -2150,6 +2150,9 @@
     4. `Hartowar` ♂ `Lv74` (`Ghost / Fighting` [`#293` evolved `Fysover`, `0` super-effective moves vs `Water / Fighting` per `Anticipation` on `Turn 14880`; `2x` weak to Psychic, Flying, Ghost, & Fairy; `1.0x` neutral to Dark], Ability: **`Vital Spirit`**, holding **`Life Orb`**; observed moves: `Shadow Sneak` [`+1` Priority], `Close Combat` [`120 BP` Fighting STAB, `-1 Def / -1 SpD`], **`Destiny Bond`** [`Verified Turn 14937` — keep at least 1 conscious teammate on the bench when taking the final KO on `Hartowar`!]; `1,976` EXP)
     5. `Ochieetle` ♂ `Lv74` (`Bug / Flying` [samurai-armored 4-fisted `Ledian`/beetle Fakemon — `1x` neutral to Psychic, high SpD]; observed move: `Lunge`; `Spore`d & 2HKO'd by `+2 Psyche`'s `Psybeam`)
     6. `Spiritomb` ♀ `Lv75` (`Ghost / Dark` [no `Pressure` banner on entry — `Infiltrator`], `<91 Spe`, holding **`Spell Tag`** [`Verified Turn 14748`]; `0` super-effective moves vs `Water / Fighting` per `Anticipation`; observed moves: `Confuse Ray`, `Sucker Punch` [`+1` Priority — prioritized over `Ominous Wind` when lethal against a faster target, `Verified Turn 14753`], `Ominous Wind` — 2HKO'd by `Electra`'s `CompoundEyes` `Magnet Thunder`!)
+- **Verified Ascent from Arena #3 to Arena #4 (`Turns 14942–14946`):**
+  - Defeating `Ludovic` drops the northeastern stone stalagmite barrier at `(36, 5..7)`.
+  - From `(32, 9)`: walk `(34, 9) -> (34, 6) -> (35, 6)`, press `Right` x10 (`with "sleep 450"`) up the two `/` staircases `(36, 6)..(38, 4)` and `(41, 3)..(45, 0)`, step `Up` across the seamless northern map border `(45..46, 0) <-> Upper Ironbark Plateau (45..46, 49)` to `(45, 47)`, then press `Right` x8 (`with "sleep 450"` — small snow pebbles like `(46, 47)` are walkable ground decoration!) up `/` stairs `(47, 47)..(52, 43)` to `(54, 42)` (`locking stone stalagmites raise behind player at (52, 41..44)`), and walk `(55, 42) -> (55, 37)` facing `Up` toward **Elite Four #4 `(55, 36)`**.
 
 
 <hr>
