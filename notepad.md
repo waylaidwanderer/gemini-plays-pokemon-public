@@ -2126,7 +2126,7 @@
     3. `Cinccino` ♂ `Lv75` (`Normal`, Ability: `Technician`, holding **`King's Rock`**, `>142 Spe`; observed full 4-move set: `Rock Blast`, `Tail Slap`, `Play Rough`, `Last Resort`; `1,767` EXP — wore itself down on `Limulus`'s `Rocky Helmet` & KO'd by `Close Combat`!)
     4. `Vakontite` ♂ `Lv73` (`Rock / Dragon`, Ability: `Intimidate`, no super-effective move vs `Water / Fighting` per `Anticipation`; observed move: `Stealth Rock`; `2,179` EXP — 2HKO'd by `Limulus`'s `Drain Punch`!)
     5. `Overgrove` ♂ `Lv74` (`Rock / Grass`, `<101 Spe`, high Physical Attack [not Choice-locked]; observed moves: `Wood Hammer`, `Cragalanche`; `2,072` EXP — chunked by `Demeter`'s `Psychic` & OHKO'd by `Psyche`'s `Pollen Puff`!)
-    6. `Probopass` ♂ `Lv74` (`Rock / Steel`, `<90 Spe`, triggers `Anticipation` on `Water / Fighting` [`Gravity` + `Zap Cannon` combo!]; observed move: `Gravity` [grounds Flying-types like `Athena` & boosts accuracy `1.67x` for 5 turns]; `1,945` EXP — OHKO'd by `Limulus`'s `Close Combat`!)
+    6. `Probopass` ♂ `Lv74` (`Rock / Steel`, Ability: **`Sturdy`** [`Verified Turn 14612`!], `<90 Spe`, triggers `Anticipation` on `Water / Fighting`; observed moves: `Discharge` [`Verified Turn 14612`], `Gravity` [grounds Flying-types like `Athena` & boosts accuracy `1.67x` for 5 turns]; `1,945` EXP — break `Sturdy` first or use `Flying / Ground` `Athena`'s `Earth Power`!)
 - **Verified Ascent from Arena #1 to Arena #2 (`Turns 14407–14412`):**
   - From `(22, 57)`: walk `(25, 57) -> (25, 54)` (`bypassing small rock at (26, 56)`) -> `(26, 54)` -> 1st `/` stairs `(27, 54)..(31, 49)` -> `(33, 49)` -> 2nd `/` stairs `(34, 48)..(36, 46)` -> `(38, 46)` -> 3rd `/` stairs `(39, 45)..(41, 41)` -> snowy corridor `(42..49, 41)` (`zero wild encounters`) -> 4th `/` stairs `(50, 40)..(57, 33)` -> step `Right` onto Arena #2 `(58, 33)` (`auto-steps to (59, 33) and raises locking stone stalagmites behind player at (58, 33..35); northwest exit stairs blocked at (58, 27..29)`).
 - **Elite Four #2 — `Zariza` (`Clifftop Arena #2 (62, 28)`, `DEFEATED FIRST TRY Turn 14479!`, `+¥7,300` + **FULL 6/6 PARTY HEAL**!):**
@@ -2675,7 +2675,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; gifted by Mr. Psychic in `(24, 24)` & equipped Turn 5447!)
-- **Stats (Lv72 `Stalkern`, Verified Turn 14275 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 182/182 | Atk 91 | Def 110 | SpA 153 | SpD 137 | Spe 101
+- **Stats (Lv73 `Stalkern`, Verified Turn 14611 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 185/185 | Atk 92 | Def 112 | SpA 155 | SpD 139 | Spe 102
 - **Current Moves (FULL 4 SLOTS — `Leaf Storm` [skipped Lv64], `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
