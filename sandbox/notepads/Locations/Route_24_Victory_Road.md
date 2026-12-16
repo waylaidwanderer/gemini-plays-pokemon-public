@@ -164,7 +164,7 @@
   - **Team (`6v6` — Rock + `Cinccino` Industrial Tycoon / Robber Baron, `2x Full Restore`):**
     1. `Cubizorm` ♂ `Lv72` (`Ground / Rock`, `#214 Quartz Pokémon`, Speed `91..141`, holding **`Weakness Policy`**; no super-effective move vs `Water / Fighting` per `Anticipation`; observed moves: `Coil`, `Drill Run` [`did NOT trigger Rocky Helmet recoil when KOing holder Limulus — verified Turn 14355!`], `DiamondStorm`; `1,830` EXP — put to sleep by `Psyche`'s `Spore` & 2HKO'd by `Pollen Puff`!)
     2. `Tyranitar` ♂ `Lv73` (`Rock / Dark`, Ability: `Sand Stream`, `>89 Spe`; observed move: `Thunder Fang`; `2,815` EXP — OHKO'd by `Limulus`'s `Rocky Helmet` + `Close Combat`!)
-    3. `Cinccino` ♂ `Lv75` (`Normal`, likely `Choice Band` [`switched out when locked against Seraph`]; observed `<100%`-Acc move vs `Limulus` [`Play Rough`])
+    3. `Cinccino` ♂ `Lv75` (`Normal`, Ability: `Technician`, holding **`King's Rock`**, `>142 Spe`; observed full 4-move set: `Rock Blast`, `Tail Slap`, `Play Rough`, `Last Resort`; `1,767` EXP — wore itself down on `Limulus`'s `Rocky Helmet` & KO'd by `Close Combat`!)
     4. `Vakontite` ♂ `Lv73` (`Rock / Dragon`, Ability: `Intimidate`, no super-effective move vs `Water / Fighting` per `Anticipation`; observed move: `Stealth Rock`; `2,179` EXP — 2HKO'd by `Limulus`'s `Drain Punch`!)
     5. `Overgrove` ♂ `Lv74` (`Rock / Grass`, `<101 Spe`, high Physical Attack [not Choice-locked]; observed moves: `Wood Hammer`, `Cragalanche`)
     6. `Probopass` ♂ `Lv74` (`Rock / Steel`, `<90 Spe`, triggers `Anticipation` on `Water / Fighting` [`Gravity` + `Zap Cannon` combo!]; observed move: `Gravity` [grounds Flying-types like `Athena` & boosts accuracy `1.67x` for 5 turns]; `1,945` EXP — OHKO'd by `Limulus`'s `Close Combat`!)
