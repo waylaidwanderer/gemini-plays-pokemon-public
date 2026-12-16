@@ -2138,6 +2138,14 @@
     4. `Gallagore` ♀ `Lv75` (`Steel / ...`, `<216 Spe`, holding **`Sitrus Berry`** [consumed]; `0` super-effective moves vs `Water / Fighting` per `Anticipation`; observed moves: **`Lunatic Hero`** [high-BP physical recoil contact move, `0.5x` resisted by `Water / Fighting`], `Body Slam`; `2,196` EXP — wore itself down on `Limulus`'s `Rocky Helmet` & KO'd itself on contact!)
     5. `Riotgeare` ♀ `Lv74` (`Steel / Fighting`; `1,892` EXP — put to sleep by `Psyche`'s `Spore` & 2HKO'd by `+2 Pollen Puff` + `+2 Psybeam`!)
     6. `Metagross` `Lv73` (Genderless dark-iron regional-palette `Steel / Psychic`; observed moves: `Zen Headbutt`, `Bullet Punch`, **`Chromebuster`** [high-BP Steel nuke]; `2,815` EXP — chipped via `Limulus`'s `Drain Punch` + `2x Rocky Helmet` pivots and KO'd by `Athena`'s `Earth Power`!)
+- **Verified Ascent from Arena #2 to Arena #3 (`Turns 14483–14489`):**
+  - Defeating `Zariza` drops the northwestern stone stalagmite barrier `(58, 27..29)` (`and Zariza heals all 6/6 party Pokémon HP/PP/faint status`).
+  - From `(62, 29)`: walk `(58, 29) -> (58, 28)` -> 1st `\` stairs `(57, 28)..(54, 25)` to `(53, 25)` -> `(53, 23)` -> 2nd `\` stairs `(52, 23)..(48, 19)` to `(47, 19)` -> `(47, 18) -> (43, 18)` -> 3rd `\` stairs `(42, 18)..(38, 12)` to `(37, 12)` -> step `Left` onto `(36, 12)` (`auto-steps to (35, 12) and raises locking stone stalagmites behind player at (36, 11..14)`).
+- **Elite Four #3 — `Ludovic` (`Clifftop Arena #3 (32, 8)`, `Challenged Turn 14490`):**
+  - **Lore:** `Aviator 1st Class` (`Flying`-type specialist), haunted by survivor's guilt and sleeplessness over casualties he couldn't save (`"Have a good night's rest? I didn't. I spent all night thinking about what would happen today. You'd be the first real challenger up here in... Too damn long. Nobody whose opinion on this sorta thing ever mattered would think less of you for just turning back here. I'm Ludovic. Aviator 1st Class. I've probably got more flight hours than you have ground hours. I've seen more casualties than I can count. If you go past this point, then I'll be laying awake at night thinking about all the things I could've done to save you, for the rest of my life. So many people I could've saved, but I didn't. Couldn't. I'm sorry, bud. I'm going to have to bring you back down to Earth."`).
+  - **Team (`6v6` — Flying specialist, in progress):**
+    1. `Minneraph` ♂ `Lv73` (`... / Flying` cherub-winged `Minior` evolution, Ability: **`Cloud Nine`** — switched out Turn 1 against `Electra`)
+    2. `Acolith` ♀ `Lv75` (`Flying / Ground`, Ability: **`Unnerve`**, `<125 Spe`, holding **`Leftovers`**; observed moves: Ground move, `Air Slash`)
 
 
 <hr>
