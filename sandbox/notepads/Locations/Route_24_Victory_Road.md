@@ -191,4 +191,4 @@
     3. `Dragapult` ♂ `Lv74` (`Dragon / Ghost` stealth-fighter pseudo-legendary, `>201 Spe`, `0` super-effective moves vs `Water / Fighting` per `Anticipation`; observed moves: `Dragon Darts` [high crit rate / `Scope Lens`], `Phantom Force` [2-turn physical Ghost contact move])
     4. `Hartowar` ♂ `Lv74` (`Fighting / Flying` [or `Ghost / Fighting` — `2x` weak to Psychic], Ability: **`Vital Spirit`**, holding **`Life Orb`**; observed move: `Shadow Sneak` [`+1` Priority]; OHKO'd by `+2 Psyche`'s `Psybeam`!)
     5. `Ochieetle` ♂ `Lv74` (`Bug / Flying` [samurai-armored 4-fisted `Ledian`/beetle Fakemon — `1x` neutral to Psychic, high SpD]; observed move: `Lunge`)
-    6. `Spiritomb` ♀ `Lv75` (`Ghost / Dark` [no `Pressure` banner on entry — `Infiltrator`], completing Ludovic's Flying + Ghost haunted-aviator roster!)
+    6. `Spiritomb` ♀ `Lv75` (`Ghost / Dark` [no `Pressure` banner on entry — `Infiltrator`], `<91 Spe`; observed moves: `Confuse Ray`, `Sucker Punch` [`+1` Priority], `Ominous Wind` — completing Ludovic's Flying + Ghost haunted-aviator roster!)
