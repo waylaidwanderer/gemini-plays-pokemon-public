@@ -1975,7 +1975,7 @@
     2. Drew's #1: `Acolith` ♀ `Lv63` (`Flying / Ground`, `Unnerve`; `Earth Power`; `1,530` EXP)
     3. Hana's #2: `Whiplace` ♂ `Lv65` (`Grass / Poison`, `Unnerve`; `Spiky Shield`, OHKO'd by `Seraph`'s `Blaze` `Fiery Dance`; `1,532` EXP)
     4. Drew's #2: `Jolet` ♀ `Lv64` (`Electric`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,417` EXP)
-  - **`Clown Levity` `(33, 27)`** (`stationary at eastern cliff edge, infinitely rematchable`, `DEFEATED Turn 13335` w/ `0` Bag items & `0` faints, `+¥1,512`, `3 Pokémon` — `Psyche` -> `Lv71`, `Athena` -> `Lv71`, `Limulus` -> `Lv70`!):
+  - **`Clown Levity` `(33, 27)`** (`stationary at eastern cliff edge, NOT rematchable after defeat [verified Turn 14015: "Just remember... no matter how hard it gets, there's a clown who believes in you!"]`, `DEFEATED Turn 13335` w/ `0` Bag items & `0` faints, `+¥1,512`, `3 Pokémon` — `Psyche` -> `Lv71`, `Athena` -> `Lv71`, `Limulus` -> `Lv70`!):
     1. `Whimsicott` ♀ `Lv62` (`Grass / Fairy`, `>137 Spe`; `Hurricane`; `1,488` EXP)
     2. `Balonceo` ♀ `Lv63` (`Fighting / Fairy`, `<193 Spe`; **`Mat Block`** [has positive priority on Turn 1 in Monomyth, `Verified Turn 13329 vs 13330`!]; `1,692` EXP)
     3. `Clefairy` ♀ `Lv64` (`Fairy`; `1,033` EXP)
