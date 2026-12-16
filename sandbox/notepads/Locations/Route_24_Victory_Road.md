@@ -177,5 +177,6 @@
     1. `Forretress` ♀ `Lv73` (`Bug / Steel`; `1,699` EXP — paralyzed & 2HKO'd w/ `0` hazards set by `Electra`'s `CompoundEyes` `Magnet Thunder`!)
     2. `Starmish` `Lv74` (Genderless `Fire / ...` dying-star `Starmie` variant, `<185 Spe`, holding **`Power Herb`**; observed moves: 2-turn `Star...` nuke, `Magma Storm`; `2,325` EXP — chunked by `Electra`'s `Thunder` & KO'd by `Seraph`'s `Fiery Dance` + `Sludge Bomb`!)
     3. `Ferrothorn` ♀ `Lv74` (`Grass / Steel`, holding **`Dark Gem`** [consumed on `Payback`]; observed moves: `Payback`, `Power Whip`, `Iron Head`; `Full Restore` #1 burned!)
-    4. `Gallagore` ♀ `Lv75` (`Steel / ...`, `<216 Spe`, holding **`Sitrus Berry`** [consumed]; observed move: **`Lunatic Hero`** [high-BP physical recoil attack])
+    4. `Gallagore` ♀ `Lv75` (`Steel / ...`, `<216 Spe`, holding **`Sitrus Berry`** [consumed]; `0` super-effective moves vs `Water / Fighting` per `Anticipation`; observed moves: **`Lunatic Hero`** [high-BP physical recoil contact move, `0.5x` resisted by `Water / Fighting`], `Body Slam` — wore itself down on `Limulus`'s `Rocky Helmet` & KO'd itself on contact!)
     5. `Riotgeare` ♀ `Lv74` (`Steel / Fighting`; `1,892` EXP — put to sleep by `Psyche`'s `Spore` & 2HKO'd by `+2 Pollen Puff` + `+2 Psybeam`!)
+    6. `Metagross` `Lv73` (Genderless dark-iron regional-palette `Steel / Psychic`; observed moves: `Zen Headbutt`, `Bullet Punch`, **`Chromebuster`** [high-BP Steel nuke]; `2,815` EXP — chipped via `Limulus`'s `Drain Punch` + `2x Rocky Helmet` pivots and KO'd by `Athena`'s `Earth Power`!)
