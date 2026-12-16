@@ -139,7 +139,7 @@
 - **Grand Summit Staircases (`(140..163, 24..0)`, `Climbed Turns 14141–14148`):** Multi-tier marble staircases ascending northeast to the alpine **Ironbark League Lodge** entrance at **`East Route 26 (162, 0)`** (`warps to Ironbark League Lodge 1F (14, 25)`).
 
 ## Ironbark League Lodge & Ironbark Plateau (`Entry: East Route 26 (162, 0) <-> Lodge 1F (14, 25)`, `Entered Turn 14148`)
-- **Regional `Fly` Destination & League White-Out Respawn (`Ironbark Cabin` `(25, 4)`, `Verified Turns 14182–14183 & 14544`):** Automatically unlocks upon entering the Lodge; flying to **`Ironbark Cabin (25, 4)`** — or whiting out anywhere on **`Ironbark Plateau`** — lands at **`East Route 26 (162, 2)`** directly in front of the Lodge door `(162, 0)`!
+- **Regional `Fly` Destination & League White-Out Respawn (`Ironbark Cabin` `(25, 4)`, `Verified Turns 14182–14183, 14544, 14590–14593`):** Automatically unlocks upon entering the Lodge; flying to **`Ironbark Cabin (25, 4)`** (`16` cells Right + `2` cells Down from **`Fort Elderflower (9, 2)`**) — or whiting out anywhere on **`Ironbark Plateau`** — lands at **`East Route 26 (162, 2)`** directly in front of the Lodge door `(162, 0)`, and the **1F West Mountain Exit `(7, 21..22)`** remains permanently open on subsequent entries (`no need to re-call home or re-sleep in Challenger Bed 3F after a white-out`).
 - **Lodge Layout & Rooms (`Verified Turns 14163–14178`):**
   - **1F (`x=7..21, y=19..25`):** Front door `(14, 25)`; East Exit `(21, 20..21)` (`"Nothing but the untamed wilderness between Athanto and Old Bay Island lies on the path through there"`, blocked); West Mountain Exit `(7, 21..22)` (`gated before resting: "It's almost night-time. You should rest."`); Stairs to 2F `(20, 18)`.
   - **2F (`x=7..21, y=13..15`):** Stairs from 1F `(20, 13)`; 2 private Elite Four bedrooms `(11, 13)` & `(17, 13)`; Stairs to 3F `(8, 13)`.
@@ -153,7 +153,7 @@
 
 ## Ironbark Plateau — Mountain Gauntlet (`Entry: Lodge 1F (7, 21..22) <-> Ironbark Plateau (62, 88)`, `Entered Turn 14314`)
 - **Environment & Staircase Navigation Rules (`Verified Turns 14315–14324`):**
-  - Outdoor snowy summit map (`continuous snowfall particles active in overworld; batch movement steps, but NO Hail weather active inside Arena #1 battle!`).
+  - Outdoor snowy summit map (`continuous snowfall particles active in overworld; ALWAYS batch multi-step walks into a single top-level press_buttons list rather than 1-step tools.press_buttons loops inside run_code, since snowfall adds ~4.5s [SETTLE] per call; NO Hail weather active inside Arena battles!`).
   - **Diagonal Staircase Rail Rule (`Verified Turns 14316–14321`):** On diagonal `/` and `\` marble staircases, the bottom row where the diagonal stone balustrade cuts across the tile (`e.g. (60, 87)`) is **solid/blocked**; always align onto the **full white marble row** (`(61, 86) -> (60, 86)`, `(52, 78) -> (51, 78)`, `(45, 72) -> (44, 72)`, `(37, 68) -> (36, 68)`), and insert `"sleep 450"` between diagonal stair steps.
   - **Verified Ascent to Arena #1 (`Turns 14317–14323`):**
     - From `(62, 88)`: `Up` to `(62, 87)` -> `(61, 86)` -> `/` stairs `(60, 86)..(57, 89)` -> `(55, 86)` -> straight north stairs `(54..55, 82..80)` to `(55, 79)` -> `(52, 78)` -> 1st `\` stairs `(51, 77)..(46, 72)` -> `(45, 72)` -> 2nd `\` stairs `(44, 71)..(41, 68)` -> `(40, 68)` -> `(37, 68)` -> 3rd `\` stairs `(36, 67)..(30, 61)` -> pre-arena landing `(28, 61)`.
