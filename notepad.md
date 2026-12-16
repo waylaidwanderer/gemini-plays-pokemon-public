@@ -2119,13 +2119,13 @@
   - **Dialogue Safety Rule (`Verified Turns 14326–14328`):** Using `B` (`with 1200ms sleeps`) to advance pre-battle Elite Four speeches advances dialogue cleanly without any risk of prematurely clicking `Fight -> Move 1` once the battle menu opens.
 - **Elite Four #1 — `Douglas` (`Clifftop Arena #1 (22, 56)`, `Challenged Turn 14325`):**
   - **Lore:** Cigar-smoking industrial/oil-rig tycoon (`"I left a shareholder meeting regarding my rig in the South Sea for this. A favor, for the old man."` / `"Every pathetic Pokémon of yours you force me to K.O. costs me roughly ¥64,644,160 in lost business hours."`).
-  - **Team (`6v6` — Rock + `Cinccino` Industrial Tycoon / Robber Baron):**
-    1. `Cubizorm` ♂ `Lv72` (`Ground / Rock`, `#214 Quartz Pokémon`; no super-effective move vs `Water / Fighting` per `Anticipation`)
+  - **Team (`6v6` — Rock + `Cinccino` Industrial Tycoon / Robber Baron, `2x Full Restore`):**
+    1. `Cubizorm` ♂ `Lv72` (`Ground / Rock`, `#214 Quartz Pokémon`, Speed `91..141`, holding **`Weakness Policy`**; no super-effective move vs `Water / Fighting` per `Anticipation`; observed moves: `Coil`, `Drill Run` [`did NOT trigger Rocky Helmet recoil when KOing holder Limulus — verified Turn 14355!`], `DiamondStorm`; `1,830` EXP — put to sleep by `Psyche`'s `Spore` & 2HKO'd by `Pollen Puff`!)
     2. `Tyranitar` ♂ `Lv73` (`Rock / Dark`, Ability: `Sand Stream`, `>89 Spe`; observed move: `Thunder Fang`; `2,815` EXP — OHKO'd by `Limulus`'s `Rocky Helmet` + `Close Combat`!)
     3. `Cinccino` ♂ `Lv75` (`Normal`, likely `Choice Band` [`switched out when locked against Seraph`]; observed `<100%`-Acc move vs `Limulus` [`Play Rough`])
     4. `Vakontite` ♂ `Lv73` (`Rock / Dragon`, Ability: `Intimidate`, no super-effective move vs `Water / Fighting` per `Anticipation`; observed move: `Stealth Rock`; `2,179` EXP — 2HKO'd by `Limulus`'s `Drain Punch`!)
     5. `Overgrove` ♂ `Lv74` (`Rock / Grass`, `<101 Spe`, high Physical Attack [not Choice-locked]; observed moves: `Wood Hammer`, `Cragalanche`)
-    6. `Probopass` ♂ `Lv74` (`Rock / Steel`, triggers `Anticipation` on `Water / Fighting` [`Gravity` + `Zap Cannon` combo!]; observed move: `Gravity` [grounds Flying-types like `Athena` & boosts accuracy `1.67x` for 5 turns])
+    6. `Probopass` ♂ `Lv74` (`Rock / Steel`, `<90 Spe`, triggers `Anticipation` on `Water / Fighting` [`Gravity` + `Zap Cannon` combo!]; observed move: `Gravity` [grounds Flying-types like `Athena` & boosts accuracy `1.67x` for 5 turns]; `1,945` EXP — OHKO'd by `Limulus`'s `Close Combat`!)
 
 
 <hr>
