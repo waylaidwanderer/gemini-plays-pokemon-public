@@ -150,3 +150,16 @@
   - Interacting with Challenger Bed `(11, 11)` first reminds Iris to call home (`"Big Bro and Mom would probably like a phone call."`).
   - Calling on the complimentary Guest Phone `(17, 11)` connects to **Big Bro** & **Mom** in Chamomile Town (`Big Bro admits he thinks challenging Ironbark Plateau is dangerous, laughs that Iris is "a lot like dad was", wishes her well, and offers an optional Save prompt`).
   - Afterward, resting in Challenger Bed `(11, 11)` (`"Is it time to rest and prepare for tomorrow? > Yes"`) sleeps until morning (`Turn 14312`), when the Lodgekeeper greets Iris (`"The Elite Four are waiting... ...Stenvard is waiting."`), unlocking the **1F West Mountain Exit `(7, 21..22)`** onto **`Ironbark Plateau`**!
+
+## Ironbark Plateau — Mountain Gauntlet (`Entry: Lodge 1F (7, 21..22) <-> Ironbark Plateau (62, 88)`, `Entered Turn 14314`)
+- **Environment & Staircase Navigation Rules (`Verified Turns 14315–14324`):**
+  - Outdoor snowy summit map (`continuous snowfall particles active in overworld; batch movement steps, but NO Hail weather active inside Arena #1 battle!`).
+  - **Diagonal Staircase Rail Rule (`Verified Turns 14316–14321`):** On diagonal `/` and `\` marble staircases, the bottom row where the diagonal stone balustrade cuts across the tile (`e.g. (60, 87)`) is **solid/blocked**; always align onto the **full white marble row** (`(61, 86) -> (60, 86)`, `(52, 78) -> (51, 78)`, `(45, 72) -> (44, 72)`, `(37, 68) -> (36, 68)`), and insert `"sleep 450"` between diagonal stair steps.
+  - **Verified Ascent to Arena #1 (`Turns 14317–14323`):**
+    - From `(62, 88)`: `Up` to `(62, 87)` -> `(61, 86)` -> `/` stairs `(60, 86)..(57, 89)` -> `(55, 86)` -> straight north stairs `(54..55, 82..80)` to `(55, 79)` -> `(52, 78)` -> 1st `\` stairs `(51, 77)..(46, 72)` -> `(45, 72)` -> 2nd `\` stairs `(44, 71)..(41, 68)` -> `(40, 68)` -> `(37, 68)` -> 3rd `\` stairs `(36, 67)..(30, 61)` -> pre-arena landing `(28, 61)`.
+  - **One-Way Locking Arena Gates (`Verified Turn 14323`):** Stepping west onto `(27, 61..62)` automatically raises pointy stone stalagmite barriers at `(26, 60..62)` behind the player (`and (26, 54..56) blocks the northeastern exit staircase until Elite Four #1 is defeated`), confirming the League is a locked no-retreat gauntlet!
+  - **Dialogue Safety Rule (`Verified Turns 14326–14328`):** Using `B` (`with 1200ms sleeps`) to advance pre-battle Elite Four speeches advances dialogue cleanly without any risk of prematurely clicking `Fight -> Move 1` once the battle menu opens.
+- **Elite Four #1 — `Douglas` (`Clifftop Arena #1 (22, 56)`, `Challenged Turn 14325`):**
+  - **Lore:** Cigar-smoking industrial/oil-rig tycoon (`"I left a shareholder meeting regarding my rig in the South Sea for this. A favor, for the old man."` / `"Every pathetic Pokémon of yours you force me to K.O. costs me roughly ¥64,644,160 in lost business hours."`).
+  - **Team (`6v6`):**
+    1. `Cubizorm` ♂ `Lv72` (`Ground / Rock`, `#214 Quartz Pokémon`)
