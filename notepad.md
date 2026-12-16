@@ -155,7 +155,8 @@
 - `Locations/MtThunder.md`: Frozen cavern north of `Route 22 (18, 6)` -> `(9, 57)` & snowy exterior **`Route 23`** leading to `Fort Elderflower` & the `Peak of Kings`; `Alien Ogo` (**`Metatron`**), `TM14 Icicle Spear`, `TM04 Dual Chop`, `TM44 Rest`, `Macho Brace`, and `Rock Climb` cliff staircase `(21..24, 45..49)`.
 - `Locations/FortElderflower.md`: Walled alpine fortress town entered via `Route 23 (71, 42..44)` west gate; Willow briefing, Tavern `(40, 46)` bouncer ambush cleared (T16017), Gym #8 & `HM Rock Climb` hub.
 - `Locations/OnsenBathhouse.md`: Hidden Japanese hot-spring resort north of alpine `Route 19 (19..21, 2..5)` — **`₽100` full heal**, Willow hallway cutscene, **Gym Leader Fabrizia** cameo in Women's Bath, plus optional `Raitora` fan & sick Camerupt `Moo-Moo` berry sidequests.
-- `Locations/Route24.md`: **Route 24–26** ("The Cliff of Journey's End" & East Sea) via `Barbed Cave 1F (25, 11)` cleared tunnel; Otto's Base Camp `(26, 28)` free heal & `Holistics`, cliff stairs `(34, 29) -> (44, 38)`, and former Elite Four **`Don Luciano`** defeated 1st try (T17894).
+- `Locations/Route24.md`: **Route 24–26** ("The Cliff of Journey's End" & East Sea) via `Barbed Cave 1F (25, 11)` cleared tunnel; Otto's Base Camp `(26, 28)` free heal & `Holistics`, cliff stairs `(34, 29) -> (44, 38)`, former Elite Four **`Don Luciano`** defeated 1st try (T17894), `TM29 (85, 36)`, and Route 25 ocean current solution -> `Route 26 (57, 18)`.
+- `Locations/VictoryRuin.md`: **Victory Ruin** (Victory Road) cavern & HM puzzles; `Boss Toxicroak ♂ Lv. 68` (`(39, 20)` ambush) defeated 1st try (T18172, `0/4` items).
 
 
 <hr>
