@@ -2143,9 +2143,10 @@
   - From `(62, 29)`: walk `(58, 29) -> (58, 28)` -> 1st `\` stairs `(57, 28)..(54, 25)` to `(53, 25)` -> `(53, 23)` -> 2nd `\` stairs `(52, 23)..(48, 19)` to `(47, 19)` -> `(47, 18) -> (43, 18)` -> 3rd `\` stairs `(42, 18)..(38, 12)` to `(37, 12)` -> step `Left` onto `(36, 12)` (`auto-steps to (35, 12) and raises locking stone stalagmites behind player at (36, 11..14)`).
 - **Elite Four #3 — `Ludovic` (`Clifftop Arena #3 (32, 8)`, `Challenged Turn 14490`):**
   - **Lore:** `Aviator 1st Class` (`Flying`-type specialist), haunted by survivor's guilt and sleeplessness over casualties he couldn't save (`"Have a good night's rest? I didn't. I spent all night thinking about what would happen today. You'd be the first real challenger up here in... Too damn long. Nobody whose opinion on this sorta thing ever mattered would think less of you for just turning back here. I'm Ludovic. Aviator 1st Class. I've probably got more flight hours than you have ground hours. I've seen more casualties than I can count. If you go past this point, then I'll be laying awake at night thinking about all the things I could've done to save you, for the rest of my life. So many people I could've saved, but I didn't. Couldn't. I'm sorry, bud. I'm going to have to bring you back down to Earth."`).
-  - **Team (`6v6` — Flying specialist, in progress):**
-    1. `Minneraph` ♂ `Lv73` (`... / Flying` cherub-winged `Minior` evolution, Ability: **`Cloud Nine`** — switched out Turn 1 against `Electra`)
-    2. `Acolith` ♀ `Lv75` (`Flying / Ground`, Ability: **`Unnerve`**, `<125 Spe`, holding **`Leftovers`**; observed moves: Ground move, `Air Slash`)
+  - **Team (`6v6` — Flying + stealth-jet `Dragapult`, in progress):**
+    1. `Minneraph` ♂ `Lv73` (`Ghost / Flying` cherub-winged `Minior` evolution, Ability: **`Cloud Nine`**, Speed `126..184`, holding **`Wacan Berry`** [consumed]; observed full 4-move set: `Shadow Ball`, **`Cloudburst`** [`~100 BP` Special Flying STAB], `Tailwind`, `Wish`)
+    2. `Acolith` ♀ `Lv75` (`Flying / Ground`, Ability: **`Unnerve`**, `<125 Spe`, holding **`Leftovers`**; observed full 4-move set: Ground move [`0x` vs Flying], `Air Slash`, `Sing`, `Roost`)
+    3. `Dragapult` ♂ `Lv74` (`Dragon / Ghost` stealth-fighter pseudo-legendary — switched in at `~70%` HP on `Athena`'s `Air Slash`)
 
 
 <hr>
