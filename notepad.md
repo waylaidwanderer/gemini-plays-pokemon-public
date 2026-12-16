@@ -1994,7 +1994,7 @@
   - **Post-Battle Cutscene (`Turns 13437–13444`):** Does NOT auto-heal party (`Santana's Rest Camp (26, 28)` is right back up the cliff staircase for a free `6/6` heal); registers **`Uncle Luciano`** in the `PokéNav` and wishes Iris luck defeating Stenvard (`"Look me up when it's all over."` -> `"Arrivederci."`).
 - **Eastern Sea & Sandbar (`Route 24 / Route 25`, `x = 58..119`, `Verified Turns 13455–13481`):**
   - Beach north of `y = 34` (`(51..58, 32..35)`) is sealed by decorative boulders/coral (`note: small green grass tufts on sand are solid obstacles!`).
-  - Surfing east from `(58, 37)` leads to an elongated sandbar (`x = 74..101, y = 34..39`) with patrolling Swimmers (`(82, 41)` & `(93, 32)`) and a **Golden TM Ball at `(85, 36)` = `TM29 Dream Eater`** (`Collected Turn 13461`).
+  - Surfing east from `(58, 37)` leads to an elongated sandbar (`x = 74..101, y = 34..39`) with patrolling Swimmers (`Swimmer Joan` at `(72..82, 41)` [`DEFEATED Turn 14045`, `+¥1,206` w/ `Amulet Coin`, `3 Pokémon`: `Cephalpalm Lv63` (weak to Bug, `Ice Beam`), `Pyukumuku ♂ Lv67` (`Innards Out`, `Toxic`, `Recover`), `Tonsatuzi ♀ Lv62` (`Discharge`)] & Swimmer #2 at `(93, 32)`) and a **Golden TM Ball at `(85, 36)` = `TM29 Dream Eater`** (`Collected Turn 13461`).
   - **Wild Sea Encounter (`Route 25`, `x = 102..119`):**
     - `#304 Bulboyant` (`Lv57`, **`Ice / Electric`**, `3'11"`, `715.4 lbs.`, `Illuminate Pokémon` — observed `Haze`; **CAUGHT & NICKNAMED `Fresnel` Turn 13479!**)
 
