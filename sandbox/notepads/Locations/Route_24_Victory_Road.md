@@ -139,7 +139,7 @@
 - **Grand Summit Staircases (`(140..163, 24..0)`, `Climbed Turns 14141–14148`):** Multi-tier marble staircases ascending northeast to the alpine **Ironbark League Lodge** entrance at **`East Route 26 (162, 0)`** (`warps to Ironbark League Lodge 1F (14, 25)`).
 
 ## Ironbark League Lodge & Ironbark Plateau (`Entry: East Route 26 (162, 0) <-> Lodge 1F (14, 25)`, `Entered Turn 14148`)
-- **Regional `Fly` Destination (`Ironbark Cabin` `(25, 4)`, `Verified Turns 14182–14183`):** Automatically unlocks upon entering the Lodge; flying to **`Ironbark Cabin (25, 4)`** lands at **`East Route 26 (162, 2)`** directly in front of the Lodge door `(162, 0)`!
+- **Regional `Fly` Destination & League White-Out Respawn (`Ironbark Cabin` `(25, 4)`, `Verified Turns 14182–14183 & 14544`):** Automatically unlocks upon entering the Lodge; flying to **`Ironbark Cabin (25, 4)`** — or whiting out anywhere on **`Ironbark Plateau`** — lands at **`East Route 26 (162, 2)`** directly in front of the Lodge door `(162, 0)`!
 - **Lodge Layout & Rooms (`Verified Turns 14163–14178`):**
   - **1F (`x=7..21, y=19..25`):** Front door `(14, 25)`; East Exit `(21, 20..21)` (`"Nothing but the untamed wilderness between Athanto and Old Bay Island lies on the path through there"`, blocked); West Mountain Exit `(7, 21..22)` (`gated before resting: "It's almost night-time. You should rest."`); Stairs to 2F `(20, 18)`.
   - **2F (`x=7..21, y=13..15`):** Stairs from 1F `(20, 13)`; 2 private Elite Four bedrooms `(11, 13)` & `(17, 13)`; Stairs to 3F `(8, 13)`.
