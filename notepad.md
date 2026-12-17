@@ -1021,7 +1021,7 @@
   - **`Route 29`** (`western bridge/channel`) -> **`Battle Frontier`** (`2-cell horizontal island`) -> **`Route 30`** (`blockaded on the Mandrake City side by Black Sands PMC Seagallops`).
 
 ## Route 27 (`West Seamless Border: Ironbark Plateau (79, y) <-> Route 27 (0, y - 68)`, `Entered Turn 15775`)
-- **Environment & Fast Healing Loop (`Verified Turns 15796–15798`):** Clear sunny alpine snow trail (`no snowfall particles`). From `Route 27 (25, 5)` on the `Fly` Map, `Cascade City (16, 6)` is `9x Left + 1x Down` (`and Ironbark Cabin (25, 4) is 9x Right + 2x Up from Cascade City`). Fast Lodge `1F` transit from `(14, 25)` bypassing armchair `(16, 21)`: `Up x3 -> Right x3 -> Up -> Right x5` out `(21, 21)` to `Ironbark Plateau (68, 88)`, then `Right x3 -> Up x11 -> Right x17` onto `Route 27 (8, 9)`.
+- **Environment & Fast Healing Loop (`Verified Turns 15796–15800`):** Clear sunny alpine snow trail (`no snowfall particles`). From `Route 27 (25, 5)` on the `Fly` Map, `Cascade City (16, 6)` is `9x Left + 1x Down` (`and Ironbark Cabin (25, 4) is 9x Right + 2x Up from Cascade City`). Fast Lodge `1F` transit from `(14, 25)` bypassing armchair `(16, 21)`: `Up x3 -> Right x3 -> Up -> Right x5` out `(21, 21)` to `Ironbark Plateau (68, 88)`, then `Right x3 -> Up x5 -> ["Up", "sleep 450"] * 3 -> Up x3 -> Right x14` (`spacing the stairs at (71, 82..81) so you clear tree (76, 78..80) on y = 77!`) onto `Route 27 (5, 9)`.
 - **Exploration Notes:**
   - Enters along upper ridge `(0..9, 9..12)` leading to southern mountain staircases `(4..5, 13..22)` and `(4..5, 29..30)`.
   - **Snowy Tall Grass:** Starts at `(0..4, 33..35+)` immediately south of the second staircase.
