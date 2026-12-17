@@ -20,7 +20,7 @@
 
 ## Route 24 East Sea -> Route 25 Ocean Currents -> Route 26 (Solved T18120)
 - **Otto's Camp Advice `(26, 28)`:** League has been gone/abandoned for years; only ruins, turbulent waters, and frozen wastes lie east.
-- **Route 24 Sea Peninsula `(74..101, 34..39)`:** Collected **`TM29`** at **`(85, 36)`** (gold-topped PokéBall); bypassed optional Swimmers near `(83, 40)` & `(90, 32)`; crossed into **`Route 25 (0, 72)`** from `(119, 34)`.
+- **Route 24 Sea Peninsula `(74..101, 34..39)`:** Collected **`TM29 (Dream Eater)`** at **`(85, 36)`** (gold-topped PokéBall); bypassed optional Swimmers near `(83, 40)` & `(90, 32)`; crossed into **`Route 25 (0, 72)`** from `(119, 34)`.
 - **Route 25 Current Solution:**
   1. Western calm strip `x=0` -> ride **`(0, 67)`** east -> calm pocket `(15, 60)`.
   2. Middle north lane **`(16, 59)`** *(avoid `(15, 59)` west loop & `(17, 59)` east trap chute)* -> calm lake `(22, 52)`.

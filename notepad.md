@@ -653,7 +653,7 @@
 - **`(39, 29)` (2nd Tier NE):** Elderflower Guard Quarters (stationary Knight wants a `"suitably knightly Pokémon"`).
 - **`(6, 34)` (2nd Tier NW):** **In-Game Trade** — Your **`Aromatisse`** (`Titania` in Box 2) for her **`Venggal`**.
 - **`(16, 8)` (3rd Tier NW):** **`Tailwind` Move Tutor**!
-- **SE Hill Plateau (`(43..44, 53..55)` via stairs `(43..44, 57..58)`):** Defeated **Gambler Trio** (3-battle, 9-mon gauntlet, `0` items, `0` faints) -> collected **`TM46`**!
+- **SE Hill Plateau (`(43..44, 53..55)` via stairs `(43..44, 57..58)`):** Defeated **Gambler Trio** (3-battle, 9-mon gauntlet, `0` items, `0` faints) -> collected **`TM46 (Brutal Swing)`**!
 - **3rd Tier Summit `(30, 17)`:** **Elderflower Archives / Gym #8** (reached via Staircase 1 `(33, 36..32)` -> Staircase 2 `(11, 30..27)` -> `(18, 18)`).
 
 
@@ -1584,7 +1584,7 @@
 
 ## Route 24 East Sea -> Route 25 Ocean Currents -> Route 26 (Solved T18120)
 - **Otto's Camp Advice `(26, 28)`:** League has been gone/abandoned for years; only ruins, turbulent waters, and frozen wastes lie east.
-- **Route 24 Sea Peninsula `(74..101, 34..39)`:** Collected **`TM29`** at **`(85, 36)`** (gold-topped PokéBall); bypassed optional Swimmers near `(83, 40)` & `(90, 32)`; crossed into **`Route 25 (0, 72)`** from `(119, 34)`.
+- **Route 24 Sea Peninsula `(74..101, 34..39)`:** Collected **`TM29 (Dream Eater)`** at **`(85, 36)`** (gold-topped PokéBall); bypassed optional Swimmers near `(83, 40)` & `(90, 32)`; crossed into **`Route 25 (0, 72)`** from `(119, 34)`.
 - **Route 25 Current Solution:**
   1. Western calm strip `x=0` -> ride **`(0, 67)`** east -> calm pocket `(15, 60)`.
   2. Middle north lane **`(16, 59)`** *(avoid `(15, 59)` west loop & `(17, 59)` east trap chute)* -> calm lake `(22, 52)`.

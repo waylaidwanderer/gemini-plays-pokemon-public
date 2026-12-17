@@ -55,5 +55,5 @@
 - **`(39, 29)` (2nd Tier NE):** Elderflower Guard Quarters (stationary Knight wants a `"suitably knightly Pokémon"`).
 - **`(6, 34)` (2nd Tier NW):** **In-Game Trade** — Your **`Aromatisse`** (`Titania` in Box 2) for her **`Venggal`**.
 - **`(16, 8)` (3rd Tier NW):** **`Tailwind` Move Tutor**!
-- **SE Hill Plateau (`(43..44, 53..55)` via stairs `(43..44, 57..58)`):** Defeated **Gambler Trio** (3-battle, 9-mon gauntlet, `0` items, `0` faints) -> collected **`TM46`**!
+- **SE Hill Plateau (`(43..44, 53..55)` via stairs `(43..44, 57..58)`):** Defeated **Gambler Trio** (3-battle, 9-mon gauntlet, `0` items, `0` faints) -> collected **`TM46 (Brutal Swing)`**!
 - **3rd Tier Summit `(30, 17)`:** **Elderflower Archives / Gym #8** (reached via Staircase 1 `(33, 36..32)` -> Staircase 2 `(11, 30..27)` -> `(18, 18)`).
