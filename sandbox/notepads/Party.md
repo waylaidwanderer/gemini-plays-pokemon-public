@@ -38,8 +38,8 @@
 - **Verified Evolution Method (`Turn 1919`):** `Sleepillar` -> Lv10 `Cozycoon` -> **level up to `Lv20+` while `SLP` (asleep from `Rest`)** -> **`Serenight`**!
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
-- **Held Item:** `Silver Powder` (+20% Bug-type move power; equipped Turn 249)
-- **Stats (Lv76 `Serenight`, Verified Turn 15040 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 214/214 | Atk 96 | Def 140 | SpA 194 | SpD 138 | Spe 148
+- **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; equipped over `Amulet Coin` on Turn 15113)
+- **Stats (Lv77 `Serenight`, Verified Turn 15127 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 217/217 | Atk 97 | Def 142 | SpA 196 | SpD 139 | Spe 150
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)
