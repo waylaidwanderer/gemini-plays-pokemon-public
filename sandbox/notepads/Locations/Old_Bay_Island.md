@@ -11,4 +11,13 @@
 ## Route 27 (`West Seamless Border: Ironbark Plateau (79, y) <-> Route 27 (0, y - 68)`, `Entered Turn 15775`)
 - **Environment:** Clear sunny alpine snow trail (`no snowfall particles`).
 - **Exploration Notes:**
-  - Enters along upper ridge `(0..9, 9..12)` leading to southern mountain staircase `(4..5, 13+)`.
+  - Enters along upper ridge `(0..9, 9..12)` leading to southern mountain staircases `(4..5, 13..22)` and `(4..5, 29..30)`.
+  - **Snowy Tall Grass:** Starts at `(0..4, 33..35+)` immediately south of the second staircase.
+- **Trainers (`Route 27`):**
+  - **`Ace Trainer Tyrell & Ace Trainer Aoife` `(4, 31) & (6, 31)`** (`Double Battle ambush at (5, 31)`, `DEFEATED Turn 15793` w/ `0` Bag items used, **`+¥7,056`**, `6 Pokémon` [`3 + 3`] — `Seraph` -> `Lv80`, `Psyche` -> `Lv80`, `Athena` -> `Lv79`, `Demeter` -> `Lv78`; Aoife warns `"you actually shouldn't go any further than this..."`):
+    1. Tyrell's #1: `Frigidier` ♀ `Lv74` (`Ice / Fighting` or `Ice / Ghost` — `1x` Electric, `0.5x` Bug; `2,146` EXP)
+    2. Aoife's #1: `Monstria` ♀ `Lv73` (`Poison / Dragon`, `<154 Spe`; `Clang. Scale` [`110 BP` spread Dragon, `-1 Def`]; `2,158` EXP)
+    3. Tyrell's #2: `Bogrudge` ♂ `Lv73` (`Grass / Ground`, OHKO'd by `Seraph`'s `Fiery Dance`; `2,137` EXP)
+    4. Tyrell's #3: `Praxe` ♂ `Lv73` (`Bug / Steel`, OHKO'd by `Seraph`'s `Fiery Dance`; `2,085` EXP)
+    5. Aoife's #2: `Gelania` ♀ `Lv74` (`Grass`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,976` EXP)
+    6. Aoife's #3: `Pineova` ♀ `Lv74` (`Rock / Psychic`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `2,114` EXP)

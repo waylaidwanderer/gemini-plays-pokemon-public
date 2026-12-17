@@ -1023,7 +1023,16 @@
 ## Route 27 (`West Seamless Border: Ironbark Plateau (79, y) <-> Route 27 (0, y - 68)`, `Entered Turn 15775`)
 - **Environment:** Clear sunny alpine snow trail (`no snowfall particles`).
 - **Exploration Notes:**
-  - Enters along upper ridge `(0..9, 9..12)` leading to southern mountain staircase `(4..5, 13+)`.
+  - Enters along upper ridge `(0..9, 9..12)` leading to southern mountain staircases `(4..5, 13..22)` and `(4..5, 29..30)`.
+  - **Snowy Tall Grass:** Starts at `(0..4, 33..35+)` immediately south of the second staircase.
+- **Trainers (`Route 27`):**
+  - **`Ace Trainer Tyrell & Ace Trainer Aoife` `(4, 31) & (6, 31)`** (`Double Battle ambush at (5, 31)`, `DEFEATED Turn 15793` w/ `0` Bag items used, **`+¥7,056`**, `6 Pokémon` [`3 + 3`] — `Seraph` -> `Lv80`, `Psyche` -> `Lv80`, `Athena` -> `Lv79`, `Demeter` -> `Lv78`; Aoife warns `"you actually shouldn't go any further than this..."`):
+    1. Tyrell's #1: `Frigidier` ♀ `Lv74` (`Ice / Fighting` or `Ice / Ghost` — `1x` Electric, `0.5x` Bug; `2,146` EXP)
+    2. Aoife's #1: `Monstria` ♀ `Lv73` (`Poison / Dragon`, `<154 Spe`; `Clang. Scale` [`110 BP` spread Dragon, `-1 Def`]; `2,158` EXP)
+    3. Tyrell's #2: `Bogrudge` ♂ `Lv73` (`Grass / Ground`, OHKO'd by `Seraph`'s `Fiery Dance`; `2,137` EXP)
+    4. Tyrell's #3: `Praxe` ♂ `Lv73` (`Bug / Steel`, OHKO'd by `Seraph`'s `Fiery Dance`; `2,085` EXP)
+    5. Aoife's #2: `Gelania` ♀ `Lv74` (`Grass`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,976` EXP)
+    6. Aoife's #3: `Pineova` ♀ `Lv74` (`Rock / Psychic`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `2,114` EXP)
 
 
 <hr>
@@ -2795,7 +2804,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv78 `Acolith`, Verified Turn 15503 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 243/243 | Atk 119 | Def 164 | SpA 155 | SpD 170 | Spe 133
+- **Stats (Lv79 `Acolith`, Verified Turn 15794 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 246/246 | Atk 121 | Def 166 | SpA 157 | SpD 172 | Spe 135
 - **Current Moves (FULL 4 SLOTS — `Rock Climb` [learned & forgotten Turn 12085], `Dig` [replaced Lv62], `Hurricane` [skipped Lv59], `Skull Bash` [skipped Lv53], `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], **`Rock Climb`** [`unlocked via HM08 + Badge #8 on Turn 12079`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `124 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Earth Power` (Ground, Special, **90 BP** STAB, 100% Acc, 10 PP — **135 effective BP single-target Special Ground STAB off `124 SpA` + 10% `-1 Sp. Def` [zero friendly fire in Doubles; `Dig` remains permanently unlocked in field usage]!** Learned Lv62 on Turn 11497 over `Dig`!)
