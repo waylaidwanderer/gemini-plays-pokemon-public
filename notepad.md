@@ -2193,10 +2193,13 @@
 - **1F East & Waterfall Terrace -> Room 2 Ice Cavern (Cleared T18229):** Climbed east diagonal stairs `(46, 30) -> (50, 33)`, collected **`Dive Ball (50, 23)`**, Surfed east from `(59, 23)`, climbed 10-tile mega-waterfall `(62, 23) -> (62, 14)` (`Waterfall` from south tile `(62, 24)`), dismounted west `(57, 8)`, and entered upper cave doorway **`(46, 5)` -> Room 2 Ice Cavern `(10, 52)`**.
 - **Room 2 Ice Cavern (CLEARED T18378):** Solved 3 Strength/Rock Smash puzzles (`(21..23, 55..57)`, `(16..19, 44..47)`, `(22..26, 24..27)`) and climbed 4 Waterfalls (`(30..31, 52..55)`, `(9..10, 42..45)`, `(33..34, 35..37)`, grand 3-wide `(23..25, 14..21)`). Pale ice crystals act like Barbed Cave floor spikes (`-1/8` HP to grounded mons); boulders can be reset by pressing `A` while Strength is active. Collected **`Max Revive (23, 58)`**, **`Ice Gem (37, 47)`**, and **`Abi. Capsule (18, 13)`** (Blue PokéBall). Exited north via **`(24, 5)` -> Room 3 `(11, 6)`**.
 - **Room 3 (CLEARED T18460):** Followed upper frost hall east -> rode Waterfall `(30..31, 12..14)` DOWN -> stairs `(30..31, 23..25)` & `(36..37, 30..32)` -> Surfed west `(33, 35) -> (14, 34)` -> rode **33-tile mega-waterfall `(13..14, 35..68)` DOWN** into Deep Purple Stone Sanctum. Collected **`Razor Fang`** from Blue PokéBall **`(23, 72)`**. Exited via ladder **`(36, 70)` -> Room 4 `(1, 19)`**.
-- **Room 4 (In Progress T18460):** Side ladder `(12, 15)` leads to `Room 5 (20, 20)` cracking-glass return pit (jump-left ledge `(22, 20..23)` from east stairs, item visible at `(16, 17)`). Main path goes south `(6, 20..23)` -> stairs `(12..13, 34..36)` -> Surf north across lake to `(21, 24)` -> broken fences -> **`Max Revive (18, 16)`** -> east stairs `(28..29, 17..18)` -> east fence corridor `(31, 18)`.
+- **Room 4 (In Progress T18460–T18556):** Side ladder `(12, 15)` leads to `Room 5 (20, 20)` cracking-glass return pit (jump-left ledge `(22, 20..23)` from east stairs, item visible at `(16, 17)`). Main path goes south `(6, 20..23)` -> stairs `(12..13, 34..36)` -> Surf north across lake to `(21, 24)` -> broken fences -> **`Max Revive (18, 16)`** -> east stairs `(28..29, 17..18)` -> east fence corridor `(31, 18)` (`Boss Venggal`) -> **`Max Elixir (50, 19)`** -> SE stairs `(41..42, 37..39)` -> **`(44, 39)` (`Boss Baskoil` ambush)**.
 - **Unexplored Side Paths Spotted:** 1F south stairs `(12..13, 21..22)` -> lower water basin `(17..25, 23)`; west-down stairs `(35..36, 27..30)`; east shore stairs below waterfall `(67, 27)`; west-up stairs `(43, 9..11)` -> upper cliff item `(25, 14)`.
 
 ## Boss Encounters
+- **Victory Ruin Boss Mechanics (Verified T18164–T18555):**
+  - Scripted wild Boss ambushes are **unrunnable (`"You can't escape!"` — does NOT consume your turn, returns to command menu!)** and share the **4-item battle cap** & **50% blackout penalty**.
+  - **Wall-Breaker Bosses (`+3 Def`, `+3 SpD`, `+2/+3 SpA`):** Critical hits completely ignore `+3 Def`/`+3 SpD` (`3.75x` normal damage!).
 - **`Boss Toxicroak ♂ Lv. 68`** (`Victory Ruin 1F (39, 20)` scripted ambush — **Defeated 1st Try, T18172, `0 / 4` battle items used!**):
   - **Boss Aura:** `+2 Speed` (plus inflated Boss Attack — `0.5x` `Poison Jab` dealt `114` dmg to `133 Def` `Shellie`!).
   - **Moves Seen:** `Flatter`, `Poison Jab`.
@@ -2215,6 +2218,13 @@
   - **Boss Aura:** `+2 Speed` (inflated Boss Atk — `Poltergeist` OHKO'd 226 HP `Orpheus`, `Caspian`, `Shellie`).
   - **Moves Seen:** `Poltergeist` (110 BP physical Ghost), custom move **`Crisis Claw`** (neutral on Dark/Fighting, high/guaranteed crit in low HP!).
   - **Victory:** `Ares` tanked `Crisis Claw` (`60 HP`) and chipped 45% w/ `Crunch`; `Caspian` landed priority `Aqua Jet` x3 (using `Revive x2` while saving both `Max Revives` and `Full Restore`!) to finish it!
+- **`Boss Baskoil ♀ Lv. 72`** (`Victory Ruin Room 4 (44, 39)` scripted ambush — **Scouted T18527–T18556; Attempt 1 entered bruised w/ 0 Revives/Potions -> blacked out to Otto's Camp saving `Max Revive x2` & `Full Restore x1`, wallet `₽23,844`!**):
+  - **Verified Typing:** **`Electric/Ice`** (verified T18534/T18546/T18554: 2x weak to Ground `Earth Power`, 2x weak to Fire `Flare Blitz`, 1x neutral to Steel `Copper Slash`!). 2x weak to **Fire, Ground, Fighting, Rock**.
+  - **Boss Aura:** **`+3 Def`, `+3 SpD`, `+3 SpA`** (NO Speed boost!).
+  - **Verified Speed:** **`110–120 Spe`** (outsped `Shellie` 94 & `Ares` 109; outsped by `Orpheus` 121, `Electra` 169, `Vulcan` 175, `Caspian` 220).
+  - **Verified Max HP & Damage Benchmarks:** **`~345 Max HP`** (verified via `31` `Flare Blitz` recoil = `93` exact dmg = `~27%` HP!). `Orpheus` `Wise Glasses Earth Power` = `~17%`; `Caspian` `Copper Slash` = `~8%`.
+  - **Moves Seen:** STAB **`Thunderbolt`**, STAB **`Ice Beam`** (OHKO'd bruised `147 HP` `Shellie`; full-HP `263/263` `Shellie` tanks 1 `Ice Beam`!).
+  - **Guaranteed Rematch Plan (0 RNG, saves `Focus Sash`!):** Lead `Vulcan` (`Charcoal` `Flare Blitz` `27%`) -> `Shellie` (263 HP tanks `Ice Beam`, `Earth Power` `18%`) -> `Orpheus` (`Earth Power` `17%`) -> `Caspian` uses bought `Revive` #1 on `Vulcan` -> `Vulcan` #2 (`Flare Blitz` `27%`) -> `Ares` uses bought `Revive` #2 on `Vulcan` -> `Vulcan` #3 (`Flare Blitz` `27%`) = **`116%` deterministic KO** (`2/4` battle items)!
 
 
 <hr>
