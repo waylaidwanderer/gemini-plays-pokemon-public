@@ -9,19 +9,19 @@
 - **Webbed Woods Entrance:** East warp arrow at `(20, 12)-(20, 13)` -> warps to Webbed Woods `(9, 12)`. (South side of Route 1 `(17, 15)` is blocked by trees.)
 
 ## Webbed Woods
-- **West Entrance:** `(9, 12)` (returns to Route 1). Starter crate clearing at `(14, 13)`.
+- **West Entrance:** `(9, 12)` (returns to Route 1). Starter crate clearing at `(14, 13)` (`one year later in post-game, overgrown with vines: "It's the box that you found your first Pokémon in. Nobody's moved it, still..."`, `Verified Turn 15431`).
 - **Signpost at `(16, 10)`:** `-Webbed Woods- Watch for falling arachnids`
 - **Items & Trees Found:**
   - `(20, 7)` (via north-west clearing `(15, 8) -> (20, 8)`): **1x Antidote** (collected Turn 104).
   - `(19, 19)` (north-west bank of pond via south-west channel `(22, 24) -> (17, 24) -> (17, 21) -> (19, 20)`): **1x PokéBall** (collected Turn 125).
-  - `(33, 22)` (east clearing below pond): **Apricorn Tree** — yielded **1x Blu. Apricorn** (collected Turn 110).
+  - `(33, 22)` (east clearing below pond): **Apricorn Tree** — yielded **1x Blu. Apricorn** (collected Turn 110; respawned post-game `Turn 15442`).
   - `(40, 5)` (north-east dead-end clearing via `(38, 14) -> (42, 14) -> (42, 7) -> (40, 6)`; yellow flower tufts break automatically when stepped on!): **1x Antidote** (collected Turn 129).
   - `(47, 24)` (south-east dead-end grass pocket via `(38, 21) -> (47, 21) -> (47, 23)`, camouflaged inside tall grass): **1x Potion** (collected Turn 132).
   - `(15, 35)` (south-west grass pocket via `(22, 42) -> (15, 42) -> (15, 36)`, exits via `(20, 36)` shortcut ledge): **1x Paralyze Heal** (collected Turn 177).
   - `(39, 48)` (deep south-east pocket via `(44, 42) -> (44, 49) -> (40, 48)`): **1x PokéBall** (collected Turn 184).
 - **NPCs & Landmarks:**
   - `(34, 19)`: **Trainer Tips Sign** — `"It's against the rules to use more than four items during a battle."` (Verified Turn 127).
-  - `(32, 25)`: **Youngster Jimmy** — **DEFEATED Turn 164** (`Kernut` ♂ Lv3 (`Grass`, `Bide`) + `Shope` ♀ Lv4 (Jackalope Fakemon, `Tackle`, high crit rate?)).
+  - `(32, 25)`: **Youngster Jimmy** — **DEFEATED Turn 164** (`Kernut` ♂ Lv3 (`Grass`, `Bide`) + `Shope` ♀ Lv4 (Jackalope Fakemon, `Tackle`, high crit rate?)). **POST-GAME REMATCH DEFEATED Turn 15454** (`Double Battle`, `¥1,136`, registers in PokéNav & mentions `"I can't wait to take on the League when it's all set back up, like you said it'd be!"`: `Sunflora ♂ Lv70`, `Keratinger ♀ Lv69` [`Intimidate`], `Whimsicott ♂ Lv71` [`Hurricane`]).
   - `(39, 30)-(41, 30)`: One-way shortcut ledge east of southern tall grass.
   - `(24, 34)`: **Bug Catcher Tim** — **DEFEATED Turn 175** (`Spinarak` ♀ Lv3 + `Joltik` ♀ Lv4 (`Unnerve`, `Absorb`)).
   - **Southern Loop Routing:** From `(33, 33)` go west on `y=34` past Tim `(24, 34)`, south on `x=22` to `(22, 42)`, east through grass `(25, 42)..(37, 42)` to `(44, 42)`, then north `(46, 41)..(46, 35)` to **Bug Catcher Skip** at `(49, 35)` — **DEFEATED Turn 189** (`Combee` ♂ Lv5, OHKO'd by `Ember`).
