@@ -57,7 +57,12 @@
   - **1F Postboard `(5, 2)`:** *"Whoever left your underwear in the laundromat... Gross."*
   - **2F West `(5, 14)` (`CLEARED Turn 4885`):** Woman `(23, 33)` gifts **`HP Up`**!
   - **2F East `(13, 14)` (`NeverMeltIce Buyer`):** Grandfather `(5, 18)` offers *"a fat stack"* to buy our **`NeverMeltIce`** (`kept NeverMeltIce for now; available anytime if extra cash is needed!`).
-- **El Desperado Casino `(31, 44)` (`Verified Turns 1343, 4795`):** Blocked by bouncer at `(31, 45)` (`"Sorry. The El Desperado casino is currently under repairs."`).
+- **El Desperado Casino `(31, 44)` (`OPEN in Post-Game! Explored Turns 15628–15633`):** Run by **`Santana` & `Fabrizia`'s `Rose Union`** (staff wear `Cacturne`-flower sombreros!).
+  - **1F (`Exit mat (10, 48)`, Elevator `(10, 32)`):**
+    - **Clerk `(2, 35)`:** Coin Cashier (`50 Coins = ¥1,000`, `500 Coins = ¥10,000`).
+    - **Clerk `(4, 35)`:** Pokémon Prizes — **`Icsule` (`500 Coins`)**, **`Farfetch'd` (`2,800 Coins`)**, **`Ditto` (`4,000 Coins`)**, **`Rotom` (`6,500 Coins`)**.
+    - **Clerk `(5, 35)`:** Evolution Prizes — `Fire Stone`, `Water Stone`, `Thunder Stone`, `Leaf Stone`, `Sun Stone`, `Metal Coat` (`3,000 Coins` each).
+    - **Clerk `(6, 34)`:** Secret Base Prize — `Home Pinball` (`7,777 Coins`).
 - **South Street Syndicate Rumor (`Mobster at (45, 45)`, `Turn 4796`):** *"The boss's consigliere is harder to meet wit' than Uncle Luc' himself. Must be tough, runnin' them numbers all day. Fatcat. Ptooey."* (Note south alleyways also branch downward at `x = 38, y = 48..50` and `x = 45, y = 48..50`!)
 - **South Apartment Building N `(43, 44)` (`Explored & CLEARED Turns 4796–4817`):** 4-story apartment block.
   - **1F Postboard `(5, 2)`:** *"New to the area, looking for friends! Love the movies, good food, and music. Not looking to participate in any organized crime. -Robin Banks 555-2356"*
