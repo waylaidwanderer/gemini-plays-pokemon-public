@@ -39,7 +39,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Focus Sash` (prevents 1-hit KO from full HP; equipped over `Twisted Spoon` on Turn 15245 for Champion `Stenvard`)
-- **Stats (Lv78 `Serenight`, Verified Turn 15220 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 219/219 | Atk 98 | Def 143 | SpA 199 | SpD 141 | Spe 152
+- **Stats (Lv79 `Serenight`, Verified Turn 15495 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 222/222 | Atk 99 | Def 145 | SpA 201 | SpD 143 | Spe 154
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)
@@ -65,7 +65,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `CompoundEyes` (Boosts move Accuracy by **`1.3x`** [`70% Thunder -> 91% Acc`, `90% Thunder Wave -> 100% Acc`] — switched from `Unnerve` via `Abi. Capsule` on Turn 14194!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; equipped over `Amulet Coin` on Turn 11923 before 8th Gym; `Amulet Coin` & `Wise Glasses` stored in `Battle Items`)
-- **Stats (Lv77 `Galvantula`, Verified Turn 15332 — relearned `Sucker Punch` Turn 14565 & `Thunder` Turn 14202; skipped `Agility` Lv41):** HP 211/211 | Atk 142 | Def 118 | SpA 169 | SpD 123 | Spe 198
+- **Stats (Lv78 `Galvantula`, Verified Turn 15501 — relearned `Sucker Punch` Turn 14565 & `Thunder` Turn 14202; skipped `Agility` Lv41):** HP 214/214 | Atk 143 | Def 119 | SpA 171 | SpD 125 | Spe 200
 - **Current Moves (FULL 4 SLOTS — `Thunder Wave` [replaced w/ `Sucker Punch` Turn 14565], `Discharge` [80 BP, replaced w/ `Thunder` Turn 14202], `Signal Beam` [replaced w/ `Sticky Web` Turn 11526], `Electro Ball`, `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Sucker Punch` (Dark, Physical, **70 BP**, 100% Acc, 5 PP — **`+1` Priority Dark finisher [hits `2x` super-effective vs Ghost/Psychic threats like `Dragapult`, `Minneraph`, & `Metagross` before they move]!** Relearned free over `Thunder Wave` at Fort Elderflower Tavern `(12, 4)` on Turn 14565!)
