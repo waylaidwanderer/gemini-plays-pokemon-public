@@ -43,7 +43,7 @@
   - **Lass Jane** at `(20, 11)` — **DEFEATED Turn 208** (`Caroot` ♀ Lv4 + `Shope` ♀ Lv4). **POST-GAME REMATCH DEFEATED Turn 15538** (`Double Battle`, `¥1,680`, registers in PokéNav: `Whiplace ♀ Lv71` [`evolved Caroot`, `Unnerve`, `Protect`], `Keratinger ♀ Lv69` [`Giga Impact`], `Cinccino ♂ Lv72` [`Hyper Voice`], `Slurpuff ♀ Lv70`).
   - **Apricorn Tree** at `(15, 11)` — yielded **1x Blk. Apricorn** (Turn 209).
 - **Lower Fork (via stairs `(17, 15)-(18, 15)`):**
-  - **Youngster Sonny** at `(16, 22)` — **DEFEATED Turn 212** (`Leonte` ♀ Lv5 — confirmed `Flying` type, knows `Peck`!).
+  - **Youngster Sonny** at `(16, 22)` — **DEFEATED Turn 212** (`Leonte` ♀ Lv5 — confirmed `Flying` type, knows `Peck`!). **POST-GAME REMATCH DEFEATED Turn 15558** (`Double Battle`, line-of-sight trigger, registers in PokéNav: `Acolith ♀ Lv71` [`Unnerve`, `Earth Power`], `Crookyrie ♀ Lv70` [`Brave Bird`, `Sucker Punch`], `Keratinger ♂ Lv70` [`Giga Impact`]).
   - Western grass `(11, 18)..(14, 25)` contains **1x Repel** hidden in round bush `(10, 19)` (Turn 212) and **1x Burn Heal** item ball at `(10, 21)` (Turn 213). (Tip: standalone round green bushes can hold hidden items!)
   - Staircase ascending east cliff at `(22, 17)-(22, 18)`:
     - `(29, 16)`: **Apricorn Tree** — yielded **1x Pnk. Apricorn** (Turn 215).
