@@ -72,8 +72,8 @@
 
 ## Mandrake City (`Entered Turn 3552`)
 - **South Seamless Border (`Route 12 (x, 0) <-> Mandrake City (x + 12, 53)`, Verified Turn 3552):** Enters through blue-and-red archway `(24..27, 51..53)`; stepping onto `(26, 45)` plays `"Alright, we're rolling in... 3... 2... 1... Action!"` film-shoot intro! City sign `(28, 40)` reads: **`Mandrake City - Where the sun's warmth is no luxury!`**
-- **Athanto Map & PokéNav Match Call Clues (`Turns 3593–3604`):**
-  - **Athanto Map (`Turn 3593`):** Connects south to `Route 12`, east via a coastal/bridge chain to an eastern island/peninsula, and west across the mountain range toward `Edelweiss City`.
+- **Athanto Map & PokéNav Match Call Clues (`Turns 3593–3604`, Post-Game `Turns 15732–15734`):**
+  - **Athanto Map (`Turns 3593, 15732–15734`):** Connects south to `Route 12`, west across the mountain range toward `Edelweiss City`, and east via **`Route 30`** (`1 cell east, turning north -> east`) -> **`Battle Frontier`** (`2-cell horizontal island`) -> **`Route 29`** (`1-cell channel`) -> **`Old Bay Coast` / `Old Bay Island`** (`5x4 island wilderness`), bordered on the north by **`New Old Bay City`** (`1x2 vertical city connecting north to Ironbark Plateau`) and on the southeast by **`Port Ginseng`** & **`Port Ginseng Docks`**.
   - **`Best Buddy Monty` (`Turns 3597–3599`):** Waiting outside Leader **Augustus**'s locked/closed Gym (`"waiting for this bum Augustus to open up his Gym for like two, maybe three hours now!"`); mentions town prices are steep and **Willow** is hogging a seat at the only café in town.
   - **`Mean Girl Willow` (`Turns 3603–3604`):** Relaxing down by the beach / café (`threw a Pyukumuku at Monty's head`), and notes that all three (`Iris, Monty, Willow`) should return their Webbed Woods Pokémon to **Edelweiss Labs** together after Mandrake.
 - **Key Buildings, Hidden Camera Crew, & Services:**
