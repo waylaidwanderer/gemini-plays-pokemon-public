@@ -2162,6 +2162,8 @@
     4. `Pineova` ♀ `Lv75` (`Rock / Psychic` [`0.5x` resists Flying & Poison, `2.0x` weak to Ground & Bug], Ability: **`Natural Cure`** [cured `PAR` on switch-out `Turn 15186`], holding **`Light Clay`** [8-turn `Light Screen`, `Verified Turns 15184–15195`]; observed moves: `Light Screen`, `Psychic` [`95` dmg to `166-SpD Athena`, `55` dmg to `143-SpD Grass/Psychic Demeter`]; `2,142` EXP)
     5. `Upbrute` ♂ `Lv74` (`Ground / Fairy` [grounded, triggers `Anticipation` on `Water / Fighting`, fled from `Icicle Spear`, `1.0x` neutral to `Psybeam`]; observed move: `Earthquake` [`123` crit dmg to `245-Def Limulus`, `67` dmg to `142-Def Bug/Psychic Psyche`]; `2,220` EXP)
     6. `Sharpion` ♂ `Lv75` (`#120`, evolved form of `#119 Scorpel` saber-bladed scorpion; `Bug` / `Bug / Steel` [OHKO'd from 100% HP by `Lv78 Wise Glasses Seraph`'s `Fiery Dance` on `Turn 15235`]; observed move: `Night Slash` [`92` dmg to `157-Def Seraph`]; `1,607` EXP; final Pokémon quote: `"And now... for my grand comeback! If you know what's good for you, you'll lay down your weapons and start begging. But, let's be honest... If you knew what was good for you, you'd have never stepped into the arena with me!"`)
+- **Verified Ascent from Arena #4 to Champion Summit (`Turns 15249–15252`):**
+  - From `(55, 37)`: walk `(54, 37) -> (54, 33) -> (52, 33)` -> 1st `\` stairs `(51, 33)..(43, 25)` to `(40, 24)` -> `(40, 23) -> (37, 23)` -> 2nd `\` stairs `(36, 23)..(28, 19)` to ridge `(25, 19)` -> west along `y=19` to `(13, 19)` -> straight north stairs `(12..14, 17..16)` onto **`Upper Ironbark Plateau (13, 15)`**.
 
 
 <hr>
