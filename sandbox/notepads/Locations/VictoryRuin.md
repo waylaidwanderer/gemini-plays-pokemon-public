@@ -23,3 +23,8 @@
   - **Boss Aura:** `+3 Def`, `+3 SpD`, `+2 SpA`; held **`Ice Gem`**.
   - **Moves Seen:** `Freeze-Dry`, custom Ice move **`Cryo Mouth`**.
   - **Victory:** `Caspian` chipped 62% via `Copper Slash` x2 (`+₽1,065`), surviving `Ice Gem Freeze-Dry` on `8/213 HP`; `Vulcan` outsped and **OHKO'd remaining 38% through `+3 Def` with `Flare Blitz`** (`Shellie -> Lv. 72`!).
+- **`Boss Venggal ♀ Lv. 70`** (`Victory Ruin Room 4 (31, 18)` scripted ambush — **Defeated 1st Try, T18491, `2 / 4` battle items used [`Revive x2` on Caspian]!**):
+  - **Typing:** Ghost/Dark (or Ghost/Fighting — neutral to Dark `Crunch`, Ghost STAB `Poltergeist`).
+  - **Boss Aura:** `+2 Speed` (inflated Boss Atk — `Poltergeist` OHKO'd 226 HP `Orpheus`, `Caspian`, `Shellie`).
+  - **Moves Seen:** `Poltergeist` (110 BP physical Ghost), custom move **`Crisis Claw`** (neutral on Dark/Fighting, high/guaranteed crit in low HP!).
+  - **Victory:** `Ares` tanked `Crisis Claw` (`60 HP`) and chipped 45% w/ `Crunch`; `Caspian` landed priority `Aqua Jet` x3 (using `Revive x2` while saving both `Max Revives` and `Full Restore`!) to finish it!
