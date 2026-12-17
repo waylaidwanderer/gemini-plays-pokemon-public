@@ -2205,6 +2205,10 @@
   - **Boss Aura:** `+3 Def`, `+3 SpD`, `+2 SpA`.
   - **Moves Seen:** `Stone Edge` (`0.5x` dealt `112` dmg to `142 Def` Caspian).
   - **Victory:** `Caspian` chipped 58% via `Copper Slash` (`+₽532`) + `Iron Head`; `Ares` outsped and **OHKO'd remaining 42% through `+3 Def` with `Hi Jump Kick`**!
+- **`Boss Glalie ♂ Lv. 71`** (`Victory Ruin Room 3 Deep Stone Sanctum (26, 69)` scripted ambush — **Defeated 1st Try, T18390, `0 / 4` battle items used!**):
+  - **Boss Aura:** `+3 Def`, `+3 SpD`, `+2 SpA`; held **`Ice Gem`**.
+  - **Moves Seen:** `Freeze-Dry`, custom Ice move **`Cryo Mouth`**.
+  - **Victory:** `Caspian` chipped 62% via `Copper Slash` x2 (`+₽1,065`), surviving `Ice Gem Freeze-Dry` on `8/213 HP`; `Vulcan` outsped and **OHKO'd remaining 38% through `+3 Def` with `Flare Blitz`** (`Shellie -> Lv. 72`!).
 
 
 <hr>
