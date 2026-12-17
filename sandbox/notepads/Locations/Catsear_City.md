@@ -33,3 +33,19 @@
   - **South-Central House `(22, 35)` (Former Glassworks Owners):** Elderly couple who owned the old glassworks on the edge of town; **Gym Leader Bastion** was Grandpa's apprentice, and their grandson `(5, 3)` confirms **Bastion goes looking for glass scrap at the old factory all the time** (Turn 279)!
   - **South-East House `(29, 35)` (Ditto Researcher):** Helmeted researcher surrounded by 4 Ditto (`"Did you know Ditto can match any other Pokémon's breeding patterns? Unfortunately, they also happen to match each other's... What am I gonna do with all these Ditto?"` — check back after badges in case he gifts a Ditto; Turn 281).
   - **Southern Exit Roadblock `(28, 41)-(30, 41)`:** Blocked by two workers with an apple crate; Old Man `(31, 37)` advises earning our first Gym Badge before taking the arduous road south past Catsear City (Turn 280).
+
+## One-Year-Later Post-Game Events (`Turns 15566–15596`)
+- **Pokémon Center News Ticker (`Turn 15566`):** Announces two major post-game developments:
+  1. Tourism in **`New Old Bay City`** (`Old Bay Island`) is up over 20% this year.
+  2. Major buzz around the newly constructed **`Battle Frontier`** in **`Mandrake City`** (`"No expense spared"`).
+- **Reunion with `Bastion` & Grown-Up `Monty` Outside Catsear Gym (`(21, 19)`, `Turns 15567–15579`):**
+  - Approaching Catsear Gym triggers `Bastion` and a tall, long-haired, scarred **`Monty`** (`"Re-registered Monty in the PokéNav"`).
+  - `Monty` apologizes for everything that transpired a year ago, is forgiven by `Iris`, and entrusts Key Item **`Letter`** (`Key Items Pocket`) to deliver to **`Willow`**.
+  - `Bastion` reveals **`Willow`** now works as a **Pokémon Ranger on `Old Bay Island`**, reached quickest by **`Surf`ing from `Mandrake City`**, and recommends passing through **`South Edelweiss` and `Speedwell`** on the way to get acquainted with the new **`Rose Union`** that **`Santana`** formed with **`Fabrizia`**.
+- **Inside Catsear Gym Follow-Up (`Bastion (7, 3)` & `Monty (9, 3)`, `Turns 15581–15596`):**
+  - **`Bastion` `(7, 3)`:** Shaken to learn `Stenvard` secretly controlled and shaped the Athanto League from the shadows while molding young prodigies without any Gym Leader knowing his name; thanks `Iris` for ending those days.
+  - **`Monty` `(9, 3)` (`4 Q&A Topics`):**
+    1. *What happened after Mt. Thunder?* — Lost consciousness after losing control of the Golden Fleece; woke alone in a field with his beaten Pokémon (no Fleece, no Stenvard) and lived in the wilderness for a year until working up the nerve to come to Catsear City.
+    2. *Why are you so tall?* — Suspects the **Golden Fleece** physically reshapes its bearer into a vessel like `Stenvard`; doctors told him his body aged over a decade in a single year (biologically in his 30s now).
+    3. *What's in the letter?* — An apology to `Willow` for everything that happened, with no expectations from her.
+    4. *How's training?* — Training under `Bastion` to learn honorable battling built on trust and bond rather than winning or losing (`"don't expect a battle anytime soon"` while he still has a lot to unpack).
