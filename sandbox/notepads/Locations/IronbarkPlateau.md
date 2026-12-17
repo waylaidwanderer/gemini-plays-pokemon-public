@@ -17,5 +17,17 @@
   - `(11, 13)` & `(17, 13)` locked Elite Four private bedrooms.
 - **3F Top Balcony (`y = 9..10`):**
   - `(8, 8)` West Stairwell DOWN to `2F (8, 14)`; `(11, 8)` & `(17, 8)` locked Elite Four private bedrooms.
-  - **`(20, 8)` North-East Guest Room:** Contains **working PC `(18, 10..11)`**, **Complimentary Guest Phone `(17, 10..11)`** (can call home!), overseas bookshelf, and spare bed `(10..11, 10..12)`.
-  - **`(21, 9..10)` East Rug -> Challenger's Room:** **Bed `(9..10, 8..9)`** (sleep here when 100% prepped to advance to morning and unlock the Elite Four challenge!), Tarragon straw **Snorunt Doll `(12, 10)`**, and history bookshelf `(13, 8..9)`.
+  - **`(20, 8)` North-East Challenger's Room (Actual Room — verified T19263–T19272):** Contains **working PC `(18, 10..11)`**, **Complimentary Guest Phone `(17, 10..11)`** (calls Big Bro for EarthBound-style phone save!), and **working Sleep Bed `(10..11, 10..12)`** (advances to Championship Morning & unlocks 1F West Wing Elite Four entrance!).
+  - **`(21, 9..10)` East Rug -> Spare Guest Room:** Decorative bed `(9..10, 8..9)` (*"hardly been slept in"*), Tarragon straw **Snorunt Doll `(12, 10)`**, and history bookshelf `(13, 8..9)`.
+
+## Ironbark Mountain — Elite Four Gauntlet (Outdoor Snowy Summit Trail)
+- Entered via 1F West Wing Carpet `(7, 21..22)` -> snowy mountain `(62, 88)`.
+- **Elite Four #1 — `Douglas` (Rock / Robber Baron, Arena `(22, 57)` — DEFEATED 1ST TRY T19354, `0 / 4` battle items used, `+₽7,300`!):**
+  - 6v6 Singles (smart hard-switching, uses `Full Restore`):
+    1. `Cubizorm ♂ Lv. 72` (Rock/Ground, held `Weakness Policy`)
+    2. `Tyranitar ♂ Lv. 73` (Rock/Dark, `Sand Stream`, `Focus Sash`/`Chople Berry`, `Stm. Tantrum`, `Thunder Fang`)
+    3. `Probopass ♂ Lv. 74` (Rock/Steel, `Discharge`, `Earth Power`)
+    4. `Overgrove ♂ Lv. 74` (Rock/Grass, `Wood Hammer`, custom Rock move `Cragalanche`)
+    5. `Cinccino ♂ Lv. 75` (Normal, `Rock Blast`, `Tail Slap`, non-Skill Link — likely `Technician`)
+    6. `Vakontite ♂ Lv. 73` (Rock/Dragon gargoyle, `Intimidate`, `Break Swipe`, slower than 94 Spe `Shellie`, 2x weak to `Earth Power`)
+  - Northeast staircase `(27..29, 52..54)` leads up toward Elite Four #2!
