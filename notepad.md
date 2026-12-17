@@ -2509,6 +2509,9 @@
         4. **`Trapinch` ♀ Lv24** (`Ground`, Ability: `Arena Trap`, move: `Crunch`).
         - **Rewards:** `¥3,600` (`¥1,800` base doubled by `Demeter`'s `Amulet Coin`), **Badge #2 (`Standoff Badge` — unlocks `HM05 Rock Smash` in field!)**, **`TM26 Bulldoze`** (`Ground, Physical, 60 BP, 100% -1 Spe`), **`Sand Sculpture`** decoration, and **PokéNav Match Call** registration! (`Demeter`, `Psyche`, & `Anansi` all grew to `Lv24`.)
         - **Central Monument `(14, 12)` (`Verified Turn 3044`):** Grave of Santana's mentor uncle **`Jorge`** (*"- Jorge - He wanted to be a father..."*, watched over by a perched `Ravond` at `(14, 11)`).
+        - **One-Year-Later Post-Game Update (`Speedwell` & `Hollow Canyon`, `Turns 15662–15677`):**
+          - **`Santana` & `Fabrizia` Engaged (`Rose Union`):** Girl outside Speedwell Saloon `(27, 26)` reveals `Santana` and `Fabrizia` got engaged, lifting the whole town's spirits; `Speedwell Saloon` now hosts mixed Edelweiss/Speedwell patrons, a `Loudred` ragtime trio, and former `Sand Bandit Santos` playing piano on stage `(16, 18)`.
+          - **Newbie Gym Leader `Kingpin` (`Inner Hollow Canyon (14, 15)`, `Turns 15675–15677`):** Reformed gang boss **`Kingpin`** (`formerly of The Old Town`) now serves as Speedwell's interim Gym Leader while **`Santana` is out of town on business**, teasing a future rematch once he has a free moment (`"I'll keep you posted when I've got a free moment."`).
   - **East of Speedwell / North of Route 10:** **`Glittering Grotto`** (crystal mine!).
   - **West off Route 10:** **`Desert Bypass`** (gated by `Rock Smash` at `(15, 34)`/`(5, 27)` + `Strength` at `(13, 38)`).
   - **East / Southeast Southern Desert Loop (`Verified Turns 2470–2472 PokéNav Map`):** **`Route 10`** -> **`Route 11`** (south of `Stardust Dunes`) -> **`Oasis Cave`** -> **`Overgrown Oasis`** -> **`Route 12`** -> **`Runaground`** (red landmark directly south of Mandrake City's eastern peninsula!).
