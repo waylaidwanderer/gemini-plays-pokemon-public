@@ -1614,7 +1614,7 @@
 - **North Connection `(16, 0)`:** Connects to East Route 1 `(38, 32)`.
 - **Upper & Middle Terraces:**
   - Grass `(21, 1)..(30, 4)` (below a north-to-south ledge at `(26, -1)-(27, -1)`) -> stairs `(28, 5)-(29, 5)` -> grass `(22, 7)..(29, 9)`.
-  - **Lass Jane** at `(20, 11)` — **DEFEATED Turn 208** (`Caroot` ♀ Lv4 + `Shope` ♀ Lv4).
+  - **Lass Jane** at `(20, 11)` — **DEFEATED Turn 208** (`Caroot` ♀ Lv4 + `Shope` ♀ Lv4). **POST-GAME REMATCH DEFEATED Turn 15538** (`Double Battle`, `¥1,680`, registers in PokéNav: `Whiplace ♀ Lv71` [`evolved Caroot`, `Unnerve`, `Protect`], `Keratinger ♀ Lv69` [`Giga Impact`], `Cinccino ♂ Lv72` [`Hyper Voice`], `Slurpuff ♀ Lv70`).
   - **Apricorn Tree** at `(15, 11)` — yielded **1x Blk. Apricorn** (Turn 209).
 - **Lower Fork (via stairs `(17, 15)-(18, 15)`):**
   - **Youngster Sonny** at `(16, 22)` — **DEFEATED Turn 212** (`Leonte` ♀ Lv5 — confirmed `Flying` type, knows `Peck`!).
