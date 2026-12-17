@@ -2159,6 +2159,7 @@
     1. `Laikosmo` ♂ `Lv74` (`#124`, evolved form of `#123 Pupnik`; `>193 Spe`, `0.5x` resists Dark [`Sucker Punch`], weak to Ground [switched out to `Togekiss` anticipating `Athena`'s `Earth Power` on `Turn 14971` -> likely `Fairy / Steel` or `Fairy / Fire` w/ no Fire/Rock move vs `Electra`]; observed move: `Moonblast`)
     2. `Togekiss` ♀ `Lv74` (`Fairy / Flying`, `<207 Spe` [outsped & paralyzed by `Lv76 Seraph`'s `Glare` on `Turn 14974`]; observed move: `Air Slash` [`102` dmg to `156-SpD Seraph`, `100` dmg to `164-SpD Athena`])
     3. `Aegistorm` ♂ `Lv74` (`Fairy / Flying` [`1.0x` neutral to `Air Slash` on `Turn 14984`, immune to `Sticky Web`], `>146 Spe` [outsped `Lv75 Psyche` on `Turn 14987`]; observed moves: `Moonblast` [`97..103` dmg to `164-SpD Athena`], `Hurricane` [`2.0x` vs `Psyche`] — weak `2.0x` to `Electra`'s `Magnet Thunder` & `Seraph`'s `Sludge Bomb`!)
+    4. `Pineova` ♀ `Lv75` (Grounded `0.5x` resists Flying & `2.0x` weak to Ground [`Fairy / Rock` or `Fairy / Steel` or `Rock / Psychic`]; observed moves: `Light Screen`, `Psychic` [`95` dmg to `166-SpD Athena`, `Verified Turns 15184–15185`])
 
 
 <hr>
