@@ -54,6 +54,7 @@
 - [Mt. Thunder](Locations/Mt_Thunder.md) — Sacred storm-peak dungeon north of Route 22 leading to Peak of Kings and Route 23 / Fort Elderflower.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
 - [Route 24, Victory Road, & Ironbark Plateau](Locations/Route_24_Victory_Road.md) — Northeastern coastal highway & waterfall ruins leading from Barbed Cave to the Athanto Pokémon League.
+- [Routes 27–30, New Old Bay City, Old Bay Island, & Battle Frontier](Locations/Old_Bay_Island.md) — Post-game bayshore trail south from Ironbark Lodge into Old Bay Island, New Old Bay City, Port Ginseng, and the Battle Frontier.
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
 
 
@@ -1003,6 +1004,26 @@
       4. `Raitora` ♂ `Lv67` (`Electric`, `+1 Def & +1 Sp. Atk` from `Golden Fleece` [stage-2 escalation!], caught in `Sticky Web` `-1 Spe`; `Crunch`; `1,713` EXP)
       5. `Brekyasaur` ♀ `Lv67` (`Dragon`, `+1 Atk & +1 Def` from `Golden Fleece`, caught in `Sticky Web` `-1 Spe`; `Iron Tail`, `Dragon Rush`, `Strength`; `1,856` EXP)
       6. **`Weildrhide` `Lv65`** (`Genderless Legendary Guardian Beast of the Golden Fleece` — `"Fallen guardian of the Fleece relinquished! Once slayer of kings, now beast of burden! Embody the scorching sands of the South! I call thee to battle, WEILDRHIDE!"`; emerges in silver-and-black base wolf-beast form [grounded — caught in `Sticky Web` `-1 Spe`!], then triggers **`"Weildrhide assumed its Southpaw Form!"`** [`1x` neutral to Bug `Pollen Puff`], gaining **`+1 Def & +1 Sp. Def`** from `Golden Fleece`; dropping to `~32%` HP causes the `Golden Fleece` to fall off Monty [`"Monty has lost control of Weildrhide..."`, verified non-catchable via both `Ultra Ball` & `Irn. Capsule` reporting `"PokéBalls cannot be used right now!"`], and attacking triggers `"Weildrhide is charging a devastating attack!"` until **`Stenvard's Frigidier`** enters from a Golden Tarragon Capsule alongside `Psyche` and KOs `Weildrhide` [`"Stenvard: Hmph. -> The battle is over."`, `Turns 13125–13146`])!
+
+
+<hr>
+
+<h1><code>Locations/Old_Bay_Island</code></h1>
+
+# Route 27, Route 28, New Old Bay City, Old Bay Island, & Battle Frontier
+
+## Regional Geography (`Verified via Athanto Map Turns 15732–15734`)
+- **Mainland Northern Entry (`Unlocked Turn 15771`):** After being turned back at `Mandrake City (89, 13)` by **`Black Sands PMC Seagallop Unit No. 008`** (`authorized by the Governor of Old Bay Island`), speaking with the **Ironbark League Lodgekeeper** inside `Ironbark League Lodge 1F (16, 21)` unlocks the **1F East Exit `(21, 20..21)`** onto `Ironbark Plateau (68, 88)`, connecting east to **`Route 27`**.
+- **Connected Nodes (`North -> South -> West`):**
+  - `Ironbark Cabin / Plateau` -> **`Route 27`** -> **`New Old Bay City`** (`1x2 vertical city at the northern head of Old Bay Island`).
+  - **`Old Bay Island`** (`5x4 central wilderness`) & **`Old Bay Coast`** (`outer shoreline`).
+  - **`Port Ginseng`** & **`Port Ginseng Docks`** (`southeastern harbor town on Old Bay Island`).
+  - **`Route 29`** (`western bridge/channel`) -> **`Battle Frontier`** (`2-cell horizontal island`) -> **`Route 30`** (`blockaded on the Mandrake City side by Black Sands PMC Seagallops`).
+
+## Route 27 (`West Seamless Border: Ironbark Plateau (79, y) <-> Route 27 (0, y - 68)`, `Entered Turn 15775`)
+- **Environment:** Clear sunny alpine snow trail (`no snowfall particles`).
+- **Exploration Notes:**
+  - Enters along upper ridge `(0..9, 9..12)` leading to southern mountain staircase `(4..5, 13+)`.
 
 
 <hr>
