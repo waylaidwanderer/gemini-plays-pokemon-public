@@ -115,10 +115,12 @@
       - **1F Apartment B `(14, 3)`:** Resident mentions `Marmroot` living on the hills outside the city.
       - **2F Apartments C & D:** Residents discussing Old Bay Island's two-on-two Double Battle culture and immigrant wages.
     - **Uptown Luxury Condo Tower `(78, 16)` (`North of NE Chinatown Archway`, `Entered Turn 16249`):**
-      - **1F Lobby `(9, 29)`:** Twin elevators at `(3, 22)` & `(16, 22)` serving `1F`, `2F`, and `3F`.
+      - **1F Lobby `(9, 29)`:** Twin elevators at `(3, 22)` & `(16, 22)` serving `1F`, `2F`, and `3F` (`rows y = 28..29 narrow to x = 4..15 and reception counter occupies (7..12, 25..26), so route (9, 29) -> Left x5 -> Up x7 -> Left -> Up to left elevator (3, 22), and from (3, 23) route Right -> Down x6 -> Right x5 -> Down to exit (9, 29)`).
       - **2F Suite B `(12, 11)` (`Verified Turns 16261–16268`):** **Berry Sage** (`elder in yellow at (26, 5)`) asks which Pokémon type you find hardest to fight and prompts you to show a party Pokémon, gifting **type-resist Berries for BOTH types of a dual-typed Pokémon** (`showed Athena [Flying/Ground] -> received 1x Coba Berry + 1x Shuca Berry!`).
       - **2F Suite A `(7, 11)`, 3F Suite C `(7, 1)`, & 3F Suite D `(12, 1)`:** Uptown condo residents (`3F Suite D owner has a naughty Clefairy trashing his apartment when he leaves for work`).
     - **Southern Condo Tower `(62, 61)` (`South of South Chinatown Archway (75, 58)`, `Entered Turn 16288`):**
       - **2F Suite A `(7, 11)`:** Battle Frontier challengers (`notes trainers in the field pack 4–6 fully evolved Pokémon`).
       - **2F Suite B `(12, 11)` & 3F Suite C `(7, 1)`:** Voters debating `OBR`'s Enclosure Act proposal and Black Sands PMC militarization.
       - **3F Suite D `(12, 1)` (`Verified Turns 16298–16302`):** Two biodiversity scientists note Old Bay Island harbors endemic species and rumored **Legendary Pokémon** dwelling inside the island's `"curious microbiomes"`.
+  - **Old Bay Rangers HQ `(54, 53)` (`Fountain Plaza North Side, Entered Turn 16320`):**
+    - **1F Lobby `(7, 23)`:** Houses **Rangers Dispatch `(5, 17)`** (`tracks current field locations of Rangers Iris knows`), left counter attendant `(3, 17)`, lobby Rangers `(1, 21)`, `(8, 18)`, & `(11, 16)`, north hallway `(6..7, 15)`, and east wing `(13+, 17..21)`.
