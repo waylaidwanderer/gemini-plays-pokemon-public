@@ -164,8 +164,16 @@
     4. **Respawning Dropped Items & `Apricorn` Trees (`Verified Turns 16460–16467`):** `Willow` notes mobile island Trainers drop items everywhere; picked **`1x Red Apricorn`** from Apricorn Tree `(33, 21)` and **`1x Zoom Lens`** from Item Ball `(25, 28)` in the North Approach.
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
-  - **Northern Crossroads `(42..53, 9..17)` (`Verified Turn 16470`):**
+  - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486`):**
     - West diagonal stairs `(41, 14..15)` climb west onto `(39, 14)`.
-    - East road `(48..53, 10..11)` passes Elder `(51, 9)` & Pokémon `(52, 9)`.
-    - Lower east basin (`via diagonal stairs (47..48, 16..17)`) holds **Field Mushroom `(49, 15)`** and **Item Ball `(49, 16)`**.
+    - **`Otto` & `Togepi` Camp #1 `(51, 9)` & `(52, 9)` (`Verified Turns 16471–16484`):**
+      - **`Travel`:** Otto & Togepi have **two other camps** around Old Bay Island (`3` total); finding them unlocks fast-travel between discovered camps.
+      - **`Rest`:** Full field heal for **`¥2,500`** (`"To be honest, dude... I forgot my tent."`).
+      - **`Holistics`:** Sells `Revival Herb ¥8,000`, `Energy Powder ¥900`, `Energy Root ¥1,700`, `Heal Powder ¥1,000`, `Mental Herb ¥100`, `White Herb ¥100`, `Power Herb ¥200`, `Stick ¥200` (`+ more`).
+      - **`Advice`:** Reveals Old Bay veterans cross the island faster **by moving underground** (`confirming an underground cave shortcut network beneath Old Bay Island`).
+      - **UI Exit Note:** `B` does not close Otto's 7-option menu (`select Bye via Up -> A, or from Rest's "I forgot my tent." box use ["A", "sleep 1200", "A", "sleep 1200", "B", "sleep 1200", "A", "sleep 1200"]`).
+    - **Lower East Basin (`via \ diagonal stairs (47, 16) -> (48, 17) -> (49, 18)`):** **Item Ball `(49, 16)` = `1x Super Repel`** (`Collected Turn 16485`); red-orange plants `(49, 15)` / `(60, 9)` / `(65, 13)` are walkable decorative wildflowers (`Verified Turn 16486`).
     - South road `(43..44, 15+)` continues south deeper into the island.
+- **Old Bay Wilderness North-Central Chunk (`West Seamless Border: NW Chunk (63, y) <-> NC Chunk (0, y)`, `Entered Turn 16487`):**
+  - Note: `latest_grid.png` labels beyond `x = 63` wrap seamlessly onto `NC Chunk x = x_grid - 64` (`so the Rock Climb cliff handholds seen 5 tiles east of NW (62, 10) sit at NC Chunk (3, 14)`).
+  - **Wild Encounters (`Tall Grass (0..14+, 9..13)`):** `Sunflora` (`Lv62`, `Turn 16487`).
