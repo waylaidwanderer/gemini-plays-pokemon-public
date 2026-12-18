@@ -103,3 +103,8 @@
       - **1F Apartment B `(14, 3)` (`Verified Turns 16201–16204`):** Mentions an elder in town who brews a mushroom herbal tonic (`from field mushrooms`) that boosts Pokémon Speed and critical-hit rate.
       - **2F Apartment C `(10, 15)` (`Verified Turns 16206–16209`):** Newly hired Pokémon Ranger who escaped **`Port Ginseng`** (`warns that other workers there have been entrapped by the boss`).
       - **2F Apartment D `(15, 15)` (`Verified Turns 16211–16215`):** Former `Working People's Party (WPP)` union worker from the old nitrate factory (`closed down by SP`).
+    - **Chinatown Far-West Tenement `(47, 26)` (`Entered Turn 16220`):**
+      - **1F Apartment A `(9, 3)` (`Verified Turns 16221–16223`):** Injured immigrant construction worker (`brought in under Pequod's city-building program`) whose son joined the Triad to support the family.
+      - **1F Apartment B `(14, 3)` (`Verified Turns 16224–16226`):** **`Draco Meteor` Move Tutor** (`elder Dragon master`).
+      - **2F Apartment C `(10, 15)` (`Verified Turns 16228–16229`):** Triad contractor elder confirms `OBR` subsidized all city contracting under the table with the Triad.
+      - **2F Apartment D `(15, 15)` (`Verified Turn 16230`):** Working-class family.
