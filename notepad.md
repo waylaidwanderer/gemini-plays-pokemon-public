@@ -1200,6 +1200,10 @@
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
       2. `Polikazan` ♀ `Lv77` (`<135 Spe` volcano split-evo of `Poliwhirl`, `1x` to Ground, Moves: `Earth Power`, `Eruption`; `2,035` EXP)
       3. `Exegglint` ♂ `Lv77` (`Grass / Dragon` or `Grass / Rock` split-evo of `Exeggcute`; `2,332` EXP)
+    - **Wooden Canyon Bridge `(14..20, 52..53)` -> North-Central Farm Plateau (`Verified Turns 16535–16552`):**
+      - Crosses west from `(21, 52..53)` onto `(13, 52..53)`.
+      - **`Spelunker Hobart` `(10, 51)`** (`5 Pokémon` Double Battle, south-facing sightline triggered stepping onto `(10, 52)` — always heal `6/6` before crossing onto `(10, 52)`!):
+        - Leads `Chandelure` ♀ `Lv77` (`Foe 0`, `>135 Spe`, `Ghost / Fire`, Moves: `Pain Split`, `Overheat` — `0` moves super-effective against `Water/Fighting` `Limulus`!) + `Burrvalve` ♂ `Lv80` (`Foe 1`, `<108 Spe` unboosted [`<217 Spe` even at `+2 Spe`!], `0.5x` resists `Poison` [`Water / Ground` or `Water / Rock`], Moves: `Earth Power`, `Shell Smash` — OHKO `Burrvalve` on Turn 1 with `Demeter`'s `Giga Drain` before it uses `Shell Smash`!).
 
 
 <hr>
