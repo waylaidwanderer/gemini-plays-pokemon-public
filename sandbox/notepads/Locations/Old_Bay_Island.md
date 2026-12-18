@@ -86,8 +86,12 @@
       - **Printing Press Operator `(0, 4)` (`Paper Quest`):** Asks Iris to bring him **paper** (`printing paper`) to print community pamphlets; `Hu` `(6, 2)` handles `NPP` audio-video work.
     - **Chinatown Pinch-Berry Stall `(63, 38)` (`Verified Turn 16105`):** Sells `Figy / Wiki / Mago / Aguav / Iapapa Berry (¥500 each)` and `Honey (¥100)`.
     - **Chinatown Internet Café (`互联网`) `(80, 49)` (`Entered Turn 16110`):** Shy clerk `(14, 17)` charges a **`¥500` membership fee** (`stepping past y = 17 auto-prompts; declining walks you back to exit mat (10, 18)`).
-    - **Chinatown Tenement Apartment Building `(76, 49)` & `(73, 49)` (`Entered Turn 16128`):**
+    - **Chinatown East Tenement `(76, 49)` & `(73, 49)` (`Entered Turn 16128`):**
       - **1F Hallway:** West exit mat `(2..3, 7)` <-> `(73, 49)`; East exit mat `(14..15, 7)` <-> `(76, 49)`; stairs to 2F at `(0, 4) -> (0, 1) -> (2, 1)`.
       - **1F Apartment A `(8, 3)` (`Verified Turns 16136–16139`):** Resident reveals a herd of **`Sudowoodo`** lives on Old Bay Island and local legend says some **`Sudowoodo` evolve and grow as tall as an evergreen tree**.
       - **1F Apartment B `(13, 3)` (`Verified Turns 16129–16134`):** DJ/hacker resident offers an **In-Game Trade: `Magnezone` -> `Stuxnezumi`** (`notes that the Magnemite family congregates outside the city walls`).
       - **2F Apartment C `(9, 15)` (`Verified Turns 16143–16149`):** Triad hangout (`3 sunglasses Triad members`); bald elder mentions **`Club 36` downtown** is where backroom dark deals and parties happen at night.
+      - **2F Apartment D `(14, 15)` (`Verified Turns 16150–16165`):** Immigrant parents worry their impressionable son (`at (19..20, 16)`) idolizes `"Uncle next door"` (`Apartment C Triad`) and wants to hustle because `"Athanto ain't got a Pokémon League to go after, anyway"` (`revisit after dismantling Triad / rebuilding the League!`).
+    - **Chinatown West Tenement `(69, 49)` (`Entered Turn 16168`):**
+      - **1F Hallway:** Exit mat `(5..6, 7)` <-> `(69, 49)`; stairs to 2F at `(1, 4) -> (1, 1) -> (3, 1)`.
+      - **1F Apartment A `(9, 3)` (`Verified Turns 16169–16175`):** Couple tells how a natural gas tycoon sent engineers to drill under Old Bay Island, awakening slumbering underground spirits in the cave tunnels beneath Old Bay (`engineers vanished; `"higher powers"` lurk underground`) and gifts **`1x Cleanse Tag`** (`Received Turn 16173`).
