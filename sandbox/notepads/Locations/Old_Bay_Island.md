@@ -154,7 +154,10 @@
 - **North Clearing `(36..48, 5..9)` (`Verified Turns 16432–16435`):** Signpost `(46, 5)` displays Black Sands security clearance advisory for `New Old Bay City`.
 - **Reunion with Rangers `Willow` & `Locke` `(32, 15..16)` (`Triggered Turn 16437`):**
   - Stepping onto `(32, 16)` triggers an ambush reunion with **Ranger `Willow`** and **Ranger `Locke`** (`both now Old Bay Pokémon Rangers!`).
-  - **Delivered Key Item `Letter` (`Turn 16443`):** Handed **`Monty`'s `Letter`** directly to `Willow`, who sets it aside to read in private later.
+  - **Delivered Key Item `Letter` & Received Key Item `P-Sieve` (`Turns 16443–16457`):**
+    - Handed **`Monty`'s `Letter`** directly to `Willow`, who sets it aside to read in private later, and registered both **Ranger `Willow`** & **Ranger `Locke`** (`Operations Directors for Old Bay Island`, trackable daily via **Rangers Dispatch `(5, 17)`** in `Old Bay Rangers HQ`) in the `PokéNav`.
+    - Received Key Item **`P-Sieve`**, which scoops cyan **`Promethium`** ground sparkles AND automatically accumulates airborne `Promethium` kicked up during battles (`exchangeable for cash at Rangers HQ (18, 9)`).
+    - **Main Post-Game Lead (`Port Ginseng` `Promethium` Smuggling):** `Willow` reveals Rangers detected abnormally high soil concentrations of `Promethium` in the ricefields around **`Port Ginseng`** — someone is bringing mountains of `Promethium` into `Port Ginseng` (`matching Itamifuji & Wei Wuji's 447% shipment surge!`), and while Ranger HQ refused to fund an official investigation, Champion Iris can investigate freely.
   - **Old Bay Island Dynamic Mechanics (`Verified Turns 16447–16449`):**
     1. **Daily Rotating Trainers & Weather:** Trainers in the field and island weather change every day.
     2. **Wild Super-Pokémon:** Rare aura-boosted Super-Pokémon (`like the Elderflower Gallagore`) roam all over the island in tall grass, water, and caves.
