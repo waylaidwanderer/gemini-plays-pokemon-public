@@ -75,3 +75,10 @@
       - **Ad #1:** Outgoing war-veteran **Governor `Weyland Pequod`** (`founder of the Old Bay Reconstruction Party`) steps out of the Capitol `(28, 50)` to endorse **`Keith Valente`** — **Chief of `Black Sands Private Military Company`** — who vows to deploy Black Sands PMC to crush Old Bay Island's **"Super-Pokémon Crisis"** and attacks **`Forrest Marshall`'s Rangers** (`under the Steward Party`) for stalling on `"difficult research conditions"`.
       - **Ad #2:** Chinatown/Port Ginseng syndicate boss **`Wei Wuji`** (`a member of Pequod's board`) endorses `Keith Valente` and warns against unnamed `"radicals"` (`noting Port Ginseng's import/export volume surged 447%`).
       - **Post-Broadcast (`Qiu`):** Independent underground newspaper reporter **`Qiu`** hands Iris a folded flyer, invites Iris to find their **HQ**, gives the secret password **`"xinwén ziyou"`** (`freedom of the press`), and walks **south** down the street around `x = 77, y = 30+`!
+      - **Video Rental Store `(75, 26)` Interior (`Turns 16069–16082`):** Back-room doorway `(8, 2)` unlocks for `"very experienced Trainers"` (`spawns at (27, 11)`; patron `(29, 3)` suspects the **Super-Pokémon** outside city limits are `"controlled opposition"` benefitting someone politically).
+    - **Chinatown `ARCADE!` `(73, 38)` (`Verified Turns 16084–16088`):** Second regional Game Corner (`exit (9..10, 16)`); 4 prize clerks at `(8..11, 4)`:
+      - `(8, 4)`: Coin Cashier
+      - `(9, 4)`: `Home Pinball (7,777 Coins)`
+      - `(10, 4)`: `Reaper Cloth (3,000 Coins)`, `Razor Fang (2,000 Coins)`, `Grassy / Electric / Misty / Psychic Seed (500 Coins each)`
+      - `(11, 4)`: `Power Anklet / Band / Belt / Bracer / Lens / Weight (1,000 Coins each)`
+    - **`Qiu`'s Underground Newspaper / `New People's Party` HQ `(68, 38)` (`Unlocked Turn 16091`):** Heavy steel door flanked by `New People's Party` posters `(66, 38)` & `(70, 38)`; knocking after meeting `Qiu` recites `"xinwén ziyou"` and permanently unlocks the door (`spawns at (2, 7)`).
