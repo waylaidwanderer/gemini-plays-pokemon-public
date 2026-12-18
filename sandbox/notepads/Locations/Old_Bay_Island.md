@@ -28,3 +28,8 @@
     2. `Politoed` ♀ `Lv74` (`Water`, OHKO'd by `Electra`'s `Magnet Thunder`; `2,378` EXP)
     3. `Albongo` ♂ `Lv74` (`Ice / Normal` or `Normal`, triggers `Anticipation` on `Water / Fighting`; `Double-Edge`; KO'd by `Electra`'s `Bug Buzz`)
     4. `Swoobat` ♂ `Lv75` (`Psychic / Flying`, OHKO'd by `Electra`'s `Magnet Thunder`; `1,596` EXP)
+  - **`Fisherman Stirner` `(11, 128)`** (`west riverbank tip, solo Double Battle`, `DEFEATED Turn 15854` w/ `0` Bag items, **`+¥2,368`**, `4 Pokémon` — `Electra` -> `Lv79`; complains that guards won't let him through the Old Bay Island Checkpoint):
+    1. `Sharpedo` `Lv74` (`Water / Dark`)
+    2. `Dusclops` ♀ `Lv75` (`Ghost`, held item stripped by `Knock Off`; `Soul Rend`, `Payback`; `1,703` EXP)
+    3. `Baskoil` `Lv74`
+    4. `Dusknoir` `Lv74` (`Ghost`)
