@@ -184,4 +184,7 @@
       - Diagonal `/` stairs climb west at `(23, 21..22)` (`upper western plateau`) and descend at `(25, 49..51)`.
       - Tall grass opens east at `(33..37+, 22..25)` around rock knoll `(30..36, 27..30)`.
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
-    - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `2 Pokémon` Double Battle, `Challenged Turn 16511`):** Leads `Fisionchip ♂ Lv80` (`Foe 0`) + `Polikazan ♀ Lv77` (`Foe 1`, volcano split-evo of `Poliwhirl`).
+    - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
+      1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
+      2. `Polikazan` ♀ `Lv77` (`<135 Spe` volcano split-evo of `Poliwhirl`, `1x` to Ground, Moves: `Earth Power`, `Eruption`; `2,035` EXP)
+      3. `Exegglint` ♂ `Lv77` (`Grass / Dragon` or `Grass / Rock` split-evo of `Exeggcute`; `2,332` EXP)
