@@ -1093,7 +1093,11 @@
       - `(9, 4)`: `Home Pinball (7,777 Coins)`
       - `(10, 4)`: `Reaper Cloth (3,000 Coins)`, `Razor Fang (2,000 Coins)`, `Grassy / Electric / Misty / Psychic Seed (500 Coins each)`
       - `(11, 4)`: `Power Anklet / Band / Belt / Bracer / Lens / Weight (1,000 Coins each)`
-    - **`Qiu`'s Underground Newspaper / `New People's Party` HQ `(68, 38)` (`Unlocked Turn 16091`):** Heavy steel door flanked by `New People's Party` posters `(66, 38)` & `(70, 38)`; knocking after meeting `Qiu` recites `"xinwén ziyou"` and permanently unlocks the door (`spawns at (2, 7)`).
+    - **`Qiu`'s Underground Newspaper / `New People's Party` HQ `(68, 38)` (`Unlocked Turn 16091`):** Heavy steel door flanked by `New People's Party` posters `(66, 38)` & `(70, 38)`; knocking after meeting `Qiu` recites `"xinwén ziyou"` and permanently unlocks the door (`spawns at (2, 7)`, exit `(1..2, 8)`):
+      - **`Qiu` `(6, 4)` (`Poster-Plastering Quest`):** Explains Old Bay politics (`OBR` = `Old Bay Reconstruction Party` [Governor `Weyland Pequod` & candidate `Keith Valente`], `SP` = `Steward Party` [`Forrest Marshall`'s Rangers], `NPP` = `New People's Party`) and hands Iris `NPP` posters to tape over **`OBR` posters** in the immigrant blocks (`leave SP posters alone`; each `OBR` poster takes `4x A` presses to replace — **Poster #1 `(84, 38)` plastered Turn 16108!** Also remember `(69, 26)`!).
+      - **Printing Press Operator `(0, 4)` (`Paper Quest`):** Asks Iris to bring him **paper** (`printing paper`) to print community pamphlets; `Hu` `(6, 2)` handles `NPP` audio-video work.
+    - **Chinatown Pinch-Berry Stall `(63, 38)` (`Verified Turn 16105`):** Sells `Figy / Wiki / Mago / Aguav / Iapapa Berry (¥500 each)` and `Honey (¥100)`.
+    - **Chinatown Internet Café (`互联网`) `(80, 49)` (`Entered Turn 16110`):** Shy clerk `(14, 17)` charges a **`¥500` membership fee** (`stepping past y = 17 auto-prompts; declining walks you back to exit mat (10, 18)`).
 
 
 <hr>
