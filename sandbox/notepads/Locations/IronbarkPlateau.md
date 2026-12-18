@@ -24,12 +24,12 @@
 - Entered via 1F West Wing Carpet `(7, 21..22)` -> snowy mountain `(62, 88)`.
 - **Elite Four #1 — `Douglas` (Rock / Robber Baron, Arena `(22, 57)` — DEFEATED 1ST TRY T19354, `0 / 4` battle items used, `+₽7,300`!):**
   - 6v6 Singles (smart hard-switching, uses `Full Restore`):
-    1. `Cubizorm ♂ Lv. 72` (Rock/Ground, held `Weakness Policy`, `Icicle Spear` [4x SE on Orpheus!])
+    1. `Cubizorm ♂ Lv. 72` (Rock/Ground, held `Weakness Policy`, `Icicle Spear` [4x SE on Orpheus!], `Drill Run`)
     2. `Tyranitar ♂ Lv. 73` (Rock/Dark, `Sand Stream`, `Focus Sash`/`Chople Berry`, `Stm. Tantrum`, `Thunder Fang`)
-    3. `Probopass ♂ Lv. 74` (Rock/Steel, `Discharge`, `Earth Power`, custom `Heavy Nose`)
+    3. `Probopass ♂ Lv. 74` (Rock/Steel, `Sturdy`, `Discharge`, `Earth Power`, custom `Heavy Nose`)
     4. `Overgrove ♂ Lv. 74` (Rock/Grass, `Wood Hammer`, custom Rock move `Cragalanche`)
-    5. `Cinccino ♂ Lv. 75` (Normal, `Rock Blast`, `Tail Slap`, `Play Rough`, non-Skill Link — likely `Technician`)
-    6. `Vakontite ♂ Lv. 73` (Rock/Dragon gargoyle, `Intimidate`, `Break Swipe`, slower than 94 Spe `Shellie`, 2x weak to `Earth Power`)
+    5. `Cinccino ♂ Lv. 75` (Normal, slower than `226 Spe` Caspian, `Rock Blast`, `Tail Slap`, `Play Rough`, `Last Resort`, non-Skill Link — likely `Technician`)
+    6. `Vakontite ♂ Lv. 73` (Rock/Dragon gargoyle, `Intimidate`, `Break Swipe`, `Stealth Rock`, slower than 94 Spe `Shellie`, 2x weak to `Earth Power`)
   - Northeast staircase `(27..29, 52..54)` leads up to Elite Four #2's summit plateau (`(59, 33)` -> `(62, 28)`).
 - **Elite Four #2 — `Zariza` (Steel, Arena `(62, 28)` — DEFEATED 1ST TRY T19448, `4/4` items used, `+₽7,300`!):**
   - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**!):
@@ -38,7 +38,7 @@
     3. `Starmish Lv. 74` (Fire/? wildcard — resisted Fire, neutral to Electric, 2x weak to Ground; held `Power Herb`, knows `Star Burst` [2-turn neutral on Water/Ground], `Magma Storm`, `Thunderbolt`, `Confuse Ray`, slower than `174 Spe` Electra)
     4. `Gallagore ♀ Lv. 75` (Steel/? regional Aggron — 2x weak to Fire; held `Sitrus Berry`, `Body Slam`, signature recoil move `Lunatic Hero`)
     5. `Riotgeare ♀ Lv. 74` (Steel/? riot horse — 2x weak to Ground & Fire, slower than `123 Spe` Orpheus; `H.Horsepower`, `Iron Head`, passive heal)
-    6. `Metagross Lv. 73` (Steel/Psychic, `Clear Body`, `Bullet Punch`, custom Steel recoil move `Chromebuster`)
+    6. `Metagross Lv. 73` (Steel/Psychic, `Clear Body`, `Bullet Punch`, `Zen Headbutt`, custom Steel recoil move `Chromebuster`)
   - **Post-Battle Bonus (Verified T19458 & T19887):** Unlike Douglas, **Zariza fully heals & revives your entire party to 100% HP/PP** after defeating her! *(Conserve supplies between Douglas -> Zariza by only healing the 2–3 mons needed for Zariza!)*
   - Northwest staircase `(57, 28)` -> `(52, 23)` -> `(42, 18)` -> `(37, 13)` leads up to Elite Four #3's summit arena `(32, 8)`!
 - **Elite Four #3 — `Ludovic` (The Ironbark Lodgekeeper! Arena `(32, 8)` — DEFEATED 1ST TRY T19590, `1/4` items used [`1 Hyper Potion` on Vulcan], `+₽7,400` -> `₽22,899`!):**
