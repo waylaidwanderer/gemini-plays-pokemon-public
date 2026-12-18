@@ -733,10 +733,10 @@
 - **Outdoor Facilities:** NONE (no outdoor Mart, Pokémon Center, NPCs, or items; south stairs `(162, 5..24)` descend to an empty snowy terrace with a one-way jump-left ledge `(167, 25..27)` from the eastern coastal cliff).
 
 ## Ironbark League Lodge Layout (3 Stories)
-- **No Mart, Move Relearner, or extra Healer inside the Lodge** — Fly to **Fort Elderflower Tavern** (Mart + Free Move Relearner + Free Heal) or **Mandrake Dept. Store 2F** (X-Items) for final pre-League prep!
+- **No Mart, Move Relearner, or extra Healer inside the Lodge** — Fly to **Fort Elderflower Tavern `(16, 2)`** (`Max Potion ₽3,000`, `Full Restore ₽5,000` — **Buy/Quit ONLY, no Sell!** + Free Move Relearner + Free Heal), **Charnushka Labs Automated Mart `(26, 30)`** (**Buy & Sell!** `Hyper Potion ₽1,500`, `Revive ₽2,000`), or **Mandrake Dept. Store 2F** (X-Items) for pre-League prep!
 - **1F Lobby (`y = 19..25`, entrance `(13..15, 25..26)`):**
   - **`(12, 21)` Lodgekeeper:** Verified all 8 Badges, served 100% full-heal warm tea on arrival, and shared Athanto League lore (founder & former Champion **Magnus** was defeated by **Stenvard** using the **Golden Fleece**; Stenvard let the League decay and hand-picked the current Elite Four).
-  - **`(7, 21..22)` West Wing Carpet — ELITE FOUR ENTRANCE:** Gated until morning (*"It's almost night-time. You should rest. The Elite Four will be waiting for you when you rise."*).
+  - **`(7, 21..22)` West Wing Carpet — ELITE FOUR ENTRANCE:** Gated until morning on first visit, then **PERMANENTLY UNLOCKED** even after blacking out (verified T19732 — walk straight through without needing to sleep again!). Outdoor diagonal stairs west of Lodge `(62, 88)` enter from `y=86` (`(61, 86) -> Left`), NOT `y=87..88` (verified T19737).
   - **`(21, 20..21)` East Wing Carpet:** Blocked wilderness boundary (*"untamed wilderness between Athanto and Old Bay Island"*).
   - **`(20, 18)` East Stairwell:** UP to `2F (20, 14)`.
 - **2F Middle Balcony (`y = 14..15`):**
@@ -751,11 +751,11 @@
 - Entered via 1F West Wing Carpet `(7, 21..22)` -> snowy mountain `(62, 88)`.
 - **Elite Four #1 — `Douglas` (Rock / Robber Baron, Arena `(22, 57)` — DEFEATED 1ST TRY T19354, `0 / 4` battle items used, `+₽7,300`!):**
   - 6v6 Singles (smart hard-switching, uses `Full Restore`):
-    1. `Cubizorm ♂ Lv. 72` (Rock/Ground, held `Weakness Policy`)
+    1. `Cubizorm ♂ Lv. 72` (Rock/Ground, held `Weakness Policy`, `Icicle Spear` [4x SE on Orpheus!])
     2. `Tyranitar ♂ Lv. 73` (Rock/Dark, `Sand Stream`, `Focus Sash`/`Chople Berry`, `Stm. Tantrum`, `Thunder Fang`)
-    3. `Probopass ♂ Lv. 74` (Rock/Steel, `Discharge`, `Earth Power`)
+    3. `Probopass ♂ Lv. 74` (Rock/Steel, `Discharge`, `Earth Power`, custom `Heavy Nose`)
     4. `Overgrove ♂ Lv. 74` (Rock/Grass, `Wood Hammer`, custom Rock move `Cragalanche`)
-    5. `Cinccino ♂ Lv. 75` (Normal, `Rock Blast`, `Tail Slap`, non-Skill Link — likely `Technician`)
+    5. `Cinccino ♂ Lv. 75` (Normal, `Rock Blast`, `Tail Slap`, `Play Rough`, non-Skill Link — likely `Technician`)
     6. `Vakontite ♂ Lv. 73` (Rock/Dragon gargoyle, `Intimidate`, `Break Swipe`, slower than 94 Spe `Shellie`, 2x weak to `Earth Power`)
   - Northeast staircase `(27..29, 52..54)` leads up to Elite Four #2's summit plateau (`(59, 33)` -> `(62, 28)`).
 - **Elite Four #2 — `Zariza` (Steel, Arena `(62, 28)` — DEFEATED 1ST TRY T19448, `4/4` items used, `+₽7,300`!):**
@@ -763,18 +763,18 @@
     1. `Forretress ♀ Lv. 73` (Bug/Steel, `Sturdy`, `Zap Cannon`)
     2. `Ferrothorn ♀ Lv. 74` (Grass/Steel, `Iron Barbs`, held `Dark Gem`, `Payback`, `Power Whip`, `Curse`)
     3. `Starmish Lv. 74` (Fire/? wildcard — resisted Fire, neutral to Electric, 2x weak to Ground; held `Power Herb`, knows `Star Burst` [2-turn neutral on Water/Ground], `Magma Storm`, `Thunderbolt`, `Confuse Ray`, slower than `174 Spe` Electra)
-    4. `Gallagore ♀ Lv. 75` (Steel/? regional Aggron — 2x weak to Fire; held `Sitrus Berry`, `Body Slam`, recoil move)
+    4. `Gallagore ♀ Lv. 75` (Steel/? regional Aggron — 2x weak to Fire; held `Sitrus Berry`, `Body Slam`, signature recoil move `Lunatic Hero`)
     5. `Riotgeare ♀ Lv. 74` (Steel/? riot horse — 2x weak to Ground & Fire, slower than `123 Spe` Orpheus; `H.Horsepower`, `Iron Head`, passive heal)
     6. `Metagross Lv. 73` (Steel/Psychic, `Clear Body`, `Bullet Punch`, custom Steel recoil move `Chromebuster`)
-  - **Post-Battle Bonus (Verified T19458):** Unlike Douglas, **Zariza fully heals your entire party to 100% HP/PP** after defeating her!
+  - **Post-Battle Bonus (Verified T19458 & T19887):** Unlike Douglas, **Zariza fully heals & revives your entire party to 100% HP/PP** after defeating her! *(Conserve supplies between Douglas -> Zariza by only healing the 2–3 mons needed for Zariza!)*
   - Northwest staircase `(57, 28)` -> `(52, 23)` -> `(42, 18)` -> `(37, 13)` leads up to Elite Four #3's summit arena `(32, 8)`!
 - **Elite Four #3 — `Ludovic` (The Ironbark Lodgekeeper! Arena `(32, 8)` — DEFEATED 1ST TRY T19590, `1/4` items used [`1 Hyper Potion` on Vulcan], `+₽7,400` -> `₽22,899`!):**
   - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**, verified Gen 5+ 1–3 turn sleep max T19554 & Gen 7+ `+120 HP` Hyper Potion T19530):
-    1. `Minneraph ♂ Lv. 73` (`Cloud Nine`, `Tailwind`, custom `Cloudburst`)
-    2. `Dragapult ♂ Lv. 74` (Dragon/Ghost, `Infiltrator`, `Dragon Darts`, `Flamethrower`, `Sucker Punch`; burned both Full Restores!)
+    1. `Minneraph ♂ Lv. 73` (`Cloud Nine`, held **`Wacan Berry`** [halves Electric!], `Tailwind`, custom `Cloudburst`, `Wish`)
+    2. `Dragapult ♂ Lv. 74` (Dragon/Ghost, `Infiltrator` [Intimidate works, verified T19938], **`Dragon Darts`**, **`Flamethrower`**, **`Sucker Punch`** [AI actively reads `+1` priority like `Aqua Jet` and beats it with `Sucker Punch`! T19937], **`Phantom Force`** [vanishes Turn 1, hits Turn 2 — pivot to full-HP mon or tank & counter on landing turn!]; **OUTSPEEDS `226 Spe` `Caspian` even with `Sticky Web` active** [T19923]; `Atk ≈ 210–213`; `Play Rough` from Vulcan does `~60%`, `Iron Head` from Caspian does `~38–42%`; burns `Full Restores`!)
     3. `Hartowar ♂ Lv. 74` (Fighting/?, resisted Dark `0.5x`, held `Life Orb`, `Close Combat`)
     4. `Ochieetle ♂ Lv. 74` (Bug/Ghost?, resisted Ground `0.5x`, `2x` weak to Flying & Fire, `Lunge`, `Shadow Punch`, `Morning Sun` [5 PP], `Life Orb` recoil)
-    5. `Acolith ♀ Lv. 75` (Flying/Ground, `Unnerve`, held `Leftovers`, slower than `110 Spe` Ares, `Air Slash`, `Roost` [5 PP], `Sing`)
+    5. `Acolith ♀ Lv. 75` (Flying/Ground, `Unnerve`, held `Leftovers`, slower than `110 Spe` Ares, `Air Slash`, **`Earth Power`**, `Roost` [5 PP], `Sing`)
     6. `Spiritomb ♀ Lv. 75` (Ghost/Dark, `Infiltrator`, `Sucker Punch`, `Confuse Ray`, `Ominous Wind`)
   - Northeast stairs `(36, 5) -> (42, 2) -> (46, -2) -> (50, 44) -> (55, 37)` right above Ludovic's arena `(32, 8)` lead up to Elite Four #4!
 - **Elite Four #4 — `Fabian` (Fairy / Pink-Haired Saber Duelist, Arena `(55, 36)` — Attempt 1 scouted T19623–T19682, blacked out to `Upbrute` after exhausting medicine):**
