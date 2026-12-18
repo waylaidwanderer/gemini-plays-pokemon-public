@@ -86,3 +86,5 @@
       - **Printing Press Operator `(0, 4)` (`Paper Quest`):** Asks Iris to bring him **paper** (`printing paper`) to print community pamphlets; `Hu` `(6, 2)` handles `NPP` audio-video work.
     - **Chinatown Pinch-Berry Stall `(63, 38)` (`Verified Turn 16105`):** Sells `Figy / Wiki / Mago / Aguav / Iapapa Berry (¥500 each)` and `Honey (¥100)`.
     - **Chinatown Internet Café (`互联网`) `(80, 49)` (`Entered Turn 16110`):** Shy clerk `(14, 17)` charges a **`¥500` membership fee** (`stepping past y = 17 auto-prompts; declining walks you back to exit mat (10, 18)`).
+    - **Chinatown Tenement Apartment Building `(76, 49)` (`Entered Turn 16128`):**
+      - **1F Apartment B `(13, 3)` (`Verified Turns 16129–16134`):** DJ/hacker resident offers an **In-Game Trade: `Magnezone` -> `Stuxnezumi`** (`notes that the Magnemite family congregates outside the city walls`).
