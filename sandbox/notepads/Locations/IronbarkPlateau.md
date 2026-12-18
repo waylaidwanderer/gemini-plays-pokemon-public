@@ -49,4 +49,10 @@
     4. `Ochieetle ♂ Lv. 74` (Bug/Ghost?, resisted Ground `0.5x`, `2x` weak to Flying & Fire, `Lunge`, `Shadow Punch`, `Morning Sun` [5 PP], `Life Orb` recoil)
     5. `Acolith ♀ Lv. 75` (Flying/Ground, `Unnerve`, held `Leftovers`, slower than `110 Spe` Ares, `Air Slash`, `Roost` [5 PP], `Sing`)
     6. `Spiritomb ♀ Lv. 75` (Ghost/Dark, `Infiltrator`, `Sucker Punch`, `Confuse Ray`, `Ominous Wind`)
-  - Northeast stairs `(36, 6..7)` right above Ludovic's arena `(32, 8)` lead up to Elite Four #4!
+  - Northeast stairs `(36, 5) -> (42, 2) -> (46, -2) -> (50, 44) -> (55, 37)` right above Ludovic's arena `(32, 8)` lead up to Elite Four #4!
+- **Elite Four #4 — `Fabian` (Fairy / Pink-Haired Saber Duelist, Arena `(55, 36)` — Attempt 1 scouted T19623–T19682, blacked out to `Upbrute` after exhausting medicine):**
+  - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**, northwest stairs `(51, 34)` lead up to Champion Stenvard):
+    1. `Laikosmo ♂ Lv. 74` (Fairy/?, slower than `223 Spe` Caspian, took ~36% from `Waterfall`, knows `Yawn`)
+    2. `Aegistorm ♂ Lv. 74` (**Fairy/Electric**, tornado genie — faster than `182 Spe` Vulcan, SLOWER than `223 Spe` Caspian! Knows `Thunder` [133 dmg to Vulcan, OHKOs Caspian] & `Moonblast` [118–138 dmg to Shellie]; `Iron Head` is neutral/`2x`? Wait: crit Iron Head chunked ~55% -> regular `Iron Head` neutral [Electric resists Steel, Fairy weak to Steel = `1x`], `Flare Blitz` / `Earth Power` [if grounded? Check!] or `Iron Head`!)
+    3. `Upbrute ♂ Lv. 74` (bulky boulder-armed Fairy/?, slower than `223 Spe` Caspian, took ~55–58% from `Iron Head`, knows `Hammer Arm` [Fighting, OHKO'd 108 HP Caspian])
+    4–6. *(Unrevealed — 3 remaining Fairy-theme Pokémon)*
