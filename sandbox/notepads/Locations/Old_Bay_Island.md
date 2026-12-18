@@ -2,8 +2,8 @@
 
 ## Regional Geography (`Verified via Athanto Map Turns 15732–15734`)
 - **Mainland Northern Entry (`Unlocked Turn 15771`):** After being turned back at `Mandrake City (89, 13)` by **`Black Sands PMC Seagallop Unit No. 008`** (`authorized by the Governor of Old Bay Island`), speaking with the **Ironbark League Lodgekeeper** inside `Ironbark League Lodge 1F (16, 21)` unlocks the **1F East Exit `(21, 20..21)`** onto `Ironbark Plateau (68, 88)`, connecting east to **`Route 27`**.
-- **Connected Nodes (`North -> South -> West`):**
-  - `Ironbark Cabin / Plateau` -> **`Route 27`** -> **`New Old Bay City`** (`1x2 vertical city at the northern head of Old Bay Island`).
+- **Connected Nodes (`North -> South -> West`, `Verified via Athanto Map Turns 15874–15875`):**
+  - `Ironbark Cabin / Plateau (25, 4)` -> **`Route 27` `(25, 5..6)`** -> **`Route 28` `(25, 7 -> 23, 7)`** (`directly south of Route 27 y = 141, turning west!`) -> **`New Old Bay City` `(22, 6..7)`** (`1x2 vertical city at the northern head of Old Bay Island`).
   - **`Old Bay Island`** (`5x4 central wilderness`) & **`Old Bay Coast`** (`outer shoreline`).
   - **`Port Ginseng`** & **`Port Ginseng Docks`** (`southeastern harbor town on Old Bay Island`).
   - **`Route 29`** (`western bridge/channel`) -> **`Battle Frontier`** (`2-cell horizontal island`) -> **`Route 30`** (`blockaded on the Mandrake City side by Black Sands PMC Seagallops`).
