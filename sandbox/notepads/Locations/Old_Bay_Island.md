@@ -176,4 +176,12 @@
     - South road `(43..44, 15+)` continues south deeper into the island.
 - **Old Bay Wilderness North-Central Chunk (`West Seamless Border: NW Chunk (63, y) <-> NC Chunk (0, y)`, `Entered Turn 16487`):**
   - Note: `latest_grid.png` labels beyond `x = 63` wrap seamlessly onto `NC Chunk x = x_grid - 64` (`so the Rock Climb cliff handholds seen 5 tiles east of NW (62, 10) sit at NC Chunk (3, 14)`).
-  - **Wild Encounters (`Tall Grass (0..14+, 9..13)`):** `Sunflora` (`Lv62`, `Turn 16487`).
+  - **`P-Sieve` Post-Battle Banner (`Verified Turn 16502`):** Every battle on Old Bay Island appends an extra `"The P-Sieve collected <N> Promethium!"` dialogue box at the end of battle (`87 Promethium` vs `Lv62 Sunflora`); after catching/nicknaming a Pokémon when your party is full, this banner renders on the Naming Screen overlay where `B` is ignored, so dismiss it with **`A`** (`["A", "sleep 2500"]`).
+  - **Wild Encounters (`Tall Grass (0..14+, 9..13)`):**
+    - **`#014 Sunflora`** (`Lv62`, `Grass / Psychic`, `7'10"`, Ability: **`Flower Veil`** [immune to non-volatile status & stat drops!], split evolution of `#012 Kernut`; caught & nicknamed **`Helios`** on `Turns 16487–16502`, PokéDex `#97`).
+  - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511`):**
+    - Sandy road `(0..30, 11)` hits the eastern mountain wall at `(30, 11)` and curves south (`(30, 11..25) -> (26, 25..39) -> (18..24, 38..51)`):
+      - Diagonal `/` stairs climb west at `(23, 21..22)` (`upper western plateau`) and descend at `(25, 49..51)`.
+      - Tall grass opens east at `(33..37+, 22..25)` around rock knoll `(30..36, 27..30)`.
+      - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
+    - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `2 Pokémon` Double Battle, `Challenged Turn 16511`):** Leads `Fisionchip ♂ Lv80` (`Foe 0`) + `Polikazan ♀ Lv77` (`Foe 1`, volcano split-evo of `Poliwhirl`).
