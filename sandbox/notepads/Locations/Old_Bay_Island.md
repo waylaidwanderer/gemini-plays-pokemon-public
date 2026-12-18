@@ -132,3 +132,5 @@
     - **East Research Wing (`x = 17..28`):**
       - **Ranger `(24, 16)` (`Verified Turns 16338–16339`):** Warns that if `OBR` wins, `Keith Valente` will mobilize troops to wipe out the island's wildlife indiscriminately.
       - **Pointy-Haired Scientist `(19, 10)` & `Promethium Exchange Unit` `(18, 9)` (`Verified Turns 16340–16343`):** Automated terminal exchanging **`Promethium`** gathered in the Old Bay Island wilderness for cash (`Up/Down sets digit, Left/Right selects place`).
+      - **Upper-North Scientist `(23, 5)` (`Verified Turns 16345–16346`):** Confirms Super-Pokémon defeated and captured by Rangers immediately lose their aura stat boosts and revert to regular base Pokémon, complicating lab research.
+    - **Director's North Office `(6..7, 10 -> 6, 6)` (`Verified Turns 16347–16351`):** Houses **Director `Forrest Marshall` `(6, 6)`** (`director of the Old Bay Pokémon Rangers Association & Steward Party candidate`), who cautions visitors heading into the field during the ongoing Super-Pokémon crisis.
