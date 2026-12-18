@@ -783,8 +783,8 @@
     2. `Aegistorm ♂ Lv. 74` (**Fairy/Electric**, **`Levitate`** [immune to Ground!], faster than `190 Spe` Vulcan, SLOWER than `229 Spe` Caspian! Knows `Thunder` [133 dmg to Vulcan, OHKOs Caspian], `Moonblast` [103–138 dmg to Shellie], & `Hurricane`; neutral to Steel [`Iron Head` ~35–40%])
     3. `Upbrute ♂ Lv. 74` (bulky boulder-armed Fairy/Ground or Fairy/Fighting, slower than `229 Spe` Caspian, took ~55–58% from `Iron Head`, knows `Hammer Arm` [Fighting, OHKO'd 108 HP Caspian], `Earthquake`, custom physical Fairy move `Wild Trance` [175 dmg to 156 Def Orpheus])
     4. `Pineova ♀ Lv. 75` (**Rock/Fairy** [rock-potted punk diva], knows `Power Gem` [44 dmg to Water/Steel Caspian], `Dazz. Gleam` [28 dmg to Caspian])
-    5. `Sharpion ♂ Lv. 75` (saber-tailed Bug/Dark or Bug/Steel scorpion, knows `Night Slash`)
-    6. *(Unrevealed — 1 remaining Pokémon!)*
+    5. `Sharpion ♂ Lv. 75` (saber-tailed Bug/Dark or Bug/Steel scorpion, slower than `190 Spe` Vulcan, OHKO'd by `Charcoal Flamethrower`, knows `Night Slash`)
+    6. `Togekiss Lv. 74` (Fairy/Flying)
 
 
 <hr>
