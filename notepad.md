@@ -1215,12 +1215,23 @@
   - **Northwest Approach `(11, 0..16)` (`Verified Turns 16602–16605`):**
     - **Apricorn Tree `(18, 9)`:** Yielded **`1x Green Apricorn`** (`Turn 16604`).
     - Diagonal `/` wooden stairs `(17, 16) -> (20, 15)` climb east onto **`Honeysuckle Farms`**.
-  - **`Honeysuckle Farms` `(20..54, 10..25)` (`Verified Turns 16606–16618`):**
+  - **`Honeysuckle Farms` `(20..54, 10..35)` (`Verified Turns 16606–16636`):**
     - **Welcome Sign `(20, 14)`:** `"Thank you for visiting Honeysuckle Farms!"`
-    - **Apiary & 12-Tree Berry Orchard:** Wooden beehives (`(21..22, 11..12)` & `(34..35, 21..22)`) with overworld `Combee` (`(23, 14)` & `(34, 23)`), plus **12 Berry Trees** in 4 patches of 3 (`(28, 12..14)`, `(32, 12..14)`, `(28, 18..20)`, `(32, 18..20)`).
-    - **Red Barn `(39, 13)` (`Explored Turns 16611–16615`):** Step onto `(39, 13)` + press `Up` across green warp arrow -> interior `(7, 10)` (`15x11` barn with straw floor piles & 5 back-wall hay troughs; no NPCs or visible items). Outdoor **Farmer `(41, 15)`** stands southeast of the barn.
-    - **Outdoor Map Signboard `(45, 22)` (`Verified Turn 16618`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."`
-    - **Honeysuckle Farmhouse `(47, 19)`:** Fenced yard (`open gate at (47..48, 21)`) leading north to front door `(47, 19)`; wooden stairs at `(38..39, 25)` descend south toward central **`Festival Grounds`**.
+    - **East Exit Sign `(53, 22)`:** `"- Honeysuckle Farms - Family owned since 1938"`
+    - **Apiary Beehives (`Free Honey`!) & 12-Tree Berry Orchard (`Verified Turns 16630–16634`):**
+      - Inspecting the wooden beehives (`e.g. (29, 10)` & `(34, 22)`) awards **`1x Honey`** each (`additional beehives sit at (33..34, 10), (21..22, 12), & (24..25, 25)`).
+      - **12 Berry Trees** in 4 patches of 3 (`pick formula: ["A", "sleep 1200", "A", "sleep 1200", "A", "sleep 2500", "B", "sleep 1000", "B", "sleep 1000", "B", "sleep 800"]`; yields `2` Berries per tree including `Rawst`, `Sitrus`, `Chesto`, and `Aspear`; `(32, 12)` & `(32, 14)` remain unpicked).
+    - **Red Barn `(39, 13)` & Farmer `(41, 15)` (`Verified Turns 16611–16615, 16628–16629`):**
+      - Barn interior `(7, 10)` has straw floor piles & 5 back-wall hay troughs (`no NPCs/items`).
+      - **Farmer `(41, 15)` (`Crop Circles Clue!`):** `"Trainers are always millin' about in my corn field. I can't blame 'em. Weird things tend to happen out there. I just wish they'd stop flattening circles in my crops!"`
+      - **Southern Corn Field (`via stairs (38..39, 25) -> (38, 28..35+)`, `Verified Turn 16634`):** A flattened **crop circle clearing** is already visible inside the corn at `(45, 32..33)`!
+    - **Outdoor Map Signboard `(45, 22)` (`Verified Turns 16618–16620`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."` Opens the interactive island map with Iris's live head icon at **`Farmstead`**.
+    - **Honeysuckle Farmhouse `(47, 19)` (`Verified Turns 16621–16628`):**
+      - **1F (`(4, 8)` exit):** Wife at `(6, 6)` notes her father-in-law upstairs tells tall tales and her husband believes every single one; stairs at `(6, 2)` climb to 2F `(8, 2)`.
+      - **2F:** Shelves `(2, 1)` hold decades of `Farmers' Almanacs`; Grandfather `(3, 8)` recalls his parents settled here when Old Bay Island was completely uninhabited wilderness (`"Strange things can happen around these parts. It's best to keep your wits about you."`).
+- **Old Bay Wilderness East-Central (`EC`) Chunk (`West Seamless Border: Central Chunk (63, 24..25) <-> EC Chunk (0, 24..25)` via Wooden Overpass Bridge, `Entered Turn 16636`):**
+  - Weather transitions to bright sunshine upon entering `EC Chunk`.
+  - **`Punk Elena` `(2, 26)`** (`4 Pokémon` Double Battle, hidden behind tree canopy `(2, 27)` facing north across bridge exit `(2, 24..25)`, triggered `Turn 16637`).
 
 
 <hr>
