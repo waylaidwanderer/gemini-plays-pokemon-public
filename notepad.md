@@ -1046,6 +1046,14 @@
     3. `Baskoil` `Lv74`
     4. `Dusknoir` `Lv74` (`Ghost`)
 
+## Route 28 (`North Seamless Border: Route 27 (x, 141) <-> Route 28 (x, 0)`, `Landed Turn 15878`)
+- **Geography & Isthmus Layout (`Verified Turns 15875–15882`):**
+  - Northern bay water `(7..24, 0..7)` disembarks south onto the golden-olive grassland shore `(12..19, 8)`.
+  - Central sandy trail `(13, 11..24)` leads up twin cliff staircases `(14..15, 25)` and `(13..14, 29)` (`grassy rock (12, 26) is empty`) onto a southern sandy beach cove `(11..18, 30..33+)` (`Swimmer/NPC at (14, 33) facing Up`).
+  - **Western Lower Branch (`(10, 23)`):** `Rock Smash` brown boulder at `(10, 23)` gates a narrow western cliffside corridor `(10, 24..25) -> (8, 25..27) -> (7, 30..31+)`.
+  - **Items (`Route 28`):**
+    - **Blue-Capped Item Ball `(17, 31)` (`Collected Turn 15882`):** **`1x Star Piece`**.
+
 
 <hr>
 
