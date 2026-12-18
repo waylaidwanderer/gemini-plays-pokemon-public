@@ -1173,7 +1173,14 @@
   - **Old Bay Island Dynamic Mechanics (`Verified Turns 16447–16449`):**
     1. **Daily Rotating Trainers & Weather:** Trainers in the field and island weather change every day.
     2. **Wild Super-Pokémon:** Rare aura-boosted Super-Pokémon (`like the Elderflower Gallagore`) roam all over the island in tall grass, water, and caves.
-    3. **`Promethium` Deposits:** Old Bay Island is rich in **`Promethium`** deposits, which Rangers scoop up for HQ research (`and exchange for cash at Rangers HQ (18, 9)`).
+    4. **Respawning Dropped Items & `Apricorn` Trees (`Verified Turns 16460–16467`):** `Willow` notes mobile island Trainers drop items everywhere; picked **`1x Red Apricorn`** from Apricorn Tree `(33, 21)` and **`1x Zoom Lens`** from Item Ball `(25, 28)` in the North Approach.
+- **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
+  - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
+  - **Northern Crossroads `(42..53, 9..17)` (`Verified Turn 16470`):**
+    - West diagonal stairs `(41, 14..15)` climb west onto `(39, 14)`.
+    - East road `(48..53, 10..11)` passes Elder `(51, 9)` & Pokémon `(52, 9)`.
+    - Lower east basin (`via diagonal stairs (47..48, 16..17)`) holds **Field Mushroom `(49, 15)`** and **Item Ball `(49, 16)`**.
+    - South road `(43..44, 15+)` continues south deeper into the island.
 
 
 <hr>
