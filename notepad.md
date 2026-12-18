@@ -766,7 +766,8 @@
     4. `Gallagore ♀ Lv. 75` (Steel/? regional Aggron — 2x weak to Fire; held `Sitrus Berry`, `Body Slam`, recoil move)
     5. `Riotgeare ♀ Lv. 74` (Steel/? riot horse — 2x weak to Ground & Fire, slower than `123 Spe` Orpheus; `H.Horsepower`, `Iron Head`, passive heal)
     6. `Metagross Lv. 73` (Steel/Psychic, `Clear Body`, `Bullet Punch`, custom Steel recoil move `Chromebuster`)
-  - Northwest staircase `(57, 27)` leads up toward Elite Four #3!
+  - **Post-Battle Bonus (Verified T19458):** Unlike Douglas, **Zariza fully heals your entire party to 100% HP/PP** after defeating her!
+  - Northwest staircase `(57, 28)` -> `(52, 23)` -> `(42, 18)` -> `(37, 13)` leads up to Elite Four #3's summit arena `(32, 8)`!
 
 
 <hr>
