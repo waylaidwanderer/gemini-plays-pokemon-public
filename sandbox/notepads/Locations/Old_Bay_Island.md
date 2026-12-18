@@ -123,4 +123,12 @@
       - **2F Suite B `(12, 11)` & 3F Suite C `(7, 1)`:** Voters debating `OBR`'s Enclosure Act proposal and Black Sands PMC militarization.
       - **3F Suite D `(12, 1)` (`Verified Turns 16298–16302`):** Two biodiversity scientists note Old Bay Island harbors endemic species and rumored **Legendary Pokémon** dwelling inside the island's `"curious microbiomes"`.
   - **Old Bay Rangers HQ `(54, 53)` (`Fountain Plaza North Side, Entered Turn 16320`):**
-    - **1F Lobby `(7, 23)`:** Houses **Rangers Dispatch `(5, 17)`** (`tracks current field locations of Rangers Iris knows`), left counter attendant `(3, 17)`, lobby Rangers `(1, 21)`, `(8, 18)`, & `(11, 16)`, north hallway `(6..7, 15)`, and east wing `(13+, 17..21)`.
+    - **1F Lobby `(7, 23)`:**
+      - **Left Receptionist `(3, 17)` (`Verified Turn 16328`):** Directs Trainers to the pointy-haired scientist down the east hallway to exchange **`Promethium`** for cash (`wooden stools (3, 19) & (5, 19) are walkable`).
+      - **Rangers Dispatch `(5, 17)` (`Verified Turns 16322–16326`):** Reports current field locations of Rangers Iris personally knows (`no prompt before meeting Rangers`).
+      - **West Lobby Ranger `(1, 21)` (`Verified Turns 16329–16331`):** Explains **Super-Pokémon** revert back to normal once their aura breaks in battle (`"battle 'em back to normal"`), straining Rangers spread thin across the field.
+      - **Northeast Lobby Ranger `(11, 16)` (`Verified Turns 16334–16335`):** Notes the `Stewards Party (SP)` grew out of the decades-old `Agriculture Party (AP)` and protected union rights for farmers, mine workers, and Rangers.
+      - **Old Bay Island Wilderness Wall Map `(14, 17)` (`Verified Turn 16336`):** Opens an interactive illustrated topographical map of **`Old Bay Island Wilderness`** (`permanent screenshot saved at screenshots/old_bay_wilderness_map.png`, cursor starts on central **`Festival Grounds`**).
+    - **East Research Wing (`x = 17..28`):**
+      - **Ranger `(24, 16)` (`Verified Turns 16338–16339`):** Warns that if `OBR` wins, `Keith Valente` will mobilize troops to wipe out the island's wildlife indiscriminately.
+      - **Pointy-Haired Scientist `(19, 10)` & `Promethium Exchange Unit` `(18, 9)` (`Verified Turns 16340–16343`):** Automated terminal exchanging **`Promethium`** gathered in the Old Bay Island wilderness for cash (`Up/Down sets digit, Left/Right selects place`).
