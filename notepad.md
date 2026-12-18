@@ -1067,7 +1067,9 @@
   - Central marble avenue `(9..14, 11..44+)` is blocked around `y = 20..23` by a multi-car pileup (`orange cars at (9..10, 22..23) & (13, 22..23)` + green-cap officer at `(14, 20)` waiting for tow trucks).
   - Narrow east sidewalk `(17, 25..44)` is bounded on the west by continuous raised palm planter curb `(15..16, 18..44)` and dead-ends at `(17, 41)` (`stationary comical fourth-wall-breaking sunglasses NPC`). Main route turns east along the asphalt street **`y = 16`** (`(18..46+, 16)` behind the purple `"H"` Helipad skyscraper `(29..36, 13..20)`).
 - **Key Buildings & Services (`New Old Bay City`):**
-  - **Pokémon Center `(40..41, 14)` (`Reached Turn 15950`):** Located along East Street `y = 15..16` immediately east of the Helipad skyscraper.
+  - **Pokémon Center `(40..41, 14)` (`Healed 6/6 & Restocked Turn 15952–15956`):** Located along East Street `y = 15..16` immediately east of the Helipad skyscraper (`door (40, 14) spawns at (6, 15); turn at y = 12 around Name Rater counter (2, 13..15)`). 2F Mart sells `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1200`, `Hyper Potion ¥1500`, `Max Potion ¥3000`, `Revive ¥2000`, `Full Heal ¥800`, `Full Restore ¥5000`.
+  - **Fountain Plaza `(45..52, 10..13)` (`Turn 15959–15960`):** Union voter on bench `(52, 10)` complains about `"SP"`'s expensive taxpayer-funded energy scheme.
+  - **Yellow-Trimmed Tour / Official Building `(55..57, 14)` (`Visited Turn 15962–15966`):** Twin exit mats `(10..11, 14)` & `(13..14, 14)`; officer at `(6, 4)` guards inner doorway `(7, 3)` (`"Tours meet here at the front, so please wait for your guide."`).
 
 
 <hr>
