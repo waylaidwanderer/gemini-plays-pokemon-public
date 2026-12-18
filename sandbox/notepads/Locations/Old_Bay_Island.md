@@ -193,5 +193,9 @@
       3. `Exegglint` ♂ `Lv77` (`Grass / Dragon` or `Grass / Rock` split-evo of `Exeggcute`; `2,332` EXP)
     - **Wooden Canyon Bridge `(14..20, 52..53)` -> North-Central Farm Plateau (`Verified Turns 16535–16552`):**
       - Crosses west from `(21, 52..53)` onto `(13, 52..53)`.
-      - **`Spelunker Hobart` `(10, 51)`** (`5 Pokémon` Double Battle, south-facing sightline triggered stepping onto `(10, 52)` — always heal `6/6` before crossing onto `(10, 52)`!):
-        - Leads `Chandelure` ♀ `Lv77` (`Foe 0`, `>135 Spe`, `Ghost / Fire`, Moves: `Pain Split`, `Overheat` — `0` moves super-effective against `Water/Fighting` `Limulus`!) + `Burrvalve` ♂ `Lv80` (`Foe 1`, `<108 Spe` unboosted [`<217 Spe` even at `+2 Spe`!], `0.5x` resists `Poison` [`Water / Ground` or `Water / Rock`], Moves: `Earth Power`, `Shell Smash` — OHKO `Burrvalve` on Turn 1 with `Demeter`'s `Giga Drain` before it uses `Shell Smash`!).
+      - **`Spelunker Hobart` `(10, 51)`** (`5 Pokémon` Double Battle, south-facing sightline triggered stepping onto `(10, 52)`, `DEFEATED Turn 16600` w/ **`0` Bag items used**, **`+¥3,120`** + **`317 Promethium`** — `Seraph` -> `Lv81`, `Athena` -> `Lv80`; verified post-game soft level cap = **`Lv81`**):
+        1. `Chandelure` ♀ `Lv77` (`Foe 0`, `>135 Spe`, `Ghost / Fire`, Moves: `Shadow Ball`, `Pain Split`, `Overheat`; OHKO'd from 100% by `Athena`'s `Earth Power`; `2,310` EXP)
+        2. `Burrvalve` ♂ `Lv80` (`Foe 1`, `<108 Spe` unboosted, `0.5x` resists `Poison` & `1x` to `Grass`, Moves: `Protect`, `Earth Power`, `Shell Smash`; `1,257` EXP)
+        3. `Poriferex` ♂ `Lv81` (`<137 Spe` sea-sponge dinosaur Fakemon, `Water / Dragon`, Moves: `Dragon Pulse`, `Hydro Pump`; `2,603` EXP)
+        4. `Crookyrie` ♀ `Lv79` (`>158 Spe` hooded raven Fakemon, `Dark / Flying`, Move: `Brave Bird` [KO'd itself on `Limulus`'s `Rocky Helmet`!]; `1,749` EXP)
+        5. `Mollusweet` ♀ `Lv78` (`<99 Spe` pastry-snail Fakemon, `Bug / Fairy`, Move: `Bug Buzz`; `1,961` EXP)
