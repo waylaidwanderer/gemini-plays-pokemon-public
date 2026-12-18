@@ -1107,6 +1107,9 @@
     - **Chinatown West Tenement `(69, 49)` (`Entered Turn 16168`):**
       - **1F Hallway:** Exit mat `(5..6, 7)` <-> `(69, 49)`; stairs to 2F at `(1, 4) -> (1, 1) -> (3, 1)`.
       - **1F Apartment A `(9, 3)` (`Verified Turns 16169–16175`):** Couple tells how a natural gas tycoon sent engineers to drill under Old Bay Island, awakening slumbering underground spirits in the cave tunnels beneath Old Bay (`engineers vanished; `"higher powers"` lurk underground`) and gifts **`1x Cleanse Tag`** (`Received Turn 16173`).
+      - **1F Apartment B `(14, 3)` (`Verified Turns 16177–16180`):** Immigrant elder reflects on metropolitan overdevelopment.
+      - **2F Apartment C `(10, 15)` (`Verified Turns 16182–16187`):** Three ecological survey scientists investigating the **old nitrate / fertilizer plant**: although officially shut down for years, the soil is still saturated with fresh industrial runoff (`"reacting like it was shut down yesterday"`), breeding invasive flowers and `"Grass-type monstrosities"` tied to the **Super-Pokémon Crisis**.
+      - **2F Apartment D `(15, 15)` (`Verified Turns 16188–16191`):** Face-reading woman gifts **`1x Revive`** (`Received Turn 16190`).
 
 
 <hr>
