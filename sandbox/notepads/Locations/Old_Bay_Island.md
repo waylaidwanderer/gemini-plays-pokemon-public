@@ -42,6 +42,8 @@
   - **Main Westbound Corridor (`Verified Turns 15886–15888`):** From `(14, 28)` on `Elevation 1`, take **`x = 20`** (`(20, 28..39)` — cliff juts to `x = 19` at `y = 31..33`!) -> southern road `(14, 39..42)` (`above one-way south jump ledge (11..16, 47)`) -> side staircase **`(8, 41..42)`** descending west past two chatting red-beret guards at `(3, 37)` & `(4, 37)` (`facing each other; row y = 41 bypasses them cleanly!`) across seamless west border **`East Route 28 (0, 41) <-> West Route 28 (60, 16)`** (`West_y = East_y - 25`).
 - **West Route 28 (`Entered Turn 15889`):**
   - Northern brush `(60..30, 16)` bypasses lower Black Sands PMC guard at `(49, 21)`. One-way westbound jump ledge sits at `(28, 13..15)`.
-  - **`Mercenary Patroller` `(31, 17)`** (`triggered stepping onto (30, 17)`, `2 Pokémon` Double Battle, `"This is a restricted crossing! Drop your PokéBalls, and put your hands in the air, immediately!"`):
-    1. `Hadjinn` ♂ `Lv75` (`<135 Spe`, `1x` to Flying & `2x` to Grass, Ability: **`Desert Curse`** [kicks up Sandstorm when hit!], Move: `Earthquake`; `1,917` EXP — `Limulus` -> `Lv79`)
-    2. `Neurtilus` ♀ `Lv74` (`Rock / Psychic`, `<109 Spe`, Ability: **`Levitate`**, Move: `Head Smash` [`150 BP` STAB w/ `50%` recoil])
+  - **`Mercenary Patroller` `(38, 17 -> 31, 17)`** (`long-range sightline triggered stepping onto (30, 17)`, `DEFEATED Turn 15916` w/ `0` Bag items, **`+¥4,800`**, `4 Pokémon` Double Battle — `Limulus` -> `Lv79`; `"I said stand down!"`):
+    1. `Hadjinn` ♂ `Lv75` (`<135 Spe`, `1x` to Flying & `2x` to Grass, Ability: **`Desert Curse`** [kicks up Sandstorm when hit!], Move: `Earthquake`; `1,917` EXP)
+    2. `Neurtilus` ♀ `Lv74` (`Rock / Fairy` or `Rock / Ghost` — `0.5x` resists Bug & Fire, `<109 Spe`, Ability: **`Levitate`**, Moves: `Head Smash` [`150 BP` STAB w/ `50%` recoil], `Speed Swap`; `1,754` EXP)
+    3. `Magnevox` `Lv75` (`Electric / Steel`, `136..216 Spe`, Ability: **`Sturdy`**, Move: `Zap Cannon`; `2,260` EXP)
+    4. `Needeless` ♀ `Lv75` (`Steel / Poison` naval-mine evo of `#250 Urchoxi`, weak `2.5x` to `Earth Power`, Move: `Anchor Shot`; `1,832` EXP)
