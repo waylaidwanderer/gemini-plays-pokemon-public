@@ -21,3 +21,8 @@
     4. Tyrell's #3: `Praxe` ♂ `Lv73` (`Bug / Steel`, OHKO'd by `Seraph`'s `Fiery Dance`; `2,085` EXP)
     5. Aoife's #2: `Gelania` ♀ `Lv74` (`Grass`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `1,976` EXP)
     6. Aoife's #3: `Pineova` ♀ `Lv74` (`Rock / Psychic`, OHKO'd by `+1 Psyche`'s `Pollen Puff`; `2,114` EXP)
+  - **`Skier Deborah` `(12, 55..63)`** (`vertical patrol, solo Double Battle`, `DEFEATED Turn 15814` w/ `0` faints & `0` Bag items, **`+¥4,800`** + `PokéNav` registered, `4 Pokémon`):
+    1. `Glacerpent` `Lv73` (Genderless `Ice / Dragon`, `157..199 Spe`; `Outrage`; OHKO'd by `Limulus`'s `Close Combat`; `1,772` EXP)
+    2. `Politoed` ♀ `Lv74` (`Water`, OHKO'd by `Electra`'s `Magnet Thunder`; `2,378` EXP)
+    3. `Albongo` ♂ `Lv74` (`Ice / Normal` or `Normal`, triggers `Anticipation` on `Water / Fighting`; `Double-Edge`; KO'd by `Electra`'s `Bug Buzz`)
+    4. `Swoobat` ♂ `Lv75` (`Psychic / Flying`, OHKO'd by `Electra`'s `Magnet Thunder`; `1,596` EXP)
