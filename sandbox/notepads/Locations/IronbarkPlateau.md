@@ -45,7 +45,7 @@
   - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**, verified Gen 5+ 1–3 turn sleep max T19554 & Gen 7+ `+120 HP` Hyper Potion T19530):
     1. `Minneraph ♂ Lv. 73` (`Cloud Nine`, held **`Wacan Berry`** [halves Electric!], `Tailwind`, custom `Cloudburst` [damaging hazard-clearing move — clears `Sticky Web`!], `Wish`)
     2. `Dragapult ♂ Lv. 74` (Dragon/Ghost, `Infiltrator` [Intimidate works, verified T19938], **`Dragon Darts`**, **`Flamethrower`**, **`Sucker Punch`** [AI actively reads `+1` priority like `Aqua Jet` and beats it with `Sucker Punch`! T19937], **`Phantom Force`** [vanishes Turn 1, hits Turn 2 — pivot to full-HP mon or tank & counter on landing turn!]; **OUTSPEEDS `226 Spe` `Caspian` even with `Sticky Web` active** [T19923]; `Atk ≈ 210–213`; `Play Rough` from Vulcan does `~60%`, `Iron Head` from Caspian does `~38–42%`; burns `Full Restores`!)
-    3. `Hartowar ♂ Lv. 74` (Fighting/?, resisted Dark `0.5x`, held `Life Orb`, `Close Combat`)
+    3. `Hartowar ♂ Lv. 74` (Fighting/Ghost?, resisted Dark `0.5x`, neutral to Steel, held `Life Orb`, `Close Combat`, **`Destiny Bond`**!)
     4. `Ochieetle ♂ Lv. 74` (Bug/Ghost?, resisted Ground `0.5x`, `2x` weak to Flying & Fire, `Lunge`, `Shadow Punch`, `Morning Sun` [5 PP], `Life Orb` recoil)
     5. `Acolith ♀ Lv. 75` (Flying/Ground, `Unnerve`, held `Leftovers`, slower than `110 Spe` Ares, `Air Slash`, **`Earth Power`**, `Roost` [5 PP], `Sing`)
     6. `Spiritomb ♀ Lv. 75` (Ghost/Dark, `Infiltrator`, `Sucker Punch`, `Confuse Ray`, `Ominous Wind`)
