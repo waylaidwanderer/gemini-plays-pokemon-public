@@ -37,7 +37,7 @@
     2. `Ferrothorn ♀ Lv. 74` (Grass/Steel, `Iron Barbs`, held `Dark Gem`, `Payback`, `Power Whip`, `Curse`)
     3. `Starmish Lv. 74` (Fire/? wildcard — resisted Fire, neutral to Electric, 2x weak to Ground; held `Power Herb`, knows `Star Burst` [2-turn neutral on Water/Ground], `Magma Storm`, `Thunderbolt`, `Confuse Ray`, slower than `174 Spe` Electra)
     4. `Gallagore ♀ Lv. 75` (Steel/? regional Aggron — 2x weak to Fire; held `Sitrus Berry`, `Body Slam`, signature recoil move `Lunatic Hero`)
-    5. `Riotgeare ♀ Lv. 74` (Steel/? riot horse — 2x weak to Ground & Fire, slower than `123 Spe` Orpheus; `H.Horsepower`, `Iron Head`, passive heal)
+    5. `Riotgeare ♀ Lv. 74` (Steel/? riot horse — 2x weak to Ground & Fire, slower than `123 Spe` Orpheus; `H.Horsepower`, `Iron Head`, `Superpower`, passive heal)
     6. `Metagross Lv. 73` (Steel/Psychic, `Clear Body`, `Bullet Punch`, `Zen Headbutt`, custom Steel recoil move `Chromebuster`)
   - **Post-Battle Bonus (Verified T19458 & T19887):** Unlike Douglas, **Zariza fully heals & revives your entire party to 100% HP/PP** after defeating her! *(Conserve supplies between Douglas -> Zariza by only healing the 2–3 mons needed for Zariza!)*
   - Northwest staircase `(57, 28)` -> `(52, 23)` -> `(42, 18)` -> `(37, 13)` leads up to Elite Four #3's summit arena `(32, 8)`!
