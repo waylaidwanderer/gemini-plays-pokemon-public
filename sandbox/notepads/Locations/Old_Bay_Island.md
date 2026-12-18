@@ -34,10 +34,14 @@
     3. `Baskoil` `Lv74`
     4. `Dusknoir` `Lv74` (`Ghost`)
 
-## Route 28 (`North Seamless Border: Route 27 (x, 141) <-> Route 28 (x, 0)`, `Landed Turn 15878`)
-- **Geography & Isthmus Layout (`Verified Turns 15875–15882`):**
-  - Northern bay water `(7..24, 0..7)` disembarks south onto the golden-olive grassland shore `(12..19, 8)`.
-  - Central sandy trail `(13, 11..24)` leads up twin cliff staircases `(14..15, 25)` and `(13..14, 29)` (`grassy rock (12, 26) is empty`) onto a southern sandy beach cove `(11..18, 30..33+)` (`Swimmer/NPC at (14, 33) facing Up`).
-  - **Western Lower Branch (`(10, 23)`):** `Rock Smash` brown boulder at `(10, 23)` gates a narrow western cliffside corridor `(10, 24..25) -> (8, 25..27) -> (7, 30..31+)`.
-  - **Items (`Route 28`):**
-    - **Blue-Capped Item Ball `(17, 31)` (`Collected Turn 15882`):** **`1x Star Piece`**.
+## Route 28 (`East Route 28` & `West Route 28`, `Landed Turn 15878`)
+- **East Route 28 (`North Seamless Border: Route 27 (x, 141) <-> East Route 28 (x, 0)`, `Verified Turns 15875–15888`):**
+  - Northern bay water `(7..24, 0..7)` disembarks south onto golden-olive grassland shore `(12..19, 8)`.
+  - Central sandy trail `(13, 11..24)` climbs stairs `(14..15, 25)` onto `Elevation 1` `(12..21, 26..28)` (`grassy rock (12, 26) is empty`).
+  - **Sunken Beach Cove (`Elevation 0`, via stairs `(13..14, 29)`):** Holds decorative brown rocks `(16, 30)` & `(11, 32)` (`not Rock Smash`), **Blue-Capped Item Ball `(17, 31)` = `1x Star Piece`** (`Collected Turn 15882`), and Swimmer `(14, 33)` (`cannot climb south from water (16, 36) onto cliff (16, 37)`).
+  - **Main Westbound Corridor (`Verified Turns 15886–15888`):** From `(14, 28)` on `Elevation 1`, take **`x = 20`** (`(20, 28..39)` — cliff juts to `x = 19` at `y = 31..33`!) -> southern road `(14, 39..42)` (`above one-way south jump ledge (11..16, 47)`) -> side staircase **`(8, 41..42)`** descending west past two chatting red-beret guards at `(3, 37)` & `(4, 37)` (`facing each other; row y = 41 bypasses them cleanly!`) across seamless west border **`East Route 28 (0, 41) <-> West Route 28 (60, 16)`** (`West_y = East_y - 25`).
+- **West Route 28 (`Entered Turn 15889`):**
+  - Northern brush `(60..30, 16)` bypasses lower Black Sands PMC guard at `(49, 21)`. One-way westbound jump ledge sits at `(28, 13..15)`.
+  - **`Mercenary Patroller` `(31, 17)`** (`triggered stepping onto (30, 17)`, `2 Pokémon` Double Battle, `"This is a restricted crossing! Drop your PokéBalls, and put your hands in the air, immediately!"`):
+    1. `Hadjinn` ♂ `Lv75` (`<135 Spe`, `1x` to Flying & `2x` to Grass, Ability: **`Desert Curse`** [kicks up Sandstorm when hit!], Move: `Earthquake`; `1,917` EXP — `Limulus` -> `Lv79`)
+    2. `Neurtilus` ♀ `Lv74` (`Rock / Psychic`, `<109 Spe`, Ability: **`Levitate`**, Move: `Head Smash` [`150 BP` STAB w/ `50%` recoil])
