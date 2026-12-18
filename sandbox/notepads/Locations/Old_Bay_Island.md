@@ -199,3 +199,13 @@
         3. `Poriferex` ♂ `Lv81` (`<137 Spe` sea-sponge dinosaur Fakemon, `Water / Dragon`, Moves: `Dragon Pulse`, `Hydro Pump`; `2,603` EXP)
         4. `Crookyrie` ♀ `Lv79` (`>158 Spe` hooded raven Fakemon, `Dark / Flying`, Move: `Brave Bird` [KO'd itself on `Limulus`'s `Rocky Helmet`!]; `1,749` EXP)
         5. `Mollusweet` ♀ `Lv78` (`<99 Spe` pastry-snail Fakemon, `Bug / Fairy`, Move: `Bug Buzz`; `1,961` EXP)
+- **Old Bay Wilderness Central Chunk (`North Seamless Border: NC Chunk (x, 63) <-> Central Chunk (x, 0)`, `Entered Turn 16602`):**
+  - **Northwest Approach `(11, 0..16)` (`Verified Turns 16602–16605`):**
+    - **Apricorn Tree `(18, 9)`:** Yielded **`1x Green Apricorn`** (`Turn 16604`).
+    - Diagonal `/` wooden stairs `(17, 16) -> (20, 15)` climb east onto **`Honeysuckle Farms`**.
+  - **`Honeysuckle Farms` `(20..54, 10..25)` (`Verified Turns 16606–16618`):**
+    - **Welcome Sign `(20, 14)`:** `"Thank you for visiting Honeysuckle Farms!"`
+    - **Apiary & 12-Tree Berry Orchard:** Wooden beehives (`(21..22, 11..12)` & `(34..35, 21..22)`) with overworld `Combee` (`(23, 14)` & `(34, 23)`), plus **12 Berry Trees** in 4 patches of 3 (`(28, 12..14)`, `(32, 12..14)`, `(28, 18..20)`, `(32, 18..20)`).
+    - **Red Barn `(39, 13)` (`Explored Turns 16611–16615`):** Step onto `(39, 13)` + press `Up` across green warp arrow -> interior `(7, 10)` (`15x11` barn with straw floor piles & 5 back-wall hay troughs; no NPCs or visible items). Outdoor **Farmer `(41, 15)`** stands southeast of the barn.
+    - **Outdoor Map Signboard `(45, 22)` (`Verified Turn 16618`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."`
+    - **Honeysuckle Farmhouse `(47, 19)`:** Fenced yard (`open gate at (47..48, 21)`) leading north to front door `(47, 19)`; wooden stairs at `(38..39, 25)` descend south toward central **`Festival Grounds`**.
