@@ -41,3 +41,12 @@
     6. `Metagross Lv. 73` (Steel/Psychic, `Clear Body`, `Bullet Punch`, custom Steel recoil move `Chromebuster`)
   - **Post-Battle Bonus (Verified T19458):** Unlike Douglas, **Zariza fully heals your entire party to 100% HP/PP** after defeating her!
   - Northwest staircase `(57, 28)` -> `(52, 23)` -> `(42, 18)` -> `(37, 13)` leads up to Elite Four #3's summit arena `(32, 8)`!
+- **Elite Four #3 — `Ludovic` (The Ironbark Lodgekeeper! Arena `(32, 8)` — DEFEATED 1ST TRY T19590, `1/4` items used [`1 Hyper Potion` on Vulcan], `+₽7,400` -> `₽22,899`!):**
+  - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**, verified Gen 5+ 1–3 turn sleep max T19554 & Gen 7+ `+120 HP` Hyper Potion T19530):
+    1. `Minneraph ♂ Lv. 73` (`Cloud Nine`, `Tailwind`, custom `Cloudburst`)
+    2. `Dragapult ♂ Lv. 74` (Dragon/Ghost, `Infiltrator`, `Dragon Darts`, `Flamethrower`, `Sucker Punch`; burned both Full Restores!)
+    3. `Hartowar ♂ Lv. 74` (Fighting/?, resisted Dark `0.5x`, held `Life Orb`, `Close Combat`)
+    4. `Ochieetle ♂ Lv. 74` (Bug/Ghost?, resisted Ground `0.5x`, `2x` weak to Flying & Fire, `Lunge`, `Shadow Punch`, `Morning Sun` [5 PP], `Life Orb` recoil)
+    5. `Acolith ♀ Lv. 75` (Flying/Ground, `Unnerve`, held `Leftovers`, slower than `110 Spe` Ares, `Air Slash`, `Roost` [5 PP], `Sing`)
+    6. `Spiritomb ♀ Lv. 75` (Ghost/Dark, `Infiltrator`, `Sucker Punch`, `Confuse Ray`, `Ominous Wind`)
+  - Northeast stairs `(36, 6..7)` right above Ludovic's arena `(32, 8)` lead up to Elite Four #4!
