@@ -1120,6 +1120,14 @@
       - **1F Apartment B `(14, 3)` (`Verified Turns 16224–16226`):** **`Draco Meteor` Move Tutor** (`elder Dragon master`).
       - **2F Apartment C `(10, 15)` (`Verified Turns 16228–16229`):** Triad contractor elder confirms `OBR` subsidized all city contracting under the table with the Triad.
       - **2F Apartment D `(15, 15)` (`Verified Turn 16230`):** Working-class family.
+    - **Chinatown North-Central Tenement `(52, 26)` (`Entered Turn 16233`):**
+      - **1F Apartment A `(9, 3)`:** Triad member complaining about Pequod's 5-year `"nation-builders visa"` restrictions.
+      - **1F Apartment B `(14, 3)`:** Resident mentions `Marmroot` living on the hills outside the city.
+      - **2F Apartments C & D:** Residents discussing Old Bay Island's two-on-two Double Battle culture and immigrant wages.
+    - **Uptown Luxury Condo Tower `(78, 16)` (`North of NE Chinatown Archway`, `Entered Turn 16249`):**
+      - **1F Lobby `(9, 29)`:** Twin elevators at `(3, 22)` & `(16, 22)` serving `1F`, `2F`, and `3F`.
+      - **2F Suite B `(12, 11)` (`Verified Turns 16261–16268`):** **Berry Sage** (`elder in yellow at (26, 5)`) asks which Pokémon type you find hardest to fight and prompts you to show a party Pokémon, gifting **type-resist Berries for BOTH types of a dual-typed Pokémon** (`showed Athena [Flying/Ground] -> received 1x Coba Berry + 1x Shuca Berry!`).
+      - **2F Suite A `(7, 11)`, 3F Suite C `(7, 1)`, & 3F Suite D `(12, 1)`:** Uptown condo residents (`3F Suite D owner has a naughty Clefairy trashing his apartment when he leaves for work`).
 
 
 <hr>
