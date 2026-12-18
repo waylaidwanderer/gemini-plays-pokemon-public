@@ -1148,7 +1148,12 @@
     - **Director's North Office `(6..7, 10 -> 6, 6)` (`Verified Turns 16347–16351`):** Houses **Director `Forrest Marshall` `(6, 6)`** (`director of the Old Bay Pokémon Rangers Association & Steward Party candidate`), who cautions visitors heading into the field during the ongoing Super-Pokémon crisis.
   - **Downtown Marble Boulevard & `City Hall / Old Bay Capitol` `(24..25, 48)` (`Verified Turns 16357–16365`):**
     - **Route from Rangers HQ `(54, 54)`:** Walk south past the fountain to `(52, 62)` -> `(50, 63)` (`street scientist at (50, 65) warns a Super-Pokémon just outside the city gates nearly wiped her team`) -> west onto central marble boulevard `(41, 63)` -> north to `(41, 57)` -> west to `(32, 57)` -> north into City Hall forecourt `(31..34, 53 -> 52)`.
-    - **Undercover `NPP` Protest Scene (`Triggered `!` at (34, 52)`, `Turn 16362`):** Black-helmeted riot police (`Black Sands PMC`) confront `NPP` protesters at `(25..26, 50..51)` in front of City Hall `(24..25, 48)`, with bystanders scattered around the forecourt (`(31, 48)`, `(33, 48)`, `(30, 45)`, `(35, 46)`).
+    - **Undercover `NPP` Protest Scene (`Triggered `!` at (34, 52)`, `COMPLETED Turns 16362–16384`):**
+      - Black-helmeted riot police (`Black Sands PMC`) confront `NPP` protesters at `(25..26, 50..51)` outside City Hall `(24..25, 48)` (`mission boundary blocks exiting until photos & interviews are gathered`).
+      - **Bystander Interviews:** `(31, 48)` is pro-`OBR` (`no soundbyte`); **`(33, 48)`** delivers a scathing anti-`OBR` soundbyte (`"Just land development deals and military big-wigs..."`) recorded on `Hu`'s hidden mic (`Turns 16370–16371`).
+      - **Candid Riot Police Photos:** Interacting from `(27, 50)` / `(27, 51)` behind protesters `(26, 50..51)` snaps candid hidden-camera photos of the officers (`Turns 16375–16380`) without stepping into their sightline.
+      - **Dispersal Climax (`Turns 16381–16384`):** Attempting to leave south at `(31, 53)` triggers `"DISPERSE, IMMEDIATELY!"` as protesters scatter, Iris snaps final photos (`"Qiu would like to see these."`), and the riot police retreat inside City Hall `(24..25, 48)` (`which then unlocks at (10, 10)`).
+  - **New Old Bay Post Office `(40, 48)` (`Immediately East of City Hall, Entered Turn 16385`):** Spawns at `(9, 11)` with central clerk `(9, 4)`, stamp/parcel machine `(12, 5)`, and patrons `(5, 7)`, `(2, 4)`, & `(16, 3)`.
 
 
 <hr>
