@@ -53,6 +53,6 @@
 - **Elite Four #4 — `Fabian` (Fairy / Pink-Haired Saber Duelist, Arena `(55, 36)` — Attempt 1 scouted T19623–T19682, blacked out to `Upbrute` after exhausting medicine):**
   - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**, northwest stairs `(51, 34)` lead up to Champion Stenvard):
     1. `Laikosmo ♂ Lv. 74` (Fairy/?, held **`Focus Sash`**, slower than `229 Spe` Caspian, `2x` weak to Steel [OHKO'd by `Iron Head` through Sash], knows `Yawn`)
-    2. `Aegistorm ♂ Lv. 74` (**Fairy/Electric**, **`Levitate`** [immune to Ground!], faster than `190 Spe` Vulcan, SLOWER than `229 Spe` Caspian! Knows `Thunder` [133 dmg to Vulcan, OHKOs Caspian] & `Moonblast` [103–138 dmg to Shellie]; neutral to Steel [`Iron Head` ~35–40%])
+    2. `Aegistorm ♂ Lv. 74` (**Fairy/Electric**, **`Levitate`** [immune to Ground!], faster than `190 Spe` Vulcan, SLOWER than `229 Spe` Caspian! Knows `Thunder` [133 dmg to Vulcan, OHKOs Caspian], `Moonblast` [103–138 dmg to Shellie], & `Hurricane`; neutral to Steel [`Iron Head` ~35–40%])
     3. `Upbrute ♂ Lv. 74` (bulky boulder-armed Fairy/?, slower than `223 Spe` Caspian, took ~55–58% from `Iron Head`, knows `Hammer Arm` [Fighting, OHKO'd 108 HP Caspian])
     4–6. *(Unrevealed — 3 remaining Fairy-theme Pokémon)*
