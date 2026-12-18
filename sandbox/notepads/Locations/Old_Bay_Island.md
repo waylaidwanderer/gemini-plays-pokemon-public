@@ -51,3 +51,6 @@
 
 ## New Old Bay City (`Entered Turn 15939`)
 - **North Checkpoint Gatehouse Entrance:** `(12, 10)` (`door at (12, 9) <-> Checkpoint Gatehouse (6, 19)`).
+- **Northern Boulevard Layout (`Verified Turns 15940–15945`):**
+  - Central marble avenue `(9..14, 11..44+)` is blocked around `y = 20..23` by a multi-car pileup (`orange cars at (9..10, 22..23) & (13, 22..23)` + green-cap officer at `(14, 20)` waiting for tow trucks).
+  - Narrow east sidewalk `(17, 25..44)` is bounded on the west by continuous raised palm planter curb `(15..16, 18..44)` and dead-ends at `(17, 41)` (`stationary rotating sunglasses NPC`). Main routes branch east along the asphalt street `(17+, 16..18)` or west across `(6, 17+)`.
