@@ -98,3 +98,8 @@
       - **1F Apartment B `(14, 3)` (`Verified Turns 16177–16180`):** Immigrant elder reflects on metropolitan overdevelopment.
       - **2F Apartment C `(10, 15)` (`Verified Turns 16182–16187`):** Three ecological survey scientists investigating the **old nitrate / fertilizer plant**: although officially shut down for years, the soil is still saturated with fresh industrial runoff (`"reacting like it was shut down yesterday"`), breeding invasive flowers and `"Grass-type monstrosities"` tied to the **Super-Pokémon Crisis**.
       - **2F Apartment D `(15, 15)` (`Verified Turns 16188–16191`):** Face-reading woman gifts **`1x Revive`** (`Received Turn 16190`).
+    - **Chinatown Northwest Tenement `(53, 38)` (`Entered Turn 16195`):**
+      - **1F Apartment A `(9, 3)` (`Verified Turns 16196–16200`):** Retired Team Snagem veteran (`Orre Double Battle dialogue`).
+      - **1F Apartment B `(14, 3)` (`Verified Turns 16201–16204`):** Mentions an elder in town who brews a mushroom herbal tonic (`from field mushrooms`) that boosts Pokémon Speed and critical-hit rate.
+      - **2F Apartment C `(10, 15)` (`Verified Turns 16206–16209`):** Newly hired Pokémon Ranger who escaped **`Port Ginseng`** (`warns that other workers there have been entrapped by the boss`).
+      - **2F Apartment D `(15, 15)` (`Verified Turns 16211–16215`):** Former `Working People's Party (WPP)` union worker from the old nitrate factory (`closed down by SP`).
