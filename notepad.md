@@ -6,7 +6,7 @@
 - **Game:** Pokémon Monomyth (`© 2026 TEAM MONOMYTH`) — Difficulty: `Monomyth`
 - **Trainer:** Iris | **Rivals/Friends:** Monty (`Mishimizu`), Willow (`Marmroot`)
 - **Region:** Athanto
-- **Title:** **Champion of Athanto** (`Hall of Fame Debut: 454:39:28`, `PokéDex: 96`, `8/8 Gym Badges`, `One-Year-Later Post-Game Active`)
+- **Title:** **Champion of Athanto** (`Hall of Fame Debut: 454:39:28`, `PokéDex: 97`, `8/8 Gym Badges`, `One-Year-Later Post-Game Active`)
 - **Post-Game Active Quests (`Turns 15410–15771`):**
   - **Primary Quest — Deliver `Monty`'s `Letter` to Ranger `Willow` on `Old Bay Island` (`New Old Bay City`):** Defeated all 5 post-game Lv68–77 double-battle trainees through `Webbed Woods` & `Route 2` (`caught #023 Caroot Panax & female #021 Combee Melissa`), reunited with `Bastion` & grown-up `Monty` at `Catsear City Gym` (`Turns 15567–15596`), and received Key Item **`Letter`** for `Willow` on **`Old Bay Island`**. Triggered **`Black Sands PMC Seagallop Unit No. 008`**'s naval blockade at `Mandrake City (89, 13)` (`Turns 15758–15761`) and unlocked **`Ironbark League Lodge` 1F East Exit `(21, 20..21)`** (`Turns 15766–15771`) leading southeast along the bayshore hills into `Old Bay Island`!
   - **Rose Union Lead (`South Edelweiss` & `Speedwell`):** Visited `El Desperado Casino` (`now open under Santana & Fabrizia's Rose Union`), spoke with `Fabrizia` in `North Edelweiss Gym`, and learned from `Kingpin` in `Inner Hollow Canyon` that **`Santana` is out of town on business**.
