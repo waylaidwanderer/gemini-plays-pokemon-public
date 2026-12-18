@@ -224,3 +224,8 @@
     2. `Rockem` ♂/♀ `Lv77` (`Foe 1`, `<137 Spe`, `Ice / Rock`, Ability: **`Mold Breaker`**; KO'd Turn 1 by `Fiery Dance` + `2x` `Earth Power` before moving; `1,870` EXP)
     3. `Glacerpent` ♂/♀ `Lv81` (`>137 Spe` & `<220 Spe`, `Ice / Dragon`, Move: `Outrage`; KO'd Turn 2 by `+1` `Fiery Dance` + `Earth Power`; `1,967` EXP)
     4. `Cephalpalm` ♂/♀ `Lv78` (`>137 Spe` & `<220 Spe`, `Water / Ice`, Move: `Ice Beam`; KO'd Turn 4 by `+2` `Sludge Bomb`; `1,894` EXP)
+  - **North-Facing Tree-Hidden Trainer `(12, 29)`:** Blonde cat-hatted trainer hidden behind tree `(10..12, 29..30)` facing north (`safely bypassed 5 tiles north along (12, 24) on Turn 16658`).
+  - **`Old Bay Nature Reserve` Hub & Pokémon Center `(14..22, 21..24)` (`Verified Turns 16658–16659`):**
+    - **Stewards Party Map Signboard `(14, 23)`** & **Signpost `(16, 21)`:** `"- Old Bay Nature Reserve - Encounter various rare and endemic wild Pokémon here!"`
+    - **Cyan `Promethium` Sparkle `(22, 23)`:** Solid interactable tile; scooped **`88 Promethium`** (`-> 930` banked in `P-Sieve`, `Turn 16659`).
+    - **`Old Bay Nature Reserve` Pokémon Center `(19..20, 21)`:** Full central-island Pokémon Center!
