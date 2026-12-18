@@ -1059,7 +1059,10 @@
     2. `Neurtilus` ♀ `Lv74` (`Rock / Fairy` or `Rock / Ghost` — `0.5x` resists Bug & Fire, `<109 Spe`, Ability: **`Levitate`**, Moves: `Head Smash` [`150 BP` STAB w/ `50%` recoil], `Speed Swap`; `1,754` EXP)
     3. `Magnevox` `Lv75` (`Electric / Steel`, `136..216 Spe`, Ability: **`Sturdy`**, Move: `Zap Cannon`; `2,260` EXP)
     4. `Needeless` ♀ `Lv75` (`Steel / Poison` naval-mine evo of `#250 Urchoxi`, weak `2.5x` to `Earth Power`, Move: `Anchor Shot`; `1,832` EXP)
-  - **Western Cliff Ascent & `Checkpoint R-28-A` (`Verified Turns 15920–15924`):** Walking `Left` from `(20, 18)` climbs a 6-step diagonal grand staircase `(20, 18) -> (14, 12)` (`auto-shifting y from 18 to 12`) onto northwestern plateau `(10..13, 12..19)`. Following the sandy road south to **`(10, 19)`** triggers **`Checkpoint R-28-A`** (`two Black Sands PMC mercenaries at (9..10, 21) beside armored truck (14, 19..21)`).
+  - **Western Cliff Ascent & `Checkpoint R-28-A` (`Verified Turns 15920–15939`):** Walking `Left` from `(20, 18)` climbs a 6-step diagonal grand staircase `(20, 18) -> (14, 12)` (`auto-shifting y from 18 to 12`) onto northwestern plateau `(10..13, 12..19)`. Following the sandy road south to **`(10, 19)`** triggers **`Checkpoint R-28-A`** (`two Black Sands PMC mercenaries at (9..10, 21) beside armored trucks (14..15, 19..21) & (8..10, 23..25)`): upon checking Iris's 8-Badge Champion ID, their female commander at Black Sands PMC Control (`"Yes, ma'am."`) orders them to let Iris pass (`revealing the checkpoint is meant "to keep contraband out of Old Bay Island"`). Stepping into the blue-roofed **Checkpoint Gatehouse `(14, 25)`** (`spawns at (6, 2) -> exit south at (6, 19)`) leads directly into **`New Old Bay City (12, 10)`**!
+
+## New Old Bay City (`Entered Turn 15939`)
+- **North Checkpoint Gatehouse Entrance:** `(12, 10)` (`door at (12, 9) <-> Checkpoint Gatehouse (6, 19)`).
 
 
 <hr>
