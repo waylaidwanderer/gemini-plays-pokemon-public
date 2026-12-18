@@ -1160,6 +1160,17 @@
   - **New Old Bay Southern City Gatehouse `(43..44, 72)` (`South End of Central Marble Boulevard x = 41..46, Entered Turn 16423`):**
     - **Bench Explorer `(9, 5)` (`Northeast Mountain Cabin Sidequest`, `Accepted Turn 16425`):** Worried that his friends haven't called back from a **cabin up in the mountains in the Northeast of Old Bay Island**; selecting `> Yes` awards Key Item **`Cabin Key`**! (`Note: never run a blind B-closing loop on uninspected NPCs, as B cancels Yes/No sidequest prompts!`)
     - **Gatehouse Rangers `(2, 10)` & `(9, 10)` (`Verified Turns 16427–16428`):** Warn that **Super-Pokémon can strike randomly at any moment in tall grass, water, or caves**, and that Old Bay Island's hills are vastly larger than mainland Athanto routes.
+    - **Lower Gatehouse Bench NPCs `(9, 15)` & `(2, 15)` (`Verified Turns 16429–16430`):** `(9, 15)` sits beside a `Marmroot` caught in the fields; `(2, 15)` notes **`Port Ginseng`** along the **Southeast coast** is the only other major settlement on Old Bay Island.
+
+## Old Bay Island Wilderness (`North Gate Exit: Southern Gatehouse (5, 19) <-> Old Bay Island (42, 5)`, `Entered Turn 16432`)
+- **North Clearing `(36..48, 5..9)` (`Verified Turns 16432–16435`):** Signpost `(46, 5)` displays Black Sands security clearance advisory for `New Old Bay City`.
+- **Reunion with Rangers `Willow` & `Locke` `(32, 15..16)` (`Triggered Turn 16437`):**
+  - Stepping onto `(32, 16)` triggers an ambush reunion with **Ranger `Willow`** and **Ranger `Locke`** (`both now Old Bay Pokémon Rangers!`).
+  - **Delivered Key Item `Letter` (`Turn 16443`):** Handed **`Monty`'s `Letter`** directly to `Willow`, who sets it aside to read in private later.
+  - **Old Bay Island Dynamic Mechanics (`Verified Turns 16447–16449`):**
+    1. **Daily Rotating Trainers & Weather:** Trainers in the field and island weather change every day.
+    2. **Wild Super-Pokémon:** Rare aura-boosted Super-Pokémon (`like the Elderflower Gallagore`) roam all over the island in tall grass, water, and caves.
+    3. **`Promethium` Deposits:** Old Bay Island is rich in **`Promethium`** deposits, which Rangers scoop up for HQ research (`and exchange for cash at Rangers HQ (18, 9)`).
 
 
 <hr>
