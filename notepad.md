@@ -1128,6 +1128,10 @@
       - **1F Lobby `(9, 29)`:** Twin elevators at `(3, 22)` & `(16, 22)` serving `1F`, `2F`, and `3F`.
       - **2F Suite B `(12, 11)` (`Verified Turns 16261–16268`):** **Berry Sage** (`elder in yellow at (26, 5)`) asks which Pokémon type you find hardest to fight and prompts you to show a party Pokémon, gifting **type-resist Berries for BOTH types of a dual-typed Pokémon** (`showed Athena [Flying/Ground] -> received 1x Coba Berry + 1x Shuca Berry!`).
       - **2F Suite A `(7, 11)`, 3F Suite C `(7, 1)`, & 3F Suite D `(12, 1)`:** Uptown condo residents (`3F Suite D owner has a naughty Clefairy trashing his apartment when he leaves for work`).
+    - **Southern Condo Tower `(62, 61)` (`South of South Chinatown Archway (75, 58)`, `Entered Turn 16288`):**
+      - **2F Suite A `(7, 11)`:** Battle Frontier challengers (`notes trainers in the field pack 4–6 fully evolved Pokémon`).
+      - **2F Suite B `(12, 11)` & 3F Suite C `(7, 1)`:** Voters debating `OBR`'s Enclosure Act proposal and Black Sands PMC militarization.
+      - **3F Suite D `(12, 1)` (`Verified Turns 16298–16302`):** Two biodiversity scientists note Old Bay Island harbors endemic species and rumored **Legendary Pokémon** dwelling inside the island's `"curious microbiomes"`.
 
 
 <hr>
