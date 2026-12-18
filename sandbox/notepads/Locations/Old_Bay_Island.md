@@ -219,4 +219,8 @@
       - **2F:** Shelves `(2, 1)` hold decades of `Farmers' Almanacs`; Grandfather `(3, 8)` recalls his parents settled here when Old Bay Island was completely uninhabited wilderness (`"Strange things can happen around these parts. It's best to keep your wits about you."`).
 - **Old Bay Wilderness East-Central (`EC`) Chunk (`West Seamless Border: Central Chunk (63, 24..25) <-> EC Chunk (0, 24..25)` via Wooden Overpass Bridge, `Entered Turn 16636`):**
   - Weather transitions to bright sunshine upon entering `EC Chunk`.
-  - **`Punk Elena` `(2, 26)`** (`4 Pokémon` Double Battle, hidden behind tree canopy `(2, 27)` facing north across bridge exit `(2, 24..25)`, triggered `Turn 16637`).
+  - **`Punk Elena` `(2, 26)`** (`4 Pokémon` Ice-theme Double Battle, hidden behind tree canopy `(2, 27)` facing north across bridge exit `(2, 24..25)`, `DEFEATED Turn 16649` `4-0` w/ **`0` Bag items used**, **`+¥3,744`** + **`227 Promethium`** [`842` banked in `P-Sieve`] — `Limulus` -> `Lv80`):
+    1. `Icsule` ♂/♀ `Lv79` (`Foe 0`, `<137 Spe`, pure `Ice`, Moves: `Mist`, `Ice Ball`; `451` EXP)
+    2. `Rockem` ♂/♀ `Lv77` (`Foe 1`, `<137 Spe`, `Ice / Rock`, Ability: **`Mold Breaker`**; KO'd Turn 1 by `Fiery Dance` + `2x` `Earth Power` before moving; `1,870` EXP)
+    3. `Glacerpent` ♂/♀ `Lv81` (`>137 Spe` & `<220 Spe`, `Ice / Dragon`, Move: `Outrage`; KO'd Turn 2 by `+1` `Fiery Dance` + `Earth Power`; `1,967` EXP)
+    4. `Cephalpalm` ♂/♀ `Lv78` (`>137 Spe` & `<220 Spe`, `Water / Ice`, Move: `Ice Beam`; KO'd Turn 4 by `+2` `Sludge Bomb`; `1,894` EXP)
