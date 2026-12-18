@@ -55,5 +55,5 @@
     1. `Laikosmo ♂ Lv. 74` (Fairy/?, held **`Focus Sash`**, slower than `229 Spe` Caspian, `2x` weak to Steel [OHKO'd by `Iron Head` through Sash], knows `Yawn`)
     2. `Aegistorm ♂ Lv. 74` (**Fairy/Electric**, **`Levitate`** [immune to Ground!], faster than `190 Spe` Vulcan, SLOWER than `229 Spe` Caspian! Knows `Thunder` [133 dmg to Vulcan, OHKOs Caspian], `Moonblast` [103–138 dmg to Shellie], & `Hurricane`; neutral to Steel [`Iron Head` ~35–40%])
     3. `Upbrute ♂ Lv. 74` (bulky boulder-armed Fairy/?, slower than `229 Spe` Caspian, took ~55–58% from `Iron Head`, knows `Hammer Arm` [Fighting, OHKO'd 108 HP Caspian])
-    4. `Pineova ♀ Lv. 75` (**Rock/Fairy** [rock-potted punk diva], knows `Power Gem` [44 dmg to Water/Steel Caspian])
+    4. `Pineova ♀ Lv. 75` (**Rock/Fairy** [rock-potted punk diva], knows `Power Gem` [44 dmg to Water/Steel Caspian], `Dazz. Gleam` [28 dmg to Caspian])
     5–6. *(Unrevealed — 2 remaining Fairy-theme Pokémon)*
