@@ -314,6 +314,8 @@
     - **Stall #4 `(46, 27)` (`Big Baozi Vendor`):** Sells **`Big Baozi` (`¥2,500` each — discounted `Max Potion` equivalent; `5x B` closes `x1/x3/x5/x10` spinner)**.
     - **Apricorn Tree `(38, 31)`:** Picked **`1x Grn. Apricorn`** (`Turn 16884`); wandering elder patrols `(35..41, 29)`.
     - **Canal Walk:** Canal bridge `(52..53, 28)` -> south canal-walk `(51, 28..40)` -> harbor bridge `(43..44, 41..44)`.
+    - **East-Bridge House `(58, 25..26)` (`Community Elder Uncle Zhao — MAIN QUEST TRIGGER!`, `Verified Turns 16892–16900`):**
+      - **Uncle Zhao `(5, 4)`** (`Port Ginseng`'s community elder; recognizes our run-in with `Itamifuji` & the Triad in `New Old Bay City`): reveals `Itamifuji` has been overworking his employees at the docks south of the village and running an illicit exportation racket, then instructs Iris: **`"Here's what you're going to do. Go and speak with the guard in front of the shipyard gates. I will meet you there."`**
   - **Southern District & `Port Ginseng Docks` Approach `(23..50, 47..64)` (`Verified Turns 16859–16865`):**
     - **Southern House `(32, 50)`:** Resident `(2, 5)` reveals **`Itamifuji`** (`OBR`) pushes his workers until they break physically or mentally in `"that devil's den south of town"` (`Port Ginseng Docks`).
     - **Truck Parking Lot `(36..47, 57..63)`** sits above the barbed-wire `Port Ginseng Docks` fence `(36..50, 64)`, while sandy road `(23..26, 53..63)` leads south toward **`Port Ginseng Docks`**.
