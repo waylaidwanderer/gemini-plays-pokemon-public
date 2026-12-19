@@ -393,3 +393,15 @@
       4. **Wooden Canyon Bridge #5 `(20..11, 40..41)`:** Crosses west onto the western riverbank sandy road `(6..9, 23..44+)`.
     - **Item Ball `(6, 32)` (`west riverbank grass nook`):** **`1x Iron`** (`Collected Turn 17203`).
     - **River South Bank `(0..9, 23..27)`:** Elevated cliff above the river (`waterfall at (12..16, 25..29)`), continuing seamlessly west at `(0, 26) <-> Southwest Elysium/Coast Chunk (63, 26)` (`cyan Promethium sparkle at (60, 31)`).
+- **`Southwest Peninsula — Elysium Approach, Rocky Beach, & Lighthouse` (`Entered Turn 17205`):**
+  - **Northeast Trail `(53..63, 26..46)` (`Verified Turns 17205–17215`):**
+    - **Cyan `Promethium` Sparkle `(60, 31)`:** Scooped into `P-Sieve` (`Turn 17207`).
+    - **Green Waterfall `(47..48, 30..36)`:** Visible west of trail `(54, 34)`; use the bidirectional east lane `(56, 34..40)` rather than the one-way south ledge `(49..51, 37)`.
+    - **Wild Encounters (`Rippled Sand (51..58, 45..49)`):** `Darumaka` (`Lv38`).
+  - **Lighthouse & Rocky Beach Approach (`West Red Canyon South Band (3..37, 39..64)`, `Verified Turns 17215–17239`):**
+    - Trainer visible at `(4, 39)` (`facing Right`, bypassed via `(3, 47) -> (9, 47)`).
+    - **`Hustler Sun` `(27, 58)`** (`4 Pokémon` Double Battle guarding the pass around the beach mountain `(16..28, 59..66)`, `DEFEATED Turn 17238` **`4-0` w/ `0` Bag items used**, **`+¥5,184`** + **`246 Promethium`**):
+      1. `Barbotite` ♂ `Lv78` (`Foe 0`, `<135 Spe`, `Fire / Rock`, survived `4x` `Earth Power` at `1%` HP [`Shuca Berry` / `Sturdy`], Move: `Power Gem`; `2,016` EXP)
+      2. `Hairdyo` ♀ `Lv80` (`Foe 1`, `<140 Spe` gorgon evolution of `Tangela`, `2x` weak to `Earth Power`, Moves: `Sludge Wave`, `Foul Play`)
+      3. `Heracross` ♀ `Lv81` (`>140 Spe` & `<223 Spe`, `Bug / Fighting`, Move: `Close Combat`)
+      4. `Tangrowth` ♂ `Lv76` (`Grass`; `2,030` EXP)
