@@ -417,4 +417,12 @@
     - **West Exit Ramp to `Elysium Base` (`(9, 36..38)`, `Verified Turns 17279–17281`):** Row `(9, 38)` is blocked by the lower rock rail — cross via **`(9, 37)`** (`(10, 37) -> (8, 37) -> (8, 38) -> (0, 38)` seamlessly into **`Elysium Base` `(62, 38)`**).
   - **`Elysium Base` (`Southwest Corner Chunk`, `East Seamless Border: Southern Coast (0, 38) <-> Elysium Base (63, 38)`, `Entered Turn 17281`, `Saved Turn 17283`):**
     - **Wild Encounters (`Rippled Sand (49..61, 34..41)`):** `Slithoom` (`Lv21`).
-    - **Barbed-Wire East Perimeter Fence `(48, 20..41)`:** Encloses Black Sands PMC military trucks and anti-aircraft/artillery emplacements; **`Mercenary Guard` `(51, 25)`** (`3 Pokémon`: leads `Darmanitan Lv79` + `Riotgeare Lv77`) ambushes intruders walking north along `(51, 24)`.
+    - **Barbed-Wire East Perimeter Fence `(48, 8..41)` (`Verified Turns 17286–17310`):** Encloses Black Sands PMC military trucks, anti-aircraft/artillery emplacements, and an **open underground manhole/tunnel shaft visible inside the northeast yard at `(45, 11)`**!
+      - **`Mercenary Guard` #1 `(51, 25)`** (`3 Pokémon` Double Battle, `DEFEATED Turn 17299` w/ **`0` Bag items used**, **`+¥5,056`** + **`201 Promethium`**):
+        1. `Darmanitan` ♂ `Lv79` (`Foe 0`, `<223 Spe`, `Fire`, Move: `Overheat`; `1,896` EXP)
+        2. `Riotgeare` ♀ `Lv77` (`Foe 1`, `<111 Spe` unboosted -> `<223 Spe` even at `+2 Spe`, `Fire / Steel` armored hound Fakemon, Moves: `Shift Gear`/`Autotomize` [`+2 Spe`], `Heavy Slam`, `Superpower` [KO'd itself on `Limulus`'s `Rocky Helmet`!]; `1,969` EXP)
+        3. `Khobisst` ♀ `Lv79` (`Ground / Bug` evolved `Slithoom` — `4x` destroys `Grass / Psychic` with **`Bug Buzz`** and gets OHKO'd by `Seraph`'s `2x` `Fiery Dance`!; `2,200` EXP)
+      - **`Mercenary Guard` #2 `(51, 17)`** (`3 Pokémon` Double Battle w/ north sightline to `(51, 13)`, `DEFEATED Turn 17310` **`3-0` w/ `0` Bag items used**, **`+¥4,928`** + **`210 Promethium`**):
+        1. `Boombanite` `Lv78` (`Foe 0`, `<135 Spe`, `Fire / Steel`, Move: `Flamethrower`; `2,685` EXP)
+        2. `Ferrothorn` ♂ `Lv79` (`Foe 1`, `Grass / Steel`, OHKO'd Turn 1 by `Fiery Dance`)
+        3. `Ursaring` ♂ `Lv77` (`<159 Spe`, `Normal`, KO'd before moving by `Fiery Dance` + `Pollen Puff`; `1,925` EXP)
