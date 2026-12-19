@@ -1239,6 +1239,15 @@
   - **`Dragon Tamer Lexander` `(12, 28..29)`** (`2 Pokémon` knight-theme Double Battle, hidden behind tree `(10..12, 29..30)` w/ 5-tile north sightline to `(12, 24)`, `DEFEATED Turn 16687` `2-0` w/ **`0` Bag items used**, **`+¥6,160`** + **`156 Promethium`** [`1,086` banked in `P-Sieve`] — `Athena` -> `Lv81`):
     1. `Gallagore` ♂ `Lv82` (`Foe 0`, `<137 Spe`, `Steel / ...` [`2x` weak to Fire & `2x` weak to Ground], Move: `Heavy Slam`; `2,401` EXP)
     2. `Praxe` ♂ `Lv77` (`Foe 1`, `<220 Spe`, `Bug / Steel`, Ability: **`Mold Breaker`**; OHKO'd Turn 1 by `Fiery Dance`; `2,200` EXP)
+  - **South Woods & `Festival Grounds` East Approach `(7..16, 28..55)` (`Verified Turns 16689–16701`):**
+    - **Wild Encounters (`Tall Grass (7..10, 28..34)`):** `Shope` (`Lv45`).
+    - **Visible Item Ball `(15, 35)`** (`above cliff ledge (14..15, 36)`, reachable via eastern forest lane `(15, 29..34)`).
+    - **Cyan `Promethium` Sparkle `(26, 30)`** (`visible on lower eastern rocky terrace`).
+    - **`HM05 Rock Smash` Gate `(8, 43)` & `(11, 42)` (`above stairs (9..10, 45)`):** Smashing `(8, 43)` dropped **`1x Green Shard`** (`Turn 16693`).
+    - **Flower-Ring Apricorn Tree `(9, 52)`:** Yielded **`1x Ylw. Apricorn`** (`Turn 16697`).
+    - **`School Kid Issac` `(4, 48..52)`** (`2 Pokémon` Double Battle, patrolling west of the flower ring; pre-battle clue: **`"I found this weird dog in the mountain by the beach."`**):
+      1. `Süßchen` ♂ `Lv81` (`Foe 0`, `<203 Spe` dark-blue/crimson dachshund-puppy Fakemon from the western beach mountain cave, `Fire / ...`, Moves: `Pain Split`, `Flare Blitz`)
+      2. `Annihilape` ♀ `Lv78` (`Foe 1`, `<203 Spe`, `Fighting / Ghost`, Move: `Rage Fist`; `2,451` EXP)
   - **`Old Bay Nature Reserve` Visitor Center `(14..22, 21..24)` (`Verified Turns 16658–16678`):**
     - **Stewards Party Map Signboard `(14, 23)`** & **Signpost `(16, 21)`:** `"- Old Bay Nature Reserve - Encounter various rare and endemic wild Pokémon here!"`
     - **Cyan `Promethium` Sparkle `(22, 23)`:** Solid interactable tile; scooped **`88 Promethium`** (`-> 930` banked in `P-Sieve`, `Turn 16659`).
