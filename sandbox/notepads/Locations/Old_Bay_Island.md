@@ -264,11 +264,17 @@
       2. **Booth #2 `(20, 17)` (`Incense Shop`):** `Lax Incense ¥5,000`, `Pure Incense ¥6,000`, `Full Incense ¥5,000`, `Luck Incense ¥50,000`.
       3. **Booth #3 `(28, 17)` (`Cascade Clown PokéMart`, `2-box farewell`):** `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Revive ¥2,000`, `Poké Doll ¥1,000`.
       4. **Booth #4 `(33, 17)` (`Gym Leader Augustus's Culinary Novelties`):** `Old Gateau ¥700`, `WhippedDream ¥2,000`, `Cacnea Juice ¥200`, `Fresh Water ¥500`, `Lemonade ¥900`, `Sarsaparilla ¥700`.
-    - **Knight Statue Plaza `(23..27, 22..24)` & Grounds Guests:** Gym Leaders & Elite Four **`Bastion` `(23, 24)`**, **`Piper` `(24, 24)`**, **`Ludovic` `(26, 22)`**, **`Ariel` `(27, 22)`**, and **`Fabian` `(36, 15)`** (`chatting with fan `(37, 15)``), plus wandering patron `(34, 22)`.
+    - **Knight Statue Plaza `(23..27, 22..24)` & Grounds Guests:** Gym Leaders & Elite Four **`Bastion` `(23, 24)`**, **`Piper` `(24, 24)`**, **`Ludovic` `(26, 22)`**, **`Ariel` `(27, 22)`**, **`Hem` `(26..29, 26)`**, and **`Fabian` `(36, 15)`** (`chatting with fan `(37, 15)``), plus wandering patron `(34, 22)`.
     - **Northern Concert Stage (`fence gate (42, 15)`):** Blonde usher `(41, 15)` blocks entry until the show begins (`"The next show isn't quite ready, yet, so you can't go in. Sorry!"`).
     - **Eastern Airstream RV Production Trailer `(51, 17)` (`Elite Four Zariza's Charity Show Trigger!`, `Verified Turns 16739–16750`):**
       - Blonde attendant `(52, 18)` guards the exterior (`"This is the production trailer, where we do makeup and costumes and props... Of course, if you work with us, then head inside and clock in."`).
       - Stepping onto interior tile `(4, 2)` (`note: (3, 2) is a solid wardrobe`) triggers **`Zariza` `(1, 3)`**: `"Zariza: Iris! Thanks so much for coming! I think you'll help us raise a lot more charity money... This is going to be a pretty lengthy affair, and if you mess up, we'll have to start the show over, all the way from the beginning. So, if you need to step out and grab some water, go ahead. Are you ready?"` (`Yes / No`; `No` steps Iris back to `(5, 2)`).
-    - **Southeast Spectator Stand `(44..50, 25..28)` & Exits (`Verified Turns 16751–16753`):**
-      - Old Bay Ranger `(52, 27)` patrols trash/crowd control beside the stand; sandy trail exits east at `(52..60+, 22..23)` (`trainer/NPC visible at (59, 22)`) and south Red Canyon gate exits around `(24..25, 30)` toward `Port Ginseng`.
-      - Per [old_bay_wilderness_map.png](../../screenshots/old_bay_wilderness_map.png), **`Otto`'s Camp #2** (`blue tent`) sits in the woods immediately northwest of `Festival Grounds`.
+    - **Spectator Stands `(33..50, 25..30)`, Archery Range `(20..30, 30..33)`, & Exits (`Verified Turns 16751–16773`):**
+      - Old Bay Ranger `(52, 27)` patrols trash/crowd control beside the east stand; Clown archer stands at `(25, 31)` in the Archery Range; sandy trail exits east at `(52..60+, 22..23)` (`trainer/NPC visible at (59, 22)`) and **South Red Canyon Exit** opens at `(16..18, 30..34+)` (`past silver-armored Knight (15, 32)`).
+    - **Verified `Old Bay Island` Interactive Map Landmarks (`Scanned at Signboard (21, 6)`, `Turns 16776–16778`):**
+      - **`Old Bay Motordome`:** Immediately northwest of `Festival Grounds` (`1 cell W, 1 cell N` — the blue structure west of the woods).
+      - **`Trainer Club`:** Woods northeast of `Festival Grounds` (`1 cell E, 1 cell N`, south of `Old Bay Nature Reserve`).
+      - **`Ghost Town`:** Cluster of 5 blue houses on the east-northeast forest coast (`below the snowy peak`).
+      - **`Ginseng Rice Fields`:** Terraced paddies between `Red Canyon` / `Ghost Town` and `Port Ginseng`.
+      - **`Port Ginseng` & `Port Ginseng Docks`:** Southeast coastal town (`with red-roofed Pokémon Center`) and southern harbor docks.
+      - **`Rocky Beach`, `Lighthouse`, & `Elysium`:** Southern shoreline west of `Port Ginseng Docks`, river-mouth striped lighthouse, and large walled southwest industrial/resort compound (`Elysium`).
