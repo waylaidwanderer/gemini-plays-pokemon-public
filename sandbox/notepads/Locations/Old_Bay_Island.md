@@ -351,10 +351,17 @@
       2. `Drakloak` ♀ `Lv77` (`Foe 1`, `Dragon / Ghost`, Move: `Dragon Rush`; `1,584` EXP)
       3. `Scolipede` ♂ `Lv76` (`<223 Spe`, `Bug / Poison`; `2,366` EXP)
     - **Item Ball `(46, 21)` (`east quay nook north of break tables`):** **`1x Max Revive`** (`Collected Turn 17021`).
-    - **Boss Confrontation — `Yokozuna Itamifuji` (`Outer East Pier (48..52, 23..25)`, `Triggered at (48, 25) Turn 17021`, `Full 6/6 Roster Verified Turns 17027–17077`):**
-      1. **`Ochieetle` ♂ `Lv83`** (`Lead Foe 0`, `<138 Spe`, `Bug` [`2x` weak to Fire & Flying, `1x` to Psychic], Moves: `Lunge`, `Brutal Swing`; `2,430` EXP)
-      2. **`Draclobba` ♀ `Lv84`** (`Lead Foe 1`, `<158 Spe` [outsped by `158 Spe Psyche`'s `Spore`], `Dragon / Fighting`, Ability: **`Mold Breaker`**)
-      3. **`Ursaring` ♀ `Lv84`** (`<138 Spe`, `Normal`, Moves: `Rock Climb`, `High Horsepower`, `Hammer Arm` [OHKO'd by `Limulus`'s `Close Combat`]; `2,100` EXP)
-      4. **`Pocozuna` ♂ `Lv85` (`Ace`)** (`206..222 Spe` unboosted -> **`412..444 Spe` once Ability `Unburden` triggers upon consuming held `Sitrus Berry`!** `Electric / Fighting` [`1x` neutral to `Close Combat` & `Air Slash`, `0.5x` resisted by `Poison`/`Flying`/`Bug`], Moves: `Storm Throw` [`60 BP Fighting` auto-crit, ignores `-2 Atk`], `SmellingSalt`, `Thunder Wave`/`Glare`; **counterplay:** lay `Sticky Web` on Turn 1 so `Pocozuna` enters at `-1 Spe` [`137..148 Spe`, outsped by `158 Spe Psyche`'s `Spore`!], and `Athena`'s `Unnerve` prevents `Sitrus Berry` consumption so `Unburden` never activates!)
-      5. **`Praxe` ♂ `Lv85`** (`Bug / Steel` [`2.5x` weak to Fire, `0x` immune to Poison], Move: `Megahorn`; enters into `Sticky Web` at `-1 Spe`, OHKO'd by `Seraph`'s `Fiery Dance`)
-      6. **`Annihilape` ♀ `Lv83`** (`<205 Spe`, `Fighting / Ghost`, non-`Defiant` [no `+2 Atk` on `Sticky Web`], holds **`White Herb`** [consumed immediately by `Sticky Web`!], Moves: `Bulk Up`, `Close Combat`, `Assurance`)
+    - **Boss Confrontation — `Yokozuna Itamifuji` (`Outer East Pier (48..52, 23..25)`, `Triggered at (48, 25) Turn 17091`, `DEFEATED 6-0 w/ 0 Bag Items Used Turn 17122`):**
+      - **Rewards (`Turns 17123–17130`):** **`+¥13,600`** + **`433 Promethium`** (`-> 4,060 Promethium` banked in `P-Sieve`), Secret Base Decoration **`Sumo Scroll`**, and **`Starf Berries`** (`gifted by Uncle Zhao upon inspecting Itamifuji's shipping manifest at (52, 23)`).
+      - **Verified 6-Pokémon Team (`Turns 17027–17122`):**
+        1. **`Ochieetle` ♂ `Lv83`** (`Lead Foe 0`, `<138 Spe`, **`Bug / Ghost`**, holds **`Spell Tag`**, Moves: `Phantom Force`, `Lunge`, `Brutal Swing`; `2,430` EXP)
+        2. **`Draclobba` ♀ `Lv84`** (`Lead Foe 1`, `<158 Spe`, `Dragon / Fighting`, Ability: **`Mold Breaker`**, holds **`Black Belt`**, Move: `Dual Chop`; `1,956` EXP)
+        3. **`Ursaring` ♀ `Lv84`** (`<138 Spe`, `Normal`, Moves: `Rock Climb`, `High Horsepower`, `Hammer Arm`; `2,100` EXP)
+        4. **`Pocozuna` ♂ `Lv85` (`Ace`, `1x Full Restore` AI budget)** (`206..222 Spe` unboosted -> **`412..444 Spe` once Ability `Unburden` triggers upon consuming held `Sitrus Berry`!** `Electric / Fighting` [`2x` weak to `Earth Power` & `Psybeam`], Moves: `Storm Throw` [`60 BP Fighting` auto-crit], **`Thunder Bump`** [negative-priority `Electric` contact phazing move], `SmellingSalt`, `Thunder Wave`/`Glare`; `2,319` EXP — `Sticky Web` + `Athena`'s `Unnerve` shuts down `Sitrus Berry` & `Unburden` completely!)
+        5. **`Praxe` ♂ `Lv85`** (`Bug / Steel` [`2.5x` weak to Fire, `0x` immune to Poison], Move: `Megahorn`; `2,428` EXP)
+        6. **`Annihilape` ♀ `Lv83`** (`<205 Spe`, `Fighting / Ghost`, non-`Defiant`, holds **`White Herb`** [burned on `Sticky Web`], Moves: `Rage Fist`, `Bulk Up`, `Close Combat`, `Assurance`; `2,608` EXP)
+      - **Post-Boss Story Cutscenes (`Clipboard at (52, 23)`, `Verified Turns 17123–17134`):**
+        1. **`Itamifuji`'s Warning:** Realizes **the Union** sent Iris and warns that **`Wei Wuji`** (`"the dragon's claw"`) will make Iris and `Port Ginseng` pay dearly before storming off.
+        2. **Shipping Ledger `(52, 23)`:** Reveals the dock `"BF"` containers are full of **`Promethium`**, and every outgoing syndicate shipment moves through one hub: **`The Battle Frontier`**.
+        3. **`Uncle Zhao`'s Lead:** Thanks Iris, gifts **`Starf Berries`**, and reveals his son **`Huan`** works as a **chef at one of the park restaurants at the `Battle Frontier`** (and hasn't been heard from in weeks — asks Iris to check on him).
+        4. **Mysterious `PokéNav` Threat Call (`Wei Wuji`?):** Immediately after `Uncle Zhao` leaves, an unknown caller rings Iris's `PokéNav`, furious that she staged a coup at their outgoing port, and threatens: *"You will stop, or you will be stopped. Violently. You won't like what I did to the last clueless idiot who stepped in my way."*
