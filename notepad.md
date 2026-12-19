@@ -1245,9 +1245,11 @@
     - **Cyan `Promethium` Sparkle `(26, 30)`** (`visible on lower eastern rocky terrace`).
     - **`HM05 Rock Smash` Gate `(8, 43)` & `(11, 42)` (`above stairs (9..10, 45)`):** Smashing `(8, 43)` dropped **`1x Green Shard`** (`Turn 16693`).
     - **Flower-Ring Apricorn Tree `(9, 52)`:** Yielded **`1x Ylw. Apricorn`** (`Turn 16697`).
-    - **`School Kid Issac` `(4, 48..52)`** (`2 Pokémon` Double Battle, patrolling west of the flower ring; pre-battle clue: **`"I found this weird dog in the mountain by the beach."`**):
-      1. `Süßchen` ♂ `Lv81` (`Foe 0`, `<203 Spe` dark-blue/crimson dachshund-puppy Fakemon from the western beach mountain cave, `Fire / ...`, Moves: `Pain Split`, `Flare Blitz`)
+    - **`School Kid Issac` `(4, 48..52)`** (`4 Pokémon` Double Battle, patrolling west of the flower ring; pre-battle clue: **`"I found this weird dog in the mountain by the beach."`**; `DEFEATED Turn 16707` `4-1` w/ **`0` Bag items used**, **`+¥1,232`** + **`234 Promethium`** [`1,320` banked in `P-Sieve`]):
+      1. `Süßchen` ♂ `Lv81` (`Foe 0`, `<203 Spe` dark-blue/crimson dachshund-puppy Fakemon from the western beach mountain cave, `Fire / ...`, Moves: `Pain Split`, `Flare Blitz`; `763` EXP)
       2. `Annihilape` ♀ `Lv78` (`Foe 1`, `<203 Spe`, `Fighting / Ghost`, Move: `Rage Fist`; `2,451` EXP)
+      3. `Psudust` ♀ `Lv77` (`<220 Spe` dust-mite Fakemon, `Bug / ...` [`2x` weak to Fire]; `1,782` EXP)
+      4. `Kodowhirl` ♂ `Lv82` (`<220 Spe`, `Electric / Fairy` [`2x` weak to `Sludge Bomb`]; `1,686` EXP)
   - **`Old Bay Nature Reserve` Visitor Center `(14..22, 21..24)` (`Verified Turns 16658–16678`):**
     - **Stewards Party Map Signboard `(14, 23)`** & **Signpost `(16, 21)`:** `"- Old Bay Nature Reserve - Encounter various rare and endemic wild Pokémon here!"`
     - **Cyan `Promethium` Sparkle `(22, 23)`:** Solid interactable tile; scooped **`88 Promethium`** (`-> 930` banked in `P-Sieve`, `Turn 16659`).
