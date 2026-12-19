@@ -370,3 +370,17 @@
       - **Southwest Finger Pier `(24..27, 37..45)`:** Features unmanned Crane #5 `(26, 43..44)` (inactive console) and **NPC `(23, 44)`** looking west across `Rocky Beach` Surf water (`(9..22, 40..45)`, where standalone container `(20..22, 41..42)` has a water-facing ladder `(21, 42)`): *"There's a girl who lives up in the lighthouse to the west of here. She lives alone up there with her grandpa, helping guide ships to shore..."*
       - **Item Ball `(14, 39)` (`southwest pier nook below Devon container`):** **`1x PP Up`** (`Collected Turn 17155`; all `6/6` accessible `Port Ginseng Docks` items collected!).
       - **Western 3-Tier Rooftop `(11, 33) -> (11..14, 32..25) -> (12, 24) -> (12, 22) -> (11..13, 21)`:** Climbs directly south of Remote Crane `"A"` `(12, 18..19)` (awaiting remote activation of Cranes `"A"` / `"B"`).
+      - **Pre-Solved Container Retraversal Shortcuts (`Verified Turns 17086–17089, 17150`):**
+        - North Yard to Ladder `(35, 8)`: route `(31, 6) -> (37, 6) -> (37, 9) -> (35, 9) -> (35, 8)` (`(31, 9..10)` is blocked).
+        - Crane #2 Roof to South Ladder `(46, 13)`: green container sits on row `y = 12` (`(45..47, 12)`), so step `(44, 12) -> (46, 12) -> Down x3 -> (46, 15)`.
+        - Lower Yard East Corridor: crate `(37, 31)` blocks `y = 31` while container `(29..31, 32)` blocks `y = 32`; use `y = 31` for `x = 23..36` and `y = 32` for `x = 36..43`.
+- **`Red Canyon` (`South-Central Canyon Chunk`, `East Seamless Border: Port Ginseng (0, 26) <-> Red Canyon (63, 26)`, `Entered Turn 17167`):**
+  - **East Rim & Wooden Canyon Bridge #1 `(63..24, 26..35)` (`Verified Turns 17167–17174`):**
+    - Signpost tile `(41, 32)` is an unscripted decorative sign (`pressing A from (42, 32) or (41, 33) has no text, Verified Turns 17171–17172`).
+    - Wooden Canyon Bridge #1 `(38..24, 34..35)` spans west onto the central red sandstone ridge; a cyan **`Promethium` ground sparkle** is visible on the lower canyon tier at **`(17, 37)`**.
+  - **Central Sandstone Ridge & Wooden Canyon Bridge #2 `(24..5, 15..35)` (`Verified Turns 17175–17184`):**
+    - Spherical grey cobbled boulders (`e.g. (21, 27), (22, 28), (22, 26), (20, 25)`) are **`HM05 Rock Smash` rocks** (`smash immediately on 1x A`).
+    - **`School Kid Garrick` `(23, 17)`** (`2 Pokémon` Double Battle, `DEFEATED Turn 17182` `2-0` w/ **`0` Bag items used**, **`+¥1,264`** + **`127 Promethium`** [`-> 4,187 Promethium` banked in `P-Sieve`] — `Psyche` -> `Lv82`):
+      1. `Cinccino` `Lv80`
+      2. `Goostrike` `Lv79`
+    - **Wooden Canyon Bridge #2 `(17..6, 15..16)`:** Spans west over the blue canyon river `(7..16, 8..19)` onto the western `Red Canyon` rim `(5, 15)`.
