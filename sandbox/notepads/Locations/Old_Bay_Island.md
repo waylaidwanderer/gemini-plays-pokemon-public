@@ -286,4 +286,4 @@
     - **Wild Encounters (`Tall Grass (24..29, 23..31)`):** `Sweeshell` (`Lv48`).
     - **Flower-Ring Apricorn Tree `(32, 35)`:** **`1x Grn. Apricorn`** (`Collected Turn 16803`; note Apricorn Trees display 4 dialogue boxes including fanfare).
     - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
-    - **`HM04 Strength` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Push `(39, 47)` `Down` -> `(39, 48)` from `(39, 46)` to open `(39..43, 47)`.
+    - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)`.
