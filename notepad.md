@@ -1339,7 +1339,7 @@
     2. `Chupalibre` ♂ `Lv77` (`Foe 1`, `<220 Spe`, `Dark / ...`, Move: `Night Slash`; `1,936` EXP)
     3. `Psudust` ♂ `Lv76` (`<220 Spe`, `Bug / ...` [`2x` weak to Fire]; `1,758` EXP)
   - **North Yard Items & Container/Crane Puzzle (`Verified Turns 16939–16952`):**
-    - **Item Ball `(10, 6)` (`NW corner`):** **`1x Chóngcao Aux`** (`Medicine Pocket`, `Collected Turn 16941`).
+    - **Item Ball `(10, 6)` (`NW corner`):** **`1x Chóngcao Aux`** (`Medicine Pocket` — `"Heals 60 HP and also boosts Speed and focus."`, `Collected Turn 16941`).
     - **Item Ball `(42, 2)` (`under Crane #2 overhead boom`):** **`1x Full Restore`** (`Collected Turn 16944`; note yellow crane booms are overhead layers walkable underneath).
     - **Container Ladder `(35, 8)`:** Climbs onto U-shaped container roof `(32..39, 7..11)` above barbed-wire fence `(30..42, 12)`.
     - **Gantry Crane Control Cabs (`Crane #1 ladder (23, 7)` & `Crane #2 ladder (41, 8)`):** Stepping `Up` from the crane ladder enters an interior Control Cab (`exit mat (2, 4)`, operator console `(2, 1..2)`).
@@ -1358,6 +1358,12 @@
       3. `Weezing` ♂ `Lv76` (`Foe 0`, `<138 Spe`, `Poison`, Ability: `Levitate`)
       4. `Sharpion` ♀ `Lv77` (`Foe 1`, `<220 Spe` katana-tail scorpion Fakemon, `Steel / ...` [`2x`+ weak to Fire]; `1,650` EXP)
     - **Crane #4 Bridge & East Corridor Solution (`Verified Turn 17007`):** Pulling Crane #4's console `(2, 1)` swings Crane #4 west, vacating `(23..25, 26..28)` (`opening east corridor (23..40, 30..32)` toward `Hustler Fu` at `(40, 31)`) and placing a red container at **`(13..14, 27..29)`** (`bridging western rooftop ladders (12, 22..24) south across (13..14, 27..31)`!).
+    - **`Hustler Fu` `(40, 31)`** (`3 Pokémon` Double Battle guarding the eastern quay, `DEFEATED Turn 17018` `3-1` w/ **`0` Bag items used**, **`+¥4,864`** + **`189 Promethium`** [`-> 3,627 Promethium` banked in `P-Sieve`] — `Demeter` -> `Lv81`):
+      1. `Incuram` ♂ `Lv76` (`Foe 0`, `<223 Spe` evolved `Inculamb`, Move: `Focus Blast`; `1,910` EXP)
+      2. `Drakloak` ♀ `Lv77` (`Foe 1`, `Dragon / Ghost`, Move: `Dragon Rush`; `1,584` EXP)
+      3. `Scolipede` ♂ `Lv76` (`<223 Spe`, `Bug / Poison`; `2,366` EXP)
+    - **Item Ball `(46, 21)` (`east quay nook north of break tables`):** **`1x Max Revive`** (`Collected Turn 17021`).
+    - **Boss Confrontation — `Yokozuna Itamifuji` (`Outer East Pier (48..52, 23..25)`, `Triggered Turn 17021`):** Stepping onto `(48, 25)` triggers Triad Boss **`Yokozuna Itamifuji`** (`6 Pokémon` Double Battle, `Lv83–84+`, leads: `Ochieetle` ♂ `Lv83` [`<138 Spe`, `2x` weak to Flying, Moves: `Lunge`, `Brutal Swing`] + `Draclobba` ♀ `Lv84` [`<158 Spe`, Ability: `Mold Breaker`], bench incl. `Ursaring` ♀ `Lv84`).
 
 
 <hr>
