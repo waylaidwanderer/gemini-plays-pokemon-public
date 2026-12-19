@@ -239,6 +239,12 @@
       3. `Psudust` ♀ `Lv77` (`<220 Spe` dust-mite Fakemon, `Bug / ...` [`2x` weak to Fire]; `1,782` EXP)
       4. `Kodowhirl` ♂ `Lv82` (`<220 Spe`, `Electric / Fairy` [`2x` weak to `Sludge Bomb`]; `1,686` EXP)
     - **Elite Four `Zariza` `PokéNav` Call (`Triggered at Central Chunk (52, 55)`, `Turns 16710–16712`):** `Zariza` calls Iris to announce they are running a **charity event at the `Festival Grounds` on Old Bay Island** and asks Champion Iris to drop by so they can raise a lot of money together!
+    - **`Bug Punk Ethel` `Central Chunk (53, 54)`** (`5 Pokémon` rotating-sightline Double Battle, `DEFEATED Turn 16726` `5-2` w/ **`0` Bag items used**, **`+¥3,648`** + **`358 Promethium`** [`1,678` banked in `P-Sieve`] — `Demeter` -> `Lv80`):
+      1. `Ariados` ♀ `Lv77` (`Foe 0`, `<220 Spe`, `Bug / Poison`, Move: `Swords Dance`; `1,540` EXP)
+      2. `Tyranitar` ♀ `Lv81` (`Foe 1`, `<220 Spe`, `Rock / Dark`, Ability: **`Sand Stream`**, Move: `Hyper Beam`; `3,124` EXP)
+      3. `Bogrudge` ♀ `Lv78` (`<220 Spe`, `Grass / ...` [`2x` weak to Fire]; `2,284` EXP)
+      4. `Praxe` ♂ `Lv76` (`<138 Spe`, `Bug / Steel`, Move: `Thrash`; `2,171` EXP)
+      5. `Kabukin` ♀ `Lv80` (`>100 Spe` turnip-spider Fakemon, `Bug / Ghost`, Ability: **`Unnerve`**, Move: `Phantom Force`; `1,200` EXP)
   - **`Old Bay Nature Reserve` Visitor Center `(14..22, 21..24)` (`Verified Turns 16658–16678`):**
     - **Stewards Party Map Signboard `(14, 23)`** & **Signpost `(16, 21)`:** `"- Old Bay Nature Reserve - Encounter various rare and endemic wild Pokémon here!"`
     - **Cyan `Promethium` Sparkle `(22, 23)`:** Solid interactable tile; scooped **`88 Promethium`** (`-> 930` banked in `P-Sieve`, `Turn 16659`).
