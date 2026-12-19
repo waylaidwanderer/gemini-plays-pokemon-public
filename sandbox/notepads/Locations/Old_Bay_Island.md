@@ -292,3 +292,11 @@
     - **`School Kid Slee` `(49, 57)`** (`2 Pokémon` Double Battle, 5-tile north sightline to `(49, 52)`, `DEFEATED Turn 16831` `2-1` w/ **`0` Bag items used**, **`+¥1,232`** + **`128 Promethium`** [`-> 2,848 Promethium` banked in `P-Sieve`]):
       1. `Cinccino` ♀ `Lv82` (`Foe 0`, `>220 Spe`, `Normal`, Moves: `Stealth Rock`, `Rock Blast` / `Tail Slap`; `1,932` EXP)
       2. `Primeape` ♀ `Lv77` (`Foe 1`, `<112 Spe`, `Fighting`; OHKO'd Turn 1 by `Demeter`'s `Psychic`; `1,749` EXP)
+    - **Rotating East Border Trainer `(57, 51)`:** Rotates `Left` & `Down` (`bypassed cleanly along zero-grass path `(56, 56) -> (56..61, 55) -> (61..63, 54)` onto `Ginseng Rice Fields Chunk (0, 54)`, `Turn 16839`).
+- **`Ginseng Rice Fields` (`East Coast North Chunk`, `West Seamless Border: FES Chunk (63, 54) <-> Rice Fields Chunk (0, 54)`, `Entered Turn 16839`):**
+  - **Mechanic — Walkable Shallow Flooded Rice Paddies (`Verified Turns 16843–16844`):** Flooded rice paddies (`blue shallow water + green shoots, including their low brown mud rims`) are ankle-deep water walkable directly on foot (`splashing around Iris's boots`); only cliff ledges and trees block traversal.
+  - **3-Tree Berry Patch `(4..6, 46)` (`Harvested Turn 16841`):** `(5, 46)` = `1x Haban Berry`, `(6, 46)` = `2x Mago Berry` (`+ (4, 46)`).
+  - **Item Ball `(17, 51)` (`via dry bund (17, 48..50)`):** **`1x Heal Ball`** (`Collected Turn 16842`; purple-capped NPC visible on lower terrace `(16, 55)`).
+  - **North/South Road Fork `(31..34, 46..50)`:** North road `(32..34, 46)` leads toward `Ghost Town`; descending the 3 wooden terrace staircases (`(30..31, 52)`, `(29..30, 58)`, `(25..26, 63)`) crosses seamlessly south into **`Port Ginseng` `(25..26, 0)`** (`Turn 16848`).
+- **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
+  - Northern entrance descends wooden terrace stairs `(25..26, 0) -> (29..30, 3)` into town.
