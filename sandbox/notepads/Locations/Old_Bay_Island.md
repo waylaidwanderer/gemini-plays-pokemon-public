@@ -224,7 +224,9 @@
     2. `Rockem` ♂/♀ `Lv77` (`Foe 1`, `<137 Spe`, `Ice / Rock`, Ability: **`Mold Breaker`**; KO'd Turn 1 by `Fiery Dance` + `2x` `Earth Power` before moving; `1,870` EXP)
     3. `Glacerpent` ♂/♀ `Lv81` (`>137 Spe` & `<220 Spe`, `Ice / Dragon`, Move: `Outrage`; KO'd Turn 2 by `+1` `Fiery Dance` + `Earth Power`; `1,967` EXP)
     4. `Cephalpalm` ♂/♀ `Lv78` (`>137 Spe` & `<220 Spe`, `Water / Ice`, Move: `Ice Beam`; KO'd Turn 4 by `+2` `Sludge Bomb`; `1,894` EXP)
-  - **North-Facing Tree-Hidden Trainer `(12, 29)`:** Blonde cat-hatted trainer hidden behind tree `(10..12, 29..30)` facing north (`safely bypassed 5 tiles north along (12, 24) on Turn 16658`).
+  - **`Dragon Tamer Lexander` `(12, 28..29)`** (`2 Pokémon` knight-theme Double Battle, hidden behind tree `(10..12, 29..30)` w/ 5-tile north sightline to `(12, 24)`, `DEFEATED Turn 16687` `2-0` w/ **`0` Bag items used**, **`+¥6,160`** + **`156 Promethium`** [`1,086` banked in `P-Sieve`] — `Athena` -> `Lv81`):
+    1. `Gallagore` ♂ `Lv82` (`Foe 0`, `<137 Spe`, `Steel / ...` [`2x` weak to Fire & `2x` weak to Ground], Move: `Heavy Slam`; `2,401` EXP)
+    2. `Praxe` ♂ `Lv77` (`Foe 1`, `<220 Spe`, `Bug / Steel`, Ability: **`Mold Breaker`**; OHKO'd Turn 1 by `Fiery Dance`; `2,200` EXP)
   - **`Old Bay Nature Reserve` Visitor Center `(14..22, 21..24)` (`Verified Turns 16658–16678`):**
     - **Stewards Party Map Signboard `(14, 23)`** & **Signpost `(16, 21)`:** `"- Old Bay Nature Reserve - Encounter various rare and endemic wild Pokémon here!"`
     - **Cyan `Promethium` Sparkle `(22, 23)`:** Solid interactable tile; scooped **`88 Promethium`** (`-> 930` banked in `P-Sieve`, `Turn 16659`).
