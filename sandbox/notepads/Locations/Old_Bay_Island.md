@@ -316,6 +316,9 @@
     - **Canal Walk:** Canal bridge `(52..53, 28)` -> south canal-walk `(51, 28..40)` -> harbor bridge `(43..44, 41..44)`.
     - **East-Bridge House `(58, 25..26)` (`Community Elder Uncle Zhao — MAIN QUEST TRIGGER!`, `Verified Turns 16892–16900`):**
       - **Uncle Zhao `(5, 4)`** (`Port Ginseng`'s community elder; recognizes our run-in with `Itamifuji` & the Triad in `New Old Bay City`): reveals `Itamifuji` has been overworking his employees at the docks south of the village and running an illicit exportation racket, then instructs Iris: **`"Here's what you're going to do. Go and speak with the guard in front of the shipyard gates. I will meet you there."`**
-  - **Southern District & `Port Ginseng Docks` Approach `(23..50, 47..64)` (`Verified Turns 16859–16865`):**
+    - **Mid-Canal House `(46, 37..38)` (`Verified Turns 16913–16916`):** Sea Captain elder `(5, 4)` notes `"The containers on the docks now? Ohoho! I've learned not to ask what they contain! Some questions in my business are better left unasked."`; southeast jetty `(60..62, 40..50)` has patrolling 2nd-generation resident `(61, 43..49)`.
+  - **Southern District & `Port Ginseng Docks` Approach `(23..50, 47..64)` (`Verified Turns 16859–16923`):**
     - **Southern House `(32, 50)`:** Resident `(2, 5)` reveals **`Itamifuji`** (`OBR`) pushes his workers until they break physically or mentally in `"that devil's den south of town"` (`Port Ginseng Docks`).
-    - **Truck Parking Lot `(36..47, 57..63)`** sits above the barbed-wire `Port Ginseng Docks` fence `(36..50, 64)`, while sandy road `(23..26, 53..63)` leads south toward **`Port Ginseng Docks`**.
+    - **Asphalt Gate Road `(27..28, 59..63)`:** Crosses seamlessly south onto **`Port Ginseng Docks` `(27..28, 0)`** (`Turn 16919`).
+- **`Port Ginseng Docks` (`South Harbor Dungeon Chunk`, `North Seamless Border: Port Ginseng (27..28, 63) <-> Port Ginseng Docks (27..28, 0)`, `Entered Turn 16919`):**
+  - **Shipyard Gate Cutscene `(27, 0..1)` (`Turns 16919–16923`):** Stepping onto `(27, 0)` triggers gate guard `(27, 1)` (`"Sorry, no admittance, port workers only past this point."`), after which **`Uncle Zhao`** arrives behind Iris, promises **the Union** will protect the guard from retaliation if he goes to the Inn, and sends Iris in (`"You look raring to go, oho! Now, clear them out!"`).
