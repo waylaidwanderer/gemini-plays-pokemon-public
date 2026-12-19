@@ -252,3 +252,15 @@
       - **Safari Game Entry Clerk `(8, 2)`:** `"One standard entry is just ¥10,000. Would you like to play our Safari Game?"` (`leads through back doorway (7..8, 1)`).
       - **Nature Reserve Gift Shop `(12, 2)`:** Sells **`Sport Ball` (`¥800`)**, `Repel` (`¥350`), `Fresh Water` (`¥500`), and `Casteliacone` (`¥700`).
       - **Lobby Lore (`(15, 9)`, `(4, 8)`, `(11, 7)`):** Ten years ago, the private operator (heavily subsidized by the `Stewardship Party`) shipped in exotic species from all around Athanto and dumped mountains of `PokéBlocks` inside the fence, displacing native Old Bay wildlife.
+  - **South Cliff Walkway `(21..23, 55..63)` (`Verified Turns 16729–16731`):**
+    - Two `HM01 Cut` trees sit northeast of the walkway at `(25, 53)` & `(26, 52)`.
+    - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
+- **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
+  - **`Festival Grounds` `(15..55, 6..30)` (`Verified Turns 16732–16745`):**
+    - **Stewards Party Map Signboard `(21, 6)`** & **White Entrance Pavilion `(22..26, 9..13)`**.
+    - **4 Red-and-White Charity Booths (`y = 17`):** Booth #1 `(15, 17)`, Booth #2 `(20, 17)`, Booth #3 `(28, 17)`, Booth #4 `(33, 17)`.
+    - **Knight Statue Plaza `(23..27, 22..24)` & Grounds Guests:** Gym Leaders / Elite Four **`Bastion` `(23, 24)`**, **`Piper` `(24, 24)`**, **`Ludovic` `(26, 22)`**, **`Ariel` `(27, 22)`**, and **`Augustus` `(36, 15)`** (`signing an autograph for fan `(37, 15)``), plus patron `(34, 22)` and blonde girl `(52, 18)`.
+    - **Northern Concert Stage (`fence gate (42, 15)`):** Blonde usher `(41, 15)` blocks entry until the show begins (`"The next show isn't quite ready, yet, so you can't go in. Sorry!"`).
+    - **Eastern Airstream RV Trailer `(51, 17)` (`Elite Four Zariza's Charity Show Trigger!`, `Verified Turns 16739–16745`):**
+      - Stepping onto interior tile `(4, 2)` (`note: (3, 2) is a solid wardrobe`) triggers **`Zariza` `(1, 3)`**: `"Zariza: Iris! Thanks so much for coming! I think you'll help us raise a lot more charity money... This is going to be a pretty lengthy affair, and if you mess up, we'll have to start the show over, all the way from the beginning. So, if you need to step out and grab some water, go ahead. Are you ready?"` (`Yes / No`).
+    - **Southern Exits / Buildings:** Building roof visible immediately south of the trailer around `(42..50, 25)` and south Red Canyon gate around `(24..25, 30)` leading toward `Port Ginseng`.
