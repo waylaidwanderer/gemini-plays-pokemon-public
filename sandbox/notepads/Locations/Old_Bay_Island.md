@@ -302,9 +302,18 @@
   - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
   - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`
   - **West Canyon Exit & Map Signboard `(12, 26..28)`:** Cobblestone road exits west toward `Red Canyon`.
-  - **`Port Ginseng Restaurant & Inn` `(27, 16..17)` (`Signpost (23, 16)`, `Port Ginseng`'s Pokémon Center / `Fly` Hub!, `Entered Turns 16868–16869`):**
-    - Interior (`exit mat (5..6, 14)`): Chef / Food Counter at `(4, 3)` (`interact from (4, 5)`), **Innkeeper / Free Healer at `(7, 3)`** (`interact from (7, 5)`), **PC Box Terminal at `(11, 4..5)`**, and dining patrons `(3, 7)`, `(8, 7)`, `(11, 8)`, `(8, 12)`, `(11, 11)`.
-  - **Market Street & Canal `(28..58, 24..44)` (`Verified Turns 16855–16858`):** Open-air bazaar stalls (`merchants at (32, 27), (38, 27), & (46, 27)`, elder `(35, 29)`, Apricorn Tree `(38, 31)`), canal bridge `(52..53, 28)` -> south canal-walk `(51, 28..40)` -> harbor bridge `(43..44, 41..44)`.
+  - **`Port Ginseng Restaurant & Inn` `(27, 16..17)` (`Signpost (23, 16)`, `Port Ginseng`'s Pokémon Center / `Fly` Hub!, `Verified Turns 16868–16877`):**
+    - Interior (`exit mat (5..6, 14)`):
+      - **Chef / Food Counter `(4, 3)` (`interact from (4, 5)`):** Sells **`Hot Pot` (`¥8,000` per bowl — `Max Revive` equivalent!; `5x B` closes `x1/x3/x5/x10` spinner)**.
+      - **Innkeeper / Free Healer `(7, 3)` (`interact from (7, 5)`):** Free `100%` HP & `100%` PP party heal (`sets Port Ginseng respawn/Fly checkpoint`).
+      - **PC Box Terminal `(11, 4..5)`**, **Name Rater `(8, 7)`**, **Move Relearner `(11, 8)`**, and dining patrons `(3, 7)`, `(8, 12)`, `(11, 11)`.
+  - **Market Street & Canal `(28..58, 24..44)` (`Verified Turns 16855–16890`):**
+    - **Stall #1 `(32, 27)` (`Port Ginseng PokéMart`):** `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, **`Ginseng Tea ¥1,200`** (`"A warming tea. Restores PP of a move by 10."` — buyable `Ether`!), `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Full Heal ¥800`, `Full Restore ¥5,000`, etc.
+    - **Stall #2 `(38, 27)` (`Seafood Vendor`):** Flavor NPC (`"Fresh local seafood! The finest in Old Bay!"`).
+    - **Stall #3 `(41, 27)` (`Pinch Stat-Boost Berry Stall`):** `Liechi Berry ¥1,000`, `Ganlon Berry ¥1,000`, `Salac Berry ¥1,000`, `Petaya Berry ¥1,000`, `Apicot Berry ¥1,000`, `Lansat Berry ¥1,000`.
+    - **Stall #4 `(46, 27)` (`Big Baozi Vendor`):** Sells **`Big Baozi` (`¥2,500` each — discounted `Max Potion` equivalent; `5x B` closes `x1/x3/x5/x10` spinner)**.
+    - **Apricorn Tree `(38, 31)`:** Picked **`1x Grn. Apricorn`** (`Turn 16884`); wandering elder patrols `(35..41, 29)`.
+    - **Canal Walk:** Canal bridge `(52..53, 28)` -> south canal-walk `(51, 28..40)` -> harbor bridge `(43..44, 41..44)`.
   - **Southern District & `Port Ginseng Docks` Approach `(23..50, 47..64)` (`Verified Turns 16859–16865`):**
     - **Southern House `(32, 50)`:** Resident `(2, 5)` reveals **`Itamifuji`** (`OBR`) pushes his workers until they break physically or mentally in `"that devil's den south of town"` (`Port Ginseng Docks`).
     - **Truck Parking Lot `(36..47, 57..63)`** sits above the barbed-wire `Port Ginseng Docks` fence `(36..50, 64)`, while sandy road `(23..26, 53..63)` leads south toward **`Port Ginseng Docks`**.
