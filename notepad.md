@@ -1299,6 +1299,8 @@
     - **Flower-Ring Apricorn Tree `(32, 35)`:** **`1x Grn. Apricorn`** (`Collected Turn 16803`; note Apricorn Trees display 4 dialogue boxes including fanfare).
     - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
     - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)`.
+    - **Wild Boss Encounters (`Tall Grass (40..47, 47..54)`):** **`#092 Mollusweet` `Lv79` (`"The Boss Mollusweet approaches..."`, `+2 Sp. Def` aura)** — knocking an Old Bay wild Boss down to its ~20% HP threshold triggers **`"Wild Mollusweet's boss aura shattered! PokéBalls can now be used!"`** (`caught first Ultra Ball & nicknamed **`Pavlova`**, PokéDex `#98`, awarding **`+981 Promethium`** -> `2,659 Promethium` banked in `P-Sieve`, `Turns 16808–16820`!).
+    - **Cyan `Promethium` Sparkle `(49, 49)`:** Immediately east of the tall grass patch above sandy road `(46..50+, 51..54)`.
 
 
 <hr>
@@ -3167,6 +3169,7 @@
 - **Melissa — Combee (♀, Lv5, `#021` Tiny Bee Pokémon):** **`Bug / Flying`** (`1'00"`, `12.1 lbs.`, rare `12.5%` female capable of evolving into `Vespiquen`, placed in `Box 3`, PokéDex #95; PokéDex: *"Resting Combee bunch up into hive-like hills. Travel advisories and street outages are regular in its areas, as 'flash hives' can cover a road entirely."*; caught in an `Irn. Capsule` after `Glare` on `Route 2 (22, 2)` & nicknamed **`Melissa`** on Turns 15521–15526!).
 - **Carcharis — Sharpedo (♀, Lv67, `#195` Brutal Pokémon):** **`Water / Dark`** (`5'11"`, `195.8 lbs.`, placed in `Box 3`, PokéDex #96; PokéDex: *"Sharpedo schools are known to ram into and rock merchant ships, sharing the food that falls off the side. Hoenn-Athanto trade suffers to this day."*; observed move: `Taunt`; caught first ball in an `Ultra Ball` after `Fiery Dance` chip off northern `Old Bay` waters `(10, 4)` & nicknamed **`Carcharis`** on Turns 15827–15836!).
 - **Helios — Sunflora (♂, Lv62, `#014` Sun Pokémon):** **`Grass / Psychic`** (`7'10"`, `23.1 lbs.`, Ability: **`Flower Veil`** [immune to status & stat drops!], placed in `Box 3`, PokéDex #97; PokéDex: *"The life cycle of Sunflora is longer in Athanto. Because of this, its pre-evolution from other regions, Sunkern, is unheard of by locals."*; observed move: `Petal Blizz.`; caught in an `Ultra Ball` after `Earth Power` chip at `Old Bay Wilderness` North-Central Chunk `(14, 11)` & nicknamed **`Helios`** on Turns 16487–16502!).
+- **Pavlova — Mollusweet (♀, Lv79 Boss, `#092` Sweet Tooth Pokémon):** **`Bug / Fairy`** (`6'03"`, `272.3 lbs.`, green-matcha Boss palette, placed in `Box 3`, PokéDex #98; PokéDex: *"Each of the decorative candies on its shell are super sugary and pack over 20,000 kilocalories, so opponents will try to refrain from biting it."*; observed moves: `Shell Smash`, `Bug Buzz`; encountered as `+2 Sp. Def` Wild Boss `Mollusweet` at `Old Bay Wilderness` Far-East South Chunk `(43, 50)` [`"Wild Mollusweet's boss aura shattered! PokéBalls can now be used!"` + `+981 Promethium`], caught first ball in an `Ultra Ball` after `Acid Spray` + `Sludge Bomb` & nicknamed **`Pavlova`** on Turns 16808–16820!).
 
 
 <hr>

@@ -287,3 +287,5 @@
     - **Flower-Ring Apricorn Tree `(32, 35)`:** **`1x Grn. Apricorn`** (`Collected Turn 16803`; note Apricorn Trees display 4 dialogue boxes including fanfare).
     - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
     - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)`.
+    - **Wild Boss Encounters (`Tall Grass (40..47, 47..54)`):** **`#092 Mollusweet` `Lv79` (`"The Boss Mollusweet approaches..."`, `+2 Sp. Def` aura)** — knocking an Old Bay wild Boss down to its ~20% HP threshold triggers **`"Wild Mollusweet's boss aura shattered! PokéBalls can now be used!"`** (`caught first Ultra Ball & nicknamed **`Pavlova`**, PokéDex `#98`, awarding **`+981 Promethium`** -> `2,659 Promethium` banked in `P-Sieve`, `Turns 16808–16820`!).
+    - **Cyan `Promethium` Sparkle `(49, 49)`:** Immediately east of the tall grass patch above sandy road `(46..50+, 51..54)`.
