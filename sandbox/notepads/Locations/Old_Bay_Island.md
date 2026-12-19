@@ -256,11 +256,19 @@
     - Two `HM01 Cut` trees sit northeast of the walkway at `(25, 53)` & `(26, 52)`.
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
-  - **`Festival Grounds` `(15..55, 6..30)` (`Verified Turns 16732–16745`):**
+  - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
     - **Stewards Party Map Signboard `(21, 6)`** & **White Entrance Pavilion `(22..26, 9..13)`**.
-    - **4 Red-and-White Charity Booths (`y = 17`):** Booth #1 `(15, 17)`, Booth #2 `(20, 17)`, Booth #3 `(28, 17)`, Booth #4 `(33, 17)`.
-    - **Knight Statue Plaza `(23..27, 22..24)` & Grounds Guests:** Gym Leaders / Elite Four **`Bastion` `(23, 24)`**, **`Piper` `(24, 24)`**, **`Ludovic` `(26, 22)`**, **`Ariel` `(27, 22)`**, and **`Augustus` `(36, 15)`** (`signing an autograph for fan `(37, 15)``), plus patron `(34, 22)` and blonde girl `(52, 18)`.
+    - **Western Small Stage `(6..10, 19..20)` (`Verified Turns 16755–16758`):** Three performers `(7..9, 19)` waving to audience `(9, 22)`, `(6, 24)`, `(8..9, 25)`, & wandering fan `(6..8, 22..23)`; dead-end rock `(3, 18)` has no hidden item.
+    - **4 Red-and-White Charity Booths (`y = 17`, interact from `(x, 18)` facing `Up`; `1600ms` fadeout on `B` out of `Buy`, `Verified Turns 16759–16767`):**
+      1. **Booth #1 `(15, 17)` (`EV Power Item Shop`):** `Power Bracer ¥6,000`, `Power Belt ¥6,000`, `Power Lens ¥6,000`, `Power Band ¥6,000`, `Power Anklet ¥6,000`, `Power Weight ¥6,000`.
+      2. **Booth #2 `(20, 17)` (`Incense Shop`):** `Lax Incense ¥5,000`, `Pure Incense ¥6,000`, `Full Incense ¥5,000`, `Luck Incense ¥50,000`.
+      3. **Booth #3 `(28, 17)` (`Cascade Clown PokéMart`, `2-box farewell`):** `PokéBall ¥200`, `Great Ball ¥600`, `Ultra Ball ¥1,200`, `Hyper Potion ¥1,500`, `Max Potion ¥3,000`, `Revive ¥2,000`, `Poké Doll ¥1,000`.
+      4. **Booth #4 `(33, 17)` (`Gym Leader Augustus's Culinary Novelties`):** `Old Gateau ¥700`, `WhippedDream ¥2,000`, `Cacnea Juice ¥200`, `Fresh Water ¥500`, `Lemonade ¥900`, `Sarsaparilla ¥700`.
+    - **Knight Statue Plaza `(23..27, 22..24)` & Grounds Guests:** Gym Leaders & Elite Four **`Bastion` `(23, 24)`**, **`Piper` `(24, 24)`**, **`Ludovic` `(26, 22)`**, **`Ariel` `(27, 22)`**, and **`Fabian` `(36, 15)`** (`chatting with fan `(37, 15)``), plus wandering patron `(34, 22)`.
     - **Northern Concert Stage (`fence gate (42, 15)`):** Blonde usher `(41, 15)` blocks entry until the show begins (`"The next show isn't quite ready, yet, so you can't go in. Sorry!"`).
-    - **Eastern Airstream RV Trailer `(51, 17)` (`Elite Four Zariza's Charity Show Trigger!`, `Verified Turns 16739–16745`):**
-      - Stepping onto interior tile `(4, 2)` (`note: (3, 2) is a solid wardrobe`) triggers **`Zariza` `(1, 3)`**: `"Zariza: Iris! Thanks so much for coming! I think you'll help us raise a lot more charity money... This is going to be a pretty lengthy affair, and if you mess up, we'll have to start the show over, all the way from the beginning. So, if you need to step out and grab some water, go ahead. Are you ready?"` (`Yes / No`).
-    - **Southern Exits / Buildings:** Building roof visible immediately south of the trailer around `(42..50, 25)` and south Red Canyon gate around `(24..25, 30)` leading toward `Port Ginseng`.
+    - **Eastern Airstream RV Production Trailer `(51, 17)` (`Elite Four Zariza's Charity Show Trigger!`, `Verified Turns 16739–16750`):**
+      - Blonde attendant `(52, 18)` guards the exterior (`"This is the production trailer, where we do makeup and costumes and props... Of course, if you work with us, then head inside and clock in."`).
+      - Stepping onto interior tile `(4, 2)` (`note: (3, 2) is a solid wardrobe`) triggers **`Zariza` `(1, 3)`**: `"Zariza: Iris! Thanks so much for coming! I think you'll help us raise a lot more charity money... This is going to be a pretty lengthy affair, and if you mess up, we'll have to start the show over, all the way from the beginning. So, if you need to step out and grab some water, go ahead. Are you ready?"` (`Yes / No`; `No` steps Iris back to `(5, 2)`).
+    - **Southeast Spectator Stand `(44..50, 25..28)` & Exits (`Verified Turns 16751–16753`):**
+      - Old Bay Ranger `(52, 27)` patrols trash/crowd control beside the stand; sandy trail exits east at `(52..60+, 22..23)` (`trainer/NPC visible at (59, 22)`) and south Red Canyon gate exits around `(24..25, 30)` toward `Port Ginseng`.
+      - Per [old_bay_wilderness_map.png](../../screenshots/old_bay_wilderness_map.png), **`Otto`'s Camp #2** (`blue tent`) sits in the woods immediately northwest of `Festival Grounds`.
