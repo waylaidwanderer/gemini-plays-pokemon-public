@@ -1342,7 +1342,12 @@
     - **Item Ball `(10, 6)` (`NW corner`):** **`1x Chóngcao Aux`** (`Medicine Pocket`, `Collected Turn 16941`).
     - **Item Ball `(42, 2)` (`under Crane #2 overhead boom`):** **`1x Full Restore`** (`Collected Turn 16944`; note yellow crane booms are overhead layers walkable underneath).
     - **Container Ladder `(35, 8)`:** Climbs onto U-shaped container roof `(32..39, 7..11)` above barbed-wire fence `(30..42, 12)`.
-    - **Gantry Crane Control Cabs (`Crane #1 ladder (23, 7)` & `Crane #2 ladder (41, 8)`):** Stepping `Up` from the crane ladder enters an interior Control Cab (`exit mat (2, 4)`, operator console `(2, 2)`). Inside Crane #2 `(41, 7..8)` waits **`Thug Yan`** (`2 Pokémon`: `Mayflyro` ♀ `Lv77` + `Girafarig` ♀ `Lv78`).
+    - **Gantry Crane Control Cabs (`Crane #1 ladder (23, 7)` & `Crane #2 ladder (41, 8)`):** Stepping `Up` from the crane ladder enters an interior Control Cab (`exit mat (2, 4)`, operator console `(2, 1..2)`).
+      - **`Thug Yan` (`inside Crane #2 Cab (41, 7..8)`)** (`3 Pokémon` Double Battle, `DEFEATED Turn 16963` `3-2` w/ **`0` Bag items used**, **`+¥4,928`** + **`175 Promethium`** [`-> 3,205 Promethium` banked in `P-Sieve`]):
+        1. `Mayflyro` ♀ `Lv77` (`Foe 0`, `>205 Spe` blazing-fast mayfly Fakemon, `Bug / Fire`, Move: `Fiery Dance`)
+        2. `Girafarig` ♀ `Lv78` (`Foe 1`, `<220 Spe`, `Normal / Psychic`, Moves: `Dark Pulse`, `Double-Edge`; `2,106` EXP)
+        3. `Ariados` ♂ `Lv77` (`<138 Spe`, `Bug / Poison`, Move: `Poison Jab`; `1,540` EXP)
+      - **Crane #2 Container Bridge Solution (`Verified Turn 16966`):** Clearing `Thug Yan` and pulling Crane #2's console `(2, 1)` swings Crane #2 east and relocates the blue `BF` container from `(37..39, 7..8)` into **`(40..42, 11..12)`**, completing the continuous container-roof walkway from ladder `(35, 8)` across `(34..46, 11..12)` to south-side ladder `(46, 13)`! Note also that `Fly` to `Port Ginseng` lands directly at `(27, 18)` outside `Port Ginseng Restaurant & Inn` `(27, 16)` (`Turn 16972`).
 
 
 <hr>
