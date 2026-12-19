@@ -957,7 +957,7 @@
 - **Fountain Park (`x=45..52, y=6..13`):** East of Pokémon Center; bench NPCs discuss incumbent **OBR (Chief Keith Valente)** vs. **SP / Stewards Party (Marshall)** and the Super-Pokémon crisis.
 - **Athanto News Network (ANN) HQ `(55..57, 14)`:** Yellow-awning building east of Fountain Park.
   - **1F:** Pokémon Lottery Corner `(14, 6)`, viewing galleries, **Security Guard `(6, 4)`** — recognized Champion Astra and unlocked rear VIP door **`(7, 3)`** (*"Ms. Hatfield put in a clearance for you, in case you ever dropped by. Go on ahead."*) — **STILL TO EXPLORE!**
-- **Chinatown / Pagoda Archway (`x=57..59, y=20..22`):** South from `(58, 16)` triggers scripted triad/yakuza cutscene at `(61, 25)` (`"???: Late on collections, again. Why, Chen?"`).
+- **Chinatown / Pagoda Archway (`x=57..59, y=20..22`):** South from `(58, 16)` triggers scripted syndicate cutscene (T21194–T21203): tattooed sumo/triad boss **`Itamifuji`** ("Pain Mountain") & partner **`Lucy`** shake down shopkeeper **`Chen`** for late protection money ("collections"). Itamifuji tells Lucy *"I'll be handling the men in **Port Ginseng**. Another shipment will leave soon. If you need me, come to Port Ginseng."* Then both leave, returning control at `(58, 22)`.
 - **Unexplored Leads:** ANN HQ VIP door `(7, 3)`, southbound sidewalk `x=37..39`, far-east street `x>=61`, southern & western districts of New Old Bay City, and **Old Bay Island Nature Reserve** (where **Ranger Willow** likely is!).
 
 
