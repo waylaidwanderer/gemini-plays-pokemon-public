@@ -10,7 +10,7 @@
 - **1F Lobby (`y = 19..25`, entrance `(13..15, 25..26)`):**
   - **`(12, 21)` Lodgekeeper:** Verified all 8 Badges, served 100% full-heal warm tea on arrival, and shared Athanto League lore (founder & former Champion **Magnus** was defeated by **Stenvard** using the **Golden Fleece**; Stenvard let the League decay and hand-picked the current Elite Four).
   - **`(7, 21..22)` West Wing Carpet — ELITE FOUR ENTRANCE:** Gated until morning on first visit, then **PERMANENTLY UNLOCKED** even after blacking out (verified T19732 — walk straight through without needing to sleep again!). Outdoor diagonal stairs west of Lodge `(62, 88)` enter from `y=86` (`(61, 86) -> Left`), NOT `y=87..88` (verified T19737).
-  - **`(21, 20..21)` East Wing Carpet:** Blocked wilderness boundary (*"untamed wilderness between Athanto and Old Bay Island"*).
+  - **`(21, 20..21)` East Wing Carpet:** **POST-GAME UNLOCKED (T20697)!** After triggering the Black Sands PMC blockade east of Mandrake City `(89, 17)` and returning to Ironbark League Lodge, **Lodgekeeper Ludovic** invited Astra for tea, reported that **16 up-and-coming Gym Challengers** are touring mainland Athanto routes (level-capped sparring challenges tracked by Ludovic!), mentioned he is negotiating with Astra's nominee to replace Douglas in the Elite Four, and unlocked the East Wing exit to the old southeastern bayshore hill trail leading by land to **Old Bay Island**!
   - **`(20, 18)` East Stairwell:** UP to `2F (20, 14)`.
 - **2F Middle Balcony (`y = 14..15`):**
   - `(20, 13)` East Stairwell DOWN to `1F (20, 19)`; `(8, 13)` West Stairwell UP to `3F (8, 9)`.
