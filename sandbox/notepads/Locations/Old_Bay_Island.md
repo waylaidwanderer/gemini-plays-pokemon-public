@@ -299,4 +299,12 @@
   - **Item Ball `(17, 51)` (`via dry bund (17, 48..50)`):** **`1x Heal Ball`** (`Collected Turn 16842`; purple-capped NPC visible on lower terrace `(16, 55)`).
   - **North/South Road Fork `(31..34, 46..50)`:** North road `(32..34, 46)` leads toward `Ghost Town`; descending the 3 wooden terrace staircases (`(30..31, 52)`, `(29..30, 58)`, `(25..26, 63)`) crosses seamlessly south into **`Port Ginseng` `(25..26, 0)`** (`Turn 16848`).
 - **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
-  - Northern entrance descends wooden terrace stairs `(25..26, 0) -> (29..30, 3)` into town.
+  - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
+  - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`
+  - **West Canyon Exit & Map Signboard `(12, 26..28)`:** Cobblestone road exits west toward `Red Canyon`.
+  - **`Port Ginseng Restaurant & Inn` `(27, 16..17)` (`Signpost (23, 16)`, `Port Ginseng`'s Pokémon Center / `Fly` Hub!, `Entered Turns 16868–16869`):**
+    - Interior (`exit mat (5..6, 14)`): Chef / Food Counter at `(4, 3)` (`interact from (4, 5)`), **Innkeeper / Free Healer at `(7, 3)`** (`interact from (7, 5)`), **PC Box Terminal at `(11, 4..5)`**, and dining patrons `(3, 7)`, `(8, 7)`, `(11, 8)`, `(8, 12)`, `(11, 11)`.
+  - **Market Street & Canal `(28..58, 24..44)` (`Verified Turns 16855–16858`):** Open-air bazaar stalls (`merchants at (32, 27), (38, 27), & (46, 27)`, elder `(35, 29)`, Apricorn Tree `(38, 31)`), canal bridge `(52..53, 28)` -> south canal-walk `(51, 28..40)` -> harbor bridge `(43..44, 41..44)`.
+  - **Southern District & `Port Ginseng Docks` Approach `(23..50, 47..64)` (`Verified Turns 16859–16865`):**
+    - **Southern House `(32, 50)`:** Resident `(2, 5)` reveals **`Itamifuji`** (`OBR`) pushes his workers until they break physically or mentally in `"that devil's den south of town"` (`Port Ginseng Docks`).
+    - **Truck Parking Lot `(36..47, 57..63)`** sits above the barbed-wire `Port Ginseng Docks` fence `(36..50, 64)`, while sandy road `(23..26, 53..63)` leads south toward **`Port Ginseng Docks`**.
