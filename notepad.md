@@ -1377,6 +1377,11 @@
         2. **Shipping Ledger `(52, 23)`:** Reveals the dock `"BF"` containers are full of **`Promethium`**, and every outgoing syndicate shipment moves through one hub: **`The Battle Frontier`**.
         3. **`Uncle Zhao`'s Lead:** Thanks Iris, gifts **`Starf Berries`**, and reveals his son **`Huan`** works as a **chef at one of the park restaurants at the `Battle Frontier`** (and hasn't been heard from in weeks — asks Iris to check on him).
         4. **Mysterious `PokéNav` Threat Call (`Wei Wuji`?):** Immediately after `Uncle Zhao` leaves, an unknown caller rings Iris's `PokéNav`, furious that she staged a coup at their outgoing port, and threatens: *"You will stop, or you will be stopped. Violently. You won't like what I did to the last clueless idiot who stepped in my way."*
+    - **Southern Finger Piers & Southwest Yard (`Verified Turns 17136–17157`):**
+      - **Blue Item Ball `(35, 43)` (`next to unmanned Remote Crane "B" at (37, 42..43)`):** **`1x Stardust`** (`Collected Turn 17139`).
+      - **Southwest Finger Pier `(24..27, 37..45)`:** Features unmanned Crane #5 `(26, 43..44)` (inactive console) and **NPC `(23, 44)`** looking west across `Rocky Beach` Surf water (`(9..22, 40..45)`, where standalone container `(20..22, 41..42)` has a water-facing ladder `(21, 42)`): *"There's a girl who lives up in the lighthouse to the west of here. She lives alone up there with her grandpa, helping guide ships to shore..."*
+      - **Item Ball `(14, 39)` (`southwest pier nook below Devon container`):** **`1x PP Up`** (`Collected Turn 17155`; all `6/6` accessible `Port Ginseng Docks` items collected!).
+      - **Western 3-Tier Rooftop `(11, 33) -> (11..14, 32..25) -> (12, 24) -> (12, 22) -> (11..13, 21)`:** Climbs directly south of Remote Crane `"A"` `(12, 18..19)` (awaiting remote activation of Cranes `"A"` / `"B"`).
 
 
 <hr>
