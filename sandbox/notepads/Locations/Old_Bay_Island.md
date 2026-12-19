@@ -278,3 +278,12 @@
       - **`Ginseng Rice Fields`:** Terraced paddies between `Red Canyon` / `Ghost Town` and `Port Ginseng`.
       - **`Port Ginseng` & `Port Ginseng Docks`:** Southeast coastal town (`with red-roofed Pokémon Center`) and southern harbor docks.
       - **`Rocky Beach`, `Lighthouse`, & `Elysium`:** Southern shoreline west of `Port Ginseng Docks`, river-mouth striped lighthouse, and large walled southwest industrial/resort compound (`Elysium`).
+  - **East Exit Border Guard Trainers (`Verified Turns 16789–16791`):** Rotating trainer at `(60, 18)` (`faces tree (59, 18) & rotates east`) and patrolling trainer behind tree canopy at `(60..61, 25)` (`bypassed cleanly along row y = 19`).
+- **Old Bay Wilderness Far-East South (`FES`) Chunk (`West Seamless Border: SE Chunk (63, 19) <-> FES Chunk (0, 19)`, `Entered Turn 16791`):**
+  - **Terraced Stone Steps `(18..22, 22..25)` (`Verified Turns 16793–16797`):**
+    - **Item Ball `(20, 20)` (`middle terrace`):** **`1x Stardust`** (`Collected Turn 16795`).
+  - **Pond Basin Woods & Clearing `(22..44, 22..48)` (`Verified Turns 16798–16806`):**
+    - **Wild Encounters (`Tall Grass (24..29, 23..31)`):** `Sweeshell` (`Lv48`).
+    - **Flower-Ring Apricorn Tree `(32, 35)`:** **`1x Grn. Apricorn`** (`Collected Turn 16803`; note Apricorn Trees display 4 dialogue boxes including fanfare).
+    - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
+    - **`HM04 Strength` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Push `(39, 47)` `Down` -> `(39, 48)` from `(39, 46)` to open `(39..43, 47)`.
