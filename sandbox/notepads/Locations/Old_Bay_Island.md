@@ -383,4 +383,13 @@
     - **`School Kid Garrick` `(23, 17)`** (`2 Pokémon` Double Battle, `DEFEATED Turn 17182` `2-0` w/ **`0` Bag items used**, **`+¥1,264`** + **`127 Promethium`** [`-> 4,187 Promethium` banked in `P-Sieve`] — `Psyche` -> `Lv82`):
       1. `Cinccino` `Lv80`
       2. `Goostrike` `Lv79`
-    - **Wooden Canyon Bridge #2 `(17..6, 15..16)`:** Spans west over the blue canyon river `(7..16, 8..19)` onto the western `Red Canyon` rim `(5, 15)`.
+    - **Wooden Canyon Bridge #2 `(17..6, 15..16)`:** Spans west over the blue canyon river `(7..16, 8..19)` onto the upper middle-west red sandstone mesa `(5, 15)` (`East Chunk (0..5, 7..17)` <-> `West Red Canyon Chunk (48..63, 13..25)`).
+      - **Lower Canyon Cave Mouth (`East Chunk (1, 21)`):** Visible directly below the middle-west mesa at `(1, 21)` (`matches Otto's underground island-shortcut hint; reachable from the lower canyon floor`).
+  - **`West Red Canyon Chunk` (`East Seamless Border: Red Canyon East (0, 13..17) <-> Red Canyon West (63, 13..17)`, `Verified Turns 17186–17205`):**
+    - **Required Southwest Peninsula Gauntlet (`2x HM08 Rock Climb` + `3x Wooden Bridges`):** The blue canyon river runs unbroken from the western cliff waterfall to the southern ocean by the `Lighthouse`, making this bridge-and-`Rock Climb` chain the primary overland route onto the Southwest Peninsula (`Lighthouse`, `Rocky Beach`, & `Elysium`):
+      1. **`HM08 Rock Climb` Descent `(51, 26..27)` (`or (53, 26..27)`):** Descends `(51, 25) -> (51, 28)` onto a middle ledge above **`HM05 Rock Smash` boulders `(51, 31)` & `(52, 31)`** (`smashing (51, 31) dropped **`1x Fairy Gem`**, `Turn 17193`).
+      2. **Wooden Canyon Bridge #3 `(51..52, 32..37)`:** Crosses south onto ridge `(36..60, 38..51)` (`southeast tip (58, 48..51) is an empty cliff overlook`).
+      3. **Wooden Canyon Bridge #4 `(43..44, 41..46)`:** Crosses south onto ridge `(26..50, 41..52)`, which leads northwest to **`HM08 Rock Climb` Ascent `(27, 42..43)`** (`climbs (27, 44) -> (27, 41)`).
+      4. **Wooden Canyon Bridge #5 `(20..11, 40..41)`:** Crosses west onto the western riverbank sandy road `(6..9, 23..44+)`.
+    - **Item Ball `(6, 32)` (`west riverbank grass nook`):** **`1x Iron`** (`Collected Turn 17203`).
+    - **River South Bank `(0..9, 23..27)`:** Elevated cliff above the river (`waterfall at (12..16, 25..29)`), continuing seamlessly west at `(0, 26) <-> Southwest Elysium/Coast Chunk (63, 26)` (`cyan Promethium sparkle at (60, 31)`).
