@@ -26,4 +26,5 @@
 ## Trainers
 - **PKMN Trainer Willow** (Route 1 west, defeated turn 167): Crackliss ♀ Lv. 5 (₽100).
 - **Lass Jane** (Route 2 `(20, 11)`, defeated turn 349–354): Caroot ♀ Lv. 4 (Grass, Vine Whip), Shope ♀ Lv. 4 (Tackle); prize ₽48.
+  - **Post-Game Rematch (1 Year Later, defeated T20520–T20549, Double Battle, 0 items used):** `Whiplace ♀ Lv. 71`, `Cinccino ♂ Lv. 72`, `Keratinger ♀ Lv. 69` (`Giga Impact`), `Slurpuff ♀ Lv. 70` (blue-frosted color variant, weak to Steel); prize `₽1,680` (+`₽375` Copper Slash); registers **PokéNav Match Call** post-battle!
 - **Youngster Sonny** (Route 2 `(16, 22)`, defeated turn 386–388): Leonte ♀ Lv. 5 (Flying/Ground, Peck); prize ₽40.
