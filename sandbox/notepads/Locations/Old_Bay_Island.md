@@ -322,3 +322,7 @@
     - **Asphalt Gate Road `(27..28, 59..63)`:** Crosses seamlessly south onto **`Port Ginseng Docks` `(27..28, 0)`** (`Turn 16919`).
 - **`Port Ginseng Docks` (`South Harbor Dungeon Chunk`, `North Seamless Border: Port Ginseng (27..28, 63) <-> Port Ginseng Docks (27..28, 0)`, `Entered Turn 16919`):**
   - **Shipyard Gate Cutscene `(27, 0..1)` (`Turns 16919–16923`):** Stepping onto `(27, 0)` triggers gate guard `(27, 1)` (`"Sorry, no admittance, port workers only past this point."`), after which **`Uncle Zhao`** arrives behind Iris, promises **the Union** will protect the guard from retaliation if he goes to the Inn, and sends Iris in (`"You look raring to go, oho! Now, clear them out!"`).
+  - **`Thug Yao` `(24, 5)`** (`3 Pokémon` rotating-sightline Double Battle behind gantry crane cab `(22..24, 5..7)`, `DEFEATED Turn 16934` `3-0` w/ **`0` Bag items used**, **`+¥4,864`** + **`182 Promethium`** [`-> 3,030 Promethium` banked in `P-Sieve`] — `Limulus` -> `Lv81`, `Electra` -> `Lv80`):
+    1. `Goostrike` ♀ `Lv75` (`Foe 0`, `<220 Spe`, `Poison / ...`, Move: `Gunk Shot`)
+    2. `Chupalibre` ♂ `Lv77` (`Foe 1`, `<220 Spe`, `Dark / ...`, Move: `Night Slash`; `1,936` EXP)
+    3. `Psudust` ♂ `Lv76` (`<220 Spe`, `Bug / ...` [`2x` weak to Fire]; `1,758` EXP)
