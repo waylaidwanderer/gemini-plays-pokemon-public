@@ -50,7 +50,8 @@
     5. `Acolith ♀ Lv. 75` (Flying/Ground, `Unnerve`, held `Leftovers`, slower than `110 Spe` Ares, `Air Slash`, **`Earth Power`**, `Roost` [5 PP], `Sing`)
     6. `Spiritomb ♀ Lv. 75` (Ghost/Dark, `Infiltrator`, `Sucker Punch`, `Confuse Ray`, `Ominous Wind`)
   - Northeast stairs `(36, 5) -> (42, 2) -> (46, -2) -> (50, 44) -> (55, 37)` right above Ludovic's arena `(32, 8)` lead up to Elite Four #4!
-- **Elite Four #4 — `Fabian` (Fairy / Pink-Haired Saber Duelist, Arena `(55, 36)` — Attempt 1 scouted T19623–T19682, blacked out to `Upbrute` after exhausting medicine):**
+- **Elite Four #4 — `Fabian` (Fairy / Pink-Haired Saber Duelist, Arena `(55, 36)` — DEFEATED T20317, `2/4` items used [`Full Heal x1`, `Max Potion x1`], `+₽7,500` -> ~`₽29,644`!):**
+  - **Post-Battle Bonus (Verified T20324):** Just like Zariza (E4 #2), **Fabian auto-heals & revives ALL 6 party Pokémon to 100% HP & PP** right before Champion Stenvard!
   - 6v6 Singles (smart hard-switching, uses **2 `Full Restores`**, northwest stairs `(51, 34)` lead up to Champion Stenvard):
     1. `Laikosmo ♂ Lv. 74` (Fairy/?, held **`Focus Sash`**, faster than `184 Spe` Electra, slower than `229 Spe` Caspian, `2x` weak to Steel [OHKO'd by `Iron Head` through Sash], knows `Yawn`, `Moonblast`)
     2. `Aegistorm ♂ Lv. 74` (**Fairy/Electric**, **`Levitate`** [immune to Ground!], faster than `190 Spe` Vulcan, SLOWER than `229 Spe` Caspian! Knows `Thunder` [133 dmg to Vulcan, OHKOs Caspian], `Moonblast` [103–138 dmg to Shellie], & `Hurricane`; neutral to Steel [`Iron Head` ~35–40%])
