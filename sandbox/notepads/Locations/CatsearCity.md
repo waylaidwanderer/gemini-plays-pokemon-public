@@ -28,3 +28,7 @@
 - **South Exit `(28..30, 41)`:** Opens after earning the Superhot Badge → leads south to **Route 4**.
 - **ANN Interview Crew `(25..26, 18)` (post-Superhot Badge):** **Lisa Hatfield & crew** (Double Battle: Pineco Lv. 9 w/ Coba Berry & Protect, Magnemite Lv. 10 w/ Shuca Berry; defeated turn 778, ₽532). Mentioned rumors of a **Gym to the South** and print reports available at Poké Marts near the counter.
 - **East Exit `(37+, 19..20)`:** Leads east past the Pokémon Center toward **Route 3** (where Monty went to find Bastion).
+- **Post-Game Updates (1 Year Later, T20593–T20621):**
+  - **2F Mezzanine Poké Mart** scales with Badges — sells `PokéBall`, `Great Ball`, `Ultra Ball`, `Heal Ball`, `Hyper Potion (₽1500)`, `Max Potion (₽3000)`, `Full Heal (₽800)`, `Full Restore (₽5000)`, `Revive (₽2000)`, `Escape Rope (₽550)`, `Super Repel (₽500)`, `Max Repel (₽700)`.
+  - **Pokémon Center News Ticker:** Reports *"Record shortage of [H...] due to surge in new Trainers"* and *"Crisis worsens on Old Bay Island"*.
+  - **Catsear Gym Exterior `(20, 17)` Reunion Cutscene:** **Bastion** & **Monty** (training under Bastion to start over without Stenvard's influence). Monty gifted Key Item **`Letter`** to deliver to **Willow** (now a Pokémon Ranger on **Old Bay Island**, accessed by **Surfing from Mandrake City**). Bastion also suggested passing through **South Edelweiss** and **Speedwell** to see the new **Rose Union** Santana formed with his partner.
