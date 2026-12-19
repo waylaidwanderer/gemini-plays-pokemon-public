@@ -1348,6 +1348,16 @@
         2. `Girafarig` ♀ `Lv78` (`Foe 1`, `<220 Spe`, `Normal / Psychic`, Moves: `Dark Pulse`, `Double-Edge`; `2,106` EXP)
         3. `Ariados` ♂ `Lv77` (`<138 Spe`, `Bug / Poison`, Move: `Poison Jab`; `1,540` EXP)
       - **Crane #2 Container Bridge Solution (`Verified Turn 16966`):** Clearing `Thug Yan` and pulling Crane #2's console `(2, 1)` swings Crane #2 east and relocates the blue `BF` container from `(37..39, 7..8)` into **`(40..42, 11..12)`**, completing the continuous container-roof walkway from ladder `(35, 8)` across `(34..46, 11..12)` to south-side ladder `(46, 13)`! Note also that `Fly` to `Port Ginseng` lands directly at `(27, 18)` outside `Port Ginseng Restaurant & Inn` `(27, 16)` (`Turn 16972`).
+      - **Crane #1 Container Bridge Solution (`Verified Turns 16981–16986`):** Crane #1 Cab `(23, 6..7)` is unmanned; pulling its console `(2, 1)` swings Crane #1 east and stacks the blue `BF` container from `(16..18, 4..5)` onto **`(24..26, 10..11)`**, bridging South Yard double-ladder `(28, 14) -> (28, 12)` across `(28, 10) -> (19, 10) -> ladder (19, 12) -> (19, 19) -> ladder (19, 20)` into the Lower Yard!
+  - **Lower Yard, Crane `"A"`, & Crane #4 (`Verified Turns 16989–17007`):**
+    - **Crane `"A"` `(12, 18..19)`:** Unmanned remote crane (`no front cab ladder`; alley behind `(10, 14..20)` is a clean dead-end; western cliff outside fence has a visible cave mouth around `(5, 29)`).
+    - **Purple Item Ball `(10, 26)` (`west fence nook`):** **`1x Dream Ball`** (`Collected Turn 16994`).
+    - **`Thug Lei` & `Hustler Luó` (`ambush inside Crane #4 Cab (20, 29..30)`)** (`4 Pokémon` Double Battle, `DEFEATED Turn 17005` `4-0` w/ **`0` Bag items used**, **`+¥4,896`** + **`233 Promethium`** [`-> 3,438 Promethium` banked in `P-Sieve`] — `Seraph` -> `Lv82`):
+      1. `Lampent` ♂ `Lv77` (`Foe 0`, `<138 Spe`, `Ghost / Fire`, Move: `Shadow Ball`; `1,430` EXP)
+      2. `Jolet` ♀ `Lv76` (`Foe 1`, `<220 Spe` evolved `Volet`, `Electric`; `1,682` EXP)
+      3. `Weezing` ♂ `Lv76` (`Foe 0`, `<138 Spe`, `Poison`, Ability: `Levitate`)
+      4. `Sharpion` ♀ `Lv77` (`Foe 1`, `<220 Spe` katana-tail scorpion Fakemon, `Steel / ...` [`2x`+ weak to Fire]; `1,650` EXP)
+    - **Crane #4 Bridge & East Corridor Solution (`Verified Turn 17007`):** Pulling Crane #4's console `(2, 1)` swings Crane #4 west, vacating `(23..25, 26..28)` (`opening east corridor (23..40, 30..32)` toward `Hustler Fu` at `(40, 31)`) and placing a red container at **`(13..14, 27..29)`** (`bridging western rooftop ladders (12, 22..24) south across (13..14, 27..31)`!).
 
 
 <hr>
