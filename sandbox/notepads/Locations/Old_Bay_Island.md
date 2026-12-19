@@ -405,3 +405,11 @@
       2. `Hairdyo` ♀ `Lv80` (`Foe 1`, `<140 Spe` gorgon evolution of `Tangela`, `2x` weak to `Earth Power`, Moves: `Sludge Wave`, `Foul Play`)
       3. `Heracross` ♀ `Lv81` (`>140 Spe` & `<223 Spe`, `Bug / Fighting`, Move: `Close Combat`)
       4. `Tangrowth` ♂ `Lv76` (`Grass`; `2,030` EXP)
+  - **`Old Bay Lighthouse` & `Rocky Beach` Headland (`Southern Coast Chunk`, `North Seamless Border: West Red Canyon (36, 63+) <-> Southern Coast (36, 0)`, `Entered Turn 17246`):**
+    - **Cyan `Promethium` Sparkle `(45, 9)`:** Scooped **`69 Promethium`** (`Turn 17249`; also triggered a random `Match Call` from `Ninja Boy Charlie` hinting at the deep **`HM07 Dive` pond** behind the stepping-stumps on `Route 15`).
+    - **`HM05 Rock Smash` Approach `(41..43, 24..27)`:** Smashing `(42, 26)` (`Turn 17256`) opens the sandy gully directly to the **`Lighthouse` `(35, 34)`**, **Beach Mountain Cave Mouth `(46, 34)`**, and elevated **Item Ball `(48, 31)`**.
+    - **Exterior (`(30..41, 31..39)`):** Features **Stewards Party Map Signboard `(30, 32)`** and **2 Berry Trees `(31, 37)` & `(34, 37)`**; approach door `(35, 34)` via `(37, 36) -> (35, 36) -> (35, 34)` between flower pots `(34, 35)` & `(36, 35)`.
+    - **`Old Bay Lighthouse` Interior (`1F–4F`, `Verified Turns 17259–17272`):**
+      - **1F (`exit mat (4..5, 10)`):** **Item Ball `(0, 4)` = `1x Grassy Seed`** (`Collected Turn 17261`); stairs at `(8..9, 5)` climb to 2F `(2, 5)`.
+      - **2F (`Bedroom`):** Open diary on desk `(8, 3)` reveals Grandad taught his granddaughter Morse code so she can communicate across the island by shining the lighthouse lamp (`"Curse this awful terrain between us! If only there were an easier way for us to reach one another!"`); stairs at `(8..9, 5)` climb to 3F `(2, 5)`.
+      - **3F (`Greenhouse Conservatory`):** **Lighthouse Girl `(4, 6)` (`SIDEQUEST STARTED Turns 17268–17271`!)** explains she exchanges Morse-code light signals with a **sailor stationed on the southernmost part of `Port Ginseng Docks`** (`NPC (23, 44)`!), who cannot safely cross the Super-Pokémon canyons alone, and asks Iris to bring him here (`"His station is on the Southernmost part of the docks. I'll signal ahead and tell him you're coming."`); stairs at `(8..9, 5)` climb to 4F `(2, 5)`.
