@@ -29,4 +29,12 @@
 ## Items, Layout & Shortcuts
 - **`(24, 31)`:** **`Max Potion`** (tall-grass shelf east of cliff stairs `(16, 34..35)`; collected T20872).
 - **North Loop Shortcut:** Stone staircase `(20..21, 30..20)` climbs up to `(21, 17)` -> `(18, 7)` -> `(11, 7)` -> loops directly back to the Route 27 upper entry `(4, 10)`!
-- **Main Path South:** From `(4, 31)` walk south around tall grass (`x=7..8`) -> east cliff stairs `(10, 41..42)` -> `(13, 42)` -> continue straight south (`y>=45`) toward **`Old Bay Island`**.
+- **Main Path South to Route 28 & Old Bay Island (Verified T20879–T20963):**
+  - From `(4, 31)` walk south (`x=7..8`) -> east cliff stairs `(10, 41..42)` -> `(13, 42)` -> south down snow road (`x=17`, stairs `(19, 52)` -> `y=65` -> cliff stairs `(20, 71)`, `(20, 74)`, `(19, 78)`, `(23, 84)`, `(22, 89)`) into the green coastal zone at `(22, 94)`.
+  - Turn west down diagonal stairs `(18, 97)` -> Surf west from `(14, 99)` -> head south down river channel `x=14` (`y=106..137`, Ranger on west bank `(11, 128)`, reef line `x=8..10`) -> landfall on northern **Route 28** golden savanna shore at `(14, 8)`!
+  - **Route 28 (Northern Approach to Old Bay Island):**
+    - **`(17, 31)`:** **`Star Piece`** (in small beach cove south of stairs `(14, 29)`, where a mysterious old lady wading in the water at `(14, 33)` warns of armed Black Sands soldiers ahead and hints at sneaking past them).
+    - Loop around the east side of the cove along tall-grass column `x=20` (`(20, 28..38)`) -> dirt road west down stairs `(8, 41)` past two chatting Black Sands mercenaries `(3..4, 37)` -> seamlessly connects west at `(60, 15)`.
+    - Sneak through tall grass (`y=15`) behind the spec-ops soldier at `(42, 21)`.
+    - **`Mercenary Patroller` (4-mon Double Battle at `(30, 17)` — DEFEATED T20942, `0` faints, `0` items, `+₽4,800` + `₽385` Copper Slash):** `Hadjinn ♂ Lv. 75` (Ground, `Sand Spit`), `Neurtilus ♀ Lv. 74` (Rock/Psychic, `Head Smash`), `Needeless ♀ Lv. 75` (2x weak to Ground `Earth Power`), `Magnevox Lv. 75` (Electric/Steel, OHKO'd by `Earth Power`). Level-ups: **`Caspian -> Lv. 77`** (`230/181/153/143/157/238`), **`Ares -> Lv. 75`** (`196/173/203/101/190/118`).
+    - Climb northwest diagonal stairs `(19, 18) -> (13, 12)` -> south along `x=10..11` to **Checkpoint R-28-A (`(10, 19)`)**: scripted cutscene where Black Sands spec-ops soldiers check Astra's ID ("Eight Badges — Astra"), radio "Control" ("ma'am"), and clear Astra straight through into the **New Old Bay City Gatehouse** (`(14, 25)` center archway -> `(6, 2) -> (6, 19)` south exit)!
