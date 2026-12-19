@@ -1363,7 +1363,13 @@
       2. `Drakloak` ♀ `Lv77` (`Foe 1`, `Dragon / Ghost`, Move: `Dragon Rush`; `1,584` EXP)
       3. `Scolipede` ♂ `Lv76` (`<223 Spe`, `Bug / Poison`; `2,366` EXP)
     - **Item Ball `(46, 21)` (`east quay nook north of break tables`):** **`1x Max Revive`** (`Collected Turn 17021`).
-    - **Boss Confrontation — `Yokozuna Itamifuji` (`Outer East Pier (48..52, 23..25)`, `Triggered Turn 17021`):** Stepping onto `(48, 25)` triggers Triad Boss **`Yokozuna Itamifuji`** (`6 Pokémon` Double Battle, `Lv83–84+`, leads: `Ochieetle` ♂ `Lv83` [`<138 Spe`, `2x` weak to Flying, Moves: `Lunge`, `Brutal Swing`] + `Draclobba` ♀ `Lv84` [`<158 Spe`, Ability: `Mold Breaker`], bench incl. `Ursaring` ♀ `Lv84`).
+    - **Boss Confrontation — `Yokozuna Itamifuji` (`Outer East Pier (48..52, 23..25)`, `Triggered at (48, 25) Turn 17021`, `Full 6/6 Roster Verified Turns 17027–17077`):**
+      1. **`Ochieetle` ♂ `Lv83`** (`Lead Foe 0`, `<138 Spe`, `Bug` [`2x` weak to Fire & Flying, `1x` to Psychic], Moves: `Lunge`, `Brutal Swing`; `2,430` EXP)
+      2. **`Draclobba` ♀ `Lv84`** (`Lead Foe 1`, `<158 Spe` [outsped by `158 Spe Psyche`'s `Spore`], `Dragon / Fighting`, Ability: **`Mold Breaker`**)
+      3. **`Ursaring` ♀ `Lv84`** (`<138 Spe`, `Normal`, Moves: `Rock Climb`, `High Horsepower`, `Hammer Arm` [OHKO'd by `Limulus`'s `Close Combat`]; `2,100` EXP)
+      4. **`Pocozuna` ♂ `Lv85` (`Ace`)** (`206..222 Spe` unboosted -> **`412..444 Spe` once Ability `Unburden` triggers upon consuming held `Sitrus Berry`!** `Electric / Fighting` [`1x` neutral to `Close Combat` & `Air Slash`, `0.5x` resisted by `Poison`/`Flying`/`Bug`], Moves: `Storm Throw` [`60 BP Fighting` auto-crit, ignores `-2 Atk`], `SmellingSalt`, `Thunder Wave`/`Glare`; **counterplay:** lay `Sticky Web` on Turn 1 so `Pocozuna` enters at `-1 Spe` [`137..148 Spe`, outsped by `158 Spe Psyche`'s `Spore`!], and `Athena`'s `Unnerve` prevents `Sitrus Berry` consumption so `Unburden` never activates!)
+      5. **`Praxe` ♂ `Lv85`** (`Bug / Steel` [`2.5x` weak to Fire, `0x` immune to Poison], Move: `Megahorn`; enters into `Sticky Web` at `-1 Spe`, OHKO'd by `Seraph`'s `Fiery Dance`)
+      6. **`Annihilape` ♀ `Lv83`** (`<205 Spe`, `Fighting / Ghost`, non-`Defiant` [no `+2 Atk` on `Sticky Web`], holds **`White Herb`** [consumed immediately by `Sticky Web`!], Moves: `Bulk Up`, `Close Combat`, `Assurance`)
 
 
 <hr>
