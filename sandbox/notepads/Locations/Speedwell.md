@@ -49,3 +49,4 @@
   - Triggers when walking south down Speedwell's lower stairs after earning the Standoff Badge.
   - Team (4 Pokémon): `Tagling ♂ Lv. 20` (`Sludge`), `Scraggy ♀ Lv. 21` (`Brick Break`), **`Mokaboom ♀ Lv. 23`** (evolved Crackliss — grounded Fire/Electric?, knows `Glare`, OHKO'd by Soft Sand `Dig`!), `Leonte ♂ Lv. 20` (`Pluck`).
   - Caspian hit Lv. 24 and learned **`Smart Strike`** (70 BP STAB Steel, never misses); Shellie Lv. 25, Orpheus Lv. 24, Electra Lv. 23.
+- **Post-Game (1 Year Later, T20657–T20664):** **Santana** and North Edelweiss Gym Leader **Fabrizia** got engaged, uniting the Sand Bandits and La Cosa Nostra into the **Rose Union**! Edelweiss mobsters, casino staff, and Sand Bandits now mingle peacefully in Speedwell and the Pokémon Saloon (which now serves Italian-Mexican fusion food like lasagna).
