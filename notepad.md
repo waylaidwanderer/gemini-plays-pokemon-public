@@ -1338,6 +1338,11 @@
     1. `Goostrike` ♀ `Lv75` (`Foe 0`, `<220 Spe`, `Poison / ...`, Move: `Gunk Shot`)
     2. `Chupalibre` ♂ `Lv77` (`Foe 1`, `<220 Spe`, `Dark / ...`, Move: `Night Slash`; `1,936` EXP)
     3. `Psudust` ♂ `Lv76` (`<220 Spe`, `Bug / ...` [`2x` weak to Fire]; `1,758` EXP)
+  - **North Yard Items & Container/Crane Puzzle (`Verified Turns 16939–16952`):**
+    - **Item Ball `(10, 6)` (`NW corner`):** **`1x Chóngcao Aux`** (`Medicine Pocket`, `Collected Turn 16941`).
+    - **Item Ball `(42, 2)` (`under Crane #2 overhead boom`):** **`1x Full Restore`** (`Collected Turn 16944`; note yellow crane booms are overhead layers walkable underneath).
+    - **Container Ladder `(35, 8)`:** Climbs onto U-shaped container roof `(32..39, 7..11)` above barbed-wire fence `(30..42, 12)`.
+    - **Gantry Crane Control Cabs (`Crane #1 ladder (23, 7)` & `Crane #2 ladder (41, 8)`):** Stepping `Up` from the crane ladder enters an interior Control Cab (`exit mat (2, 4)`, operator console `(2, 2)`). Inside Crane #2 `(41, 7..8)` waits **`Thug Yan`** (`2 Pokémon`: `Mayflyro` ♀ `Lv77` + `Girafarig` ♀ `Lv78`).
 
 
 <hr>
