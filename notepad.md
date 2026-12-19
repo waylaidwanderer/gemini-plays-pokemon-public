@@ -1237,10 +1237,13 @@
     3. `Glacerpent` ♂/♀ `Lv81` (`>137 Spe` & `<220 Spe`, `Ice / Dragon`, Move: `Outrage`; KO'd Turn 2 by `+1` `Fiery Dance` + `Earth Power`; `1,967` EXP)
     4. `Cephalpalm` ♂/♀ `Lv78` (`>137 Spe` & `<220 Spe`, `Water / Ice`, Move: `Ice Beam`; KO'd Turn 4 by `+2` `Sludge Bomb`; `1,894` EXP)
   - **North-Facing Tree-Hidden Trainer `(12, 29)`:** Blonde cat-hatted trainer hidden behind tree `(10..12, 29..30)` facing north (`safely bypassed 5 tiles north along (12, 24) on Turn 16658`).
-  - **`Old Bay Nature Reserve` Hub & Pokémon Center `(14..22, 21..24)` (`Verified Turns 16658–16659`):**
+  - **`Old Bay Nature Reserve` Visitor Center `(14..22, 21..24)` (`Verified Turns 16658–16678`):**
     - **Stewards Party Map Signboard `(14, 23)`** & **Signpost `(16, 21)`:** `"- Old Bay Nature Reserve - Encounter various rare and endemic wild Pokémon here!"`
     - **Cyan `Promethium` Sparkle `(22, 23)`:** Solid interactable tile; scooped **`88 Promethium`** (`-> 930` banked in `P-Sieve`, `Turn 16659`).
-    - **`Old Bay Nature Reserve` Pokémon Center `(19..20, 21)`:** Full central-island Pokémon Center!
+    - **`Old Bay Nature Reserve` Safari Visitor Center `(19..20, 21)` (`Entered Turns 16660–16678`):**
+      - **Safari Game Entry Clerk `(8, 2)`:** `"One standard entry is just ¥10,000. Would you like to play our Safari Game?"` (`leads through back doorway (7..8, 1)`).
+      - **Nature Reserve Gift Shop `(12, 2)`:** Sells **`Sport Ball` (`¥800`)**, `Repel` (`¥350`), `Fresh Water` (`¥500`), and `Casteliacone` (`¥700`).
+      - **Lobby Lore (`(15, 9)`, `(4, 8)`, `(11, 7)`):** Ten years ago, the private operator (heavily subsidized by the `Stewardship Party`) shipped in exotic species from all around Athanto and dumped mountains of `PokéBlocks` inside the fence, displacing native Old Bay wildlife.
 
 
 <hr>
