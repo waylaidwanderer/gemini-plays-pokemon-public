@@ -1284,10 +1284,14 @@
     - Descends rainy `\` stairs `(5, 27)..(9, 29)` to western shore `(10, 30)` (`wild Surf encounters: Poliwag Lv39–56`; blue water-lily mushrooms like `(11, 28)` are Surfable water tiles; round cliff bush `(9, 20)` has no hidden item).
     - **Central Bog Island Item Ball `(25, 21)`:** **`1x Full Heal`** (`Collected Turn 17757` via dry shore `(19..24, 20)`).
     - **Northern Waterfall `(20..22, 5..8)` -> Waterfall Cave `(21, 4)` (`Verified Turns 17762–17764`):** Approach `(21, 9)` from `(21, 10)` (`so you face Up at foam (21, 8) without stepping onto the southbound current on (21, 8)`), climb with `HM06 Waterfall` (`A`) to `(21, 5)`, and step `Up` into **`Waterfall Cave` `(44, 28)`**.
-  - **`Waterfall Cave` (`Verified Turns 17764–17770`):**
+  - **`Waterfall Cave` & Northeast Snowy Mountain Lower Ledges (`Verified Turns 17764–17793`):**
     - Surf north `(44, 28) -> (46, 21)`, disembark onto `(46, 20)` (`small rock (45, 18) has no hidden item`), walk west `(46, 20) -> (40, 20) -> (40, 18) -> (35, 18) -> (35, 16)`, and hop one-way west ledge `(33, 16)` onto `(32..26, 16)`:
-      - **North Cave Exit `(26, 13)`:** Emerges outdoors onto the **Northeast Snowy Mountain `(9, 57)`**!
-      - **Southwest Cave Passage `(21..25, 17..20)`:** Continues deeper underground (`Otto`'s island shortcut network — map after Snowy Mountain Cabin!).
+      - **North Cave Exit `(26, 13)`:** Emerges outdoors onto an enclosed 5-tile ledge **`(7..11, 57)`** on the **Northeast Snowy Mountain**:
+        - `HM08 Rock Climb (8, 58..59)` descends to `(8, 60)` (`south stairs (5, 64) <-> FEN Chunk (5, 2)` dead-end upper bog ledges; east cliff `(9, 60)` blocks access to visible lower eastern mineral corridor `(10, 61) -> (15, 57)` [embedded wall mineral `(15, 56)`] and upper snowy peak stairs `(17..18, 53)`).
+        - **Lower Suspension Bridge `(0..-2, 60..61) <-> NC Chunk (63..43, 60..61)`:** Spans west onto an elevated ridge above `EC/Central` northern grass (`cyan Promethium sparkle at (41, 61) = 64 Promethium`, `Turn 17782`), terminating at a downward **mud slide `(42, 54..53)`** (`cannot be climbed from south on our folding Acro-style Bicycle, Verified Turns 17780 & 17782`; sits directly below an `Apricore` mineral rock `(42, 50)` and **Upper Suspension Bridge `(35..39, 50)`** leading east from `NC Chunk` upper plateau `(23, 21..22)` onto the Northeast Snowy Mountain!).
+      - **Southwest & Southern Cave Passages (`(19..31, 18..35+)`, `Otto`'s Underground Shortcut Network):**
+        - Grey slate floor has zero wild encounters (`encounters only on pale-green mossy patches like (26..30, 15..17), (12..16, 18..19), & (15..22, 25..27)`).
+        - Before hopping one-way west ledge `(18, 18..20)` (`above HM05 Rock Smash boulder (14, 20)`), the corridor loops south via `(22, 18..24)` past **cyan `Promethium` sparkle `(28, 25)` (`98 Promethium`, `Turn 17790`)** to a west fork `(15..22, 25..27)` and a south tunnel `(30, 30..35+)` guarded by **`Teacher Lytu` `(31, 34)`** (`2 Pokémon` Double Battle: `Goostrike Lv79` + `Hirameken Lv81`; mentions her boyfriend quit the mob to join the `"Rose Union"`).
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
   - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
