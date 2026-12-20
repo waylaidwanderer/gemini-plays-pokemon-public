@@ -435,3 +435,11 @@
         4. `Praxe` `Lv80` (`Bug / Steel`, Ability: **`Mold Breaker`**)
       - **Parked Black Sands PMC Truck `(20..22, 5..7)`:** Blocks `y = 6` across `(20..22, 6)`; clear sand passes north around `(23, 6) -> (23, 4) -> (21, 4)` and `(20, 5) -> (19, 5) -> (19, 6)`.
       - **North Front Gate `(16, 7..8)` (`OFF-LIMITS FROM OUTSIDE`, `Saved at (19, 6) Turn 17348`, `Verified Turns 17350–17352`):** Flanked by two Black Sands PMC gatekeepers at `(15, 8)` & `(17, 8)` (`both facing Up`); talking to `(17, 8)` from `(17, 7)` triggers `"HALT!! Stay right where you are, hands in the air! This area is off-limits! Step back slowly and return in the direction you came at once!"` and script-walks Iris 3 tiles north to `(17, 4)` (`confirming Elysium Base cannot currently be entered via the front gate — check underground tunnel access to northeast yard manhole (45, 11) or story progression`).
+      - **Northwest Ledges `(6..8, 0..5)`:** One-way east-facing sand ledges drop down from the elevated Western Coast onto `(9..14, 0..6)` outside `Elysium Base`.
+  - **`Southwest Highland & Western Mountain Pass` (`Southwest Chunk (0..45, 16..63)`, `North Seamless Border of Elysium Base (10..31, 0) <-> (10..31, 63)`, `Verified Turns 17355–17374`):**
+    - **South Highland Ledge `(24..36, 54)`:** One-way south-facing ledge below a lush green highland plateau `(15..38, 35..53)` featuring a bald Old Man / Monk NPC at `(25, 51)` and a mountain spring/pond `(17..18, 41..44)` & `(35, 50)`.
+    - **Winding Western Mountain Canyon Pass (`Verified Turns 17362–17374`):**
+      - Enters at `(21, 55) -> (21, 54) -> (15, 54)` (`white desert flower tufts are walkable`) -> `(15, 53) -> (13, 53) -> (13, 51)`.
+      - **`HM05 Rock Smash` Boulders `(13, 50)` & `(12, 49)`:** Smashing `(13, 50)` (`Turn 17364`) opens `(12, 47) -> (11, 46..39)` (`note (11, 47) is a solid diagonal cliff tile`) -> `(11, 38) -> (12, 38..36) -> (11..6, 36) -> (6, 36..26) -> (1, 26..20)`.
+      - **`Secret Base` Cliff Indent `(10, 35)`:** On the north rock wall above tall desert grass `(6..11, 36..42)`.
+      - **Seamless Border onto `Western Coast Chunk`:** `Southwest Chunk (0, 20..24) <-> Western Coast Chunk (63, 20..24)` (`note orange 3-bloom desert wildflowers at (61, 21), (60, 20), etc. are walkable decorative wildflowers, NOT Berry Trees, Verified Turn 17371`).
