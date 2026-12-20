@@ -433,3 +433,5 @@
         2. `Needeless` `Lv77` (`Steel / Poison`, Ability: **`Sturdy`**, Move: **`Explosion`**)
         3. `Hadjinn` `Lv78` (`Ground / Ghost`, Ability: **`Desert Curse`**, Move: `Earthquake`)
         4. `Praxe` `Lv80` (`Bug / Steel`, Ability: **`Mold Breaker`**)
+      - **Parked Black Sands PMC Truck `(20..22, 5..7)`:** Blocks `y = 6` across `(20..22, 6)`; clear sand passes north around `(23, 6) -> (23, 4) -> (21, 4)` and `(20, 5) -> (19, 5) -> (19, 6)`.
+      - **North Front Gate `(16, 7..8)` (`OFF-LIMITS FROM OUTSIDE`, `Saved at (19, 6) Turn 17348`, `Verified Turns 17350–17352`):** Flanked by two Black Sands PMC gatekeepers at `(15, 8)` & `(17, 8)` (`both facing Up`); talking to `(17, 8)` from `(17, 7)` triggers `"HALT!! Stay right where you are, hands in the air! This area is off-limits! Step back slowly and return in the direction you came at once!"` and script-walks Iris 3 tiles north to `(17, 4)` (`confirming Elysium Base cannot currently be entered via the front gate — check underground tunnel access to northeast yard manhole (45, 11) or story progression`).
