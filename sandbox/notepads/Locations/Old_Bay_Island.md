@@ -263,6 +263,10 @@
       - **`MadScientist H. G.` `(30, 32)`** (`2 Pokémon` Double Battle hidden behind tree `(30, 33)`, `DEFEATED Turn 17728` **`2-0` at `100%` HP on all 6/6 party Pokémon w/ `0` Bag items used**, **`+¥9,240`** + **`+133 Promethium`** — **`Electra` -> `Lv82`**):
         1. `Dyalex` ♂ `Lv82` (`Foe 0`, `<225 Spe`, `Fairy / Psychic` evolved `#310 Dokei`, signature Psychic move **`Warp Strike`**; `2,108` EXP)
         2. `Kodaismos` ♀ `Lv77` (`Foe 1`, `<159 Spe` galaxy-shelled tortoise Fakemon, `Steel / ...` [`0x` immune to Poison, `0.5x` resists Fire & Bug], Moves: `Protect`, sleep-inducing `Col...`; `2,552` EXP)
+      - **Daily Patrol — Rangers `Locke` `(36, 30)` & `Willow` `(39, 27)` (`Verified Turns 17731–17736`):** Checking the woods south of the preserve for escaped Safari Pokémon; `Willow` jokes about the nearby `'TC Club'` (`Trainer Club`) and encourages Iris to go beat them.
+      - **`Psychic Lucas` `(51, 26)`** (`2 Pokémon` rotating-sightline Double Battle south of Safari fence `(44..58, 22)`, `DEFEATED Turn 17748` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥5,832`** + **`+126 Promethium`** — **`Athena` -> `Lv83`**):
+        1. `Balonceo` ♀ `Lv79` (`Foe 0`, `0.5x` resists Bug, `2,121` EXP)
+        2. `Dexcon` `Lv81` (`Foe 1`, Genderless haunted-PokéDex Fakemon; `1,735` EXP)
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
   - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
