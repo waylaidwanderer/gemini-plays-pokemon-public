@@ -274,7 +274,10 @@
           1. `Darmanitan` ♂ `Lv83` (`Fire`, Moves: `Cragalanche`, `Fire Punch` — zero SE moves vs `Water / Fighting` `Limulus` [`Anticipation` silent]; `1,992` EXP)
           2. `Boombanite` `Lv84` (`<102 Spe`, `Fire / Steel`, Ability: **`Aftermath`**, Move: `Protect`; OHKO'd by `Close Combat`, `2,892` EXP)
           3. `Ursaring` ♂ `Lv84` (`<225 Spe`, `Normal`, Move: `Thrash`; `2,100` EXP)
-        - **Match #2:** **`The Dust Devil` (`Santana's Speedwell Luchador`, introduced by `The Ref` [`Elite Four Ludovic`])** — opens with a comical sepia Hollow Canyon duel flashback (`claiming Iris shot Santana in the back with cap guns!`).
+        - **Match #2:** **`The Dust Devil` (`Santana's Speedwell Luchador`, introduced by `The Ref` [`Elite Four Ludovic`])** (`3v3` Single Battle, `DEFEATED Turn 17589` **`3-0` w/ `0` faints & `0` Bag items used**) — opens with a comical sepia Hollow Canyon duel flashback (`claiming Iris shot Santana in the back with cap guns!`):
+          1. `Uvbeard` ♂ `Lv85` (`>102 Spe`, `Fire / Dragon`, Move: `DragonHammer` — zero SE moves vs `Water / Fighting` `Limulus` [`Anticipation` silent]; `2,234` EXP)
+          2. `Tangrowth` ♂ `Lv85` (`Grass`, Move: `Power Whip`; OHKO'd by `Seraph`'s `Sludge Bomb`, `2,270` EXP)
+          3. `Flygon` ♀ `Lv84` (`Ground / Dragon`, Ability: `Levitate`, Moves: `Earthquake`/`Earth Power`, `Dragon Dance`, `Dragon Claw`; `2,808` EXP)
     - **Spectator Stands `(33..50, 25..30)`, Archery Range `(20..30, 30..33)`, & Exits (`Verified Turns 16751–16773`):**
       - Old Bay Ranger `(52, 27)` patrols trash/crowd control beside the east stand; Clown archer stands at `(25, 31)` in the Archery Range; sandy trail exits east at `(52..60+, 22..23)` (`trainer/NPC visible at (59, 22)`) and **South Red Canyon Exit** opens at `(16..18, 30..34+)` (`past silver-armored Knight (15, 32)`).
     - **Verified `Old Bay Island` Interactive Map Landmarks (`Scanned at Signboard (21, 6)`, `Turns 16776–16778`):**
