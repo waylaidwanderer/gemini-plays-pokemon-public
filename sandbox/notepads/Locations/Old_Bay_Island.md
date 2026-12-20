@@ -252,8 +252,11 @@
       - **Safari Game Entry Clerk `(8, 2)`:** `"One standard entry is just ¥10,000. Would you like to play our Safari Game?"` (`leads through back doorway (7..8, 1)`).
       - **Nature Reserve Gift Shop `(12, 2)`:** Sells **`Sport Ball` (`¥800`)**, `Repel` (`¥350`), `Fresh Water` (`¥500`), and `Casteliacone` (`¥700`).
       - **Lobby Lore (`(15, 9)`, `(4, 8)`, `(11, 7)`):** Ten years ago, the private operator (heavily subsidized by the `Stewardship Party`) shipped in exotic species from all around Athanto and dumped mountains of `PokéBlocks` inside the fence, displacing native Old Bay wildlife.
-  - **South Cliff Walkway `(21..23, 55..63)` (`Verified Turns 16729–16731`):**
-    - Two `HM01 Cut` trees sit northeast of the walkway at `(25, 53)` & `(26, 52)`.
+  - **South Cliff Walkway `(21..23, 55..63)` & `Trainer Club` `(38..46, 41..46)` (`Verified Turns 16729–16731, 17690–17700`):**
+    - Four `HM01 Cut` trees guard the eastern forest trail at `(25, 53)`, `(26, 52)`, `(29, 53)`, & `(30, 52)`; cutting **`(29, 53)`** from `(28, 53)` opens a zero-grass lane `(29, 53..50) -> (30..37, 49)` (`followed by just 3 tall-grass steps (38..40, 49) -> (40, 48) onto (40, 47)`) directly into the **`Trainer Club`** clearing!
+    - **`Trainer Club` `(41, 41)` (`Signpost (39, 43)`: `"- Trainer Club - Where Old Bay Island's toughest Trainers gather!"`):**
+      - **Locked Door Note `(41, 41)` (`Verified Turn 17700`):** `"There's a note on the door. -> 'Out hunting for beetles, will be back soon! - K.'"` (`search for "K." hunting beetles in the surrounding Old Bay woods / Old Bay Nature Reserve Safari Zone!`).
+      - **Gardener `(44, 43)` & `4x Leppa Berry` Orchard (`Verified Turns 17695–17698`):** Warns `"See these Leppa Berries? They grow them here for a reason! You'll never make it through the Trainer Club without a couple of these!"` Walkable aisle `y = 44` runs between top trees `(45, 43)` & `(46, 43)` and bottom trees `(45, 45)` & `(46, 45)` (`all 4 harvested on Turn 17698 for +8x Leppa Berry`).
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
   - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
