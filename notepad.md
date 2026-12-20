@@ -1290,9 +1290,10 @@
           1. `Uvbeard` ♂ `Lv85` (`>102 Spe`, `Fire / Dragon`, Move: `DragonHammer` — zero SE moves vs `Water / Fighting` `Limulus` [`Anticipation` silent]; `2,234` EXP)
           2. `Tangrowth` ♂ `Lv85` (`Grass`, Move: `Power Whip`; OHKO'd by `Seraph`'s `Sludge Bomb`, `2,270` EXP)
           3. `Flygon` ♀ `Lv84` (`Ground / Dragon`, Ability: `Levitate`, Moves: `Earthquake`/`Earth Power`, `Dragon Dance`, `Dragon Claw`; `2,808` EXP)
-        - **Match #3:** **`The Professor` (`Gym Leader Piper` in swirly glasses)** (`3v3` Single Battle) — opens with a comical sepia Charnushka Control Room flashback (`claiming silent Iris locked her inside the room after taking her Badge!`):
+        - **Match #3:** **`The Professor` (`Gym Leader Piper` in swirly glasses)** (`3v3` Single Battle, `DEFEATED Turn 17623`) — opens with a comical sepia Charnushka Control Room flashback (`claiming silent Iris locked her inside the room after taking her Badge!`):
           1. `Jolet` ♀ `Lv84` (`>140 Spe`, `Electric`, Move: `Endeavor`; `1,860` EXP)
-          2. `Raitora` ♀ `Lv85` (`Electric`)
+          2. `Raitora` ♀ `Lv85` (`>140 Spe` & `<225 Spe`, `Electric`, Moves: `Body Slam`, `Wild Charge`, `Iron Tail`; `2,173` EXP)
+          3. `Neurtilus` ♀ `Lv84` (`<113 Spe`, `Electric / Ground`, Ability: `Levitate`, Move: `Head Smash`; `1,992` EXP)
     - **Spectator Stands `(33..50, 25..30)`, Archery Range `(20..30, 30..33)`, & Exits (`Verified Turns 16751–16773`):**
       - Old Bay Ranger `(52, 27)` patrols trash/crowd control beside the east stand; Clown archer stands at `(25, 31)` in the Archery Range; sandy trail exits east at `(52..60+, 22..23)` (`trainer/NPC visible at (59, 22)`) and **South Red Canyon Exit** opens at `(16..18, 30..34+)` (`past silver-armored Knight (15, 32)`).
     - **Verified `Old Bay Island` Interactive Map Landmarks (`Scanned at Signboard (21, 6)`, `Turns 16776–16778`):**
