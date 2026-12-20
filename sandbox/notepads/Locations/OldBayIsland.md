@@ -15,6 +15,7 @@
   - Willow & Locke are the **Operations Directors for Old Bay Island** — **re-registered Ranger Willow & registered Ranger Locke in PokéNav**, unlocking **Ranger HQ Dispatch `(5, 17)`** to check their daily field locations!
   - Received Key Item **`P-Sieve`**: mines glowing cyan **Promethium** deposits straight out of the ground AND automatically accumulates Promethium kicked into the air during battles. Exchange Promethium for cash at the **Ranger HQ East Lab Terminal `(18, 9)`**.
   - **Main Post-Game Investigation Lead — `Port Ginseng`:** Willow & Locke detected **abnormally high soil concentrations of Promethium in the ricefields around `Port Ginseng`** — someone is bringing mountains of Promethium into Port Ginseng! (Connects directly to Chinatown syndicate boss **`Itamifuji`** & **`Lucy`** shipping cargo out of Port Ginseng and **Wei Wuji** bragging about Port Ginseng's `+447%` import/export boom!).
+  - **Elite Four `Zariza` Charity Event Lead (PokéNav Call, T21954–T21955):** Zariza invited Champion Astra to a **charity event at the Festival Grounds on Old Bay Island** to raise money!
 - **Super-Pokémon:** Like `Gallagore` in Fort Elderflower, aura-empowered Super-Pokémon appear across Old Bay Island's grass, water, and caves; breaking their aura in battle reverts them to normal.
 - **Wild Pokémon:** Normal grass wilds spotted so far: `Magneton Lv. 61` (Hidden Abilities are much more common on Old Bay Island).
 
