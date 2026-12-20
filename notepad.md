@@ -972,13 +972,18 @@
     - **`Qiu`:** Gave Astra a stack of **NPP posters** (story flag) to plaster over **OBR posters** in the immigrant blocks (Chinatown) while leaving **SP posters** alone.
     - **Printing Press Guy `(0, 4)`:** Asks for **paper** if Astra finds any.
     - **`Hu` `(6, 2)`:** Does audio-video work for the NPP; says to let him know if Astra gets any jobs for him.
-    - **`ARCADE!` `(73, 38)`** next door east.
+    - **`ARCADE!` `(73, 38)`** next door east (Game Corner with 4 coin/prize clerks).
   - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
-- **Southern Boulevard, Capitol Plaza & Waterfront (`y=36..73`):**
+  - **OBR Posters Spotted (for Qiu's NPP Task):** `(69, 26)` (North Chinatown), `(84, 38)` (Far-East Chinatown), `(68, 61)` (Southern Blvd); West Chinatown (`x<53, y=40`) still to check.
+- **Southern Boulevard, Capitol Plaza, Ranger/SP HQ & South Gatehouse (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
   - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
-  - **Southern Boulevard (`y=63..64`):** Dead-ends east `(82, 63)` by **SE Apartment Tower `(81, 61)`**; glass tower with green **`SP` posters** at **`(63, 61)`**; **Southern Fountain Park (`x=50..58, y=54..61`)**; **Grand Palm Promenade (`x=41..46`)** south to `y=72`.
-- **Unexplored Leads:** Enter **Qiu's Independent Newspaper HQ `(68, 38)`**, inspect **`(63, 61)` (`SP` poster tower)**, **`ARCADE!` `(73, 38)`**, **`互联网` Internet Café `(80, 49)`**, street west of `(53, 38)`, and SW waterfront (`x<45, y=60..72`) to find **Ranger Willow**, **Port Ginseng** (SE coast), and **Old Bay Island Nature Reserve**!
+  - **New Old Bay Post Office `(40, 48)`:** East of Capitol Plaza along `y=50`; mail clerk & parcel conveyors.
+  - **New Old Bay Department Store `(46..47, 48)`:** Multi-floor department store next to Post Office (check for paper/TMs/items!).
+  - **Pokémon Ranger / Steward Party (SP) HQ `(54, 53)`:** Grand cream/brick building with red crest directly north of Southern Fountain Park (`x=50..58, y=55..61`); **Forrest Marshall** sits in Head Office at `(6, 6)` + unexplored east wing corridor `(13..15, 18..19)`.
+  - **Southern Boulevard (`y=63..64`):** Dead-ends east `(82, 63)` by **SE Apartment Tower `(81, 61)`**; **Southern Boulevard Apartment Tower `(62, 61)`**; **Grand Palm Promenade (`x=41..46`)** runs south to the **South Gatehouse `(41..46, 72)`**.
+  - **South Gatehouse `(41..46, 72)` -> `Old Bay Island (44, 5)`:** Leads south into the huge **`Old Bay Island`** wilderness hills (Super-Pokémon in grass/water/caves!). Region Map shows: **`Old Bay Island`** (central/south), **`Port Ginseng`** & **`Port Ginseng Docks`** (SE coast), **`Old Bay Coast`**, and **`Route 30`** (west sea link to Mandrake City).
+- **Unexplored Leads:** Talk to **Forrest Marshall `(6, 6)`** & check **Ranger/SP HQ east wing `(13..15, 18..19)`** (for **Ranger Willow**!), check **New Old Bay Department Store `(46..47, 48)`** & **Post Office `(40, 48)`**, paste Qiu's **NPP posters** over OBR posters, explore **`Old Bay Island`** wilderness, and reach **`Port Ginseng`** (Itamifuji/Lucy)!
 
 
 <hr>
