@@ -426,3 +426,10 @@
         1. `Boombanite` `Lv78` (`Foe 0`, `<135 Spe`, `Fire / Steel`, Move: `Flamethrower`; `2,685` EXP)
         2. `Ferrothorn` ♂ `Lv79` (`Foe 1`, `Grass / Steel`, OHKO'd Turn 1 by `Fiery Dance`)
         3. `Ursaring` ♂ `Lv77` (`<159 Spe`, `Normal`, KO'd before moving by `Fiery Dance` + `Pollen Puff`; `1,925` EXP)
+    - **North Barbed-Wire Perimeter Fence `(23..48, 7..8)` (`Verified Turns 17315–17333`):**
+      - **`Secret Base` Cliff Indent `(41, 3)`:** Located on the north rock wall outside the perimeter fence.
+      - **`Mercenary Guard` #3 `(27, 5)`** (`4 Pokémon` Double Battle guarding the approach to parked truck `(20..22, 5..7)`, `DEFEATED Turn 17333` w/ **`0` Bag items used**, **`+¥5,120`** + **`290 Promethium`** — `Limulus` -> `Lv82`):
+        1. `Scolipede` `Lv79` (`Bug / Poison`)
+        2. `Needeless` `Lv77` (`Steel / Poison`, Ability: **`Sturdy`**, Move: **`Explosion`**)
+        3. `Hadjinn` `Lv78` (`Ground / Ghost`, Ability: **`Desert Curse`**, Move: `Earthquake`)
+        4. `Praxe` `Lv80` (`Bug / Steel`, Ability: **`Mold Breaker`**)
