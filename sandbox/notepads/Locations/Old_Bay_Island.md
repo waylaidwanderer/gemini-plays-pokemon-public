@@ -258,6 +258,11 @@
     - **`Trainer Club` `(41, 41)` (`Signpost (39, 43)`: `"- Trainer Club - Where Old Bay Island's toughest Trainers gather!"`):**
       - **Locked Door Note `(41, 41)` (`Verified Turn 17700`):** `"There's a note on the door. -> 'Out hunting for beetles, will be back soon! - K.'"` (`search for "K." hunting beetles in the surrounding Old Bay woods / Old Bay Nature Reserve Safari Zone!`).
       - **Gardener `(44, 43)` & `4x Leppa Berry` Orchard (`Verified Turns 17695–17698`):** Warns `"See these Leppa Berries? They grow them here for a reason! You'll never make it through the Trainer Club without a couple of these!"` Walkable aisle `y = 44` runs between top trees `(45, 43)` & `(46, 43)` and bottom trees `(45, 45)` & `(46, 45)` (`all 4 harvested on Turn 17698 for +8x Leppa Berry`).
+    - **Northern Beetle-Hunting Woods Behind `Trainer Club` `(27..43, 25..49)` (`Verified Turns 17702–17730`):**
+      - **Item Ball `(29, 41)`:** **`1x Rocky Helmet`** (`2nd copy! Collected Turn 17713`; standalone round bush `(28, 46)` has no hidden item).
+      - **`MadScientist H. G.` `(30, 32)`** (`2 Pokémon` Double Battle hidden behind tree `(30, 33)`, `DEFEATED Turn 17728` **`2-0` at `100%` HP on all 6/6 party Pokémon w/ `0` Bag items used**, **`+¥9,240`** + **`+133 Promethium`** — **`Electra` -> `Lv82`**):
+        1. `Dyalex` ♂ `Lv82` (`Foe 0`, `<225 Spe`, `Fairy / Psychic` evolved `#310 Dokei`, signature Psychic move **`Warp Strike`**; `2,108` EXP)
+        2. `Kodaismos` ♀ `Lv77` (`Foe 1`, `<159 Spe` galaxy-shelled tortoise Fakemon, `Steel / ...` [`0x` immune to Poison, `0.5x` resists Fire & Bug], Moves: `Protect`, sleep-inducing `Col...`; `2,552` EXP)
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
   - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
