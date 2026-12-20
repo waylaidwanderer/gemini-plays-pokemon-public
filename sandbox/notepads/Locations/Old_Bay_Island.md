@@ -295,9 +295,9 @@
     - **`Pro Wrestler The World` `(57, 51)`** (`2 Pokémon` rotating-sightline Double Battle w/ 5-tile sightline to `(57, 56)`, `DEFEATED Turn 17488` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,792`** + **`127 Promethium`**):
       1. `Whiplace` ♂ `Lv80` (`Foe 0`, `<223 Spe` cottonweed Fakemon, `Grass / ...`, OHKO'd Turn 1 by `Fiery Dance`; `1,885` EXP)
       2. `Warwolf` ♂ `Lv79` (`Foe 1`, `<159 Spe` white werewolf Fakemon, `Ice / ...`; `2,494` EXP)
-    - **`Kindler Fier` `(23, 26)`** (`2 Pokémon` Double Battle w/ north sightline to `(23, 22)`, `Battled Turns 17496–17500+`):
-      1. `Explobra` ♂ `Lv78` (`Foe 0`, `Fire / Poison`, Move: `Fiery Dance`)
-      2. `Reifgeißer` ♂ `Lv82` (`Foe 1`, **`Fire / Dragon` evolved form of `Süßchen`**!, Move: `Outrage`)
+    - **`Kindler Fier` `(23, 26)`** (`2 Pokémon` Double Battle w/ Harsh Sunlight & north sightline to `(23, 22)`, `DEFEATED Turn 17511` **`2-0` w/ `0` faints & `1x Hyper Potion`**, **`+¥3,280`** + **`135 Promethium`**):
+      1. `Explobra` ♂ `Lv78` (`Foe 0`, `Fire / Poison`, Move: `Fiery Dance`; `2,674` EXP)
+      2. `Reifgeißer` ♂ `Lv82` (`Foe 1`, **`Fire / Dragon` evolved form of `Süßchen`**!, Move: `Outrage`; `2,460` EXP)
 - **`Ginseng Rice Fields` (`East Coast North Chunk`, `West Seamless Border: FES Chunk (63, 54) <-> Rice Fields Chunk (0, 54)`, `Entered Turn 16839`):**
   - **Mechanic — Walkable Shallow Flooded Rice Paddies (`Verified Turns 16843–16844`):** Flooded rice paddies (`blue shallow water + green shoots, including their low brown mud rims`) are ankle-deep water walkable directly on foot (`splashing around Iris's boots`); only cliff ledges and trees block traversal.
   - **3-Tree Berry Patch `(4..6, 46)` (`Harvested Turn 16841`):** `(5, 46)` = `1x Haban Berry`, `(6, 46)` = `2x Mago Berry` (`+ (4, 46)`).
