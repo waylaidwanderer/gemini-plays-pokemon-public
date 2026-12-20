@@ -24,7 +24,11 @@
     - **Qiu:** Independent newspaper reporter slips Astra a note (story flag, not a Bag Key Item), invites Astra to their HQ, and gives password **`"xinwén ziyou"`**.
     - **Interior Back Room `(8..9, 2)`:** Champion-only curtained room; NPCs debate whether **Super-Pokémon just outside the city limits** are "controlled opposition."
   - **East Pagoda Archway (`x=78..82, y=22..23`):** Leads north to `y=17` (dead-ends `(87, 17)`), **East Apartment Tower `(78, 16)`**.
-  - **Central Chinatown (`y=38..41`):** **New Old Bay Greengrocers `(63, 38)`** (Pinch berries `₽500`, Honey `₽100`), **Qiu's Independent Newspaper HQ `(68, 38)`** (dark gray door flanked by red posters — password `"xinwén ziyou"`), **`ARCADE!` `(73, 38)`**.
+  - **Central Chinatown (`y=38..41`):** **New Old Bay Greengrocers `(63, 38)`** (Pinch berries `₽500`, Honey `₽100`), **New People's Party (NPP) HQ `(68, 38)`** (dark gray door flanked by red posters; unlocked via Qiu's password `"xinwén ziyou"`):
+    - **`Qiu`:** Gave Astra a stack of **NPP posters** (story flag) to plaster over **OBR posters** in the immigrant blocks (Chinatown) while leaving **SP posters** alone.
+    - **Printing Press Guy `(0, 4)`:** Asks for **paper** if Astra finds any.
+    - **`Hu` `(6, 2)`:** Does audio-video work for the NPP; says to let him know if Astra gets any jobs for him.
+    - **`ARCADE!` `(73, 38)`** next door east.
   - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
 - **Southern Boulevard, Capitol Plaza & Waterfront (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
