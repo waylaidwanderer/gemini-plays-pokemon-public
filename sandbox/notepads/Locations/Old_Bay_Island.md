@@ -181,8 +181,9 @@
 - **Old Bay Wilderness North-Central Chunk (`West Seamless Border: NW Chunk (63, y) <-> NC Chunk (0, y)`, `Entered Turn 16487`):**
   - Note: `latest_grid.png` labels beyond `x = 63` wrap seamlessly onto `NC Chunk x = x_grid - 64` (`so the Rock Climb cliff handholds seen 5 tiles east of NW (62, 10) sit at NC Chunk (3, 14)`).
   - **`P-Sieve` Post-Battle Banner (`Verified Turn 16502`):** Every battle on Old Bay Island appends an extra `"The P-Sieve collected <N> Promethium!"` dialogue box at the end of battle (`87 Promethium` vs `Lv62 Sunflora`); after catching/nicknaming a Pokémon when your party is full, this banner renders on the Naming Screen overlay where `B` is ignored, so dismiss it with **`A`** (`["A", "sleep 2500"]`).
-  - **Wild Encounters (`Tall Grass (0..14+, 9..13)`):**
+  - **Wild Encounters (`Tall Grass (0..14+, 9..13)` & `(19..24, 41..47)`):**
     - **`#014 Sunflora`** (`Lv62`, `Grass / Psychic`, `7'10"`, Ability: **`Flower Veil`** [immune to non-volatile status & stat drops!], split evolution of `#012 Kernut`; caught & nicknamed **`Helios`** on `Turns 16487–16502`, PokéDex `#97`).
+    - **`#228 Heracross`** (`Lv68`, `Bug / Fighting`, `4'11"`, `119.0 lbs.`, Move: `Megahorn`; caught & nicknamed **`Hippolyta`** at `(22, 44)` on `Turns 17860–17868`, **PokéDex `#100`**!).
   - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511, 17831–17854`):**
     - Sandy road `(0..30, 11)` hits the eastern mountain wall at `(30, 11)` and curves south (`(30, 11..25) -> (26, 25..39) -> (18..24, 38..51)`):
       - **Lower Western Valley (`via white diagonal / stairs descending west at (24, 21) -> (20, 23)`, `Verified Turns 17846–17854`):**
@@ -194,7 +195,12 @@
       - **Eastern Clearing `(33..46, 19..37)` (`Verified Turns 17832–17845`):**
         - **`Bunny Carrie` `(38, 24..27)`** (`6 Pokémon` patrolling Double Battle, `"SPECIAL ATTACK: BUNNYSTORM!"`, `DEFEATED Turn 17845` **`6-0` w/ `0` Bag items used**, **`+¥4,536`** + **`+241 Promethium`** — **`Demeter` -> `Lv82`**): `6x Gloslug` (`Lv76 ♂`, `Lv77 ♀` [`Power Whip`], `Lv78 ♂`, `Lv79 ♀`, `Lv80 ♂`, `Lv81 ♂`).
         - **Flower-Ring Apricorn Tree `(43, 32)`:** **`1x Blk. Apricorn`** (`Collected Turn 17834`); south edge `(37..46, 37)` abuts a raised cliff plateau holding a blue-roofed building at `(48..51, 41)`.
-      - Diagonal `/` stairs at `(25, 49..51)` connect the middle road `(18..24, 38..51)` with the eastern tier.
+      - **Eastern `Old Bay Fertilizer Co.` Ascent (`via white diagonal / stairs climbing east at (23, 51) -> (26, 49)`, `Verified Turns 17857–17877`):**
+        - **Item Ball `(29, 39)` (`middle road east nook`):** **`1x Max Revive`** (`Collected Turn 17858`).
+        - **Item Ball `(29, 48)` (`top of white / stairs`):** **`1x Elixir`** (`Collected Turn 17871`).
+        - **Tall-Grass `HM04 Strength` Boulder Maze `(32..36, 48..51)` (`Solved Turn 17874`):** Half-buried round brown mounds in the grass are `HM04 Strength` boulders! 4-push Eastbound solution from `(32, 50)`: activate `Strength` (`A`) facing `(33, 50)`, push `(33, 50) -> (34, 50)` (`step onto (33, 50)`), step `Up` to `(33, 49)`, and push `(34, 49)` `Right` x3 (`-> (37, 49)`, landing on `(36, 49)`), opening `(36, 50) -> (39, 50)`.
+        - **Item Ball `(33, 54)` (`south of Strength maze via (37, 50..53) -> (34, 53..54)`):** **`1x Misty Seed`** (`Collected Turn 17874`).
+        - **Upper White `\` Staircase `(42, 48) -> (45, 49)` -> `Old Bay Fertilizer Co.` `(50, 46)` (`Saved at (50, 47) Turn 17878`):** Features **Stewards Party Map Signboard `(47, 47)`**, **Signpost `(48, 48)` (`"Old Bay Fertilizer Co."`)**, and weathered factory entrance `(50, 46)` (`linked to the Chinatown scientists' industrial runoff / Super-Pokémon investigation!`).
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
