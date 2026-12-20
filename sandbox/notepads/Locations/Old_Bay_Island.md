@@ -270,7 +270,10 @@
       - Blonde attendant `(52, 18)` guards the exterior (`"This is the production trailer, where we do makeup and costumes and props... Of course, if you work with us, then head inside and clock in."`).
       - Stepping onto interior tile `(4, 2)` (`note: (3, 2) is a solid wardrobe`) triggers **`Zariza` `(1, 3)`**: `"This is going to be a pretty lengthy affair, and if you mess up, we'll have to start the show over, all the way from the beginning... Are you ready?"` (`Yes / No`; `No` steps Iris back to `(5, 2)`).
       - Saying **`Yes`** seats Iris on couch `(2, 3)` while Athanto's Gym Leaders/notables rehearse a pro-wrestling storyline casting Champion Iris as the heel (in a Tiger Luchadora costume!) on the Northern Concert Stage wrestling ring, using **3-Pokémon (`First / Second / Third`) Frontier-style team selection**:
-        - **Match #1:** **`The Foundation` (`Gym Leader Bastion`)** — opens with a comical sepia Catsear Gym flashback before challenging Iris (`"FOUNDATION BUSTER, GO!!"`).
+        - **Match #1:** **`The Foundation` (`Gym Leader Bastion`)** (`3v3` Single Battle, Battle Bag allowed, `DEFEATED Turn 17560` **`3-0` w/ `0` faints & `0` Bag items used** — `Seraph` -> `Lv83`) — opens with a comical sepia Catsear Gym flashback before challenging Iris (`"FOUNDATION BUSTER, GO!!"`):
+          1. `Darmanitan` ♂ `Lv83` (`Fire`, Moves: `Cragalanche`, `Fire Punch` — zero SE moves vs `Water / Fighting` `Limulus` [`Anticipation` silent]; `1,992` EXP)
+          2. `Boombanite` `Lv84` (`<102 Spe`, `Fire / Steel`, Ability: **`Aftermath`**, Move: `Protect`; OHKO'd by `Close Combat`, `2,892` EXP)
+          3. `Ursaring` ♂ `Lv84` (`<225 Spe`, `Normal`, Move: `Thrash`; `2,100` EXP)
     - **Spectator Stands `(33..50, 25..30)`, Archery Range `(20..30, 30..33)`, & Exits (`Verified Turns 16751–16773`):**
       - Old Bay Ranger `(52, 27)` patrols trash/crowd control beside the east stand; Clown archer stands at `(25, 31)` in the Archery Range; sandy trail exits east at `(52..60+, 22..23)` (`trainer/NPC visible at (59, 22)`) and **South Red Canyon Exit** opens at `(16..18, 30..34+)` (`past silver-armored Knight (15, 32)`).
     - **Verified `Old Bay Island` Interactive Map Landmarks (`Scanned at Signboard (21, 6)`, `Turns 16776–16778`):**
