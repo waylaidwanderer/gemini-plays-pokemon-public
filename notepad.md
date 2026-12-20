@@ -1221,6 +1221,13 @@
             - **`Sailor Bole` `(15, 32)`** (`2 Pokémon` Double Battle in 1F West Wing facing `Right`, `DEFEATED Turn 17925` w/ **`0` Bag items used**, **`+¥3,936`** + **`+143 Promethium`**):
               1. `Skarmory` ♀ `Lv82` (`Foe 1` [Left sprite], `Steel / Flying`, Ability: **`Sturdy`**, Move: `Brave Bird`; `1,909` EXP)
               2. `Minneraph` ♂ `Lv78` (`Foe 0` [Right sprite], `<161 Spe` winged mineral-seraph Fakemon, `Flying / Rock` or `Flying / Ghost` [`0.5x` resists `Sludge Bomb`, `2x` weak to `Thunder`]; `2,295` EXP)
+          - **Southwest Furnace Lab & Elevated West Pipe (`Verified Turns 17935–17957`):**
+            - Walk south around pallet crates `(16, 36) -> (16, 37) -> (12, 37) -> (12, 36) -> (7, 36)` (`passing underneath vertical pipe x = 8 at y = 36; note horizontal T-pipe (5..8, 37) is solid`) to intact metal staircase **`(2, 35) -> (2, 31)`**.
+            - **Upper-West Union Posters `(6, 27)` & `(9, 27)`:** `"(There's a couple moldy posters ripped apart. You can hardly make out what they say.) -> Let's make one big island-wide union for Old Bay! Vote Working People's Party."`
+            - **Elevated Silver Pipe `(11, 29) -> (15, 29) -> (15, 18) -> (15, 16)`:** Steps east through wall opening `(12, 29)` and rides the overhead pipe straight north onto the Upper Northern Lab `(15, 16)`:
+              - **`Ace Trainer Figra` `(17, 16)`** (`2 Pokémon` starter-theme Double Battle facing `Left` [`"I hate Water-types!"`], `DEFEATED Turn 17957` w/ **`0` Bag items used**, **`+¥7,584`** + **`+141 Promethium`**):
+                1. `Punxearth` ♂ `Lv80` (`Foe 0` [Right sprite], `<225 Spe`, `Grass / Ground` final evolution of `Marmroot`, Move: `Wood Hammer`; `2,742` EXP)
+                2. `Explobra` ♂ `Lv79` (`Foe 1` [Left sprite], `<225 Spe`, `Fire / Poison`, Moves: `Fiery Dance`, `Coil`, `Grand Finale`; `2,708` EXP)
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
