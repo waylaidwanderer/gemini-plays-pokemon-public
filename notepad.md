@@ -1279,6 +1279,15 @@
       - **`Psychic Lucas` `(51, 26)`** (`2 Pokémon` rotating-sightline Double Battle south of Safari fence `(44..58, 22)`, `DEFEATED Turn 17748` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥5,832`** + **`+126 Promethium`** — **`Athena` -> `Lv83`**):
         1. `Balonceo` ♀ `Lv79` (`Foe 0`, `0.5x` resists Bug, `2,121` EXP)
         2. `Dexcon` `Lv81` (`Foe 1`, Genderless haunted-PokéDex Fakemon; `1,735` EXP)
+- **Old Bay Wilderness Far-East North (`FEN`) Bog Lake, Waterfall Cave, & Northeast Snowy Mountain (`West Seamless Border: EC Chunk (63, 25) <-> FEN Chunk (0, 28)`, `Entered Turn 17751`):**
+  - **Bog Lake `(10..30+, 9..34)` (`Verified Turns 17751–17763`):**
+    - Descends rainy `\` stairs `(5, 27)..(9, 29)` to western shore `(10, 30)` (`wild Surf encounters: Poliwag Lv39–56`; blue water-lily mushrooms like `(11, 28)` are Surfable water tiles; round cliff bush `(9, 20)` has no hidden item).
+    - **Central Bog Island Item Ball `(25, 21)`:** **`1x Full Heal`** (`Collected Turn 17757` via dry shore `(19..24, 20)`).
+    - **Northern Waterfall `(20..22, 5..8)` -> Waterfall Cave `(21, 4)` (`Verified Turns 17762–17764`):** Approach `(21, 9)` from `(21, 10)` (`so you face Up at foam (21, 8) without stepping onto the southbound current on (21, 8)`), climb with `HM06 Waterfall` (`A`) to `(21, 5)`, and step `Up` into **`Waterfall Cave` `(44, 28)`**.
+  - **`Waterfall Cave` (`Verified Turns 17764–17770`):**
+    - Surf north `(44, 28) -> (46, 21)`, disembark onto `(46, 20)` (`small rock (45, 18) has no hidden item`), walk west `(46, 20) -> (40, 20) -> (40, 18) -> (35, 18) -> (35, 16)`, and hop one-way west ledge `(33, 16)` onto `(32..26, 16)`:
+      - **North Cave Exit `(26, 13)`:** Emerges outdoors onto the **Northeast Snowy Mountain `(9, 57)`**!
+      - **Southwest Cave Passage `(21..25, 17..20)`:** Continues deeper underground (`Otto`'s island shortcut network — map after Snowy Mountain Cabin!).
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
   - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
