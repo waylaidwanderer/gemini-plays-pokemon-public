@@ -1108,6 +1108,7 @@
   - **Main Post-Game Investigation Lead — `Port Ginseng`:** Willow & Locke detected **abnormally high soil concentrations of Promethium in the ricefields around `Port Ginseng`** — someone is bringing mountains of Promethium into Port Ginseng! (Connects directly to Chinatown syndicate boss **`Itamifuji`** & **`Lucy`** shipping cargo out of Port Ginseng and **Wei Wuji** bragging about Port Ginseng's `+447%` import/export boom!).
   - **Elite Four `Zariza` Charity Event Lead (PokéNav Call, T21954–T21955):** Zariza invited Champion Astra to a **charity event at the Festival Grounds on Old Bay Island** to raise money!
   - **`César` Desert Caravan Call (PokéNav Call, T22039–T22041):** César ("your guy in the desert") called mentioning *"Viva la Unión Rosa"* and saying he's still hanging around the **old caravan on Route 9** — let him know if we come by!
+  - **`Captain Stanley` Call (PokéNav Call, T22063–T22065):** Gym Leader Stanley called from **the hills on Route 12** (docked at Mandrake); rumors around the docks say something's up with Old Bay Island across from Mandrake; invited Astra to drop by Route 12 sometime.
 - **Super-Pokémon:** Like `Gallagore` in Fort Elderflower, aura-empowered Super-Pokémon appear across Old Bay Island's grass, water, and caves; breaking their aura in battle reverts them to normal.
 - **Wild Pokémon:** Normal grass wilds spotted so far: `Magneton Lv. 61` (Hidden Abilities are much more common on Old Bay Island).
 
@@ -1125,6 +1126,14 @@
 - **Chunk 3 (East `Old Bay Wilderness`):** `(1..2, 53..55)` horizontal `HM08 Rock Climb` wall onto eastern sandy road -> south gorge `(5, 64)` seamless link to Chunk 4 `(5, 0)`. *(Note: field `Rock Climb` and `Cut` activate immediately on `A` without Yes/No prompts!)*
 - **Chunk 4 (SE `Old Bay Island` — Terraced Ricefields approaching `Port Ginseng`):** Southbound ravine -> sandy trail `(3..5, 29..45)` beside elevated **terraced ricefields** (`(10..11+, 27..45+)` with ocean visible NE at `(11, 25)`!) -> `(19, 53)` ground **`Hyper Potion`** collected -> `(20, 50)` `Cut` bush -> eastbound road `(21..37, 46..51)` -> `(46, 45)` (`Wild Ditto Lv. 38`) -> `(49, 45)` (Zariza PokéNav call) -> north corridor `(59, 42) -> (62, 35)` (Scientist at `(57, 34)` facing Right) -> seamless east border `(64, 45)` to Far-SE Chunk `(0, 45)`.
 - **Chunk 5 (Far-SE `Old Bay Island`):** `(0, 49)` **`Miracle Seed`** collected; **`(4, 47)` Patrolling `Channeler Norn` DEFEATED** (T21982–T22010, Lv. 77–80 Doubles: `Pocozuna Lv. 80` [Thunder], `Ectokite Lv. 78` [Hurricane, Water-type `Cloudburst`], `Baskoil Lv. 77` [Ice Beam, Zap Cannon], `Dyalex Lv. 79` [Psychic/Fairy, `Warp Strike`]; `0/4` battle items used, `+₽4,424` + `₽385` Copper Slash -> wallet `₽14,509`, **`P-Sieve` collected `255 Promethium`**, `Vulcan -> Lv. 77`, `Orpheus -> Lv. 77`!). Revived Vulcan & Electra and healed Ares (`Revive x3`, `Max Potion x6`, `Full Restore x3` remaining). Collected **`Ylw. Apricorn`** at `(9, 52)` (T22026); wooden stairs `(9..10, 45)` up to `Strength` boulders `(8, 43)`/`(11, 42)` left unexplored for later; followed eastbound trail `y=47..48` to wide southbound sandy highway `(24, 61)` -> crossed south border `(24, 64)` into **`Festival Grounds` chunk `(24, 0)`** (`(21, 6)` Stewards Party interactive wilderness map board!).
+- **Chunk 6 (`Festival Grounds`, Central `Old Bay Island`):**
+  - **North Archway Entrance:** `(23..25, 9..15)` under white festival banner (`(21, 6)` interactive Stewards Party OBI map board).
+  - **4 North Market Booths (stand on wooden mat at `y=18` facing Up; note exiting Buy menu takes `B, sleep 1600` to fade back to Buy/Sell/Quit):**
+    1. `(15, 17)` EV **Power Items** shop (`Power Bracer/Belt/Lens/Band/Anklet/Weight`, `₽6,000` each).
+    2. `(20, 17)` Hex Maniac **Incense** shop (`Lax/Full Incense ₽5,000`, `Pure Incense ₽6,000`, `Luck Incense ₽50,000`).
+    3. `(28, 17)` Clown **Poké Mart** (`Poké/Great/Ultra Ball`, `Hyper/Max Potion`, `Revive`, `Poké Doll`).
+    4. `(33, 17)` **Chef Augustus** gourmet shop (`Old Gateau ₽700`, `WhippedDream ₽2,000`, `Cacnea Juice ₽200`, `Fresh Water ₽500`, `Lemonade ₽900`, `Sarsaparilla ₽700`).
+  - **Center Plaza:** Knight Statue `(23..25, 22..23)` with **Elite Four `Zariza`** `(26, 22)` & partner Pokémon `(27, 22)`.
 
 
 <hr>
