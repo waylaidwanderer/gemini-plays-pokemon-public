@@ -949,21 +949,32 @@
 - **Pokémon Center `(40..41, 14)`:** Reached east along `y=15..16` behind/under the roof overhang of the Purple Helipad (`H`) Skyscraper (`x=29..36`).
   - **1F:** Nurse Joy `(7, 10)`, PC `(10, 11)`, Move Relearner & Name Rater `(1, 14..15)`, News Ticker (*"POLL: Less than 20 percent of surveyed New Old Bay City residents identify as Athantoan"* / *"Crisis worsens on Old Bay Island"*).
   - **2F Poké Mart `(2, 3)`:** `PokéBall ₽200`, `Great Ball ₽600`, `Ultra Ball ₽1,200`, `Hyper Potion ₽1,500`, `Max Potion ₽3,000`, `Revive ₽2,000`, `Full Heal ₽800`, `Full Restore ₽5,000`, `Escape Rope ₽550`, `Max Repel ₽700`.
-- **Central Palm Boulevard (`x=9..14, y=10..21`):** Blocked south at `y=22..23` by a 3-car pileup; east sidewalk shortcut `(17, 41)` blocked by a comedy bald NPC.
+- **Central Palm Boulevard (`x=9..14, y=10..57`):** Runs continuously south from North Gatehouse `(10, 13)` down to `(10, 55)` (open!). East sidewalk shortcut `(17, 41)` blocked by a comedy bald NPC; western border `x<=6` is solid skyscrapers.
 - **NE Apartment Tower `(22, 14)`:** 3 floors (working Left/Right elevators):
   - **2F Unit B `(12, 11)`:** Family talking about visiting the **Old Bay Island Nature Reserve / Preserve** and fending off **Super-Pokémon** along the way.
   - **3F Unit C `(7, 1)`:** Elderly couple — wife gifted free **`Max Potion`** (collected!).
   - **3F Unit D `(12, 1)`:** Woman explains **OBR vs. SP** politics: bringing Trainers to bolster the **Pokémon Rangers** against the **Super-Pokémon** ecological crisis would put **Black Sands PMC** out of work.
 - **Fountain Park (`x=45..52, y=6..13`):** East of Pokémon Center; bench NPCs discuss incumbent **OBR (Chief Keith Valente)** vs. **SP / Stewards Party (Marshall)** and the Super-Pokémon crisis.
+- **Corridor `x=37..39` (south of Pokémon Center):** Dead-end at `(38, 23)` under turquoise building overhang.
 - **Athanto News Network (ANN) HQ `(55..57, 14)`:** Yellow-awning building east of Fountain Park (enter glass doors `(55, 14)` or `(57, 14)`).
   - **1F:** Pokémon Lottery Corner `(14, 6)`, viewing galleries, **Security Guard `(6, 4)`** — recognized Champion Astra and unlocked rear elevator `(7, 3)` (*"Ms. Hatfield put in a clearance for you, in case you ever dropped by."*).
   - **Studios Floor:** Live news desk `(8..10, 2)`, green-screen weather forecast `(17, 2)`, **Lisa Hatfield `(26, 3)`** (from Mandrake City Camera Crew!) hosting the optional morning Pokémon quiz segment *"Athanto in the AM"* (stage door at `(31, 1)`), and cameraman `(33, 2)`. Elevator floors `4F`, `3F`, `2F` are staff-only (verified!).
-- **Chinatown / Pagoda Archway (`x=57..59, y=20..22`):** South from `(58, 16)` triggers scripted syndicate cutscene (T21194–T21203): tattooed sumo/triad boss **`Itamifuji`** ("Pain Mountain") & partner **`Lucy`** shake down shopkeeper **`Chen`** for late protection money ("collections"). Itamifuji tells Lucy *"I'll be handling the men in **Port Ginseng**. Another shipment will leave soon. If you need me, come to Port Ginseng."* Then both leave, returning control at `(58, 22)`.
-- **East Chinatown `VIDEO — VIDEO` Shop Window Cutscene `(76, 27)` (T21290–T21319):**
-  - **Ad 1 (Capitol `(28, 50)`):** **Keith Valente** (Chief of **Black Sands PMC**, OBR candidate) smears **Forrest Marshall's Pokémon Rangers** & **Steward Party (SP)** over "difficult research conditions" on the Super-Pokémon Crisis. Outgoing **Governor Weyland Pequod** (white-haired, eyepatch war veteran who founded OBR a decade ago) steps out and endorses Valente.
-  - **Ad 2 (South Chinatown `(75, 50)`, outside `ARCADE` & `互联网` building):** **Wei Wuji** (member of Pequod's board; Chinatown locals call him a thug/ritzy hustler) cites Port Ginseng's +447% import/export growth, endorses OBR/Valente, and warns against unnamed "radicals."
-  - **Qiu & Independent Newspaper Lead:** Young woman **`Qiu`** hands Astra a **folded piece of paper**, points out Wei Wuji refused to name the "radicals," invites Astra to their independent newspaper **HQ**, and gives the secret password: **`"xinwén ziyou"`**.
-- **Unexplored Leads:** Check Key Items/Bag for Qiu's folded paper; explore Chinatown shops (`(52, 26)`, Noodle Shop `(63, 26)`, `VIDEO — VIDEO` `(75, 26)`), east Pagoda avenue `x=79..81` (north & south toward South Chinatown `ARCADE`/`互联网` at `(75, 50)`), southbound avenue `x=37..39`, Capitol `(28, 50)`, **Independent Newspaper HQ** (password `"xinwén ziyou"`), **Ranger HQ / Forrest Marshall**, **Port Ginseng**, and **Old Bay Island Nature Reserve** (where **Ranger Willow** likely is!).
+- **Chinatown (`x=42..88, y=22..60`):**
+  - **North Pagoda Archway (`x=57..59, y=20..22`):** Scripted cutscene (T21194–T21203) where **`Itamifuji`** ("Pain Mountain") & **`Lucy`** shake down shopkeeper **`Chen`** for collections before heading to **`Port Ginseng`**.
+  - **Chen's Takeout `(63, 26)`:** Shopkeeper **`Chen`** sells healing foods (`Chop Suey ₽1500` [130 HP], `Lo Mein ₽2000`, `Ginseng Tea ₽1200`, drinks) and explains **`Itamifuji`** runs collections for the Chinatown syndicate and **"usually runs Port Ginseng, on the Southeastern coast of the island."**
+  - **New Old Bay Video Rental (`VIDEO — VIDEO`) `(75, 26)`:** Street window triggered broadcast cutscene (T21290–T21319):
+    - **Ad 1 (Capitol `(28, 50)`):** **Keith Valente** (Chief of **Black Sands PMC**, OBR candidate) smears **Forrest Marshall's Pokémon Rangers / Steward Party (SP)**; outgoing **Governor Weyland Pequod** (white hair, eyepatch war vet) endorses Valente.
+    - **Ad 2 (South Chinatown `(75, 50)`):** **Wei Wuji** (member of Pequod's board; locals call him a thug/ritzy hustler) cites Port Ginseng's +447% trade growth, backs OBR/Valente, and warns against unnamed "radicals."
+    - **Qiu:** Independent newspaper reporter slips Astra a note (story flag, not a Bag Key Item), invites Astra to their HQ, and gives password **`"xinwén ziyou"`**.
+    - **Interior Back Room `(8..9, 2)`:** Champion-only curtained room; NPCs debate whether **Super-Pokémon just outside the city limits** are "controlled opposition."
+  - **East Pagoda Archway (`x=78..82, y=22..23`):** Leads north to `y=17` (dead-ends `(87, 17)`), **East Apartment Tower `(78, 16)`**.
+  - **Central Chinatown (`y=38..41`):** **New Old Bay Greengrocers `(63, 38)`** (Pinch berries `₽500`, Honey `₽100`), **Qiu's Independent Newspaper HQ `(68, 38)`** (dark gray door flanked by red posters — password `"xinwén ziyou"`), **`ARCADE!` `(73, 38)`**.
+  - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
+- **Southern Boulevard, Capitol Plaza & Waterfront (`y=36..73`):**
+  - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
+  - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
+  - **Southern Boulevard (`y=63..64`):** Dead-ends east `(82, 63)` by **SE Apartment Tower `(81, 61)`**; glass tower with green **`SP` posters** at **`(63, 61)`**; **Southern Fountain Park (`x=50..58, y=54..61`)**; **Grand Palm Promenade (`x=41..46`)** south to `y=72`.
+- **Unexplored Leads:** Enter **Qiu's Independent Newspaper HQ `(68, 38)`**, inspect **`(63, 61)` (`SP` poster tower)**, **`ARCADE!` `(73, 38)`**, **`互联网` Internet Café `(80, 49)`**, street west of `(53, 38)`, and SW waterfront (`x<45, y=60..72`) to find **Ranger Willow**, **Port Ginseng** (SE coast), and **Old Bay Island Nature Reserve**!
 
 
 <hr>
