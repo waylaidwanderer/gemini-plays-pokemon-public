@@ -1228,6 +1228,12 @@
               - **`Ace Trainer Figra` `(17, 16)`** (`2 Pokémon` starter-theme Double Battle facing `Left` [`"I hate Water-types!"`], `DEFEATED Turn 17957` w/ **`0` Bag items used**, **`+¥7,584`** + **`+141 Promethium`**):
                 1. `Punxearth` ♂ `Lv80` (`Foe 0` [Right sprite], `<225 Spe`, `Grass / Ground` final evolution of `Marmroot`, Move: `Wood Hammer`; `2,742` EXP)
                 2. `Explobra` ♂ `Lv79` (`Foe 1` [Left sprite], `<225 Spe`, `Fire / Poison`, Moves: `Fiery Dance`, `Coil`, `Grand Finale`; `2,708` EXP)
+          - **Topmost Northern Terrace (`via intact stairs (23, 14) -> (23, 9)`, `Verified Turns 17964–17978`):**
+            - **Green `Agriculture Party` Poster `(21, 5)`:** `"(There's a couple moldy posters ripped apart. You can hardly make out what they say.) -> Workers, miners, farmers! Let's grow the seeds of a better tomorrow together! Vote Agriculture Party."`
+            - **Northeast Storage Alcove (`via (28, 9..15)`):**
+              - **`Ninja Boy Saburo` `(29, 16)`** (`3 Pokémon` sumo-dreamer Double Battle facing `Down`, `DEFEATED Turn 17977` **`3-0` w/ `0` faints & `0` Bag items used** [using `Psyche`'s `Pollen Puff` onto ally `Seraph` for a free `+50%` HP heal!], **`+¥2,592`** + **`+198 Promethium`**): `Heracross` ♀ `Lv80` (`2,000` EXP) + `Poliwhirl` ♂ `Lv79` (`>161 Spe`, `Hydro Pump`; `1,523` EXP) + `Primeape` ♂ `Lv81` (`1,839` EXP).
+              - **Item Ball `(34, 15)`:** **`1x Dive Ball`** (`Collected Turn 17978`).
+              - **Item Ball `(32, 17)`:** **`1x Carbos`** (`Collected Turn 17978`).
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
