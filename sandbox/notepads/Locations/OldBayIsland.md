@@ -42,4 +42,7 @@
     2. `(20, 17)` Hex Maniac **Incense** shop (`Lax/Full Incense ₽5,000`, `Pure Incense ₽6,000`, `Luck Incense ₽50,000`).
     3. `(28, 17)` Clown **Poké Mart** (`Poké/Great/Ultra Ball`, `Hyper/Max Potion`, `Revive`, `Poké Doll`).
     4. `(33, 17)` **Chef Augustus** gourmet shop (`Old Gateau ₽700`, `WhippedDream ₽2,000`, `Cacnea Juice ₽200`, `Fresh Water ₽500`, `Lemonade ₽900`, `Sarsaparilla ₽700`).
-  - **Center Plaza:** Knight Statue `(23..25, 22..23)` with **Elite Four `Zariza`** `(26, 22)` & partner Pokémon `(27, 22)`.
+  - **Center Plaza:** Knight Statue `(23..25, 22..23)` with **Elite Four `Ariel`** `(24, 24)` (reads Astra's fortune: *"I see a roaring machine, dragging you to somewhere... loud, and furious, indeed... you seem at peace with it."*), **Elite Four `Rinri`** `(23, 24)` (complains Ariel didn't tell her it was a costume party AND the grounds were double-booked with a backyard wrestling production company!), and Clown `(26, 22)` + clown Pokémon `(27, 22)`.
+  - **South Fenced Enclosure `(19..30, 30..43)` (enter at `(24, 30)`):** Archery Range (`(22, 31)` archer, `(25, 31)` clown Pokémon, `(28, 31)` lady, targets at `y=41`).
+  - **East Side:** Long Bleachers `(33..50, 25..31)`, red-capped NPC at `(52, 27)` north of fence `(51..53, 28)`, **Backstage Green Room Trailer `(51, 17)`** where **Elite Four `Zariza`** hosts the Charity Event (walk to `(4, 2)` inside to trigger!), and **East Wilderness Exit `(53..55, 22..24)`** toward `Ginseng Rice Fields` & `Port Ginseng`.
+  - **UI Note (T22053–T22063):** Exiting a Poké Mart Buy list requires `B, sleep 1600, B, sleep 700, B, sleep 700` because the screen fade back to `Buy/Sell/Quit` takes ~1.5s; portrait slide-outs after NPC speeches take ~1000ms. Blue flowers on Old Bay Island are walkable.
