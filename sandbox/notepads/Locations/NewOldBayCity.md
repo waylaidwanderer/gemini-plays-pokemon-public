@@ -34,8 +34,8 @@
 - **Southern Boulevard, Capitol Plaza, Ranger/SP HQ & South Gatehouse (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
   - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
-  - **New Old Bay Post Office `(40, 48)`:** East of Capitol Plaza along `y=50`; mail clerk & parcel conveyors.
-  - **New Old Bay Department Store `(46..47, 48)`:** Multi-floor department store next to Post Office (check for paper/TMs/items!).
+  - **New Old Bay Post Office `(40, 48)`:** Multiplayer Friend Code service; NPC notes **Hidden Abilities** are far more common on Old Bay Island and some Pokémon are island-native.
+  - **New Old Bay Department Store `(46..47, 48)`:** 5 floors — **2F** sells specialty Poké Balls (`Quick/Dusk/Timer/Net/Dive/Repeat/Nest/Heal`), healing/repel items (`Max Potion/Full Restore/Revive/Max Repel`), X-items, and **all 6 Vitamins at only `₽1,000` each**! **3F** Entertainment (no shop/TMs), **4F** Furniture, **5F** Rooftop drinks (`Fresh Water/Sarsaparilla/Lemonade`). No paper/stationery sold here.
   - **Pokémon Ranger / Steward Party (SP) HQ `(54, 53)`:** Grand cream/brick building with red crest directly north of Southern Fountain Park (`x=50..58, y=55..61`):
     - **Head Office `(6, 6)`:** **Director Forrest Marshall** warns of the ongoing **Super-Pokémon crisis** and says Rangers are working on a solution.
     - **Lobby `(1..12, 16..23)`:** Receptionist `(3, 17)` directs Trainers to the Promethium scientist; **Rangers Dispatch `(5, 17)`** tracks field locations of **Rangers you know** (once met in the field!); Ranger `(1, 21)` explains **Super-Pokémon revert to normal after their aura breaks** by battling them, and says the **strongest Rangers are spread thin out in the field** (where **Ranger Willow** is!).
