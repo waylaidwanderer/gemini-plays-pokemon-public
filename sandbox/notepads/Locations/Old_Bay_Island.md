@@ -286,13 +286,18 @@
     - **Wild Encounters (`Tall Grass (24..29, 23..31)`):** `Sweeshell` (`Lv48`).
     - **Flower-Ring Apricorn Tree `(32, 35)`:** **`1x Grn. Apricorn`** (`Collected Turn 16803`; note Apricorn Trees display 4 dialogue boxes including fanfare).
     - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
-    - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)`.
+    - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)` (`smashing (39, 47) on Turn 17491 dropped **`1x Steel Gem`**!`).
     - **Wild Boss Encounters (`Tall Grass (40..47, 47..54)`):** **`#092 Mollusweet` `Lv79` (`"The Boss Mollusweet approaches..."`, `+2 Sp. Def` aura)** — knocking an Old Bay wild Boss down to its ~20% HP threshold triggers **`"Wild Mollusweet's boss aura shattered! PokéBalls can now be used!"`** (`caught first Ultra Ball & nicknamed **`Pavlova`**, PokéDex `#98`, awarding **`+981 Promethium`** -> `2,659 Promethium` banked in `P-Sieve`, `Turns 16808–16820`!).
     - **Cyan `Promethium` Sparkle `(49, 49)`:** Scooped **`61 Promethium`** (`-> 2,720 Promethium`, `Turn 16822`).
     - **`School Kid Slee` `(49, 57)`** (`2 Pokémon` Double Battle, 5-tile north sightline to `(49, 52)`, `DEFEATED Turn 16831` `2-1` w/ **`0` Bag items used**, **`+¥1,232`** + **`128 Promethium`** [`-> 2,848 Promethium` banked in `P-Sieve`]):
       1. `Cinccino` ♀ `Lv82` (`Foe 0`, `>220 Spe`, `Normal`, Moves: `Stealth Rock`, `Rock Blast` / `Tail Slap`; `1,932` EXP)
       2. `Primeape` ♀ `Lv77` (`Foe 1`, `<112 Spe`, `Fighting`; OHKO'd Turn 1 by `Demeter`'s `Psychic`; `1,749` EXP)
-    - **Rotating East Border Trainer `(57, 51)`:** Rotates `Left` & `Down` (`bypassed cleanly along zero-grass path `(56, 56) -> (56..61, 55) -> (61..63, 54)` onto `Ginseng Rice Fields Chunk (0, 54)`, `Turn 16839`).
+    - **`Pro Wrestler The World` `(57, 51)`** (`2 Pokémon` rotating-sightline Double Battle w/ 5-tile sightline to `(57, 56)`, `DEFEATED Turn 17488` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,792`** + **`127 Promethium`**):
+      1. `Whiplace` ♂ `Lv80` (`Foe 0`, `<223 Spe` cottonweed Fakemon, `Grass / ...`, OHKO'd Turn 1 by `Fiery Dance`; `1,885` EXP)
+      2. `Warwolf` ♂ `Lv79` (`Foe 1`, `<159 Spe` white werewolf Fakemon, `Ice / ...`; `2,494` EXP)
+    - **`Kindler Fier` `(23, 26)`** (`2 Pokémon` Double Battle w/ north sightline to `(23, 22)`, `Battled Turns 17496–17500+`):
+      1. `Explobra` ♂ `Lv78` (`Foe 0`, `Fire / Poison`, Move: `Fiery Dance`)
+      2. `Reifgeißer` ♂ `Lv82` (`Foe 1`, **`Fire / Dragon` evolved form of `Süßchen`**!, Move: `Outrage`)
 - **`Ginseng Rice Fields` (`East Coast North Chunk`, `West Seamless Border: FES Chunk (63, 54) <-> Rice Fields Chunk (0, 54)`, `Entered Turn 16839`):**
   - **Mechanic — Walkable Shallow Flooded Rice Paddies (`Verified Turns 16843–16844`):** Flooded rice paddies (`blue shallow water + green shoots, including their low brown mud rims`) are ankle-deep water walkable directly on foot (`splashing around Iris's boots`); only cliff ledges and trees block traversal.
   - **3-Tree Berry Patch `(4..6, 46)` (`Harvested Turn 16841`):** `(5, 46)` = `1x Haban Berry`, `(6, 46)` = `2x Mago Berry` (`+ (4, 46)`).
