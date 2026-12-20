@@ -183,10 +183,18 @@
   - **`P-Sieve` Post-Battle Banner (`Verified Turn 16502`):** Every battle on Old Bay Island appends an extra `"The P-Sieve collected <N> Promethium!"` dialogue box at the end of battle (`87 Promethium` vs `Lv62 Sunflora`); after catching/nicknaming a Pokémon when your party is full, this banner renders on the Naming Screen overlay where `B` is ignored, so dismiss it with **`A`** (`["A", "sleep 2500"]`).
   - **Wild Encounters (`Tall Grass (0..14+, 9..13)`):**
     - **`#014 Sunflora`** (`Lv62`, `Grass / Psychic`, `7'10"`, Ability: **`Flower Veil`** [immune to non-volatile status & stat drops!], split evolution of `#012 Kernut`; caught & nicknamed **`Helios`** on `Turns 16487–16502`, PokéDex `#97`).
-  - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511`):**
+  - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511, 17831–17854`):**
     - Sandy road `(0..30, 11)` hits the eastern mountain wall at `(30, 11)` and curves south (`(30, 11..25) -> (26, 25..39) -> (18..24, 38..51)`):
-      - Diagonal `/` stairs climb west at `(23, 21..22)` (`upper western plateau`) and descend at `(25, 49..51)`.
-      - Tall grass opens east at `(33..37+, 22..25)` around rock knoll `(30..36, 27..30)`.
+      - **Lower Western Valley (`via white diagonal / stairs descending west at (24, 21) -> (20, 23)`, `Verified Turns 17846–17854`):**
+        - **Item Ball `(19, 19)`:** **`1x X Attack`** (`Collected Turn 17847`).
+        - **`Youngster Ibbert` `(10, 39)`** (`2 Pokémon` Double Battle, `DEFEATED Turn 17852` **`2-0` w/ `0` Bag items used**, **`+¥1,280`** + **`+124 Promethium`**):
+          1. `Resonhare` ♀ `Lv77` (`Foe 0`, `>159 Spe` & `<225 Spe` evolved `#010 Shope`, `Fairy / Steel` or `Fairy / Ice`, Move: `Play Rough`; OHKO'd by `Fiery Dance`, `1,540` EXP)
+          2. `Whiplace` ♂ `Lv80` (`Foe 1`, `<225 Spe`, `Grass / ...`; OHKO'd Turn 1 by `Fiery Dance`, `1,885` EXP)
+        - Note: this lower valley sits 1 cliff tier *below* `Spelunker Hobart (10, 51)` & `Wooden Canyon Bridge (14..20, 52..53)`.
+      - **Eastern Clearing `(33..46, 19..37)` (`Verified Turns 17832–17845`):**
+        - **`Bunny Carrie` `(38, 24..27)`** (`6 Pokémon` patrolling Double Battle, `"SPECIAL ATTACK: BUNNYSTORM!"`, `DEFEATED Turn 17845` **`6-0` w/ `0` Bag items used**, **`+¥4,536`** + **`+241 Promethium`** — **`Demeter` -> `Lv82`**): `6x Gloslug` (`Lv76 ♂`, `Lv77 ♀` [`Power Whip`], `Lv78 ♂`, `Lv79 ♀`, `Lv80 ♂`, `Lv81 ♂`).
+        - **Flower-Ring Apricorn Tree `(43, 32)`:** **`1x Blk. Apricorn`** (`Collected Turn 17834`); south edge `(37..46, 37)` abuts a raised cliff plateau holding a blue-roofed building at `(48..51, 41)`.
+      - Diagonal `/` stairs at `(25, 49..51)` connect the middle road `(18..24, 38..51)` with the eastern tier.
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
