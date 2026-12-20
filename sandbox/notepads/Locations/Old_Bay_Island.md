@@ -222,6 +222,14 @@
               - **`Ninja Boy Saburo` `(29, 16)`** (`3 Pokémon` sumo-dreamer Double Battle facing `Down`, `DEFEATED Turn 17977` **`3-0` w/ `0` faints & `0` Bag items used** [using `Psyche`'s `Pollen Puff` onto ally `Seraph` for a free `+50%` HP heal!], **`+¥2,592`** + **`+198 Promethium`**): `Heracross` ♀ `Lv80` (`2,000` EXP) + `Poliwhirl` ♂ `Lv79` (`>161 Spe`, `Hydro Pump`; `1,523` EXP) + `Primeape` ♂ `Lv81` (`1,839` EXP).
               - **Item Ball `(34, 15)`:** **`1x Dive Ball`** (`Collected Turn 17978`).
               - **Item Ball `(32, 17)`:** **`1x Carbos`** (`Collected Turn 17978`).
+            - **West Crate Passage `(21, 6) -> (18, 6)` (`walkable behind top crate lid (19..20, 6)`, `Verified Turn 17984`):**
+              - **`Ace Trainer Remy` `(17, 8)`** (`6 Pokémon` rotating-sightline Double Battle, `DEFEATED Turn 18030`, **`+¥7,488`** + **`+428 Promethium`**):
+                1. `Gigalith` ♀ `Lv80` (`Foe 0`, `Rock`, Ability: `Sand Stream`, Move: **`Explosion`**; `2,400` EXP)
+                2. `Cassowar` ♀ `Lv77` (`Foe 1`, `>114 Spe` & `<210 Spe` cassowary Fakemon, `Fighting / Flying`, Ability: **`Intimidate`**, Move: `Brave Bird`; `2,002` EXP)
+                3. `Boruketel` ♂ `Lv78` (`steaming kettle-boar Fakemon`, `Fire / ...` [buffeted by Sandstorm], Move: `Flare Blitz`; `2,184` EXP)
+                4. `Cinccino` ♀ `Lv76` (`Normal`; `1,791` EXP)
+                5. `Scrafty` ♂ `Lv79` (`>102 Spe`, `Dark / Fighting`, Ability: **`Moxie`**, Move: `Head Smash`; `1,929` EXP)
+                6. `Chandelure` ♀ `Lv81` (`Ghost / Fire`, Moves: `Shadow Ball`, `Overheat`, `Pain Split`; `2,430` EXP)
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
