@@ -377,7 +377,7 @@
         - Lower Yard East Corridor: crate `(37, 31)` blocks `y = 31` while container `(29..31, 32)` blocks `y = 32`; use `y = 31` for `x = 23..36` and `y = 32` for `x = 36..43`.
 - **`Red Canyon` (`South-Central Canyon Chunk`, `East Seamless Border: Port Ginseng (0, 26) <-> Red Canyon (63, 26)`, `Entered Turn 17167`):**
   - **East Rim & Wooden Canyon Bridge #1 `(63..24, 26..35)` (`Verified Turns 17167–17174`):**
-    - Signpost tile `(41, 32)` is an unscripted decorative sign (`pressing A from (42, 32) or (41, 33) has no text, Verified Turns 17171–17172`).
+    - Signpost tile `(41, 32)` is an unscripted decorative sign (`pressing A from (42, 32) or (41, 33) has no text, Verified Turns 17171–17172`), and the south rim `(39..53, 37..39)` ends in a high cliff directly above the wooden fence `(47..51, 40)` of the red-roofed Lower `Red Canyon` house (`confirming Lower Red Canyon & Rocky Beach are entered via Festival Grounds South Exit (16..18, 34), Verified Turn 17470`).
     - Wooden Canyon Bridge #1 `(38..24, 34..35)` spans west onto the central red sandstone ridge; a cyan **`Promethium` ground sparkle** is visible on the lower canyon tier at **`(17, 37)`**.
   - **Central Sandstone Ridge & Wooden Canyon Bridge #2 `(24..5, 15..35)` (`Verified Turns 17175–17184`):**
     - Spherical grey cobbled boulders (`e.g. (21, 27), (22, 28), (22, 26), (20, 25)`) are **`HM05 Rock Smash` rocks** (`smash immediately on 1x A`).
