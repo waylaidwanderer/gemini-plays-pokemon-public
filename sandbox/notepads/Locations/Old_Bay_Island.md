@@ -466,7 +466,11 @@
         - **Stewards Party Map Signboard `(31, 38..39)`** & **Item Ball `(32, 37)` (`outside boarded east 2-story saloon`):** **`1x Air Balloon`** (`Collected Turn 18573`).
         - **Item Ball `(15, 34)` (`outside unboarded West 2-Story Building (12, 34)`):** **`1x Mental Herb`** (`Collected Turn 18610`).
         - **Cyan `Promethium` Sparkles:** **`(44, 25)`** (`Collected Turn 18593` across walkable shallow puddle `(42, 26..27)`) and **`(7, 31)`** (`Collected Turn 18611`).
-        - **Abandoned Mine Entrance `(31, 23)`:** Northern cliff mine portal with walkable minecart rails `(29..31, 24..37)` and walkable ground wagon wheel `(32, 24)`.
+        - **Abandoned Mine Entrance `(31, 23)` (`Saltpeter Mine`, `Saved at (31, 30) Turn 18707`, `Entered Turn 18708`):** Northern cliff mine portal (`note wooden hitching rail blocks (31..34, 29), so approach via walkable minecart rails (29..30, 30..24) -> (31, 24) -> (31, 23)`):
+          - **`Saltpeter Mine` (`Ghost Town (31, 23) <-> Saltpeter Mine (8, 5..6)`, `Verified Turns 18708–18718`):**
+            - **Wild Encounters:** `Swoobat` (`Lv55`), `Roggenrola` (`Lv59`).
+            - **Item Ball `(14, 10)` (`below entrance tracks`):** **`1x X Defend`** (`Collected Turn 18711`).
+            - **East Junction `(18..28, 5..14)`:** Splits between **North Passage `(18, 5) -> (18..34+, 3..5)`** and **South Staircase Zigzag `(27..28, 12..13) -> (13..14, 16..17)`** (`guarded by 4 HM05 Rock Smash boulders at (27, 8), (28, 9), (28, 10), & (27, 11)`).
         - **Embedded Cliff Mineral `(33, 23)`:** **`1x Slv. Apricore`** (`Collected Turn 18576`); **`Secret Base` Cliff Indent** sits at `(36, 25)`.
         - **`Kindler Boourns` `(41, 28)`** (`2 Pokémon` Double Battle guarding the northeast puddle & `Promethium` sparkle `(44, 25)`, `DEFEATED Turn 18592` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,160`** + **`+140 Promethium`**):
           1. `Magcargo` ♀ `Lv80` (`Lead Foe 0`, `Fire / Rock`; OHKO'd Turn 1 by `Athena`'s `Earth Power`, `1,725` EXP)
