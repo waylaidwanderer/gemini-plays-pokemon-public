@@ -1492,7 +1492,8 @@
             - **Hatted Spirit `(8, 14)` (`SIDEQUEST — Unrequited Love for Silent Pianist (2, 15)!`, `Turns 18619–18624`):** Recalls listening every night to the silent pianist `(2, 15)` (`"Once, I almost asked him to dance, but the words stuck like sand in my throat... If only I had something to prove my love to him..."`).
             - **Vanishing Miner Apparitions (`Static Lv75 Wild Ghost Encounters!`):**
               - **Table Spirit `(11, 16)`:** `"16 tons out the mine... 16 years in the mine..."` -> vanishes into **`Wild Dusclops` ♂ `Lv75`** (`Turn 18617`).
-              - **Left Bar Spirit `(7, 11)`:** `"What good is company scrip if it can't buy you peace?"` -> vanishes into unowned **`Wild Misdreavus` ♂ `Lv75`** (`Turn 18631`).
+              - **Left Bar Spirit `(7, 11)`:** `"What good is company scrip if it can't buy you peace?"` -> vanishes into unowned **`Wild Misdreavus` ♂ `Lv75`** (`caught in Ultra Ball after Spore + Psybeam & nicknamed Marley, PokéDex #104, Turns 18631–18641`).
+              - **Right Bar Spirit `(11, 11)`:** `"Can't rest yet... We haven't met the daily quota."` -> vanishes into unowned **`Wild Obakemono` ♀ `Lv75`** (`evolved #174 Obakid; immune to Spore [Insomnia/Vital Spirit], carries Night Slash, Mean Look, Perish Song, & self-fainting Memento!`, `Turns 18642–18650`).
 - **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
   - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
   - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`
