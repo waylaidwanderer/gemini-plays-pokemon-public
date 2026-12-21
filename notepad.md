@@ -974,9 +974,11 @@
     - **`Qiu`:** Gave Astra a stack of **NPP posters** (story flag) to plaster over **OBR posters** in the immigrant blocks (Chinatown) while leaving **SP posters** alone.
     - **Printing Press Guy `(0, 4)`:** Asks for **paper** if Astra finds any.
     - **`Hu` `(6, 2)`:** Does audio-video work for the NPP; says to let him know if Astra gets any jobs for him.
-    - **`ARCADE!` `(73, 38)`** next door east (Game Corner with 4 coin/prize clerks).
+    - **`ARCADE!` `(73, 38)`** next door east (Game Corner with 4 clerks at `(8..11, 4)`: Clerk 2 `(9, 4)` `Home Pinball 7777`; Clerk 3 `(10, 4)` `Reaper Cloth 3000`, `Razor Fang 2000`, Terrain Seeds `500`; Clerk 4 `(11, 4)` all 6 EV Power Items `1000`).
   - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
-  - **OBR Posters Spotted (for Qiu's NPP Task):** `(69, 26)` (North Chinatown), `(84, 38)` (Far-East Chinatown), `(68, 61)` (Southern Blvd); West Chinatown (`x<53, y=40`) still to check.
+  - **OBR Posters Progress (Qiu's NPP Task — Chinatown blocks ONLY; `(68, 61)` on Southern Blvd is outside Chinatown and not targetable!):**
+    - **PASTED:** `(69, 26)` (North Chinatown, T23188), `(84, 38)` (Far-East Chinatown, T23190).
+    - **REMAINING:** Check West Chinatown (`x<53, y=40`) & South Chinatown (`y=48..57`) for any remaining OBR posters!
 - **Southern Boulevard, Capitol Plaza, Ranger/SP HQ & South Gatehouse (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
   - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
@@ -1264,10 +1266,16 @@
 - **Format:** 6-mon Double Battle, Sumo/Heavyweight/Throw theme, uses `Full Restore`s! Custom battle prompt (`Hakkeyoi!`), full Yakuza back tattoo of **`Upbrute`**.
 - **Scouted Roster (Attempt 1 T23090–T23121, entered bruised -> blacked out with `0/4` items spent, `+2,430 EXP` banked):**
   1. **Lead #1 (Top-Right): `Ochieetle ♂ Lv. 83`** — Armored cyan multi-armed sumo beetle. Huge weakness to Flying (`Orpheus` `Air Slash` hit ~70–85%!) and very high Phys Def (`Torrent Waterfall` ~15%). Knows **`Brutal Swing`** (Dark spread) & **`Phantom Force`** (2-turn semi-invulnerable Ghost). Faster than `Shellie` (`105`), slower than `Orpheus` (`136`) & `Caspian` (`247`).
-  2. **Lead #2 (Bottom-Left): `Draclobba ♀ Lv. 84`** — Grounded brown winged dragon (`Mold Breaker`, `Earth Power` hit neutrally for ~28%, resists Water `Surf`, weak to Fairy `Play Rough` [~50%]). Slower than `Shellie` (`105`). Knows **`Dual Chop`**, **`Seismic Toss`** (flat 84 dmg), & **`Storm Throw`** (guaranteed crit Fighting — ignores Intimidate!).
-  3. **Mon #3: `Praxe ♂ Lv. 85`** — Giant brown Pinsir-evolution. Faster than `Ares` (`121`), takes neutral Water (`Surf` ~25%). Knows **`Storm Throw`** (guaranteed crit Fighting — ignores Intimidate!).
-  4. **Back 3 (Unscouted):** Expected to include ace **`Upbrute`** (back tattoo).
-- **Rematch Game Plan:** Lead **`Orpheus` (Slot 1) + `Vulcan` (Slot 2)** at 100% HP/PP. Turn 1 `Intimidate` softens physical moves while `Vulcan Flamethrower` + `Orpheus Air Slash` deletes `Ochieetle` before `Phantom Force` and melts `Praxe`; `Vulcan Play Rough` + `Orpheus Air Slash` chunks `Draclobba`; `Shellie`/`Caspian`/`Electra` (`Sticky Web`!)/`Ares` anchor the backline.
+  2. **Lead #2 (Bottom-Left): `Draclobba ♀ Lv. 84`** — Dragon/Fighting (`Mold Breaker`, `Earth Power` hit neutrally ~28%, resists Water, weak to Fairy `Play Rough` [~50%] & Flying `Air Slash` [~55%]). Slower than `Shellie` (`105`). Knows **`Dual Chop`**, **`Seismic Toss`** (flat 84 dmg), & **`Storm Throw`** (guaranteed crit Fighting — ignores Intimidate!).
+  3. **Mon #3: `Praxe ♂ Lv. 85`** — Giant brown Pinsir-evo (Bug/Fighting). Faster than `Ares` (`121`), neutral Water. Knows **`Storm Throw`**.
+  4. **Mon #4: `Pocozuna ♂ Lv. 85`** — **Fighting/Electric** holding **Choice Scarf** (outspeeds `200 Spe` `Vulcan`!), choice-locked into **`Storm Throw`**! **2x WEAK TO GROUND (`Earth Power`)**!
+  5. **Mon #5: `Annihilape ♀ Lv. 83`** — **Fighting/Ghost** holding **`White Herb`** (cures `Sticky Web` `-1 Spe` on entry; NOT Defiant!). Knows **`Rage Fist`** (scales massively each hit — burst it down in 1 turn so it never fires a charged Rage Fist!). Weak to Flying (`Air Slash` ~50%).
+  6. **Mon #6 (Unscouted):** Expected ace **`Upbrute`**.
+- **CRITICAL DOUBLES TARGETING RULE (Verified T23144–T23151):** Each ally slot REMEMBERS its previous target slot across turns (pressing `Left` from Left Foe wraps onto your own Ally!). Always check which sprite is flashing white before pressing `Left`/`A`!
+- **Attempt 3 Winning Sweep Plan (`X Sp. Atk` + `X Speed` `Orpheus` Sweep!):**
+  - Lead **`Orpheus` (Slot 1) + `Vulcan` (Slot 2)**.
+  - Turn 1: `Vulcan` gives **`X Sp. Atk`** (`Item 1/4`, `+2 SpA = 2.0x`!) to **`Orpheus`** while `Orpheus` uses **`Air Slash`** on **`Ochieetle`** -> **INSTANT OHKO (+2 SpA 4x SE!!)**!
+  - Turn 2 (`Pocozuna` [Fighting/Electric Choice Scarf] enters): `Vulcan` gives **`X Speed`** (`Item 2/4`, `+2 Spe = 272 Spe`!) to **`Orpheus`** -> **`Orpheus` NOW OUTSPEEDS EVERYTHING (EVEN CHOICE-SCARF `Pocozuna`!!) AND ONE-SHOTS EVERY SINGLE MON ON ITAMIFUJI'S TEAM** (`+2 Earth Power` OHKOs `Pocozuna`, `+2 Air Slash` OHKOs `Draclobba`, `Annihilape`, `Praxe`, and chunks/OHKOs `Upbrute`!), with `2 / 4` healing items & 5 full-HP teammates backing him up!!
 
 
 <hr>

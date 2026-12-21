@@ -28,9 +28,11 @@
     - **`Qiu`:** Gave Astra a stack of **NPP posters** (story flag) to plaster over **OBR posters** in the immigrant blocks (Chinatown) while leaving **SP posters** alone.
     - **Printing Press Guy `(0, 4)`:** Asks for **paper** if Astra finds any.
     - **`Hu` `(6, 2)`:** Does audio-video work for the NPP; says to let him know if Astra gets any jobs for him.
-    - **`ARCADE!` `(73, 38)`** next door east (Game Corner with 4 coin/prize clerks).
+    - **`ARCADE!` `(73, 38)`** next door east (Game Corner with 4 clerks at `(8..11, 4)`: Clerk 2 `(9, 4)` `Home Pinball 7777`; Clerk 3 `(10, 4)` `Reaper Cloth 3000`, `Razor Fang 2000`, Terrain Seeds `500`; Clerk 4 `(11, 4)` all 6 EV Power Items `1000`).
   - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
-  - **OBR Posters Spotted (for Qiu's NPP Task):** `(69, 26)` (North Chinatown), `(84, 38)` (Far-East Chinatown), `(68, 61)` (Southern Blvd); West Chinatown (`x<53, y=40`) still to check.
+  - **OBR Posters Progress (Qiu's NPP Task — Chinatown blocks ONLY; `(68, 61)` on Southern Blvd is outside Chinatown and not targetable!):**
+    - **PASTED:** `(69, 26)` (North Chinatown, T23188), `(84, 38)` (Far-East Chinatown, T23190).
+    - **REMAINING:** Check West Chinatown (`x<53, y=40`) & South Chinatown (`y=48..57`) for any remaining OBR posters!
 - **Southern Boulevard, Capitol Plaza, Ranger/SP HQ & South Gatehouse (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
   - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
