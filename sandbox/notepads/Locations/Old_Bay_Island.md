@@ -456,10 +456,19 @@
   - **3-Tree Berry Patch `(4..6, 46)` (`Harvested Turn 16841`):** `(5, 46)` = `1x Haban Berry`, `(6, 46)` = `2x Mago Berry` (`+ (4, 46)`).
   - **Item Ball `(17, 51)` (`via dry bund (17, 48..50)`):** **`1x Heal Ball`** (`Collected Turn 16842`; purple-capped NPC visible on lower terrace `(16, 55)`).
   - **North/South Road Fork `(31..34, 46..50)` (`Verified Turns 18544–18557`):** Descending the 3 wooden terrace staircases (`(30..31, 52)`, `(29..30, 58)`, `(25..26, 63)` — watch for daily rotating trainer at `(24, 59)` facing `Right`, bypassed cleanly along `x = 30`) crosses seamlessly south into **`Port Ginseng` `(25..26, 0)`** (`Turn 16848`), while climbing **North** up stairs `(33..34, 42)` follows sandy road `(33..39, 37..40)` -> tall grass `(33..26, 36) -> (26, 31)` -> northern sandy road `(22, 31 -> 16) -> (24, 13 -> 9) -> (28..34, 9..8) -> (34..35, 4 -> 0)` (`wild encounters: Inculamb Lv26`; **`Apricorn Tree (26, 12)` = `1x Wht. Apricorn`**, `Collected Turn 18553`; note animated 3-dot cyan raindrop splashes in the rain are visual weather particles, not `P-Sieve` sparkles) seamlessly into **`Ghost Town` / `FEN Chunk` `(34..35, 63)`**!
-    - **`Ghost Town` South Approach (`FEN Chunk (24..37, 44..63)`, `Entered Turn 18557`):**
+    - **`Ghost Town` & South Approach (`FEN Chunk (15..44, 23..63)`, `Entered Turn 18557`):**
       - **`Bug Catcher Grag` `(31, 59)`** (`2 Pokémon` Double Battle hidden behind tree canopy `(31..32, 60)` facing `Right` across `(33..35, 59)`, `DEFEATED Turn 18565` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,248`** + **`+139 Promethium`**):
         1. `Punxearth` ♂ `Lv81` (`Lead Foe 0`, `<143 Spe`, `Grass / Ground`, Move: `Earthquake`; `2,777` EXP)
         2. `Blomkappe` ♀ `Lv78` (`Lead Foe 1`, `Bug / Grass` [`2x`+ weak to `Sludge Bomb`], Move: `+1` Priority **`Powder`**; `2,340` EXP)
+      - **Abandoned Mining Town Layout (`(15..44, 23..45)`, `Verified Turns 18569–18592`):**
+        - **Wild Encounters (`Tall Grass`):** **`#050 Scraggy` `Lv53`** (`Dark / Fighting` — caught first Ultra Ball after `Spore` & nicknamed **`Gavroche`**, **`PokéDex #103`**, `Turns 18577–18584`!).
+        - **Item Ball `(22, 42)` (`between south cabins`):** **`1x Leaf Stone`** (`Collected Turn 18571`).
+        - **Stewards Party Map Signboard `(31, 38..39)`** & **Item Ball `(32, 37)` (`outside boarded east 2-story saloon`):** **`1x Air Balloon`** (`Collected Turn 18573`).
+        - **Abandoned Mine Entrance `(31, 23)`:** Northern cliff mine portal with walkable minecart rails `(29..31, 24..37)` and walkable ground wagon wheel `(32, 24)`.
+        - **Embedded Cliff Mineral `(33, 23)`:** **`1x Slv. Apricore`** (`Collected Turn 18576`); **`Secret Base` Cliff Indent** sits at `(36, 25)`.
+        - **`Kindler Boourns` `(41, 28)`** (`2 Pokémon` Double Battle guarding the northeast puddle & `Promethium` sparkle `(44, 25)`, `DEFEATED Turn 18592` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,160`** + **`+140 Promethium`**):
+          1. `Magcargo` ♀ `Lv80` (`Lead Foe 0`, `Fire / Rock`; OHKO'd Turn 1 by `Athena`'s `Earth Power`, `1,725` EXP)
+          2. `Chandelure` ♂ `Lv79` (`Lead Foe 1`, `<161 Spe`, `Ghost / Fire`; `2,370` EXP)
 - **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
   - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
   - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`
