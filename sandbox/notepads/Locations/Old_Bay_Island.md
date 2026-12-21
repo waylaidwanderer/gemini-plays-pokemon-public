@@ -475,6 +475,13 @@
           1. `Weezing` ♂ `Lv82` (`Lead Foe 0`, `<161 Spe`, `Poison`, Move: `Explosion`; `2,014` EXP)
           2. `Forretress` ♂ `Lv77` (`Lead Foe 1`, `<143 Spe`, `Bug / Steel`, Moves: `Protect`, `Explosion` [crippled by `Athena`'s `-2 Atk` `FeatherDance` before blowing up its own `Weezing`!]; `1,793` EXP)
           3. `Exegglint` ♀ `Lv80` (`>161 Spe` [`Choice Scarf`?], `Grass / ...`, Move: `Explosion`; `2,422` EXP)
+        - **`Old Bay Saloon` (`Haunted West 2-Story Building (12, 34)` — ONLY Unboarded Door in `Ghost Town`!, `Saved at (12, 35) Turn 18615`, `Entered Turns 18615–18633`):**
+          - Fog-shrouded saloon interior (`exit mat (9..10, 18)`, cobwebbed upstairs staircase at `(1, 8)`):
+            - **Saloon Bartender `(9, 9)` (`interact from barstool (9, 11)`):** Welcomes Iris to the `Old Bay Saloon` and gifts **`1x Stardust`** (`"How 'bout our special? On the house."`, `Turn 18628`).
+            - **Hatted Spirit `(8, 14)` (`SIDEQUEST — Unrequited Love for Silent Pianist (2, 15)!`, `Turns 18619–18624`):** Recalls listening every night to the silent pianist `(2, 15)` (`"Once, I almost asked him to dance, but the words stuck like sand in my throat... If only I had something to prove my love to him..."`).
+            - **Vanishing Miner Apparitions (`Static Lv75 Wild Ghost Encounters!`):**
+              - **Table Spirit `(11, 16)`:** `"16 tons out the mine... 16 years in the mine..."` -> vanishes into **`Wild Dusclops` ♂ `Lv75`** (`Turn 18617`).
+              - **Left Bar Spirit `(7, 11)`:** `"What good is company scrip if it can't buy you peace?"` -> vanishes into unowned **`Wild Misdreavus` ♂ `Lv75`** (`Turn 18631`).
 - **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
   - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
   - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`
