@@ -281,12 +281,12 @@
         2. `Psudust` ♂ `Lv75` (`Foe 1`, `142..209 Spe`, `Bug / Ground`, Moves: `Rock Slide`/`Stone Edge`, **`Moonblast`**; `1,735` EXP)
         3. `Lunkahrgo` ♀ `Lv81` (`<103 Spe`, `Steel / ...`, Moves: `Heavy Slam`, `Earth Power`; `2,314` EXP)
         4. `Ariados` ♂ `Lv78` (`Bug / Poison`; `1,560` EXP)
-      - **`Dragon Tamer Reggie` `EC Chunk (2, 0)`** (`5 Pokémon` rotating-sightline Double Battle guarding the grass approach to `NEC Chunk` staircase `(3..4, 60)` — note `(-2..0, 0 -> -3)` or sweeping him at `100%` 6/6 HP w/ `Limulus` + `Psyche` `Spore` clears the base of the stairs!):
+      - **`Dragon Tamer Reggie` `EC Chunk (2, 0)`** (`5 Pokémon` rotating-sightline Double Battle guarding the grass approach to `NEC Chunk` staircase `(3..4, 60)`, `DEFEATED Turn 18359` w/ **`0` Bag items used**, **`+¥6,080`** + **`+378 Promethium`**):
         1. `Vakontite` ♀ `Lv84` (`Lead Foe 0`, `<103 Spe` obsidian wyvern Fakemon, `Rock / Dragon` [`2x` weak to `Close Combat`], Moves: `Stone Edge`, `DragonHammer`; `2,508` EXP)
-        2. `Gallagore` ♂ `Lv77` (`Lead Foe 1`, `Steel / ...` — switches out Turn 1 vs `Seraph` into `Poriferex`!)
+        2. `Gallagore` ♂ `Lv77` (`Lead Foe 1`, `104..160 Spe`, `Steel / ...`; `2,255` EXP)
         3. `Poriferex` ♂ `Lv76` (`<114 Spe` at `-1 Spe`, `Water / Dragon`, Move: `Dragon Pulse`; `2,442` EXP)
-        4. `Monstria` ♀ `Lv76` (`<114 Spe` at `-1 Spe`, `Poison / Dragon` [`2x` weak to `Psychic`], Moves: `Sludge Wave`, `Foul Play`, `Clang. Scale`)
-        5. `Scrafty` ♀ `Lv83` (`<103 Spe` at `-1 Spe`, `Dark / Fighting` [`2x` weak to `Close Combat` / `Drain Punch`], Move: `Crunch`)
+        4. `Monstria` ♀ `Lv76` (`>155 Spe` unboosted, `Poison / Dragon` [`2x` weak to `Psychic` & `Earth Power`], Moves: `Sludge Wave`, `Foul Play`, `Clang. Scale`; `2,247` EXP)
+        5. `Scrafty` ♀ `Lv83` (`<103 Spe` at `-1 Spe`, `Dark / Fighting` [`2x` weak to `Air Slash` & `Close Combat`], Moves: `Hi Jump Kick`, `Crunch`; `2,027` EXP)
     - **Outdoor Map Signboard `(45, 22)` (`Verified Turns 16618–16620`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."` Opens the interactive island map with Iris's live head icon at **`Farmstead`**.
     - **Honeysuckle Farmhouse `(47, 19)` (`Verified Turns 16621–16628`):**
       - **1F (`(4, 8)` exit):** Wife at `(6, 6)` notes her father-in-law upstairs tells tall tales and her husband believes every single one; stairs at `(6, 2)` climb to 2F `(8, 2)`.
