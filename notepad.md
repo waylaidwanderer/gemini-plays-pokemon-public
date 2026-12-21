@@ -1293,12 +1293,19 @@
         2. `Psudust` ♂ `Lv75` (`Foe 1`, `142..209 Spe`, `Bug / Ground`, Moves: `Rock Slide`/`Stone Edge`, **`Moonblast`**; `1,735` EXP)
         3. `Lunkahrgo` ♀ `Lv81` (`<103 Spe`, `Steel / ...`, Moves: `Heavy Slam`, `Earth Power`; `2,314` EXP)
         4. `Ariados` ♂ `Lv78` (`Bug / Poison`; `1,560` EXP)
-      - **`Dragon Tamer Reggie` `EC Chunk (2, 0)`** (`5 Pokémon` rotating-sightline Double Battle guarding the grass approach to `NEC Chunk` staircase `(3..4, 60)`, `DEFEATED Turn 18359` w/ **`0` Bag items used**, **`+¥6,080`** + **`+378 Promethium`**):
+      - **`Dragon Tamer Reggie` `EC Chunk (0, 0)`** (`5 Pokémon` rotating-sightline Double Battle at grid `(64, 0)` facing `Central Chunk (63, 0)` below `NEC Chunk` staircase `(3..4, 60)`, `DEFEATED Turn 18359` w/ **`0` Bag items used**, **`+¥6,080`** + **`+378 Promethium`**):
         1. `Vakontite` ♀ `Lv84` (`Lead Foe 0`, `<103 Spe` obsidian wyvern Fakemon, `Rock / Dragon` [`2x` weak to `Close Combat`], Moves: `Stone Edge`, `DragonHammer`; `2,508` EXP)
         2. `Gallagore` ♂ `Lv77` (`Lead Foe 1`, `104..160 Spe`, `Steel / ...`; `2,255` EXP)
         3. `Poriferex` ♂ `Lv76` (`<114 Spe` at `-1 Spe`, `Water / Dragon`, Move: `Dragon Pulse`; `2,442` EXP)
         4. `Monstria` ♀ `Lv76` (`>155 Spe` unboosted, `Poison / Dragon` [`2x` weak to `Psychic` & `Earth Power`], Moves: `Sludge Wave`, `Foul Play`, `Clang. Scale`; `2,247` EXP)
         5. `Scrafty` ♀ `Lv83` (`<103 Spe` at `-1 Spe`, `Dark / Fighting` [`2x` weak to `Air Slash` & `Close Combat`], Moves: `Hi Jump Kick`, `Crunch`; `2,027` EXP)
+      - **`Bird Punk Ratha` `NEC Chunk (9, 54)`** (`6 Pokémon` gag-bird Double Battle facing `Left` across `(7..8, 54)` above staircases `(3..4, 60)` & `(6..7, 58)` [`"Debate me on this one: Probopass counts as a bird, right?"`], `DEFEATED Turn 18401` w/ **`0` Bag items used**, **`+¥3,080`** + **`+385 Promethium`** — **`Seraph` -> `Lv84`**):
+        1. `Chupalibre` ♂ `Lv80` (`Lead Foe 0`, `162..209 Spe`, `Dark` [`2x` weak to Bug, `1x` to Flying], Move: `Night Slash`; `2,011` EXP)
+        2. `Serenight` ♂ `Lv79` (`Lead Foe 1`, `<225 Spe`, `Bug / Psychic`; OHKO'd Turn 1 by `Fiery Dance`, `2,008` EXP)
+        3. `Probopass` ♀ `Lv81` (`<103 Spe`, `Rock / Steel` [triggers `Limulus`'s `Anticipation`]; `2,129` EXP)
+        4. `Shimantle` ♀ `Lv78` (`104..160 Spe` island-mantle sea-slug Fakemon, **`Grass / Water`** [immune to `Spore`, `2x` weak to `Sludge Bomb`], Move: `Energy Ball`; `2,228` EXP)
+        5. `Acolith` ♀ `Lv82` (`<141 Spe`, `Flying / Ground`, Ability: **`Unnerve`**, Moves: `Earth Power`, `Hurricane`; `1,991` EXP)
+        6. `Fuloderma` ♀ `Lv77` (`<141 Spe` skull-masked volcanic Gila-monster Fakemon, `Fire / ...` [`2x`+ weak to `Earth Power`]; `2,530` EXP)
     - **Outdoor Map Signboard `(45, 22)` (`Verified Turns 16618–16620`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."` Opens the interactive island map with Iris's live head icon at **`Farmstead`**.
     - **Honeysuckle Farmhouse `(47, 19)` (`Verified Turns 16621–16628`):**
       - **1F (`(4, 8)` exit):** Wife at `(6, 6)` notes her father-in-law upstairs tells tall tales and her husband believes every single one; stairs at `(6, 2)` climb to 2F `(8, 2)`.
