@@ -53,5 +53,21 @@
       - **NW Crane `(23, 7)`** (west -> east): moved `(17..18, 4..5)` into `(24..26, 10..11)` bridging the 2nd-tier west stack (`(28, 14)` -> `(28, 12)` -> `(19, 12)` -> `(19, 20)` into SW yard).
       - **SW Crane `(20, 30)`** (east -> west): cleared the red container blocking `(27, 29..31)` (opening the main East Ground Corridor `y=30..31` -> South Pier waterfront `y=37+`) and dropped it at `(13..14, 27..29)` bridging the SW rooftop from ladder `(11, 33)` toward double ladders `(12, 24)` -> `(12, 22)`.
     - *Ladder Step Timing (Verified T23009):* Climbing **UP** a container ladder takes `2` `Up` presses (`y -> y-2`, or `3` if starting from bottom), while climbing **DOWN** a container ladder takes `3` `Down` presses (`y -> y+2`).
-  - **Loot:** `Full Restore` at `(42, 2)` (north of NE crane); **`Chóngcao Aux`** (Medicine Pocket) at `(10, 6)` (NW corner); **`Dream Ball`** at `(10, 26)` (SW corner).
-  - *Doubles Target Verification (T22931–T22932):* Both Left Ally and Right Ally default single-target moves to the **Top-Right (Slot 1) foe** (blinking white sprite); press `Left` to target the Left (Slot 2) foe.
+  - **Loot:** `Full Restore` at `(42, 2)` (north of NE crane); **`Chóngcao Aux`** (Medicine Pocket) at `(10, 6)` (NW corner); **`Dream Ball`** at `(10, 26)` (SW corner); **`Stardust`** at `(35, 43)` (south pier crates); **`Max Revive`** at `(46, 21)` (east pier aisle).
+  - *Doubles Target Verification (T22931–T22932):* Both Left Ally and Right Ally default single-target moves to the **Top-Right (Slot 1) foe** (blinking white sprite); press `Left` to target the Left (Slot 2) foe. Note: `Surf` (foes-only spread) STILL requires a final `A` confirmation on the blinking targets screen before Turn execution!
+  - *Crane Chair Timing (T23046, T23058):* Wait `sleep 2000` after stepping on crane cab seat `(2, 2)` so the ~1.5s screen-shake finishes before exiting.
+  - *Inn Heal Verification Rule (T23083):* NEVER blindly chain Enter Inn + Heal + Exit in one macro without visually confirming `"Your Pokémon are looking chipper!"` or inspecting Party HP bars.
+  - **Verified Speedrun Route from Inn Door `Port Ginseng (27, 17)` to East Pier Boss `(48, 25)` (0 bumps, T23084–T23087; cranes stay permanently rotated!):**
+    1. `(27, 17) -> (43, 53)`: `Down, Left x7, Down x10, Right x30, Down x11, Left x7, Down x14`.
+    2. `(43, 53) -> Docks (46, 12)`: `Left x16, Down x17, Right x10, Down x3, Left x2, Up x2, Left x2, Down x4, Right x10, Down, Right x3`.
+    3. `(46, 12) -> (35, 31)`: `Down x5, Left x18, Up x9, Down, Left x9, Down x13, Left x3, Down x9, Right x2, Down, Right x2, Down, Right x2, Up, Right x13`.
+    4. `(35, 31) -> (48, 25)`: `Down, Right x7, Up x8, Right x6`.
+
+## Triad Boss: `Yokozuna Itamifuji` ("The Mountain of Pain") — East Pier `(49..50, 25)`
+- **Format:** 6-mon Double Battle, Sumo/Heavyweight/Throw theme, uses `Full Restore`s! Custom battle prompt (`Hakkeyoi!`), full Yakuza back tattoo of **`Upbrute`**.
+- **Scouted Roster (Attempt 1 T23090–T23121, entered bruised -> blacked out with `0/4` items spent, `+2,430 EXP` banked):**
+  1. **Lead #1 (Top-Right): `Ochieetle ♂ Lv. 83`** — Armored cyan multi-armed sumo beetle. Huge weakness to Flying (`Orpheus` `Air Slash` hit ~70–85%!) and very high Phys Def (`Torrent Waterfall` ~15%). Knows **`Brutal Swing`** (Dark spread) & **`Phantom Force`** (2-turn semi-invulnerable Ghost). Faster than `Shellie` (`105`), slower than `Orpheus` (`136`) & `Caspian` (`247`).
+  2. **Lead #2 (Bottom-Left): `Draclobba ♀ Lv. 84`** — Grounded brown winged dragon (`Mold Breaker`, `Earth Power` hit neutrally for ~28%, resists Water `Surf`, weak to Fairy `Play Rough` [~50%]). Slower than `Shellie` (`105`). Knows **`Dual Chop`**, **`Seismic Toss`** (flat 84 dmg), & **`Storm Throw`** (guaranteed crit Fighting — ignores Intimidate!).
+  3. **Mon #3: `Praxe ♂ Lv. 85`** — Giant brown Pinsir-evolution. Faster than `Ares` (`121`), takes neutral Water (`Surf` ~25%). Knows **`Storm Throw`** (guaranteed crit Fighting — ignores Intimidate!).
+  4. **Back 3 (Unscouted):** Expected to include ace **`Upbrute`** (back tattoo).
+- **Rematch Game Plan:** Lead **`Orpheus` (Slot 1) + `Vulcan` (Slot 2)** at 100% HP/PP. Turn 1 `Intimidate` softens physical moves while `Vulcan Flamethrower` + `Orpheus Air Slash` deletes `Ochieetle` before `Phantom Force` and melts `Praxe`; `Vulcan Play Rough` + `Orpheus Air Slash` chunks `Draclobba`; `Shellie`/`Caspian`/`Electra` (`Sticky Web`!)/`Ares` anchor the backline.
