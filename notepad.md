@@ -1481,7 +1481,9 @@
           - **`Saltpeter Mine` (`Ghost Town (31, 23) <-> Saltpeter Mine (8, 5..6)`, `Verified Turns 18708–18718`):**
             - **Wild Encounters:** `Swoobat` (`Lv55`), `Roggenrola` (`Lv59`).
             - **Item Ball `(14, 10)` (`below entrance tracks`):** **`1x X Defend`** (`Collected Turn 18711`).
-            - **East Junction `(18..28, 5..14)`:** Splits between **North Passage `(18, 5) -> (18..34+, 3..5)`** and **South Staircase Zigzag `(27..28, 12..13) -> (13..14, 16..17)`** (`guarded by 4 HM05 Rock Smash boulders at (27, 8), (28, 9), (28, 10), & (27, 11)`).
+            - **East Junction `(18..28, 5..14)`:** Splits between **North Passage `(18, 5) -> (18..34+, 3..5)`** and **South Staircase Zigzag `(27..28, 12..13) -> (13..14, 16..17) -> (24..25, 24..25)`** (`guarded by 4 HM05 Rock Smash boulders at (27, 8), (28, 9), (28, 10), & (27, 11)`).
+            - **Blue-Capped Item Ball `1F (11, 31)` (`bottom of south switchback`):** **`1x Shiny Stone`** (`Collected Turn 18726`).
+            - **`Saltpeter Mine B1F` (`via 1F (12, 27) <-> B1F (8, 5..6)`, `Saved at B1F (19, 29) Turn 18731`, `Verified Turns 18726–18733`):** 5-tier central white staircase pit `(19..20, 8..29)` descending to a glowing cyan **Type Gem Crystal Vein `(19, 31)`** ring-fenced by 4 `HM05 Rock Smash` boulders `(19, 30), (18, 31), (20, 31), (19, 32)` (`harvested **`1x Normal Gem`** on `Turn 18732`, leaving a depleted white crystal base`).
         - **Embedded Cliff Mineral `(33, 23)`:** **`1x Slv. Apricore`** (`Collected Turn 18576`); **`Secret Base` Cliff Indent** sits at `(36, 25)`.
         - **`Kindler Boourns` `(41, 28)`** (`2 Pokémon` Double Battle guarding the northeast puddle & `Promethium` sparkle `(44, 25)`, `DEFEATED Turn 18592` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,160`** + **`+140 Promethium`**):
           1. `Magcargo` ♀ `Lv80` (`Lead Foe 0`, `Fire / Rock`; OHKO'd Turn 1 by `Athena`'s `Earth Power`, `1,725` EXP)
