@@ -460,15 +460,21 @@
       - **`Bug Catcher Grag` `(31, 59)`** (`2 Pokémon` Double Battle hidden behind tree canopy `(31..32, 60)` facing `Right` across `(33..35, 59)`, `DEFEATED Turn 18565` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,248`** + **`+139 Promethium`**):
         1. `Punxearth` ♂ `Lv81` (`Lead Foe 0`, `<143 Spe`, `Grass / Ground`, Move: `Earthquake`; `2,777` EXP)
         2. `Blomkappe` ♀ `Lv78` (`Lead Foe 1`, `Bug / Grass` [`2x`+ weak to `Sludge Bomb`], Move: `+1` Priority **`Powder`**; `2,340` EXP)
-      - **Abandoned Mining Town Layout (`(15..44, 23..45)`, `Verified Turns 18569–18592`):**
+      - **Abandoned Mining Town Layout (`(7..44, 23..45)`, `Verified Turns 18569–18612`):**
         - **Wild Encounters (`Tall Grass`):** **`#050 Scraggy` `Lv53`** (`Dark / Fighting` — caught first Ultra Ball after `Spore` & nicknamed **`Gavroche`**, **`PokéDex #103`**, `Turns 18577–18584`!).
         - **Item Ball `(22, 42)` (`between south cabins`):** **`1x Leaf Stone`** (`Collected Turn 18571`).
         - **Stewards Party Map Signboard `(31, 38..39)`** & **Item Ball `(32, 37)` (`outside boarded east 2-story saloon`):** **`1x Air Balloon`** (`Collected Turn 18573`).
+        - **Item Ball `(15, 34)` (`outside unboarded West 2-Story Building (12, 34)`):** **`1x Mental Herb`** (`Collected Turn 18610`).
+        - **Cyan `Promethium` Sparkles:** **`(44, 25)`** (`Collected Turn 18593` across walkable shallow puddle `(42, 26..27)`) and **`(7, 31)`** (`Collected Turn 18611`).
         - **Abandoned Mine Entrance `(31, 23)`:** Northern cliff mine portal with walkable minecart rails `(29..31, 24..37)` and walkable ground wagon wheel `(32, 24)`.
         - **Embedded Cliff Mineral `(33, 23)`:** **`1x Slv. Apricore`** (`Collected Turn 18576`); **`Secret Base` Cliff Indent** sits at `(36, 25)`.
         - **`Kindler Boourns` `(41, 28)`** (`2 Pokémon` Double Battle guarding the northeast puddle & `Promethium` sparkle `(44, 25)`, `DEFEATED Turn 18592` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,160`** + **`+140 Promethium`**):
           1. `Magcargo` ♀ `Lv80` (`Lead Foe 0`, `Fire / Rock`; OHKO'd Turn 1 by `Athena`'s `Earth Power`, `1,725` EXP)
           2. `Chandelure` ♂ `Lv79` (`Lead Foe 1`, `<161 Spe`, `Ghost / Fire`; `2,370` EXP)
+        - **`Hustler Baozha` `(20, 38)`** (`3 Pokémon` `"Kaboom?"` Explosion-theme rotating-sightline Double Battle, `DEFEATED Turn 18604` w/ **`0` Bag items used**, **`+¥5,120`** + **`+195 Promethium`**):
+          1. `Weezing` ♂ `Lv82` (`Lead Foe 0`, `<161 Spe`, `Poison`, Move: `Explosion`; `2,014` EXP)
+          2. `Forretress` ♂ `Lv77` (`Lead Foe 1`, `<143 Spe`, `Bug / Steel`, Moves: `Protect`, `Explosion` [crippled by `Athena`'s `-2 Atk` `FeatherDance` before blowing up its own `Weezing`!]; `1,793` EXP)
+          3. `Exegglint` ♀ `Lv80` (`>161 Spe` [`Choice Scarf`?], `Grass / ...`, Move: `Explosion`; `2,422` EXP)
 - **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
   - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
   - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`

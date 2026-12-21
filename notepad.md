@@ -22,8 +22,7 @@
   - `Rock Climb` (**`HM08 Rock Climb` + Badge #8 `Legacy Badge` UNLOCKED Turn 12048!** Burned & ejected by `Ancient Monolith` in `Elderflower Archives Basement (7, 13)`!): **`Route 23 (24, 48..49)` -> `Peak of Kings (2, 2)` (`COMPLETED Turn 13163!`)**; `Upper Route 23 (48, 16..17)` (`non-native Pokémon spotted by Hem`); `Route 23` southern handhold `(51, 48)`; Route 5 eastern ridge cliff wall `(44, 17)`; Route 7 `(36, 22)` -> Item Ball `(37, 25)`, `(58, 24..26)` -> Item Ball `(58, 22)`, `(16..18, 14..16)`, and `(78, 23..24)`; Route 13 Mandrake Side mountain wall `(91, 21..23)` west of `Reservoir Tunnel`; `Apocryphal Bastion` eastern shortcut `(41, 38..39)`, western wall `(8, 36..39)` -> Blue Item Ball `(12, 45)`, Central Sanctum wall `(27, 22..23)` -> Gold TM/HM Ball `(29, 28)`, & Upper Bastion summit shortcut `(43, 22..25)`.
   - `Rock Smash` (**`HM05 Rock Smash` + Badge #2 UNLOCKED Turn 3040!** Permanently in `Athena`'s Party sub-menu): Route 9 desert Item Ball `(16, 36)` & shortcut boulders (`(9, 22)`, `(43, 25)`, `(35, 37)`); Route 10 western `Desert Bypass` `(15, 34)`/`(5, 27)` (+ `Strength` `(13, 38)`) & southern `Route 11` canyon gate `(19..20, 43)` (-> Item Ball `(16, 42)`); Stardust Dunes `(6, 16)` (-> NW Item Ball `(5, 16)`), `(11, 28)`, `(21, 24)`, & southern `Route 11` border `(18..23, 41..43)`; Glittering Grotto B1F `(35, 18)` & `(36, 17)` (shortcut to Western B1F).
   - `Strength` (**`HM04 Strength` UNLOCKED Turn 8386!** Gifted by Lab-Coat Scientist in `Charnushka Stop (13, 8)` & taught to `Limulus` Turn 8392!): Clears collapsed generator tunnel debris in `Charnushka Stop` + unlocks `Route 10` western `Desert Bypass` boulder `(13, 38)`!
-  - **Route 7 South Border (`Route 7 (48..49, 45) -> Route 8 / South Map (1..2, 0)`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`).
-  - **Route 7 Underground Water Cave Rumor (Otto's Advice, Turn 808–809):** Hidden way underground below **Route 7** leads to a crystal-clear ice-cold water cave where Otto's buddy swims.
+  - **Route 7 South Border & Underground Water Cave (`Route 7 (48..49, 45) -> South Map (1..2, 0)`, `Confirmed by Match Call Turn 18612`):** Optional rainy canyon sub-route (`Apricorn Tree (4, 16)`, stairs `(11..12, 10)`) leading to a moldy cave at the **Southern end of Route 7** (`matching Otto's Turn 808–809 ice-cold underground water cave rumor`).
   - **Desert Fallen-Star Valley Rumor (`FOUND Turn 2043` — `Stardust Dunes` east of `Route 10 (40, 31)`!):** Pink Stardust valley where a star once fell (`caught #123 Pupnik Vostok`).
   - **Route 12 Outskirts Abandoned Farm Rumor (Otto's Advice at `Route 11 (69, 11)`, `Turn 3326`):** A guy in Speedwell used to have a quiet rancher's farm on the outskirts of **Route 12**.
   - **Patchy's Elite-Four-Tier Superboss Leads (`Accepted in Wormwood Borough (14, 12)`, `Turn 6554–6558`):** Lead #1 = **Masked Man Apparition** on **`Sunbleached Cliffs`** (`east of Wormwood Borough`, unscaled Elite-Four-level superboss — defer until League-ready!).
@@ -1472,15 +1471,21 @@
       - **`Bug Catcher Grag` `(31, 59)`** (`2 Pokémon` Double Battle hidden behind tree canopy `(31..32, 60)` facing `Right` across `(33..35, 59)`, `DEFEATED Turn 18565` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,248`** + **`+139 Promethium`**):
         1. `Punxearth` ♂ `Lv81` (`Lead Foe 0`, `<143 Spe`, `Grass / Ground`, Move: `Earthquake`; `2,777` EXP)
         2. `Blomkappe` ♀ `Lv78` (`Lead Foe 1`, `Bug / Grass` [`2x`+ weak to `Sludge Bomb`], Move: `+1` Priority **`Powder`**; `2,340` EXP)
-      - **Abandoned Mining Town Layout (`(15..44, 23..45)`, `Verified Turns 18569–18592`):**
+      - **Abandoned Mining Town Layout (`(7..44, 23..45)`, `Verified Turns 18569–18612`):**
         - **Wild Encounters (`Tall Grass`):** **`#050 Scraggy` `Lv53`** (`Dark / Fighting` — caught first Ultra Ball after `Spore` & nicknamed **`Gavroche`**, **`PokéDex #103`**, `Turns 18577–18584`!).
         - **Item Ball `(22, 42)` (`between south cabins`):** **`1x Leaf Stone`** (`Collected Turn 18571`).
         - **Stewards Party Map Signboard `(31, 38..39)`** & **Item Ball `(32, 37)` (`outside boarded east 2-story saloon`):** **`1x Air Balloon`** (`Collected Turn 18573`).
+        - **Item Ball `(15, 34)` (`outside unboarded West 2-Story Building (12, 34)`):** **`1x Mental Herb`** (`Collected Turn 18610`).
+        - **Cyan `Promethium` Sparkles:** **`(44, 25)`** (`Collected Turn 18593` across walkable shallow puddle `(42, 26..27)`) and **`(7, 31)`** (`Collected Turn 18611`).
         - **Abandoned Mine Entrance `(31, 23)`:** Northern cliff mine portal with walkable minecart rails `(29..31, 24..37)` and walkable ground wagon wheel `(32, 24)`.
         - **Embedded Cliff Mineral `(33, 23)`:** **`1x Slv. Apricore`** (`Collected Turn 18576`); **`Secret Base` Cliff Indent** sits at `(36, 25)`.
         - **`Kindler Boourns` `(41, 28)`** (`2 Pokémon` Double Battle guarding the northeast puddle & `Promethium` sparkle `(44, 25)`, `DEFEATED Turn 18592` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,160`** + **`+140 Promethium`**):
           1. `Magcargo` ♀ `Lv80` (`Lead Foe 0`, `Fire / Rock`; OHKO'd Turn 1 by `Athena`'s `Earth Power`, `1,725` EXP)
           2. `Chandelure` ♂ `Lv79` (`Lead Foe 1`, `<161 Spe`, `Ghost / Fire`; `2,370` EXP)
+        - **`Hustler Baozha` `(20, 38)`** (`3 Pokémon` `"Kaboom?"` Explosion-theme rotating-sightline Double Battle, `DEFEATED Turn 18604` w/ **`0` Bag items used**, **`+¥5,120`** + **`+195 Promethium`**):
+          1. `Weezing` ♂ `Lv82` (`Lead Foe 0`, `<161 Spe`, `Poison`, Move: `Explosion`; `2,014` EXP)
+          2. `Forretress` ♂ `Lv77` (`Lead Foe 1`, `<143 Spe`, `Bug / Steel`, Moves: `Protect`, `Explosion` [crippled by `Athena`'s `-2 Atk` `FeatherDance` before blowing up its own `Weezing`!]; `1,793` EXP)
+          3. `Exegglint` ♀ `Lv80` (`>161 Spe` [`Choice Scarf`?], `Grass / ...`, Move: `Explosion`; `2,422` EXP)
 - **`Port Ginseng` (`Southeast Coast Town Chunk`, `North Seamless Border: Ginseng Rice Fields (25..26, 63) <-> Port Ginseng (25..26, 0)`, `Entered Turn 16848`):**
   - **Northern Rice Terraces `(25..36, 0..13)` (`Verified Turns 16848–16851`):** Descends wooden stairs `(29..30, 3)` -> `(32..34, 10)` into town; overworld blue Pokémon wades in upper paddy `(27, 7)` and rice farmer works paddy `(37, 12)`.
   - **Town Sign `(35, 18)`:** `"- Port Ginseng - Our auspicious home along the waves."`
