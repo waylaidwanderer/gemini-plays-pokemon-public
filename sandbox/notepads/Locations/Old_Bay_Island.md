@@ -186,15 +186,19 @@
     - **`#228 Heracross`** (`Lv68`, `Bug / Fighting`, `4'11"`, `119.0 lbs.`, Move: `Megahorn`; caught & nicknamed **`Hippolyta`** at `(22, 44)` on `Turns 17860–17868`, **PokéDex `#100`**!).
   - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511, 17831–17854`):**
     - Sandy road `(0..30, 11)` hits the eastern mountain wall at `(30, 11)` and curves south (`(30, 11..25) -> (26, 25..39) -> (18..24, 38..51)`):
-      - **Lower Western Valley (`via white diagonal / stairs descending west at (24, 21) -> (20, 23)`, `Verified Turns 17846–17854`):**
+      - **Lower Western Valley (`via HM08 Rock Climb (3, 14..15) [(3, 13) <-> (3, 16), Verified Turn 18202] or white diagonal / stairs descending west at (24, 21) -> (20, 23)`, `Verified Turns 17846–17854`):**
         - **Item Ball `(19, 19)`:** **`1x X Attack`** (`Collected Turn 17847`).
         - **`Youngster Ibbert` `(10, 39)`** (`2 Pokémon` Double Battle, `DEFEATED Turn 17852` **`2-0` w/ `0` Bag items used**, **`+¥1,280`** + **`+124 Promethium`**):
           1. `Resonhare` ♀ `Lv77` (`Foe 0`, `>159 Spe` & `<225 Spe` evolved `#010 Shope`, `Fairy / Steel` or `Fairy / Ice`, Move: `Play Rough`; OHKO'd by `Fiery Dance`, `1,540` EXP)
           2. `Whiplace` ♂ `Lv80` (`Foe 1`, `<225 Spe`, `Grass / ...`; OHKO'd Turn 1 by `Fiery Dance`, `1,885` EXP)
         - Note: this lower valley sits 1 cliff tier *below* `Spelunker Hobart (10, 51)` & `Wooden Canyon Bridge (14..20, 52..53)`.
-      - **Eastern Clearing `(33..46, 19..37)` (`Verified Turns 17832–17845`):**
+      - **Eastern Clearing `(33..63, 19..38)` -> Eastern Mountain Pass Stairs `(60, 35..36)` into `NEC Chunk` (`Verified Turns 17832–17845, 18192–18218`):**
         - **`Bunny Carrie` `(38, 24..27)`** (`6 Pokémon` patrolling Double Battle, `"SPECIAL ATTACK: BUNNYSTORM!"`, `DEFEATED Turn 17845` **`6-0` w/ `0` Bag items used**, **`+¥4,536`** + **`+241 Promethium`** — **`Demeter` -> `Lv82`**): `6x Gloslug` (`Lv76 ♂`, `Lv77 ♀` [`Power Whip`], `Lv78 ♂`, `Lv79 ♀`, `Lv80 ♂`, `Lv81 ♂`).
-        - **Flower-Ring Apricorn Tree `(43, 32)`:** **`1x Blk. Apricorn`** (`Collected Turn 17834`); south edge `(37..46, 37)` abuts a raised cliff plateau holding a blue-roofed building at `(48..51, 41)`.
+        - **Flower-Ring Apricorn Tree `(43, 32)`:** **`1x Blk. Apricorn`** (`Collected Turn 17834`); south edge `(37..46, 37)` abuts a raised cliff plateau holding `Old Bay Fertilizer Co.` (`note: dashed northern rims (30, 40) & (44, 38) behind the factory are one-way southward jump ledges, Verified Turns 18192–18196, and a daily rotating Gentleman/Collector stands on ridge (34, 35)`).
+        - **`Psychic Heimdall` `(53, 35)`** (`2 Pokémon` non-Psychic Double Battle facing `Up` in tall grass `(47..55, 31..37)`, `DEFEATED Turn 18218` w/ **`0` Bag items used**, **`+¥5,904`** + **`+134 Promethium`**; `"In fact, I don't have any Psychic-types!"`):
+          1. `Incuram` ♀ `Lv78` (`Foe 0` [Right sprite], `>161 Spe` & `<225 Spe` non-Psychic evolved `#274 Inculamb`, Move: **`Final Gambit`**; `1,961` EXP)
+          2. `Bogrudge` ♀ `Lv82` (`Foe 1` [Left sprite], `<225 Spe`, `Grass / Ground`, Move: **`Earthquake`**; `2,401` EXP)
+        - **Eastern Mountain Pass Stairs `(60, 35..36)`:** Reached via `(53, 34) -> (56, 34..37) -> (57..59, 37) -> (59..60, 36)` around cliff corner `(57..59, 35..36)`, climbing east across `NC Chunk (63, 35..36) <-> NEC Chunk (0, 35..36)`!
       - **Eastern `Old Bay Fertilizer Co.` Ascent (`via white diagonal / stairs climbing east at (23, 51) -> (26, 49)`, `Verified Turns 17857–17877`):**
         - **Item Ball `(29, 39)` (`middle road east nook`):** **`1x Max Revive`** (`Collected Turn 17858`).
         - **Item Ball `(29, 48)` (`top of white / stairs`):** **`1x Elixir`** (`Collected Turn 17871`).
