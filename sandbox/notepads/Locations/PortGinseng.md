@@ -21,7 +21,7 @@
   - **Stall #4 `(46, 27)` (Bakery):** Sells **`Big Baozi`** (`₽2,500`).
   - Green Apricorn Tree at `(38, 31)`.
 - **Enterable Traditional Buildings (7-tile-wide checkered roofs):**
-  - **`(58, 25)` (NE Canal House — `Uncle Zhao`, MAIN STORY QUEST!):** Community elder who knows about our run-in with **Triad boss `Itamifuji`** in New Old Bay City; reports Itamifuji is overworking employees at **the docks South of Port Ginseng** running an illicit exportation racket (Promethium!) and asks Astra for help!
+  - **`(58, 25)` (NE Canal House — `Uncle Zhao`, MAIN STORY QUEST ACTIVE!):** Community elder who knows about our run-in with **Triad boss `Itamifuji`** in New Old Bay City; reports Itamifuji is overworking employees at **the docks South of Port Ginseng** running an illicit exportation racket (Promethium!). Instructed Astra: **"Go and speak with the guard in front of the shipyard gates. I will meet you there."**
   - `(32, 37)`, `(46, 37)`, `(32, 50)` — central/lower harbor buildings (unexplored).
 - **Harbor, Bridges, & Key Leads:**
   - Arched east canal bridges at `(52..53, 28)` & `(52..53, 39)`; harbor pier bridge at `(42..44, 41..44)`.
