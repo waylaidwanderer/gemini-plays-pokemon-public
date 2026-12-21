@@ -230,6 +230,11 @@
                 4. `Cinccino` ♀ `Lv76` (`Normal`; `1,791` EXP)
                 5. `Scrafty` ♂ `Lv79` (`>102 Spe`, `Dark / Fighting`, Ability: **`Moxie`**, Move: `Head Smash`; `1,929` EXP)
                 6. `Chandelure` ♀ `Lv81` (`Ghost / Fire`, Moves: `Shadow Ball`, `Overheat`, `Pain Split`; `2,430` EXP)
+            - **Northwest Gallery (`west of Ace Trainer Remy (17, 8) via (14, 9) -> (12, 12)`, `Verified Turns 18103–18127`):**
+              - **`Ruin Maniac Terra` `(8, 12)`** (`3 Pokémon` gem-theme Double Battle facing `Right`, `DEFEATED Turn 18126` **`3-0` w/ `0` faints & `0` Bag items used**, **`+¥4,480`** + **`+190 Promethium`**):
+                1. `Slizón` ♂ `Lv82` (`Foe 0` [Right sprite], `>161 Spe` pink-crystal skink Fakemon, `Rock / Ghost` or `Poison / Ghost` [`2x` weak to `Earth Power`], Moves: `Shadow Ball`, **`Destiny Bond`**; `937` EXP)
+                2. `Hyaligao` `Lv77` (`Foe 1` [Left sprite], `<141 Spe` Genderless crystal-lion Fakemon, `Rock / ...` [`0.5x` resists Fire, `2x` weak to `Earth Power`], Move: `Stone Edge`; `2,277` EXP)
+                3. `Spiritomb` ♀ `Lv80` (`<102 Spe`, `Ghost / Dark`, Ability: `Infiltrator`, Moves: `Shadow Ball`, `Dark Pulse`; `1,920` EXP)
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
