@@ -235,6 +235,8 @@
                 1. `Slizón` ♂ `Lv82` (`Foe 0` [Right sprite], `>161 Spe` pink-crystal skink Fakemon, `Rock / Ghost` or `Poison / Ghost` [`2x` weak to `Earth Power`], Moves: `Shadow Ball`, **`Destiny Bond`**; `937` EXP)
                 2. `Hyaligao` `Lv77` (`Foe 1` [Left sprite], `<141 Spe` Genderless crystal-lion Fakemon, `Rock / ...` [`0.5x` resists Fire, `2x` weak to `Earth Power`], Move: `Stone Edge`; `2,277` EXP)
                 3. `Spiritomb` ♀ `Lv80` (`<102 Spe`, `Ghost / Dark`, Ability: `Infiltrator`, Moves: `Shadow Ball`, `Dark Pulse`; `1,920` EXP)
+              - **One-Way Basement Hole `(1, 22)` -> `Old Bay Fertilizer Co. B1F` `(4, 7)` (`Verified Turns 18133–18150`):**
+                - Upper B1F catwalk `(1..28, 6..8)` descends intact central staircase `(17, 9) -> (17, 13)` into an overgrown nitrate-runoff chamber `(1..28, 13..33)` (`no exit stairs on outer walls — bring Escape Rope or Dig!`) housing static **Super-Pokémon `Boss Sunflora` ♂ `Lv85` at `(14, 25)`** (`"This sunflower is abnormally large. -> Try to pluck a petal? > Yes / No"`, matching the Chinatown 2F ecological survey scientists' rumor!).
       - Cyan **`Promethium` ground sparkle** visible at `(13, 38)` above western sandy road `(12..14, 39..42)`, with wooden farm fence beginning at `(16..20, 52)`.
     - **Field Trainer `(23, 48)` (`Super Nerd Breen`, `3 Pokémon` Double Battle, `DEFEATED Turn 16532` w/ `0` Bag items used, **`+¥3,080`** + **`211 Promethium`** — `Psyche` -> `Lv81`, `Demeter` -> `Lv79`):**
       1. `Fisionchip` ♂ `Lv80` (`Fire / Ghost`, Ability: **`Flame Body`**, Moves: `Burn Up` [removes Fire type -> pure Ghost], `Shadow Ball`; `1,942` EXP)
