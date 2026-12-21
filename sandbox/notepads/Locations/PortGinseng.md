@@ -22,9 +22,13 @@
   - Green Apricorn Tree at `(38, 31)`.
 - **Enterable Traditional Buildings (7-tile-wide checkered roofs):**
   - **`(58, 25)` (NE Canal House — `Uncle Zhao`, MAIN STORY QUEST ACTIVE!):** Community elder who knows about our run-in with **Triad boss `Itamifuji`** in New Old Bay City; reports Itamifuji is overworking employees at **the docks South of Port Ginseng** running an illicit exportation racket (Promethium!). Instructed Astra: **"Go and speak with the guard in front of the shipyard gates. I will meet you there."**
-  - `(32, 37)`, `(46, 37)`, `(32, 50)` — central/lower harbor buildings (unexplored).
-- **Harbor, Bridges, & Key Leads:**
-  - Arched east canal bridges at `(52..53, 28)` & `(52..53, 39)`; harbor pier bridge at `(42..44, 41..44)`.
-  - **Suspicious Sunglasses/Visor NPC at SE Cobblestone Pier `(61, 47)`** (south of `(61, 43)` across bridge `(52..53, 39)` — possible Black Sands PMC / Itamifuji / Lucy / Harbor Boss lead!).
-  - **SE Concrete Truck Parking Lot `(32..47, 56..62)`** (blue box trucks & orange car; cliff railing `y=63`).
-  - **West Exits (toward `Port Ginseng Docks` / `Secured Building`):** Cobblestone avenue `y=27..29` west past `x=13`, and lower sandy road west past `(21, 52)`.
+  - **`(17, 42)` (Hidden SW Woods House — Ultimate Starter Move Tutor):** Teaches **`Frenzy Plant`**, **`Blast Burn`**, **`Hydro Cannon`** to loyal starters (reached via sandy path north from `(15, 53)`).
+  - **`(46, 37)` (Harbor House NE):** Retired Shipping Captain hints dock containers hold cargo *"better left unasked."*
+  - **`(32, 37)` (Harbor House NW):** Overworked Dockworker warns **Itamifuji** is a *"mad dog"* pushing workers double/triple shifts and will *"crush you like an ant."*
+  - **`(32, 50)` (Harbor House SW):** Fishermen's Mother thankful her sons fish instead of working *"that devil's den south of town."*
+- **Harbor, Bridges, Exits, & Key Leads:**
+  - Arched east canal bridges at `(52..53, 28)` & `(52..53, 39)`; harbor pier bridge at `(42..44, 41..44)`; Map Billboard at `(11..12, 26)`.
+  - **`Port Ginseng Docks` / Shipyard Gates (`(27..28, 64..65)`):** Barbed-wire shipyard entrance south of the SE truck lot (`(32..47, 56..62)`) guarded by black-suit Triad Guard at **`(27, 65)`** beside yellow cranes and **`BF` trefoil-emblem shipping containers**!
+  - **`Secured Building` Entrance (`Port Ginseng (0, 54)` -> `Old Bay Island (64, 54)` -> `(55, 53..54)`):** West past lower sandy road `(22, 52)` & stairs `(8, 52..53)` -> `"CONDEMNED"` sign `(60, 52)` -> barbed-wire compound, guard booth, and storage drums at `(55, 53..54)`!
+  - **Upper West Exit (`(2..3, 27..28)`):** Double stone stairs west into Old Bay Island hills (Market Elder notes Super-Pokémon mostly stay in the hills to the West).
+  - **Suspicious Sunglasses/Visor NPC at SE Cobblestone Pier `(61, 47)`** (unchecked — check after docks!).
