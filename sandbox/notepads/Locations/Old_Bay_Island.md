@@ -274,6 +274,13 @@
       - Barn interior `(7, 10)` has straw floor piles & 5 back-wall hay troughs (`no NPCs/items`).
       - **Farmer `(41, 15)` (`Crop Circles Clue!`):** `"Trainers are always millin' about in my corn field. I can't blame 'em. Weird things tend to happen out there. I just wish they'd stop flattening circles in my crops!"`
       - **Southern Corn Field (`via stairs (38..39, 25) -> (38, 28..35+)`, `Verified Turns 16634, 18280–18286`):** Corn stalks are walkable even on the `Bicycle` (`x = 56` passes underneath the Wooden Overpass Bridge on the upper cornfield tier before dead-ending at cliff `(54..57, 10..13)`). Holds **Item Ball `(44, 28)` = `1x Escape Rope`** (`Collected Turn 18281`), flattened **crop circle clearing `(45, 32..33)`** (`no immediate step trigger`), and **Item Ball `(55, 37)` = `1x Poké Doll`** (`Collected Turn 18286`).
+    - **Sunken Eastern Underpass Highway `(58..62, 46 -> 0)` -> `NEC Chunk` (`Entered via EC Chunk (1, 50..46) -> Central Chunk (61, 46)`, `Verified Turns 18295–18306`):**
+      - Passes straight north **underneath** the `Central <-> EC` Wooden Overpass Bridge `(55..63, 24..25)`.
+      - **`Bug Catcher Dana` `(57, 34)`** (`4 Pokémon` rotating-sightline Double Battle w/ 4-tile sightline to `(61, 34)`; clue: **`"I heard a legendary bug hunter came here to this island! Have you seen him?"`** [pointing to `"K."` from the `Trainer Club` note!]; `DEFEATED Turn 18306` w/ **`0` Bag items used**, **`+¥1,296`** + **`+257 Promethium`**):
+        1. `Serenight` ♀ `Lv76` (`Foe 0`, `<161 Spe`, `Bug / Psychic`; OHKO'd Turn 1 by `Pollen Puff`)
+        2. `Psudust` ♂ `Lv75` (`Foe 1`, `142..209 Spe`, `Bug / Ground`, Moves: `Rock Slide`/`Stone Edge`, **`Moonblast`**; `1,735` EXP)
+        3. `Lunkahrgo` ♀ `Lv81` (`<103 Spe`, `Steel / ...`, Moves: `Heavy Slam`, `Earth Power`; `2,314` EXP)
+        4. `Ariados` ♂ `Lv78` (`Bug / Poison`; `1,560` EXP)
     - **Outdoor Map Signboard `(45, 22)` (`Verified Turns 16618–16620`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."` Opens the interactive island map with Iris's live head icon at **`Farmstead`**.
     - **Honeysuckle Farmhouse `(47, 19)` (`Verified Turns 16621–16628`):**
       - **1F (`(4, 8)` exit):** Wife at `(6, 6)` notes her father-in-law upstairs tells tall tales and her husband believes every single one; stairs at `(6, 2)` climb to 2F `(8, 2)`.
