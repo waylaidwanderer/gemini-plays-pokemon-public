@@ -198,7 +198,14 @@
         - **`Psychic Heimdall` `(53, 35)`** (`2 Pokémon` non-Psychic Double Battle facing `Up` in tall grass `(47..55, 31..37)`, `DEFEATED Turn 18218` w/ **`0` Bag items used**, **`+¥5,904`** + **`+134 Promethium`**; `"In fact, I don't have any Psychic-types!"`):
           1. `Incuram` ♀ `Lv78` (`Foe 0` [Right sprite], `>161 Spe` & `<225 Spe` non-Psychic evolved `#274 Inculamb`, Move: **`Final Gambit`**; `1,961` EXP)
           2. `Bogrudge` ♀ `Lv82` (`Foe 1` [Left sprite], `<225 Spe`, `Grass / Ground`, Move: **`Earthquake`**; `2,401` EXP)
-        - **Eastern Mountain Pass Stairs `(60, 35..36)`:** Reached via `(53, 34) -> (56, 34..37) -> (57..59, 37) -> (59..60, 36)` around cliff corner `(57..59, 35..36)`, climbing east across `NC Chunk (63, 35..36) <-> NEC Chunk (0, 35..36)`!
+        - **One-Way Downward Mud Slide `(60, 35..36)` & East-of-Factory Corridor `(60, 37..55)` -> `NEC Chunk (0, 56)` Pass (`Verified Turns 18226–18245`):**
+          - `(60, 35..36)` is a one-way downward mud slide (`cannot be climbed northward from (60, 37)`).
+          - Riding south along `x = 60` (`(60, 37..55)`, east of `Old Bay Fertilizer Co. (50, 46)`) passes **`Hustler Kahn` `(59, 47)`** (`4 Pokémon` rotating-sightline Double Battle, `DEFEATED Turn 18243` w/ **`0` Bag items used**, **`+¥5,248`** + **`+240 Promethium`** — **`Limulus` -> `Lv83`**):
+            1. `Cassowar` ♂ `Lv79` (`Foe 0`, `>210 Spe`, `Fighting / Flying`, Move: `Brave Bird`; `2,054` EXP)
+            2. `Rockem` `Lv81` (`Foe 1`, `<210 Spe` Genderless `Ice / Rock`, Move: **`Ice Hammer`** [lowers user's Speed `-1`]; `1,967` EXP)
+            3. `Gunkluster` `Lv82` (`<141 Spe` `Poison`, Ability: **`Multicell`** [transforms between large cluster >=50% HP and small cell <50% HP], Move: `Sludge Wave`; `2,518` EXP)
+            4. `Snaptrap` ♂ `Lv78` (`>141 Spe` potted venus-flytrap dinosaur Fakemon, `Grass / ...`, Ability: **`Arena Trap`** [prevents grounded foes from switching!]; `1,727` EXP)
+          - At the bottom of the corridor (`(53..60, 53..55)`, which also connects west underneath `Old Bay Fertilizer Co.`!), `(60, 55) -> (63, 55..56)` crosses seamlessly east into **`NEC Chunk (0..1, 56)`** (`below elevated NEC Chunk Item Ball (1, 51) and above wooden stairs (3, 60)`).
       - **Eastern `Old Bay Fertilizer Co.` Ascent (`via white diagonal / stairs climbing east at (23, 51) -> (26, 49)`, `Verified Turns 17857–17877`):**
         - **Item Ball `(29, 39)` (`middle road east nook`):** **`1x Max Revive`** (`Collected Turn 17858`).
         - **Item Ball `(29, 48)` (`top of white / stairs`):** **`1x Elixir`** (`Collected Turn 17871`).
