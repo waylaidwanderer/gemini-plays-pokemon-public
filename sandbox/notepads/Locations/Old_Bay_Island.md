@@ -288,6 +288,7 @@
         4. `Monstria` ♀ `Lv76` (`>155 Spe` unboosted, `Poison / Dragon` [`2x` weak to `Psychic` & `Earth Power`], Moves: `Sludge Wave`, `Foul Play`, `Clang. Scale`; `2,247` EXP)
         5. `Scrafty` ♀ `Lv83` (`<103 Spe` at `-1 Spe`, `Dark / Fighting` [`2x` weak to `Air Slash` & `Close Combat`], Moves: `Hi Jump Kick`, `Crunch`; `2,027` EXP)
       - **Sunken Underpass Extension into `NEC Chunk` (`Verified Turns 18374–18410`):** Climbing `NEC Chunk` staircases `(3..4, 60)` & `(6..7, 58)` enters a grassy canyon lane `(6..9, 57 -> 43)` bounded on the east by the `Old Bay Nature Reserve` western border fence `x = 10` (`ninja/hunter visible inside the Safari grass at (15, 43)`), passing **underneath** an overhead wooden suspension bridge `(5..14+, 49..50)` along column `x = 8` directly to a **diagonal `\` white stone staircase `(8, 43) -> (5, 41)`** that climbs onto the upper `NEC Chunk` mountain plateau!
+      - **Item Ball `NEC Chunk (1, 51)`:** **`1x Dusk Ball`** (`Collected Turn 18412`).
       - **`Lass Felicia` `NEC Chunk (2, 44)`** (`2 Pokémon` rotating-sightline Double Battle on the upper `NEC Chunk` plateau, `DEFEATED Turn 18409` **`2-0` in 1 turn w/ `0` faints & `0` Bag items used**, **`+¥1,848`** + **`+121 Promethium`**):
         1. `Slurpuff` ♀ `Lv82` (`Lead Foe 0`, `<228 Spe`, `Fairy`; OHKO'd Turn 1 by `Sludge Bomb`, `1,968` EXP)
         2. `Jolet` ♂ `Lv77` (`Lead Foe 1`, `>141 Spe` & `<228 Spe`, `Electric`, Move: `Drill Run`; OHKO'd Turn 1 by `Earth Power`, `1,705` EXP)
