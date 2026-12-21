@@ -1196,7 +1196,12 @@
   - **Wild Encounters (`Tall Grass (0..14+, 9..13)` & `(19..24, 41..47)`):**
     - **`#014 Sunflora`** (`Lv62`, `Grass / Psychic`, `7'10"`, Ability: **`Flower Veil`** [immune to non-volatile status & stat drops!], split evolution of `#012 Kernut`; caught & nicknamed **`Helios`** on `Turns 16487–16502`, PokéDex `#97`).
     - **`#228 Heracross`** (`Lv68`, `Bug / Fighting`, `4'11"`, `119.0 lbs.`, Move: `Megahorn`; caught & nicknamed **`Hippolyta`** at `(22, 44)` on `Turns 17860–17868`, **PokéDex `#100`**!).
-  - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511, 17831–17854`):**
+  - **North-Central Road & Homestead Approach (`Verified Turns 16503–16511, 17831–17854, 18436–18443`):**
+    - **`Bug Catcher Curtis` `NC Chunk (18, 12)`** (`4 Pokémon` daily rotating lizard-theme Double Battle facing `Up` across `(18, 11)` [`"Don't tell anyone, but I'm actually a lizard catcher."`], `DEFEATED Turn 18443` w/ **`0` Bag items used**, **`+¥1,280`** + **`+171 Promethium`**):
+      1. `Anolite` ♀ `Lv78` (`Lead Foe 0`, `Normal`, Move: `Slam`; `278` EXP)
+      2. `Geckgrande` ♀ `Lv82` (`Lead Foe 1`, evolved `#085 Anolite`, `878` EXP)
+      3. `Hairdyo` ♀ `Lv80` (`<161 Spe`, **`Poison / Dark`** [resists `Sludge Bomb` `0.5x`, affected by `Spore`], Ability: `Unnerve`, Move: `Foul Play`; `1,360` EXP)
+      4. `Enekidna` ♀ `Lv77` (`<161 Spe` pre-evo of `Hairdyo`, `Poison / ...` [resists `Sludge Bomb` `0.5x`], Ability: `Unnerve`, Move: `Foul Play`; `737` EXP)
     - Sandy road `(0..30, 11)` hits the eastern mountain wall at `(30, 11)` and curves south (`(30, 11..25) -> (26, 25..39) -> (18..24, 38..51)`):
       - **Lower Western Valley (`via HM08 Rock Climb (3, 14..15) [(3, 13) <-> (3, 16), Verified Turn 18202] or white diagonal / stairs descending west at (24, 21) -> (20, 23)`, `Verified Turns 17846–17854`):**
         - **Item Ball `(19, 19)`:** **`1x X Attack`** (`Collected Turn 17847`).
