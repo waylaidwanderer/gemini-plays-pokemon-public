@@ -1147,6 +1147,8 @@
 - **Chunk 7 (East `Old Bay Island` Woods — East of `Festival Grounds` `(64, 22)` -> `(0, 22)`):**
   - Sandy trail `(1..17, 22)` -> double white stone stairs `(18..19, 21..24)` & `(21, 23..25)` -> tall grass woods bottleneck `(25..31, 25..31)`.
   - **`(29, 30)` `Ruin Maniac Grover` DEFEATED (T22357–T22398, `0 / 4` items used, permanent Sandstorm, 4-mon Doubles):** `Punxearth Lv. 78` (Grass/Ground, `Wood Hammer`), `Peacemail Lv. 84` (Steel/Ghost `Stance Change`, `King's Shield`, `Sacred Sword`, `Poltergeist`, `Swords Dance`), `Optoad Lv. 82` (Water/Psychic, `Hydro Pump`, `Boomburst`), `Kodaismos Lv. 75` (Rock/Fairy `Rough Skin`, `Protect`, `Moonblast`). Earned **`+₽4,200`** + **`+₽785` Copper Slash** (wallet **`₽10,994`**), **`+280 Promethium`** (`535` total!), and 4 level-ups (`Caspian -> Lv. 79`, `Shellie -> Lv. 81`, `Ares -> Lv. 76`, `Electra -> Lv. 75`).
+  - **Loot & Southbound East Highway (`(32, 35)` -> `(52, 51)`):** Collected **`Grn. Apricorn` `(32, 35)`**, **`Max Repel` `(25, 43)`**, **`Mental Herb` `(49, 49)`**; wooden stairs `(31..32, 42)` descend to main eastbound sandy highway along red canyon rim; smashed Rock Smash boulder `(39, 47)`.
+  - **`(53, 51)` `Teacher Mrs. Mad` DEFEATED (T22439–T22451, `0 / 4` items used, 2-mon Doubles):** `Corazoul Lv. 78` (Ghost/Fairy, OHKO'd by Caspian crit Copper Slash) & `Druddigon Lv. 81` (`Superpower`). Earned **`+₽3,744`** + **`+₽395` Copper Slash** (wallet **`₽15,133`**) and **`+130 Promethium`** (`665` total!).
 
 
 <hr>
