@@ -475,8 +475,9 @@
           1. `Weezing` ♂ `Lv82` (`Lead Foe 0`, `<161 Spe`, `Poison`, Move: `Explosion`; `2,014` EXP)
           2. `Forretress` ♂ `Lv77` (`Lead Foe 1`, `<143 Spe`, `Bug / Steel`, Moves: `Protect`, `Explosion` [crippled by `Athena`'s `-2 Atk` `FeatherDance` before blowing up its own `Weezing`!]; `1,793` EXP)
           3. `Exegglint` ♀ `Lv80` (`>161 Spe` [`Choice Scarf`?], `Grass / ...`, Move: `Explosion`; `2,422` EXP)
-        - **`Old Bay Saloon` (`Haunted West 2-Story Building (12, 34)` — ONLY Unboarded Door in `Ghost Town`!, `Saved at (12, 35) Turn 18615`, `Entered Turns 18615–18633`):**
-          - Fog-shrouded saloon interior (`exit mat (9..10, 18)`, cobwebbed upstairs staircase at `(1, 8)`):
+        - **`Old Bay Saloon` (`Haunted West 2-Story Building (12, 34)` — ONLY Unboarded Door in `Ghost Town`!, `Saved at (12, 35) Turn 18615`, `Entered Turns 18615–18653`):**
+          - Fog-shrouded saloon interior (`exit mat (9..10, 18)`, **walkable cobwebbed 2F doorway/staircase at `(2, 7)` -> `2F (26, 14)`**, `Verified Turn 18651`!):
+            - **2F Cactus Hall `(22..30, 7..14)` (`via 1F (2, 7) <-> 2F (26, 14)`, `Verified Turns 18651–18653`):** Symmetric hall flanked by 8 potted cacti leading north along `x = 26` to static **Super-Pokémon `Boss Cacturne` `(26, 7..8)`**!
             - **Saloon Bartender `(9, 9)` (`interact from barstool (9, 11)`):** Welcomes Iris to the `Old Bay Saloon` and gifts **`1x Stardust`** (`"How 'bout our special? On the house."`, `Turn 18628`).
             - **Hatted Spirit `(8, 14)` (`SIDEQUEST — Unrequited Love for Silent Pianist (2, 15)!`, `Turns 18619–18624`):** Recalls listening every night to the silent pianist `(2, 15)` (`"Once, I almost asked him to dance, but the words stuck like sand in my throat... If only I had something to prove my love to him..."`).
             - **Vanishing Miner Apparitions (`Static Lv75 Wild Ghost Encounters!`):**
