@@ -1462,7 +1462,7 @@
     - **`Kindler Fier` `(23, 26)`** (`2 Pokémon` Double Battle w/ Harsh Sunlight & north sightline to `(23, 22)`, `DEFEATED Turn 17511` **`2-0` w/ `0` faints & `1x Hyper Potion`**, **`+¥3,280`** + **`135 Promethium`**):
       1. `Explobra` ♂ `Lv78` (`Foe 0`, `Fire / Poison`, Move: `Fiery Dance`; `2,674` EXP)
       2. `Reifgeißer` ♂ `Lv82` (`Foe 1`, **`Fire / Dragon` evolved form of `Süßchen`**!, Move: `Outrage`; `2,460` EXP)
-- **`Ginseng Rice Fields` (`East Coast North Chunk`, `West Seamless Border: FES Chunk (63, 54) <-> Rice Fields Chunk (0, 54)`, `Entered Turn 16839`):**
+- **`Ginseng Rice Fields` (`East Coast North Chunk`, `West Seamless Border: FES Chunk (63, 49..52) <-> Rice Fields Chunk (0, 49..52)` [note terrace cliff `(6, 53..60)` blocks `y >= 53`, so cross along the upper paddy terrace `y = 49` via stairs `(30..31, 52)`!], `Entered Turn 16839`):**
   - **Mechanic — Walkable Shallow Flooded Rice Paddies (`Verified Turns 16843–16844`):** Flooded rice paddies (`blue shallow water + green shoots, including their low brown mud rims`) are ankle-deep water walkable directly on foot (`splashing around Iris's boots`); only cliff ledges and trees block traversal.
   - **3-Tree Berry Patch `(4..6, 46)` (`Harvested Turn 16841`):** `(5, 46)` = `1x Haban Berry`, `(6, 46)` = `2x Mago Berry` (`+ (4, 46)`).
   - **Item Ball `(17, 51)` (`via dry bund (17, 48..50)`):** **`1x Heal Ball`** (`Collected Turn 16842`; purple-capped NPC visible on lower terrace `(16, 55)`).
