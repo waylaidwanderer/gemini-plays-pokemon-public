@@ -1459,7 +1459,7 @@
     - **`Pro Wrestler The World` `(57, 51)`** (`2 Pokémon` rotating-sightline Double Battle w/ 5-tile sightline to `(57, 56)`, `DEFEATED Turn 17488` **`2-0` w/ `0` damage taken & `0` Bag items used**, **`+¥3,792`** + **`127 Promethium`**):
       1. `Whiplace` ♂ `Lv80` (`Foe 0`, `<223 Spe` cottonweed Fakemon, `Grass / ...`, OHKO'd Turn 1 by `Fiery Dance`; `1,885` EXP)
       2. `Warwolf` ♂ `Lv79` (`Foe 1`, `<159 Spe` white werewolf Fakemon, `Ice / ...`; `2,494` EXP)
-    - **`Kindler Fier` `(23, 26)`** (`2 Pokémon` Double Battle w/ Harsh Sunlight & north sightline to `(23, 22)`, `DEFEATED Turn 17511` **`2-0` w/ `0` faints & `1x Hyper Potion`**, **`+¥3,280`** + **`135 Promethium`**):
+    - **`Kindler Fier` `(23, 26)`** (`2 Pokémon` Double Battle w/ Harsh Sunlight & north sightline to `(23, 22)`, `DEFEATED Turn 17511` **`2-0` w/ `0` faints & `1x Hyper Potion`**, **`+¥3,280`** + **`135 Promethium`**; rotated after midnight to **`Scientist Cleon`**, `2 Pokémon`: `Kecleon ♂ Lv81` [`Color Change`, `Sucker Punch`; `1,782` EXP] + `Metang Lv78` [`Steel / Psychic`; `1,638` EXP], `DEFEATED Turn 18770` **`2-0` w/ `0` faints & `0` Bag items used** for **`+¥6,240`** + **`+110 Promethium`**):
       1. `Explobra` ♂ `Lv78` (`Foe 0`, `Fire / Poison`, Move: `Fiery Dance`; `2,674` EXP)
       2. `Reifgeißer` ♂ `Lv82` (`Foe 1`, **`Fire / Dragon` evolved form of `Süßchen`**!, Move: `Outrage`; `2,460` EXP)
 - **`Ginseng Rice Fields` (`East Coast North Chunk`, `West Seamless Border: FES Chunk (63, 49..52) <-> Rice Fields Chunk (0, 49..52)` [note terrace cliff `(6, 53..60)` blocks `y >= 53`, so cross along the upper paddy terrace `y = 49` via stairs `(30..31, 52)`!], `Entered Turn 16839`):**
