@@ -1236,10 +1236,10 @@
 - **Defeated Trainers & Mechanics Notes:**
   - **`Thug Yao` `(24, 5)`** (hidden directly behind the north crane cab `(22..24, 5..7)`; triggered from `(24, 4)`! Defeated T22927–T22947, **`0 / 4` items**, Doubles): `Goostrike ♀ Lv. 75` (Poison, `Gunk Shot`), `Chupalibre ♂ Lv. 77` (Dark/Fighting? Weak to Fairy `Play Rough`, neutral Steel, `Super Fang`, `Night Slash`), `Psudust ♂ Lv. 76` (Ground/Fairy, `Moonblast`, weak to Water & Steel). Reward: **`+₽4,864`** + **`+₽1,185`** Copper Slash (`x3`), **`+198 Promethium`** (`P-Sieve` = `863`), **`Orpheus -> Lv. 79`**.
   - **`Thug Yan`** (inside **NE Crane Control Cab** entered via crane ladder `(41, 8)` -> door `(41, 7)`; defeated T22968–T22980, **`0 / 4` items**, Doubles): `Mayflyro ♀ Lv. 77` (Bug/Fire), `Girafarig ♀ Lv. 78` (`Dark Pulse`, `Double-Edge`), `Ariados ♂ Lv. 77` (`Poison Jab`). Reward: **`+₽4,928`** + **`+₽1,185`** Copper Slash (`x3`), **`+184 Promethium`** (`P-Sieve` = `1,047`). Fled after defeat, leaving the crane control console open!
-  - **Docks Puzzle Mechanics (Verified T22956–T22980):**
+  - **Docks Puzzle Mechanics (Verified T22956–T22985):**
     - Yellow crane booms/cables are walkable overhead tiles (`(39, 4)`, `(41, 2)`).
     - Containers feature **`Silph Co.` (Red)**, **`Devon` (Green)**, and **`BF` trefoil (Blue)** markings; metal ladders on container sides (`(35, 8)`, `(28, 12)`, `(28, 14)`, `(46, 13)`) let Astra climb onto and walk across container rooftops!
-    - Mobile yellow crane cabs (`(23, 7)` NW, `(41, 8)` NE) have enterable doors behind their front ladders housing crane control consoles!
+    - Mobile yellow crane cabs (`(23, 7)` NW, `(41, 8)` NE) have enterable doors behind their front ladders; defeating **`Thug Yan`** inside the NE Crane Cab swung the NE crane boom east and **dropped the blue `BF` container from `(37..39, 7..8)` into the gap `(40..42, 11)`**, completing a rooftop bridge from ladder `(35, 8)` -> `(33, 7..11)` -> `(34..42, 11)` -> `(43..44, 11..12)` -> `(45..47, 12)` -> ladder `(46, 13)` **over the barbed-wire fence `y=12`**!
   - **Loot:** `Full Restore` at `(42, 2)` (north of NE crane).
   - *Doubles Target Verification (T22931–T22932):* Both Left Ally and Right Ally default single-target moves to the **Top-Right (Slot 1) foe** (blinking white sprite); press `Left` to target the Left (Slot 2) foe.
 
