@@ -198,14 +198,13 @@
         - **`Psychic Heimdall` `(53, 35)`** (`2 Pokémon` non-Psychic Double Battle facing `Up` in tall grass `(47..55, 31..37)`, `DEFEATED Turn 18218` w/ **`0` Bag items used**, **`+¥5,904`** + **`+134 Promethium`**; `"In fact, I don't have any Psychic-types!"`):
           1. `Incuram` ♀ `Lv78` (`Foe 0` [Right sprite], `>161 Spe` & `<225 Spe` non-Psychic evolved `#274 Inculamb`, Move: **`Final Gambit`**; `1,961` EXP)
           2. `Bogrudge` ♀ `Lv82` (`Foe 1` [Left sprite], `<225 Spe`, `Grass / Ground`, Move: **`Earthquake`**; `2,401` EXP)
-        - **One-Way Downward Mud Slide `(60, 35..36)` & East-of-Factory Corridor `(60, 37..55)` -> `NEC Chunk (0, 56)` Pass (`Verified Turns 18226–18245`):**
-          - `(60, 35..36)` is a one-way downward mud slide (`cannot be climbed northward from (60, 37)`).
+        - **One-Way Downward Mud Slide `(60, 35..36)` & Enclosed East-of-Factory Pocket `(52..63, 37..57)` (`Verified Turns 18226–18262`):**
+          - Both the Northeast quadrant `(38..60, 21..34)` of `NC Chunk` and the southern/eastern border of pocket `(52..63, 37..57)` (`tree (58..59, 57..58)` + `NEC Chunk` cliff `x = 66..68`) are sealed by solid cliffs (`(60, 35..36)` is a one-way downward mud slide exit from `NEC Chunk` into `NC Chunk`; `NEC Chunk` staircases `(3..4, 60)` & `(6, 58)` climb north from the sunken overpass valley below!).
           - Riding south along `x = 60` (`(60, 37..55)`, east of `Old Bay Fertilizer Co. (50, 46)`) passes **`Hustler Kahn` `(59, 47)`** (`4 Pokémon` rotating-sightline Double Battle, `DEFEATED Turn 18243` w/ **`0` Bag items used**, **`+¥5,248`** + **`+240 Promethium`** — **`Limulus` -> `Lv83`**):
             1. `Cassowar` ♂ `Lv79` (`Foe 0`, `>210 Spe`, `Fighting / Flying`, Move: `Brave Bird`; `2,054` EXP)
             2. `Rockem` `Lv81` (`Foe 1`, `<210 Spe` Genderless `Ice / Rock`, Move: **`Ice Hammer`** [lowers user's Speed `-1`]; `1,967` EXP)
             3. `Gunkluster` `Lv82` (`<141 Spe` `Poison`, Ability: **`Multicell`** [transforms between large cluster >=50% HP and small cell <50% HP], Move: `Sludge Wave`; `2,518` EXP)
             4. `Snaptrap` ♂ `Lv78` (`>141 Spe` potted venus-flytrap dinosaur Fakemon, `Grass / ...`, Ability: **`Arena Trap`** [prevents grounded foes from switching!]; `1,727` EXP)
-          - At the bottom of the corridor (`(53..60, 53..55)`, which also connects west underneath `Old Bay Fertilizer Co.`!), `(60, 55) -> (63, 55..56)` crosses seamlessly east into **`NEC Chunk (0..1, 56)`** (`below elevated NEC Chunk Item Ball (1, 51) and above wooden stairs (3, 60)`).
       - **Eastern `Old Bay Fertilizer Co.` Ascent (`via white diagonal / stairs climbing east at (23, 51) -> (26, 49)`, `Verified Turns 17857–17877`):**
         - **Item Ball `(29, 39)` (`middle road east nook`):** **`1x Max Revive`** (`Collected Turn 17858`).
         - **Item Ball `(29, 48)` (`top of white / stairs`):** **`1x Elixir`** (`Collected Turn 17871`).
@@ -289,6 +288,9 @@
   - **`Dragon Tamer Lexander` `(12, 28..29)`** (`2 Pokémon` knight-theme Double Battle, hidden behind tree `(10..12, 29..30)` w/ 5-tile north sightline to `(12, 24)`, `DEFEATED Turn 16687` `2-0` w/ **`0` Bag items used**, **`+¥6,160`** + **`156 Promethium`** [`1,086` banked in `P-Sieve`] — `Athena` -> `Lv81`):
     1. `Gallagore` ♂ `Lv82` (`Foe 0`, `<137 Spe`, `Steel / ...` [`2x` weak to Fire & `2x` weak to Ground], Move: `Heavy Slam`; `2,401` EXP)
     2. `Praxe` ♂ `Lv77` (`Foe 1`, `<220 Spe`, `Bug / Steel`, Ability: **`Mold Breaker`**; OHKO'd Turn 1 by `Fiery Dance`; `2,200` EXP)
+  - **`Psychic Yugi` `(12, 25)`** (`2 Pokémon` Yu-Gi-Oh-themed daily rotating Double Battle facing `Up` across `(12, 24)`, `DEFEATED Turn 18278` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥5,616`** + **`+137 Promethium`**; note northern cliff wall `(5..18, 20..22)` seals `EC Chunk` north of `y = 23`):
+    1. `Ontomb` `Lv81` (`Foe 0`, `<161 Spe` Genderless pyramid Fakemon, `2x` weak to Bug [`Pollen Puff`], Moves: **`Obelisk Ray`**, **`King's Shield`**)
+    2. `Mismagius` ♂ `Lv78` (`Foe 1`, `162..240 Spe`, `Ghost`, Moves: `MysticalFire`, **`Grudge`**; `1,927` EXP)
   - **South Woods & `Festival Grounds` East Approach `(7..16, 28..55)` (`Verified Turns 16689–16701`):**
     - **Wild Encounters (`Tall Grass (7..10, 28..34)`):** `Shope` (`Lv45`).
     - **Visible Item Ball `(15, 35)`** (`above cliff ledge (14..15, 36)`, reachable via eastern forest lane `(15, 29..34)`).
