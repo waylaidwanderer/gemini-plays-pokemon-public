@@ -1120,7 +1120,7 @@
 - **Center:** **`Festival Grounds`** (directly south of Chunk 5 highway `(24, 64)` -> `(24, 0)`; notice board at `(21, 6)` opens full wilderness map!)
 - **North-Central:** **`Trainer Club`** (north of Festival Grounds), **`Old Bay Motordome`** (west of Trainer Club)
 - **South-Central:** **`Inferno Canyon`** (red-rock mesa canyon south of Festival Grounds), **`Rocky Beach`** (south coast)
-- **Southeast:** **`Secured Building`** (dark secured facility at south end of Inferno Canyon, just west of Port Ginseng), **`Port Ginseng`**, **`Port Ginseng Docks`**
+- **Southeast:** **`Secured Building` = `Abandoned Lab`** (west of Port Ginseng via `(0, 54)` -> `(55, 53..54)`; blast door at **`(45, 51)`** opens into `Abandoned Lab (10, 48)`, where cyan laser gate at `y=41` requires a **Keycard** at terminal `(8, 43)` — verified T23358–T23362!), **`Port Ginseng`**, **`Port Ginseng Docks`**
 - **East Coast:** **`Ginseng Rice Fields`** (north of Port Ginseng — Willow & Locke's Promethium hotspot!), **`Ghost Town`** (north of Rice Fields, east of swamp), Snowy Mountain (NE corner)
 - **Southwest Coast:** **`T.struck Cliffs`**, **`Elysium`** (huge walled ruins/complex in SW corner), **`Lighthouse`** (south coast east of Elysium)
 
