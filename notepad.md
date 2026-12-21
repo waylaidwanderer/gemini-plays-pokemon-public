@@ -1239,8 +1239,9 @@
   - **Docks Puzzle Mechanics (Verified T22956–T22985):**
     - Yellow crane booms/cables are walkable overhead tiles (`(39, 4)`, `(41, 2)`).
     - Containers feature **`Silph Co.` (Red)**, **`Devon` (Green)**, and **`BF` trefoil (Blue)** markings; metal ladders on container sides (`(35, 8)`, `(28, 12)`, `(28, 14)`, `(46, 13)`) let Astra climb onto and walk across container rooftops!
-    - Mobile yellow crane cabs (`(23, 7)` NW, `(41, 8)` NE) have enterable doors behind their front ladders; defeating **`Thug Yan`** inside the NE Crane Cab swung the NE crane boom east and **dropped the blue `BF` container from `(37..39, 7..8)` into the gap `(40..42, 11)`**, completing a rooftop bridge from ladder `(35, 8)` -> `(33, 7..11)` -> `(34..42, 11)` -> `(43..44, 11..12)` -> `(45..47, 12)` -> ladder `(46, 13)` **over the barbed-wire fence `y=12`**!
-  - **Loot:** `Full Restore` at `(42, 2)` (north of NE crane).
+    - Mobile yellow crane cabs (`(23, 7)` NW, `(41, 8)` NE) have enterable doors behind their front ladders; defeating **`Thug Yan`** inside the NE Crane Cab (and stepping onto the operator chair `(2, 2)`) swung the crane booms east and **dropped the blue `BF` containers into the gaps**: NE crane filled `(40..42, 11)` completing the rooftop bridge from ladder `(35, 8)` -> `(33, 7..11)` -> `(34..42, 11)` -> `(43..44, 11..12)` -> `(45..47, 12)` -> ladder `(46, 13)` **over the barbed-wire fence `y=12`** into the South Yard; NW crane moved `(17..18, 4..5)` into `(24..26, 10..11)` bridging the 2nd-tier west stack (`(28, 14)` -> `(28, 12)` -> `(19, 12)`).
+    - *Ladder Step Timing (Verified T23009):* Climbing **UP** a container ladder takes `2` `Up` presses (`y -> y-2`), while climbing **DOWN** a container ladder takes `3` `Down` presses (`y -> y+2`).
+  - **Loot:** `Full Restore` at `(42, 2)` (north of NE crane); **`Chóngcao Aux`** (Medicine Pocket) at `(10, 6)` (NW corner).
   - *Doubles Target Verification (T22931–T22932):* Both Left Ally and Right Ally default single-target moves to the **Top-Right (Slot 1) foe** (blinking white sprite); press `Left` to target the Left (Slot 2) foe.
 
 
