@@ -41,6 +41,7 @@
   - **`Thug Yan`** (inside **NE Crane Control Cab** entered via crane ladder `(41, 8)` -> door `(41, 7)`; defeated T22968–T22980, **`0 / 4` items**, Doubles): `Mayflyro ♀ Lv. 77` (Bug/Fire), `Girafarig ♀ Lv. 78` (`Dark Pulse`, `Double-Edge`), `Ariados ♂ Lv. 77` (`Poison Jab`). Reward: **`+₽4,928`** + **`+₽1,185`** Copper Slash (`x3`), **`+184 Promethium`** (`P-Sieve` = `1,047`). Fled after defeat, leaving the crane control console open!
   - **`Thug Lei & Hustler Luó`** (ambush right inside **SW Crane Control Cab** `(20, 30)` -> `(20, 29)`; defeated T23023–T23043, **`0 / 4` items**, 0 faints, Doubles): `Lampent ♂ Lv. 77`, `Jolet ♀ Lv. 76`, `Weezing ♂ Lv. 76` (`Heat Wave`), `Sharpion ♀ Lv. 77` (Bug/Steel, `X-Scissor`). Reward: **`+₽4,896`**, **`+251 Promethium`** (`P-Sieve` = `1,298`), **4 level-ups** (`Caspian -> Lv. 80`, `Vulcan -> Lv. 78`, `Ares -> Lv. 77`, `Electra -> Lv. 76`).
   - **`Hustler Fu`** (East Coast aisle `(40, 31)`; defeated T23065–T23080, **`0 / 4` items**, 1 faint [`Electra`], Doubles): `Incuram ♂ Lv. 76` (`Focus Blast`), `Drakloak ♀ Lv. 77` (`Dragon Rush`, `Clear Body`), `Scolipede ♂ Lv. 76` (`Retaliate`, `Megahorn`, Focus Sash?). Reward: **`+₽4,864`**, **`+186 Promethium`** (`P-Sieve` = `1,484`). Lore clue: *"This stuff sells like diamonds... You must'a been stealing out of the supply to get so strong."*
+  - **`Thug Cui`** (SW Yard `(17, 33)`; defeated T23252–T23275, **`0 / 4` items**, Doubles): `Capefrod ♀ Lv. 75` (`Scald`, `Burn Up`), `Bomsheal ♀ Lv. 76`, `Goostrike ♂ Lv. 77` (`ExtremeSpeed`). Reward: **`+₽4,928`**, **`+184 Promethium`**, `Orpheus -> Lv. 80`.
   - **Waterfront & West Pier Notes (T23053–T23062):**
     - Three piers along south waterfront (`y=37..45`) with docked container cargo ships visible offshore (`y=46+` & east `x=48+`).
     - **West Pier Hustler NPC `(23, 44)`** (non-trainer, gazing over white foamy/polluted west water `(16..22, 40..45)`): *"There's a girl who lives up in the lighthouse to the west of here. Man, she's so lonely up there. And I'm lonely down here."*
@@ -63,17 +64,23 @@
     3. `(46, 12) -> (35, 31)`: `Down x5, Left x18, Up x9, Down, Left x9, Down x13, Left x3, Down x9, Right x2, Down, Right x2, Down, Right x2, Up, Right x13`.
     4. `(35, 31) -> (48, 25)`: `Down, Right x7, Up x8, Right x6`.
 
-## Triad Boss: `Yokozuna Itamifuji` ("The Mountain of Pain") — East Pier `(49..50, 25)`
+## Triad Boss: `Yokozuna Itamifuji` ("The Mountain of Pain") — East Pier `(49..50, 25)` — **DEFEATED (T23321)!**
 - **Format:** 6-mon Double Battle, Sumo/Heavyweight/Throw theme, uses `Full Restore`s! Custom battle prompt (`Hakkeyoi!`), full Yakuza back tattoo of **`Upbrute`**.
-- **Scouted Roster (Attempt 1 T23090–T23121, entered bruised -> blacked out with `0/4` items spent, `+2,430 EXP` banked):**
-  1. **Lead #1 (Top-Right): `Ochieetle ♂ Lv. 83`** — Armored cyan multi-armed sumo beetle. Huge weakness to Flying (`Orpheus` `Air Slash` hit ~70–85%!) and very high Phys Def (`Torrent Waterfall` ~15%). Knows **`Brutal Swing`** (Dark spread) & **`Phantom Force`** (2-turn semi-invulnerable Ghost). Faster than `Shellie` (`105`), slower than `Orpheus` (`136`) & `Caspian` (`247`).
-  2. **Lead #2 (Bottom-Left): `Draclobba ♀ Lv. 84`** — Dragon/Fighting (`Mold Breaker`, `Earth Power` hit neutrally ~28%, resists Water, weak to Fairy `Play Rough` [~50%] & Flying `Air Slash` [~55%]). Slower than `Shellie` (`105`). Knows **`Dual Chop`**, **`Seismic Toss`** (flat 84 dmg), & **`Storm Throw`** (guaranteed crit Fighting — ignores Intimidate!).
-  3. **Mon #3: `Praxe ♂ Lv. 85`** — Giant brown Pinsir-evo (Bug/Fighting). Faster than `Ares` (`121`), neutral Water. Knows **`Storm Throw`**.
-  4. **Mon #4: `Pocozuna ♂ Lv. 85`** — **Fighting/Electric** holding **Choice Scarf** (outspeeds `200 Spe` `Vulcan`!), choice-locked into **`Storm Throw`**! **2x WEAK TO GROUND (`Earth Power`)**!
-  5. **Mon #5: `Annihilape ♀ Lv. 83`** — **Fighting/Ghost** holding **`White Herb`** (cures `Sticky Web` `-1 Spe` on entry; NOT Defiant!). Knows **`Rage Fist`** (scales massively each hit — burst it down in 1 turn so it never fires a charged Rage Fist!). Weak to Flying (`Air Slash` ~50%).
-  6. **Mon #6 (Unscouted):** Expected ace **`Upbrute`**.
-- **CRITICAL DOUBLES TARGETING RULE (Verified T23144–T23151):** Each ally slot REMEMBERS its previous target slot across turns (pressing `Left` from Left Foe wraps onto your own Ally!). Always check which sprite is flashing white before pressing `Left`/`A`!
-- **Attempt 3 Winning Sweep Plan (`X Sp. Atk` + `X Speed` `Orpheus` Sweep!):**
-  - Lead **`Orpheus` (Slot 1) + `Vulcan` (Slot 2)**.
-  - Turn 1: `Vulcan` gives **`X Sp. Atk`** (`Item 1/4`, `+2 SpA = 2.0x`!) to **`Orpheus`** while `Orpheus` uses **`Air Slash`** on **`Ochieetle`** -> **INSTANT OHKO (+2 SpA 4x SE!!)**!
-  - Turn 2 (`Pocozuna` [Fighting/Electric Choice Scarf] enters): `Vulcan` gives **`X Speed`** (`Item 2/4`, `+2 Spe = 272 Spe`!) to **`Orpheus`** -> **`Orpheus` NOW OUTSPEEDS EVERYTHING (EVEN CHOICE-SCARF `Pocozuna`!!) AND ONE-SHOTS EVERY SINGLE MON ON ITAMIFUJI'S TEAM** (`+2 Earth Power` OHKOs `Pocozuna`, `+2 Air Slash` OHKOs `Draclobba`, `Annihilape`, `Praxe`, and chunks/OHKOs `Upbrute`!), with `2 / 4` healing items & 5 full-HP teammates backing him up!!
+- **Full Verified 6-Mon Roster:**
+  1. **`Ochieetle ♂ Lv. 83`** (Bug/Fighting, 4x weak Flying, high Phys Def): `Brutal Swing`, `Phantom Force`.
+  2. **`Draclobba ♀ Lv. 84`** (Dragon/Fighting, `Mold Breaker`): `Dual Chop`, `Seismic Toss`, `Storm Throw`.
+  3. **`Annihilape ♀ Lv. 83`** (Fighting/Ghost, `White Herb` cures Sticky Web): `Rage Fist`.
+  4. **`Praxe ♂ Lv. 85`** (**Bug/Steel**! Neutral Flying, weak Ground): `Storm Throw`, `Iron Head`.
+  5. **`Ursaring ♀ Lv. 84`** (Normal): `Rock Climb`, `Hammer Arm`.
+  6. **Ace: `Pocozuna ♂ Lv. 85`** (Fighting/Electric, **Choice Scarf** outspeeding `200 Spe` `Vulcan`, custom sumo stomp intro *"You... will... yield...! Hiyaaaahhh...!"*): `Storm Throw`. **2x weak Ground (`Earth Power`)**.
+- **Attempt 3 Victory Log (T23285–T23321, `3/4` items: `X Sp. Atk x1`, `X Speed x1`, `Full Restore x1`):**
+  - Boosted **`Orpheus` Lv. 80** (`Wise Glasses`) to `+2 SpA (344)` & `+2 Spe (276)` on Turns 1–2 (verified: in Doubles, using an X-Item on Ally 1's turn boosts Ally 1 directly with no Party menu!) while `Vulcan` softened leads with `Intimidate`, `Flamethrower`, and `Play Rough`.
+  - Swept all 6 mons cleanly (`Electra -> Lv. 77`, `Ares -> Lv. 78` w/ Scope Lens `Hi Jump Kick` OHKO on `Ursaring`; `+2 SpA / +2 Spe Orpheus` outsped & OHKO'd Choice Scarf Ace `Pocozuna` from 100% HP with `Earth Power`!).
+  - **Rewards:** **`+₽13,600`** (wallet -> **`₽36,144`**), **`+470 Promethium`** (`P-Sieve` -> `654`), **`Sumo Scroll`** decoration!
+- **Post-Battle Cutscene, Manifest, & Uncle Zhao Resolution (T23323–T23329):**
+  - Itamifuji suspected **"The Union"** sent Astra and threatened that **`Wei Wuji` ("The dragon's claw")** will make Astra and Port Ginseng pay dearly before storming off west.
+  - **East Pier Clipboard Shipping Manifest `(52, 23)`:** Confirmed shipping containers are full of **Promethium** bound for syndicate ports worldwide, and **ALL Promethium shipments move through one place: `The Battle Frontier`** (explaining the blue **`BF` trefoil** logo on the containers!) — *"To get to the bottom of this syndicate, you might investigate there."*
+  - **Uncle Zhao** arrived immediately after reading the manifest, thanked Astra (*"if he comes back... We can hold our own"*), and gifted **`Starf Berries`**!
+- **CRITICAL DOUBLES UI RULES (Verified T23144–T23288):**
+  - Each active ally slot REMEMBERS BOTH its previous command cursor (`Fight`/`Bag`) AND previous target slot across turns (pressing `Left` from Left Foe wraps onto your own Ally!). Always check which sprite is flashing white (and whether `Fight` or `Bag` is selected) before confirming!
+  - In Doubles, X-Items (`X Sp. Atk` / `X Speed`) boost the currently selecting ally directly inside the Bag textbox (Gen 7+ `+2` stages, no Party menu).
