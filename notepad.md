@@ -1299,6 +1299,7 @@
         3. `Poriferex` ♂ `Lv76` (`<114 Spe` at `-1 Spe`, `Water / Dragon`, Move: `Dragon Pulse`; `2,442` EXP)
         4. `Monstria` ♀ `Lv76` (`>155 Spe` unboosted, `Poison / Dragon` [`2x` weak to `Psychic` & `Earth Power`], Moves: `Sludge Wave`, `Foul Play`, `Clang. Scale`; `2,247` EXP)
         5. `Scrafty` ♀ `Lv83` (`<103 Spe` at `-1 Spe`, `Dark / Fighting` [`2x` weak to `Air Slash` & `Close Combat`], Moves: `Hi Jump Kick`, `Crunch`; `2,027` EXP)
+      - **Sunken Underpass Extension into `NEC Chunk` (`Verified Turns 18374–18402`):** Climbing `NEC Chunk` staircases `(3..4, 60)` & `(6..7, 58)` enters a grassy canyon lane `(6..9, 57 -> 47+)` bounded on the east by the `Old Bay Nature Reserve` western border fence `x = 10` and passing **underneath** an overhead wooden suspension bridge `(5..14+, 49..50)` (`along column x = 8`)!
       - **`Bird Punk Ratha` `NEC Chunk (9, 54)`** (`6 Pokémon` gag-bird Double Battle facing `Left` across `(7..8, 54)` above staircases `(3..4, 60)` & `(6..7, 58)` [`"Debate me on this one: Probopass counts as a bird, right?"`], `DEFEATED Turn 18401` w/ **`0` Bag items used**, **`+¥3,080`** + **`+385 Promethium`** — **`Seraph` -> `Lv84`**):
         1. `Chupalibre` ♂ `Lv80` (`Lead Foe 0`, `162..209 Spe`, `Dark` [`2x` weak to Bug, `1x` to Flying], Move: `Night Slash`; `2,011` EXP)
         2. `Serenight` ♂ `Lv79` (`Lead Foe 1`, `<225 Spe`, `Bug / Psychic`; OHKO'd Turn 1 by `Fiery Dance`, `2,008` EXP)
