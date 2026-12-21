@@ -273,7 +273,7 @@
     - **Red Barn `(39, 13)` & Farmer `(41, 15)` (`Verified Turns 16611–16615, 16628–16629`):**
       - Barn interior `(7, 10)` has straw floor piles & 5 back-wall hay troughs (`no NPCs/items`).
       - **Farmer `(41, 15)` (`Crop Circles Clue!`):** `"Trainers are always millin' about in my corn field. I can't blame 'em. Weird things tend to happen out there. I just wish they'd stop flattening circles in my crops!"`
-      - **Southern Corn Field (`via stairs (38..39, 25) -> (38, 28..35+)`, `Verified Turn 16634`):** A flattened **crop circle clearing** is already visible inside the corn at `(45, 32..33)`!
+      - **Southern Corn Field (`via stairs (38..39, 25) -> (38, 28..35+)`, `Verified Turns 16634, 18280–18286`):** Corn stalks are walkable even on the `Bicycle` (`x = 56` passes underneath the Wooden Overpass Bridge on the upper cornfield tier before dead-ending at cliff `(54..57, 10..13)`). Holds **Item Ball `(44, 28)` = `1x Escape Rope`** (`Collected Turn 18281`), flattened **crop circle clearing `(45, 32..33)`** (`no immediate step trigger`), and **Item Ball `(55, 37)` = `1x Poké Doll`** (`Collected Turn 18286`).
     - **Outdoor Map Signboard `(45, 22)` (`Verified Turns 16618–16620`):** `"It's a map of Old Bay Island, commissioned by the Stewards Party."` Opens the interactive island map with Iris's live head icon at **`Farmstead`**.
     - **Honeysuckle Farmhouse `(47, 19)` (`Verified Turns 16621–16628`):**
       - **1F (`(4, 8)` exit):** Wife at `(6, 6)` notes her father-in-law upstairs tells tall tales and her husband believes every single one; stairs at `(6, 2)` climb to 2F `(8, 2)`.
