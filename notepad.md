@@ -1369,8 +1369,9 @@
       - **Safari Game Entry Clerk `(8, 2)`:** `"One standard entry is just ¥10,000. Would you like to play our Safari Game?"` (`leads through back doorway (7..8, 1)`).
       - **Nature Reserve Gift Shop `(12, 2)`:** Sells **`Sport Ball` (`¥800`)**, `Repel` (`¥350`), `Fresh Water` (`¥500`), and `Casteliacone` (`¥700`).
       - **Lobby Lore (`(15, 9)`, `(4, 8)`, `(11, 7)`):** Ten years ago, the private operator (heavily subsidized by the `Stewardship Party`) shipped in exotic species from all around Athanto and dumped mountains of `PokéBlocks` inside the fence, displacing native Old Bay wildlife.
-  - **South Cliff Walkway `(21..23, 55..63)` & `Trainer Club` `(38..46, 41..46)` (`Verified Turns 16729–16731, 17690–17700`):**
-    - Four `HM01 Cut` trees guard the eastern forest trail at `(25, 53)`, `(26, 52)`, `(29, 53)`, & `(30, 52)`; cutting **`(29, 53)`** from `(28, 53)` opens a zero-grass lane `(29, 53..50) -> (30..37, 49)` (`followed by just 3 tall-grass steps (38..40, 49) -> (40, 48) onto (40, 47)`) directly into the **`Trainer Club`** clearing!
+  - **South Cliff Walkway `(21..23, 55..63)` & `Trainer Club` `(38..46, 41..46)` (`Verified Turns 16729–16731, 17690–17700, 18778–18781`):**
+    - **Respawning Item Ball `(30, 54)`:** **`1x X Accuracy`** (`Collected Turn 18778`).
+    - Four `HM01 Cut` trees guard the eastern forest trail at `(25, 53)`, `(26, 52)`, `(29, 53)`, & `(30, 52)`; cutting **`(30, 52)`** from `(30, 53)` (`6 tiles east of right-facing bald trainer (24, 51), completely outside his 5-tile sightline!`, `Turn 18778`) or `(29, 53)` from `(28, 53)` opens `(30..37, 49)` (`followed by 3 tall-grass steps (38..40, 49) -> (40, 48) onto (40, 47)`) directly into the **`Trainer Club`** clearing, while tall-grass corridor **`x = 29` (`(29, 49 -> 41)`)** bypasses the `Trainer Club`'s sealed front fences `(37..39, 42)` & `(43..46, 42)` into the northern woods!
     - **`Trainer Club` `(41, 41)` (`Signpost (39, 43)`: `"- Trainer Club - Where Old Bay Island's toughest Trainers gather!"`):**
       - **Locked Door Note `(41, 41)` (`Verified Turn 17700`):** `"There's a note on the door. -> 'Out hunting for beetles, will be back soon! - K.'"` (`search for "K." hunting beetles in the surrounding Old Bay woods / Old Bay Nature Reserve Safari Zone!`).
       - **Gardener `(44, 43)` & `4x Leppa Berry` Orchard (`Verified Turns 17695–17698`):** Warns `"See these Leppa Berries? They grow them here for a reason! You'll never make it through the Trainer Club without a couple of these!"` Walkable aisle `y = 44` runs between top trees `(45, 43)` & `(46, 43)` and bottom trees `(45, 45)` & `(46, 45)` (`all 4 harvested on Turn 17698 for +8x Leppa Berry`).
@@ -1441,7 +1442,7 @@
       - **`Ginseng Rice Fields`:** Terraced paddies between `Red Canyon` / `Ghost Town` and `Port Ginseng`.
       - **`Port Ginseng` & `Port Ginseng Docks`:** Southeast coastal town (`with red-roofed Pokémon Center`) and southern harbor docks.
       - **`Rocky Beach`, `Lighthouse`, & `Elysium`:** Southern shoreline west of `Port Ginseng Docks`, river-mouth striped lighthouse, and large walled southwest industrial/resort compound (`Elysium`).
-  - **East Exit Border Guard Trainers (`Verified Turns 16789–16791, 17514`):** Rotating trainer at `(60, 18)` (`rotates Left / Down / Right — watch for her southward turn when crossing x = 60!`) and patrolling trainer behind tree canopy at `(60..61, 25)`.
+  - **East Exit Border Guard Trainers (`Verified Turns 16789–16791, 17514, 18774–18775`):** Rotating trainer at `(60, 18)` (`rotates Left / Down / Right`) and trainer behind tree canopy at `(60..62, 25)` — row **`y = 24` (`(61..56, 24)`)** sits `6` tiles below `(60, 18)` and behind trees `(59..61, 25)`, cleanly bypassing both trainers onto `FES` sandy trail `(0..17, 21)`.
 - **Old Bay Wilderness Far-East South (`FES`) Chunk (`West Seamless Border: SE Chunk (63, 19) <-> FES Chunk (0, 19)`, `Entered Turn 16791`):**
   - **Terraced Stone Steps `(18..22, 19..25)` (`Verified Turns 16793–16797, 17513`):**
     - **Upper Terrace Item Ball (`~18, 19`):** **`1x Stardust`** (`Collected Turn 16795`).
