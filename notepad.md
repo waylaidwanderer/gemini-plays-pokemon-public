@@ -3367,7 +3367,7 @@
 - **Nature:** `Gracious` (`+SpD` — Verified Turn 315 Lv5 `+2 Sp. Def` gain!)
 - **Ability:** `CompoundEyes` (Boosts move Accuracy by **`1.3x`** [`70% Thunder -> 91% Acc`, `90% Thunder Wave -> 100% Acc`] — switched from `Unnerve` via `Abi. Capsule` on Turn 14194!)
 - **Held Item:** `Magnet` (`+20%` Electric-type move power; equipped over `Amulet Coin` on Turn 11923 before 8th Gym; `Amulet Coin` & `Wise Glasses` stored in `Battle Items`)
-- **Stats (Lv82 `Galvantula`, Verified Turn 17720 — relearned `Sucker Punch` Turn 14565 & `Thunder` Turn 14202; skipped `Agility` Lv41):** HP 224/224 | Atk 150 | Def 125 | SpA 180 | SpD 131 | Spe 210
+- **Stats (Lv83 `Galvantula`, Verified Turn 18475 — relearned `Sucker Punch` Turn 14565 & `Thunder` Turn 14202; skipped `Agility` Lv41):** HP 227/227 | Atk 152 | Def 127 | SpA 182 | SpD 132 | Spe 213
 - **Current Moves (FULL 4 SLOTS — `Thunder Wave` [replaced w/ `Sucker Punch` Turn 14565], `Discharge` [80 BP, replaced w/ `Thunder` Turn 14202], `Signal Beam` [replaced w/ `Sticky Web` Turn 11526], `Electro Ball`, `Agility` [skipped Lv41], `Electroweb`, `Bug Bite`, `Gastro Acid` [skipped Lv29], `Screech`, `Slash` [skipped Lv22], `ThunderShock`, `Spider Web` [skipped Lv17, Turn 1364], `Fury Cutter`, `String Shot`, & `Absorb` available at Move Relearner):**
   - `Bug Buzz` (Bug, Special, **90 BP STAB**, 100% Acc, 10 PP — **sound-based [bypasses `Substitute`!] & 10% `-1 Sp. Def`!** Learned Lv55 on Turn 10074!)
   - `Sucker Punch` (Dark, Physical, **70 BP**, 100% Acc, 5 PP — **`+1` Priority Dark finisher [hits `2x` super-effective vs Ghost/Psychic threats like `Dragapult`, `Minneraph`, & `Metagross` before they move]!** Relearned free over `Thunder Wave` at Fort Elderflower Tavern `(12, 4)` on Turn 14565!)
