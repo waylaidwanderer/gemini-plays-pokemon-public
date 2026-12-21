@@ -32,3 +32,10 @@
   - **`Secured Building` Entrance (`Port Ginseng (0, 54)` -> `Old Bay Island (64, 54)` -> `(55, 53..54)`):** West past lower sandy road `(22, 52)` & stairs `(8, 52..53)` -> `"CONDEMNED"` sign `(60, 52)` -> barbed-wire compound, guard booth, and storage drums at `(55, 53..54)`!
   - **Upper West Exit (`(2..3, 27..28)`):** Double stone stairs west into Old Bay Island hills (Market Elder notes Super-Pokémon mostly stay in the hills to the West).
   - **Suspicious Sunglasses/Visor NPC at SE Cobblestone Pier `(61, 47)`** (unchecked — check after docks!).
+
+## Port Ginseng Docks (Shipyard Infiltration — Active T22918+)
+- **Uncle Zhao Gate Cutscene (T22918–T22922):** At Shipyard Gate **`(27, 0)`**, Uncle Zhao told the Triad guard to go to the Inn for soup and promised **"the Union"** would protect him from retaliation; the guard fled north, and Uncle Zhao told Astra: *"Now, clear them out!"*
+- **Blue `BF` Trefoil Shipping Containers:** Stacked across the yard alongside red `S` containers and mobile yellow cranes (check behind cranes/containers for hidden lookouts!).
+- **Defeated Trainers & Mechanics Notes:**
+  - **`Thug Yao` `(24, 5)`** (hidden directly behind the north crane cab `(22..24, 5..7)`; triggered from `(24, 4)`! Defeated T22927–T22947, **`0 / 4` items**, Doubles): `Goostrike ♀ Lv. 75` (Poison, `Gunk Shot`), `Chupalibre ♂ Lv. 77` (Dark/Fighting? Weak to Fairy `Play Rough`, neutral Steel, `Super Fang`, `Night Slash`), `Psudust ♂ Lv. 76` (Ground/Fairy, `Moonblast`, weak to Water & Steel). Reward: **`+₽4,864`** + **`+₽1,185`** Copper Slash (`x3`), **`+198 Promethium`** (`P-Sieve` = `863`), **`Orpheus -> Lv. 79`**.
+  - *Doubles Target Verification (T22931–T22932):* Both Left Ally and Right Ally default single-target moves to the **Top-Right (Slot 1) foe** (blinking white sprite); press `Left` to target the Left (Slot 2) foe.
