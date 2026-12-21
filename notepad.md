@@ -1471,7 +1471,7 @@
       - **`Bug Catcher Grag` `(31, 59)`** (`2 Pokémon` Double Battle hidden behind tree canopy `(31..32, 60)` facing `Right` across `(33..35, 59)`, `DEFEATED Turn 18565` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,248`** + **`+139 Promethium`**):
         1. `Punxearth` ♂ `Lv81` (`Lead Foe 0`, `<143 Spe`, `Grass / Ground`, Move: `Earthquake`; `2,777` EXP)
         2. `Blomkappe` ♀ `Lv78` (`Lead Foe 1`, `Bug / Grass` [`2x`+ weak to `Sludge Bomb`], Move: `+1` Priority **`Powder`**; `2,340` EXP)
-      - **Abandoned Mining Town Layout (`(7..44, 23..45)`, `Verified Turns 18569–18612`):**
+      - **Abandoned Mining Town Layout (`(7..44, 23..45)`, `100% Cleared Turns 18569–18738`):** Sealed on the west by dense forest `(3..9, 31..47)` (`entered from the south via Ginseng Rice Fields (34..35, 0) <-> Ghost Town (34..35, 63), with a one-way downward mud slide (35, 22..24) dropping from the Northeast Snowy Peak onto (35, 25)`).
         - **Wild Encounters (`Tall Grass`):** **`#050 Scraggy` `Lv53`** (`Dark / Fighting` — caught first Ultra Ball after `Spore` & nicknamed **`Gavroche`**, **`PokéDex #103`**, `Turns 18577–18584`!).
         - **Item Ball `(22, 42)` (`between south cabins`):** **`1x Leaf Stone`** (`Collected Turn 18571`).
         - **Stewards Party Map Signboard `(31, 38..39)`** & **Item Ball `(32, 37)` (`outside boarded east 2-story saloon`):** **`1x Air Balloon`** (`Collected Turn 18573`).
