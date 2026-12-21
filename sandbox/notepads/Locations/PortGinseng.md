@@ -12,12 +12,16 @@
 - **`Port Ginseng Restaurant & Inn` `(27, 16)`** (sign `(23, 16)`):
   - **Free Full Heal + Respawn/Fly Point:** Receptionist `(7, 3)` serves free oolong tea healing all 6 Pokémon to 100% HP/PP!
   - **Working PC:** `(11, 5)` inside.
-  - Chef `(4, 3)` & diners (talk to them for town lore!).
-- **Open-Air Market Street (`y=24..28`):**
-  - 4 checkered stalls: Spices `(28..32)`, Seafood/Dolls `(34..38)`, Herbs/Peppers `(40..44)`, Bakery `(46..50)` (stallkeepers at `(32, 27)`, `(38, 27)`, `(41, 27)`, `(46, 27)`).
-  - Green Apricorn Tree at `(38, 31)`; town sign at `(35, 18)`.
+  - **Chef `(4, 3)`:** Sells **`Hot Pot`** (**Max Revive** equivalent!) for **`₽8,000`**.
+  - **Name Rater `(8, 7)`** & **Move Relearner `(11, 8)`** (free!).
+- **Open-Air Market Street (`y=24..28`, Town Sign `(35, 18)`):**
+  - **Stall #1 `(32, 27)` (General Mart):** `Poké/Great/Ultra Ball`, **`Ginseng Tea` (`₽1,200`, restores 10 PP — buyable Ether!)**, `Hyper/Max Potion`, `Full Heal/Restore`, `Revive`, `Max Repel`, `Honey`, `Escape Rope`.
+  - **Stall #2 `(38, 27)`:** Seafood flavor NPC.
+  - **Stall #3 `(41, 27)` (Pinch Berries, `₽1,000` each):** `Liechi`, `Ganlon`, `Salac`, `Petaya`, `Apicot`, `Lansat` Berries!
+  - **Stall #4 `(46, 27)` (Bakery):** Sells **`Big Baozi`** (`₽2,500`).
+  - Green Apricorn Tree at `(38, 31)`.
 - **Enterable Traditional Buildings (7-tile-wide checkered roofs):**
-  - `(58, 25)` (NE canal island across bridge `(52..53, 28)`): Traditional residence with elderly tea drinker inside.
+  - **`(58, 25)` (NE Canal House — `Uncle Zhao`, MAIN STORY QUEST!):** Community elder who knows about our run-in with **Triad boss `Itamifuji`** in New Old Bay City; reports Itamifuji is overworking employees at **the docks South of Port Ginseng** running an illicit exportation racket (Promethium!) and asks Astra for help!
   - `(32, 37)`, `(46, 37)`, `(32, 50)` — central/lower harbor buildings (unexplored).
 - **Harbor, Bridges, & Key Leads:**
   - Arched east canal bridges at `(52..53, 28)` & `(52..53, 39)`; harbor pier bridge at `(42..44, 41..44)`.
