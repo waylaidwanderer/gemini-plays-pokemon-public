@@ -164,6 +164,7 @@
 - `Locations/NewOldBayCity.md`: Post-game tropical metropolis on **Old Bay Island** — Pokémon Center `(40..41, 14)`, ANN HQ `(55..57, 14)`, Chinatown (`Itamifuji/Lucy` cutscene, `Chen's Takeout`, `VIDEO — VIDEO` Keith Valente/Pequod/Wei Wuji broadcast & `Qiu` -> **NPP HQ `(68, 38)`** password `"xinwén ziyou"`), **Ranger/SP HQ `(54, 53)`** (`Forrest Marshall`, `Rangers Dispatch`, `Promethium Terminal`), Department Store `(46..47, 48)`, Post Office `(40, 48)`, and South Gatehouse `(41..46, 72)`.
 - `Locations/OldBayIsland.md`: Vast post-game wilderness south of New Old Bay City (dynamic daily weather/trainers, Super-Pokémon, Promethium deposits); **Ranger Willow & Ranger Locke** reunion `(32, 15)`, **Festival Grounds** (`Zariza`'s Charity Wrestling Show cleared 1st try -> **Heavyweight Ribbons**!), and eastbound wilderness trail to Port Ginseng.
 - `Locations/PortGinseng.md`: Southeastern coastal port town & `Ginseng Rice Fields` — free full heal + PC at **`Port Ginseng Restaurant & Inn (27, 16)`**, 4 open-air market stalls, traditional harbor buildings, SE pier sunglasses NPC `(61, 47)`, and exits toward **`Port Ginseng Docks`** & **`Secured Building`**.
+- `Locations/BattleFrontier.md`: **The Battle Frontier** — infiltrated past the east staff perimeter via pink-mohawk NPC's **`₽10,000` "Method"** (T23863–T23890) onto Main Map `(102, 33)` behind the domes; exploring behind the domes to find Frontier staff, Uncle Zhao's son **`Huan`**, the Promethium (`BF` container) smuggling ring, and a way inside the main park.
 
 
 <hr>
