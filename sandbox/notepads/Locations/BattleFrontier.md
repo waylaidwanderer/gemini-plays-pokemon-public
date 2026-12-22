@@ -47,7 +47,7 @@
       - Warning: *"Don't go running around anywhere else. You can't sneak into the Battle Frontier, period. They'll catch you."*
 - **Staff Tunnels & Union Recruitment (T24128–T24213, In Progress):**
   - **Staff Tunnel Wing 1 (entered at `(2, 18)` from Kitchen south mat `(17, 7)`):**
-    - East branch `(y=18)` = **"first right"** -> leads to **Corporate Offices** where **Huan** & **Lucy** wait (save until all tunnel staff are recruited!).
+    - **East branch `(y=18)` ("first right", verified T24246–T24251):** Contains a **`Quick Ball`** at `(15, 17)` and a south exit mat `(17..18, 18)` into a tiny **Mousehole Supply Closet `(2, 4)`**! Interacting with the **mousehole `(2, 1)`** asks `"Leave some bait...?"` and opens the **`PokéBLOCK Case`** (currently empty — remember Dormitory worker `(16, 11)` joking about feeding electric mice in the walls; return with a Pokéblock later!). No union recruits here.
     - North corridor `(x=1..3, y=18 -> 4)` turns east along `y=5` to `(19, 5)`:
       - **Union Recruit #1 — `B.F. Staff Ming` (`(12, 5)`, defeated 4–0 hitless, `0/4` items, `+₽2,496` + `₽405` Copper Slash):** `Jolet ♂ Lv. 78` (Electric/Ground, `Drill Run`), `Psudust ♀ Lv. 77` (Ground/Fairy or Bug/Ground, `Moonblast`, `Bug Buzz`), `Primeape ♂ Lv. 77` (`Stm. Tantrum`), `Galvantula ♀ Lv. 78` (`Unnerve`). Joined Huan's union (`"This place is like a work prison. I've got another year and a quarter on my sentence."`) and exited south mat `(17..18, 5)`.
   - **Staff Dormitory ("Cell Block One", entered at `(2, 18)` from Wing 1 `(17..18, 5)`):**
