@@ -1396,9 +1396,16 @@
         1. `Bogrudge` ♀ `Lv77` (`Lead Foe 0`, Move: `Crunch`; `2,255` EXP)
         2. `Punxearth` ♂ `Lv80` (`Lead Foe 1`, `<161 Spe`, `Grass / Ground`; `2,742` EXP)
       - **`Froggy Pond` Researcher `(43, 33)` (`flanked by two Poliwag at (43, 32) & (43, 34)`):** Explains **`"Recently, one of those darndable Super Pokémon, an Optoad, moved in and took the pond over for itself! Since then, the Poliwrath and Optoad families have been in an ever-escalating squabble over territory."`**
-      - **Item Ball `(46, 43)` (`SE Bog Shore`):** **`1x Repeat Ball`** (`Collected Turn 18873`).
+      - **Item Ball `(46, 43)` (`SE Bog Shore`):** **`1x Repeat Ball`** (`Collected Turn 18873`; sunny upper forest ridge visible south/southeast with a Clown trainer at `(48, 51)` & Stewards Party Map Signboard at `(21, 55)`).
       - **Item Ball `(15, 45)` (`SW Bog Shore`, across 3-tile south canal `(27..29, 50)`):** **`1x Ultra Ball`** (`Collected Turn 18878`).
-      - **Static Super-Pokémon `Boss Optoad` Island `(23, 40)` (`spotted Turn 18877`, plus overworld purple tadpole at `(13, 41)`):** Located on the southern bog island above giant lilypad `(22..23, 44..45)` / stumps `(21, 41)` & `(22, 42)`.
+      - **Static Overworld `Poliwrath` Ally #2 (`Trial of Mirth`) `(13, 41)` (`SW Bog Shore`, `Saved at (13, 42) Turn 18883`, `RECRUITED Turns 18885–18891`!):**
+        - Prompt (`allow 1800ms before A so the Yes/No box prints cleanly`): `"This Poliwrath wishes to challenge your mirth. Do you accept? > Yes / No"` -> `"How will you make Poliwrath laugh?"` (`Tell a frog joke` / **`Slapstick comedy`** / `Show clown certificate`).
+        - Selecting **`Slapstick comedy`** makes `Poliwrath` burst out laughing and triggers **`"Poliwrath acknowledges your mirth. You've made an ally of this Poliwrath!"`** before diving into the bog!
+      - **Static Super-Pokémon `Boss Optoad` Island `(23, 40)` (`spotted Turn 18877`):** Located on the southern bog island above giant walkable lilypad `(22..23, 44..45)` & dry shore `(23, 41..42)`.
+      - **`Ace Trainer Dahlia` `(17, 14)` (`NW Bog Island`, `4 Pokémon` Double Battle, `Engaged Turn 18893`):**
+        1. `Medicham` ♂ `Lv75` (`Lead Foe 1`, custom Psychic move **`ChakraPoints`**; `1,542` EXP)
+        2. `Uvbeard` ♀ `Lv77` (`Lead Foe 0`, `<143 Spe`, `Fire / Dragon`, Move: `Heat Crash`)
+        3. `Minneraph` ♂ `Lv78` (`<143 Spe`, `Ghost / Flying`, Ability: `Cloud Nine`, Move: `Hurricane`)
     - **Northern Waterfall `(20..22, 5..8)` -> Waterfall Cave `(21, 4)` (`Verified Turns 17762–17764`):** Approach `(21, 9)` from `(21, 10)` (`so you face Up at foam (21, 8) without stepping onto the southbound current on (21, 8)`), climb with `HM06 Waterfall` (`A`) to `(21, 5)`, and step `Up` into **`Waterfall Cave` `(44, 28)`**.
   - **`Waterfall Cave` & Northeast Snowy Mountain Lower Ledges (`Verified Turns 17764–17793`):**
     - Surf north `(44, 28) -> (46, 21)`, disembark onto `(46, 20)` (`small rock (45, 18) has no hidden item`), walk west `(46, 20) -> (40, 20) -> (40, 18) -> (35, 18) -> (35, 16)`, and hop one-way west ledge `(33, 16)` onto `(32..26, 16)`:
