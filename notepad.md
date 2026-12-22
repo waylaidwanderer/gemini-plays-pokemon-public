@@ -350,7 +350,12 @@
     - **East Ferry Promenade (`(38..62, 47..56)`):** Private investors' VIP `(41, 54)` & Ferry Attendant `(42, 55)` (*"A small handful of private investors are on the island for a tour of the park, ahead of its grand opening in a few weeks."*).
     - **Public Glass Elevator Entrance `(75, 46)`:** Blocked by Black Sands PMC Trooper `(75, 47)` (*"The Battle Frontier is currently closed to members of the public. Come back in a few weeks."*).
     - **South Beach (`(74..99, 57..62)`):** Signpost `(77, 57)`: `"Welcome to the Battle Frontier!"`; surfable blue ocean immediately south (`y>=62`).
-- **Active Plan (T24003):** Currently surfing west along the south coast (`(58, 66)`) to wrap **north up around the left (west) side of Battle Frontier** to reach the **Cargo Entrance**!
+- **West Cargo Pier & Rock Climb Infiltration (T24006–T24024 — BREAKTHROUGH!):**
+  - Surfed west from South Beach (`(99, 62) -> (25, 66)`), then north up the west coast (`(7, 41) -> (3, 35)`) using 1 `Max Repel` (`1` remaining).
+  - **Dismountable Concrete Seawall (`(3, 35) -> (4, 35)`):** Stepped straight off Surf onto the West Cargo Pier!
+  - Two workers & berry crate blocked the south cargo staircase `(8, 34..36)` (*"(These two aren't moving it anytime soon. There must be another way up...)"*).
+  - North end of Cargo Pier `(4..8, 23..28)`: Black Sands PMC Trooper `(8, 24)` mistook Astra for a cargo worker; Sailor `(5, 27)` & `Crookyrie (4, 28)` sneaking berries.
+  - **Cargo Cliff `Rock Climb` Bypass (`(8, 28) -> (19, 19)`):** Used **`Rock Climb`** right south of PMC truck #2 to scale straight onto the upper west plateau `(19, 19)`, walked SE to `(24, 25)`, and climbed the white metal stairs `(27, 24..25)` straight onto the **Cargo Entrance Tunnel `(30..31, 22)`**!
 - **Party Status (healed T23963–T23969; used `Revive x2`, `Full Heal x1`, `Max Potion x1`; wallet ~`₽38,063`):** `Orpheus 260/260 (5/10 EP)`, `Vulcan 132/264`, `Caspian 121/242`, `Electra 204/217`, `Ares 193/205`, `Shellie 298/298`.
 - **Targets:**
   1. Reach the **Cargo Entrance** on the left (west) side of Battle Frontier via Surf.
