@@ -339,12 +339,24 @@
   - He distracted the South Plaza Trooper `(7, 32)` (*"The guys up at the Northern gate want you. Said their radio died."*) and escorted Astra past the security fence onto the **Main Battle Frontier map** at **`(102, 33)`** (just southeast of a massive blue glass dome — **"out back behind the domes"**!).
   - He noted getting *inside* the Frontier park itself is *"a separate method"* — explore behind the domes to find Frontier staff (and Uncle Zhao's missing son **`Huan`**!) and a way inside!
 
-## Main Island Exploration (In Progress — Starting at `(102, 33)`)
+## Main Island Exploration (In Progress)
+- **Back of Domes & South Harbor Route (T23893–T24003):**
+  - Walked west from `(102, 33)` south of the eastern blue glass dome:
+    - Defeated **`Engineer Kieron`** (`(88, 32)`, Doubles, `0/4` items, **hitless 4–0**!): `Magneton Lv. 78 x3` (1+ has `Magnet Pull` + `Lock-On` + `Zap Cannon`), `Magnevox Lv. 77` (custom Magnemite evo w/ 5 orbiting drones, `Zap Cannon`); **`+₽4,928`** + `₽405` Copper Slash. Lore: magnets along dome structure curb Magnemite infestation.
+  - Walked west underneath elevated blue glass skybridge tube (`(75..76, 30)`), hopped westward ledge `x=44`, followed sandy road northwest to `(38, 25)` (southward return ledge `(35..37, 24)`), curved west/south around concrete retaining wall `(29..32, 23..26)` & diagonal cliffs:
+    - Defeated **`Sailor Raymond`** (`(29, 32..35)`, Doubles, `0/4` items, **`+₽3,744`**): `Frigidier ♀ Lv. 76` (`Hammer Arm`), `Donphan ♂ Lv. 76`, `Pinsir ♀ Lv. 78` (winged sprite, `Mold Breaker`, `Superpower`), `Gigalith ♂ Lv. 77` (`Stomping Tantrum`), `Serenight ♂ Lv. 78` (Sleep + Full Restore).
+  - Descended **Grand White Staircase (`(29..31, 43..55)`)** south to **Battle Frontier Ferry Pier (sea level, `y=56..60`)**:
+    - **West Ferry Captain `(32, 58)` (KEY LEAD!):** *"Hm? You don't look much like one of the suits here for the investors' showing. **If you're looking for the cargo entrance, it's up around the left side.** ...Where's your boat?"*
+    - **East Ferry Promenade (`(38..62, 47..56)`):** Private investors' VIP `(41, 54)` & Ferry Attendant `(42, 55)` (*"A small handful of private investors are on the island for a tour of the park, ahead of its grand opening in a few weeks."*).
+    - **Public Glass Elevator Entrance `(75, 46)`:** Blocked by Black Sands PMC Trooper `(75, 47)` (*"The Battle Frontier is currently closed to members of the public. Come back in a few weeks."*).
+    - **South Beach (`(74..99, 57..62)`):** Signpost `(77, 57)`: `"Welcome to the Battle Frontier!"`; surfable blue ocean immediately south (`y>=62`).
+- **Active Plan (T24003):** Currently surfing west along the south coast (`(58, 66)`) to wrap **north up around the left (west) side of Battle Frontier** to reach the **Cargo Entrance**!
+- **Party Status (healed T23963–T23969; used `Revive x2`, `Full Heal x1`, `Max Potion x1`; wallet ~`₽38,063`):** `Orpheus 260/260 (5/10 EP)`, `Vulcan 132/264`, `Caspian 121/242`, `Electra 204/217`, `Ares 193/205`, `Shellie 298/298`.
 - **Targets:**
-  1. Locate Frontier staff hanging out **out back behind the domes** (check north/west from `(102, 33)`).
-  2. Find **Uncle Zhao's son `Huan`** (chef at a Battle Frontier park restaurant, missing for weeks).
+  1. Reach the **Cargo Entrance** on the left (west) side of Battle Frontier via Surf.
+  2. Find Frontier staff / **Uncle Zhao's son `Huan`** (chef at a Battle Frontier park restaurant, missing for weeks).
   3. Uncover the **Promethium (`BF` blue trefoil containers)** smuggling operation, **`Wei Wuji`**, and any **Abandoned Lab Keycard** / OBR Achilles' heel lead.
-  4. Check for a **Pokémon Center / free heal** inside the park (`Vulcan` is currently fainted `0/264`).
+  4. Locate a **Pokémon Center / free heal** & unlock the **`Battle Frontier` Fly Point**.
 
 
 <hr>
