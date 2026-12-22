@@ -374,9 +374,12 @@
         1. `Balonceo` ♀ `Lv79` (`Foe 0`, `0.5x` resists Bug, `2,121` EXP)
         2. `Dexcon` `Lv81` (`Foe 1`, Genderless haunted-PokéDex Fakemon; `1,735` EXP)
 - **Old Bay Wilderness Far-East North (`FEN`) Bog Lake, Waterfall Cave, & Northeast Snowy Mountain (`West Seamless Border: EC Chunk (63, 25) <-> FEN Chunk (0, 28)`, `Entered Turn 17751`):**
-  - **Bog Lake `(10..30+, 9..34)` (`Verified Turns 17751–17763`):**
-    - Descends rainy `\` stairs `(5, 27)..(9, 29)` to western shore `(10, 30)` (`wild Surf encounters: Poliwag Lv39–56`; blue water-lily mushrooms like `(11, 28)` are Surfable water tiles; round cliff bush `(9, 20)` has no hidden item).
+  - **Bog Lake `(10..30+, 9..34)` (`Verified Turns 17751–17763, 18838–18857`):**
+    - Descends rainy `\` stairs `(1, 25)..(9, 29)` to western shore `(10, 30)` (`wild Surf encounters: Poliwag Lv39–56`; blue water-lily mushrooms like `(11, 28)` and dark-green swamp reeds like `(20..27, 28..32)` are Surfable water tiles; round cliff bush `(9, 20)` has no hidden item).
     - **Central Bog Island Item Ball `(25, 21)`:** **`1x Full Heal`** (`Collected Turn 17757` via dry shore `(19..24, 20)`).
+    - **Static Overworld `Boss Poliwrath` ♂ `Lv85` `(23, 32)` (`interacted while Surfing on reed tile (23, 31)` facing `Down`, `Saved Turn 18843`, `DEFEATED FIRST TRY Turn 18855` w/ `0` faints & `0` Bag items used!):**
+      - Prompt: `"This Poliwrath wishes to challenge your might. Do you accept? > Yes / No"` -> `"The Boss Poliwrath approaches..."` (`+2 Attack, +2 Sp. Def` Totem Aura, `"Test your might! Poli!"`; `<161 Spe`, `2x` weak to Psychic [`Psybeam`], observed move: `Hydro Pump`).
+      - Uncatchable multi-stat Boss (`faints at 0 HP without a shatter shield`) awarding `2,792` EXP + **`+1,036 Promethium`**, followed by overworld cutscene: **`"Poliwrath acknowledges your might. You've made an ally of this Poliwrath!"`** before diving into the bog with a splash (`watch for where allied Boss Pokémon assist us later on Old Bay Island / Battle Frontier!`).
     - **Northern Waterfall `(20..22, 5..8)` -> Waterfall Cave `(21, 4)` (`Verified Turns 17762–17764`):** Approach `(21, 9)` from `(21, 10)` (`so you face Up at foam (21, 8) without stepping onto the southbound current on (21, 8)`), climb with `HM06 Waterfall` (`A`) to `(21, 5)`, and step `Up` into **`Waterfall Cave` `(44, 28)`**.
   - **`Waterfall Cave` & Northeast Snowy Mountain Lower Ledges (`Verified Turns 17764–17793`):**
     - Surf north `(44, 28) -> (46, 21)`, disembark onto `(46, 20)` (`small rock (45, 18) has no hidden item`), walk west `(46, 20) -> (40, 20) -> (40, 18) -> (35, 18) -> (35, 16)`, and hop one-way west ledge `(33, 16)` onto `(32..26, 16)`:
