@@ -56,7 +56,9 @@
     - SE exit mat `(17..18, 18)` -> **Staff Tunnel Wing 2 `(1, 22)`**!
   - **Staff Tunnel Wing 2 (`(1, 22)`, blue door at `(1, 21)` back to Dormitory):**
     - **Union Recruit #2 — `B.F. Staff Yuè` (`(5, 22)`, defeated `0/4` items, `+₽2,464` -> wallet `~₽45,892`):** `Cubizorm ♂ Lv. 78` (Rock/Ground, `Power Gem`), `Zoroark ♂ Lv. 78` (Illusion disguised as `Dusclops ♀ Lv. 77`, `U-turn`, `Crisis Claw`), `Crookyrie ♂ Lv. 79` (`Brave Bird`, `Sucker Punch`), `Dusclops ♀ Lv. 77` (`Payback`). `Shellie -> Lv. 83` (302 HP!), `Vulcan -> Lv. 80`! Joined Huan's union (`"Lucy contacted me only two days after I moved to Port Ginseng from the old world."`) and headed north up `(8, 22 -> 8, 18...)`.
+    - **East Alcove (`(10..13, 12..14)`):** Locked blue Battle Frontier park exit door `(11, 11)` (`"Don't want to get caught..."`) + sweeping worker `(12, 12)` (refuses to stand up to Lucy: `"not touching that one with a hundred foot pole"`).
+    - **North Red-Carpet Corporate Offices Lobby (`x=3..12, y=2..6`, blue double door at `(8, 1)`):** **Huan `(7, 2)`**, **Ming `(6, 2)`**, and **Yuè `(5, 2)`** are gathered waiting outside the Corporate Offices! Note empty spots `(4, 2)` and `(3, 2)` to their left — check **Wing 1 East (`y=18`, "first right")** and any Wing 2 south/east branches for additional recruits or a free healer BEFORE confronting Lucy!
 - **Targets:**
-  1. Heal party via Bag before advancing north up **Staff Tunnel Wing 2** (`x=7..9`) to recruit any remaining union allies and check for a healer/loot!
-  2. Return to **Wing 1 east branch (`first right`)** to meet **Huan, Ming, Yuè (+ any others)** at the **Corporate Offices** and confront **Lucy**!
+  1. Check **Wing 2 `(8, 22)`** & **Wing 1 East (`y=18`, "first right")** for any remaining union recruits, items, or a free healer (party bench is currently bruised: `Caspian 121/242`, `Vulcan 92/267`, `Ares 35/208`, `Orpheus 130/260`).
+  2. Return to **Corporate Offices Lobby (`(8, 2)`)**, heal/prep cleanly, talk to **Huan**, and confront **Lucy** with the full union!
   3. Report back to **Uncle Zhao** in `Port Ginseng` once Huan's situation is settled.
