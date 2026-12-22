@@ -391,10 +391,13 @@
         - Prompt (`allow 1800ms before A so the Yes/No box prints cleanly`): `"This Poliwrath wishes to challenge your mirth. Do you accept? > Yes / No"` -> `"How will you make Poliwrath laugh?"` (`Tell a frog joke` / **`Slapstick comedy`** / `Show clown certificate`).
         - Selecting **`Slapstick comedy`** makes `Poliwrath` burst out laughing and triggers **`"Poliwrath acknowledges your mirth. You've made an ally of this Poliwrath!"`** before diving into the bog!
       - **Static Super-Pokémon `Boss Optoad` Island `(23, 40)` (`spotted Turn 18877`):** Located on the southern bog island above giant walkable lilypad `(22..23, 44..45)` & dry shore `(23, 41..42)`.
-      - **`Ace Trainer Dahlia` `(17, 14)` (`NW Bog Island`, `4 Pokémon` Double Battle, `Engaged Turn 18893`):**
+      - **`Ace Trainer Dahlia` `(17, 14)` (`NW Bog Island`, `6-Pokémon Ace Trainer` Double Battle [marked by floating red 4-pointed star badge], `DEFEATED FIRST TRY Turn 18936` w/ **`0` Bag items used**, **`+¥7,488`** + **`+400 Promethium`**):**
         1. `Medicham` ♂ `Lv75` (`Lead Foe 1`, custom Psychic move **`ChakraPoints`**; `1,542` EXP)
-        2. `Uvbeard` ♀ `Lv77` (`Lead Foe 0`, `<143 Spe`, `Fire / Dragon`, Move: `Heat Crash`)
-        3. `Minneraph` ♂ `Lv78` (`<143 Spe`, `Ghost / Flying`, Ability: `Cloud Nine`, Move: `Hurricane`)
+        2. `Uvbeard` ♀ `Lv77` (`Lead Foe 0`, `<143 Spe`, `Fire / Dragon`, Move: `Heat Crash`; `2,024` EXP)
+        3. `Minneraph` ♂ `Lv78` (`~143 Spe` [Speed-tied `143-Spe Athena`], `Ghost / Flying`, Ability: `Cloud Nine`, Moves: `Hurricane`, **`Cloudburst`**; `2,295` EXP)
+        4. `Clefable` ♀ `Lv77` (`117..142 Spe`, `Fairy`, Move: `Moonblast`; `2,387` EXP)
+        5. `Probopass` ♀ `Lv78` (`<103 Spe`, `Rock / Steel`; `2,050` EXP)
+        6. `Khobisst` ♂ `Lv78` (`104..115 Spe`, `Ground / Bug` [non-`Desert Curse`])
     - **Northern Waterfall `(20..22, 5..8)` -> Waterfall Cave `(21, 4)` (`Verified Turns 17762–17764`):** Approach `(21, 9)` from `(21, 10)` (`so you face Up at foam (21, 8) without stepping onto the southbound current on (21, 8)`), climb with `HM06 Waterfall` (`A`) to `(21, 5)`, and step `Up` into **`Waterfall Cave` `(44, 28)`**.
   - **`Waterfall Cave` & Northeast Snowy Mountain Lower Ledges (`Verified Turns 17764–17793`):**
     - Surf north `(44, 28) -> (46, 21)`, disembark onto `(46, 20)` (`small rock (45, 18) has no hidden item`), walk west `(46, 20) -> (40, 20) -> (40, 18) -> (35, 18) -> (35, 16)`, and hop one-way west ledge `(33, 16)` onto `(32..26, 16)`:
