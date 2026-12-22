@@ -32,10 +32,10 @@
   - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
   - **OBR Posters Progress (Qiu's NPP Task — COMPLETED!):**
     - **ALL 2/2 Chinatown OBR Posters PASTED:** `(69, 26)` (North Chinatown, T23188) & `(84, 38)` (Far-East Chinatown, T23190); `(68, 61)` on Southern Blvd is outside Chinatown.
-  - **Qiu's NPP Stage 2 — City Hall Protest (ACTIVE!):**
-    - Reporting back to **`Qiu` `(6, 5)`** triggered Stage 2: NPP members are protesting ballot exclusion outside **City Hall `(24..25, 49)`**. Qiu asked Astra to take **candid photos of the riot police** (suspecting Black Sands PMC overreach) and **record audio interviews with bystanders**.
-    - **`Hu` `(6, 2)`** duct-taped a **hidden audio recorder/mic** onto Astra.
-    - Stepping onto Capitol Plaza locks the east perimeter (`x=39`) until the protest photos & bystander interviews are completed!
+  - **Qiu's NPP Stage 2 — City Hall Protest & Campaign Ad (COMPLETED T23463–T23507!):**
+    - Interviewed both Capitol Plaza bystanders (`(33, 48)` & `(31, 48)`) and snapped candid photos of the Black Sands PMC riot police outside **City Hall `(25..26, 50..51)`**, triggering the dispersal climax cutscene.
+    - Picked up the edited videotape from **`Hu` `(6, 2)`**, delivered it to the clerk at **`New Old Bay Video Rental (75, 26)`** using code phrase **`"great news from the old country"`** (now playing on loop on the street displays!), and reported back to **`Qiu`**: earned **`PP Max`**, and Qiu hinted *"we just need to find OBR's Achilles' heel, now. Word around the block is... someone else is looking for it, too."*
+    - **Ranger HQ Promethium Cash-Out (T23450s):** Exchanged `654 Promethium` -> `+₽1,962` (wallet **`₽38,106`**); Rangers Dispatch `(5, 17)` reports *"Willow and Locke are in the corn fields today."*
 - **Southern Boulevard, Capitol Plaza, Ranger/SP HQ & South Gatehouse (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
   - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
