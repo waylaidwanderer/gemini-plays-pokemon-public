@@ -977,9 +977,12 @@
     - **`Hu` `(6, 2)`:** Does audio-video work for the NPP; says to let him know if Astra gets any jobs for him.
     - **`ARCADE!` `(73, 38)`** next door east (Game Corner with 4 clerks at `(8..11, 4)`: Clerk 2 `(9, 4)` `Home Pinball 7777`; Clerk 3 `(10, 4)` `Reaper Cloth 3000`, `Razor Fang 2000`, Terrain Seeds `500`; Clerk 4 `(11, 4)` all 6 EV Power Items `1000`).
   - **South Chinatown (`y=42..60`):** **`互联网` Internet Café `(80, 49)`** (`₽500` membership fee asked by nervous clerk), **Chinatown Apartments `(69/73/77, 49)`**, **South Pagoda Archway (`x=73..77, y=58..60`)** -> Southern Boulevard.
-  - **OBR Posters Progress (Qiu's NPP Task — Chinatown blocks ONLY; `(68, 61)` on Southern Blvd is outside Chinatown and not targetable!):**
-    - **PASTED:** `(69, 26)` (North Chinatown, T23188), `(84, 38)` (Far-East Chinatown, T23190).
-    - **REMAINING:** Check West Chinatown (`x<53, y=40`) & South Chinatown (`y=48..57`) for any remaining OBR posters!
+  - **OBR Posters Progress (Qiu's NPP Task — COMPLETED!):**
+    - **ALL 2/2 Chinatown OBR Posters PASTED:** `(69, 26)` (North Chinatown, T23188) & `(84, 38)` (Far-East Chinatown, T23190); `(68, 61)` on Southern Blvd is outside Chinatown.
+  - **Qiu's NPP Stage 2 — City Hall Protest (ACTIVE!):**
+    - Reporting back to **`Qiu` `(6, 5)`** triggered Stage 2: NPP members are protesting ballot exclusion outside **City Hall `(24..25, 49)`**. Qiu asked Astra to take **candid photos of the riot police** (suspecting Black Sands PMC overreach) and **record audio interviews with bystanders**.
+    - **`Hu` `(6, 2)`** duct-taped a **hidden audio recorder/mic** onto Astra.
+    - Stepping onto Capitol Plaza locks the east perimeter (`x=39`) until the protest photos & bystander interviews are completed!
 - **Southern Boulevard, Capitol Plaza, Ranger/SP HQ & South Gatehouse (`y=36..73`):**
   - **Purple Helipad (`H`) Skyscraper `(32..33, 36)`:** VIP neon tower with black limousine `(31..34, 38..39)` blocked by two bouncers (*"You don't look like you're on the list"*).
   - **City Hall / Capitol `(24..25, 49)`:** Accessed via marble steps `x=31..34, y=52`; patrolled & staffed by **Black Sands PMC** soldiers.
