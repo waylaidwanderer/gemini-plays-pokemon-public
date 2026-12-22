@@ -34,9 +34,12 @@
   - Two workers & berry crate blocked the south cargo staircase `(8, 34..36)` (*"(These two aren't moving it anytime soon. There must be another way up...)"*).
   - North end of Cargo Pier `(4..8, 23..28)`: Black Sands PMC Trooper `(8, 24)` mistook Astra for a cargo worker; Sailor `(5, 27)` & `Crookyrie (4, 28)` sneaking berries.
   - **Cargo Cliff `Rock Climb` Bypass (`(8, 28) -> (19, 19)`):** Used **`Rock Climb`** right south of PMC truck #2 to scale straight onto the upper west plateau `(19, 19)`, walked SE to `(24, 25)`, and climbed the white metal stairs `(27, 24..25)` straight onto the **Cargo Entrance Tunnel `(30..31, 22)`**!
-- **Party Status (healed T23963–T23969; used `Revive x2`, `Full Heal x1`, `Max Potion x1`; wallet ~`₽38,063`):** `Orpheus 260/260 (5/10 EP)`, `Vulcan 132/264`, `Caspian 121/242`, `Electra 204/217`, `Ares 193/205`, `Shellie 298/298`.
+- **Cargo Tunnel -> Storage Room -> Restaurant Kitchen (T24025–T24066):**
+  - Crossed the Cargo Storage Room `(2, 5) -> (17, 5)` (break-taking worker at `(5, 2)`) into the **Battle Frontier Restaurant Kitchen (`(1, 2)`)**.
+  - Collected **`X Speed`** at `(19, 2)` (`x4` in Bag). Talked to stove cooks `(5, 2)`, `(12, 2)`, `(14, 2)` (`Cooking with Augustus` fan) & pacing chef `(3, 4)`.
+  - **North Blue Double Doors `(17, 1)`:** Blocked for now (`"This door leads out to the Battle Frontier. Don't want to get caught..."`) — need disguise/pass or to resolve kitchen encounter first.
+  - **South Kitchen Exit Mat `(17, 7)`:** Approaching it triggered **`Chef Huan`** (Uncle Zhao's missing son!) at **`(14, 6)`** — 5-mon Doubles battle (`Bomsheal ♂ Lv. 78` [OHKO'd by `Orpheus Earth Power`], `Boruketel ♀ Lv. 78` [`Scald`], + 3 unrevealed).
 - **Targets:**
-  1. Reach the **Cargo Entrance** on the left (west) side of Battle Frontier via Surf.
-  2. Find Frontier staff / **Uncle Zhao's son `Huan`** (chef at a Battle Frontier park restaurant, missing for weeks).
-  3. Uncover the **Promethium (`BF` blue trefoil containers)** smuggling operation, **`Wei Wuji`**, and any **Abandoned Lab Keycard** / OBR Achilles' heel lead.
-  4. Locate a **Pokémon Center / free heal** & unlock the **`Battle Frontier` Fly Point**.
+  1. Defeat **`Chef Huan`** & hear his story (Uncle Zhao's son / Battle Frontier Promethium mystery / access out of Kitchen via `(17, 7)` or `(17, 1)`).
+  2. Uncover the **Promethium (`BF` blue trefoil containers)** smuggling operation, **`Wei Wuji`**, and any **Abandoned Lab Keycard** / OBR Achilles' heel lead.
+  3. Locate a **Pokémon Center / free heal** inside the park & verify/unlock the **`Battle Frontier` Fly Point**.
