@@ -367,9 +367,20 @@
       - Huan wants to form a **union** to stand up to Lucy; after hearing Astra staged the union coup vs Itamifuji and met his father **Uncle Zhao**, Huan agreed to wait by the **Corporate Offices** (**"take the first right once you go in"** through the south Staff Tunnels `(17, 7)`!).
       - **KEY OBJECTIVE:** **"If you find anyone else in the staff tunnels, see if you can recruit them to back us up. My name's Huan. Tell 'em you're with me."**
       - Warning: *"Don't go running around anywhere else. You can't sneak into the Battle Frontier, period. They'll catch you."*
+- **Staff Tunnels & Union Recruitment (T24128–T24213, In Progress):**
+  - **Staff Tunnel Wing 1 (entered at `(2, 18)` from Kitchen south mat `(17, 7)`):**
+    - East branch `(y=18)` = **"first right"** -> leads to **Corporate Offices** where **Huan** & **Lucy** wait (save until all tunnel staff are recruited!).
+    - North corridor `(x=1..3, y=18 -> 4)` turns east along `y=5` to `(19, 5)`:
+      - **Union Recruit #1 — `B.F. Staff Ming` (`(12, 5)`, defeated 4–0 hitless, `0/4` items, `+₽2,496` + `₽405` Copper Slash):** `Jolet ♂ Lv. 78` (Electric/Ground, `Drill Run`), `Psudust ♀ Lv. 77` (Ground/Fairy or Bug/Ground, `Moonblast`, `Bug Buzz`), `Primeape ♂ Lv. 77` (`Stm. Tantrum`), `Galvantula ♀ Lv. 78` (`Unnerve`). Joined Huan's union (`"This place is like a work prison. I've got another year and a quarter on my sentence."`) and exited south mat `(17..18, 5)`.
+  - **Staff Dormitory ("Cell Block One", entered at `(2, 18)` from Wing 1 `(17..18, 5)`):**
+    - Crowded bunkhouse (bunks NOT interactive — `"Don't bother trying to grab a bunk. They're all full up."`).
+    - Workers complain Lucy traps immigrant workers with predatory company-scrip contracts and emotional manipulation; bald worker at `(16, 11)` jokes about feeding electric mice in the walls.
+    - SE exit mat `(17..18, 18)` -> **Staff Tunnel Wing 2 `(1, 22)`**!
+  - **Staff Tunnel Wing 2 (`(1, 22)`, blue door at `(1, 21)` back to Dormitory):**
+    - **Union Recruit #2 — `B.F. Staff Yuè` (`(5, 22)`, defeated `0/4` items, `+₽2,464` -> wallet `~₽45,892`):** `Cubizorm ♂ Lv. 78` (Rock/Ground, `Power Gem`), `Zoroark ♂ Lv. 78` (Illusion disguised as `Dusclops ♀ Lv. 77`, `U-turn`, `Crisis Claw`), `Crookyrie ♂ Lv. 79` (`Brave Bird`, `Sucker Punch`), `Dusclops ♀ Lv. 77` (`Payback`). `Shellie -> Lv. 83` (302 HP!), `Vulcan -> Lv. 80`! Joined Huan's union (`"Lucy contacted me only two days after I moved to Port Ginseng from the old world."`) and headed north up `(8, 22 -> 8, 18...)`.
 - **Targets:**
-  1. Explore the **Battle Frontier Staff Tunnels** (via south kitchen exit mat `(17, 7)`): look for a **staff healer / breakroom** and **recruit ALL other staff members** in the tunnels using Huan's name!
-  2. Meet **Huan** at the **Corporate Offices** (`first right` inside the Staff Tunnels) and confront **Lucy** (check for **Promethium (`BF`) records**, **`Wei Wuji`**, **Abandoned Lab Keycard**, or **Battle Frontier access / Fly Point**!).
+  1. Heal party via Bag before advancing north up **Staff Tunnel Wing 2** (`x=7..9`) to recruit any remaining union allies and check for a healer/loot!
+  2. Return to **Wing 1 east branch (`first right`)** to meet **Huan, Ming, Yuè (+ any others)** at the **Corporate Offices** and confront **Lucy**!
   3. Report back to **Uncle Zhao** in `Port Ginseng` once Huan's situation is settled.
 
 
