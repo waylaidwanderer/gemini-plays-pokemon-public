@@ -465,7 +465,7 @@
     - **Wild Encounters (`Tall Grass (24..29, 23..31)`):** `Sweeshell` (`Lv48`).
     - **Flower-Ring Apricorn Tree `(32, 35)`:** **`1x Grn. Apricorn`** (`Collected Turn 16803`; note Apricorn Trees display 4 dialogue boxes including fanfare).
     - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
-    - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)` (`smashing (39, 47) on Turn 17491 dropped **`1x Steel Gem`**!`).
+    - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)` (`smashing (39, 47) dropped 1x Steel Gem on Turn 17491, 1x Green Shard on Turn 18833, & 1x Dragon Gem on Turn 19027; note cliff corner (34, 47) blocks y = 47 at x = 34, so shift to (35, 45) -> (31, 45)`).
     - **Wild Boss Encounters (`Tall Grass (40..47, 47..54)`):** **`#092 Mollusweet` `Lv79` (`"The Boss Mollusweet approaches..."`, `+2 Sp. Def` aura)** — knocking an Old Bay wild Boss down to its ~20% HP threshold triggers **`"Wild Mollusweet's boss aura shattered! PokéBalls can now be used!"`** (`caught first Ultra Ball & nicknamed **`Pavlova`**, PokéDex `#98`, awarding **`+981 Promethium`** -> `2,659 Promethium` banked in `P-Sieve`, `Turns 16808–16820`!).
     - **Cyan `Promethium` Sparkle `(49, 49)`:** Scooped **`61 Promethium`** (`-> 2,720 Promethium`, `Turn 16822`).
     - **`School Kid Slee` `(49, 57)`** (`2 Pokémon` Double Battle, 5-tile north sightline to `(49, 52)`, `DEFEATED Turn 16831` `2-1` w/ **`0` Bag items used**, **`+¥1,232`** + **`128 Promethium`** [`-> 2,848 Promethium` banked in `P-Sieve`]):
