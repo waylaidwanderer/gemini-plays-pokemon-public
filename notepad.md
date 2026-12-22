@@ -360,11 +360,17 @@
   - Crossed the Cargo Storage Room `(2, 5) -> (17, 5)` (break-taking worker at `(5, 2)`) into the **Battle Frontier Restaurant Kitchen (`(1, 2)`)**.
   - Collected **`X Speed`** at `(19, 2)` (`x4` in Bag). Talked to stove cooks `(5, 2)`, `(12, 2)`, `(14, 2)` (`Cooking with Augustus` fan) & pacing chef `(3, 4)`.
   - **North Blue Double Doors `(17, 1)`:** Blocked for now (`"This door leads out to the Battle Frontier. Don't want to get caught..."`) — need disguise/pass or to resolve kitchen encounter first.
-  - **South Kitchen Exit Mat `(17, 7)`:** Approaching it triggered **`Chef Huan`** (Uncle Zhao's missing son!) at **`(14, 6)`** — 5-mon Doubles battle (`Bomsheal ♂ Lv. 78` [OHKO'd by `Orpheus Earth Power`], `Boruketel ♀ Lv. 78` [`Scald`], + 3 unrevealed).
+  - **South Kitchen Exit Mat `(17, 7)` -> Staff Tunnels (T24063–T24117):**
+    - Defeated **`Chef Huan`** (Uncle Zhao's son!) at `(14, 6)` — 4-mon Doubles battle (`0/4` items used, **`+₽2,464`** -> wallet ~`₽40,527`): `Bomsheal ♂ Lv. 78`, `Capefrod ♂ Lv. 77` (Water/Fire, `Scald`, OHKO'd by `Electra Thunder`), `Boruketel ♀ Lv. 78` (`Scald`, `Heat Crash`), `Aangskal ♂ Lv. 79` (`Protect`, `Shell Smash`, `Steam Erupt`). `Electra -> Lv. 79`, `Ares -> Lv. 80`!
+    - **Union Recruitment Quest (Huan's Briefing):**
+      - Corporate executive **`Lucy`** (just got a Q4 promotion party) is working Battle Frontier staff to tears in the **Corporate Offices**.
+      - Huan wants to form a **union** to stand up to Lucy; after hearing Astra staged the union coup vs Itamifuji and met his father **Uncle Zhao**, Huan agreed to wait by the **Corporate Offices** (**"take the first right once you go in"** through the south Staff Tunnels `(17, 7)`!).
+      - **KEY OBJECTIVE:** **"If you find anyone else in the staff tunnels, see if you can recruit them to back us up. My name's Huan. Tell 'em you're with me."**
+      - Warning: *"Don't go running around anywhere else. You can't sneak into the Battle Frontier, period. They'll catch you."*
 - **Targets:**
-  1. Defeat **`Chef Huan`** & hear his story (Uncle Zhao's son / Battle Frontier Promethium mystery / access out of Kitchen via `(17, 7)` or `(17, 1)`).
-  2. Uncover the **Promethium (`BF` blue trefoil containers)** smuggling operation, **`Wei Wuji`**, and any **Abandoned Lab Keycard** / OBR Achilles' heel lead.
-  3. Locate a **Pokémon Center / free heal** inside the park & verify/unlock the **`Battle Frontier` Fly Point**.
+  1. Explore the **Battle Frontier Staff Tunnels** (via south kitchen exit mat `(17, 7)`): look for a **staff healer / breakroom** and **recruit ALL other staff members** in the tunnels using Huan's name!
+  2. Meet **Huan** at the **Corporate Offices** (`first right` inside the Staff Tunnels) and confront **Lucy** (check for **Promethium (`BF`) records**, **`Wei Wuji`**, **Abandoned Lab Keycard**, or **Battle Frontier access / Fly Point**!).
+  3. Report back to **Uncle Zhao** in `Port Ginseng` once Huan's situation is settled.
 
 
 <hr>
