@@ -1204,7 +1204,12 @@
           - **`Central Underground Chunk` (`West Seamless Border: West-Central Underground (63, 32) <-> Central Underground (0, 32)`):**
             - Curves northeast via `(19, 28 -> 19, 16)` to dry docking ledge `(22, 15..18)`, climbs two 3-tier diagonal `/` staircases `(23, 16) -> (26, 13)` (`with south-facing jump ledge (29, 7)` above north stairs `(29, 9)`) and `(33, 14) -> (36, 11)`, and runs south along `(38..40, 11..35+)`:
               - **Item Ball `(38, 29)`:** **`1x X Sp. Def`** (`Collected Turn 20136`).
-              - **`Thug Fen` `(43, 34)`** (`6 Pokémon` rotating-sightline Triad Double Battle; Leads: `Camerupt ♀ Lv78` [`Solid Rock`, `Eruption`] + `Camerupt ♂ Lv80` [`Solid Rock`, `Flamethrower`], in progress `Turn 20138+`).
+              - **`Thug Fen` `(43, 34)`** (`4 Pokémon` rotating-sightline Triad Double Battle guarding the `Rocky Beach` smuggling exit, `DEFEATED Turn 20161` w/ **`0` Bag items used**, **`+¥5,056`** + **`+267 Promethium`**):
+                1. `Camerupt` ♀ `Lv78` (`Lead Foe 0`, `Fire / Ground`, Ability: `Solid Rock`, Move: `Eruption`; `1,794` EXP)
+                2. `Camerupt` ♂ `Lv80` (`Lead Foe 1`, `Fire / Ground`, Ability: `Solid Rock`, Move: `Flamethrower`; `1,840` EXP)
+                3. `Thatchoof` ♀ `Lv77` (`<104 Spe` snow-thatched tortoise Fakemon, **`Ground / Ice`** [`0.5x` resists Poison, `2x` weak to Grass & Fighting], Moves: `Earth Power`, `Blizzard`; `2,145` EXP)
+                4. `Thatchoof` ♀ `Lv79` (`<104 Spe`, **`Ground / Ice`**, Move: `Earth Power`; `2,200` EXP)
+              - **South Smuggling Exit `(43, 47)` (`via west-facing jump ledge (40, 41..42) -> (39, 48) -> (43, 48)`, `Verified Turn 20165`):** Emerges outdoors directly on **`Port Ginseng Docks` / `Rocky Beach` `(2, 44)`** (`cave mouth at Port Ginseng Docks (2, 43)` — bypassing the sealed `Old Bay Lighthouse` sea cliff and `Port Ginseng Docks` crane maze!).
 - **Old Bay Wilderness North-Central Chunk (`West Seamless Border: NW Chunk (63, y) <-> NC Chunk (0, y)`, `Entered Turn 16487`):**
   - Note: `latest_grid.png` labels beyond `x = 63` wrap seamlessly onto `NC Chunk x = x_grid - 64` (`so the Rock Climb cliff handholds seen 5 tiles east of NW (62, 10) sit at NC Chunk (3, 14)`).
   - **`P-Sieve` Post-Battle Banner (`Verified Turn 16502`):** Every battle on Old Bay Island appends an extra `"The P-Sieve collected <N> Promethium!"` dialogue box at the end of battle (`87 Promethium` vs `Lv62 Sunflora`); after catching/nicknaming a Pokémon when your party is full, this banner renders on the Naming Screen overlay where `B` is ignored, so dismiss it with **`A`** (`["A", "sleep 2500"]`).
