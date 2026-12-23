@@ -10,5 +10,11 @@
 - **Defeated Trainers (`0/4` items used):**
   1. **`Hustler Hong`** (`(19, 25)`, east lobby red carpet, Doubles, `+₽5,056` + `₽810` Copper Slash): `Scrafty ♀ Lv. 79`, `Goostrike ♀ Lv. 80`.
   2. **`Thug Yi`** (`(23, 20)`, east velvet-rope VIP reservation checkpoint, Doubles, `+₽5,248` + `₽405` Copper Slash): `Ursaring ♂ Lv. 79`, `Boruketel ♂ Lv. 80` (`Stm. Tantrum`, `Flare Blitz`), `Toxicroak ♂ Lv. 81` (`Focus Blast`, `Flatter`, `Sludge Bomb`), `Poliwrath ♂ Lv. 82` (`Earth Power`). (`Electra -> Lv. 81`! Yi vanishes upon defeat, opening the north path into the main VIP lounge.)
-- **Loot Collected:** **`Max Potion`** at SE corner `(29, 24)` (reached via the hidden corridor behind the bottom velvet rope: `(13, 28) -> (26, 28) -> (26, 24) -> (29, 24)`; west side `(6, 28)` is a dead-end).
+  3. **`Thug Shui & Thug Jiang`** (`(3..4, 5)`, guarding the NW **`3 6` Back Office double doors `(3..4, 4)`**, 4v4 Doubles, **0 faints, 0/4 items used!**): `Khobisst ♀ Lv. 79` (Bug/Normal, `Bug Buzz`), `Pinsir ♂ Lv. 78` (`Mold Breaker`, `Superpower`), `Balonceo ♂ Lv. 80` (`Flying Press`, `Hi Jump Kick`), `Obakemono ♂ Lv. 81` (`Mean Look`). (`Vulcan -> Lv. 81`!)
+- **1F Layout & Landmarks:**
+  - **VIP Bar `(18..29, 8..10)`:** Bunny bartenders refuse drinks to Wei Wuji's enemies; bald guard `(23, 9)` blocks `(23..24, 9)` toward the NE red double doors `(23..24, 5)` (`"VIP cardholders only"`), BUT the north red-carpet walkway `(7..23, 6..7)` connects behind the bar!
+  - **Disco Dance Floor `(6..15, 11..19)`:** Entered via east stairs `(16, 14..15)` from the VIP lounge; north stairs `(7..8, 10)` climb up to the north VIP corridor `(1..17, 9)` & red carpet `(3..23, 6..7)`. Two facing Triad guards at `(7..8, 20)` guard the south-west lobby entrance.
+- **Loot Collected (1F):**
+  - **`Max Potion`** at SE corner `(29, 24)` (reached behind bottom velvet rope `(13, 28) -> (26, 28) -> (26, 24) -> (29, 24)`; west side `(6, 28)` is dead-end).
+  - **`Revive`** at NW corner `(1, 5)` (behind left velvet rope `(7, 9) -> (1, 9) -> (1, 6)`).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
