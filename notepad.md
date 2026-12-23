@@ -1187,10 +1187,20 @@
       - **Cyan `Promethium` Sparkle `North Approach (10, 8)`:** Scooped into `P-Sieve` (`Turn 20262`).
       - **Item Ball `North Approach (13, 38)` (`via northern wooden suspension bridge (11..12, 11..22)`):** **`1x White Herb`** (`Collected Turn 20263`).
       - **Southern Wooden Suspension Bridge `(9..10, 38..41) <-> NW Chunk (27..28, 0..5)`:** Spans south directly over `North Approach (8, 39..40)` (`gated at NW (26..29, 6..7) by 4x HM05 Rock Smash boulders`) onto **Western `NW Chunk` (`x = 0..28`)**, whose sandy road `(21..9, 8..16)` crosses seamlessly west at `NW (0, 14..18) <-> Old Bay Coast [Far-West Chunk] (63, 14..18)`!
-  - **`Old Bay Coast` — Far-West Coastal Chunk (`East Seamless Border: NW Chunk (0, 14..18) <-> Old Bay Coast (63, 14..18)`, `Entered & Saved Turn 20275`):**
+  - **`Old Bay Coast` — Far-West Coastal Chunk & `Route 29` Bridge (`East Seamless Border: NW Chunk (0, 14..18 & 45..53+) <-> Old Bay Coast (63, 14..18 & 45..53+)`, `Entered & Saved Turns 20275, 20300`):**
     - **`Scientist Gemini` `(62, 14)`** (`2 Pokémon` `"Star Sign Squad, Gemini! Sign of the Twins!"` Rain Double Battle on the north ocean cliff edge, `DEFEATED Turn 20284` w/ all `6/6` Champions conscious, **`+¥6,400`** + **`+130 Promethium`**):
       1. `Girafarig` ♂ `Lv77` (`Lead Foe 0`, `<165 Spe`, Move: `Dark Pulse`; `1,859` EXP)
       2. `Weezing` ♂ `Lv80` (`Lead Foe 1`, `Poison`, Moves: spread status/gas move, `Heat Wave`; `1,965` EXP)
+    - **`Veteran Sleidi` `(53, 38)`** (`2 Pokémon` rotating-sightline Rain Double Battle along the coastal highway, `DEFEATED Turn 20296` w/ all `6/6` Champions conscious, **`+¥6,320`** + **`+120 Promethium`**):
+      1. `Skarmory` ♀ `Lv79` (`Lead Foe 1`, `Steel / Flying`, Ability: `Sturdy`, Move: `Brave Bird`; `1,839` EXP)
+      2. `Glacerpent` `Lv80` (`Lead Foe 0`, `<230 Spe`, `Ice / Dragon`, Move: `Outrage`; `1,942` EXP)
+    - **`Route 29` Divided Asphalt Suspension Bridge `(0..44, 29..36)` (`Saved at (36, 30) Turn 20300`):**
+      - **Stewards Party Map Signboard `(52, 27)`** & **Bridge Entrance Signpost `(45, 28)`:** **`"Battle Frontier: Straight Ahead!"`** (`unblocked & ready to cross west!`; peaceful acrophobic Bug-fan soldier stands on north shoulder `(36, 29)` and Hiker/trainer on south lane `(30, 34)`; median guardrail `(30..45, 32)` divides north lane `y = 29..31` from south lane `y = 33..35`, with downward mud slide `(38, 37..38)` below the south guardrail).
+    - **Southwest `HM01 Cut` Pocket `(45..47, 38..39)` (`Verified Turns 20304–20311`):**
+      - **Item Ball `(51, 44)`:** **`1x Antidote`** (`Collected Turn 20305`).
+      - **`School Kid Nan` `(35, 58)`** (`2 Pokémon` rotating-sightline Rain Double Battle in the enclosed southwest wildflower pocket, `DEFEATED Turn 20311` **`2-0` w/ `0` damage & `0` Bag items used**, **`+¥1,296`** + **`+122 Promethium`**):
+        1. `Whimsicott` ♀ `Lv81` (`Lead Foe 1`, `<230 Spe`, `Grass / Fairy` [`2.5x` weak to `Sludge Bomb`]; `1,944` EXP)
+        2. `Sudowoodo` ♂ `Lv79` (`Lead Foe 0`, `<165 Spe`, `Rock`; `1,625` EXP)
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
   - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486, 20215`):**
