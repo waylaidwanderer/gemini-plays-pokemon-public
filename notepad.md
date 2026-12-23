@@ -1344,10 +1344,13 @@
   - **`Psychic Yugi` `(12, 25)`** (`2 Pokémon` Yu-Gi-Oh-themed daily rotating Double Battle facing `Up` across `(12, 24)`, `DEFEATED Turn 18278` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥5,616`** + **`+137 Promethium`**; note northern cliff wall `(5..18, 20..22)` seals `EC Chunk` north of `y = 23`):
     1. `Ontomb` `Lv81` (`Foe 0`, `<161 Spe` Genderless pyramid Fakemon, `2x` weak to Bug [`Pollen Puff`], Moves: **`Obelisk Ray`**, **`King's Shield`**)
     2. `Mismagius` ♂ `Lv78` (`Foe 1`, `162..240 Spe`, `Ghost`, Moves: `MysticalFire`, **`Grudge`**; `1,927` EXP)
-  - **South Woods & `Festival Grounds` East Approach `(7..16, 28..55)` (`Verified Turns 16689–16701`):**
-    - **Wild Encounters (`Tall Grass (7..10, 28..34)`):** `Shope` (`Lv45`).
-    - **Visible Item Ball `(15, 35)`** (`above cliff ledge (14..15, 36)`, reachable via eastern forest lane `(15, 29..34)`).
+  - **South Woods & `Festival Grounds` East Approach `(7..16, 28..55)` (`Verified Turns 16689–16701, 19786–19804`):**
+    - **Wild Encounters (`Tall Grass (7..10, 28..34)`):** `Shope` (`Lv45`). Note daily rotating Item Ball spawn at `(22, 23)` yielded **`1x X Sp. Def`** (`Turn 19786`), while `(15, 35)` rotated out (`Turn 19788`).
     - **Cyan `Promethium` Sparkle `(26, 30)`** (`visible on lower eastern rocky terrace`).
+    - **`Guitarist Marr` `(12, 40)`** (`3 Pokémon` daily rotating Rain Double Battle w/ 3-tile west sightline to `(9, 40)`, `DEFEATED Turn 19802` w/ all `6/6` Champions conscious — **`Electra` -> `Lv84`**, **`+¥3,888`** + **`+202 Promethium`**):
+      1. `Tonsatuzi` ♂ `Lv80` (`Lead Foe 0`, `Electric` [`1x` neutral to Poison], Moves: `Moonblast`, `Discharge`, `Tail Glow`; `1,931` EXP)
+      2. `Scrafty` ♀ `Lv79` (`Lead Foe 1`, `Dark / Fighting`, Move: `Head Smash`; `1,929` EXP)
+      3. `Darmanitan` ♀ `Lv81` (`Fire`, Move: `Overheat`; OHKO'd by `Athena` `Earth Power`, `1,944` EXP)
     - **`HM05 Rock Smash` Gate `(8, 43)` & `(11, 42)` (`above stairs (9..10, 45)`):** Smashing `(8, 43)` dropped **`1x Green Shard`** (`Turn 16693`).
     - **Flower-Ring Apricorn Tree `(9, 52)`:** Yielded **`1x Ylw. Apricorn`** (`Turn 16697`).
     - **`School Kid Issac` `(4, 48..52)`** (`4 Pokémon` Double Battle, patrolling west of the flower ring; pre-battle clue: **`"I found this weird dog in the mountain by the beach."`**; `DEFEATED Turn 16707` `4-1` w/ **`0` Bag items used**, **`+¥1,232`** + **`234 Promethium`** [`1,320` banked in `P-Sieve`]):
