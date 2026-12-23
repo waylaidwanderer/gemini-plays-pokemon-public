@@ -33,5 +33,9 @@
 - **Loot Collected (2F):**
   - **`Yellow Flute`** (blue Poké Ball on west round table `(2, 12)`).
   - **`Elixir`** (Poké Ball on east round table `(16, 7)`).
-- **2F Exit North:** Red Double Doors at `(9..10, 1)` (unblocked, leading up to 3F / Penthouse!).
+- **2F Exit North:** Red Double Doors at `(9..10, 1)` (unblocked, leading up to **Club 36 3F** `(2, 13)`!).
+
+## 3F Sliding-Door Corridor / Penthouse Approach (Entered at `(2, 13)`)
+- **Defeated Trainers (`0/4` items used):**
+  1. **`Hustler Jun`** (`(6, 5)`, behind sliding-door doorway `(5, 5)`, 3v3 Doubles, `0` faints, `0/4` items used, `+₽5,312` + `₽410` Copper Slash -> wallet **`₽58,951`**): `Girafarig ♂ Lv. 80`, `Camerupt ♂ Lv. 81`, `Whiplace ♂ Lv. 83` (`Unnerve`, `Protect`). (`Shellie -> Lv. 84`!)
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
