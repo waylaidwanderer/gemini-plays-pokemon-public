@@ -38,4 +38,5 @@
 ## 3F Sliding-Door Corridor / Penthouse Approach (Entered at `(2, 13)`)
 - **Defeated Trainers (`0/4` items used):**
   1. **`Hustler Jun`** (`(6, 5)`, behind sliding-door doorway `(5, 5)`, 3v3 Doubles, `0` faints, `0/4` items used, `+₽5,312` + `₽410` Copper Slash -> wallet **`₽58,951`**): `Girafarig ♂ Lv. 80`, `Camerupt ♂ Lv. 81`, `Whiplace ♂ Lv. 83` (`Unnerve`, `Protect`). (`Shellie -> Lv. 84`!)
+- **Loot Collected (3F):** **`Full Restore`** on stool `(10, 8)`.
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
