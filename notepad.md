@@ -36,7 +36,7 @@
 - **Orpheus** (Acolith ♂, #016, **Lv. 82**, Flying/Ground — evolved from Leonte at Lv. 25, turn 3884; did not evolve at Lv. 40! **Holding `Wise Glasses`** [swapped from `Soft Sand` T16749 — boosts ALL 3 Special moves by `1.1x`!]) — Nature: Conniving | Ability: Unnerve | Stats (verified T24549): **HP 263, Atk 146, Def 174, SpA 176, SpD 185, Spe 141** | Moves: **Earth Power** (90 BP 100% Acc 10 PP Special STAB Ground; learned at Lv. 62 over `Dig` — `Dig` & `Chatter` relearnable free at Move Relearner!), **Hyper Voice** (90 BP 100% Acc 10 PP Special Normal foes-only spread!), **Air Slash** (75 BP 95% Acc 15 PP Special STAB Flying + 30% flinch; relearned over `Fly` T11750 & over `Rock Climb` T16914! **Remembers `HM02 Fly` & `HM08 Rock Climb` permanently for field use — verified T16917!**), **Roost** (**6/6 PP** via PP Up T17708; 50% heal; learned over Sing turn 9955!). *(Skipped Mirror Move Lv. 31, FeatherDance Lv. 32, Gastro Acid Lv. 33, Curse Lv. 45, Defog Lv. 51, Skull Bash Lv. 53, Hurricane Lv. 59.)*
 - **Ares** (Scrafty ♂, #051, **Lv. 81**, Dark/Fighting — evolved from Scraggy at Lv. 28, turn 4622! Holding **Scope Lens** [swapped T15537; `Black Glasses` in Battle Items]) — Ability: Moxie | Stats (verified T24532): **HP 210, Atk 186, Def 219, SpA 108, SpD 205, Spe 127** | Moves: **Counter** (TM19 — reusable! Taught over Feint Attack, turn 9077; reflects 2x physical damage!), Brick Break, **Hi Jump Kick** (130 BP 90% Acc 10 PP STAB Fighting; learned over Jump Kick T15645!), **Crunch** (80 BP 100% Acc 15 PP STAB Dark + 20% -Def; learned over Payback turn 9928!). *(Skipped Scary Face Lv. 38, Facade Lv. 47, Focus Punch Lv. 58, Head Smash Lv. 65; can relearn Payback/Feint Attack/Head Smash free at Move Relearner.)*
 - **Vulcan** (**Arcanine ♂, #080**, **Lv. 80**, Fire — evolved from Puddipup Lv. 20 turn 2753, from Growlithe **Lv. 48 turn 12019** via free **`Fire Stone`** from the Charnushka Labs Volcano Satellite Station welder north of `Route 19 (74..76, 8)`! Holding **Charcoal** [swapped T14724; `Scope Lens` & `Focus Sash` in Battle Items]) — Nature: Knavish | **Ability: Intimidate** *(swapped from `Flash Fire` via `Abi. Capsule` before Elite Four!)* | Stats (verified T24196): **HP 267, Atk 213, Def 155, SpA 197, SpD 153, Spe 205** | Moves: **Flamethrower** (90 BP 100% Acc 15 PP Special STAB Fire; relearned over `Strength` T11754! **Remembers `HM04 Strength` permanently for field use!**), **Play Rough** (90 BP 90% Acc 10 PP Physical Fairy, 10% -Atk; learned over Fire Fang turn 10490), **Flare Blitz** (120 BP 100% Acc 15 PP Physical STAB Fire, 10% burn + recoil; learned at Lv. 52 over reusable `TM50 Overheat`, turn 12625!), **ExtremeSpeed** (80 BP +2 Priority **6/6 PP** via PP Up T16738! Physical Normal; learned at Lv. 60 over `Crunch`, T15910!). *(Checked free Move Relearner T13452: has `Burn Up`, `Thunder Fang`, `Outrage`, `Heat Wave`.)*
-- **Electra** (Galvantula ♀, #020, **Lv. 80**, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! **Holding `Focus Sash`** [swapped from `Shell Bell` T20330 before Champion Stenvard!]) — Nature: Conspiratorial | Ability: CompoundEyes | Stats (verified T24336): **HP 222, Atk 165, Def 124, SpA 184, SpD 118, Spe 204** (+20 HP EVs via 2x HP Up) | Moves: Sticky Web, **Thunder** (10 PP STAB Special Electric nuke, `91%` acc via CompoundEyes + 30% para; learned at Lv. 67 over `Discharge` T18697! `Discharge` relearnable free at Move Relearner), **Bug Buzz** (90 BP 100% Acc 10 PP STAB Special Bug; learned over Signal Beam turn 13660!), **Volt Switch** (70 BP 100% Acc 20 PP STAB Special Electric pivot; taught via reusable `TM24` over `Electro Ball` T16923!). *(Skipped Agility Lv. 41, Sucker Punch Lv. 45.)*
+- **Electra** (Galvantula ♀, #020, **Lv. 81**, Bug/Electric, green-tufted variant — evolved from Joltik at Lv. 25, turn 4042! **Holding `Focus Sash`** [swapped from `Shell Bell` T20330 before Champion Stenvard!]) — Nature: Conspiratorial | Ability: CompoundEyes | Stats (verified T24676): **HP 225, Atk 167, Def 125, SpA 186, SpD 120, Spe 206** (+20 HP EVs via 2x HP Up) | Moves: Sticky Web, **Thunder** (10 PP STAB Special Electric nuke, `91%` acc via CompoundEyes + 30% para; learned at Lv. 67 over `Discharge` T18697! `Discharge` relearnable free at Move Relearner), **Bug Buzz** (90 BP 100% Acc 10 PP STAB Special Bug; learned over Signal Beam turn 13660!), **Volt Switch** (70 BP 100% Acc 20 PP STAB Special Electric pivot; taught via reusable `TM24` over `Electro Ball` T16923!). *(Skipped Agility Lv. 41, Sucker Punch Lv. 45.)*
 
 ## PC Box 1
 - **Ariadne** (Spinarak ♀, #017, Lv. 9, Bug/Poison) — Nature: Saucy | Ability: Swarm | Stats: HP 27, Atk 17, Def 12, SpA 14, SpD 14, Spe 12 | Moves: Infestation, String Shot, Poison Sting, Absorb.
@@ -687,6 +687,25 @@
 - [x] **West Smart-House `(8, 16)`** — unlocked & cleared T11715–T11718! Battery smart-door scientist `(9, 10)` & Flame Body partner `(6, 9)` comedy dialogue (no item).
 - [x] **Baba's Cottage `(17, 8)`** — special post-power tea dialogue + free full heal verified T11681–T11689!
 - [x] **West exit blast gate** `x=3, y=15..22` — **OPEN post-power!** Crossed west on T11718 into the next route.
+
+
+<hr>
+
+<h1><code>Locations/Club36</code></h1>
+
+# Club 36 (Wei Wuji's Neon VIP Skyscraper — New Old Bay City `(32..33, 36)`)
+
+## Unlock & Arrival (T24622–T24655)
+- After defeating `Unionbuster Lucy` at the Battle Frontier Corporate Offices, `Wei Wuji` called Astra on PokéNav (`"Step outside. My driver is waiting for you."`).
+- Stepping out the Battle Frontier Cargo Storage Room triggered two Triad enforcers escorting Astra into a black limousine straight to **`Club 36`** (`New Old Bay City (32..33, 36)`), **automatically restoring all 6 party Pokémon to 100% HP & PP**.
+- Restocked at `New Old Bay Department Store 2F` (`X Attack x2`, `X Sp. Atk x4`, `Full Restore x2`, `Max Repel x2`) before entering.
+- Upon entering `Club 36 1F (13, 28)`, `Wei Wuji` called again: *"Welcome to Club 36. You're tonight's guest of honor. I'm waiting for you at the top. The men will show you the way. Don't get lost."*
+
+## 1F Main Floor (In Progress)
+- **Defeated Trainers (`0/4` items used):**
+  1. **`Hustler Hong`** (`(19, 25)`, east lobby red carpet, Doubles, `+₽5,056` + `₽810` Copper Slash): `Scrafty ♀ Lv. 79`, `Goostrike ♀ Lv. 80`.
+  2. **`Thug Yi`** (`(23, 20)`, east velvet-rope VIP reservation checkpoint, Doubles): `Ursaring ♂ Lv. 79`, `Boruketel ♂ Lv. 80` (`Stm. Tantrum`, `Flare Blitz`), `Toxicroak ♂ Lv. 81` (`Focus Blast`, `Flatter`, `Sludge Bomb`), `Poliwrath ♂ Lv. 82` (`Earth Power`). (`Electra -> Lv. 81`!)
+- **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
 <hr>
