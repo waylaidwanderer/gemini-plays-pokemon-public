@@ -716,6 +716,11 @@
   - **`Max Potion`** at SE corner `(29, 24)` (reached behind bottom velvet rope `(13, 28) -> (26, 28) -> (26, 24) -> (29, 24)`; west side `(6, 28)` is dead-end).
   - **`Revive`** at NW corner `(1, 5)` (behind left velvet rope `(7, 9) -> (1, 9) -> (1, 6)`).
   - **`Lum Berry`** at `(19, 8)` (behind left VIP bar counter, accessible once past VIP Cardholder Guard `(23, 9)`).
+
+## 2F VIP Banquet Hall (Entered via 1F NE `3 6` VIP Doors `(23..24, 4)` -> `(9, 18)`)
+- **Defeated Trainers (`0/4` items used):**
+  1. **`Hustler Qing`** (`(12, 17)` -> walked to `(10, 17)`, 2v2 Doubles, `0/4` items used, `+₽5,056` -> wallet **`₽39,905`**): `Jolet ♀ Lv. 79` (`Thunder`), `Pupitar ♀ Lv. 81`.
+- **Visible Loot:** Blue Poké Ball item on west round table `(2, 12)` (to collect!).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
