@@ -59,18 +59,19 @@
     - **Union Recruit #2 — `B.F. Staff Yuè` (`(5, 22)`, defeated `0/4` items, `+₽2,464` -> wallet `~₽45,892`):** `Cubizorm ♂ Lv. 78` (Rock/Ground, `Power Gem`), `Zoroark ♂ Lv. 78` (Illusion disguised as `Dusclops ♀ Lv. 77`, `U-turn`, `Crisis Claw`), `Crookyrie ♂ Lv. 79` (`Brave Bird`, `Sucker Punch`), `Dusclops ♀ Lv. 77` (`Payback`). `Shellie -> Lv. 83` (302 HP!), `Vulcan -> Lv. 80`! Joined Huan's union (`"Lucy contacted me only two days after I moved to Port Ginseng from the old world."`) and headed north up `(8, 22 -> 8, 18...)`.
     - **East Alcove (`(10..13, 12..14)`):** Locked blue Battle Frontier park exit door `(11, 11)` (`"Don't want to get caught..."`) + sweeping worker `(12, 12)` (refuses to stand up to Lucy: `"not touching that one with a hundred foot pole"`).
     - **North Red-Carpet Corporate Offices Lobby (`x=3..12, y=2..6`, blue double door at `(8, 1)`):** **Huan `(7, 2)`**, **Ming `(6, 2)`**, and **Yuè `(5, 2)`** wait outside; stepping to `(8, 2)` triggers Huan's briefing (sends Astra in first, then bursts in to back her up).
-- **Corporate Offices — `Unionbuster Lucy` Showdown (Attempt 1 T24268–T24352):**
-  - **Cutscene Lore:** Lucy works directly for **`Wei Wuji`**, who called her about Astra's dock union coup in `Port Ginseng`. Lucy tries corporate gaslighting (claimed Port Ginseng families will starve without their mega-corp, asked `"Am I making sense, here, Astra?"` -> answered **`No`**!). Huan, Ming, and Yuè burst in (`"It's slavery."`), Lucy dropped her fake smile, accused Huan of being a scab to divide Ming & Yuè against him, and challenged Astra! *(Note: Pokéball item visible on left office table `(1, 5)` — collect after defeating Lucy!)*
-  - **Verified `Unionbuster Lucy` Boss Team (Full 6-mon Doubles, Lv. 84–85+):**
-    1. **`Swoobat ♂ Lv. 84`** (Psychic/Flying): `Attract` (infatuates female leads!), `Air Slash`. Bulky HP/Def.
-    2. **`Dusknoir ♂ Lv. 84`** (Ghost): `Soul Rend` (Special Ghost drain!), `Ice Punch` (4x SE on Orpheus!).
-    3. **`Venggal ♀ Lv. 85`** (Ghost/Fighting or Ghost/Dark): `Crisis Claw`, `Shadow Ball`, `Heal Block` (5 turns!).
+- **Corporate Offices — `Unionbuster Lucy` Showdown (CLEARED T24557!!):**
+  - **Cutscene Lore:** Lucy works directly for **`Wei Wuji`**, who called her about Astra's dock union coup in `Port Ginseng`. Lucy tries corporate gaslighting (claimed Port Ginseng families will starve without their mega-corp, asked `"Am I making sense, here, Astra?"` -> answered **`No`**!). Huan, Ming, and Yuè burst in (`"It's slavery."`), Lucy dropped her fake smile, accused Huan of being a scab to divide Ming & Yuè against him, and challenged Astra! *(Note: Pokéball item visible on left office table `(1, 5)` — grab now!)*
+  - **Full Verified `Unionbuster Lucy` Boss Team (6-mon Doubles, Lv. 84–85, 2 `Full Restores` used):**
+    1. **`Swoobat ♂ Lv. 84`** (Psychic/Flying): `Attract`, `Air Slash`. (Lucy used `Full Restore #1` on it.)
+    2. **`Dusknoir ♂ Lv. 84`** (Ghost): `Soul Rend` (Special Ghost drain!), `Ice Punch`, `DynamicPunch`. (Lucy used `Full Restore #2` on it.)
+    3. **`Venggal ♀ Lv. 85`** (Ghost/Fighting or Ghost/Dark): `Crisis Claw`, `Shadow Ball`, `Heal Block`, **`Psych Up`**!
     4. **`Monstria ♀ Lv. 85`** (`Dragon/Poison`, `Unnerve`): `Clanging Scales` (Dragon spread, lowers Def). 2x weak to Ground (`Earth Power`), resists Water (`Surf`).
-    5. & 6. Unseen yet (expect Lv. 85–86).
-  - **Attempt 1 Outcome & Verified Mechanics:** Entered bruised (4/6 bench at 17%–50%), took down `Swoobat` & `Venggal` (`Electra -> Lv. 80`), chunked `Dusknoir` to ~25%, suffered 3 crits and blacked out (`-₽22,946`, `~₽22,946` remaining; respawned at `New Old Bay City` PokéCenter `(40, 15)` at full HP/PP).
-  - **Verified Item Mechanics:** Both `X-Items` (`X Sp. Atk` = **+2 SpA**, confirmed!) AND **`Chóngcao Aux`** auto-apply directly to the **active menu's Pokémon** (do NOT open Party screen).
-  - **Rematch Strategy (Lead `Caspian ♂` + `Ares ♂`):** Both MALE (100% immune to `Swoobat`'s `Attract`!); `Caspian` (`250 Spe`) + `Ares` (`Crunch`, resists `Soul Rend` & `Shadow Ball`, `Moxie`!) KO `Swoobat` Turn 1 -> crush `Dusknoir` Turn 2 -> keep full-HP `Shellie (302/302)`, `Vulcan (267/267)`, `Electra (222/222, Sash)`, `Orpheus (260/260)` fresh for `Monstria` + final two mons!
-- **Targets:**
-  1. Restock `Full Restores`, `Revives`, and `Max Repels` at `New Old Bay City` PokéMart (`~₽22,946` wallet), reorder party leads to **`Caspian ♂` + `Ares ♂`**, return to Battle Frontier Corporate Offices, and **defeat `Unionbuster Lucy`**!
-  2. Grab the Pokéball item on the left table `(1, 5)` in Lucy's office and resolve the aftermath (unlock park / Fly point / Promethium & Keycard leads).
-  3. Report back to **Uncle Zhao** in `Port Ginseng` once Huan's situation is settled.
+    5. **`Aromatisse ♀ Lv. 84`** (Fairy): `Poison Gas` (hits both allies with PSN).
+    6. **`Pangshi ♀ Lv. 84`** (Jiangshi panda): OHKO'd before moving by `+4 SpA` single-target `Shellie Surf`!
+  - **Victory Summary (Attempt 2, T24499–T24557):** Swept cleanly using `3 / 4` items (`X Sp. Atk x2` + `X Speed x1` on `Shellie` -> `+4 SpA, +2 Spe [214 Spe]`, paired with `Electra` `Thunder`!). `Ares -> Lv. 81`, `Orpheus -> Lv. 82`! Rewards: **`+₽13,600`** (wallet `₽25,146`) and **`Yokai Scroll`** decoration!
+  - **Post-Battle Aftermath (T24561–T24571):** Lucy threatened `"Wei Wuji will deal with you. When Wei Wuji takes the Frontier back, I'll have your head on a platter"` and stormed out. Huan took over the marble desk (`(6, 5)`) to establish the **Kitchen Workers' Union**, thanking Astra (`"Was she starting to convince you?"` -> answered **`No`**) and saying revolutionizing the whole Battle Frontier will take more elbow grease as other departments follow suit.
+  - **Verified Item Mechanics:** Both `X-Items` (`X Sp. Atk` = **+2 SpA**, `X Speed` = **+2 Spe**) AND **`Chóngcao Aux`** auto-apply directly to the **active menu's Pokémon** (do NOT open Party screen).
+- **Immediate Targets:**
+  1. Talk to **Huan `(6, 5)`** and the other worker `(10, 2)` in Corporate Offices, and grab the **Pokéball item on the left office table `(1, 5)`**! (Also check if Huan/workers heal our poisoned/bruised team or give a pass/Keycard!)
+  2. Check if the **Battle Frontier park blue doors** (Wing 2 `(11, 11)` or Kitchen `(17, 1)`) are now unlocked to enter the main Battle Frontier Park & register its Fly Point / find `Wei Wuji` & Promethium leads!
+  3. Report back to **Uncle Zhao** in `Port Ginseng` once Huan's situation & Battle Frontier leads are checked!
