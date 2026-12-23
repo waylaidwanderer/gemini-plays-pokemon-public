@@ -27,7 +27,8 @@
   2. **`Hustler He`** (`(7, 14)` -> walked to `(8, 14)`, 2v2 Doubles, `0/4` items used, `+₽5,248` + `₽820` Copper Slash -> wallet `₽45,973`): `Chupalibre ♂ Lv. 82`, `Swalot ♂ Lv. 79` (`Gunk Shot`).
   3. **`Thug Jianhong`** (`(12, 14)` -> walked to `(10, 14)`, 2v2 Doubles, `0/4` items used, `+₽5,312` -> wallet `₽51,285`): `Donphan ♀ Lv. 83` (`Stm. Tantrum`), `Darmanitan ♂ Lv. 80`.
   4. **`Hustler Xinyi`** (`(14, 6)` -> walked to `(10, 6)`, 3v3 Doubles, `0/4` items used, `+₽5,248` -> wallet `₽56,533`): `Praxe ♀ Lv. 80`, `Cassowar ♀ Lv. 81` (`Intimidate`), `Gigalith ♂ Lv. 82` (`Stm. Tantrum`).
-  5. **`Bunny Tùzi`** (patrolling central aisle -> `(11, 6)`, 3v3 Doubles, `0/4` items used, `+₽4,648` -> wallet **`₽61,181`**): `Keratinger ♀ Lv. 82` (`Giga Impact`), `Keratinger ♂ Lv. 82` (`Giga Impact`, `Slack Off`), `Keratinger ♀ Lv. 83` (`Intimidate`).
+  5. **`Bunny Tùzi`** (patrolling central aisle -> `(11, 6)`, 3v3 Doubles, `0/4` items used, `+₽4,648` -> wallet `₽61,181`): `Keratinger ♀ Lv. 82` (`Giga Impact`), `Keratinger ♂ Lv. 82` (`Giga Impact`, `Slack Off`), `Keratinger ♀ Lv. 83` (`Intimidate`).
+  6. **`Thug Jing`** (`(14, 9)` -> 5-tile sightline west to `(10, 9)`, 3v3 Doubles, `4/4` items [`Revive x3`, `Full Restore x1`], `+₽5,056` -> wallet **`₽66,237`**): `Serenight ♂ Lv. 81` (`Bug/Psychic`, `Quiver Dance`, `Pollen Puff`, `Spore`), `Exploud ♂ Lv. 80` (`Phat Sound`), `Medicham ♂ Lv. 79` (`Hi Jump Kick`). *(UI note verified T24975: using `Bag` on a mon in Doubles leaves its action cursor on `Bag` next turn — press `Left` to return to `Fight`! Also: ally using `Full Restore` on asleep partner at `+6` priority wakes partner immediately to attack same turn!)*
 - **Loot Collected (2F):**
   - **`Yellow Flute`** (blue Poké Ball on west round table `(2, 12)`).
   - **`Elixir`** (Poké Ball on east round table `(16, 7)`).
