@@ -1277,6 +1277,9 @@
         4. `Crookyrie` ♀ `Lv79` (`>158 Spe` hooded raven Fakemon, `Dark / Flying`, Move: `Brave Bird` [KO'd itself on `Limulus`'s `Rocky Helmet`!]; `1,749` EXP)
         5. `Mollusweet` ♀ `Lv78` (`<99 Spe` pastry-snail Fakemon, `Bug / Fairy`, Move: `Bug Buzz`; `1,961` EXP)
 - **Old Bay Wilderness Central Chunk (`North Seamless Border: NC Chunk (x, 63) <-> Central Chunk (x, 0)`, `Entered Turn 16602`):**
+  - **Southern Highway & Western Valley -> `NC (3, 55)` `HM08 Rock Climb` -> `NW` Beetle Glade Shortcut (`Discovered Turns 20033–20047`!):**
+    - From `EC Chunk (9, 53)` (`Ylw. Apricorn (9, 52)`), cross `(1, 55) -> Central Chunk (63, 55)` and ride west `(54, 55) -> (46, 55 -> 52) -> (38, 52 -> 49) -> (22, 49 -> 48)`, cut **`HM01 Cut` sapling `(21, 48)`** (`or (20, 50)`), and ride `(21, 48 -> 5, 48 -> 5, 27 -> 3, 27 -> 3, 0)` (`note uncollected Item Ball visible in western cornfield at (11, 33) & white Acro-Bike rail pond at (11..12, 22..23)`) seamlessly onto **`NC Chunk (3, 63)`**.
+    - Ride north `NC (3, 63 -> 3, 55)`, face `Left` at diagonal **`HM08 Rock Climb` track `(2, 55) -> (1, 53)`** and press `A` (`lands on middle terrace (0, 54)`), then ride `Up x10` to `(0, 44)` and turn `Left` directly onto **`NW Chunk` High Western Beetle Glade `(56, 44)`** (`overworld blue beetle at (55, 42)`, hidden red-visor figure in grass `(54, 47)`, and northern forest pond `(51..54, 39)`!).
   - **Northwest Approach `(11, 0..16)` (`Verified Turns 16602–16605`):**
     - **Apricorn Tree `(18, 9)`:** Yielded **`1x Green Apricorn`** (`Turn 16604`).
     - Diagonal `/` wooden stairs `(17, 16) -> (20, 15)` climb east onto **`Honeysuckle Farms`**.
