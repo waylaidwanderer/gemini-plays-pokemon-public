@@ -175,7 +175,11 @@
         2. `Capefrod` ♂ `Lv81` (`Lead Foe 0`, `166..229 Spe` flaming cod Fakemon, `0.5x` resists Bug, Move: `Hurricane`; `1,967` EXP)
       - **Cyan `Promethium` Sparkle `North Approach (10, 8)`:** Scooped into `P-Sieve` (`Turn 20262`).
       - **Item Ball `North Approach (13, 38)` (`via northern wooden suspension bridge (11..12, 11..22)`):** **`1x White Herb`** (`Collected Turn 20263`).
-      - **Southern Wooden Suspension Bridge `(9..10, 38..41) <-> NW Chunk (27..28, 0..5)`:** Spans south directly over `North Approach (8, 39..40)` (`gated at NW (26..29, 6..7) by 4x HM05 Rock Smash boulders`) onto **Western `NW Chunk` (`x = 0..28`)**!
+      - **Southern Wooden Suspension Bridge `(9..10, 38..41) <-> NW Chunk (27..28, 0..5)`:** Spans south directly over `North Approach (8, 39..40)` (`gated at NW (26..29, 6..7) by 4x HM05 Rock Smash boulders`) onto **Western `NW Chunk` (`x = 0..28`)**, whose sandy road `(21..9, 8..16)` crosses seamlessly west at `NW (0, 14..18) <-> Old Bay Coast [Far-West Chunk] (63, 14..18)`!
+  - **`Old Bay Coast` — Far-West Coastal Chunk (`East Seamless Border: NW Chunk (0, 14..18) <-> Old Bay Coast (63, 14..18)`, `Entered & Saved Turn 20275`):**
+    - **`Scientist Gemini` `(62, 14)`** (`2 Pokémon` `"Star Sign Squad, Gemini! Sign of the Twins!"` Rain Double Battle on the north ocean cliff edge, `DEFEATED Turn 20284` w/ all `6/6` Champions conscious, **`+¥6,400`** + **`+130 Promethium`**):
+      1. `Girafarig` ♂ `Lv77` (`Lead Foe 0`, `<165 Spe`, Move: `Dark Pulse`; `1,859` EXP)
+      2. `Weezing` ♂ `Lv80` (`Lead Foe 1`, `Poison`, Moves: spread status/gas move, `Heat Wave`; `1,965` EXP)
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
   - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486, 20215`):**
