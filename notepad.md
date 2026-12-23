@@ -1176,11 +1176,15 @@
     1. **Daily Rotating Trainers & Weather:** Trainers in the field and island weather change every day.
     2. **Wild Super-Pokémon:** Rare aura-boosted Super-Pokémon (`like the Elderflower Gallagore`) roam all over the island in tall grass, water, and caves.
     3. **Roaming Legendary — `No361 Intrecury` (`Lv80`, Genderless `Flying / Electric`, `Encountered & Registered at EC Chunk (27, 47) Turns 17703–17710`!):** Final Pokémon `#361` of the Athanto PokéDex (`right after #360 Weildrhide`, with `#342 Süßchen -> #343 ??? -> #344 Reifgeißer` confirmed as a 3-stage line). Flees immediately at Turn-1 Roamer priority before standard moves (`"Wild Intrecury fled!"`), and its live active chunk on Old Bay Island is now **permanently tracked as a pink square on `PokéDex -> No361 Intrecury -> AREA`** (`hopped east onto FES Chunk / Ghost Town after fleeing EC Chunk` — trap with `Shadow Tag` or whittle persistent HP via `Pursuit` [`Limulus` Move Relearner] + throw `Fast Ball` / `Ultra Ball` on Turn 1!).
-    4. **Respawning Dropped Items & `Apricorn` Trees (`Verified Turns 16460–16467`):** `Willow` notes mobile island Trainers drop items everywhere; picked **`1x Red Apricorn`** from Apricorn Tree `(33, 21)` and **`1x Zoom Lens`** from Item Ball `(25, 28)` in the North Approach.
+    4. **Respawning Dropped Items & `Apricorn` Trees (`Verified Turns 16460–16467, 20210`):** `Willow` notes mobile island Trainers drop items everywhere; picked **`1x Red Apricorn`** from Apricorn Tree `(33, 21)` and **`1x Zoom Lens`** (`Turn 16467`), **`1x Star Piece`** (`Turn 17829`), & **`1x Calcium`** (`Turn 20210`) from respawning Item Ball `(25, 28)` in the North Approach.
+  - **Western `North Approach` Ridge & Upper Plateau (`Mapped Turns 20215–20248`):**
+    - **`Ace Trainer Remy` `North Approach (18, 33)`** (`6 Pokémon` rotated Ace Double Battle along `x = 18` ridge, `DEFEATED Turn 20241` w/ all `6/6` Champions conscious, **`+¥7,488`** + **`+429 Promethium`**; same 6-mon roster as `Old Bay Fertilizer Co. (17, 8)`, with `Scrafty ♂ Lv79` also carrying **`Hi Jump Kick`**).
+    - **Cyan `Promethium` Sparkle `North Approach (25, 6)`:** Scooped **`45 Promethium`** (`Turn 20248`).
+    - **Upper Diagonal `/` Staircase `(20, 6) -> (17, 7)`:** Climbs onto the upper western plateau housing pond NPC `(14, 7)`, vertical wooden suspension bridge `(12, 11..22+)`, and southern cliff Item Ball `(13, 38)`.
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
-  - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486`):**
-    - West diagonal stairs `(41, 14..15)` climb west onto `(39, 14)`.
+  - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486, 20215`):**
+    - West diagonal stairs `(41, 14..15) -> (38, 13)` climb west onto the `NW Chunk` ridge (`3-tree Berry patch at (27..29, 14)` = **`6x Persim Berries`**, `Harvested Turn 20215`, connecting north at `NW (36, 0) <-> North Approach (18, 41)`).
     - **`Otto` & `Togepi` Camp #1 `(51, 9)` & `(52, 9)` (`Verified Turns 16471–16484`):**
       - **`Travel`:** Otto & Togepi have **two other camps** around Old Bay Island (`3` total); finding them unlocks fast-travel between discovered camps.
       - **`Rest`:** Full field heal for **`¥2,500`** (`"To be honest, dude... I forgot my tent."`).
