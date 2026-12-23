@@ -391,12 +391,14 @@
     5. **`Aromatisse ♀ Lv. 84`** (Fairy): `Poison Gas` (hits both allies with PSN).
     6. **`Pangshi ♀ Lv. 84`** (Jiangshi panda): OHKO'd before moving by `+4 SpA` single-target `Shellie Surf`!
   - **Victory Summary (Attempt 2, T24499–T24557):** Swept cleanly using `3 / 4` items (`X Sp. Atk x2` + `X Speed x1` on `Shellie` -> `+4 SpA, +2 Spe [214 Spe]`, paired with `Electra` `Thunder`!). `Ares -> Lv. 81`, `Orpheus -> Lv. 82`! Rewards: **`+₽13,600`** (wallet `₽25,146`) and **`Yokai Scroll`** decoration!
-  - **Post-Battle Aftermath (T24561–T24571):** Lucy threatened `"Wei Wuji will deal with you. When Wei Wuji takes the Frontier back, I'll have your head on a platter"` and stormed out. Huan took over the marble desk (`(6, 5)`) to establish the **Kitchen Workers' Union**, thanking Astra (`"Was she starting to convince you?"` -> answered **`No`**) and saying revolutionizing the whole Battle Frontier will take more elbow grease as other departments follow suit.
+  - **Post-Battle Aftermath (T24561–T24595):** Lucy threatened `"Wei Wuji will deal with you. When Wei Wuji takes the Frontier back, I'll have your head on a platter"` and stormed out. Huan took over the marble desk (`(6, 5)`) to establish the **Kitchen Workers' Union**, thanking Astra (`"Was she starting to convince you?"` -> answered **`No`**) and saying revolutionizing the whole Battle Frontier will take more elbow grease as other departments follow suit.
+  - **Corporate Office Loot & Details:** Collected **`Lax Incense`** (blue Pokéball on left table `(0, 5)`). Inspected Lucy's ashtray `(4, 3)` and hand-made patchouli incense holder `(6, 2)`.
+  - **`Wei Wuji` PokéNav Ultimatum (T24588–T24595 — MAJOR STORY HOOK!):** The instant Astra exited Corporate Offices into Staff Tunnel Wing 2 `(8, 2)`, **`Wei Wuji`** called directly on PokéNav! He acknowledged Astra wrecked Itamifuji's Port Ginseng imports and accused Lucy of labor rights abuses, claiming `"These are my people. I came from the old world too, and I've only kept our shared interests at heart. There's so many more gears turning above your head than you seem to know..."` Then he issued an ultimatum: **`"Step outside. My driver is waiting for you. If you don't get in that car, it'll be the dumbest mistake you could make. But... Hell. You could try running, and put a little sportsmanship into it. You're dead either way."`**
   - **Verified Item Mechanics:** Both `X-Items` (`X Sp. Atk` = **+2 SpA**, `X Speed` = **+2 Spe**) AND **`Chóngcao Aux`** auto-apply directly to the **active menu's Pokémon** (do NOT open Party screen).
 - **Immediate Targets:**
-  1. Talk to **Huan `(6, 5)`** and the other worker `(10, 2)` in Corporate Offices, and grab the **Pokéball item on the left office table `(1, 5)`**! (Also check if Huan/workers heal our poisoned/bruised team or give a pass/Keycard!)
-  2. Check if the **Battle Frontier park blue doors** (Wing 2 `(11, 11)` or Kitchen `(17, 1)`) are now unlocked to enter the main Battle Frontier Park & register its Fly Point / find `Wei Wuji` & Promethium leads!
-  3. Report back to **Uncle Zhao** in `Port Ginseng` once Huan's situation & Battle Frontier leads are checked!
+  1. **HEAL TO 100% HP/PP & RESTOCK** (`New Old Bay City` PokéCenter & 2F PokéMart, `₽25,146` wallet) BEFORE getting into **Wei Wuji's driver's car**!
+  2. Check whether the Staff Tunnel Wing 2 `(11, 11)` or Kitchen `(17, 1)` blue park exit doors are unlocked now, and locate **Wei Wuji's driver/car** outside!
+  3. Also report back to **Uncle Zhao** in `Port Ginseng` about Huan!
 
 
 <hr>
