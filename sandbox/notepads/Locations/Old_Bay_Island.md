@@ -169,7 +169,13 @@
   - **Western `North Approach` Ridge & Upper Plateau (`Mapped Turns 20215–20248`):**
     - **`Ace Trainer Remy` `North Approach (18, 33)`** (`6 Pokémon` rotated Ace Double Battle along `x = 18` ridge, `DEFEATED Turn 20241` w/ all `6/6` Champions conscious, **`+¥7,488`** + **`+429 Promethium`**; same 6-mon roster as `Old Bay Fertilizer Co. (17, 8)`, with `Scrafty ♂ Lv79` also carrying **`Hi Jump Kick`**).
     - **Cyan `Promethium` Sparkle `North Approach (25, 6)`:** Scooped **`45 Promethium`** (`Turn 20248`).
-    - **Upper Diagonal `/` Staircase `(20, 6) -> (17, 7)`:** Climbs onto the upper western plateau housing pond NPC `(14, 7)`, vertical wooden suspension bridge `(12, 11..22+)`, and southern cliff Item Ball `(13, 38)`.
+    - **Upper Diagonal `/` Staircase `(20, 6) -> (17, 8)` (`Verified Turns 20253–20264`):** Climbs onto the upper western plateau housing:
+      - **`Boy Scout Clervin` `North Approach (14, 7)`** (`2 Pokémon` Rain Double Battle standing in shallow puddle `(13..14, 6..7)`, `DEFEATED Turn 20261` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,872`** + **`+129 Promethium`**):
+        1. `Snaptrap` ♀ `Lv78` (`Lead Foe 1`, `2x` weak to `Sludge Bomb`, Ability: `Arena Trap`; `1,727` EXP)
+        2. `Capefrod` ♂ `Lv81` (`Lead Foe 0`, `166..229 Spe` flaming cod Fakemon, `0.5x` resists Bug, Move: `Hurricane`; `1,967` EXP)
+      - **Cyan `Promethium` Sparkle `North Approach (10, 8)`:** Scooped into `P-Sieve` (`Turn 20262`).
+      - **Item Ball `North Approach (13, 38)` (`via northern wooden suspension bridge (11..12, 11..22)`):** **`1x White Herb`** (`Collected Turn 20263`).
+      - **Southern Wooden Suspension Bridge `(9..10, 38..41) <-> NW Chunk (27..28, 0..5)`:** Spans south directly over `North Approach (8, 39..40)` (`gated at NW (26..29, 6..7) by 4x HM05 Rock Smash boulders`) onto **Western `NW Chunk` (`x = 0..28`)**!
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
   - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486, 20215`):**
