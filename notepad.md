@@ -724,7 +724,10 @@
   3. **`Thug Jianhong`** (`(12, 14)` -> walked to `(10, 14)`, 2v2 Doubles, `0/4` items used, `+₽5,312` -> wallet `₽51,285`): `Donphan ♀ Lv. 83` (`Stm. Tantrum`), `Darmanitan ♂ Lv. 80`.
   4. **`Hustler Xinyi`** (`(14, 6)` -> walked to `(10, 6)`, 3v3 Doubles, `0/4` items used, `+₽5,248` -> wallet `₽56,533`): `Praxe ♀ Lv. 80`, `Cassowar ♀ Lv. 81` (`Intimidate`), `Gigalith ♂ Lv. 82` (`Stm. Tantrum`).
   5. **`Bunny Tùzi`** (patrolling central aisle -> `(11, 6)`, 3v3 Doubles, `0/4` items used, `+₽4,648` -> wallet **`₽61,181`**): `Keratinger ♀ Lv. 82` (`Giga Impact`), `Keratinger ♂ Lv. 82` (`Giga Impact`, `Slack Off`), `Keratinger ♀ Lv. 83` (`Intimidate`).
-- **Loot Collected (2F):** **`Yellow Flute`** (blue Poké Ball on west round table `(2, 12)`).
+- **Loot Collected (2F):**
+  - **`Yellow Flute`** (blue Poké Ball on west round table `(2, 12)`).
+  - **`Elixir`** (Poké Ball on east round table `(16, 7)`).
+- **2F Exit North:** Red Double Doors at `(9..10, 1)` (unblocked, leading up to 3F / Penthouse!).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
