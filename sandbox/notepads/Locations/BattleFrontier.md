@@ -16,6 +16,7 @@
   - Pink-mohawk guy hiding behind trees at `(19, 25)` sold **"the Method"** for **`₽10,000`** (wallet `₽38,986 -> ₽28,986`).
   - He distracted the South Plaza Trooper `(7, 32)` (*"The guys up at the Northern gate want you. Said their radio died."*) and escorted Astra past the security fence onto the **Main Battle Frontier map** at **`(102, 33)`** (just southeast of a massive blue glass dome — **"out back behind the domes"**!).
   - He noted getting *inside* the Frontier park itself is *"a separate method"* — explore behind the domes to find Frontier staff (and Uncle Zhao's missing son **`Huan`**!) and a way inside!
+  - **Free Repeat Perimeter Return Shortcut (Verified):** After buying "the Method" once, Trooper `(7, 32)` no longer blocks — slip around the south end of the fence behind the tree canopy **`(4, 37) -> (2, 37) -> (2, 38) -> (0, 38)`** directly onto **`Main Battle Frontier (104, 38)`** for free! Also, from the bottom of the Grand White Staircase `(30, 58)`, you can **Surf directly west off the concrete seawall `(28, 58) -> (27, 58)`** straight to West Cargo Pier `(4, 35)`, skipping South Beach entirely!
 
 ## Main Island Exploration (In Progress)
 - **Back of Domes & South Harbor Route (T23893–T24003):**
