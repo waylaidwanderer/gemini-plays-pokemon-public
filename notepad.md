@@ -735,8 +735,11 @@
 - **Defeated Trainers (`0/4` items used):**
   1. **`Hustler Jun`** (`(6, 5)`, behind sliding-door doorway `(5, 5)`, 3v3 Doubles, `0` faints, `0/4` items used, `+₽5,312` + `₽410` Copper Slash -> wallet **`₽58,951`**): `Girafarig ♂ Lv. 80`, `Camerupt ♂ Lv. 81`, `Whiplace ♂ Lv. 83` (`Unnerve`, `Protect`). (`Shellie -> Lv. 84`!)
   2. **`Thug Rong`** (`(18, 8)`, central VIP TV lounge, 3v3 Doubles, `0/4` items used, `+₽5,120` + `₽1,230` Copper Slash -> wallet **`₽65,301`**): `Glalie ♀ Lv. 82`, `Scrafty ♀ Lv. 81`, `Ursaring ♀ Lv. 80`. *(Does not move after defeat.)*
-  3. **`Hustler Bo`** (`(16, 7)`, seated on left couch of central VIP TV lounge, 2v2 Doubles, `0/4` items used, `+₽5,056` -> wallet **`₽70,357`**): `Weezing ♀ Lv. 79` (crit Thunderbolt/electric OHKO'd Caspian), `Croagunk ♂ Lv. 77` (`Focus Sash`, `Flatter`). *(Note verified T25077–T25085: in Gen 3 Doubles, single-target Turn 1 cursor on `Caspian` targeted `Croagunk` or `Weezing` depending on foe slot; spread moves like `Hyper Voice` pause on first foe's `"fainted!"` before resolving damage on the second foe!)*
-- **Loot Collected (3F):** **`Full Restore`** on stool `(10, 8)`. *(Mystery blue Poké Ball/item at `(18, 6)` inside TV couch enclosure — couches `(16, 6)` solid, testing shoji screens `(16..20, 4..5)` and remaining room triggers.)*
+  3. **`Hustler Bo`** (`(16, 7)`, seated on left couch of central VIP TV lounge, 2v2 Doubles, `0/4` items used, `+₽5,056` -> wallet **`₽70,357`**): `Weezing ♀ Lv. 79` (crit Thunderbolt/electric OHKO'd Caspian), `Croagunk ♂ Lv. 77` (`Focus Sash`, `Flatter`). *(Note verified T25077–T25085: spread moves like `Hyper Voice` pause on first foe's `"fainted!"` before resolving damage on the second foe!)*
+  4. **`Hustler Shun`** (`(20, 7)`, seated on right couch of central VIP TV lounge, 2v2 Doubles, `0` faints, `0/4` items used, `+₽5,120` + `₽410` Copper Slash -> wallet **`₽75,887`**): `Whirlipede ♂ Lv. 80`, `Optoad ♀ Lv. 78` (`Electra -> Lv. 82`, `Orpheus -> Lv. 83`, `Vulcan -> Lv. 82`!). *(Doubles Target Rule verified T25124–T25125: BOTH Ally 1 and Ally 2 default Turn 1 target select to **Enemy Slot 1 [TOP HP bar / visually RIGHT foe]**; press **`Left`** to switch to **Enemy Slot 2 [BOTTOM HP bar / visually LEFT foe]**!)*
+- **Loot Collected (3F):**
+  - **`Full Restore`** on floor cushion `(10, 8)`.
+  - **`Luck Incense`** (blue Poké Ball at `(18, 6)` inside TV lounge — **verified T25119: red floor cushions `(17, 8)` & `(19, 8)` are 100% WALKABLE!**).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
