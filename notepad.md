@@ -719,7 +719,8 @@
 
 ## 2F VIP Banquet Hall (Entered via 1F NE `3 6` VIP Doors `(23..24, 4)` -> `(9, 18)`)
 - **Defeated Trainers (`0/4` items used):**
-  1. **`Hustler Qing`** (`(12, 17)` -> walked to `(10, 17)`, 2v2 Doubles, `0/4` items used, `+₽5,056` -> wallet **`₽39,905`**): `Jolet ♀ Lv. 79` (`Thunder`), `Pupitar ♀ Lv. 81`.
+  1. **`Hustler Qing`** (`(12, 17)` -> walked to `(10, 17)`, 2v2 Doubles, `0/4` items used, `+₽5,056` -> wallet `₽39,905`): `Jolet ♀ Lv. 79` (`Thunder`), `Pupitar ♀ Lv. 81`.
+  2. **`Hustler He`** (`(7, 14)` -> walked to `(8, 14)`, 2v2 Doubles, `0/4` items used, `+₽5,248` + `₽820` Copper Slash -> wallet **`₽45,973`**): `Chupalibre ♂ Lv. 82`, `Swalot ♂ Lv. 79` (`Gunk Shot`).
 - **Visible Loot:** Blue Poké Ball item on west round table `(2, 12)` (to collect!).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
