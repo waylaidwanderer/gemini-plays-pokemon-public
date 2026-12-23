@@ -1531,7 +1531,10 @@
     - **Item Ball `(25, 43)` (`west of stairs (31..32, 42)`):** **`1x Paralyze Heal`** (`Collected Turn 16806`).
     - **`HM05 Rock Smash` Diamond Gate `(39, 47)`, `(40, 46)`, & `(40, 48)`:** Smash `(39, 47)` (`or (40, 48)`) with `A` (`"sleep 3400"`) to open `(39..43, 47)` (`smashing (39, 47) dropped 1x Steel Gem on Turn 17491, 1x Green Shard on Turn 18833, & 1x Dragon Gem on Turn 19027; note cliff corner (34, 47) blocks y = 47 at x = 34, so shift to (35, 45) -> (31, 45)`).
     - **Wild Boss Encounters (`Tall Grass (40..47, 47..54)`):** **`#092 Mollusweet` `Lv79` (`"The Boss Mollusweet approaches..."`, `+2 Sp. Def` aura)** — knocking an Old Bay wild Boss down to its ~20% HP threshold triggers **`"Wild Mollusweet's boss aura shattered! PokéBalls can now be used!"`** (`caught first Ultra Ball & nicknamed **`Pavlova`**, PokéDex `#98`, awarding **`+981 Promethium`** -> `2,659 Promethium` banked in `P-Sieve`, `Turns 16808–16820`!).
-    - **Cyan `Promethium` Sparkle `(49, 49)`:** Scooped **`61 Promethium`** (`-> 2,720 Promethium`, `Turn 16822`).
+    - **Cyan `Promethium` Sparkle `(49, 49)`:** Scooped **`61 Promethium`** (`-> 2,720 Promethium`, `Turn 16822`; respawns daily).
+    - **`School Kid Burrst` `(46, 49)`** (`2 Pokémon` midnight-rotated Fire-Stone gag Double Battle crouching in tall grass facing `Right` [`"Just to be clear: You're meant to use Fire Stones on Fire-type Pokémon, right?"`], `DEFEATED Turn 19995` w/ `0` Bag items used):
+      1. `Arcanine` ♂ `Lv78` (`Lead Foe 0`, `<163 Spe`, `Fire`, Move: `Outrage`; `2,161` EXP)
+      2. `Fisionchip` ♀ `Lv82` (`Lead Foe 1`, `146..162 Spe`, `Fire / Ghost`, Moves: `Burn Up` [burns out Fire type -> pure `Ghost`, `1x` neutral to `Earth Power`], `Shadow Ball`, `Overheat`; `1,991` EXP)
     - **`School Kid Slee` `(49, 57)`** (`2 Pokémon` Double Battle, 5-tile north sightline to `(49, 52)`, `DEFEATED Turn 16831` `2-1` w/ **`0` Bag items used**, **`+¥1,232`** + **`128 Promethium`** [`-> 2,848 Promethium` banked in `P-Sieve`]):
       1. `Cinccino` ♀ `Lv82` (`Foe 0`, `>220 Spe`, `Normal`, Moves: `Stealth Rock`, `Rock Blast` / `Tail Slap`; `1,932` EXP)
       2. `Primeape` ♀ `Lv77` (`Foe 1`, `<112 Spe`, `Fighting`; OHKO'd Turn 1 by `Demeter`'s `Psychic`; `1,749` EXP)
