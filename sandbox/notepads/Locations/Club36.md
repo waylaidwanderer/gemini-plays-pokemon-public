@@ -60,5 +60,9 @@
 - **5F Bathhouse Notes & Loot:**
   - Two comic-relief soap-joke NPCs block the dry walkway east at `(13, 12..13)`. Wooden steps at `(1, 9) -> (3, 8) -> (3, 9)` enter the upper hot tub (`y=8..10`) to wade east past them, exiting via mirror steps `(25, 9) -> (25, 8) -> (27, 8) -> (27, 9)`!
   - **`Chóngcao Aux`** (Medicine Pocket — collected at `(19, 13)` behind the soap-joke NPCs! Description: *"Heals 60 HP and also boosts Speed and focus."*).
-  - **East Exit Mat `(26..27, 21)`:** Reached via east upper-pool steps `(25, 8) -> (27, 8) -> (27, 9)` and south corridor `(26..27, 14..20)`. *(Note: 4F Antechamber has no elevator shortcut to 1F; defeated bather `An` resets to `(10, 9)` on map reload, bypassable via `y=10`.)*
+  - **East Exit Mat `(26..27, 21)`:** Reached via east upper-pool steps `(25, 8) -> (27, 8) -> (27, 9)` and south corridor `(26..27, 14..20)` -> small foyer `(33, 2)` -> exit mat `(32..33, 4)` -> **`Club 36 6F` Penthouse Hall `(8, 10)`**! *(Note: 4F Antechamber has no elevator shortcut to 1F; defeated bather `An` resets to `(10, 9)` on map reload, bypassable via `y=10`.)*
+
+## 6F Penthouse Hall (Yin-Yang Hallway, Entered at `(8, 10)`)
+- **Defeated Trainers (`0/4` items used):**
+  1. **`Hustler Zang`** (`(7, 15)` patrolling in front of central yin-yang emblem, 4v4 Doubles, `0/4` items used, `+₽5,376` -> wallet **`₽65,194`**): `Medicham ♀ Lv. 80`, `Zoroark ♂ Lv. 81` (`Illusion` as `Bogrudge`, `Crisis Claw`), `Bogrudge ♂ Lv. 84` (`Grass/Ground`), `Explobra ♂ Lv. 83` (Fire/???, `Fiery Dance`, `Grand Finale` spread move, weak to Ground!).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
