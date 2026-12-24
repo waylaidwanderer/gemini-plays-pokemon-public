@@ -190,12 +190,19 @@
       - **`School Kid Nan` `(35, 58)`** (`2 Pokémon` rotating-sightline Rain Double Battle in the enclosed southwest wildflower pocket, `DEFEATED Turn 20311` **`2-0` w/ `0` damage & `0` Bag items used**, **`+¥1,296`** + **`+122 Promethium`**):
         1. `Whimsicott` ♀ `Lv81` (`Lead Foe 1`, `<230 Spe`, `Grass / Fairy` [`2.5x` weak to `Sludge Bomb`]; `1,944` EXP)
         2. `Sudowoodo` ♂ `Lv79` (`Lead Foe 0`, `<165 Spe`, `Rock`; `1,625` EXP)
-      - Note elevated **Item Ball `(53, 54)`** above Worker `(54, 57)` (`accessible from the upper West-Central Coast cliff terrace`).
+    - **Southern Elevated Plateau (`via West-Central Coast stairs (50, 34) -> (49, 13) -> (47, 0) <-> Old Bay Coast (47, 63)`, `Cleared Turns 20337–20351`):**
+      - **Flower-Ring Apricorn Tree `(51, 59)`:** **`1x Blk. Apricorn`** (`Collected Turn 20338`).
+      - **`Jester Bobo` `(54, 57)`** (`3 Pokémon` sleep-theme Rain Double Battle w/ 4-tile west sightline to `(50, 57)`, `Saved at (50, 58) Turn 20339`, `DEFEATED Turn 20345` **`3-0` w/ `0` faints & `0` Bag items used**, **`+¥3,792`** + **`+180 Promethium`**):
+        1. `Serenight` ♂ `Lv77` (`Lead Foe 0`, `<165 Spe`, `Bug / Psychic`; `1,958` EXP)
+        2. `Poliwhirl` ♀ `Lv80` (`Lead Foe 1`, `>165 Spe`, `Water`, Move: `Hypnosis`; `1,542` EXP)
+        3. `Slepnolly` ♂ `Lv79` (`<165 Spe` 3-headed counting-sheep Fakemon, `2x` weak to Bug `Pollen Puff`; `2,403` EXP)
+      - **Item Ball `(53, 54)`:** **`1x Wise Glasses`** (`Collected Turn 20346`).
+      - **Item Ball `(41, 62)` (`via West-Central Coast stairs (41, 15) -> (38, 17) & HM01 Cut sapling (38, 11)`):** **`1x X Accuracy`** (`Collected Turn 20351`).
   - **`West-Central Coast Chunk` (`North Seamless Border: Old Bay Coast (61..63, 63) <-> West-Central Coast (61..63, 0)`; `East Seamless Border: West-Central Coast (63, y) <-> West-Central [Old Bay Motordome] (0, y)`, `Entered Turn 20321`):**
     - **`SnakeCharmer Ophiuchus` `(58, 18)`** (`2 Pokémon` `"Super Special Star Sign Squad, Ophiuchus! The secret sign of the Snake-bearer!"` Rain Double Battle, `DEFEATED Turn 20330`, **`+¥3,936`** + **`+144 Promethium`**):
       1. `Explobra` ♂ `Lv78` (`Lead Foe 0`, `<230 Spe`, `Fire / Poison`, Moves: **`Grand Finale`** [spread Fire costing `50%` Max HP — hit its own `Khobisst` for `2x` SE and self-KO'd on 2nd cast!], `Wring Out`; `2,674` EXP)
       2. `Khobisst` ♂ `Lv82` (`Lead Foe 1`, `<145 Spe`, `Ground / Bug`, Move: `Body Slam`; `2,284` EXP)
-    - Features diagonal `\` white stairs `(50, 34) -> (47, 32)` climbing north along `(47..48, 32 -> 16+)` and southern `HM08 Rock Climb` handholds at `(53..54, 37)`.
+    - Features diagonal `\` white stairs `(50, 34) -> (47, 32)` climbing north (`past Aroma Lady (44, 27)`), **`Secret Base` Cliff Indent `(31, 4)`**, western `/` stairs `(37, 5) -> (34, 7)` (`past Biker (30, 8)`), and southern `HM08 Rock Climb` handholds at `(53..54, 37)`.
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
   - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486, 20215`):**
