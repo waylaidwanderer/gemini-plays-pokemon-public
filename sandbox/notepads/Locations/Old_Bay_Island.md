@@ -843,6 +843,12 @@
       2. `Pangshi` ♀ `Lv80` (`Lead Foe 1`, `<228 Spe` Jiangshi panda Fakemon, Ability: **`Forewarn`**; OHKO'd Turn 1 by `Fiery Dance`, `1,817` EXP)
     - South stairs `(41..42, 33)` descend to a closed sandy cliff shelf `(38..52, 35..39)` (`one-way west ledge at (53, 35..39) below right-facing purple-bun trainer (57, 36); a camp tent sits on the riverbank below at (36..37, 37..38)`), while north stairs `(40..41, 26)` -> `(41..42, 20)` -> `(42..43, 11..12)` climb directly to the **Overhead Wooden Suspension Bridge `(40..20, 8..9)`**:
       - **Item Ball `(39, 13)` (`west of stairs (42, 12)`):** **`1x Repel`** (`Collected Turn 20597`).
+      - **Overhead Wooden Suspension Bridge `(40..19, 8..9)` & West Cliff Landing `(13..18, 3..9)` (`Saved at (17, 8) Turn 20636`, `Verified Turns 20626–20653`):**
+        - Triggered **`Kingpin`'s `PokéNav` Call (`Turn 20627`)** mid-bridge at `(24, 8)` (`"Sorry, gonna be a minute. Need time to get the circle ready. It's a sacred place... have to give it the proper respect. Check back later."`).
+        - **Steep Downward Mud Slide `(14, 3..4)`:** Slides the folding Acro-style `Bicycle` back down to `(14, 5)` when approached from below (`one-way shortcut down from the Western Plateau / Grey Facility until a Motorcycle is obtained`).
+        - **`MadScientist Smonster` `(18, 3)`** (`2 Pokémon` Easter-egg Double Battle in northeast cliff alcove w/ 1-tile sightline `(18, 4)` [`"You have... Pokémon? Pokémon... Fight!"` / `"Poking mon... fight?"` / `"(You don't want to know what's up with this guy.)"`], `DEFEATED Turn 20652` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥9,480`** + **`+130 Promethium`**):
+          1. Shiny `Hartowar` ♂ `Lv80` (`Lead Foe 0`, `<165 Spe` bandaged warrior Fakemon, Ability: **`Vital Spirit`** [immune to `Spore`], Move: **`Rage Fist`**; `2,137` EXP)
+          2. `Tonsatuzi` ♂ `Lv79` (`Lead Foe 1`, `<228 Spe`, `Electric`; OHKO'd Turn 1 by `Sludge Bomb`, `1,907` EXP)
       - **Eastern Upper Ridge Ascent (`via white marble / stairs (44, 8) -> (46, 6) -> (46..47, 4) -> (46..47, 1)`, `Verified Turns 20598–20608`):**
         - **`Ruin Maniac Olberg` `(46, 3)`** (`2 Pokémon` Double Battle facing `Right` [`"Oh, I'm ruined!"` / `"Ruined! Ruined, I say!"`], `DEFEATED Turn 20608` w/ all `6/6` Champions conscious, **`+¥4,368`** + **`+137 Promethium`**):
           1. `Ursaring` ♀ `Lv81` (`Lead Foe 0`, `<165 Spe` unboosted -> `>165 Spe` w/ Ability **`Quick Feet`** while statused!, `Normal`, Move: `Thrash`; `2,025` EXP)
