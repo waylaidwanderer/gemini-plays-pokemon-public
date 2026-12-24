@@ -744,6 +744,11 @@
   - **`Full Restore`** on floor cushion `(10, 8)`.
   - **`Luck Incense`** (blue Poké Ball at `(18, 6)` inside TV lounge — **verified T25119: red floor cushions `(17, 8)` & `(19, 8)` are 100% WALKABLE!**).
   - **`Dire Hit`** (`(25, 2)` NW corner of Armory, next to lockers).
+- **3F Exit:** East Armory doorway `(40..41, 7..8)` -> gray stone balcony `(40..41, 13)` green exit mat -> **Club 36 4F Penthouse Antechamber `(2, 2)`**.
+
+## 4F Penthouse Antechamber & Top Floor
+- **Loot Collected (4F Antechamber):** **`Revive`** (`(11, 3)`).
+- **Right Red Double Doors `(8..9, 1)`:** Entering now at 100% HP & PP (`Revive x7`, `Full Restore x6`, wallet **`₽68,627`**) to confront **`Wei Wuji`**!
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
