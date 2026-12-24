@@ -814,10 +814,16 @@
       - **Seamless Border onto `Western Coast Chunk`:** `Southwest Chunk (0, 20..24) <-> Western Coast Chunk (63, 20..24)` (`note orange 3-bloom desert wildflowers at (61, 21), (60, 20), etc. are walkable decorative wildflowers, NOT Berry Trees, Verified Turn 17371`).
       - **`Western Coast Chunk` Oasis Ridge `(46..62, 8..22)` (`Verified Turns 17370–17374`):** Winding scrub oasis climbing northwest past `(57, 17) -> (53, 12) -> (48, 8)`, guarded by a **rotating trainer at `(46, 6)`** below a south-facing sand ledge `(43..50, 3)` (`with Western Beach descent opening west of (41, 4..9)` and northern valley opening east of `Southwest Chunk (1, 16..20)`).
 - **`Old Bay Motordome` (`West Red Canyon North Chunk`, `North Seamless Border: Central Chunk (55, 57..63) <-> West Red Canyon North (55, 0)`, `Entered Turn 20490`, `Saved at (35, 18) Turn 20498`):**
-  - **East Approach & Front Yard `(35..50, 0..22)` (`Verified Turns 20490–20502`):**
-    - Sandy road `(55, 0) -> (50, 2..6) -> (38, 6..18)` loops around the west side of the blue-roofed **`Old Bay Motordome` Clubhouse `(41..46, 8..14)`** (`Stewards Party Map Signboard at (42, 14)`, `Signpost at (45, 15)`, `garage entrance at (43..44, 13..14)`, and two friendly purple-bandana cyclists riding back and forth on `y = 16` & `y = 17`).
+  - **East Approach & Front Yard `(35..50, 0..22)` (`Verified Turns 20490–20533`):**
+    - Sandy road `(55, 0) -> (50, 2..6) -> (38, 6..18)` loops around both sides of the blue-roofed **`Old Bay Motordome` Clubhouse `(41..46, 8..14)`** (`Stewards Party Map Signboard at (42, 14)`, `Signpost at (45, 15)` [`"- Old Bay Motordome - Come and prove that you're the fastest thing on two wheels!"`], `garage entrance at (43..44, 13..14)`, and two friendly purple-bandana cyclists riding back and forth on `y = 16` & `y = 17`).
     - **Item Ball `(34, 18)` (`west tree nook`):** **`1x White Herb`** (`Collected Turn 20496`).
-    - Left-facing Monk/Sage trainer stands south of the front yard at `(40, 22)`.
+    - **`Veteran Ernie` `(40, 22)`** (`6 Pokémon` computer-virus/hardware Double Battle facing `Left` across `(37..39, 22)` [`"Help! All my computer whatsits aren't working right!"`], `DEFEATED Turn 20533` **`6-0` w/ `0` faints & `0` Bag items used**, **`+¥6,320`** + **`+374 Promethium`**):
+      1. `Stuxnezumi` `Lv78` (`Lead Foe 0`, `>165 Spe` & `<228 Spe` Genderless Stuxnet cyber-mouse Fakemon, `Dark / Electric` [triggers `Limulus`'s `Anticipation`], Move: `Dark Pulse`; `345` EXP)
+      2. `Magnezone` `Lv81` (`Lead Foe 1`, `Electric / Steel`; OHKO'd Turn 1 by `Fiery Dance`, `2,788` EXP)
+      3. `Exploud` ♀ `Lv79` (`<104 Spe` or `<165 Spe`, `Normal`, Move: `Hyper Beam`; OHKO'd by `Close Combat`, `2,494` EXP)
+      4. `Raitora` ♂ `Lv77` (`<228 Spe` Electric tiger Fakemon, `Electric`; `1,969` EXP)
+      5. `Swalot` ♂ `Lv76` (`Poison`, Move: `Gunk Shot`; `1,824` EXP)
+      6. `Tonsatuzi` ♂ `Lv80` (`<228 Spe`, `Electric`; OHKO'd by `+2` `Sludge Bomb`, `1,931` EXP)
   - **`Old Bay Motordome` Clubhouse Interior (`(43, 13..14) <-> Interior (5, 10)`, `Verified Turns 20502–20512`):**
     - Players remain mounted on the `Bicycle` indoors. Both Front-Desk Receptionists `(3, 3)` & `(7, 3)` state: **`"Welcome to the Old Bay Motordome. You'll need a motorcycle of your own to participate. We don't offer rental services of any kind. Sorry."`** (`stepping behind the counter at (11, 4) toward the back-wall elevator (5, 1) triggers "This area is for staff and racers. Please, don't walk back here. Thanks."`).
     - **Welder / Gear Mechanic `(0, 6)`:** `"Not much of a racer myself, but I get paid well to keep the bikers' gear in top condition. You know anyone who needs a good lil' tune-up, send 'em my way."`
