@@ -1835,6 +1835,13 @@
       4. `Raitora` ♂ `Lv77` (`<228 Spe` Electric tiger Fakemon, `Electric`; `1,969` EXP)
       5. `Swalot` ♂ `Lv76` (`Poison`, Move: `Gunk Shot`; `1,824` EXP)
       6. `Tonsatuzi` ♂ `Lv80` (`<228 Spe`, `Electric`; OHKO'd by `+2` `Sludge Bomb`, `1,931` EXP)
+  - **Western Marble Staircase & Canyon Rim Road `(38, 25 -> 30, 26 -> 26, 30 -> 11, 29)` (`Verified Turns 20534–20561`):**
+    - South of `Veteran Ernie (40, 22)`, clear grass `(38..31, 25)` reaches white diagonal `/` marble staircase `(30, 26) -> (26, 30)`, descending onto tall-grass terrace `(26..11, 27..32)` above the `West Red Canyon` river floor.
+    - **`School Kid Kenneth` `(17, 29)`** (`3 Pokémon` rotating-sightline Double Battle [`"Pokémon are the coolest toys ever?"`], `DEFEATED Turn 20560` w/ all `6/6` Champions conscious, **`+¥1,264`** + **`+188 Promethium`**):
+      1. `Poriferex` ♂ `Lv77` (`Lead Foe 0`, `>104 Spe` & `<165 Spe`, `Water / Dragon`, Moves: `Dragon Pulse`, `Giga Drain`, `Hydro Pump`)
+      2. `Exploud` ♀ `Lv80` (`Lead Foe 1`, `Normal`, Moves: **`Phat Sound`** [custom **`+1` Priority** Special Normal Sound move — outsped `215 Spe` `Electra`!], `Hyper Beam`; `2,525` EXP)
+      3. `Girafarig` ♂ `Lv79` (`>145 Spe` & `<215 Spe`, `Normal / Psychic`, Moves: `Double-Edge`, `Dark Pulse`; `1,907` EXP)
+    - **Item Ball `(17, 32)` (`south cliff nook`):** **`1x Tiny Mushroom`** (`Collected Turn 20561`).
   - **`Old Bay Motordome` Clubhouse Interior (`(43, 13..14) <-> Interior (5, 10)`, `Verified Turns 20502–20512`):**
     - Players remain mounted on the `Bicycle` indoors. Both Front-Desk Receptionists `(3, 3)` & `(7, 3)` state: **`"Welcome to the Old Bay Motordome. You'll need a motorcycle of your own to participate. We don't offer rental services of any kind. Sorry."`** (`stepping behind the counter at (11, 4) toward the back-wall elevator (5, 1) triggers "This area is for staff and racers. Please, don't walk back here. Thanks."`).
     - **Welder / Gear Mechanic `(0, 6)`:** `"Not much of a racer myself, but I get paid well to keep the bikers' gear in top condition. You know anyone who needs a good lil' tune-up, send 'em my way."`
