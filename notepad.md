@@ -752,8 +752,9 @@
 - **Defeated Trainers (Top-Floor Bathhouse):**
   1. **`Hustler Wuhan`** (`(9, 22)`, south of central hot tub, 4v4 Doubles, **`0` faints, `0/4` items used!**, `+₽5,312` + `₽415` Copper Slash -> wallet **`₽74,354`**): `Arakrab ♀ Lv. 79` (Bug), `Boruketel ♂ Lv. 82`, `Mishiarmor ♂ Lv. 83`, `Dusclops ♂ Lv. 81` (`Soul Rend` draining Ghost move). (`Caspian -> Lv. 83`, `256 Spe`!)
   2. **`Thug An`** (Upper Hot Tub `(10, 9)` -> waded west to `(5, 9)`, 4v4 Doubles, **`0` faints, `0/4` items used!**, `+₽5,312` -> wallet **`₽79,666`**): `Starmie Lv. 82`, `Bomsheal ♂ Lv. 80`, `Saturadon ♀ Lv. 81` (Water/Dragon, `DragonBreath`, slower than `Shellie`'s 109 Spe), `Tonsatuzi ♀ Lv. 83` (Electric/Fairy or Steel/Fairy — weak to Ground `Earth Power`, knows `Moonblast`).
+  3. **`Hustler Zhihao & Thug Ning`** (Upper Hot Tub `(22, 8)` & `(22, 10)` facing Tag Battle at `(22, 9)`, 4v4 Doubles, `0/4` items used, `+₽5,152` -> wallet **`₽84,818`**): `Rotom-Heat Lv. 81`, `Oarrove ♀ Lv. 80` (weak to Electric `Thunder`), `Baskoil ♂ Lv. 79` (Water/Electric, slow `<109 Spe`, knows `Boomburst`), `Primeape ♀ Lv. 81` (`Final Gambit`).
 - **5F Bathhouse Notes:**
-  - Two comic-relief soap-joke NPCs block the dry walkway east at `(13, 12..13)` (with a Poké Ball visible behind them at `(19, 13)`). Wooden steps at `(1, 9) -> (3, 8) -> (3, 9)` enter the upper hot tub (`y=8..10`) to wade east past them!
+  - Two comic-relief soap-joke NPCs block the dry walkway east at `(13, 12..13)` (with a Poké Ball visible behind them at `(19, 13)`). Wooden steps at `(1, 9) -> (3, 8) -> (3, 9)` enter the upper hot tub (`y=8..10`) to wade east past them, exiting via mirror steps `(25, 9) -> (25, 8) -> (27, 8) -> (27, 9)`!
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
