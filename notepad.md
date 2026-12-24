@@ -1218,7 +1218,9 @@
 - **North Approach <-> `Old Bay Wilderness` Seamless Border (`Verified Turn 16469`):**
   - `North Approach (x, 41) <-> Old Bay Wilderness (x + 18, 0)` (`Signpost at (49, 2): "- Old Bay Wilderness -"` with Ranger Super-Pokémon advisory).
   - **Northern Crossroads `(42..63, 9..18)` (`Verified Turns 16470–16486, 20215`):**
-    - West diagonal stairs `(41, 14..15) -> (38, 13)` climb west onto the `NW Chunk` ridge (`3-tree Berry patch at (27..29, 14)` = **`6x Persim Berries`**, `Harvested Turn 20215`, connecting north at `NW (36, 0) <-> North Approach (18, 41)`).
+    - West diagonal stairs `(41, 14..15) -> (38, 13)` climb west onto the `NW Chunk` ridge (`3-tree Berry patch at (27..29, 14)` = **`6x Persim Berries`**, `Harvested Turn 20215`, connecting north at `NW (36, 0) <-> North Approach (18, 41)`):
+      - **Cyan `Promethium` Sparkle `NW (37, 33)` (`south of (35, 16..31)`):** Scooped into `P-Sieve` (`Turn 20403`; note `(23, 24..27)` is an east-facing one-way jump ledge).
+      - **Western Canyon Route to Southern `NW Chunk` & `Old Bay Motordome` (`Verified Turns 20406–20418`):** Ride `(38, 13) -> (35, 16) -> (18, 17 -> 18, 19) -> (14, 19 -> 14, 25)` (`across walkable shallow puddle (14, 22..23)`, bypassing `Up`-facing trainer `(13, 22)`) `-> (12, 32 -> 12, 38) -> / stairs (14, 38) -> (16, 37) -> (25, 39 -> 25, 47) -> (33, 47)`, passing **Apricorn Tree `(29, 44)` = `1x Pnk. Apricorn`** (`Collected Turn 20416`), **Hidden Item Ball `(20, 43)` = `1x Pink Bow`** under tree canopy (`Collected Turn 20417`), Acro-stone south ledges `(24, 49..51)`, and `HM05 Rock Smash` boulders `(34, 47)` & `(38, 48)` flanking white `\` stairs `(36, 47) -> (37, 48)`.
     - **`Otto` & `Togepi` Camp #1 `(51, 9)` & `(52, 9)` (`Verified Turns 16471–16484`):**
       - **`Travel`:** Otto & Togepi have **two other camps** around Old Bay Island (`3` total); finding them unlocks fast-travel between discovered camps.
       - **`Rest`:** Full field heal for **`¥2,500`** (`"To be honest, dude... I forgot my tent."`).
