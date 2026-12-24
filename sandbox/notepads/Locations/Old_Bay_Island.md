@@ -841,6 +841,12 @@
     - **`Psychic Pinetree` `(44, 28)`** (`2 Pokémon` `"P"`-wordplay Double Battle w/ 3-tile south sightline `(44, 29..31)` [`"Do you pronounce the 'P' in Psychic? Puzzling..."` / `"Pish-posh!"`], `DEFEATED Turn 20590` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥5,760`** + **`+113 Promethium`**):
       1. `Pyukumuku` ♀ `Lv77` (`Lead Foe 0`, `Water`, Ability: **`Innards Out`** [whittle w/ `Acid Spray` first!]; `1,584` EXP)
       2. `Pangshi` ♀ `Lv80` (`Lead Foe 1`, `<228 Spe` Jiangshi panda Fakemon, Ability: **`Forewarn`**; OHKO'd Turn 1 by `Fiery Dance`, `1,817` EXP)
+    - South stairs `(41..42, 33)` descend to a closed sandy cliff shelf `(38..52, 35..39)` (`one-way west ledge at (53, 35..39) below right-facing purple-bun trainer (57, 36); a camp tent sits on the riverbank below at (36..37, 37..38)`), while north stairs `(40..41, 26)` -> `(41..42, 20)` -> `(42..43, 11..12)` climb directly to the **Overhead Wooden Suspension Bridge `(40..20, 8..9)`**:
+      - **Item Ball `(39, 13)` (`west of stairs (42, 12)`):** **`1x Repel`** (`Collected Turn 20597`).
+      - **Eastern Upper Ridge Ascent (`via white marble / stairs (44, 8) -> (46, 6) -> (46..47, 4) -> (46..47, 1)`, `Verified Turns 20598–20608`):**
+        - **`Ruin Maniac Olberg` `(46, 3)`** (`2 Pokémon` Double Battle facing `Right` [`"Oh, I'm ruined!"` / `"Ruined! Ruined, I say!"`], `DEFEATED Turn 20608` w/ all `6/6` Champions conscious, **`+¥4,368`** + **`+137 Promethium`**):
+          1. `Ursaring` ♀ `Lv81` (`Lead Foe 0`, `<165 Spe` unboosted -> `>165 Spe` w/ Ability **`Quick Feet`** while statused!, `Normal`, Move: `Thrash`; `2,025` EXP)
+          2. `Gastrodon` ♂ `Lv78` (`Lead Foe 1`, `Water / Ground` [triggers `Limulus`'s `Anticipation`], Move: `Earth Power`; `1,849` EXP)
   - **`Old Bay Motordome` Clubhouse Interior (`(43, 13..14) <-> Interior (5, 10)`, `Verified Turns 20502–20512`):**
     - Players remain mounted on the `Bicycle` indoors. Both Front-Desk Receptionists `(3, 3)` & `(7, 3)` state: **`"Welcome to the Old Bay Motordome. You'll need a motorcycle of your own to participate. We don't offer rental services of any kind. Sorry."`** (`stepping behind the counter at (11, 4) toward the back-wall elevator (5, 1) triggers "This area is for staff and racers. Please, don't walk back here. Thanks."`).
     - **Welder / Gear Mechanic `(0, 6)`:** `"Not much of a racer myself, but I get paid well to keep the bikers' gear in top condition. You know anyone who needs a good lil' tune-up, send 'em my way."`
