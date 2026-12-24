@@ -847,6 +847,10 @@
         - **`Ruin Maniac Olberg` `(46, 3)`** (`2 Pokémon` Double Battle facing `Right` [`"Oh, I'm ruined!"` / `"Ruined! Ruined, I say!"`], `DEFEATED Turn 20608` w/ all `6/6` Champions conscious, **`+¥4,368`** + **`+137 Promethium`**):
           1. `Ursaring` ♀ `Lv81` (`Lead Foe 0`, `<165 Spe` unboosted -> `>165 Spe` w/ Ability **`Quick Feet`** while statused!, `Normal`, Move: `Thrash`; `2,025` EXP)
           2. `Gastrodon` ♂ `Lv78` (`Lead Foe 1`, `Water / Ground` [triggers `Limulus`'s `Anticipation`], Move: `Earth Power`; `1,849` EXP)
+        - **`West-Central` High Eastern Ridge (`Southwest Highland (46..47, 0) <-> West-Central (46..47, 63)`, `Verified Turns 20609–20619`):**
+          - **`Psychic Quintsy` `West-Central (48, 54)`** (`2 Pokémon` `"Q"`-quiz Rain Double Battle blocking 1-tile ridge `x = 48` [`"Pop Quiz! Name 2 native Pokémon whose names start with the letter 'Q.'" / "Yeah, I can't either!"`], `DEFEATED Turn 20619` w/ all `6/6` Champions conscious, **`+¥5,688`** + **`+127 Promethium`**):
+            1. `Quixotic` ♂ `Lv80` (`Lead Foe 0`, `<215 Spe` Don Quixote bug-knight Fakemon, **`Bug / Psychic`** [`2x` weak to Fire, `0.5x` resists `Earth Power`], Move: **`Psycho Boost`**; `1,714` EXP)
+            2. `Quixotic` ♀ `Lv79` (`Lead Foe 1`, `<215 Spe`, **`Bug / Psychic`**, Move: **`Psycho Boost`**; `1,692` EXP)
   - **`Old Bay Motordome` Clubhouse Interior (`(43, 13..14) <-> Interior (5, 10)`, `Verified Turns 20502–20512`):**
     - Players remain mounted on the `Bicycle` indoors. Both Front-Desk Receptionists `(3, 3)` & `(7, 3)` state: **`"Welcome to the Old Bay Motordome. You'll need a motorcycle of your own to participate. We don't offer rental services of any kind. Sorry."`** (`stepping behind the counter at (11, 4) toward the back-wall elevator (5, 1) triggers "This area is for staff and racers. Please, don't walk back here. Thanks."`).
     - **Welder / Gear Mechanic `(0, 6)`:** `"Not much of a racer myself, but I get paid well to keep the bikers' gear in top condition. You know anyone who needs a good lil' tune-up, send 'em my way."`
