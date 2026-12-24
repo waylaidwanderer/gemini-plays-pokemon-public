@@ -768,7 +768,7 @@
   - **West VIP Suite `(1, 14)` (Triad Boardroom):** Guarded by immediate 6v6 door ambush `Hustler Hanying & Thug Xuefeng`. Contains **`Luxury Ball`** `(7, 1)` & **`Revival Herb`** `(22, 1)`. Lore: Uncle Zhao's union representative is trying to negotiate on behalf of Port Ginseng & Battle Frontier kitchen unions; Jade Executive notes `Itamifuji` & `Lucy` normally lead meetings and admits *"Well, now that you mention it... I don't think I know [who hired our organization to run the Battle Frontier]..."*
   - **Mid-East VIP Suite `(14, 14)`:** Tea-drinking elder (`"Time to choose which Pokémon you want... to whoop your hind!"`) + diagonal barrier of 3 starter-parody red Poké Ball boss traps `(5, 3)`, `(6, 4)`, `(7, 5)` blocking a **`PP Max` at `(7, 3)`**. Defeated top-left trap **`Boss Blomkappe ♀ Lv. 85`** (`Grass/Bug`, `+3 Spe` aura, `Signal Beam`, `Grass Gem`; `0` faints, `0/4` items used, 2-shot by `Vulcan` `Flamethrower` + `ExtremeSpeed`, `2,550 EXP`), cleared `(5, 3)`, and collected **`PP Max`** at `(7, 3)`. *(Other 2 balls at `(6, 4)` and `(7, 5)` are optional and skipped.)*
   - **East VIP Suite `(24, 14)`:** **`Life Orb`** `(24, 3)`, **`Star Piece`** `(21, 1)`, **`King's Rock`** `(19, 4)` (guarded by `Thug Wanyu`).
-  - **East Grand Staircase `(30..31, 12..13)`:** Guarded by a golden-caped trainer at `(29, 14)` (unengaged yet).
+  - **East Grand Staircase `(30..31, 12..13)`:** Guarded by `Dragon Tamer Darius` `(29, 14)` (defeated); **`Max Revive`** collected at `(35, 15)` behind bald Triad guy at `(34, 15)`.
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
