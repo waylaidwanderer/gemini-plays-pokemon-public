@@ -46,4 +46,5 @@
 - **Loot Collected (3F):**
   - **`Full Restore`** on floor cushion `(10, 8)`.
   - **`Luck Incense`** (blue Poké Ball at `(18, 6)` inside TV lounge — **verified T25119: red floor cushions `(17, 8)` & `(19, 8)` are 100% WALKABLE!**).
+  - **`Dire Hit`** (`(25, 2)` NW corner of Armory, next to lockers).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
