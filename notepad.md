@@ -746,9 +746,11 @@
   - **`Dire Hit`** (`(25, 2)` NW corner of Armory, next to lockers).
 - **3F Exit:** East Armory doorway `(40..41, 7..8)` -> gray stone balcony `(40..41, 13)` green exit mat -> **Club 36 4F Penthouse Antechamber `(2, 2)`**.
 
-## 4F Penthouse Antechamber & Top Floor
+## 4F Penthouse Antechamber & 5F Steamy Bathhouse (Top Floor)
 - **Loot Collected (4F Antechamber):** **`Revive`** (`(11, 3)`).
-- **Right Red Double Doors `(8..9, 1)`:** Entering now at 100% HP & PP (`Revive x7`, `Full Restore x6`, wallet **`₽68,627`**) to confront **`Wei Wuji`**!
+- **Right Red Double Doors `(8..9, 1)`** -> **Club 36 Top-Floor Steamy Bathhouse `(11, 28)`**!
+- **Defeated Trainers (Top-Floor Bathhouse):**
+  1. **`Hustler Wuhan`** (`(9, 22)`, south of central hot tub, 4v4 Doubles, **`0` faints, `0/4` items used!**, `+₽5,312` + `₽415` Copper Slash -> wallet **`₽74,354`**): `Arakrab ♀ Lv. 79` (Bug), `Boruketel ♂ Lv. 82`, `Mishiarmor ♂ Lv. 83`, `Dusclops ♂ Lv. 81` (`Soul Rend` draining Ghost move). (`Caspian -> Lv. 83`, `256 Spe`!)
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
 
 
