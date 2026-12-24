@@ -831,6 +831,10 @@
       2. `Exploud` ♀ `Lv80` (`Lead Foe 1`, `Normal`, Moves: **`Phat Sound`** [custom **`+1` Priority** Special Normal Sound move — outsped `215 Spe` `Electra`!], `Hyper Beam`; `2,525` EXP)
       3. `Girafarig` ♂ `Lv79` (`>145 Spe` & `<215 Spe`, `Normal / Psychic`, Moves: `Double-Edge`, `Dark Pulse`; `1,907` EXP)
     - **Item Ball `(17, 32)` (`south cliff nook`):** **`1x Tiny Mushroom`** (`Collected Turn 20561`).
+    - **`3x Roseli Berry` Loamy Soil Patch `(3..5, 28)`:** Harvested **`3x Roseli Berry`** (`Turn 20567`), continuing west across `(0, 29) <-> Southwest Highland (63, 29)`.
+  - **`Southwest Highland` Eastern Fork & Cordoned-Off Rangers Cave `(49..63, 13..33)` (`Saved at (56, 16) Turn 20572`, `Verified Turns 20567–20582`):**
+    - **Cordoned-Off Hallucinogenic Gas Cave Mouth `(55, 13)` (`via north stairs (61..62, 26..23) & (55..56, 18)`):** Blocked at `(55, 14)` by an **Old Bay Pokémon Rangers Officer** (`flanked by caving-team Miner (53, 14), Welder (57, 14), & Spelunker Elders (54, 16) / (63, 20)`), who explains their Spelunkers and Ruin Maniacs are digging into a huge underground chamber directly beneath their feet (`matching West-Central Underground!`), but civilians aren't permitted inside yet due to traces of a `"potentially lethal hallucinogenic gas deep in the cave"`.
+    - **Item Ball `(49, 19)` (`middle-tier west nook`):** **`1x Great Ball`** (`Collected Turn 20582`).
   - **`Old Bay Motordome` Clubhouse Interior (`(43, 13..14) <-> Interior (5, 10)`, `Verified Turns 20502–20512`):**
     - Players remain mounted on the `Bicycle` indoors. Both Front-Desk Receptionists `(3, 3)` & `(7, 3)` state: **`"Welcome to the Old Bay Motordome. You'll need a motorcycle of your own to participate. We don't offer rental services of any kind. Sorry."`** (`stepping behind the counter at (11, 4) toward the back-wall elevator (5, 1) triggers "This area is for staff and racers. Please, don't walk back here. Thanks."`).
     - **Welder / Gear Mechanic `(0, 6)`:** `"Not much of a racer myself, but I get paid well to keep the bikers' gear in top condition. You know anyone who needs a good lil' tune-up, send 'em my way."`
