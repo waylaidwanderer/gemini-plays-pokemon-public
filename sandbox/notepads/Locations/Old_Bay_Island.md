@@ -776,8 +776,10 @@
     - **Cyan `Promethium` Sparkle `(60, 31)`:** Scooped into `P-Sieve` (`Turn 17207`).
     - **Green Waterfall `(47..48, 30..36)`:** Visible west of trail `(54, 34)`; use the bidirectional east lane `(56, 34..40)` rather than the one-way south ledge `(49..51, 37)`.
     - **Wild Encounters (`Rippled Sand (51..58, 45..49)`):** `Darumaka` (`Lv38`).
-  - **Lighthouse & Rocky Beach Approach (`West Red Canyon South Band (3..43, 39..64)`, `Verified Turns 17215–17239, 17452–17458`):**
-    - Trainer visible at `(4, 39)` (`facing Right`, bypassed via `(3, 47) -> (9, 47)`).
+  - **Lighthouse & Rocky Beach Approach (`West Red Canyon South Band (3..43, 39..64)`, `Verified Turns 17215–17239, 17452–17458, 20890–20898`):**
+    - **`Hustler Hàoyú` `(4, 39)`** (`2 Pokémon` rotating-sightline Double Battle w/ 5-tile east sightline to `(9, 39)` — **IMPORTANT LORE HINT:** **`"You seen the lab near Port Ginseng? -> Place gives me the creeps, man."`** [`pointing to the fenced red-roofed building in Lower Red Canyon (47..51, 40) west of Port Ginseng!`], `DEFEATED Turn 20898` **`2-0` w/ `0` faints & `0` Bag items used**):
+      1. `Grafilthy` ♂ `Lv78` (`Lead Foe 0`, `>145 Spe`, `Poison / Dark`, Moves: `Dark Pulse`, `Gunk Shot`)
+      2. `Gliscor` ♂ `Lv82` (`Lead Foe 1`, `>145 Spe` & `<228 Spe`, `Ground / Flying`, Moves: `Sky Uppercut`, `Poison Jab`; `2,096` EXP)
     - **`Hustler Sun` `(31, 58)`** (`4 Pokémon` Double Battle guarding the pass around the beach mountain below one-way south-facing ledges `(24..32, 55..56)` & `(42..43, 59)`, `DEFEATED Turn 17238` **`4-0` w/ `0` Bag items used**, **`+¥5,184`** + **`246 Promethium`**):
       1. `Barbotite` ♂ `Lv78` (`Foe 0`, `<135 Spe`, `Fire / Rock`, survived `4x` `Earth Power` at `1%` HP [`Shuca Berry` / `Sturdy`], Move: `Power Gem`; `2,016` EXP)
       2. `Hairdyo` ♀ `Lv80` (`Foe 1`, `<140 Spe` gorgon evolution of `Tangela`, `2x` weak to `Earth Power`, Moves: `Sludge Wave`, `Foul Play`)
