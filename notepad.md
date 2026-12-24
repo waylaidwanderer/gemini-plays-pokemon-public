@@ -1228,6 +1228,7 @@
           - **Item Ball `(23, 36)` (`west beach`):** **`1x King's Rock`** (`Collected Turn 20433`).
           - **Item Ball `(32, 50)` (`south shoals`):** **`1x X Defend`** (`Collected Turn 20437`).
           - **Entrance Signpost `(28, 45)` (`beside stairs (26..27, 44)`):** **`"- Rainforest Island - -> The following is a posted notice from Black Sands: -> Black Sands: RESTRICTED AREA AHEAD"`** (`Verified Turn 20437`).
+          - **Black Sands PMC Air-Defense Checkpoint `(33..34, 26)` (`above upper stairs (33..34, 28)`, `Verified Turns 20442–20444`):** Two Black Sands PMC soldiers block the upper rainforest interior (`"This rainforest island is being used for an air defense staging operation. -> That means no civilians allowed. Scram!"`, side gap `(32, 26)` sealed by tree `(31..32, 25)` — revisit after progressing the Black Sands PMC / Battle Frontier story or obtaining `HM07 Dive`).
     - **`Otto` & `Togepi` Camp #1 `(51, 9)` & `(52, 9)` (`Verified Turns 16471–16484`):**
       - **`Travel`:** Otto & Togepi have **two other camps** around Old Bay Island (`3` total); finding them unlocks fast-travel between discovered camps.
       - **`Rest`:** Full field heal for **`¥2,500`** (`"To be honest, dude... I forgot my tent."`).
