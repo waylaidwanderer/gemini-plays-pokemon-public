@@ -66,6 +66,8 @@
 - **Defeated Trainers (`0/4` items used):**
   1. **`Hustler Zang`** (`(7, 15)` patrolling in front of central yin-yang emblem, 4v4 Doubles, `0/4` items used, `+₽5,376` -> wallet **`₽65,194`**): `Medicham ♀ Lv. 80`, `Zoroark ♂ Lv. 81` (`Illusion` as `Bogrudge`, `Crisis Claw`), `Bogrudge ♂ Lv. 84` (`Grass/Ground`), `Explobra ♂ Lv. 83` (Fire/???, `Fiery Dance`, `Grand Finale` spread move, weak to Ground!).
   2. **`Thug Wanyu`** (East VIP Suite entered via `(24, 14)` -> standing at `(21, 5)`, talk-to-battle optional guard of 3 blue item balls, 4v4 Doubles, `0/4` items used, `+₽5,312` -> wallet **`₽70,506`**): `Spiritomb ♀ Lv. 81` (`Dark Pulse`), `Pangshi ♀ Lv. 80` (Ghost Jiangshi panda, `Soul Rend`, weak to Dark), `Hviskinne ♂ Lv. 82` (Ghost, `Shadow Ball`, weak to Dark), `Nicto ♂ Lv. 83` (Dark/Psychic, faster than 210 Spe, `Psycho Boost`, 4x weak to Bug!).
-- **Loot Collected (6F):**
-  - East VIP Suite `(24, 14)`: **`Life Orb`** `(24, 3)`, **`Star Piece`** `(21, 1)`, **`King's Rock`** `(19, 4)`.
+- **Loot & Rooms (6F):**
+  - **East VIP Suite `(24, 14)`:** **`Life Orb`** `(24, 3)`, **`Star Piece`** `(21, 1)`, **`King's Rock`** `(19, 4)` (guarded by `Thug Wanyu`).
+  - **Mid-East VIP Suite `(14, 14)`:** Tea-drinking elder (`"Time to choose which Pokémon you want... to whoop your hind!"`) + diagonal barrier of 3 red Poké Ball Pokémon traps `(5, 3)`, `(6, 4)`, `(7, 5)` blocking a **Blue Poké Ball at `(7, 3)`** (return after healing to fight through one and claim `(7, 3)`!).
+  - **East Grand Staircase `(30..31, 12..13)`:** Guarded by a golden-caped trainer at `(29, 14)` (unengaged yet).
 - **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
