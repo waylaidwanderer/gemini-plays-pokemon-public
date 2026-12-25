@@ -841,7 +841,11 @@
         3. `Madame` ♀ `Lv82` (`<233 Spe`; `2,612` EXP)
       - **Cyan `Promethium` Sparkle `(23, 50)`:** Scooped **`85 Promethium`** (`Turn 21169`, solid ground sparkle interacted from `(22, 50)` facing `Right`).
       - **South Highland Ledge `(15..43, 52..54)`:** Continuous one-way south-facing jump ledge below the plateau (`white marble / stairs visible on plateau at (38, 49) -> (39, 48)`, mountain spring/pond `(17..18, 41..44)`, cyan `Promethium` sparkle at `(23, 50)`, and daily-rotating trainer `(25, 51)`).
-      - **West Cliff `(12..14, 34..52)`:** Solid west-facing cliff (`one-way south jump ledge at (13..14, 46) drops from plateau onto canyon pass (13, 47)`, trainer visible on plateau at `(15, 33)`, and a Clown/Jester trainer visible on the lower western shelf at `(6, 53)`).
+      - **`Psychic Chance` `(15, 32)`** (`3 Pokémon` `Metronome` Double Battle facing `Right` w/ 5-tile sightline to `(20, 32)` [`"I predict that this battle will be unpredictable."` / `"Am I great, or what?"`], `DEFEATED Turn 21190` **`3-0` w/ `0` faints & `0` Bag items used**, **`+¥5,760`** + **`+199 Promethium`**; triggered **`VillageChamp Adriel`'s `PokéNav` Rematch Call** at `(21, 33)` on `Turn 21195`: *"I'll be waiting for the next rematch! Peace, bud!"*):
+        1. `Clefable` ♀ `Lv82` (`Lead Foe 0`, `Fairy`, Move: `Metronome`; OHKO'd Turn 1 by `Seraph` `Sludge Bomb`, `2,542` EXP)
+        2. `Togekiss` ♂ `Lv77` (`Lead Foe 1`, `<165 Spe`, `Fairy / Flying`, Move: `Metronome`; OHKO'd by `Seraph` `Sludge Bomb`, `2,695` EXP)
+        3. `Dusknoir` ♀ `Lv80` (`<165 Spe`, `Ghost`, Ability: `Pressure`, Move: `Metronome` [rolled custom move `Pot Smash`]; `2,697` EXP)
+      - **West Cliff `(12..14, 34..52)`:** Solid west-facing cliff (`one-way south jump ledge at (13..14, 46) drops from plateau onto canyon pass (13, 47)`, `Psychic Chance` at `(15, 32)`, and a Clown/Jester trainer visible on the lower western shelf at `(6, 53)`).
     - **Winding Western Mountain Canyon Pass (`Verified Turns 17362–17374, 20918–20922`):**
       - Enters at `(21, 55) -> (21, 54) -> (15, 54)` (`white desert flower tufts are walkable`) -> `(15, 53) -> (13, 52 -> 51)`.
       - **`HM05 Rock Smash` Boulders `(13, 50)` & `(12, 49)` + Item Ball `(12, 50)`:** Smashing `(13, 50)` (`Turns 17364, 20919`) gives access to **Item Ball `(12, 50)`** (`hidden in white wildflowers left of (13, 50)` = **`1x Antidote`**, `Collected Turn 20920`) and opens `(13, 48) -> (12, 48..46) -> (11, 46..38)` (`note (11, 47) is a solid diagonal cliff tile`).
