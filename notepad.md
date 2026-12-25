@@ -1772,9 +1772,13 @@
         - North Yard to Ladder `(35, 8)`: route `(31, 6) -> (37, 6) -> (37, 9) -> (35, 9) -> (35, 8)` (`(31, 9..10)` is blocked).
         - Crane #2 Roof to South Ladder `(46, 13)`: green container sits on row `y = 12` (`(45..47, 12)`), so step `(44, 12) -> (46, 12) -> Down x3 -> (46, 15)`.
         - Lower Yard East Corridor: crate `(37, 31)` blocks `y = 31` while container `(29..31, 32)` blocks `y = 32`; use `y = 31` for `x = 23..36` and `y = 32` for `x = 36..43`.
-- **`Red Canyon` (`South-Central Canyon Chunk`, `East Seamless Border: Port Ginseng (0, 27) <-> Red Canyon (63, 25)` [`y_red = y_ginseng - 2`], `Entered Turn 17167`):**
-  - **East Rim & Wooden Canyon Bridge #1 `(63..24, 25..35)` (`Verified Turns 17167–17174, 20873–20875`):**
-    - **Item Ball `(52, 32)` (`tree alcove east of Left-facing Welder (46, 28)`, reached via walkable top canopies `(47..48, 34) -> (51, 34 -> 51, 33) -> (52, 33)`):** **`1x Hyper Potion`** (`Collected Turn 20875`).
+- **`Red Canyon` (`South-Central Canyon Chunk`, `East Seamless Border: Port Ginseng (0, 27) <-> Red Canyon (63, 25)` [`y_red = y_ginseng - 2`; descend East Rim `/` stairs via `(63, 26) -> Left` spaced w/ `"sleep 350"`], `Entered Turn 17167`):**
+  - **East Rim & Wooden Canyon Bridge #1 `(63..24, 25..35)` (`Verified Turns 17167–17174, 20873–20875, 21228–21246`):**
+    - **`Engineer Bub` `(46, 28)`** (`3 Pokémon` rotating-sightline `3x Baskoil` Sandstorm Double Battle [`"How many Trainers does it take to beat a Baskoil?"` / `"Just one!"`], `DEFEATED Turn 21245` **`3-0` w/ `0` faints & `0` Bag items used**, **`+¥5,248`** + **`+220 Promethium`** — **`Demeter` -> `Lv85`**):
+      1. `Baskoil` ♀ `Lv81` (`Lead Foe 0`, `<165 Spe` basking-shark/coil Fakemon, `Ice / Electric` [`2x` weak to Fighting, `1x` to Grass & Bug, triggers `Limulus` `Anticipation`, buffeted by Sandstorm], Move: `Ice Beam`; `2,325` EXP)
+      2. `Baskoil` ♂ `Lv78` (`Lead Foe 1`, `<165 Spe`, `Ice / Electric`, Move: `Ice Beam`; `2,239` EXP)
+      3. `Baskoil` ♂ `Lv82` (`<165 Spe`, `Ice / Electric`; `2,354` EXP)
+    - **Item Ball `(52, 32)` (`tree alcove east of Engineer Bub (46, 28)`, reached via walkable top canopies `(47..48, 34) -> (51, 34 -> 51, 33) -> (52, 33)`):** **`1x Hyper Potion`** (`Collected Turn 20875`).
     - Signpost tile `(41, 32)` is an unscripted decorative sign (`pressing A from (42, 32) or (41, 33) has no text, Verified Turns 17171–17172`), and the south rim `(39..53, 37..39)` ends in a high cliff directly above the wooden fence `(47..51, 40)` of the red-roofed Lower `Red Canyon` house (`Festival Grounds south fence y = 43 is also sealed [Verified Turn 17683] — check access via Rocky Beach Surf water west of Port Ginseng Docks (23, 44), Beach Mountain Cave (46, 34) underground shortcut network, or south of Old Bay Motordome`).
     - Wooden Canyon Bridge #1 `(38..24, 34..35)` spans west onto the central red sandstone ridge; a cyan **`Promethium` ground sparkle** is visible on the lower canyon tier at **`(17, 37)`**.
   - **Central Sandstone Ridge & Wooden Canyon Bridge #2 `(24..5, 15..35)` (`Verified Turns 17175–17184`):**
@@ -3689,7 +3693,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; re-equipped over `Lucky Egg` on Turn 15247 for Champion `Stenvard`)
-- **Stats (Lv84 `Stalkern`, Verified Turn 19897 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 211/211 | Atk 105 | Def 128 | SpA 178 | SpD 159 | Spe 117
+- **Stats (Lv85 `Stalkern`, Verified Turn 21246 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 214/214 | Atk 107 | Def 129 | SpA 180 | SpD 161 | Spe 118
 - **Current Moves (FULL 4 SLOTS — `Leaf Storm` [skipped Lv64], `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
