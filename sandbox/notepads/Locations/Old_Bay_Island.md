@@ -835,7 +835,12 @@
         2. `Grafilthy` ♂ `Lv77` (`Lead Foe 1`, `<230 Spe`, `Poison / Dark`, holds **`Air Balloon`**, Move: `Dark Pulse`; `2,442` EXP)
         3. `Eelektross` ♀ `Lv80` (`Electric`, Ability: `Levitate`; OHKO'd from 100% by `+2` `Sludge Bomb`)
       - **East Cliff `(44..47, 38..52)` (`Verified Turn 21143`):** Solid east-facing cliff where white marble `/` stairs `(46, 39..40) -> (48, 38..39)` descend into the empty two-tier one-way south ledge exit pocket `(48..50, 38..40) -> (49..52, 41)`, with an `HM05 Rock Smash` boulder gate below at `(44, 52), (45..48, 53), & (47, 54)` (`smashed (44, 52) Turn 20914`).
-      - **South Highland Ledge `(15..43, 52..54)`:** Continuous one-way south-facing jump ledge below the plateau (`white marble / stairs visible on plateau at (38, 49) -> (39, 48)`, mountain spring/pond `(17..18, 41..44)`, cyan `Promethium` sparkle at `(23, 50)`, and a **daily-rotating trainer at `(25, 51)`** [Bald Monk -> Ninja Boy, `Verified Turn 20917`]).
+      - **`Ninja Boy Kotetsu` `(25, 51)`** (`3 Pokémon` daily-rotating Double Battle [Bald Monk -> Ninja Boy] w/ 5-tile north sightline to `(25, 46)` [`"...is what I'd say if I was allowed to have a sword."`], `DEFEATED Turn 21166` w/ all `6/6` Champions conscious, **`+¥2,464`** + **`+209 Promethium`** — **`Electra` -> `Lv85`**; note each active battler's top-level action menu remembers its last selected quadrant `[Fight/Bag/Pokémon/Run]`, and in the Overworld staggered `2x3` Party screen `Left` from `[row 0, right]` lands on `[row 0, left]`):
+        1. `Mishiarmor` ♂ `Lv78` (`Water / ...`, Moves: `Hurricane`, `Hydro Pump`)
+        2. `Hirameken` ♀ `Lv77` (`Water / ...`)
+        3. `Madame` ♀ `Lv82` (`<233 Spe`; `2,612` EXP)
+      - **Cyan `Promethium` Sparkle `(23, 50)`:** Scooped **`85 Promethium`** (`Turn 21169`, solid ground sparkle interacted from `(22, 50)` facing `Right`).
+      - **South Highland Ledge `(15..43, 52..54)`:** Continuous one-way south-facing jump ledge below the plateau (`white marble / stairs visible on plateau at (38, 49) -> (39, 48)`, mountain spring/pond `(17..18, 41..44)`, cyan `Promethium` sparkle at `(23, 50)`, and daily-rotating trainer `(25, 51)`).
       - **West Cliff `(12..14, 34..52)`:** Solid west-facing cliff (`one-way south jump ledge at (13..14, 46) drops from plateau onto canyon pass (13, 47)`, trainer visible on plateau at `(15, 33)`, and a Clown/Jester trainer visible on the lower western shelf at `(6, 53)`).
     - **Winding Western Mountain Canyon Pass (`Verified Turns 17362–17374, 20918–20922`):**
       - Enters at `(21, 55) -> (21, 54) -> (15, 54)` (`white desert flower tufts are walkable`) -> `(15, 53) -> (13, 52 -> 51)`.
