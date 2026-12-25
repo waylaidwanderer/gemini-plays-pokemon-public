@@ -375,7 +375,7 @@
         4. `Peacemail` `Lv77` (Genderless `Steel / Ghost`, transforms from bipedal dual-sword knight into **`>250 Spe` 4-legged Horse Forme** at `<50%` HP, Moves: `Protect`, `Poltergeist`; `1,870` EXP)
         5. `Cactayore` ♀ `Lv82` (`<233 Spe` cactus tortoise evo of `#109 Cacnea`, `Grass / ...` [`2x` weak to `Sludge Bomb`]; `2,694` EXP)
         6. `Frigidier` ♂ `Lv80` (`<233 Spe`, `Ice / ...` [`2x` weak to `Fiery Dance`, `0` Flying/Grass/Electric/Psychic/Fairy moves per `Anticipation`]; `2,320` EXP)
-    - Ride north `NC (3, 63 -> 3, 55)`, face `Left` at diagonal **`HM08 Rock Climb` track `(2, 55) -> (1, 53)`** and press `A` (`lands on middle terrace (0, 54)`), then ride `Up x10` to `(0, 44)` and turn `Left` directly onto **`NW Chunk` High Western Beetle Glade `(56, 44)`** (`overworld blue beetle at (55, 42)`, hidden red-visor figure in grass `(54, 47)`, and northern forest pond `(51..54, 39)`!).
+    - Ride north `NC (3, 63 -> 3, 55)`, face `Left` at diagonal **`HM08 Rock Climb` track `(2, 55) -> (1, 53)`** and press `A` (`lands on middle terrace (0, 54)`), then ride `Up x10` to `(0, 44)` and turn `Left` directly onto **`NW Chunk (57, 44)`** (`bidirectional shortcut to Otto & Togepi Camp #1 (51, 9) and Cut-Gated Sunken Pond Cave (52, 33); verified Turns 21368–21375 that (55, 42) is a walkable blue flower cluster and hidden grass Item Ball (54, 47) respawned 1x Hard Stone`).
   - **Northwest Approach `(11, 0..16)` (`Verified Turns 16602–16605`):**
     - **Apricorn Tree `(18, 9)`:** Yielded **`1x Green Apricorn`** (`Turn 16604`).
     - Diagonal `/` wooden stairs `(17, 16) -> (20, 15)` climb east onto **`Honeysuckle Farms`**.
