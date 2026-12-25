@@ -586,6 +586,9 @@
           1. `Gelania` ♂ `Lv77` (`Lead Foe 0`, `Grass`; OHKO'd Turn 1 by `Seraph` `Fiery Dance`, `2,057` EXP)
           2. `Sudowoodo` ♀ `Lv80` (`Lead Foe 1`, `<118 Spe`, `Rock`, Ability: **`Rock Head`**, Move: `Head Smash`; `1,645` EXP)
           3. `Forretress` ♂ `Lv79` (`<167 Spe`, `Bug / Steel`, Ability: **`Sturdy`**; `1,839` EXP)
+        - **South Tunnel & Southeastern Staircase Descent into Northern `Central Underground` (`(31, 33..42) -> / stairs (33, 42) -> (35..45, 39..43) -> Central Underground (28..41, 0)`, `Mapped Turns 21427–21447`):**
+          - `Waterfall Cave` (`NC Underground`) is **`58` tiles tall (`y = 0..57`)** and connects seamlessly south across `(28..41, 57) <-> Central Underground (28..41, 0)`: climb `/` stairs `(32, 42) -> (35, 40)`, cross plateau `(35..45, 39..43)` to south stairs `(42, 44..46) -> (42, 47)`, cross west to south stairs `(32, 51..52) -> (32, 53)`, and continue via south stairs `(30, 58)` or upper east walkway `(39..40, 56..57) -> Central Underground (39..40, 0..7)` (`note: when descending a down-left / staircase like Central Underground (38, 2..3), enter on the upper stair row (39, 3) -> Left -> (37, 4), as (38, 4) is the lower stair rail`).
+          - **Item Ball `Waterfall Cave (27, 52)` (`west of stairs (32, 51..52)` above Underground Sea):** **`1x Max Elixir`** (`Collected Turn 21443`).
     - Sandy road `(23, 58..63)` crosses seamlessly south onto `Southeast (SE) Chunk (23, 0)`.
 - **Old Bay Wilderness Southeast (`SE`) Chunk (`North Seamless Border: EC Chunk (23, 63) <-> SE Chunk (23, 0)`, `Entered Turn 16731`):**
   - **`Festival Grounds` `(3..55, 6..30)` (`Verified Turns 16732–16767`):**
