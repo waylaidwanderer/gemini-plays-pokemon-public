@@ -1944,6 +1944,9 @@
     - **Grey Sea-Cliff Headland `(40..50, 27..42)` (`via stairs (41..42, 34)`, `Saved at (48, 40) Turn 22272`, `Verified Turns 22269–22281`):**
       - **Item Ball `(43, 27)` (`north tip, route via (42, 33 -> 44, 33 -> 44, 28 -> 43, 28)`):** **`1x Stardust`** (`Collected Turn 22281`).
       - **Sleeping Overworld `Bomseel` `(48, 41)` (`south sea-cliff promontory`):** Peaceful sunbathing `Bomseel` (`"Zzz... Zzzz... -> ...Bom?"`; `Thunder Drum` prints `"There's a time & place for everything!"`, `Verified Turns 22273–22277`).
+    - **`Guitarist Artemis` `(35, 33)`** (`2 Pokémon` rotating-sightline volcano-song Double Battle [`"This volcano's 'bout to blow! Re-Mi-Fa-So-La-Ti-Do!"` / `"I'm all fired up! What do you mean it's over?"`], `DEFEATED Turn 22294` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥3,696`** + **`+139 Promethium`**; note 2-tile driftwood ribcages like `(38..39, 38)` are solid obstacles):
+      1. `Barbotite` ♀ `Lv82` (`Lead Foe 0`, `<106 Spe`, `Fire / Rock`, Ability: **`Drought`**, Move: `Power Gem`; `2,120` EXP)
+      2. Shiny `Fisionchip` ♀ `Lv77` (`Lead Foe 1`, `<233 Spe`, `Fire / Ghost` [triggers `Limulus` `Anticipation`], Move: `Overheat`; `1,870` EXP)
   - **`Old Bay Lighthouse` Headland (`Southern Coast Chunk [Col 3, Row 5, Fly cell (24, 13)]`, `North Seamless Border: West Red Canyon (36, 63+) <-> Lighthouse Chunk (36, 0)`, `Entered Turn 17246`):**
     - **Cyan `Promethium` Sparkle `(45, 9)`:** Scooped **`69 Promethium`** (`Turn 17249`; also triggered `Match Call` from `Ninja Boy Charlie` hinting at the deep **`HM07 Dive` pond** on `Route 15`).
     - **`HM05 Rock Smash` Approach `(41..43, 24..27)`:** Smashing `(42, 26)` (`Turn 17256`) opens the sandy gully directly to the **`Lighthouse` `(35, 34)`**, **Beach Mountain Cave Mouth `(46, 34)`**, and elevated **Item Ball `(48, 31)`**.
