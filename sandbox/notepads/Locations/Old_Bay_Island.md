@@ -272,6 +272,12 @@
                   1. `Overgrove` ♂ `Lv75` (`Lead Foe 0`, `Rock / Grass`; OHKO'd Turn 1 by `Psyche` `Pollen Puff`, `2,100` EXP)
                   2. `Mollusweet` ♀ `Lv80` (`Lead Foe 1`, `<167 Spe`, `Bug / Fairy`, Move: `Bug Buzz`; KO'd Turn 1 by `Seraph` `Sludge Bomb` + `PSN`, `2,011` EXP)
                   3. `Sudowoodo` ♀ `Lv78` (`<106 Spe`, `Rock`, Ability: **`Sturdy`**, Move: Grass move per `Anticipation`; `1,604` EXP)
+                - **North Cave Doorway `West-Central Underground (32, 31)` (`with eastern underground cavern also continuing past (36, 32..35)!`, `Entered Turn 21783`):** Emerges outdoors directly on **`Southwest Highland` Central Canyon Plateau at `(29, 38)`** (`cave mouth at (29, 37)`, flanked by `HM05 Rock Smash` boulders `(28, 38)` & `(27, 39)`):
+                  - **Item Ball `(16, 32)` (`NW plateau above stairs (15..16, 37..38)`):** **`1x Ether`** (`Collected Turn 21790`; patrolling trainer pair paces across `(22..26, 35..36)`).
+                  - **Item Ball `(28, 42)` (`middle shelf below Secret Base cliff indent (26, 41)`):** **`1x Hyper Potion`** (`Collected Turn 21792`), descending stairs `(22..23, 46..48)` onto the Lower Canyon Floor:
+                  - **`Teacher Mrs. Mad` `(37, 48 -> 34, 48)`** (`2 Pokémon` rotating-sightline anniversary-quiz Double Battle [`"Pop Quiz! -> When is my husband going to remember our anniversary?"` / `"A week too late? Correct!"`], `DEFEATED Turn 21799` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥3,744`** + **`+129 Promethium`**; orange flower clusters `(33, 49)` & `(35, 48)` are walkable lawn decorations):
+                    1. `Druddigon` ♀ `Lv81` (`Lead Foe 0`, `<167 Spe`, `Dragon`; `1,967` EXP)
+                    2. Shiny `Corazoul` ♂ `Lv78` (`Lead Foe 1`, `<167 Spe` floating heart-spirit Fakemon, `Dragon / Fairy` or `Fire / Fairy` [`0.5x` resists `Fiery Dance`, `2x` weak to Poison], Move: `Moonblast`; `2,217` EXP)
                 - Emerges outdoors directly onto **`Western Beach` (`Old Bay Coast` / Southwest Coastal Chunk) at `(17, 59)`** (`cave mouth at (17, 58)`, `Saved at (17, 59) Turn 21581`, `Verified Turns 21579–21594` — bidirectional re-entry via `(17, 58) -> West-Central Underground (13, 48)`):
                 - **Walkable Frothy White Surf Shoals `(15..25, 14..63)`:** Walkable directly on the `Bicycle` (`just like Rocky Beach`).
                 - **Item Ball `(23, 54)` (`in surf shoals NE of cave mouth (17, 58)`):** **`1x Power Herb`** (`Collected Turn 21583`).
