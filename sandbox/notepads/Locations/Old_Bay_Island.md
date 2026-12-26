@@ -354,7 +354,7 @@
                 3. `Spiritomb` ♀ `Lv75` (`Ghost / Dark`, holds `Quick Claw` [moved first Turn 2, `<146 Spe` normally], Moves: `Dark Pulse`, `Shadow Ball`; `1,800` EXP)
                 4. `Drizloome` ♂ `Lv75` (`Water / Poison` umbrella-mushroom Fakemon [`1x` to Grass, `2x` weak to Psychic], Moves: `Brine`, `Spore`, Sleep move; `1,178` EXP)
                 5. `Nicto` ♂ `Lv75` (`evolved #135 Barada`, `Dark / Psychic`, Ability: **`Bad Dreams`**, Move: Sleep-inducing move; `1,778` EXP)
-              - **Item Ball `(38, 29)`:** **`1x X Sp. Def`** (`Collected Turn 20136`).
+              - **Item Ball `(38, 29)`:** **`1x X Sp. Def`** (`Collected Turn 20136`; east wall `x = 42..47` across `y = 20..40` is a solid cave cliff, while one-way *east-facing* jump ledge `(36, 19..22)` drops off **Central Inner Elevated Plateau `(20..35, 19..35)`** [`entered from the south via (20, 38 -> 20, 34 -> 27, 34 -> 27, 29 -> 29, 29 -> 29, 20)`, where diagonal scalloped lines `(22..26, 33..29)` are 1-tile shore rims rather than `/` stairs, and **Cyan `Promethium` Sparkle `(29, 19)`** yielded **`58 Promethium`**, `Verified Turns 22223–22232`]).
               - **`Thug Fen` `(43, 34)`** (`4 Pokémon` rotating-sightline Triad Double Battle guarding the `Rocky Beach` smuggling exit, `DEFEATED Turn 20161` w/ **`0` Bag items used**, **`+¥5,056`** + **`+267 Promethium`**):
                 1. `Camerupt` ♀ `Lv78` (`Lead Foe 0`, `Fire / Ground`, Ability: `Solid Rock`, Move: `Eruption`; `1,794` EXP)
                 2. `Camerupt` ♂ `Lv80` (`Lead Foe 1`, `Fire / Ground`, Ability: `Solid Rock`, Move: `Flamethrower`; `1,840` EXP)
