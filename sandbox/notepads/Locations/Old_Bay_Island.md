@@ -254,6 +254,7 @@
             3. `Starmie` `Lv81` (`>233 Spe`, `Water / Psychic`, Move: `Hydro Pump`; OHKO'd by `Psyche` `Pollen Puff`, `2,106` EXP)
         - **Item Ball `(38, 12)` (`via stairs (52, 19) -> (50, 20)`):** **`1x Calcium`** (`Collected Turn 20076`).
         - **Upper-West Lake & Lower Alcove (`via stairs (30, 18) -> (28, 17)`):**
+          - **`Youngster Yordan` `NW Underground (28, 14)`** (`2 Pokémon` daily-rotated Double Battle facing `Down` w/ 5-tile sightline to `(28, 19)` [`"My mom says that you're a dummy and that I can beat you!"`]: `Mollusweet ♀ Lv80` [`Bug / Fairy`, `Bug Buzz`, `Aromatherapy`; `2,011` EXP] + `Thatchoof ♀ Lv79` [`Fire / Grass`, `Earth Power`], `DEFEATED Turn 22058` w/ all `6/6` Champions conscious [`1x Revive` used in battle]).
           - **Item Ball `(16, 27)` (`southwest nook below lake`):** **`1x Great Ball`** (`Collected Turn 20084`).
           - **Item Ball `(37, 21)` (`middle ledge via lower stairs (33..34, 27..28) -> (35, 28)`):** **`1x Full Heal`** (`Collected Turn 20113`).
           - **South Lake Glowing Exit `(15, 19)` (`Surf (18..15, 18) -> Down`):** Emerges outdoors on `Surf` at the **top crest of a waterfall at `NW Chunk (31, 52)`** (`above wooden overpass bridge (28..34, 55..56)`, flanked by `Rock Climb (24, 50..52)` & stairs `(37, 48)`!).
