@@ -620,7 +620,12 @@
             2. `Flygon` ♀ `Lv80` (`Lead Foe 1`, `164..212 Spe`, `Ground / Dragon`, Ability: `Levitate`, holds **`Normal Gem`**, Moves: `Rock Slide`, `Double-Edge`, `Hyper Beam` [Gen 1 KO recharge-skip!], `Dragon Claw`)
             3. `Tyranitar` ♀ `Lv84` (`<143 Spe`, `Rock / Dark`, Ability: **`Sand Stream`**, holds **`Normal Gem`**, Moves: `Hyper Beam` [Gen 1 KO recharge-skip!], `Cragalanche`, `Rock Slide`, `Crunch`)
             4. `Metang` `Lv80` (`105..162 Spe`, `Steel / Psychic`, Move: `Steel Beam` [`50%` Max HP recoil]; `1,680` EXP)
-          - **Upper `NE Peak` Ascent & `Frozen Forest` Summit Plateau (`Verified Turns 19455–19473`):**
+          - **Upper `NE Peak` Ascent & `Frozen Forest` Summit Plateau (`Verified Turns 19455–19473, 21963–21983`):**
+            - **`Lass Carly` `NE Peak (24, 51)`** (`4 Pokémon` daily-rotated `"Boy Band"` Double Battle facing `Right` onto stair landing `(25, 51)` [`"I'm raising the first ever Pokémon Boy Band!"` / `"How did you like our performance?"`], `DEFEATED Turn 21983` w/ all `6/6` Champions conscious at battle's end, **`+¥1,848`** + **`+186 Promethium`**):
+              1. `Togepi` ♂ `Lv81` (`Lead Foe 0`, `Fairy`, Move: `Follow Me`; OHKO'd Turn 1 by `Seraph` `Sludge Bomb`, `567` EXP)
+              2. `Pogonuva` ♂ `Lv78` (`Lead Foe 1`, bearded-dragon pre-evo of `Uvbeard`, `Fire` / `Fire / Dragon`, Move: `Heat Wave`; OHKO'd by `Athena` `Earth Power`, `902` EXP)
+              3. `Tomtop` ♂ `Lv82` (`1x` neutral to Poison, triggers `Limulus`'s `Anticipation`, Moves: `Drill Run`, `Play Rough`; `820` EXP)
+              4. `Ithaquil` ♂ `Lv77` (`0.5x` resists Fighting, Move: `Flying Press` [KO'd itself on `Limulus`'s `Rocky Helmet`]; `990` EXP)
             - Climb stairs `(28..29, 57 -> 55) -> (24..25, 54 -> 51) -> (18, 52) -> (15, 54 -> 50)` (`smashing HM05 Rock Smash boulder (16, 50)`) `-> (17, 50 -> 46)`:
               - **Item Ball `(12, 45)`:** **`1x Quick Ball`** (`Collected Turn 19460`).
               - Note lower `Rock Climb` network at `(23, 56..58)` descends to cyan `Promethium` sparkle `(20, 55)` & embedded silver `Apricore` wall mineral `(15, 56)`.
