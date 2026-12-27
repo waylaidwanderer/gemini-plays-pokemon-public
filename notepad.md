@@ -142,14 +142,19 @@
     2. Answer **`No`** to `"You know the Method?"`, **`Yes`** to `"You wanna know the Method, right?"`, and **`Yes`** (`paying **`¥10,000`**`) to `"Whaddya say?"`.
     3. He lures `Black Sands Guard (7, 32)` away with a fake dead-radio story (`"The Method"`), then leads Iris through the hidden gap between the southwest security pillar and tree **`(3, 35) -> (2, 36) -> (1, 35 -> 1, 32) -> (0, 32)`**, crossing seamlessly west onto **`The Battle Frontier` Exterior Grounds at `(102, 33)`**!
 
-## `The Battle Frontier` — Exterior Grounds (`Entered via "The Method" at (102, 33) Turn 23194`, `Saved Turn 23198`)
-- **Southeast Dome Perimeter (`(83..105, 28..36)`):**
-  - East lawn `(102, 28..33)` dead-ends on the north at tree `(103..104, 27..28)` behind the eastern glass Battle Dome (`note Battle Frontier battles do not award airborne Promethium`).
+## `The Battle Frontier` — Southeast Back-Strip (`Entered via "The Method" at (102, 33) Turn 23194`, `100% Mapped Turns 23194–23231`)
+- **Topology & Scam Reveal (`Verified Turns 23194–23231`):**
+  - The Punk's `¥10,000` `"Method"` only sneaks past the eastern security fence `(105..106, 29..37)` into an **enclosed outer grass strip `(45..104, 28..37)`** behind the southern glass Battle Domes (`he explicitly admits: "Here's as far as I can take you. -> As far as... actually getting inside the Frontier... well... -> That's a separate method. I'm still workin' on it."`).
+  - **All Borders Verified Sealed from Inside This Strip:**
+    - **North (`y = 24..30`):** Sealed continuously by the interconnected glass Battle Domes (`(102, 28)` abuts tree `(103..104, 27..28)`; `(74..76, 26..34)` is an elevated north-south overhead glass skywalk tube whose ground path passes east-west underneath at `y = 30..32` while `y = 27` hits the Central Dome wall; `(66, 28)` dead-ends where Domes #2 & #3 meet at `(67, 24)`).
+    - **South (`y = 35..38`):** Unbroken sea cliff from `(45, 36)` to `(104, 37)` (`(88, 35)` is a decorative brown rock, not `Rock Smash`).
+    - **West (`x = 44..45`):** Sealed by **one-way eastbound jump ledge `(44, 30..36)`** (`jumping from main western grounds `(43, 30..35)` into `(45, 30..35)``) and tree line `(42..48, 27..30)` (`with an `HM01 Cut` sapling visible on the northern side at `(45, 25)` as a one-way exit *from* the main Frontier grounds`).
+    - **Implication:** Real entry into `The Battle Frontier` requires finding the **3 Departing Blonde Caped Warriors** (`who walked east off Route 29 Bridge on Turn 22690 into "the untamed wilds of Old Bay in search of an honest challenge"` with their unwanted **`Battle Frontier Invite`**) and sailing in from `Mandrake City (89, 13)`!
   - **`Engineer Kieron` `(88, 32)`** (`4 Pokémon` rotating-sightline Magnemite-cluster Double Battle [`"Hey, you a Trainer? I need help getting my Magnemites unstuck!"` / `"What do you mean, they've already evolved?!"`], `DEFEATED Turn 23212` **`4-0` w/ `0` faints & `0` Bag items used**, **`+¥4,928`** — **`Electra` -> `Lv86`**):
     1. `Magneton` `Lv78` (`Lead Foe 0`, `Electric / Steel`, non-`Sturdy`; OHKO'd Turn 1 by `Seraph` `Fiery Dance`, `1,816` EXP)
     2. Shiny `Magneton` `Lv78` (`Lead Foe 1`, `<146 Spe`, `Electric / Steel`; `1,816` EXP)
     3. `Magneton` `Lv78` (`Electric / Steel`, Ability: **`Sturdy`**, Move: `Zap Cannon`)
-    4. `Magnevox` `Lv77` (`<218 Spe`, `Electric / Steel`, Move: `Electro Ball`)
+    4. `Magnevox` `Lv77` (`<218 Spe`, `Electric / Steel`, Ability: **`Sturdy`**, Move: `Electro Ball`)
 
 
 
