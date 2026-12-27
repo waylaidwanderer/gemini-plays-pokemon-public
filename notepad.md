@@ -772,18 +772,21 @@
   - **East Grand Staircase `(30..31, 12..13)`:** Guarded by `Dragon Tamer Darius` `(29, 14)` (defeated); **`Max Revive`** collected at `(35, 15)` behind `Thug Guo` `(34, 15)`.
 - **7F Wei Wuji's Penthouse & Rooftop Helipad (Entered via East Grand Staircase -> Double Doors `(30..31, 1)`):**
   - **Penthouse Loot:** **`Dragon Gem`** (Blue Poké Ball on bonsai table `(10, 1)` — stand at `(10, 2)` facing Up). Heart-shaped bed `(10..11, 3..4)` is flavor text only (not a healer). Green roof exit mat at `(7..8, 1)` leads out to the **Rooftop Helipad**.
-  - **Rooftop Boss — `Dragon Wei Wuji` (6v6 Doubles, TRUE GAME OVER / SOFT-RESET ON LOSS!):**
-    - **CRITICAL:** Losing to `Dragon Wei Wuji` prints `"The battle is lost..."` and **SOFT-RESETS TO THE TITLE SCREEN** (reloading last in-game `.sav`!). **ALWAYS SAVE IN-GAME (`Start -> Save`) BEFORE STEPPING ONTO THE HELIPAD!**
-    - **Lore revealed before fight:** Wei Wuji was exiled from the mainland Triad ("too hot to handle"); denies working for Black Sands ("I'm my own master") and claims he plans to overthrow Governor Pequod / Black Sands to build a government for his people ("Only one dragon rests on the mountaintop.") — full Yakuza-style jacket rip!
-    - **Scouted Team (5/6 revealed, uses `2` `Full Restores`!):**
-      1. **`Vakontite ♂ Lv. 85`** (Lead 1 — Rock/Dragon?, `Stone Edge`, 2x weak to Fairy `Play Rough`, 1x neutral to `Iron Head`, resists Normal `ExtremeSpeed`)
-      2. **`Druddigon ♂ Lv. 86`** (Lead 2 — Pure Dragon, `Glare` [PARALYZES! Equip `Lum Berry`!], `Dragon Claw`)
-      3. **`Brekyasaur ♂ Lv. 87`** (Dragon, `Dragon Rush`, takes huge damage from `Earth Power`!)
-      4. **`Jiaomolóng Lv. 88`** (**Ghost/Dragon** or Psychic/Dragon, FAST >212 Spe / <256 Spe, **`Lóng's Scar`** [Dragon move that ADDS Dragon type to target so all Dragons hit 2x SE!!], **`Waterfall`** [20% flinch], **`Thunderbolt`**! 2x weak to Dark `Crunch` & Fairy `Play Rough`; 1x neutral to `Iron Head`!)
-      5. **`Uvbeard ♂ Lv. 87`** (**Fire/Dragon**, >143 Spe / <209 Spe, `Dragon Pulse`, `Heat Wave` spread! Weak to Ground `Earth Power`!)
-      6. *(6th Ace unrevealed yet — Lv. 88–90!)*
-    - **Rematch Counter-Strategy:** Save in-game before fight! Equip **`Lum Berry`** (from `Club 36 1F (19, 8)`) or cure `Glare`; check TM Case / Move Relearner for **Ice (`Ice Beam` / `Blizzard` on `Shellie` / `Caspian`)** or **Dragon (`Outrage` on `Vulcan`)**; use **`X Attack` + `X Speed`** or **`Sticky Web`** (`Electra`) + **`+2 SpA` `Shellie` (`Ice Beam` + `Earth Power`)** / **`+2 Atk +2 Spe` `Vulcan` (`Play Rough` / `Outrage`)** to sweep clean!
-- **Note:** Remember we can always step back out `(13, 28)` -> Fly/walk to `New Old Bay City` PokéCenter `(40, 15)` for a FREE full heal between floors if our squad gets chipped before confronting `Wei Wuji` at the top!
+  - **Rooftop Boss — `Dragon Wei Wuji` — DEFEATED ON REMATCH #1 (T28943, `4/4` items used, `+₽28,160`, **`Lab Keycard`** obtained, permanent photo `screenshots/wei_wuji_victory.png`)!**
+    - **CRITICAL ENGINE RULE (T25819):** Losing to major post-game bosses like `Dragon Wei Wuji` prints `"The battle is lost..."` and **SOFT-RESETS TO THE TITLE SCREEN** (reloading last in-game `Start -> Save`!). Always save in-game immediately before every boss!
+    - **Full Verified 6-Mon Doubles Roster (`2` `Full Restores` used):**
+      1. **`Vakontite ♂ Lv. 85`** (Lead 1 — Rock/Dragon, **`Intimidate`**, `Stone Edge`, `DragonHammer`; 2x weak to `Iron Head`, `Hi Jump Kick`, `Play Rough`, Ground).
+      2. **`Druddigon ♂ Lv. 86`** (Lead 2 — Pure Dragon, **`Rough Skin`**, `Glare`, `Jaw Lock`, `Dragon Claw`; 2x weak to `Play Rough`, `Icicle Spear` non-contact!).
+      3. **`Uvbeard ♂ Lv. 87`** (Fire/Dragon, `Heat Wave`, `Dragon Pulse`; 2x weak to Ground — OHKO'd from 82% by `Life Orb Orpheus Earth Power`!).
+      4. **`Jiaomolóng Lv. 88`** (Ghost/Dragon or Psychic/Dragon, grounded -> caught in `Sticky Web`!, **`Lóng's Scar`** [adds Dragon type to target], `Waterfall`, `Thunderbolt`; 2x weak to `Play Rough`, `Crunch`).
+      5. **`Acolith ♂ Lv. 86`** (Red variant, Flying/Ground — **`4x weak to Ice`**, 2x weak to Water `Surf`/`Waterfall`; knows **`Sing`**, `Earth Power`, `Hurricane`).
+      6. **Ace: `Brekyasaur ♂ Lv. 87`** (Dragon/Poison or Dragon, grounded -> caught in `Sticky Web`!, holding **`Fire Gem`**, knows `Flamethrower`, `Dragon Rush`; 2x weak to `Dual Chop` & Ground).
+    - **Winning Strategy (T28881–T28943):** Built anti-Dragon kit (`Caspian`: `Cheri Berry` + `Icicle Spear`; `Vulcan`: `Lum Berry` + `Outrage`; `Orpheus`: `Life Orb`; `Ares`: `Dragon Gem` + `TM04 Dual Chop`; `Electra`: `Focus Sash` + `Sticky Web`; `Shellie`: `Leftovers`). Used `X Attack` + `Full Restore` on `Vulcan`, `Cheri Berry` shrugged off `Glare`, `Electra` set `Sticky Web` slowing `Uvbeard`, `Jiaomolóng`, `Vakontite`, & `Brekyasaur`, `Max Revive x2` brought back `Vulcan` & `Caspian` at `+6` priority, and `19 HP +1 Atk Moxie Ares Lv. 83` finished `-1 Spe Brekyasaur` with `Dragon Gem Dual Chop` into 100% Acc `Crunch`! (`Caspian -> Lv. 83`, `Ares -> Lv. 83`!)
+    - **Post-Battle Climax & Next Major Story Lead (T28947–T28956):**
+      - Astra told Wei Wuji the truth about **Itamifuji** & **Lucy** exploiting Port Ginseng & Battle Frontier workers behind his back (*"I swore to fight the demons around us, and protect my people... I never thought to look for the demons within."*).
+      - Astra stood with Wei Wuji at the rooftop edge (*"There's still time, Wei Wuji."*). Wei Wuji thanked Astra for *"tearing out the rot before it was too far gone to be anything but a nightmare"*, asked Astra to end **Chief Keith Valente's** empire of greed, and handed over Key Item **`Lab Keycard`** (*"It's a key to a lab outside Port Ginseng. It's where I used to rendezvous with our Black Sands contacts. I don't know if the lab is still in use, but... be careful."*).
+      - Wei Wuji left to meet with the **Union leaders in Port Ginseng** to explain what went wrong and promised *"I have a feeling we'll see each other again, before this is all over... I'll wait for you, in that sunrise."*
+- **Status:** **`CLUB 36` 100% CLEARED!** Next major destination: **`Abandoned Lab` (`Secured Building` west of `Port Ginseng` at `Old Bay Island (45, 51)`, cyan laser terminal `(8, 43)`)** using **`Lab Keycard`** — PLUS check **Uncle Zhao / Port Ginseng** for any Wei Wuji union reunion scene!
 
 
 <hr>
