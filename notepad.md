@@ -2803,7 +2803,7 @@
 - **North Connection `(16, 0)`:** Connects to East Route 1 `(38, 32)`.
 - **Upper & Middle Terraces:**
   - Grass `(21, 1)..(30, 4)` (below a north-to-south ledge at `(26, -1)-(27, -1)`) -> stairs `(28, 5)-(29, 5)` -> grass `(22, 7)..(29, 9)`.
-  - **Lass Jane** at `(20, 11)` — **DEFEATED Turn 208** (`Caroot` ♀ Lv4 + `Shope` ♀ Lv4). **POST-GAME REMATCH DEFEATED Turn 15538** (`Double Battle`, `¥1,680`, registers in PokéNav: `Whiplace ♀ Lv71` [`evolved Caroot`, `Unnerve`, `Protect`], `Keratinger ♀ Lv69` [`Giga Impact`], `Cinccino ♂ Lv72` [`Hyper Voice`], `Slurpuff ♀ Lv70`).
+  - **Lass Jane** at `(20, 11)` — **DEFEATED Turn 208** (`Caroot` ♀ Lv4 + `Shope` ♀ Lv4). **POST-GAME REMATCH DEFEATED Turn 15538** (`Double Battle`, `¥1,680`, registers in PokéNav: `Whiplace ♀ Lv71` [`evolved Caroot`, `Unnerve`, `Protect`], `Keratinger ♀ Lv69` [`Giga Impact`], `Cinccino ♂ Lv72` [`Hyper Voice`], `Slurpuff ♀ Lv70`). **UP-AND-COMING LEAGUE CHALLENGER #3/16 DEFEATED Turn 22880** (`swept 5-0 w/ 0 items & 0 faints`, `5 Pokémon Double Battle`: `Whiplace ♀ Lv80` [`Unnerve`], `Keratinger ♀ Lv78` [`Giga Impact`], `Cinccino ♂ Lv81` [`Hyper Voice`], `Clairvynx ♂ Lv80`, `Slurpuff ♀ Lv79`).
   - **Apricorn Tree** at `(15, 11)` — yielded **1x Blk. Apricorn** (Turn 209).
 - **Lower Fork (via stairs `(17, 15)-(18, 15)`):**
   - **Youngster Sonny** at `(16, 22)` — **DEFEATED Turn 212** (`Leonte` ♀ Lv5 — confirmed `Flying` type, knows `Peck`!). **POST-GAME REMATCH DEFEATED Turn 15558** (`Double Battle`, line-of-sight trigger, registers in PokéNav: `Acolith ♀ Lv71` [`Unnerve`, `Earth Power`], `Crookyrie ♀ Lv70` [`Brave Bird`, `Sucker Punch`], `Keratinger ♂ Lv70` [`Giga Impact`]).
