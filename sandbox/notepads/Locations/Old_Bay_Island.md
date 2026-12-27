@@ -203,6 +203,9 @@
     - **`Scientist Gemini` `(62, 14)`** (`2 Pokémon` `"Star Sign Squad, Gemini! Sign of the Twins!"` Rain Double Battle on the north ocean cliff edge, `DEFEATED Turn 20284` w/ all `6/6` Champions conscious, **`+¥6,400`** + **`+130 Promethium`**):
       1. `Girafarig` ♂ `Lv77` (`Lead Foe 0`, `<165 Spe`, Move: `Dark Pulse`; `1,859` EXP)
       2. `Weezing` ♂ `Lv80` (`Lead Foe 1`, `Poison`, Moves: spread status/gas move, `Heat Wave`; `1,965` EXP)
+    - **`Pokémaniac Nosey` `(55, 24)`** (`2 Pokémon` daily-rotated Rain Double Battle facing `Down` onto `(55, 25)` [`"The smell of defeat..."`], `DEFEATED Turn 23155` w/ all `6/6` Champions conscious [`1x Revive` used in battle], **`+¥3,080`** + **`+131 Promethium`**):
+      1. `Clefable` ♀ `Lv82` (`Lead Foe 0`, `<233 Spe`, `Fairy`; OHKO'd Turn 1 by `Seraph` `Sludge Bomb`, `2,542` EXP)
+      2. `Probopass` ♂ `Lv77` (`Lead Foe 1`, `<146 Spe`, `Rock / Steel`, Move: `Zap Cannon`; `2,024` EXP)
     - **`Veteran Sleidi` `(53, 38)`** (`2 Pokémon` rotating-sightline Rain Double Battle along the coastal highway, `DEFEATED Turn 20296` w/ all `6/6` Champions conscious, **`+¥6,320`** + **`+120 Promethium`**; rotated next day to **`Youngster Holmes`**, `4 Pokémon` Chamomile Town native Double Battle [`"Hey, you're from Chamomile, right? Me too!"`]: `Stalkern ♂ Lv78` + `Ariados ♂ Lv82` [`1,640` EXP] + `Whiplace ♀ Lv80` [`>228 Spe`, `Grass / Poison`, holds `Occa Berry`, `Gunk Shot`] + `Leonte ♀ Lv77` [`Air Slash`, `Roost`, `Chatter`; `649` EXP], `DEFEATED Turn 20727` w/ all `6/6` Champions conscious, **`+¥1,280`** + **`+217 Promethium`**):
       1. `Skarmory` ♀ `Lv79` (`Lead Foe 1`, `Steel / Flying`, Ability: `Sturdy`, Move: `Brave Bird`; `1,839` EXP)
       2. `Glacerpent` `Lv80` (`Lead Foe 0`, `<230 Spe`, `Ice / Dragon`, Move: `Outrage`; `1,942` EXP)
