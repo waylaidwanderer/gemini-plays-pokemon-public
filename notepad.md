@@ -189,6 +189,8 @@
    > *Resident Veterinarian's rant on Specimen 163: leadership demanded stomach acid capable of **liquifying steel, rubber, plastic, and kevlar vests**; 5 specimens died from internal bleeding & chemical burns after HQ fed them inorganics.*
 5. **NE Reflective Room Admin Terminal `(47, 17)` (~2 years ago — 3 pages):**
    > *HQ pushing hard for premature field tests despite major loyalty issues ("smart enough to question complex orders"); **Specimen 216** intimidated staff member Jim by blocking the exit door for 30s. **Dr. Baxter** had ideas on loyalty/obedience.*
+6. **NE Corner Security Terminal `(50, 4)` (password `1234`, undated — 3 pages):**
+   > *Primary Containment guard log: 2 iterations/week for 2 years = **238 specimens** crammed into tiny concrete on-site cells ("too much security risk to store in PC"), fed barely once a week due to budget cuts.*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
