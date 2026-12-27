@@ -5,11 +5,16 @@
   1. **`(38, 16)`:** *"Hmph. This invitation was a farce."*
   2. **`(36, 16)`:** *"This place has no respect for the traditions of battle."*
   3. **`(34, 16)`:** *"Let us depart to the untamed wilds of Old Bay in search of an honest challenge."* (`Hints that these 3 traditional warriors relocated into the wilds of Old Bay Island!`)
-- **Bridge Spectators:** Three spectators at `(20..22, 15)` on the north rail; additional spectators along the south lane.
-- **Highway `HM08 Rock Climb` Wall:** Visible on the north sea cliff above the west approach highway at `Battle Frontier East (29, 24..26)`.
+- **Bridge Spectators (`Verified Turns 22690, 23166–23175`):**
+  - **North Lane (`y = 15`):** Black Sands Guard at `(6, 15)` and three spectators at `(20..22, 15)` on the north rail.
+  - **South Lane (`y = 19..21`):**
+    - **Blonde Man `(4, 21)` & Girlfriend `(5, 21)`:** Complain that the newly completed bridge leads to an invitation-only `Battle Frontier` (`"I don't get it. How could they afford to run a whole Battle Frontier on an invitation-only basis?"` / `"Me and my girlfriend wanted to go to the Battle Frontier, now that construction on the bridge is completed. -> Now, they're saying it's invite-only. What gives?!"`).
+    - **Clown College `"Battle Circus"` Pitch Trio `(12, 19)`, `(12, 20)`, & Clown `(14, 19)`:** Rehearsing a facility pitch (`(12, 19)`: `"What's the funniest Pokémon? -> ... -> No, no. Something funnier than that."`; `(12, 20)`: `"I'm nervous about this whole, 'Battle Circus' pitch. -> Hope they don't take it as a joke."`; Clown `(14, 19)`: `"We've got a pitch we're working on. You ready? -> Battle Circus. Funny battles only. -> Pretty good, right? -> We just gotta figure out how to get in, so we can find someone to talk to."`).
+    - **Psychic Girlfriend `(20, 21)` & Boyfriend `(21, 21)`:** `"I foresee my boyfriend being humiliated by a Frontier Brain. Tsk, tsk."` / `"I foresee myself walking out of the Frontier with all 5 Frontier Symbols. -> Just you wait!"` (`confirming there are **5 Frontier Symbols / Frontier Brains**!`).
+- **Highway Sea Cliffs:** Vertical brown rock cliff faces border the west approach highway at `Battle Frontier East (21..39, 24..26 & 34..35)`.
 
-## `Battle Frontier` — Eastern Backlot (`"Out Back Behind the Domes"`, `Entered Turn 22691`)
-- **Perimeter Security Wall (`x = 1`, `y = 4..37`):** Separates the eastern `Route 29` backlot from the glass Battle Domes visible immediately west of `x = 1` (`e.g. (-5..-4, 27..28)`).
+## `Battle Frontier` — Eastern Backlot (`"Out Back Behind the Domes"`, `Entered Turn 22691`, `100% Verified Day & Night Turns 22691–22715, 23159–23178`)
+- **Perimeter Security Wall (`x = 1`, `y = 4..37`) & Southern Sea Cliff (`x = 2..20, y = 34..38`):** Separates the eastern `Route 29` backlot from the glass Battle Domes visible immediately west of `x = 1` (`e.g. (-5..-4, 27..28)`), while a solid 2-tier sea cliff seals the entire southern border `y = 34..38` (`verified at (3..19, 31..34) on Turns 23163–23164; no additional NPCs spawn in either 11:30 PM night or 11:14 AM daylight`).
 - **`Battle Frontier - Onsite Security Staff Office` (`Doorway (4, 27)`, `Signpost (6, 28)`, `Verified Turns 22694–22695`):**
   - Guarded by peaceful Black Sands PMC riot officers at `(4, 28)` (*"Can't you read the sign? -> This is the security office. Scram."*), `(7, 32)`, and `(20, 19)`.
 - **Northern Shore Black Sands Jeeps & Guards (`Verified Turns 22698–22715`):**
