@@ -19,6 +19,8 @@
    > *Primary Containment guard log: 2 iterations/week for 2 years = **238 specimens** crammed into tiny concrete on-site cells ("too much security risk to store in PC"), fed barely once a week due to budget cuts.*
 7. **North-Central Visitor Terminal `(37, 9)` (8 pages, Johto academic psychologist):**
    > *Psychoanalysis of **`KCLN-263`**: understands human speech, off-the-charts concrete reasoning, NO superego/morality, treats humans purely as functional tools to get food/alter environment. Recommended switching to trained Kecleon; planned to return to examine **284 and 285** (his dusty university briefcase sits untouched at `(32, 11)`!).*
+8. **Central Cloning Lab Quarantine Terminal `(25, 9)` (Unlocked **FIRST FLOOR** lasers T29069! Incident Report ~1 year ago — 5 pages):**
+   > *INCIDENT REPORT: **Specimen 271** camouflaged on ceiling during feeding, slipped into airlock, dismembered Handler, snatched Dr. [REDACTED] with its 5-meter tongue, and ingested both. Task Force Sentinel needed 4 magazines of .50 cal assault rifle ammo to terminate it. Conclusion: **"Recommend future specimen iterations focus on improving capabilities of bullet-resistant scales."***
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
