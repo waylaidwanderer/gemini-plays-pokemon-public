@@ -1225,7 +1225,9 @@
         2. `Heracross` ♂ `Lv77` (`Lead Foe 1` [left], `147..166 Spe` Mega-Heracross form, `Bug / Fighting`, Moves: `Focus Punch`, `Close Combat`, custom recharge signature **`BigBangHorn`**; OHKO'd by `+1` `Fiery Dance`, `1,925` EXP)
         3. `Praxe` ♂ `Lv80` (`Bug / Steel` [`2.5x` weak to Fire]; OHKO'd from 100% HP by `Fiery Dance`, `2,285` EXP)
     - **Upper Diagonal `/` Staircase `(20, 6) -> (17, 8)` (`Verified Turns 20253–20264`):** Climbs onto the upper western plateau housing:
-      - **`Boy Scout Clervin` `North Approach (14, 7)`** (`2 Pokémon` Rain Double Battle standing in shallow puddle `(13..14, 6..7)`, `DEFEATED Turn 20261` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,872`** + **`+129 Promethium`**):
+      - **`Boy Scout Clervin` / `School Kid Drat` `North Approach (14, 7)`**:
+        - **`School Kid Drat`** (`2 Pokémon` daily-rotated dust-allergy Double Battle [`"I think I'm having an allergic reaction to... -> ...to... -> ...ACHOO!"`], `DEFEATED Turn 23127` **`2-0` w/ `0` faints & `0` Bag items used**): `Midust ♂ Lv81` (`Lead Foe 0`, `108..145 Spe` pre-evo of `#287 Psudust`, `Bug / Ground`, Move: `Bug Buzz`) + `Psudust ♂ Lv78` (`Lead Foe 1`, `<146 Spe`, `Bug / Ground`, Move: `Night Daze`; `1,805` EXP).
+        - **`Boy Scout Clervin`** (`2 Pokémon` Rain Double Battle standing in shallow puddle `(13..14, 6..7)`, `DEFEATED Turn 20261` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,872`** + **`+129 Promethium`**):
         1. `Snaptrap` ♀ `Lv78` (`Lead Foe 1`, `2x` weak to `Sludge Bomb`, Ability: `Arena Trap`; `1,727` EXP)
         2. `Capefrod` ♂ `Lv81` (`Lead Foe 0`, `166..229 Spe` flaming cod Fakemon, `0.5x` resists Bug, Move: `Hurricane`; `1,967` EXP)
       - **Cyan `Promethium` Sparkle / Respawning Item Ball `North Approach (10, 8)`:** Scooped into `P-Sieve` (`Turn 20262`); respawned in tall grass as **Item Ball = `1x Timer Ball`** (`Collected Turn 22661`).
