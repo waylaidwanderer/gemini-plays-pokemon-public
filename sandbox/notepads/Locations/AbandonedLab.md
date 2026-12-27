@@ -11,8 +11,11 @@
    > *Eggs from 89 & 93 hatched into a genome-complete Kecleon match (Elm's Law). Management's bio-weapon specs: **>= 6 meters long, new skeletal system, hyper-intelligence, prehensile tail, apex predator features, bullet-resistant scales**. Dr. Walters suggested breeding specimens in-house, but team stuck with pure Kecleon samples from Route 16 contractors until the sequence is finalized.*
 3. **East Wing Sticky-Note Terminal `(24, 33)` (3 pages):**
    > *Behavioral study of Kecleon bio-weapon specimens: erratic variance between large-dragon aggression and inexplicably seeking human interaction (aide seen **PLAYING FETCH with Specimen 137**, a "3000-pound abomination" that wants to snuggle today and eat you tomorrow).*
+4. **Cloning Vat / Medical Lab Terminal `(41, 25)` (3 pages):**
+   > *Resident Veterinarian's rant on Specimen 163: leadership demanded stomach acid capable of **liquifying steel, rubber, plastic, and kevlar vests**; 5 specimens died from internal bleeding & chemical burns after HQ fed them inorganics.*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
 - `(8, 43)`: Main Entrance laser terminal (deactivated T29012).
-- **Main Lobby (`y=33..38`):** Reception counter `(8..12, 33..35)`, Public Terminal `(13, 33)`, North Corridor `(14..16, 31..32)` blocked by cyan laser barrier, **East Teal Wing (`x>=20, y=35..36`)**, West Lobby (`x<=6`, unchecked).
+- **Main Lobby (`y=33..38`):** Reception counter `(8..12, 33..35)`, Public Terminal `(13, 33)`, North Corridor `(14..16, 31..32)` blocked by cyan laser barrier, **East Teal Wing (`x=20..52, y=33..37`)**, West Lobby (`x<=6`, unchecked).
+- **East Teal Wing (`x=20..52`):** Sticky-note terminal `(24, 33)` beside blocked laser `(22..23, 30..31)`, wood-floored Lounge entrance `(36..37, 30..31)`, Cloning Vat / Medical Lab `(41..48, 25..30)` (with terminal `(41, 25)` & open link east to `(50, 26)`), far-east corridor `(50..52)` continuing north past `y=20`.
