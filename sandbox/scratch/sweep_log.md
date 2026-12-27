@@ -1,0 +1,47 @@
+# Post-Turn-22690 Blonde Caped Warriors Sweep Log (Scratch)
+
+## Areas Swept So Far (Zero Blonde Caped Warriors Found Yet)
+1. NW Chunk Northern Crossroads (48, 0 -> 48, 11 -> 63, 11)
+2. NC Chunk (northern road 0..30, 11; central/eastern clearing 30..57, 23..38; east-of-factory pocket 55..59, 37..47; Old Bay Fertilizer Co. exterior 31..52, 46..51; southern road & Wooden Canyon Bridge 26, 39 -> 11, 63)
+3. Central Chunk (partial: NW approach 11, 0 -> 20, 15; Honeysuckle Farms 20..54, 15..35; Southern Cornfield flattened Crop Circle (45, 32) & (45, 33) stepped on directly + (52, 34)/(51, 37) checked; Overpass Bridge & Sunken Eastern Underpass 61, 47 -> 59, 0)
+4. EC Chunk (partial: NW entry & Old Bay Nature Reserve exterior 0..23, 20..26; western woods 8, 24 -> 9, 47; SW walkway 24, 63 -> 24, 55 -> 1, 55 -> 1, 47; far-north entry 0..4, 0)
+5. NEC Chunk (100%: sunken underpass lane 3..8, 60..43; upper plateau 1..5, 33..51; northern cliff overlook (2, 26); Upper Suspension Bridge 3..40, 49..50; east suspension bridge ridge 40..43, 42..52)
+
+## Items & PokeNav Calls
+- Respawned Item Ball NEC Chunk (1, 51): 1x X Speed (Turn 23441)
+- Random PokeNav calls dismissed: Edward (Route 7, Turn 23410), 2nd random call at NEC (8, 51) (Turn 23465)
+
+## Daily-Rotated Regular Trainers Defeated
+1. Fisherman Idilio — EC Chunk (12, 29 -> 12, 25) — 5 Pokemon Double Battle ("Hi. Can thou please budge?" / "H.C.T.P.B"), Turn 23322, 6/6 conscious (1x Hyper Potion), +Y2,624, +369 Promethium:
+   - Hyaligao Lv80 (Lead Foe 0, 147..166 Spe, 1x Fighting, Giga Impact, Stone Edge; 2,365 EXP)
+   - Chupalibre M Lv79 (Lead Foe 1, 168..219 Spe, Dark, Rough Skin, Night Slash; 1,986 EXP)
+   - Togekiss M Lv81 (Fairy/Flying, Dazzling Gleam; 2,835 EXP)
+   - Poriferex F Lv78 (<146 Spe, Water/Dragon; 2,507 EXP)
+   - Bogrudge M Lv82 (Grass/Ground; 2,401 EXP)
+2. Guitarist Creepie — EC Chunk (12, 40 -> 9, 40) — 2 Pokemon Double Battle ("I like spiders... and crypts... -> Ooooh, yeahhhh. That's what my song is about, baby." / "I don't like you... -> That's my new song, baby"), Turn 23348, 2-0 (0 items), +Y3,744, +133 Promethium:
+   - Galvantula M Lv81 (Lead Foe 0, <233 Spe, Bug/Electric; 1,909 EXP)
+   - Ontomb Lv78 (Lead Foe 1, <220 Spe, Magic Bounce, King's Shield, Psychic move; 2,418 EXP)
+3. Boy Scout Groce — Ginseng Rice Fields (5, 52 -> 5, 50) — 2 Pokemon Double Battle ("My scout leader says we should be out here picking 'all-natural groceries.' -> Yuck! I'd rather eat dirt!" / "Eating my veggies, what a joke"), Turn 23374, 2-0 (0 items), +Y1,872, +120 Promethium:
+   - Whiplace F Lv81 (Lead Foe 0, <233 Spe, Grass/Poison; 1,909 EXP)
+   - Swalot F Lv78 (Lead Foe 1, <167 Spe, Poison, Gunk Shot; 1,872 EXP)
+4. Lass Hannah — FES Chunk (49, 57 -> 49, 53) — 3 Pokemon Double Battle ("Let's give a big hand for our next opponent!" / "Listen to that applause!"), Turn 23390, 3-0 (0 items), +Y1,848, +228 Promethium:
+   - Upbrute M Lv78 (Lead Foe 0, <167 Spe, Ground/..., Earthquake; 2,340 EXP)
+   - Draclobba M Lv82 (Lead Foe 1, <167 Spe, Dragon/Fighting, Mold Breaker; 1,909 EXP)
+   - Dusknoir M Lv77 (Ghost, Soul Rend; 2,596 EXP)
+5. Scientist Herbert — NEC Chunk (9, 54 -> 8, 54) — 3 Pokemon Double Battle ("I'm interested in the conservation of this island's nature." / "Its beauty distracts me."), Turn 23424, 3-0 (0 items), +Y6,080, +189 Promethium:
+   - Ferrothorn M Lv80 (Lead Foe 0, Grass/Steel, Iron Head, Payback; 1,954 EXP)
+   - Till&Bill Lv78 (Lead Foe 1, Grass/Flying; 1,114 EXP)
+   - Starmie Lv76 (Water/Psychic; 1,976 EXP)
+6. Girl Scout Lilith — NEC Chunk (2, 44) — 2 Pokemon Double Battle ("Volunteering at Honeysuckle Farms is a hoot! -> I get to play 'round in the mud all day!" / "What a muck up"), Turn 23440, 2-0 (0 items), +Y1,920, +125 Promethium:
+   - Boruketel F Lv77 (Lead Foe 0, <167 Spe, Fire/...; 2,156 EXP)
+   - Doedicrush F Lv80 (Lead Foe 1, <146 Spe, Electric/Ground, Wild Charge; 2,205 EXP)
+7. Lass Rose — NEC Chunk (41, 48 -> 42, 48) — 3 Pokemon Double Battle ("I LOVE PINK POKEMON!" / "THEY'RE SO CUUUUUTE!!"), Turn 23461, 6/6 conscious (1x Revive), +Y1,944, +183 Promethium (Demeter -> Lv86):
+   - Clefable F Lv80 (Lead Foe 0, Fairy, Moonblast; 2,480 EXP)
+   - Aromatisse F Lv79 (Lead Foe 1, Fairy, Psych Up, Reflect; 1,828 EXP)
+   - Slurpuff F Lv81 (Fairy; 1,944 EXP)
+8. Engineer Dell — Central Chunk (57, 34 -> 61, 34) — 5 Pokemon Double Battle ("I'm an engineer. That means I solve problems. -> Problems like, 'how am I gonna keep Pokemon from gettin' hurt by their own attacks?'" / "Hold on a second. I think I overengineered this"), Turn 23497, 5-0 (0 faints, 1x Hyper Potion), +Y4,864, +329 Promethium:
+   - Donphan M Lv80 (Lead Foe 0, <120 Spe, Ground; 2,000 EXP)
+   - Madame M Lv77 (Lead Foe 1, <220 Spe, Normal/Flying; 2,453 EXP)
+   - Flygon F Lv79 (168..219 Spe, Ground/Dragon, Levitate, Earthquake; 2,640 EXP)
+   - Mismagius F Lv75 (>146 Spe, Ghost, Levitate, MysticalFire, PhantomForce; 1,853 EXP)
+   - Gliscor F Lv76 (147..166 Spe, Ground/Flying, Earthquake; 1,943 EXP)
