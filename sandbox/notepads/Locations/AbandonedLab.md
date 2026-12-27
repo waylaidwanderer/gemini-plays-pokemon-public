@@ -9,6 +9,8 @@
    > *MEMO TO ALL CIVILIAN PERSONNEL: MANDATORY BUDDY SYSTEM IN EFFECT. Due to the recent containment incident, all employees are now required to enter and exit the facility in pairs and remain together at all times. No exceptions. Do not leave your designated sector without a military escort. All outside Pokémon must be stored at the security checkpoint while you are on-site. Report any security concerns to your immediate supervisor. Soldiers are available to answer any questions you may have.*
 2. **Lobby Public Terminal `(13, 33)` (dated ~3 years ago — 4 pages):**
    > *Eggs from 89 & 93 hatched into a genome-complete Kecleon match (Elm's Law). Management's bio-weapon specs: **>= 6 meters long, new skeletal system, hyper-intelligence, prehensile tail, apex predator features, bullet-resistant scales**. Dr. Walters suggested breeding specimens in-house, but team stuck with pure Kecleon samples from Route 16 contractors until the sequence is finalized.*
+3. **East Wing Sticky-Note Terminal `(24, 33)` (3 pages):**
+   > *Behavioral study of Kecleon bio-weapon specimens: erratic variance between large-dragon aggression and inexplicably seeking human interaction (aide seen **PLAYING FETCH with Specimen 137**, a "3000-pound abomination" that wants to snuggle today and eat you tomorrow).*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
