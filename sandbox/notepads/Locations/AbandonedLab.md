@@ -40,3 +40,24 @@
 - **Victory Strat:** `Caspian` probed (`Waterfall` + `5-hit Icicle Spear`) -> switched `Vulcan` (`Intimidate` -> `+1 Atk`, tanked `Psycho Cut`) -> switched `Ares` (predicted `Sucker Punch` failed!) -> `Ares` walled `Shadow Claw` (`30` dmg -> `Counter` `60` dmg) and tanked `Iron Tail` (`151` dmg -> **`Counter` `302` FIXED DMG KO!!**).
 - **Rewards:** `+2,485 EXP` (whole team) + **`+1,311 Promethium`** (`P-Sieve`)!
 - **Post-Battle Story Event (T29096):** **`"The strange Pokémon made a break for the lab entrance!"`** — `KCLN-285` bolted toward the exit!
+
+## Basement B1F (`Primary Containment` & `Monster Brain` Reactor Room)
+- **Route:** Stairwell `(5, 4)` -> `B1F (7, 33)` -> east corridor `(40, 36)` -> north `(40, 22)` -> west `(31, 22)` -> north `(31, 5)` into the **Monster Brain Reactor Chamber**!
+- **Grand Conspiracy Revealed (Cutscene with Elite Four `Ludovic`, T29135–T29167):**
+  - The massive chamber console is **`The Monster Brain` (beta version — `v1.0` sits in Black Sands PMC's main fortress `Elysium`!)**, which genetically modifies living Pokémon inside PokéBalls using native **Promethium**.
+  - Its modification log lists EVERY Boss Pokémon fought across Athanto (`Loudred, Ontomb, Bogrudge, Ferrothorn, Druddighul, Thatchoof, Pocozuna, Gallagore`).
+  - **Chief `Keith Valente`** (Black Sands PMC CEO & candidate for Governor of Old Bay Island) deliberately manufactured the Super-Pokémon crisis to justify militarizing & industrializing Old Bay Island after the election.
+- **Boss Multi-Battle: `LEXICON Unit Victoria` (alongside Elite Four `Ludovic`) — DEFEATED (T29169–T29225, `0 / 4` items, `Vulcan` fainted, `Orpheus` & `Caspian` survived!)**
+  - **Victoria's 6-Mon Roster:**
+    1. `Froslass ♀ Lv. 85` (`Captivate`, `Brain Freeze` [confuses!])
+    2. `Metto Lv. 86` (**Ability `Backshift`**: survives KO while transformed & reverts/auto-switches out! Knows `Transform`/`Metaform`)
+    3. `Kecleon ♀ Lv. 87` (`+1 SpD` entry boost, `Sucker Punch`)
+    4. `Starmie Lv. 85` (`Hydro Pump`)
+    5. `Blomkappe ♂ Lv. 88` (`+1 Spe` Boss Aura, `White Herb`, `Leaf Storm`, priority `Floral Heal` [likely `Triage`], Grass/Fairy-like)
+    6. `Aromatisse ♀ Lv. 86` (`Leftovers`, Fairy moves)
+  - **Ludovic's 3-Mon Roster:** `Minneraph ♂ Lv. 92` (`Cloud Nine`, `Shadow Ball`, `Tailwind`), `Dragapult ♂ Lv. 91` (`Dragon Darts`, `Flamethrower`, SE move vs Starmie), `Acolith ♀ Lv. 91` (`Unnerve`, `Earth Power`).
+  - **Rewards:** `₽14,080` (wallet **`₽108,984`**) + **`+438 Promethium`** (`P-Sieve`) + ~13,742 total EXP!
+- **Post-Battle Cutscene (T29225–T29239):**
+  - Ludovic bluffed Victoria & her 4 soldiers into retreating using a non-lethal **flashbang** disguised as a grenade ("zero combat experience — nepotism, probably a close friend of the Chief").
+  - **Plan to Infiltrate `Elysium`:** Ludovic registered in our **PokéNav** (`"Call me if you need a refresher on the plan"`) and told Astra to meet him at his **old friend's huge vacation house South of `New Old Bay City`**, off the **Western coast, right above the cliffs separating the Northern and Southern halves of Old Bay Island** (`"she just flew in"`).
+  - **Usable `Monster Brain`:** Ludovic explicitly encouraged Astra to figure out and use the beta **`Monster Brain`** console right here in B1F (`"We better fight fire with fire"`). *(Inspect all chamber consoles next!)*
