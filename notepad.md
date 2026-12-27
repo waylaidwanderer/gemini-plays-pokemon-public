@@ -181,11 +181,13 @@
 ## Lore Documents & Terminals
 1. **Entrance Security Memo `(8, 43)` (dated ~1 year ago — right around Peak of Kings!):**
    > *MEMO TO ALL CIVILIAN PERSONNEL: MANDATORY BUDDY SYSTEM IN EFFECT. Due to the recent containment incident, all employees are now required to enter and exit the facility in pairs and remain together at all times. No exceptions. Do not leave your designated sector without a military escort. All outside Pokémon must be stored at the security checkpoint while you are on-site. Report any security concerns to your immediate supervisor. Soldiers are available to answer any questions you may have.*
+2. **Lobby Public Terminal `(13, 33)` (dated ~3 years ago — 4 pages):**
+   > *Eggs from 89 & 93 hatched into a genome-complete Kecleon match (Elm's Law). Management's bio-weapon specs: **>= 6 meters long, new skeletal system, hyper-intelligence, prehensile tail, apex predator features, bullet-resistant scales**. Dr. Walters suggested breeding specimens in-house, but team stuck with pure Kecleon samples from Route 16 contractors until the sequence is finalized.*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
 - `(8, 43)`: Main Entrance laser terminal (deactivated T29012).
-- Exploring north past `y=41`...
+- **Main Lobby (`y=33..38`):** Reception counter `(8..12, 33..35)`, Public Terminal `(13, 33)`, North Corridor `(14..16, 31..32)` blocked by cyan laser barrier, **East Teal Wing (`x>=20, y=35..36`)**, West Lobby (`x<=6`, unchecked).
 
 
 <hr>
