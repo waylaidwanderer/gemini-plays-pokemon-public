@@ -51,5 +51,6 @@
 - [Mt. Thunder](Locations/Mt_Thunder.md) — Sacred storm-peak dungeon north of Route 22 leading to Peak of Kings and Route 23 / Fort Elderflower.
 - [Apocryphal Bastion](Locations/Apocryphal_Bastion.md) — Champion Stenvard's hidden castle stronghold in deep Webbed Woods.
 - [Route 24, Victory Road, & Ironbark Plateau](Locations/Route_24_Victory_Road.md) — Northeastern coastal highway & waterfall ruins leading from Barbed Cave to the Athanto Pokémon League.
-- [Routes 27–30, New Old Bay City, Old Bay Island, & Battle Frontier](Locations/Old_Bay_Island.md) — Post-game bayshore trail south from Ironbark Lodge into Old Bay Island, New Old Bay City, Port Ginseng, and the Battle Frontier.
+- [Routes 27–30, New Old Bay City, & Old Bay Island](Locations/Old_Bay_Island.md) — Post-game bayshore trail south from Ironbark Lodge into Old Bay Island, New Old Bay City, and Port Ginseng.
+- [The Battle Frontier](Locations/Battle_Frontier.md) — Post-game Battle Frontier island between Route 30 (Mandrake City) and Route 29 (Old Bay Coast).
 - `Scratchpad/` — Active routing, battle prep, and temporary testing notes.
