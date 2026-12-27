@@ -235,7 +235,24 @@
 - **Post-Battle Cutscene (T29225–T29239):**
   - Ludovic bluffed Victoria & her 4 soldiers into retreating using a non-lethal **flashbang** disguised as a grenade ("zero combat experience — nepotism, probably a close friend of the Chief").
   - **Plan to Infiltrate `Elysium`:** Ludovic registered in our **PokéNav** (`"Call me if you need a refresher on the plan"`) and told Astra to meet him at his **old friend's huge vacation house South of `New Old Bay City`**, off the **Western coast, right above the cliffs separating the Northern and Southern halves of Old Bay Island** (`"she just flew in"`).
-  - **Usable `Monster Brain`:** Ludovic explicitly encouraged Astra to figure out and use the beta **`Monster Brain`** console right here in B1F (`"We better fight fire with fire"`). *(Inspect all chamber consoles next!)*
+  - **Usable `Monster Brain` (Pedestal `(31, 4)` interacted from south `(31, 5)` facing `Up` — Verified T29244–T29281!):**
+    - Uses **Promethium (`P`)** directly from our `P-Sieve` (do NOT sell Promethium for cash at Ranger HQ if you want stat upgrades!).
+    - **Modules:**
+      1. **`Pokémon Editor`:**
+         - **`Edit IVs`:** **`32 P` per `+1` IV point** (clamps 0..31).
+         - **`Edit EVs`:** **`0.5 P` per EV removed** (`ceil`), **`2 P` per EV added** (total `510/510`; `hold Up/Down` repeats at exact 20 EV/sec after 500ms delay, clamps cleanly at `0` and `252`!).
+         - **`Edit Level`:** `~141 P` per level around Lv. 83–84.
+         - **`Edit Nickname`:** Rename any party Pokémon.
+      2. **`Move Relearner`:** Free in-place Move Relearner for any party Pokémon.
+      3. **`Command Evolution`:** Triggers evolutions on demand.
+      4. **`Item Synthesis`:** `Eviolite (2000P)`, Evolution Stones (`500P`: Fire/Water/Leaf/Thunder/Moon/Sun/Dawn/Shiny/Dusk), all 18 Type Gems (`100P` Normal Gem, `200P` all other Type Gems).
+    - **Party Optimization Completed (T29274–T29281, spent `5,134 P` of `5,165 P`, `31 P` remaining):**
+      - `Caspian`: `6 HP / 252 Atk / 0 Def / 0 SAtk / 0 SDef / 252 Spd` EVs + **Atk IV `7 -> 24`** (`22/24/14/14/26/21` IVs)
+      - `Vulcan`: `6 HP / 252 Atk / 0 Def / 0 SAtk / 0 SDef / 252 Spd` EVs (`26/20/3/20/11/31` IVs)
+      - `Shellie`: `252 HP / 0 Atk / 104 Def / 154 SAtk / 0 SDef / 0 Spd` EVs (`12/15/20/17/16/15` IVs)
+      - `Orpheus`: `6 HP / 0 Atk / 0 Def / 252 SAtk / 0 SDef / 252 Spd` EVs (`23/31/3/21/25/26` IVs)
+      - `Electra`: `6 HP / 0 Atk / 0 Def / 252 SAtk / 0 SDef / 252 Spd` EVs (`4/28/3/13/8/6` IVs)
+      - `Ares`: `252 HP / 252 Atk / 6 Def / 0 SAtk / 0 SDef / 0 Spd` EVs (`0/23/10/23/2/5` IVs)
 
 
 <hr>
