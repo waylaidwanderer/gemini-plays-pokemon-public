@@ -187,6 +187,8 @@
    > *Behavioral study of Kecleon bio-weapon specimens: erratic variance between large-dragon aggression and inexplicably seeking human interaction (aide seen **PLAYING FETCH with Specimen 137**, a "3000-pound abomination" that wants to snuggle today and eat you tomorrow).*
 4. **Cloning Vat / Medical Lab Terminal `(41, 25)` (3 pages):**
    > *Resident Veterinarian's rant on Specimen 163: leadership demanded stomach acid capable of **liquifying steel, rubber, plastic, and kevlar vests**; 5 specimens died from internal bleeding & chemical burns after HQ fed them inorganics.*
+5. **NE Reflective Room Admin Terminal `(47, 17)` (~2 years ago — 3 pages):**
+   > *HQ pushing hard for premature field tests despite major loyalty issues ("smart enough to question complex orders"); **Specimen 216** intimidated staff member Jim by blocking the exit door for 30s. **Dr. Baxter** had ideas on loyalty/obedience.*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
