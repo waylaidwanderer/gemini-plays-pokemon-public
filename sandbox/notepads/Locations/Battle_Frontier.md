@@ -35,3 +35,13 @@
     2. Answer **`No`** to `"You know the Method?"`, **`Yes`** to `"You wanna know the Method, right?"`, and **`Yes`** (`paying **`¥10,000`**`) to `"Whaddya say?"`.
     3. He lures `Black Sands Guard (7, 32)` away with a fake dead-radio story (`"The Method"`), then leads Iris through the hidden gap between the southwest security pillar and tree **`(3, 35) -> (2, 36) -> (1, 35 -> 1, 32) -> (0, 32)`**, crossing seamlessly west onto **`The Battle Frontier` Exterior Grounds at `(102, 33)`**!
 
+## `The Battle Frontier` — Exterior Grounds (`Entered via "The Method" at (102, 33) Turn 23194`, `Saved Turn 23198`)
+- **Southeast Dome Perimeter (`(83..105, 28..36)`):**
+  - East lawn `(102, 28..33)` dead-ends on the north at tree `(103..104, 27..28)` behind the eastern glass Battle Dome (`note Battle Frontier battles do not award airborne Promethium`).
+  - **`Engineer Kieron` `(88, 32)`** (`4 Pokémon` rotating-sightline Magnemite-cluster Double Battle [`"Hey, you a Trainer? I need help getting my Magnemites unstuck!"` / `"What do you mean, they've already evolved?!"`], `DEFEATED Turn 23212` **`4-0` w/ `0` faints & `0` Bag items used**, **`+¥4,928`** — **`Electra` -> `Lv86`**):
+    1. `Magneton` `Lv78` (`Lead Foe 0`, `Electric / Steel`, non-`Sturdy`; OHKO'd Turn 1 by `Seraph` `Fiery Dance`, `1,816` EXP)
+    2. Shiny `Magneton` `Lv78` (`Lead Foe 1`, `<146 Spe`, `Electric / Steel`; `1,816` EXP)
+    3. `Magneton` `Lv78` (`Electric / Steel`, Ability: **`Sturdy`**, Move: `Zap Cannon`)
+    4. `Magnevox` `Lv77` (`<218 Spe`, `Electric / Steel`, Move: `Electro Ball`)
+
+
