@@ -23,6 +23,8 @@
    > *INCIDENT REPORT: **Specimen 271** camouflaged on ceiling during feeding, slipped into airlock, dismembered Handler, snatched Dr. [REDACTED] with its 5-meter tongue, and ingested both. Task Force Sentinel needed 4 magazines of .50 cal assault rifle ammo to terminate it. Conclusion: **"Recommend future specimen iterations focus on improving capabilities of bullet-resistant scales."***
 9. **NW Wing Quarantine Terminal `(6, 14)` (Unlocked **BASEMENT STAIRWELL** laser T29079! `"LASER SYSTEM MEMO"` — 4 pages):**
    > ***`KCLN-285`** smashed a containment door; HQ replaced airlocks with high-energy hallway laser grids on a 5-minute lockdown timer (cannot be disabled from inside). Author shudders at what would happen if **285** got loose ("nothing short of hell on earth").*
+10. **B1F Stairwell Terminal `(2, 33)` (Burned-in final note — 2 pages):**
+    > *Handler's final message during the `285` containment breach: radioed HQ for rescue and HQ **sealed everyone inside** with `285`. Half the staff dead ("scientists went first, now us handlers"); asks whoever finds it to "tell my family in Ginseng I love them."*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
