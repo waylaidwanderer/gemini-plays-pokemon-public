@@ -169,9 +169,14 @@
   - **Western `North Approach` Ridge & Upper Plateau (`Mapped Turns 20215–20248`):**
     - **`Ace Trainer Remy` `North Approach (18, 33)`** (`6 Pokémon` rotated Ace Double Battle along `x = 18` ridge, `DEFEATED Turn 20241` w/ all `6/6` Champions conscious, **`+¥7,488`** + **`+429 Promethium`**; same 6-mon roster as `Old Bay Fertilizer Co. (17, 8)`, with `Scrafty ♂ Lv79` also carrying **`Hi Jump Kick`**).
     - **Cyan `Promethium` Sparkle / Respawning Item Ball `North Approach (25, 6)`:** Scooped **`45 Promethium`** (`Turn 20248`); respawned as **Item Ball = `1x Quick Ball`** (`Collected Turn 20855`).
-    - **`Sailor Belfort` `North Approach (20, 12)`** (`2 Pokémon` daily rotating navigation-theme Double Battle facing `Right` [`"The days of using Probopass for sea navigation are over. -> Magnevox is the future!"`], `DEFEATED Turn 20710` **`2-0` w/ `0` damage & `0` Bag items used**, **`+¥3,696`** + **`+132 Promethium`**):
-      1. `Magnevox` `Lv82` (`Lead Foe 0`, `<228 Spe` Genderless loudspeaker Magneton evolution, `Electric / Steel`; OHKO'd Turn 1 by `Fiery Dance`, `2,471` EXP)
-      2. `Optoad` ♂ `Lv77` (`Lead Foe 1`, `<165 Spe` multi-eyed watchfrog Fakemon, **`Water / Psychic`** [`2x` weak to Bug `Pollen Puff`]; `1,914` EXP)
+    - **`Sailor Belfort` / `Bug Catcher Conroy` `North Approach (20, 12)`**:
+      - **`Sailor Belfort`** (`2 Pokémon` daily rotating navigation-theme Double Battle facing `Right` [`"The days of using Probopass for sea navigation are over. -> Magnevox is the future!"`], `DEFEATED Turn 20710` **`2-0` w/ `0` damage & `0` Bag items used**, **`+¥3,696`** + **`+132 Promethium`**):
+        1. `Magnevox` `Lv82` (`Lead Foe 0`, `<228 Spe` Genderless loudspeaker Magneton evolution, `Electric / Steel`; OHKO'd Turn 1 by `Fiery Dance`, `2,471` EXP)
+        2. `Optoad` ♂ `Lv77` (`Lead Foe 1`, `<165 Spe` multi-eyed watchfrog Fakemon, **`Water / Psychic`** [`2x` weak to Bug `Pollen Puff`]; `1,914` EXP)
+      - **`Bug Catcher Conroy`** (`3 Pokémon` daily rotating Mega-sprite Bug Double Battle w/ rotating sightline [`"My beefed-up bugs will bash your... ...brains... in?"` / `"That sounded bad."`], `DEFEATED Turn 22658` w/ all `6/6` Champions conscious [`2x Revive` used in battle], **`+¥1,280`** + **`+230 Promethium`**):
+        1. `Pinsir` ♂ `Lv82` (`Lead Foe 0` [right], `168..232 Spe` winged Mega-Pinsir form, `Bug / Flying`; OHKO'd from 100% HP by `Seraph` `Fiery Dance`, `2,050` EXP)
+        2. `Heracross` ♂ `Lv77` (`Lead Foe 1` [left], `147..166 Spe` Mega-Heracross form, `Bug / Fighting`, Moves: `Focus Punch`, `Close Combat`, custom recharge signature **`BigBangHorn`**; OHKO'd by `+1` `Fiery Dance`, `1,925` EXP)
+        3. `Praxe` ♂ `Lv80` (`Bug / Steel` [`2.5x` weak to Fire]; OHKO'd from 100% HP by `Fiery Dance`, `2,285` EXP)
     - **Upper Diagonal `/` Staircase `(20, 6) -> (17, 8)` (`Verified Turns 20253–20264`):** Climbs onto the upper western plateau housing:
       - **`Boy Scout Clervin` `North Approach (14, 7)`** (`2 Pokémon` Rain Double Battle standing in shallow puddle `(13..14, 6..7)`, `DEFEATED Turn 20261` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥1,872`** + **`+129 Promethium`**):
         1. `Snaptrap` ♀ `Lv78` (`Lead Foe 1`, `2x` weak to `Sludge Bomb`, Ability: `Arena Trap`; `1,727` EXP)
