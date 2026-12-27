@@ -195,6 +195,8 @@
    > *Psychoanalysis of **`KCLN-263`**: understands human speech, off-the-charts concrete reasoning, NO superego/morality, treats humans purely as functional tools to get food/alter environment. Recommended switching to trained Kecleon; planned to return to examine **284 and 285** (his dusty university briefcase sits untouched at `(32, 11)`!).*
 8. **Central Cloning Lab Quarantine Terminal `(25, 9)` (Unlocked **FIRST FLOOR** lasers T29069! Incident Report ~1 year ago — 5 pages):**
    > *INCIDENT REPORT: **Specimen 271** camouflaged on ceiling during feeding, slipped into airlock, dismembered Handler, snatched Dr. [REDACTED] with its 5-meter tongue, and ingested both. Task Force Sentinel needed 4 magazines of .50 cal assault rifle ammo to terminate it. Conclusion: **"Recommend future specimen iterations focus on improving capabilities of bullet-resistant scales."***
+9. **NW Wing Quarantine Terminal `(6, 14)` (Unlocked **BASEMENT STAIRWELL** laser T29079! `"LASER SYSTEM MEMO"` — 4 pages):**
+   > ***`KCLN-285`** smashed a containment door; HQ replaced airlocks with high-energy hallway laser grids on a 5-minute lockdown timer (cannot be disabled from inside). Author shudders at what would happen if **285** got loose ("nothing short of hell on earth").*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
