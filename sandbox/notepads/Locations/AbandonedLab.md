@@ -17,6 +17,8 @@
    > *HQ pushing hard for premature field tests despite major loyalty issues ("smart enough to question complex orders"); **Specimen 216** intimidated staff member Jim by blocking the exit door for 30s. **Dr. Baxter** had ideas on loyalty/obedience.*
 6. **NE Corner Security Terminal `(50, 4)` (password `1234`, undated — 3 pages):**
    > *Primary Containment guard log: 2 iterations/week for 2 years = **238 specimens** crammed into tiny concrete on-site cells ("too much security risk to store in PC"), fed barely once a week due to budget cuts.*
+7. **North-Central Visitor Terminal `(37, 9)` (8 pages, Johto academic psychologist):**
+   > *Psychoanalysis of **`KCLN-263`**: understands human speech, off-the-charts concrete reasoning, NO superego/morality, treats humans purely as functional tools to get food/alter environment. Recommended switching to trained Kecleon; planned to return to examine **284 and 285** (his dusty university briefcase sits untouched at `(32, 11)`!).*
 
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
