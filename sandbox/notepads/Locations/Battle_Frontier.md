@@ -27,4 +27,11 @@
     - *"Only badge-carrying personnel can get through here."*
     - *"If you've got a Battle Frontier invite, you need to sail in from Mandrake."*
     - *"If you don't got a staff badge... And you don't got an invite... -> Get away from the Battle Frontier! Not open to the public. Capische?"*
-    - **Implication:** Entering `The Battle Frontier` requires obtaining either a **`Staff Badge`** (`to enter via this Route 29 Onsite Security Staff Office (4, 27)`) or a **`Battle Frontier Invite`** (`to sail in from Mandrake City (89, 13)`).
+    - **Implication:** Entering `The Battle Frontier` requires obtaining either a **`Staff Badge`** (`to enter via this Route 29 Onsite Security Staff Office (4, 27)`), a **`Battle Frontier Invite`** (`to sail in from Mandrake City (89, 13)`), OR using **`"The Method"`** (`below!`).
+- **HIDDEN ENTRY SOLUTION — `"The Method"` (`Punk at (19, 25)`, `SOLVED Turns 23180–23194`!):**
+  - **Location:** Hidden behind big tree canopy `(18..20, 22..24)` and above small tree `(19..20, 26)` at **`Battle Frontier — Eastern Backlot (19, 25)`** (`approach via clear grass `(18, 27 -> 18, 25)` facing `Right``).
+  - **Unlock Steps (`Costs ¥10,000`):**
+    1. Speak to the Punk at `(19, 25)` (`"Y'know, that security officer? He's a total boot. -> There's a way to sneak into the Battle Frontier, past the gate. -> You could walk right in, right now... ...if ya knew the Method."`).
+    2. Answer **`No`** to `"You know the Method?"`, **`Yes`** to `"You wanna know the Method, right?"`, and **`Yes`** (`paying **`¥10,000`**`) to `"Whaddya say?"`.
+    3. He lures `Black Sands Guard (7, 32)` away with a fake dead-radio story (`"The Method"`), then leads Iris through the hidden gap between the southwest security pillar and tree **`(3, 35) -> (2, 36) -> (1, 35 -> 1, 32) -> (0, 32)`**, crossing seamlessly west onto **`The Battle Frontier` Exterior Grounds at `(102, 33)`**!
+
