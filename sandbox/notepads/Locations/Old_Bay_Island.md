@@ -777,7 +777,9 @@
   - **`MadScientist Munsch` `Ginseng Rice Fields (5, 52)`** (`2 Pokémon` rotating-sightline escargot-theme Rain Double Battle w/ 4-tile sightline to `(1, 52)` [`"Mmmmm... I may not be from Kalos, but me oh my! I love the taste of snails in my mouth."`], `DEFEATED Turn 19432` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥9,360`** + **`+121 Promethium`**):
     1. `Magcargo` ♀ `Lv81` (`Lead Foe 0`, `Fire / Rock`, Moves: `Flamethrower`, `Earth Power`; `1,747` EXP)
     2. `Mollusweet` ♀ `Lv78` (`Lead Foe 1`, `Bug / Fairy`)
-  - **`Jester Hester` `Ginseng Rice Fields (28, 51)`** (`5 Pokémon` midnight-rotated defensive-gimmick Double Battle facing `Up` across `(28, 49)`, `DEFEATED Turn 19975` w/ all `6/6` Champions conscious at battle's end, **`+¥3,840`** + **`+250 Promethium`**):
+  - **`Jester Hester` / `Sailor Bellford` `Ginseng Rice Fields (28, 51)`**:
+    - **`Sailor Bellford`** (`2 Pokémon` daily-rotated rotating-sightline Double Battle [`"I've got to get away from the ocean!"` / `"It's in there, somewhere."`], `DEFEATED Turn 23052` **`2-0` w/ `0` faints & `0` Bag items used**, **`+¥3,936`** + **`+141 Promethium`**): `Sharpedo ♂ Lv78` (`Lead Foe 0`, `Water / Dark`, Ability: **`Rough Skin`**, Moves: `Night Slash`, `Hydro Pump`; `1,794` EXP) + `Probopass ♂ Lv82` (`Lead Foe 1`, `<107 Spe`, `Rock / Steel`, Moves: custom **`Heavy Nose`**, **`Zap Cannon`**).
+    - **`Jester Hester`** (`5 Pokémon` midnight-rotated defensive-gimmick Double Battle facing `Up` across `(28, 49)`, `DEFEATED Turn 19975` w/ all `6/6` Champions conscious at battle's end, **`+¥3,840`** + **`+250 Promethium`**):
     1. `Pyukumuku` ♂ `Lv77` (`Lead Foe 0`, `Water`, Ability: **`Innards Out`**, Moves: `Soak`, `Toxic`)
     2. `Slizón` ♂ `Lv79` (`Lead Foe 1`, `Rock / Ghost` or `Poison / Ghost`, Moves: `Destiny Bond`, `Pain Split`; `902` EXP)
     3. `Lumitorto` ♀ `Lv81` (`Ability: Igloo` [blocks Physical moves; OHKO'd through `Igloo` by Special `Fiery Dance`], Move: `Protect`)
