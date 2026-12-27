@@ -27,5 +27,14 @@
 ## Map & Exploration Log
 - `(10, 48)`: Main entrance blast door (exit south).
 - `(8, 43)`: Main Entrance laser terminal (deactivated T29012).
-- **Main Lobby (`y=33..38`):** Reception counter `(8..12, 33..35)`, Public Terminal `(13, 33)`, North Corridor `(14..16, 31..32)` blocked by cyan laser barrier, **East Teal Wing (`x=20..52, y=33..37`)**, West Lobby (`x<=6`, unchecked).
-- **East Teal Wing (`x=20..52`):** Sticky-note terminal `(24, 33)` beside blocked laser `(22..23, 30..31)`, wood-floored Lounge entrance `(36..37, 30..31)`, Cloning Vat / Medical Lab `(41..48, 25..30)` (with terminal `(41, 25)` & open link east to `(50, 26)`), far-east corridor `(50..52)` continuing north past `y=20`.
+- **Main Lobby (`y=33..38`):** Reception counter `(8..12, 33..35)`, Public Terminal `(13, 33)`, North Corridor `(14..16, 31..32)` (unlocked via Central Cloning Lab terminal `(25, 9)` T29069!), **East Teal Wing (`x=20..52, y=33..37`)**, **West Wing (`x=1..5, y=18..36`)**.
+- **East Teal Wing (`x=20..52`):** Sticky-note terminal `(24, 33)` beside unlocked Exploud Room `(22..23, 30..31)`, wood-floored Lounge `(31..37, 25..31)` (friendly Kecleon `(32, 28)`), Cloning Vat / Medical Lab `(41..48, 25..30)` (terminal `(41, 25)`), NE Reflective Room `(40..47, 17..21)` (friendly Kecleon `(43, 18)`, admin terminal `(47, 17)`, west vertical laser `(39, 19..20)` unlocked), NE Corner Security Terminal `(50, 4)` (`1234`), North-Central Visitor Room `(31..37, 8..13)` (untouched university briefcase `(32, 11)`, terminal `(37, 9)`, south laser `(33..35, 14)` unlocked), Central Cloning Lab `(20..28, 8..20)` (Quarantine Terminal `(25, 9)` unlocked **FIRST FLOOR** lasers T29069!).
+- **NW Wing & Basement Stairwell:** Terminal `(6, 14)` unlocked **BASEMENT STAIRWELL** laser `(7..9, 11..12)` (T29079); stairwell at `(4..5, 4..5)`.
+
+## Boss Battle: `Boss KCLN-285 ♀ Lv. 87` — **DEFEATED (T29083–T29096, `0 / 4` items, `0` faints!)**
+- **Trigger:** Invisible ambush upon stepping into the Basement Stairwell lobby (`(6, 7)`) after disabling the Basement Stairwell laser!
+- **Boss Aura:** `+2 Atk`, `+3 Def`, `+3 SpD` (`>256 Spe` — outsped `Caspian`!). Steel-type (resisted `Icicle Spear`, STAB `Iron Tail`).
+- **Known Moves:** `Shadow Claw`, `Psycho Cut`, `Sucker Punch`, `Iron Tail` (all Physical!).
+- **Victory Strat:** `Caspian` probed (`Waterfall` + `5-hit Icicle Spear`) -> switched `Vulcan` (`Intimidate` -> `+1 Atk`, tanked `Psycho Cut`) -> switched `Ares` (predicted `Sucker Punch` failed!) -> `Ares` walled `Shadow Claw` (`30` dmg -> `Counter` `60` dmg) and tanked `Iron Tail` (`151` dmg -> **`Counter` `302` FIXED DMG KO!!**).
+- **Rewards:** `+2,485 EXP` (whole team) + **`+1,311 Promethium`** (`P-Sieve`)!
+- **Post-Battle Story Event (T29096):** **`"The strange Pokémon made a break for the lab entrance!"`** — `KCLN-285` bolted toward the exit!
