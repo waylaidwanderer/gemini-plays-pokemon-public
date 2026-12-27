@@ -1406,7 +1406,7 @@
 - **`Port Ginseng Restaurant & Inn` `(27, 16)`** (sign `(23, 16)`):
   - **Free Full Heal + Respawn/Fly Point:** Receptionist `(7, 3)` serves free oolong tea healing all 6 Pokémon to 100% HP/PP!
   - **Working PC:** `(11, 5)` inside.
-  - **Chef `(4, 3)`:** Sells **`Hot Pot`** (**Max Revive** equivalent!) for **`₽8,000`**.
+  - **Chef `(4, 3)`:** Sells **`Holy HotPot`** (**Max Revive** equivalent!) for **`₽8,000`** each (`x1 / x3 / x5 / x10` selector; bought `x5` for `₽40,000` at T28973!).
   - **Name Rater `(8, 7)`** & **Move Relearner `(11, 8)`** (free!).
 - **Open-Air Market Street (`y=24..28`, Town Sign `(35, 18)`):**
   - **Stall #1 `(32, 27)` (General Mart):** `Poké/Great/Ultra Ball`, **`Ginseng Tea` (`₽1,200`, restores 10 PP — buyable Ether!)**, `Hyper/Max Potion`, `Full Heal/Restore`, `Revive`, `Max Repel`, `Honey`, `Escape Rope`.
