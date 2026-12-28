@@ -108,3 +108,5 @@
    - Zakurade M Lv76 (Lead Foe 0 [right], 170..235 Spe, Fire/Fighting, Flare Blitz; 1,997 EXP)
    - Starmie Lv81 (Lead Foe 1 [left], 170..219 Spe, Water/Psychic, Hydro Pump; 2,106 EXP)
    - Pangshi M Lv79 (<236 Spe Jiangshi panda Fakemon, Ability: Forewarn, Soul Rend [Physical]; 1,794 EXP)
+- Respawned Item Ball West-Central Coast (25, 38): 1x Heal Powder (Turn 24166)
+- Cyan Promethium Sparkle West-Central Coast (33, 34): Scooped (Turn 24168)
