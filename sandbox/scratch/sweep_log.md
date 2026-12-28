@@ -65,3 +65,4 @@
    - Slepnolly F Lv82 (<146 Spe 3-headed sheep Fakemon, Psychic/..., 2x weak to Pollen Puff, Psycho Boost, Psychic; 2,495 EXP)
 - EC Chunk 100% Completed (including Trainer Club Clearing 37..46, 41..49 & Northern Beetle-Hunting Woods 27..63, 25..40)
 - Respawned Item Ball EC Chunk (53, 28): 1x Air Balloon (Battle Items Pocket, Turn 23670)
+- FEN Bog Lake (Froggy Pond) 100% Completed (shores & islands: Western Shore, Central Island, NW Island, South Optoad Island, SE Island, SW Shore, SE Shore, East Shore, NE Shore)
