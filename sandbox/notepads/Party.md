@@ -11,7 +11,7 @@
 - **Nature:** `Pompous` (`+Spe` — Verified Turns 357 & 444 `+2 Speed` gains!)
 - **Ability:** `Blaze` (Ups Fire moves by 50% at or below 1/3rd HP)
 - **Held Item:** `Wise Glasses` (`+10%` Special move power; equipped over `SafetyGoggles` on Turn 14658; `SafetyGoggles` stored in `Battle Items`)
-- **Stats (Lv86 `Explobra`, Verified Turn 21142 — learned `Fiery Dance` Lv71 over `Flamethrower`; skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 249/249 | 161 Atk | 173 Def | 245 SpA | 176 SpD | 233 Spe
+- **Stats (Lv87 `Explobra`, Verified Turn 23572 — learned `Fiery Dance` Lv71 over `Flamethrower`; skipped `Wring Out` Lv66, `Coil` Lv60, `Grand Finale` [150 BP / 100% Acc / 5 PP Special Fire, costs 50% Max HP & hits adjacent ally] Lv55, `Explosion` Lv49, & `Inferno` [120 BP / 50% Acc / 5 PP] Lv44):** HP 251/251 | 163 Atk | 175 Def | 248 SpA | 178 SpD | 236 Spe
 - **Current Moves (FULL 4 SLOTS — `Flamethrower` [90 BP, replaced Lv71, free at Move Relearner!], `Coil` [skipped Lv60], `Grand Finale` [skipped Lv55, relearnable free], `Flame Burst` [replaced Lv52], `Explosion` [skipped Lv49], `Inferno` [skipped Lv44, buffed to 120 BP / 50% Acc], `Poison Fang`, `Venom Drench` [skipped Lv33], `Incinerate` [also reusable `TM38`!], `SelfDestruct` [skipped Lv24], `Fire Fang` [Lv1], `Flame Wheel`, `Acid`, `Wrap`, `Ember`, `Constrict`, & `Leer` available at Move Relearner):**
   - `Fiery Dance` (Fire, Special, **80 BP** STAB, 100% Acc, 10 PP — **50% chance to raise user's Sp. Atk `+1` stage (`304 SpA` after 1 boost!) while attacking [non-ball move, bypasses `Bulletproof`]!** Learned Lv71 on Turn 13264 over `Flamethrower`!)
   - `Sludge Bomb` (Poison, Special, **90 BP** STAB, 100% Acc, 10 PP — **30% chance to Poison; hits for `270` effective BP after `Acid Spray` `-2 SpD`!** Learned Lv38 on Turn 5975 over `Poison Fang`!)
@@ -40,7 +40,7 @@
 - **Nature:** `Insane` (`+SpA, -Atk` — Verified Turn 160 Lv4 stat gains!)
 - **Ability:** `Symbiosis` (Passes its item to an ally after it uses one; `Rest` still works normally!)
 - **Held Item:** `Focus Sash` (prevents 1-hit KO from full HP; equipped over `Twisted Spoon` on Turn 15245 for Champion `Stenvard` — **permanently restored after trainer battles in Monomyth**, re-verified `Turn 20807`!)
-- **Stats (Lv86 `Serenight`, Verified Turn 21290 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 241/241 | Atk 108 | Def 158 | SpA 219 | SpD 155 | Spe 167
+- **Stats (Lv87 `Serenight`, Verified Turn 23666 — skipped `Dream Eater` Lv46 & `Powder` Lv42):** HP 244/244 | Atk 109 | Def 159 | SpA 221 | SpD 157 | Spe 169
 - **Current Moves (FULL 4 SLOTS — `Sleep Powder` [replaced Lv60], `Bug Buzz` [replaced Lv55], `Struggle Bug` [replaced Lv51], `Dream Eater` [skipped Lv46], `Powder` [skipped Lv42], `Signal Beam`, `Rage Powder` [skipped Lv35], `Moonlight` [skipped Lv31], `Confusion`, `Rest`, `Sleep Talk` [skipped Lv23], `Hypnosis` [skipped Lv22], `String Shot` & `Harden` available at Move Relearner):**
   - `Pollen Puff` (Bug, Special, **90 BP** STAB + `Silver Powder`, 100% Acc, 15 PP — **damages foes [non-sound] OR restores 50% Max HP to an ally in Doubles!** Learned Lv51 on Turn 9203 over `Struggle Bug`!)
   - `Spore` (Grass, Status, **100% Acc**, 15 PP — **100% accurate Sleep! Strict upgrade over `Sleep Powder`, enabling guaranteed `Quiver Dance` sweeps & clean wild captures!** Learned Lv60 on Turn 11059 over `Sleep Powder`!)
@@ -53,7 +53,7 @@
 - **Nature:** `Narrow-minded` (`+Def, -Atk` — Verified Turn 296 Lv7 `+2 Def` gain!)
 - **Ability:** `Chlorophyll` (Doubles Speed in sunshine — Verified Turn 1764 Summary!)
 - **Held Item:** `Twisted Spoon` (+20% Psychic-type move power; re-equipped over `Lucky Egg` on Turn 15247 for Champion `Stenvard`)
-- **Stats (Lv85 `Stalkern`, Verified Turn 21246 — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** HP 214/214 | Atk 107 | Def 129 | SpA 180 | SpD 161 | Spe 118
+- **Stats (Lv86 `Stalkern`, Leveled Up Turn 23461 [Lv85 stats Turn 21246: 214 HP | 107 Atk | 129 Def | 180 SpA | 161 SpD | 118 Spe] — skipped `Leaf Storm` Lv64, `Solar Beam` Lv52, `Petal Blizz.` Lv47, & `Sunny Day` Lv42):** Lv86 (check exact summary stats on next Party screen)
 - **Current Moves (FULL 4 SLOTS — `Leaf Storm` [skipped Lv64], `Petal Blizz.` [skipped Lv47, Physical], `Magical Leaf`, `Sunny Day` [skipped Lv42, also reusable `TM11`!], `Extrasensory`, `Natural Gift` [skipped Lv31], `Mega Drain`, `Confusion`, `Worry Seed` [skipped Lv23], `GrassWhistle`, `Razor Leaf`, `Absorb`, `Ingrain`, `Growth`, & `Bide` available at Move Relearner):**
   - `Giga Drain` (Grass, Special, **75 BP STAB**, 100% Acc, 10 PP — **restores `50%` of damage inflicted, conserving our 4-item battle budget!** Learned Lv44 on Turn 7263 over `Magical Leaf`!)
   - `Psychic` (Psychic, Special, **90 BP STAB + `Twisted Spoon`**, 100% Acc, 10 PP — 10% `-1 Sp. Def`; learned Lv36 on Turn 5559 over `Extrasensory`!)
@@ -82,7 +82,7 @@
 - **Nature:** `Uncaring` (`+Def` — Verified Turn 383 Lv5 `+2 Def` gain!)
 - **Ability:** `Unnerve` (Changed from `Quick Feet` upon evolving into `Acolith`, Verified Turn 3252! Blocks opposing Berries & pairs with `Pluck`!)
 - **Held Item:** `Sharp Beak` (+20% Flying-type move power; re-equipped Turn 5535 before Gym #4)
-- **Stats (Lv86 `Acolith`, Verified Turn 21291 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 267/267 | Atk 131 | Def 181 | SpA 170 | SpD 187 | Spe 146
+- **Stats (Lv87 `Acolith`, Verified Turn 24208 — skipped `Hurricane` Lv59, `Skull Bash` Lv53, `Defog` Lv51, & `Curse` Lv45):** HP 270/270 | Atk 132 | Def 183 | SpA 172 | SpD 189 | Spe 148
 - **Current Moves (FULL 4 SLOTS — `Rock Climb` [learned & forgotten Turn 12085], `Dig` [replaced Lv62], `Hurricane` [skipped Lv59], `Skull Bash` [skipped Lv53], `Defog` [skipped Lv51], `Chatter` [replaced Lv49], `Curse` [skipped Lv45], `Hyper Voice`, `Double Kick`, `Gastro Acid` [skipped Lv33], `Pluck`, `Mirror Move` [skipped Lv31], `Screech` [skipped Lv29], `Rock Smash`, `Mud-Slap`, `Fury Cutter`, `Peck`, `Sing`, `Sand Attack`, & `Foresight` available at Move Relearner; **`Fly`** [`unlocked via HM02 + Badge #6 on Turn 7498`], **`Rock Climb`** [`unlocked via HM08 + Badge #8 on Turn 12079`], `Dig`, & `Rock Smash` [`unlocked upon Badge #2, Turn 2672`] permanently in Party sub-menu!):**
   - `Air Slash` (Flying, Special, **75 BP** STAB + `Sharp Beak`, 95% Acc, 15 PP — **30% chance to flinch target, scaling off `124 SpA` (`135` effective BP)!** Learned Lv49 on Turn 7974 over `Chatter`!)
   - `Earth Power` (Ground, Special, **90 BP** STAB, 100% Acc, 10 PP — **135 effective BP single-target Special Ground STAB off `124 SpA` + 10% `-1 Sp. Def` [zero friendly fire in Doubles; `Dig` remains permanently unlocked in field usage]!** Learned Lv62 on Turn 11497 over `Dig`!)
