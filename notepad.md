@@ -897,7 +897,7 @@
 - [ ] Key 4: TBD
 
 ## Map & Landmarks
-- **Elysium Sewers Entry (`(9, 17)`):** Vertical green sewer canal (`x=5..7`?) flanked by stone walkways with `HM05 Rock Smash` boulders and a blue item ball on the SW walkway.
+- **Elysium Sewers Entry (`(9, 17)`):** Vertical green sewer canal (`x=6..8`, unsurfable) flanked by stone walkways (`HM05 Rock Smash` boulders); east ladder `(10, 10 -> 10, 5)` leads to upper stone bridge (`y=4..5`) connecting west ladder `(4, 5 -> 4, 10)` (leads to SW walkway **`Max Revive`** at `(4, 18)` — collected T30214!) and central north ladder `(7, 3)` up into Elysium proper.
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
