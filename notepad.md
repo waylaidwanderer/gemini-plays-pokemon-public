@@ -890,8 +890,8 @@
 - **Point of No Return:** Cannot leave Elysium until the mission is complete.
 - **Objective:** Defeat **4 `LEXICON Unit` members** for **4 lockdown override keys** -> breach central command center -> stop/expose **Chief `Keith Valente`**, shut down **`Monster Brain v1.0`** / Elysium, and resolve escaped **`KCLN-285`**.
 
-## Override Keys Progress (`0 / 4`)
-- [ ] Key 1: TBD
+## Override Keys Progress (`1 / 4`)
+- [x] Key 1 (`ElysiumKey-W`): **`LEXICON Unit Weyland` (Weyland Pequod)** in Western Compound Barrack 3 — DEFEATED T30450 alongside Ludovic (`0` items used)!
 - [ ] Key 2: TBD
 - [ ] Key 3: TBD
 - [ ] Key 4: TBD
