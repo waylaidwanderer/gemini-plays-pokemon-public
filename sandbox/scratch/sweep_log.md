@@ -96,3 +96,8 @@
    - Madame F Lv80 (Lead Foe 0 [right], <220 Spe, Normal/Flying; OHKO'd Turn 1 by Electra Thunder, 2,548 EXP)
    - Exeggutor F Lv79 (Lead Foe 1 [left], <169 Spe, Grass/Psychic; OHKO'd Turn 1 by Psyche Pollen Puff, 2,099 EXP)
 - Cyan Promethium Sparkle Old Bay Coast (60, 36): +43 Promethium (Turn 24064)
+20. Bug Punk Gwendolin — West-Central Coast (58, 18 -> 57, 18) — 4 Pokemon Double Battle ("My eyes are burning! I can't see where I'm going!" / "What happened? A battle?"), Turn 24098, 6/6 conscious (2x Revive), +Y3,936, +254 Promethium:
+   - Mayflyro F Lv79 (Lead Foe 0 [right], 170..219 Spe, Bug/Fire, Fiery Dance; 1,862 EXP)
+   - Mayflyro M Lv81 (Lead Foe 1 [left], 170..219 Spe, Bug/Fire, Fiery Dance, Quiver Dance, Fire Blast; 1,909 EXP)
+   - Mayflyro M Lv82 (170..235 Spe, Bug/Fire, Fire Blast; 1,932 EXP)
+   - Scaypalm M Lv78 (<146 Spe pepper-spray Fakemon, Bug/Fire, Fire Blast, Signal Beam; 735 EXP)
