@@ -901,6 +901,7 @@
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
+- **Working PC `(11, 9)` (Elysium Sewers Entry, interact from `(11, 10)`):** Full `PC Box Server` & `Astra's PC` right beside the entry ladder `(10, 10)` (verified T30208!).
 
 ## Bosses & Trainers
 - TBD
