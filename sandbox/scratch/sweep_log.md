@@ -70,3 +70,6 @@
 13. School Kid Ticigi — NE Peak (27, 58 -> 28, 58) — 2 Pokemon TCG Double Battle ("Pokemon battles? I only like Pokemon cards!" / "Can't we just play cards?"), Turn 23718, 6/6 conscious (1x Revive), +Y1,296, +134 Promethium:
    - Shiny Explobra M Lv79 (Lead Foe 0, 170..235 Spe, Fire/Poison, Fiery Dance, Wring Out; 2,708 EXP)
    - Whimsicott F Lv81 (Lead Foe 1, <236 Spe, Grass/Fairy, Moonblast; 1,944 EXP)
+14. Clown Type — NE Peak (20, 40) — 2 Pokemon rotating-sightline Clown Double Battle ("I wish there was such a thing as Clown-type Pokemon." / "It would resist all your unfunny attacks!"), Turn 23793, 6/6 conscious (1x Revive), +Y3,840, +120 Promethium:
+   - Balonceo F Lv80 (Lead Foe 0, 170..219 Spe, Fighting/Fairy, Mat Block, Flying Press; 2,148 EXP)
+   - Lanturn F Lv77 (Lead Foe 1, <169 Spe, Water/Electric, Hydro Pump; 1,771 EXP)
