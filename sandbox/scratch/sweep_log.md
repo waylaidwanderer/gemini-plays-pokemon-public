@@ -116,3 +116,4 @@
    - Alchetrice M Lv79 (Lead Foe 0 [right], <236 Spe, Steel/Dragon, Ability: Poison Touch, Dragon Tail, Outrage; 2,358 EXP)
    - Mayflyro M Lv81 (Lead Foe 1 [left], 170..235 Spe, Bug/Fire, Fire Blast; 1,909 EXP)
 - Respawned Item Ball NW Underground (26, 18): 1x Tiny Mushroom (Turn 24222)
+- Respawned Item Ball Rainforest Island / West-Central (21, 47): 1x Nest Ball (Turn 24230)
