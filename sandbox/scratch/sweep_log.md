@@ -51,3 +51,8 @@
 10. Jester Crabby — Central Chunk (3, 16) — 2 Pokemon Illusion Double Battle ("I can defeat you with just my two Arakrab!" / "I'm also a liar"), Turn 23572, 5/6 conscious at battle end before immediate Port Ginseng heal (1x Dolce Vita + 1x Revive; Seraph -> Lv87 [251 HP | 163 Atk | 175 Def | 248 SpA | 178 SpD | 236 Spe]), +Y3,792, +141 Promethium:
    - Zoroark F Lv80 (Lead Foe 0 disguised as Arakrab via Illusion, Dark, 1st Impress.?, Foul Play, U-turn; 2,045 EXP)
    - Arakrab F Lv79 (Lead Foe 1, <236 Spe, Bug/..., Foul Play, Crabhammer; 2,144 EXP)
+
+## Additional Items Collected & Updates
+- Central Chunk 100% Completed (including Western Valley 3..8, 0..48 up to (3, 1))
+- Healed 6/6 to 100% HP/PP at Port Ginseng Restaurant & Inn (Turn 23586) and restocked 6x Hyper Potion + 7x Revive + 3x Max Repel at Port Ginseng Market Stall #1 (Turn 23590)
+- HM05 Rock Smash drop FES Chunk (39, 47): 1x Green Shard (Turn 23600)
