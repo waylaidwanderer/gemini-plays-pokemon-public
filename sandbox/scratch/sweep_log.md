@@ -110,3 +110,5 @@
    - Pangshi M Lv79 (<236 Spe Jiangshi panda Fakemon, Ability: Forewarn, Soul Rend [Physical]; 1,794 EXP)
 - Respawned Item Ball West-Central Coast (25, 38): 1x Heal Powder (Turn 24166)
 - Cyan Promethium Sparkle West-Central Coast (33, 34): Scooped (Turn 24168)
+- Respawned Item Ball West-Central Coast (37, 45): 1x Net Ball (Turn 24170)
+- West-Central Coast main terraces (24..63, 0..54) 100% Completed (Western Airfield South Gorge Terrace 23..43, 46..63 next via Western Coast 31..33, 0)
