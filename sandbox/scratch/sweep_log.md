@@ -45,3 +45,6 @@
    - Flygon F Lv79 (168..219 Spe, Ground/Dragon, Levitate, Earthquake; 2,640 EXP)
    - Mismagius F Lv75 (>146 Spe, Ghost, Levitate, MysticalFire, PhantomForce; 1,853 EXP)
    - Gliscor F Lv76 (147..166 Spe, Ground/Flying, Earthquake; 1,943 EXP)
+9. Super Nerd Solly — Central Chunk (27, 48) — 2 Pokemon Trick Room Double Battle ("Ever been caught in the bright beam of the island's lighthouse? -> I almost went blind!" / "Blinded by your victory"), Turn 23526, 6/6 conscious (2x Revive), +Y3,160, +130 Promethium:
+   - Lanturn F Lv80 (Lead Foe 0, >120 Spe, Water/Electric, Charge, Hydro Pump; 1,840 EXP)
+   - Dyalex M Lv79 (Lead Foe 1, <120 Spe, Fairy/Psychic, Trick Room, Warp Strike; 2,031 EXP)
