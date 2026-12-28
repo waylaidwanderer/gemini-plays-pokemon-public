@@ -56,3 +56,6 @@
 - Central Chunk 100% Completed (including Western Valley 3..8, 0..48 up to (3, 1))
 - Healed 6/6 to 100% HP/PP at Port Ginseng Restaurant & Inn (Turn 23586) and restocked 6x Hyper Potion + 7x Revive + 3x Max Repel at Port Ginseng Market Stall #1 (Turn 23590)
 - HM05 Rock Smash drop FES Chunk (39, 47): 1x Green Shard (Turn 23600)
+11. Channeler Chaunce — EC Chunk (33, 47 -> 33, 48) — 2 Pokemon Balatro Double Battle ("Think I could play poker with tarot cards?" / "My deck! It's burning up!"), Turn 23626, +Y4,536, +158 Promethium:
+   - Chandelure F Lv79 (Lead Foe 0, <167 Spe, Ghost/Fire, Shadow Ball, Overheat; 2,370 EXP)
+   - Chandelure F Lv81 (Lead Foe 1, <167 Spe, Ghost/Fire, Fire/Ghost move; 2,430 EXP)
