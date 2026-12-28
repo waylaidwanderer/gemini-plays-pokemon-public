@@ -18,6 +18,10 @@
 - **SE Perimeter Lane (`x=36..45, y=18..39`):** Two patrolling Black Sands Mercenaries pace vertically along `x=37` and `x=41` (`x=39..40` lane is safe between them); **`Max Potion`** at `(41, 39)` in the SE canyon dead-end alcove (collected T30226!). Closed corrugated metal barracks on west side (`x=28..35, y=21..28`).
 - **Central Tower South Gate (`(24..25, 33)`):** Guarded by two stationary Black Sands soldiers; stepping onto `x=27, y=34` triggers `"Looks like this part of the base is on alert. Better start elsewhere for now."` and pushes Astra back to `(28, 34)` (locked until clearing other sectors/keys!). Red item ball spotted on west side of tower (~`(22, 29)`).
 - **North Main Gate (`(16, 7..8)`):** DO NOT STEP ONTO `(16, 7)`! Stepping north through the cleared North Gate triggers a "desert mission / reset to before accepting mission" prompt (declined cleanly with `B`, T30288). Keep exploring **WEST** of `x=16`!
+- **Western Compound (`x=0..20, y=17..39`, entered via barbed-wire gate `(7..10, 16..17)`):** Houses numbered Black Sands bunkers:
+  - **Bunker `1` (`(17, 23)`):** Wide open and unguarded!
+  - **Bunker `2` (`(2, 23)`):** Currently blocked by 2 Black Sands guards at `(2, 24)` and `(3, 24)`.
+  - **Bunker `3` (`(17, 35)`):** Currently blocked by a drill formation of 5 guards (`(14, 37)` & `(16, 36..39)`).
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
