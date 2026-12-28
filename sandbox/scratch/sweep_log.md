@@ -95,3 +95,4 @@
 19. Bird Punk Heitz — Old Bay Coast (53, 38 -> 53, 35) — 2 Pokemon rotating-sightline Double Battle ("Out of the way! I'm trying to get to a vantage point." / "You're blocking my view!"), Turn 24060, 2-0 (0 faints, 0 damage, 0 items), +Y3,160, +139 Promethium:
    - Madame F Lv80 (Lead Foe 0 [right], <220 Spe, Normal/Flying; OHKO'd Turn 1 by Electra Thunder, 2,548 EXP)
    - Exeggutor F Lv79 (Lead Foe 1 [left], <169 Spe, Grass/Psychic; OHKO'd Turn 1 by Psyche Pollen Puff, 2,099 EXP)
+- Cyan Promethium Sparkle Old Bay Coast (60, 36): +43 Promethium (Turn 24064)
