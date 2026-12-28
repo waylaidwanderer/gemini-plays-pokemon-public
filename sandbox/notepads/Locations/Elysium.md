@@ -21,6 +21,7 @@
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
 - **Working PC `(11, 9)` (Elysium Sewers Entry, interact from `(11, 10)`):** Full `PC Box Server` & `Astra's PC` right beside the entry ladder `(10, 10)` (verified T30208!).
+- **Elysium Commissary `(32, 12)` (North perimeter, interact from `(32, 13)`):** Full late-game Poké Mart (`PokéBall`, `Great Ball`, `Ultra Ball`, `Hyper Potion`, `Max Potion`, `Revive`, `Full Heal`, `Full Restore`, `Escape Rope`, `Max Repel`; verified T30240–T30241!).
 
 ## Bosses & Trainers
 - TBD
