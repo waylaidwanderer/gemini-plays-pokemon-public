@@ -84,3 +84,9 @@
 17. Youngster Spiff — NW Chunk (17, 34 -> 17, 35) — 2 Pokemon rotating-sightline Fakemon-names Double Battle ("I'm making up Pokemon names! -> Firelor! Evilman! Treeraffe!" / "Battloser...?"), Turn 23953, 2-0 (0 faints, 0 items), +Y1,312, +108 Promethium:
    - Clefable F Lv82 (Lead Foe 0, <169 Spe, Fairy, Moonblast; 2,542 EXP)
    - Kokunai F Lv78 (Lead Foe 1, <220 Spe, Water/Steel or Water/...; 579 EXP)
+18. Fisherman Lewie — NW Chunk (29, 47 -> 27, 47) — 4 Pokemon rotating-sightline levitating-ghost "sky fishing" Double Battle ("Let's go sky fishing!" / "The ghosts are biting tonight!"), Turn 23999, 4/6 conscious before immediate Pokemon Center full heal (2x Revive), +Y2,592, +197 Promethium:
+   - Ectokite M Lv80 (Lead Foe 0, <220 Spe, Ghost/Flying, Cloud Nine; 1,280 EXP)
+   - Wispwing M Lv77 (Lead Foe 1, >146 Spe, Ghost/Flying, Hurricane, Defog; 605 EXP)
+   - Misdreavus M Lv81 (>146 Spe, Ghost, holds Eviolite, Power Gem, Shadow Ball; 1,006 EXP)
+   - Burincod M Lv79 (<146 Spe, Fire/Ghost, Levitate, Scald, Burn Up; 632 EXP)
+- NW Chunk Western Canyon (38, 13 -> 18, 16 -> 14, 25 -> 12, 38 -> 33, 47) 100% Completed
