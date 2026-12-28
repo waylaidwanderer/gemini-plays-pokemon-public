@@ -112,3 +112,6 @@
 - Cyan Promethium Sparkle West-Central Coast (33, 34): Scooped (Turn 24168)
 - Respawned Item Ball West-Central Coast (37, 45): 1x Net Ball (Turn 24170)
 - West-Central Coast main terraces (24..63, 0..54) 100% Completed (Western Airfield South Gorge Terrace 23..43, 46..63 next via Western Coast 31..33, 0)
+22. Bug Catcher Timard — NW Chunk (43, 26) — 2 Pokemon Double Battle ("I caught a big bug. Like, a REALLY big bug." / "...It might be a bird."), Turn 24208, 2-0 (0 faints, 0 items; Athena -> Lv87 [270 HP | 132 Atk | 183 Def | 172 SpA | 189 SpD | 148 Spe]), +Y1,296, +148 Promethium:
+   - Alchetrice M Lv79 (Lead Foe 0 [right], <236 Spe, Steel/Dragon, Ability: Poison Touch, Dragon Tail, Outrage; 2,358 EXP)
+   - Mayflyro M Lv81 (Lead Foe 1 [left], 170..235 Spe, Bug/Fire, Fire Blast; 1,909 EXP)
