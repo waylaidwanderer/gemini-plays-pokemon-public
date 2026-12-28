@@ -77,3 +77,7 @@
    - Albongo F Lv82 (Lead Foe 0, >169 Spe, Normal/..., Double-Edge, Take Down; 2,260 EXP)
    - Psudust F Lv78 (Lead Foe 1, <236 Spe, Bug/Fairy, Bug Buzz, Moonblast; 1,805 EXP)
    - Zakurade M Lv77 (<236 Spe, Dragon/Fighting or Water/Fighting, Hurricane/Air Slash?, Flying Press; 2,024 EXP)
+16. MadScientist Donnie — NW Chunk (13, 22 -> 13, 24) — 3 Pokemon rotating-sightline Eelektross Double Battle ("It's time. Release the eels." / "No... no!!"), Turn 23925, 6/6 conscious (1x Hyper Potion + 1x Heal Powder + 2x Revive), +Y9,360, +189 Promethium:
+   - Eelektross F Lv81 (Lead Foe 0, <146 Spe, Electric, Levitate, Wild Charge, Zap Cannon?, Thrash; 2,430 EXP)
+   - Eelektross M Lv79 (Lead Foe 1, <146 Spe, Electric, Levitate, Wild Charge, Zap Cannon?; 2,370 EXP)
+   - Eelektross M Lv78 (<146 Spe, Electric, Levitate, Wild Charge; 2,340 EXP)
