@@ -910,8 +910,10 @@
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
+  - **One-shot Sewer Heal + Surface Return from `(7, 1)` (verified T30380):** `["Down"]*8 + ["Right"]*3 + ["Down"]*17 + ["Right", "A", "sleep 1000", "A", "sleep 7500", "B", "sleep 400"] + ["Up"]*20 + ["Left"]*3 + ["Up"]*8 + ["sleep 600", "Left", "Left", "Left", "Left"]` (uses `sleep 7500` so the heal jingle + text finishes completely before `B`; exits cleanly to surface `(41, 12)` in ~36s!).
+  - **Unobstructed Surface Highway `(41, 12)` <-> Western Compound `(13, 20)`:** From `(41, 12)`: `Down x7 -> (41, 19)`, `Left x9 -> (32, 19)`, `Up x6 -> (32, 13)`, `Left x4 -> (28, 13)`, `Up x2 -> (28, 11)`, `Left x2 -> (26, 11)`, `Up -> (26, 10)`, `Left x18 -> (8, 10)`, `Down, Left -> (7, 11)`, `Down x9 -> (7, 20)`, `Right x6 -> (13, 20)`.
 - **Working PC `(11, 9)` (Elysium Sewers Entry, interact from `(11, 10)`):** Full `PC Box Server` & `Astra's PC` right beside the entry ladder `(10, 10)` (verified T30208!).
-- **Elysium Commissary `(32, 12)` (North perimeter, interact from `(32, 13)`):** Full late-game Poké Mart (`PokéBall`, `Great Ball`, `Ultra Ball`, `Hyper Potion`, `Max Potion`, `Revive`, `Full Heal`, `Full Restore`, `Escape Rope`, `Max Repel`; verified T30240–T30241!).
+- **Elysium Commissary `(32, 12)` (North perimeter, interact from `(32, 13)`):** Full late-game Poké Mart (`PokéBall`, `Great Ball`, `Ultra Ball`, `Hyper Potion`, `Max Potion`, `Revive`, `Full Heal`, `Full Restore`, `Escape Rope`, `Max Repel`; verified T30240–T30241! Always exit Mart with `B` + `1000ms` sleeps so `Buy` doesn't re-open.).
 
 ## Bosses & Trainers
 - **North Gate `Mercenary Guard & Mercenary Guard` (`(15, 8)` & `(17, 8)`, 6v6 Double Battle — DEFEATED T30271, `0` items used!):** `Forretress ♂ Lv. 83`, `Skarmory ♀ Lv. 81`, `Vinccino ♂ Lv. 81` (weak to Water -> Ground/Rock-type!), `Boruketel ♀ Lv. 82` (weak to Water), `Cubizorm ♂ Lv. 82` (resists Fire, weak to Water, knows `Head Smash` -> Rock/Dragon or Rock), `Magnevox Lv. 82` (Electric/Steel, Sturdy?, knows `Lock-On`). Payout: **`+₽5,248`**, **`+431 Promethium`**. Both guards fled, opening the **North Gate `(16, 8)`**! (`Electra` grew to **Lv. 85**, 268 Spe!)
