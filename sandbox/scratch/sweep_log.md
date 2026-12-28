@@ -104,3 +104,7 @@
 - Respawned Apricorn Tree Old Bay Coast (51, 59): 1x Blk. Apricorn (Turn 24112)
 - Old Bay Coast 100% Completed (Northern Headland, Route 29 Bridge east entrance, Southwest HM01 Cut Wildflower Pocket, Eastern Coastal Highway, & Southern Elevated Plateau)
 - Respawned Item Ball West-Central Coast (42, 8): 1x Iron (Medicine Pocket, Turn 24116)
+21. Psychic Uri — West-Central Coast (36, 15 -> 37, 15) — 3 Pokemon rotating-sightline Double Battle ("I've already seen the end of this battle. -> Spoiler alert: You lose" / "My crystal ball must be low on batteries."), Turn 24150, 5/6 conscious (1x Hyper Potion + 3x Revive), +Y5,688, +211 Promethium:
+   - Zakurade M Lv76 (Lead Foe 0 [right], 170..235 Spe, Fire/Fighting, Flare Blitz; 1,997 EXP)
+   - Starmie Lv81 (Lead Foe 1 [left], 170..219 Spe, Water/Psychic, Hydro Pump; 2,106 EXP)
+   - Pangshi M Lv79 (<236 Spe Jiangshi panda Fakemon, Ability: Forewarn, Soul Rend [Physical]; 1,794 EXP)
