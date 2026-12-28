@@ -48,3 +48,6 @@
 9. Super Nerd Solly — Central Chunk (27, 48) — 2 Pokemon Trick Room Double Battle ("Ever been caught in the bright beam of the island's lighthouse? -> I almost went blind!" / "Blinded by your victory"), Turn 23526, 6/6 conscious (2x Revive), +Y3,160, +130 Promethium:
    - Lanturn F Lv80 (Lead Foe 0, >120 Spe, Water/Electric, Charge, Hydro Pump; 1,840 EXP)
    - Dyalex M Lv79 (Lead Foe 1, <120 Spe, Fairy/Psychic, Trick Room, Warp Strike; 2,031 EXP)
+10. Jester Crabby — Central Chunk (3, 16) — 2 Pokemon Illusion Double Battle ("I can defeat you with just my two Arakrab!" / "I'm also a liar"), Turn 23572, 5/6 conscious at battle end before immediate Port Ginseng heal (1x Dolce Vita + 1x Revive; Seraph -> Lv87 [251 HP | 163 Atk | 175 Def | 248 SpA | 178 SpD | 236 Spe]), +Y3,792, +141 Promethium:
+   - Zoroark F Lv80 (Lead Foe 0 disguised as Arakrab via Illusion, Dark, 1st Impress.?, Foul Play, U-turn; 2,045 EXP)
+   - Arakrab F Lv79 (Lead Foe 1, <236 Spe, Bug/..., Foul Play, Crabhammer; 2,144 EXP)
