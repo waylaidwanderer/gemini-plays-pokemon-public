@@ -59,3 +59,7 @@
 11. Channeler Chaunce — EC Chunk (33, 47 -> 33, 48) — 2 Pokemon Balatro Double Battle ("Think I could play poker with tarot cards?" / "My deck! It's burning up!"), Turn 23626, +Y4,536, +158 Promethium:
    - Chandelure F Lv79 (Lead Foe 0, <167 Spe, Ghost/Fire, Shadow Ball, Overheat; 2,370 EXP)
    - Chandelure F Lv81 (Lead Foe 1, <167 Spe, Ghost/Fire, Fire/Ghost move; 2,430 EXP)
+12. School Kid Christopher — EC Chunk (45, 31 -> 45, 29) — 3 Pokemon Double Battle ("Mom says I have a guardian angel, but I don't see any Minneraph around." / "Is she lying?"), Turn 23666, 6/6 conscious (2x Revive; Psyche -> Lv87 [244 HP | 109 Atk | 159 Def | 221 SpA | 157 SpD | 169 Spe]), +Y1,312, +223 Promethium:
+   - Hyaligao Lv81 (Lead Foe 0, <167 Spe, Rock/..., Stone Edge; 2,395 EXP)
+   - Togekiss M Lv78 (Lead Foe 1, <220 Spe, Fairy/Flying; 2,730 EXP)
+   - Slepnolly F Lv82 (<146 Spe 3-headed sheep Fakemon, Psychic/..., 2x weak to Pollen Puff, Psycho Boost, Psychic; 2,495 EXP)
