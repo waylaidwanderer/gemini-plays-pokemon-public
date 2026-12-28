@@ -20,8 +20,8 @@
 - **North Main Gate (`(16, 7..8)`):** DO NOT STEP ONTO `(16, 7)`! Stepping north through the cleared North Gate triggers a "desert mission / reset to before accepting mission" prompt (declined cleanly with `B`, T30288). Keep exploring **WEST** of `x=16`!
 - **Western Compound (`x=0..20, y=17..39`, entered via barbed-wire gate `(7..10, 16..17)`):** Houses numbered Black Sands bunkers:
   - **Bunker `1` (`(17, 23)` — CLEARED T30323!):** 2-mon Double Battle soldiers (`Kodowhirl ♂ Lv. 85` + `Magnezone Lv. 84`, `Vulcan -> Lv. 85`; `Metang Lv. 85` + `Boombanite Lv. 84`, `+₽5,440`, `+136 P`). Talking to the 3rd operative at `(10, 2)` made him flee to **Barrack 2**!
-  - **Bunker `2` (`(2, 23)`):** Next target after clearing Bunker 1!
-  - **Bunker `3` (`(17, 35)`):** Currently blocked by a drill formation of 5 guards (`(14, 37)` & `(16, 36..39)`).
+  - **Bunker `2` (`(2, 23)` — CLEARED T30348!):** 2 soldiers cleared (`Explobra ♂ Lv. 83`, `Khobisst ♂ Lv. 83` [Bug-type, weak to Fire!], `Hadjinn ♂ Lv. 84` [Ground/Fighting, `+₽5,376`, `+214 P`]; and `Growlithe x2 Lv. 85`, `Sharpion ♀ Lv. 82`, `Chupalibre ♂ Lv. 83`, `+₽5,312`, `+234 P`). Corner operative `(19, 2)` was the same guy from Bunker 1 — panicked (`"I don't even know what they're hiding in barrack three!"`) and fled!
+  - **Bunker `3` (`(17, 35)`):** Next target after healing at Ludovic!
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
