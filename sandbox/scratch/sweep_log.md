@@ -66,3 +66,7 @@
 - EC Chunk 100% Completed (including Trainer Club Clearing 37..46, 41..49 & Northern Beetle-Hunting Woods 27..63, 25..40)
 - Respawned Item Ball EC Chunk (53, 28): 1x Air Balloon (Battle Items Pocket, Turn 23670)
 - FEN Bog Lake (Froggy Pond) 100% Completed (shores & islands: Western Shore, Central Island, NW Island, South Optoad Island, SE Island, SW Shore, SE Shore, East Shore, NE Shore)
+
+13. School Kid Ticigi — NE Peak (27, 58 -> 28, 58) — 2 Pokemon TCG Double Battle ("Pokemon battles? I only like Pokemon cards!" / "Can't we just play cards?"), Turn 23718, 6/6 conscious (1x Revive), +Y1,296, +134 Promethium:
+   - Shiny Explobra M Lv79 (Lead Foe 0, 170..235 Spe, Fire/Poison, Fiery Dance, Wring Out; 2,708 EXP)
+   - Whimsicott F Lv81 (Lead Foe 1, <236 Spe, Grass/Fairy, Moonblast; 1,944 EXP)
