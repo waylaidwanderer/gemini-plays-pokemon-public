@@ -81,3 +81,6 @@
    - Eelektross F Lv81 (Lead Foe 0, <146 Spe, Electric, Levitate, Wild Charge, Zap Cannon?, Thrash; 2,430 EXP)
    - Eelektross M Lv79 (Lead Foe 1, <146 Spe, Electric, Levitate, Wild Charge, Zap Cannon?; 2,370 EXP)
    - Eelektross M Lv78 (<146 Spe, Electric, Levitate, Wild Charge; 2,340 EXP)
+17. Youngster Spiff — NW Chunk (17, 34 -> 17, 35) — 2 Pokemon rotating-sightline Fakemon-names Double Battle ("I'm making up Pokemon names! -> Firelor! Evilman! Treeraffe!" / "Battloser...?"), Turn 23953, 2-0 (0 faints, 0 items), +Y1,312, +108 Promethium:
+   - Clefable F Lv82 (Lead Foe 0, <169 Spe, Fairy, Moonblast; 2,542 EXP)
+   - Kokunai F Lv78 (Lead Foe 1, <220 Spe, Water/Steel or Water/...; 579 EXP)
