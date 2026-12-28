@@ -128,3 +128,4 @@
 - Respawned Item Ball Rainforest Island / West-Central (37, 32): 1x Carbos (Medicine Pocket, Turn 24328)
 - Rainforest Island (West-Central 19..43, 26..50) 100% Completed (including Black Sands PMC Air-Defense Checkpoint 33..34, 26 still sealed)
 - Respawned Item Ball NW Chunk (58, 53): 1x Paralyze Heal (Medicine Pocket, Turn 24339)
+- West-Central isolated HM04 Strength Eastern Valley (53..60, 0..36) 100% Completed (respawned item ball spotted at 53, 22; daily-rotated trainer at 56, 34 bypassed)
