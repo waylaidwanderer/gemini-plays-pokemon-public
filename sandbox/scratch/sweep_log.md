@@ -90,3 +90,5 @@
    - Misdreavus M Lv81 (>146 Spe, Ghost, holds Eviolite, Power Gem, Shadow Ball; 1,006 EXP)
    - Burincod M Lv79 (<146 Spe, Fire/Ghost, Levitate, Scald, Burn Up; 632 EXP)
 - NW Chunk Western Canyon (38, 13 -> 18, 16 -> 14, 25 -> 12, 38 -> 33, 47) 100% Completed
+
+- Respawned Item Ball North Approach (10, 8): 1x Psychic Seed (Battle Items Pocket, Turn 24018)
