@@ -101,3 +101,5 @@
    - Mayflyro M Lv81 (Lead Foe 1 [left], 170..219 Spe, Bug/Fire, Fiery Dance, Quiver Dance, Fire Blast; 1,909 EXP)
    - Mayflyro M Lv82 (170..235 Spe, Bug/Fire, Fire Blast; 1,932 EXP)
    - Scaypalm M Lv78 (<146 Spe pepper-spray Fakemon, Bug/Fire, Fire Blast, Signal Beam; 735 EXP)
+- Respawned Apricorn Tree Old Bay Coast (51, 59): 1x Blk. Apricorn (Turn 24112)
+- Old Bay Coast 100% Completed (Northern Headland, Route 29 Bridge east entrance, Southwest HM01 Cut Wildflower Pocket, Eastern Coastal Highway, & Southern Elevated Plateau)
