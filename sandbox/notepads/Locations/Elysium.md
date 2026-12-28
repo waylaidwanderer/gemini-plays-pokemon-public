@@ -13,7 +13,8 @@
 - [ ] Key 4: TBD
 
 ## Map & Landmarks
-- **Elysium Sewers Entry (`(9, 17)`):** Vertical green sewer canal (`x=6..8`, unsurfable) flanked by stone walkways (`HM05 Rock Smash` boulders); east ladder `(10, 10 -> 10, 5)` leads to upper stone bridge (`y=4..5`) connecting west ladder `(4, 5 -> 4, 10)` (leads to SW walkway **`Max Revive`** at `(4, 18)` — collected T30214!) and central north ladder `(7, 3)` up into Elysium proper.
+- **Elysium Sewers Entry (`(9, 17)`):** Vertical green sewer canal (`x=6..8`, unsurfable) flanked by stone walkways (`HM05 Rock Smash` boulders break with 1 `A` press without prompt!); east ladder `(10, 10 -> 10, 5)` leads to upper stone bridge (`y=4..5`) connecting west ladder `(4, 5 -> 4, 10)` (leads to SW walkway **`Max Revive`** at `(4, 18)` — collected T30214!) and central north ladder `(7, 3)` up into Elysium surface! *(Note: ladders take ~1.7–2 directional presses per tile.)*
+- **Elysium Surface — NE Manhole Yard (`(44, 11)`):** Emerge onto a raised concrete manhole bunker `(42..46, 10..12)`; step **Left** off the west ramp `(42, 11) -> (41, 11)` to reach the yard floor (south edge of bunker is blocked). Barbed-wire enclosure (`x=36..48, y=7..16`) with south exit gap around `x=39..41`, patrolling Black Sands guard visible outside east fence (`x=49`).
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
