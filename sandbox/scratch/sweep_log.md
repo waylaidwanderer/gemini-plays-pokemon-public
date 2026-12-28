@@ -117,3 +117,11 @@
    - Mayflyro M Lv81 (Lead Foe 1 [left], 170..235 Spe, Bug/Fire, Fire Blast; 1,909 EXP)
 - Respawned Item Ball NW Underground (26, 18): 1x Tiny Mushroom (Turn 24222)
 - Respawned Item Ball Rainforest Island / West-Central (21, 47): 1x Nest Ball (Turn 24230)
+
+23. Guitarist Gillie — Rainforest Island / West-Central (32, 32 -> 31, 32) — 6 Pokemon Double Battle ("I'm so tired of boring battles. Show me something new!" / "...Eh."), Turn 24316, 6/6 conscious (1x X Defend + 2x Revive), +Y3,696, +407 Promethium:
+   - Keratinger F Lv76 (Lead Foe 0 [right], 108..147 Spe, Normal/..., Giga Impact; 1,791 EXP)
+   - Acolith M Lv79 (Lead Foe 1 [left], <169 Spe, Flying/Ground, Ability: Unnerve; 1,918 EXP)
+   - Laikosmo F Lv79 (<236 Spe, Fairy, Moonblast; 2,178 EXP)
+   - Hirameken F Lv75 (>148 Spe, Water/..., Hydro Pump; 1,864 EXP)
+   - Khobisst M Lv77 (<148 Spe, Ground/Bug, Body Slam, Bug Buzz; 2,145 EXP)
+   - Shiny Cubizorm F Lv80 (<220 Spe & >107 Spe, Bug/Rock, DiamondStorm, Head Smash, Power Gem; 2,034 EXP)
