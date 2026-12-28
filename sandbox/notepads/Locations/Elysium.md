@@ -21,7 +21,8 @@
 - **Western Compound (`x=0..20, y=17..39`, entered via barbed-wire gate `(7..10, 16..17)`):** Houses numbered Black Sands bunkers:
   - **Bunker `1` (`(17, 23)` — CLEARED T30323!):** 2-mon Double Battle soldiers (`Kodowhirl ♂ Lv. 85` + `Magnezone Lv. 84`, `Vulcan -> Lv. 85`; `Metang Lv. 85` + `Boombanite Lv. 84`, `+₽5,440`, `+136 P`). Talking to the 3rd operative at `(10, 2)` made him flee to **Barrack 2**!
   - **Bunker `2` (`(2, 23)` — CLEARED T30348!):** 2 soldiers cleared (`Explobra ♂ Lv. 83`, `Khobisst ♂ Lv. 83` [Bug-type, weak to Fire!], `Hadjinn ♂ Lv. 84` [Ground/Fighting, `+₽5,376`, `+214 P`]; and `Growlithe x2 Lv. 85`, `Sharpion ♀ Lv. 82`, `Chupalibre ♂ Lv. 83`, `+₽5,312`, `+234 P`). Corner operative `(19, 2)` was the same guy from Bunker 1 — panicked (`"I don't even know what they're hiding in barrack three!"`) and fled!
-  - **Bunker `3` (`(17, 35)`):** Next target after healing at Ludovic!
+  - **Bunker `3` (`(17, 35)` — DOOR UNLOCKED T30378!):** Defeated the panicked Barrack 1/2 operative guarding the door (`Slizón ♂/♀ Lv. 84`, `Flygon ♀ x2 Lv. 80`, `+₽5,120`, `+231 P`; `Caspian -> Lv. 86` [300 Spe!], `Orpheus -> Lv. 86`!). He vanished saying `"You'll just have to see for yourself..."` — healing at Ludovic first before entering!
+- **Cleared SE Patrol:** Defeated patrolling `Mercenary Soldier` at `(37, 19)` (`Fumonster ♂ Lv. 85`, `Needeless ♂ x2 Lv. 83`, `+₽5,312`, `+198 P`, T30358) — heal route to Sewer Manhole is now completely clear!
 
 ## Healing / PC Stations Inside Elysium
 - **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
