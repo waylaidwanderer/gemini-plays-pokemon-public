@@ -115,3 +115,4 @@
 22. Bug Catcher Timard — NW Chunk (43, 26) — 2 Pokemon Double Battle ("I caught a big bug. Like, a REALLY big bug." / "...It might be a bird."), Turn 24208, 2-0 (0 faints, 0 items; Athena -> Lv87 [270 HP | 132 Atk | 183 Def | 172 SpA | 189 SpD | 148 Spe]), +Y1,296, +148 Promethium:
    - Alchetrice M Lv79 (Lead Foe 0 [right], <236 Spe, Steel/Dragon, Ability: Poison Touch, Dragon Tail, Outrage; 2,358 EXP)
    - Mayflyro M Lv81 (Lead Foe 1 [left], 170..235 Spe, Bug/Fire, Fire Blast; 1,909 EXP)
+- Respawned Item Ball NW Underground (26, 18): 1x Tiny Mushroom (Turn 24222)
