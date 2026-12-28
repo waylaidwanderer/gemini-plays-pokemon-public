@@ -908,7 +908,7 @@
 - **Elysium Commissary `(32, 12)` (North perimeter, interact from `(32, 13)`):** Full late-game Poké Mart (`PokéBall`, `Great Ball`, `Ultra Ball`, `Hyper Potion`, `Max Potion`, `Revive`, `Full Heal`, `Full Restore`, `Escape Rope`, `Max Repel`; verified T30240–T30241!).
 
 ## Bosses & Trainers
-- TBD
+- **North Gate `Mercenary Guard & Mercenary Guard` (`(15, 8)` & `(17, 8)`, 6v6 Double Battle — DEFEATED T30271, `0` items used!):** `Forretress ♂ Lv. 83`, `Skarmory ♀ Lv. 81`, `Vinccino ♂ Lv. 81` (weak to Water -> Ground/Rock-type!), `Boruketel ♀ Lv. 82` (weak to Water), `Cubizorm ♂ Lv. 82` (resists Fire, weak to Water, knows `Head Smash` -> Rock/Dragon or Rock), `Magnevox Lv. 82` (Electric/Steel, Sturdy?, knows `Lock-On`). Payout: **`+₽5,248`**, **`+431 Promethium`**. Both guards fled, opening the **North Gate `(16, 8)`**! (`Electra` grew to **Lv. 85**, 268 Spe!)
 
 
 <hr>
