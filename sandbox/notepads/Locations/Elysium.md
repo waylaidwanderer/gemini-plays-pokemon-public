@@ -16,7 +16,7 @@
 - **Elysium Sewers Entry (`(9, 17)`):** Vertical green sewer canal (`x=5..7`?) flanked by stone walkways with `HM05 Rock Smash` boulders and a blue item ball on the SW walkway.
 
 ## Healing / PC Stations Inside Elysium
-- TBD (check if Ludovic heals or if Elysium has beds/healing machines/PC!).
+- **Ludovic `(11, 17)` (Elysium Sewers Entry):** Free full-party heal (`"Here, let me patch you up." -> "Good luck out there, boss."`, verified T30202–T30203!).
 
 ## Bosses & Trainers
 - TBD
