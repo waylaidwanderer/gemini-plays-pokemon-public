@@ -73,3 +73,7 @@
 14. Clown Type — NE Peak (20, 40) — 2 Pokemon rotating-sightline Clown Double Battle ("I wish there was such a thing as Clown-type Pokemon." / "It would resist all your unfunny attacks!"), Turn 23793, 6/6 conscious (1x Revive), +Y3,840, +120 Promethium:
    - Balonceo F Lv80 (Lead Foe 0, 170..219 Spe, Fighting/Fairy, Mat Block, Flying Press; 2,148 EXP)
    - Lanturn F Lv77 (Lead Foe 1, <169 Spe, Water/Electric, Hydro Pump; 1,771 EXP)
+15. Veteran Franco — Frozen Forest (32, 11 -> 32, 12) — 3 Pokemon rotating-sightline Double Battle ("You! You're strong! Battle!" / "Me! I'm weak! Lose"), Turn 23842, 6/6 conscious (2x Revive), +Y6,160, +214 Promethium:
+   - Albongo F Lv82 (Lead Foe 0, >169 Spe, Normal/..., Double-Edge, Take Down; 2,260 EXP)
+   - Psudust F Lv78 (Lead Foe 1, <236 Spe, Bug/Fairy, Bug Buzz, Moonblast; 1,805 EXP)
+   - Zakurade M Lv77 (<236 Spe, Dragon/Fighting or Water/Fighting, Hurricane/Air Slash?, Flying Press; 2,024 EXP)
