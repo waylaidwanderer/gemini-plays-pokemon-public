@@ -125,3 +125,5 @@
    - Hirameken F Lv75 (>148 Spe, Water/..., Hydro Pump; 1,864 EXP)
    - Khobisst M Lv77 (<148 Spe, Ground/Bug, Body Slam, Bug Buzz; 2,145 EXP)
    - Shiny Cubizorm F Lv80 (<220 Spe & >107 Spe, Bug/Rock, DiamondStorm, Head Smash, Power Gem; 2,034 EXP)
+- Respawned Item Ball Rainforest Island / West-Central (37, 32): 1x Carbos (Medicine Pocket, Turn 24328)
+- Rainforest Island (West-Central 19..43, 26..50) 100% Completed (including Black Sands PMC Air-Defense Checkpoint 33..34, 26 still sealed)
