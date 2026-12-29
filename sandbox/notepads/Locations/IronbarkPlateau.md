@@ -104,3 +104,4 @@
     4. `Clefable ♀ Lv. 89` (Fairy, `Sing`, `Moonblast`, healed w/ `Full Restore #1` — finished Turn 10 by `Wukong` `Body Slam`!)
     5. `Upbrute ♂ Lv. 88` (Fairy/Ground, `Drill Run` — OHKO'd Turn 5 by sleeping-awakened `Shellie` 2x SE crit `Surf`!)
     6. `Sharpion ♂ Lv. 89` (**Bug/Dark** or Bug/Fairy — resists Ground `0.5x`, 2x weak to Flying & Fire, `Swords Dance`, `Night Slash`, healed w/ `Full Restore #2` — obliterated Turn 8 straight through `Full Restore #2` by `Electra` `Thunder` + `Orpheus` 2x SE `Air Slash`!)
+  - *(Note: Unlike the first League run, **Fabian does NOT auto-heal** your party after his post-game rematch either!)*
