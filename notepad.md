@@ -1181,6 +1181,17 @@
     6. **`Weildrhide Lv. 80`** (Legendary Guardian of the Golden Fleece — caught in `Sticky Web`, shifted into Frost/Ice Form, `+1 Sp. Def`, knows custom Ice move `North Wind` & `Endure`/scripted 1-HP final stand): `Vulcan` clung to `2/251 HP` to blast it below half with `Charcoal Flare Blitz`, then full-HP **`Ares`** landed `Hi Jump Kick` to trigger Weildrhide's scripted 1-HP climax where **Willow** jumped in mid-battle with her evolved starter so Astra & Willow braced its final attack together and freed Weildrhide!
   - **Hall of Fame Champions Registered (T20454, permanent photo saved to `screenshots/hall_of_fame_champions.png`):** **Astra** with **`Caspian` (Lv. 75), `Electra` (Lv. 72), `Orpheus` (Lv. 74), `Shellie` (Lv. 77), `Ares` (Lv. 73), and `Vulcan` (Lv. 75)**!
 
+## Post-Game Championship Title Defense Gauntlet (1 Year Later, 6v6 Doubles, Lv. 88–90+!)
+- Triggered after completing the Old Bay Island / Elysium climax (Ludovic calls Champion Astra back to Ironbark Lodge -> sleep in Stenvard's former Champion Suite `3F East Rug (21, 9..10)` -> Title Defense Morning).
+- **Post-Game Elite Four #1 — `Santana` (Replaced Douglas! Arena `(22, 57)` — DEFEATED 1ST TRY T31902, `0 / 4` Bag items used, `+₽18,000`!):**
+  - 6v6 Doubles (Sandstorm / Desert theme):
+    1. `Cacturne ♂ Lv. 88` (Grass/Dark, held `Focus Sash`, paralysis status)
+    2. `Hadjinn ♀ Lv. 89` (Ground/Fighting, Ability **`Desert Curse`** [kicks up Sandstorm on hit!])
+    3. `Overgrove ♂ Lv. 89` (Rock/Grass, `Crunch`, `Seed Bomb`, low-acc Rock move)
+    4. `Ontomb Lv. 88` (Ground/Psychic, **`King's Shield`**, signature recharge move **`Obelisk Ray`**)
+    5. `Flygon ♀ Lv. 88` (Ground/Dragon, held **`White Herb`**, **`Draco Meteor`**)
+    6. `Cactayore ♀ Lv. 90` (Ace — weak to Bug [`Bug Buzz` + 4-HP `Wukong` `Body Slam` OHKO'd before moving!])
+
 
 <hr>
 
