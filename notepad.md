@@ -2269,6 +2269,7 @@
   49. **`Pokémaniac Winston` `Resort House / Lower Western Beach (19, 47)`** (`Turn 25870`, `3 Pokémon`, `+¥3,160`, `+194 Promethium`): `Cacturne ♂ Lv77` (`1,826` EXP) + `Magnevox Lv80` (`Electro Ball`, `Zap Cannon`; `2,411` EXP) + `Glacerpent Lv79`.
   50. **`Punk Xavier` `Thunderstruck Cliffs (20, 45 -> 20, 44)`** (`Turn 25902`, `2 Pokémon` `"X"`-theme Double Battle, `+¥3,888`, `+127 Promethium`; `(28, 38)` Rock Smash `1x Green Shard`, `(23, 33)` cliff mineral `1x Slv. Apricore`): `Xatu ♀ Lv79` (`Me First`; `1,862` EXP) + `Xiphoshell ♂ Lv81` (`Anticipation`, `Aqua Tail`; `2,071` EXP).
   51. **`Punk Erling` `Thunderstruck Cliffs (37, 48)`** (`Turn 25930`, `3 Pokémon` death-growl Double Battle, `+¥3,744`, `+197 Promethium`; also received `Sabrina`'s `Route 6` rematch PokéNav call at `(47, 33)` `Turn 25946` [`13/16` Up-and-Coming/Match Call leads logged]): `Arcanine ♂ Lv79` (`>167 Spe`, `Intimidate`, `Heat Wave`; `2,189` EXP) + `Vakontite ♂ Lv81` (`Stone Edge`, `DragonHammer`; `2,418` EXP) + `Cassowar ♀ Lv78` (`>167 Spe`, `Intimidate`, `Brave Bird`; `2,028` EXP).
+  52. **`Ace Trainer Ferran` `Thunderstruck Cliffs (30, 18 -> 27, 18)`** (`Turn 26113`, `3 Pokémon` [`"I was a big shot back home. Show me what you've got!"` / `"Guess I couldn't handle the heat"`], `+¥7,872`, `+200 Promethium`): `Zakurade ♂ Lv81` (`170..235 Spe`, `Flare Blitz`, `Hi Jump Kick`) + `Forretress ♂ Lv78` (`Sturdy`, `Zap Cannon`; `1,816` EXP) + `Flygon ♂ Lv82` (`149..235 Spe`, `Levitate`, `Earthquake`; `2,741` EXP).
 
 
 <hr>
