@@ -245,7 +245,7 @@
          - **`Edit Level`:** `~141 P` per level around Lv. 83–84.
          - **`Edit Nickname`:** Rename any party Pokémon.
       2. **`Move Relearner`:** Free in-place Move Relearner for any party Pokémon.
-      3. **`Command Evolution`:** Triggers evolutions on demand.
+      3. **`Command Evolution`:** Triggers evolutions on demand. **Verified T31771–T31772:** Bringing Key Item **`KCLN285.GBC`** (from Elysium Bunker 4) automatically installs a Command Evolution patch on `Monster Brain v0.95` unlocking **`Kecleon -> Asset KCLN`** (`KCLN-285`'s species)!
       4. **`Item Synthesis`:** `Eviolite (2000P)`, Evolution Stones (`500P`: Fire/Water/Leaf/Thunder/Moon/Sun/Dawn/Shiny/Dusk), all 18 Type Gems (`100P` Normal Gem, `200P` all other Type Gems).
     - **PokéDex Firmware Upgrade (Auto-triggered on exiting Monster Brain, T29282–T29283):** Enables **`Black Sands Tactical Monster Index`** (toggleable in `Options`).
     - **Other Reactor Room Objects:** Secondary Panel `(25..26, 6)` (points to center console), Wall Poster `(27, 1)` (*"Vote KEITH VALENTE - Old Bay Reconstruction Party"*), **Right Tower `(37, 2)` = working `PC Box Server`**, **Left Tower `(25, 2)` = Lore Doc #11 (`Ned`'s Diary, 2 pages):** creator of the Monster Brain venting about fixing printers/servers, being denied naming rights for the new species (taken by Valente), and wanting double salary.
