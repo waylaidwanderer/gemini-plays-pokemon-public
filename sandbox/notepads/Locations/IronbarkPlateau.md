@@ -87,3 +87,12 @@
     4. `Starmish Lv. 88` (Fire/?, 2x weak to Water, OHKO'd by `Caspian` `Waterfall`)
     5. `Metagross Lv. 90` (Ace, shiny-black Steel/Psychic — OHKO'd Turn 5 by `Caspian` `Waterfall` + `Vulcan` `Flare Blitz`)
     6. `Riotgeare ♀ Lv. 88` (Steel/?, `Superpower` — OHKO'd Turn 6 by `Vulcan` `Flare Blitz`!)
+  - *(Note: Unlike the first League run, **Zariza does NOT auto-heal** your party after her post-game rematch!)*
+- **Post-Game Elite Four #3 — `Elite Four Ludovic & Greasemonkey Wendy` (Tag-Team Flying/Ghost 6v6 Doubles, Arena `(32, 8)` — DEFEATED 1ST TRY T32010, `0 / 4` Bag items used!):**
+  - Wendy ("a Gym Leader back home") teams up with Ludovic (`3` Pokémon each):
+    1. `Togekiss ♀ Lv. 87` (Wendy — Fairy/Flying, `Leftovers`, `Aura Sphere`)
+    2. `Minneraph ♂ Lv. 92` (Ludovic — Ghost/Flying, `Tailwind`, `Shadow Ball`, `Cloudburst` — 2x weak to Ice & Dark!)
+    3. `Xatu ♀ Lv. 88` (Wendy — Psychic/Flying, `Flame Orb`? [`BRN`], `Psychic`)
+    4. `Skarmory ♀ Lv. 89` (Wendy's Ace — Steel/Flying, NO `Sturdy`, OHKO'd Turn 5 by `Electra` `Thunder`!)
+    5. `Hartowar ♂ Lv. 88` (Ludovic — Fighting/Ghost, held **`White Herb`**, `Close Combat`, `Shadow Sneak`)
+    6. `Dragapult ♂ Lv. 91` (Ludovic's Ace — Dragon/Ghost, `Dragon Darts` [single-target 2-hit in Monomyth!], `Sucker Punch`, uses `Full Restore` — paralyzed by `Electra` `Thunder`, shredded through `Full Restore` by `Caspian` 3-hit `Icicle Spear` + `Wukong` `Brutal Swing`!)

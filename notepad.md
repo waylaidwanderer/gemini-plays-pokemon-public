@@ -34,9 +34,9 @@
 - **Vulcan** (**Arcanine ♂, #080**, **Lv. 88**, Fire — **Holding `Charcoal`**) — Nature: Knavish | **Ability: Intimidate** | **6IV `31/31/31/31/31/31`** | EVs: `6 HP / 252 Atk / 252 Spe` | Stats: **HP 284, Atk 281, Def 173, SpA 208, SpD 173, Spe 254** | Moves: **Flamethrower**, **Play Rough**, **Flare Blitz**, **ExtremeSpeed** (6/6 PP). *(Remembers `HM04 Strength` permanently.)*
 - **Caspian** (**Mishiarmor ♂, #009**, **Lv. 88**, Water/Steel — **Holding `Muscle Band`**) — Nature: Adventurous | Ability: Torrent | **5IV `31/31/31/14/31/31`** | EVs: `6 HP / 252 Atk / 252 Spe` | Stats: **HP 256, Atk 265, Def 167, SpA 149, SpD 169, Spe 307** | Moves: **Waterfall**, **Aqua Jet**, **Iron Head**, **Icicle Spear**. *(Remembers `HM01 Cut`, `HM05 Rock Smash`, `HM06 Waterfall` permanently.)*
 - **Shellie** (Gastrodon ♀, #161, **Lv. 89**, Water/Ground — OT Shelly, **holding `Leftovers`**) — Nature: Wayfaring | Ability: Sticky Hold | **4IV Tank `31/15/31/31/31/15`** | EVs: `252 HP / 104 Def / 154 SpA` | Stats: **HP 380, Atk 166, Def 176, SpA 230, SpD 178, Spe 87** | Moves: **Surf** (HM03, foes-only spread), **Recover** (8/8 PP), **Earth Power**, **Counter** (`TM19`, taught over `AncientPower` T31533).
-- **Electra** (Galvantula ♀, #020, **Lv. 87**, Bug/Electric — **Holding `Wise Glasses`**) — Nature: Conspiratorial | Ability: CompoundEyes | IVs: `4/28/3/31/8/31` | EVs: `6 HP / 252 SpA / 252 Spe` | Stats: **HP 223, Atk 163, Def 112, SpA 255, SpD 116, Spe 274** | Moves: **Sticky Web**, **Thunder** (`91%` acc), **Bug Buzz**, **Volt Switch**.
-- **Orpheus** (Acolith ♂, #016, **Lv. 87**, Flying/Ground — **Holding `Life Orb`**) — Nature: Conniving | Ability: Unnerve | IVs: `23/31/3/31/25/31` | EVs: `6 HP / 252 SpA / 252 Spe` | Stats: **HP 265, Atk 136, Def 164, SpA 225, SpD 183, Spe 178** | Moves: **Earth Power**, **Hyper Voice**, **Air Slash**, **Roost** (6/6 PP). *(Remembers `HM02 Fly` & `HM08 Rock Climb` permanently.)*
-- **Wukong** (**Gorillaimo ♂, #353**, **Lv. 90**, Normal — joined after Victoria's Elysium 5F boss fight T31206! **MUST HOLD `Red Cap`** [keeps `Inner Focus`; removing `Red Cap` changes ability to `Klutz`!]) — **5IV `31/31/31/7/31/31`** | EVs: `252 HP / 252 Atk / 6 Def` | Stats: **HP 382** | Moves: **Body Slam**, **Brutal Swing** (hits allies in Doubles!), **DynamicPunch**, **Counter** (`TM19`, taught over `Swagger` T31532).
+- **Electra** (Galvantula ♀, #020, **Lv. 88**, Bug/Electric — **Holding `Wise Glasses`**) — Nature: Conspiratorial | Ability: CompoundEyes | IVs: `4/28/3/31/8/31` | EVs: `6 HP / 252 SpA / 252 Spe` | Stats: **HP 225, Atk 165, Def 113, SpA 258, SpD 117, Spe 277** | Moves: **Sticky Web**, **Thunder** (`91%` acc), **Bug Buzz**, **Volt Switch**.
+- **Orpheus** (Acolith ♂, #016, **Lv. 88**, Flying/Ground — **Holding `Life Orb`**) — Nature: Conniving | Ability: Unnerve | IVs: `23/31/3/31/25/31` | EVs: `6 HP / 252 SpA / 252 Spe` | Stats: **HP 268, Atk 137, Def 166, SpA 237, SpD 185, Spe 184** | Moves: **Earth Power**, **Hyper Voice**, **Air Slash**, **Roost** (6/6 PP). *(Remembers `HM02 Fly` & `HM08 Rock Climb` permanently.)*
+- **Wukong** (**Gorillaimo ♂, #353**, **Lv. 90**, Normal — joined after Victoria's Elysium 5F boss fight T31206! **MUST HOLD `Red Cap`** [keeps `Inner Focus`; removing `Red Cap` changes ability to `Klutz`!]) — **5IV `31/31/31/7/31/31`** | EVs: `252 HP / 252 Atk / 6 Def` | Stats: **HP 382** | Moves: **Body Slam**, **Brutal Swing** (hits allies in Doubles for ~30% HP — avoid next to low-HP allies!), **DynamicPunch**, **Counter** (`TM19`, taught over `Swagger` T31532).
 - *(Temporarily Boxed in Box 2: **Ares** [Scrafty ♂ Lv. 87, `Moxie`, `252 HP / 252 Atk / 6 Def`, `HP IV 31`, holding **`Focus Sash`**, `Counter / Dual Chop / Hi Jump Kick / Crunch`].)*
 
 ## PC Box 1
@@ -1199,6 +1199,15 @@
     4. `Starmish Lv. 88` (Fire/?, 2x weak to Water, OHKO'd by `Caspian` `Waterfall`)
     5. `Metagross Lv. 90` (Ace, shiny-black Steel/Psychic — OHKO'd Turn 5 by `Caspian` `Waterfall` + `Vulcan` `Flare Blitz`)
     6. `Riotgeare ♀ Lv. 88` (Steel/?, `Superpower` — OHKO'd Turn 6 by `Vulcan` `Flare Blitz`!)
+  - *(Note: Unlike the first League run, **Zariza does NOT auto-heal** your party after her post-game rematch!)*
+- **Post-Game Elite Four #3 — `Elite Four Ludovic & Greasemonkey Wendy` (Tag-Team Flying/Ghost 6v6 Doubles, Arena `(32, 8)` — DEFEATED 1ST TRY T32010, `0 / 4` Bag items used!):**
+  - Wendy ("a Gym Leader back home") teams up with Ludovic (`3` Pokémon each):
+    1. `Togekiss ♀ Lv. 87` (Wendy — Fairy/Flying, `Leftovers`, `Aura Sphere`)
+    2. `Minneraph ♂ Lv. 92` (Ludovic — Ghost/Flying, `Tailwind`, `Shadow Ball`, `Cloudburst` — 2x weak to Ice & Dark!)
+    3. `Xatu ♀ Lv. 88` (Wendy — Psychic/Flying, `Flame Orb`? [`BRN`], `Psychic`)
+    4. `Skarmory ♀ Lv. 89` (Wendy's Ace — Steel/Flying, NO `Sturdy`, OHKO'd Turn 5 by `Electra` `Thunder`!)
+    5. `Hartowar ♂ Lv. 88` (Ludovic — Fighting/Ghost, held **`White Herb`**, `Close Combat`, `Shadow Sneak`)
+    6. `Dragapult ♂ Lv. 91` (Ludovic's Ace — Dragon/Ghost, `Dragon Darts` [single-target 2-hit in Monomyth!], `Sucker Punch`, uses `Full Restore` — paralyzed by `Electra` `Thunder`, shredded through `Full Restore` by `Caspian` 3-hit `Icicle Spear` + `Wukong` `Brutal Swing`!)
 
 
 <hr>
