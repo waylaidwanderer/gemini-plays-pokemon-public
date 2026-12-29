@@ -55,6 +55,7 @@
 - **Mechanics:**
   - **Grey Arrows:** Standard conveyor spin tiles.
   - **Green Arrows (2F+):** Jump ramps! Leap 2 tiles in the arrow direction, jumping cleanly over the 1 tile ahead (verified T30939).
+  - **Red Squares (2F+):** Walkable **trap tiles** that inflict **Burn** (status) on a party member when stepped on (verified T30962 at `(0, 8)` -> `"Ares was burned!"`)! Avoid stepping on them; jump over them with Green Arrows!
   - **Vertical Striped Pillars:** Walk-under / slide-under archways (some hide ambush guards).
   - **Note on Items:** `Ginseng Tea` (`x10`) restores **+10 PP** (Ether), NOT HP! Always use `Max Potion`/`Full Restore` for HP.
 - **1F (Cleared T30899–T30925):** Checkpoint A ambush `(3, 12)` (`Boldore Lv. 85`, `Hadjinn Lv. 83`, `Gigalith Lv. 83` [Sand Stream]); collected `Full Restore (3, 15)` & `X Sp. Atk (1, 6)`. Optional uncollected blue special item ball at `(10, 4)` near green-goggles NPC `(9, 5)`. North elevator `(7, 1)` -> 2F `(7, 16)`.
