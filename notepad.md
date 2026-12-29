@@ -1217,6 +1217,16 @@
     5. `Upbrute ♂ Lv. 88` (Fairy/Ground, `Drill Run` — OHKO'd Turn 5 by sleeping-awakened `Shellie` 2x SE crit `Surf`!)
     6. `Sharpion ♂ Lv. 89` (**Bug/Dark** or Bug/Fairy — resists Ground `0.5x`, 2x weak to Flying & Fire, `Swords Dance`, `Night Slash`, healed w/ `Full Restore #2` — obliterated Turn 8 straight through `Full Restore #2` by `Electra` `Thunder` + `Orpheus` 2x SE `Air Slash`!)
   - *(Note: Unlike the first League run, **Fabian does NOT auto-heal** your party after his post-game rematch either!)*
+- **Championship Title Defense — `Challenger Monty` (Ironbark Summit Peak `(11, 2)`, 6v6 Singles — DEFEATED 1ST TRY T32154, 21 turns, `0 / 4` Bag items used, `+₽9,300`! Permanent victory photo: `screenshots/title_defense_victory.png`):**
+  - All 5 post-game League bosses (`Santana`, `Zariza`, `Ludovic & Wendy`, `Fabian`, `Challenger Monty`) defeated on the **1st try with `0 / 4` battle items used!**
+  - Monty's redeemed Bastion-trained team (smart switching, uses `Full Restore`):
+    1. `Cassowar ♂ Lv. 91` (Fighting/Flying, `Intimidate`, held **`Bug Gem`**, `U-turn`, `Hi Jump Kick`, `Brave Bird`, speed `255–276` [faster than 254 Spe Vulcan, slower than 277 Spe Electra] — finished Turn 17 by `Electra` `Volt Switch`!)
+    2. `Exploud ♀ Lv. 90` (Normal, Choice-locked **`Boomburst`**, healed w/ `Full Restore #1` — finished Turn 21 by `Electra` `Thunder`!)
+    3. `Raitora ♂ Lv. 90` (Electric, `Wild Charge`, slower than `184 Spe` Orpheus — OHKO'd Turn 8 by `Orpheus` `Earth Power`!)
+    4. `Brekyasaur ♀ Lv. 91` (Dragon, **`Shell Smash`**, **`Outrage`**, slower than `184 Spe` Orpheus — OHKO'd Turn 11 through `+2` Shell Smash by `Vulcan` `Intimidate` + `+2` priority `ExtremeSpeed`!)
+    5. `Punxearth ♂ Lv. 93` (Ace — evolved `Marmroot`, **Grass/Ground** [4x weak to Ice, 2x weak to Bug], `Earthquake`, `Shadow Sneak` — chipped by `Caspian` `Waterfall` + `Icicle Spear`, finished Turn 16 by `Electra` 2x SE `Bug Buzz`!)
+    6. `Nicto ♂ Lv. 90` (Dark/Psychic, `Bad Dreams`, `Hypnosis`, `Dream Eater` — `Electra` switched in on sleeping `Wukong` to blank `Dream Eater` for 0 dmg and OHKO'd Turn 20 with 4x SE `Bug Buzz`!)
+  - **Post-Battle Climax Lead:** Atop Ironbark Peak, Monty revealed he had the **exact same nightmare** Astra had sleeping in Stenvard's Champion Suite: **the Golden Fleece has returned to `Apocryphal Bastion`**, and both saw **"him" (Stenvard?)** there! Monty asked Astra to meet him **outside the old hall inside `Apocryphal Bastion`** (off `Route 2` / `Webbed Woods`) so the two of them can **destroy the Golden Fleece once and for all**!
 
 
 <hr>
