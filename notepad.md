@@ -320,6 +320,15 @@
   - Custom held items swapped at `(29, 7)` *(remember to restore post-cutscene!)*: `Electra` Lead (`Shell Bell`), `Vulcan` (`Bright Powder`), `Orpheus` (`Sticky Barb`), `Ares` (`Black Glasses`), `Shellie` (`Soft Sand`), `Caspian` (`Scope Lens`). *(Inside Bag `Battle Items`: `Amulet Coin`, `Leftovers`, `Muscle Band`, `Miracle Seed`, `Twisted Spoon`, `Absorb Bulb x3`, `Light Clay`, `Bug Gem`, `Iron Ball`, `White Herb`, `Silk Scarf`.)*
   - Sequence: `Electra` Turn 1 `Discharge` (~22% chunk!) -> `Vulcan` `Crunch` (stripped `Colbur Berry`!) -> `Orpheus` `Air Slash` x2 (scored Turn 3 flinch!) -> `Ares` un-berried `Black Glasses` `Crunch` (`51% -> 27%`) -> `Shellie` `Soft Sand` `Earth Power` + `AncientPower` (omni-boost!) (`27% -> 3%`) -> **`Caspian` (`156/156`) untouched `Iron Head` KO (turn 11950)!**
 
+## Post-Game Golden Fleece Climax & Weildrhide Stabilization (Verified T32278–T32307)
+- Met **Monty** waiting outside the **Five-Arch Summit Gate** at `(32, 6)` after defending the Athanto Championship title against him atop Ironbark Peak.
+- Entered the old hall `(29, 5)` together -> automatic cutscene straight to the sunset altar where the **Golden Fleece** hung over the planted sword.
+- Astra & Monty raised the Golden Fleece into the sunset together and relinquished it to **Weildrhide**, destroying the Golden Fleece permanently (`"The Golden Fleece... was destroyed in the sunset"`).
+- **Weildrhide** materialized peacefully to thank Astra & Monty for freeing him from his final burden and asked Astra to choose his permanent stabilized form:
+  - `Northpaw Form` (Ice-type) vs. **`Southpaw Form` (Ground-type)** — **chose `Southpaw Form` (Ground-type)**!
+- Stabilized **Southpaw Weildrhide** departed back to its holy mountain, **`The Peak of Kings` (atop `Mt. Thunder`)**, where Monty noted Astra can find him!
+- Warped automatically to **Monty's bedroom in `Chamomile Town` `(3, 4)`** and verified clean in-game save (T32307).
+
 
 
 
