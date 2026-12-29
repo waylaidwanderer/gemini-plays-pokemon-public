@@ -1191,6 +1191,14 @@
     4. `Ontomb Lv. 88` (Ground/Psychic, **`King's Shield`**, signature recharge move **`Obelisk Ray`**)
     5. `Flygon ♀ Lv. 88` (Ground/Dragon, held **`White Herb`**, **`Draco Meteor`**)
     6. `Cactayore ♀ Lv. 90` (Ace — weak to Bug [`Bug Buzz` + 4-HP `Wukong` `Body Slam` OHKO'd before moving!])
+- **Post-Game Elite Four #2 — `Zariza` (Steel, Arena `(62, 28)` — DEFEATED 1ST TRY T31951, 6 turns, `0 / 4` Bag items used!):**
+  - 6v6 Doubles (uses 2 `Full Restores`):
+    1. `Ferrothorn ♀ Lv. 89` (Grass/Steel, 4x weak to Fire)
+    2. `Forretress ♀ Lv. 89` (Bug/Steel, `Sturdy`, held **`Rocky Helmet`**, `Heavy Slam`)
+    3. `Alchetrice ♀ Lv. 88` (Steel/?, 2x weak to Fire & Ground, `Flash Cannon`)
+    4. `Starmish Lv. 88` (Fire/?, 2x weak to Water, OHKO'd by `Caspian` `Waterfall`)
+    5. `Metagross Lv. 90` (Ace, shiny-black Steel/Psychic — OHKO'd Turn 5 by `Caspian` `Waterfall` + `Vulcan` `Flare Blitz`)
+    6. `Riotgeare ♀ Lv. 88` (Steel/?, `Superpower` — OHKO'd Turn 6 by `Vulcan` `Flare Blitz`!)
 
 
 <hr>
