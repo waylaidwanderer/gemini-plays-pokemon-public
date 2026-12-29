@@ -890,10 +890,10 @@
 - **Point of No Return:** Cannot leave Elysium until the mission is complete.
 - **Objective:** Defeat **4 `LEXICON Unit` members** for **4 lockdown override keys** -> breach central command center -> stop/expose **Chief `Keith Valente`**, shut down **`Monster Brain v1.0`** / Elysium, and resolve escaped **`KCLN-285`**.
 
-## Override Keys Progress (`2 / 4`)
+## Override Keys Progress (`3 / 4`)
 - [x] Key 1 (`ElysiumKey-W`): **`LEXICON Unit Weyland` (Weyland Pequod)** in Western Compound Barrack 3 — DEFEATED T30450 alongside Ludovic (`0` items used)!
 - [x] Key 2 (`ElysiumKey-B`): **`LEXICON Unit Balmer` (Lt. Corporal Floyd Balmer)** at Elysium Western Wing Artillery / Combat Trench south cliff `(53, 39)` — DEFEATED T30592 alongside Ludovic (`0` items used)!
-- [ ] Key 3: TBD
+- [x] Key 3 (`ElysiumKey-S`): **`LEXICON Unit Springheel`** (R&D scientist & Alien Ogo `Jack`) in **Bunker 4** (`(30, 30)` in Elysium Western Wing South) — DEFEATED T30726 alongside Ludovic (`0` items used)!
 - [ ] Key 4: TBD
 
 ## Map & Landmarks
@@ -905,7 +905,7 @@
   - NW corner soldier at `(39, 13)` cleared (`4x Gunkluster Lv. 83–85`, Poison-type w/ `Schooling`, weak to Ground, knows `Gunk Shot`, `+₽5,440`, `+90 P`, T30494).
   - Three-way junction at `(39, 18)`:
     - **East — Artillery / Combat Trench Yard (`(44..62, 18..39)`):** Giant cannon at `(58..61, 17..19)`. All path soldiers cleared: jogging soldier at `(58, 20)` (`Pinsir ♂ Lv. 84`, `Heracross ♂ Lv. 83`, `Praxe ♂ Lv. 85`, T30528), trench soldier at `(57, 25)` (`Gamusnipe ♂ Lv. 84`, `Draclobba ♂ Lv. 82`, `Riotgeare ♀ Lv. 83`, T30511; `Ares -> Lv. 86`), and **`Mercenary D. Sergeant`** on trench hill `(52, 26)` (6-mon Loudred/Exploud sound squad, `+₽5,440`, `+318 P`, T30552; `Electra -> Lv. 86`!). Collected **`Assault Vest`** on trench hill `(54, 25)` (T30552!). **`LEXICON Unit Balmer`** defeated at southern cliff **`(53, 39)`** for **`ElysiumKey-B`** (`2/4` keys, T30592)! *(West trench obstacle course `x=47..52, y=24..34` not yet checked for items.)*
-    - **South (`(34..37, 22+)`):** Leads to **Bunker `4` (R&D)** with open doorway at **`(30, 30)`**! Cleared road sentry `(42, 26)` (Double Battle: `Magneton Lv. 85` [Magnet Pull, Zap Cannon], `Kecleon ♂ Lv. 84 & Lv. 85` [Color Change, Foul Play, Sucker Punch], `Boombomb Lv. 84`, `+₽5,376`, `+247 P`, T30665; warned *"You don't want to see the guy doing R&D... He's a real freak."* -> **LEXICON Unit #3** likely inside Bunker 4!).
+    - **South (`(34..37, 22+)`):** Leads to **Bunker `4` (R&D)** with open doorway at **`(30, 30)`** — **CLEARED T30726!** Cleared road sentry `(42, 26)` (Double Battle: `Magneton Lv. 85` [Magnet Pull, Zap Cannon], `Kecleon ♂ Lv. 84 & Lv. 85` [Color Change, Foul Play, Sucker Punch], `Boombomb Lv. 84`, `+₽5,376`, `+247 P`, T30665). Inside Bunker 4, defeated **`LEXICON Unit Springheel`** alongside Ludovic for **`ElysiumKey-S`** (`3/4` keys!). *(Unexplored building south of Bunker 4 at `(38..42, 34+)` and path west of `(23, 30..34)`.)*
     - **West (`x < 32, y=15..21`):** Unexplored!
 - **North Main Gate (`(16, 7..8)`):** DO NOT STEP ONTO `(16, 7)`! Stepping north through the cleared North Gate triggers a "desert mission / reset to before accepting mission" prompt (declined cleanly with `B`, T30288). Keep exploring **WEST** of `x=16`!
 - **Western Compound (`x=0..20, y=17..39`, entered via barbed-wire gate `(7..10, 16..17)`):** Houses numbered Black Sands bunkers:
@@ -928,6 +928,7 @@
 - **North Gate `Mercenary Guard & Mercenary Guard` (`(15, 8)` & `(17, 8)`, 6v6 Double Battle — DEFEATED T30271, `0` items used!):** `Forretress ♂ Lv. 83`, `Skarmory ♀ Lv. 81`, `Vinccino ♂ Lv. 81` (weak to Water -> Ground/Rock-type!), `Boruketel ♀ Lv. 82` (weak to Water), `Cubizorm ♂ Lv. 82` (resists Fire, weak to Water, knows `Head Smash` -> Rock/Dragon or Rock), `Magnevox Lv. 82` (Electric/Steel, Sturdy?, knows `Lock-On`). Payout: **`+₽5,248`**, **`+431 Promethium`**. Both guards fled, opening the **North Gate `(16, 8)`**! (`Electra` grew to **Lv. 85**, 268 Spe!)
 - **`LEXICON Unit Weyland` (Barrack 3, 6v6 Multi-Battle alongside Elite Four Ludovic — DEFEATED T30450, `0` items used!):** Deep-sea/aquatic squad: `Optoad ♂ Lv. 88` (weak to Ghost -> Psychic), `Cephalpalm Lv. 87` (weak to Steel -> Ice/Fairy, knows `Dark Pulse`), `Fisionchip ♀ Lv. 89` (weak to Water, `Aftermath`), `Oarrove ♀ Lv. 90` (`+1 SpA` aura, `Pressure`, resists Steel), `Poriferex ♀ Lv. 87` (`+1 Def` aura, `Life Orb`, `Hydro Pump`, `Giga Drain` -> Water/Grass), `Shimantle ♀ Lv. 88` (`Waterfall`, `Whirlpool`, `Protect`, `Leech Seed`, resists Ground). Payout: **`+₽14,400`**, **`+463 Promethium`**, and **`ElysiumKey-W`** (`1/4` override keys!). (`Shellie -> Lv. 87`!)
 - **`LEXICON Unit Balmer` (Elysium Western Wing South Cliff `(53, 39)`, 6v6 Multi-Battle alongside Elite Four Ludovic — DEFEATED T30592, `0` items used!):** `Skarmory ♂ Lv. 88` (`Dark Gem`, `Pursuit`), `Laikosmo ♂ Lv. 87`, `Reifgeißer ♂ Lv. 90` (`+1 SpA` aura, weak to Water, `Super Singe`), `Gliscor ♂ Lv. 87` (`Knock Off`, `Blindside`), `Weezing ♂ Lv. 89` (`+1 Def` aura, `Thunderbolt`), `Hviskinne ♂ Lv. 88` (`Poltergeist`, hit by Ground/Water). Payout: **`+₽14,400`**, **`+437 Promethium`**, and **`ElysiumKey-B`** (`2/4` override keys!). (`Vulcan -> Lv. 86`!)
+- **`LEXICON Unit Springheel` (Bunker 4 R&D Lab, 6v6 Multi-Battle alongside Elite Four Ludovic — DEFEATED T30726, `0` items used!):** `Exegglint ♂ Lv. 87` (weak to Fire), `Neurtilus ♂ Lv. 88` (`Zap Cannon`, weak to Water/Ghost), `Magnevox Lv. 90` (`+1 SpA` aura, `Life Orb`, fast `Electro Ball`, 4x weak to Ground), `Alchetrice ♂ Lv. 88` (weak to Ground), `Quixotic ♂ Lv. 89` (`White Herb`, `Psycho Boost`, weak to Ghost), `Alien Ogo Lv. 87` (`+1 Def` aura, `Psychic/Steel`, `Crabhammer`, weak to Fire/Ground). Payout: **`+₽13,920`**, **`+473 Promethium`**, and **`ElysiumKey-S`** (`3/4` override keys!). Springheel & Jack fled; Ludovic returned to base camp.
 
 
 <hr>
