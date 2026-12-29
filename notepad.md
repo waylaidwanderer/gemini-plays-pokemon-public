@@ -249,13 +249,15 @@
       4. **`Item Synthesis`:** `Eviolite (2000P)`, Evolution Stones (`500P`: Fire/Water/Leaf/Thunder/Moon/Sun/Dawn/Shiny/Dusk), all 18 Type Gems (`100P` Normal Gem, `200P` all other Type Gems).
     - **PokéDex Firmware Upgrade (Auto-triggered on exiting Monster Brain, T29282–T29283):** Enables **`Black Sands Tactical Monster Index`** (toggleable in `Options`).
     - **Other Reactor Room Objects:** Secondary Panel `(25..26, 6)` (points to center console), Wall Poster `(27, 1)` (*"Vote KEITH VALENTE - Old Bay Reconstruction Party"*), **Right Tower `(37, 2)` = working `PC Box Server`**, **Left Tower `(25, 2)` = Lore Doc #11 (`Ned`'s Diary, 2 pages):** creator of the Monster Brain venting about fixing printers/servers, being denied naming rights for the new species (taken by Valente), and wanting double salary.
-    - **Party Optimization Completed (T29274–T29992, `13 P` remaining):**
-      - `Caspian`: `6 HP / 252 Atk / 0 Def / 0 SAtk / 0 SDef / 252 Spd` EVs + **Atk IV `7 -> 27`, Spd IV `21 -> 31`** (`22/27/14/14/26/31` IVs)
-      - `Vulcan`: `6 HP / 252 Atk / 0 Def / 0 SAtk / 0 SDef / 252 Spd` EVs (`26/20/3/20/11/31` IVs)
-      - `Shellie`: `252 HP / 0 Atk / 104 Def / 154 SAtk / 0 SDef / 0 Spd` EVs (`12/15/20/17/16/15` IVs)
-      - `Orpheus`: `6 HP / 0 Atk / 0 Def / 252 SAtk / 0 SDef / 252 Spd` EVs (`23/31/3/21/25/26` IVs)
-      - `Electra`: `6 HP / 0 Atk / 0 Def / 252 SAtk / 0 SDef / 252 Spd` EVs + **Spd IV `6 -> 31`** (`4/28/3/13/8/31` IVs)
-      - `Ares`: `252 HP / 252 Atk / 6 Def / 0 SAtk / 0 SDef / 0 Spd` EVs + **HP IV `0 -> 31`** (`31/23/10/23/2/5` IVs)
+    - **Party Optimization Completed (T29274–T29992 & T31777–T31783, `1,495 P` remaining):**
+      - `Vulcan`: `6 HP / 252 Atk / 0 Def / 0 SAtk / 0 SDef / 252 Spd` EVs + **PERFECT 6IV `31/31/31/31/31/31`**!
+      - `Caspian`: `6 HP / 252 Atk / 0 Def / 0 SAtk / 0 SDef / 252 Spd` EVs + **5IV `31/31/31/14/31/31`**!
+      - `Shellie`: `252 HP / 0 Atk / 104 Def / 154 SAtk / 0 SDef / 0 Spd` EVs + **4IV Tank `31/15/31/31/31/15`**!
+      - `Orpheus`: `6 HP / 0 Atk / 0 Def / 252 SAtk / 0 SDef / 252 Spd` EVs + **`23/31/3/31/25/31`** IVs!
+      - `Electra`: `6 HP / 0 Atk / 0 Def / 252 SAtk / 0 SDef / 252 Spd` EVs + **`4/28/3/31/8/31`** IVs!
+      - `Wukong`: `252 HP / 252 Atk / 6 Def / 0 SAtk / 0 SDef / 0 Spd` EVs + **5IV `31/31/31/7/31/31`**!
+      - `Ares` (Box 2): `252 HP / 252 Atk / 6 Def / 0 SAtk / 0 SDef / 0 Spd` EVs + **HP IV `31`** (`31/23/10/23/2/5` IVs).
+    - **Monster Brain UI Notes (T31778–T31789):** Confirm dialog defaults to `►No` (`Up, A` confirms). Backing out (`B`) from any module triggers a ~1.1s curtain transition before the Main Menu accepts inputs (`sleep 1600` before navigating). Main menu top row (`Pokémon Editor`, `Move Relearner`, `Command Evolution`) wraps horizontally; `Down` moves to bottom row (`Item Synthesis`, `Exit`).
 
 
 <hr>
