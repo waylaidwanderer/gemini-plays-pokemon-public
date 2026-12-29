@@ -96,3 +96,11 @@
     4. `Skarmory ♀ Lv. 89` (Wendy's Ace — Steel/Flying, NO `Sturdy`, OHKO'd Turn 5 by `Electra` `Thunder`!)
     5. `Hartowar ♂ Lv. 88` (Ludovic — Fighting/Ghost, held **`White Herb`**, `Close Combat`, `Shadow Sneak`)
     6. `Dragapult ♂ Lv. 91` (Ludovic's Ace — Dragon/Ghost, `Dragon Darts` [single-target 2-hit in Monomyth!], `Sucker Punch`, uses `Full Restore` — paralyzed by `Electra` `Thunder`, shredded through `Full Restore` by `Caspian` 3-hit `Icicle Spear` + `Wukong` `Brutal Swing`!)
+- **Post-Game Elite Four #4 — `Fabian` (Fairy, Arena `(55, 36)` — DEFEATED 1ST TRY T32075, 10 turns, `0 / 4` Bag items used, `+₽18,000`!):**
+  - 6v6 Doubles (uses **2 `Full Restores`**, `Light Clay` 8-turn `Reflect`, heavy `Sing` spam):
+    1. `Pineova ♀ Lv. 88` (Rock/Fairy, `Psychic` — KO'd Turn 2 by `Caspian` `Iron Head`)
+    2. `Laikosmo ♂ Lv. 88` (Fairy/?, held **`Light Clay`** [8-turn `Reflect`!] — KO'd Turn 2 by `Vulcan` `Flamethrower`)
+    3. `Aegistorm ♂ Lv. 90` (Ace — Fairy/Electric, `Levitate`, `Bolt Strike`, `Moonblast` — burned Turn 3 by `Vulcan` `Flamethrower`, finished Turn 10 by burn!)
+    4. `Clefable ♀ Lv. 89` (Fairy, `Sing`, `Moonblast`, healed w/ `Full Restore #1` — finished Turn 10 by `Wukong` `Body Slam`!)
+    5. `Upbrute ♂ Lv. 88` (Fairy/Ground, `Drill Run` — OHKO'd Turn 5 by sleeping-awakened `Shellie` 2x SE crit `Surf`!)
+    6. `Sharpion ♂ Lv. 89` (**Bug/Dark** or Bug/Fairy — resists Ground `0.5x`, 2x weak to Flying & Fire, `Swords Dance`, `Night Slash`, healed w/ `Full Restore #2` — obliterated Turn 8 straight through `Full Restore #2` by `Electra` `Thunder` + `Orpheus` 2x SE `Air Slash`!)
