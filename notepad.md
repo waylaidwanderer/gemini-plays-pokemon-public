@@ -503,10 +503,33 @@
   - **Corporate Office Loot & Details:** Collected **`Lax Incense`** (blue Pokéball on left table `(0, 5)`). Inspected Lucy's ashtray `(4, 3)` and hand-made patchouli incense holder `(6, 2)`.
   - **`Wei Wuji` PokéNav Ultimatum (T24588–T24595 — MAJOR STORY HOOK!):** The instant Astra exited Corporate Offices into Staff Tunnel Wing 2 `(8, 2)`, **`Wei Wuji`** called directly on PokéNav! He acknowledged Astra wrecked Itamifuji's Port Ginseng imports and accused Lucy of labor rights abuses, claiming `"These are my people. I came from the old world too, and I've only kept our shared interests at heart. There's so many more gears turning above your head than you seem to know..."` Then he issued an ultimatum: **`"Step outside. My driver is waiting for you. If you don't get in that car, it'll be the dumbest mistake you could make. But... Hell. You could try running, and put a little sportsmanship into it. You're dead either way."`**
   - **Verified Item Mechanics:** Both `X-Items` (`X Sp. Atk` = **+2 SpA**, `X Speed` = **+2 Spe**) AND **`Chóngcao Aux`** auto-apply directly to the **active menu's Pokémon** (do NOT open Party screen).
-- **Immediate Targets:**
-  1. **HEAL TO 100% HP/PP & RESTOCK** (`New Old Bay City` PokéCenter & 2F PokéMart, `₽25,146` wallet) BEFORE getting into **Wei Wuji's driver's car**!
-  2. Check whether the Staff Tunnel Wing 2 `(11, 11)` or Kitchen `(17, 1)` blue park exit doors are unlocked now, and locate **Wei Wuji's driver/car** outside!
-  3. Also report back to **Uncle Zhao** in `Port Ginseng` about Huan!
+- **Immediate Targets:** *(Main crisis resolved in Story Arc; Battle Frontier officially opened to the public post-story!)*
+
+---
+
+## Opened Battle Frontier Park (Post-Game, Verified T33365–T33500)
+- **Public Access:** Fly to **`Battle Frontier`** -> lands at `(75, 50)` outside the **Public Glass Elevator `(75, 46)`**. Talk to the green-uniformed attendant at `(74, 47)` -> confirm `Yes` to ride up to the **Central Rooftop Plaza `(16, 25)`**.
+- **Spatial & Navigation Mechanics (Verified T33381–T33498):**
+  - Black paths with thin silver/white trim are **walkable floor walkways** (NOT barriers).
+  - **Stairs absorb ~1 extra directional step** while traversing; straight vertical/horizontal stairs are walkable across, whereas curved corner border tiles (e.g., `(3, 20)` on East Sector border, `(2, 14)` / `(2, 18)` on West Sector border) are solid.
+  - Low glowing horizontal curb strips (e.g., `(21..26, 15)` below the Central PokéCenter terrace) are solid walls; use the inset stairs (e.g., `(22, 17)`).
+  - **Seamless Rooftop Connections:**
+    - **Central -> East Sector:** Walk east past `(32, 16)` across `(36..37, 16..19)` -> East Sector `(4..6, 16..19)` (or return via `(3, 17..19)` straight stairs).
+    - **Central -> West Sector:** Walk west along `y=15..16` across straight stairs `(2, 15..17)` -> West Sector `(31..32, 15..17)`.
+    - **Central -> North Sector:** Walk north up the west side of the central Battle Crucible tower along `x=11` to `(11, 5)`, step `Left, Up, Left` onto **`(9, 4)`**, and walk straight north through `(9, 3..1)` -> **North Sector `(9, 21)`**!
+    - **Central -> Lower Dome Arboretum:** Enter the **NE Neon-Green Glass Elevator `(26, 5)`** -> warps down into **Lower Dome Arboretum `(14, 27)`**.
+- **All 5 Battle Frontier Symbol Facilities (Trainer Card: 5 Symbol Slots):**
+  1. **`Battle Obelisk`** *(North Sector Grand Stairs `(16, 11)`)* — **"Talent" (Battle Tower equivalent):** Single & Double Battle Rooms.
+  2. **`Battle Satellite`** *(East Sector North `(20, 6)`)* — **"Luck" (Battle Pike equivalent):** Battle Choice (choose 1 of 3 paths with computer hints between rooms). **QOL Rank System Verified (T33404):** clearing a run increases Rank by +1 and awards BP; losing drops Rank by only -1 (does NOT reset streak to 0!).
+  3. **`Battle Simulator`** *(East Sector South Giant Green Geodesic Dome `(22, 25)`)* — **"Intelligence" (Battle Factory equivalent):** Battle Swap Single & Double Tournaments (rental Pokémon).
+  4. **`Battle Deck`** *(West Sector SW Wooden Ship `(13, 23)`)* — **"Strategy" (Battle Dome equivalent):** Single & Double Battle Tournaments (step west onto the gangplank at `(13, 23)` to board).
+  5. **`Battle Crucible`** *(Lower Dome Arboretum North `(14, 8)`, accessed via Central NE Elevator `(26, 5)`)* — **"Courage" (Battle Pyramid equivalent):** Battle Campaign (spire cutting up through the center of the main dome).
+- **Frontier Services & Utility Buildings:**
+  - **Cyberpunk Pokémon Center & 2F PokéMart** *(Central SE `(29, 15)`)* — Nurse Joy, PC, Name Rater / Move Deleter & Relearner, full-tier PokéMart (`Ultra Ball`, `Max Potion`, `Full Restore`, `Revive`, `Max Repel`). News ticker mentions *"Power Drawn to Unknown Source..."* and *"Seen Flying Over Old Bay..."*.
+  - **`Exchange Service Corner`** *(West Sector `(24, 21)`)* — 4 BP Clerks: Held Items (`Leftovers 24BP`, `Quick Claw 24BP`, `Weakness Policy 24BP`, `Air Balloon 24BP`, `Eject Pack 24BP`, `Life Orb 48BP`, etc.) + Husband & Wife **BP Move Tutors** (`Thunder Wave 12BP`, `Body Slam 12BP`, `Shadow Ball 24BP`, `Flamethrower 24BP`, `Psychic 24BP`, `Earthquake 24BP`, etc.).
+  - **`Athanto Colosseum`** *(East Sector `(11, 19)`)* — Online Pokémon Showdown export/multiplayer (`https://monomyth.jp/showdown`, `TrainerTag`).
+  - **IV Judge & Frontier Lounge** *(North Sector West `(5, 15)`)* — 70-year Pokémon Breeder IV Judge (`(7, 3)`).
+  - **Staff Union Elevator** *(West Sector NW Upper Terrace `(21, 2)`)* — Guarded by bald sunglasses NPC who grants Astra free access back down to Huan's Kitchen Workers' Union & Staff Tunnels (useful for returning to the Mousehole Supply Closet once we have Pokéblocks!).
 
 
 <hr>
