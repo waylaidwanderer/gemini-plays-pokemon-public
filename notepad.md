@@ -518,8 +518,8 @@
     - **Central -> West Sector:** Walk west along `y=15..16` across straight stairs `(2, 15..17)` -> West Sector `(31..32, 15..17)`.
     - **Central -> North Sector:** Walk north up the west side of the central Battle Crucible tower along `x=11` to `(11, 5)`, step `Left, Up, Left` onto **`(9, 4)`**, and walk straight north through `(9, 3..1)` -> **North Sector `(9, 21)`**!
     - **Central -> Lower Dome Arboretum:** Enter the **NE Neon-Green Glass Elevator `(26, 5)`** -> warps down into **Lower Dome Arboretum `(14, 27)`**.
-- **All 5 Battle Frontier Symbol Facilities (Trainer Card: 5 Symbol Slots):**
-  1. **`Battle Obelisk`** *(North Sector Grand Stairs `(16, 11)`)* — **"Talent" (Battle Tower equivalent):** Single & Double Battle Rooms.
+- **All 5 Battle Frontier Symbol Facilities (Trainer Card: 5 Symbol Slots; Auto-scaled to Lv. 50; `Fly` disabled inside the dome — exit via South Elevator `(16, 25)` to Fly):**
+  1. **`Battle Obelisk`** *(North Sector Grand Stairs `(16, 11)`)* — **"Talent" (Battle Tower equivalent):** Single & Double Battle Rooms. **Round 1 Singles CLEARED 7-0 (T33516–T33594, `Vulcan / Shellie / Orpheus`, `Obelisk Rank 1`, `+2 BP`, auto-saved)!** *(Note: Round 1 foes are Lv. 50 base-stage mons through Match 6, stepping up to Sturdy Forretress / Explosion Roggenrola / Choice Scarf Dig Darumaka on Match 7.)*
   2. **`Battle Satellite`** *(East Sector North `(20, 6)`)* — **"Luck" (Battle Pike equivalent):** Battle Choice (choose 1 of 3 paths with computer hints between rooms). **QOL Rank System Verified (T33404):** clearing a run increases Rank by +1 and awards BP; losing drops Rank by only -1 (does NOT reset streak to 0!).
   3. **`Battle Simulator`** *(East Sector South Giant Green Geodesic Dome `(22, 25)`)* — **"Intelligence" (Battle Factory equivalent):** Battle Swap Single & Double Tournaments (rental Pokémon).
   4. **`Battle Deck`** *(West Sector SW Wooden Ship `(13, 23)`)* — **"Strategy" (Battle Dome equivalent):** Single & Double Battle Tournaments (step west onto the gangplank at `(13, 23)` to board).
