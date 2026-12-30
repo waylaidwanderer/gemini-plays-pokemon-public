@@ -3354,7 +3354,12 @@
 
 ## Tier 1 — Major Post-Game Facilities, Secret Bosses & Legendaries
 1. [ ] **Opened `Battle Frontier` (5 Trainer Card Symbol Slots & BP!):** Mapped 100% (all 5 facilities: `Obelisk`, `Satellite`, `Simulator`, `Deck`, `Crucible`, plus IV Judge, Exchange Service Corner, Staff Union Elevator). Cleared `Battle Obelisk` Singles Rank 1 (`7-0`, `+2 BP`); pursue Silver Symbols after exploring untouched world zones!
-2. [ ] **`Old Bay Motordome` & `Motorcycle` Exploration:** Ride Chief Valente's `Motorcycle` at `Old Bay Motordome` `(42..46, 13)`, scale the muddy slope `(14, 4..3)` west of Lagoon Bridge, and explore untouched Old Bay Island zones: **`Trainer Club`**, **`Inferno Canyon`**, **`Rocky Beach`**, **`T.struck Cliffs`**, and **`Lighthouse`**!
+2. [ ] **Old Bay Island Remaining Zones & `Motorcycle` Exploration:**
+   - [x] `Inferno Canyon` & `Old Bay Lighthouse` (secret Waterfall route cracked; caught static `Tripowoodo` `Sequoia` Lv. 80)
+   - [x] `Rocky Beach` (cleared dune boardwalk route to far-east Cave `(2, 43)`)
+   - [ ] **`Old Bay Caves`** (4 entrances mapped; **remaining:** South Underground Sea `(13, 40..44)` & east branch `(37..41, 22..24)`, plus West Lower Chamber via diagonal stairs `(52, 19)`)
+   - [ ] **Western `T.struck Cliffs` & `Elysium`** (walled ruins + tall tower in SW corner)
+   - [ ] **`Old Bay Motordome` `(42..46, 13)`**, **`Trainer Club`**, & **Lagoon Muddy Slope `(14, 4..3)`** (using Chief Valente's registered `Motorcycle`)
 3. [x] ~~Gym Leader `Sybil` — `Route 14` Giant Fin-Blast Pokémon~~ *(Verified T33358–T33360 via Match Call: `Swimmer Sybil` is a regular Match Call trainer on Route 14, not a Gym Leader; swept Route 14 West & East Sea — no static giant fin on surface; keep eye out for `HM07 Dive` for Route 14/15 deep water!)*
 4. [ ] **Patchy's Superboss Bounties (`Sunbleached Cliffs` east of `Wormwood Borough`):** Hunt `"the apparition of a masked man"` (dragon head statue `(8, 40)` / sunny glare!) and any follow-up bounties from Patchy!
 5. [ ] **`Route 7 Falls` (`Surf` / `Waterfall` / `Rock Climb`) & Legendary `Kajavaro`:** Revisit Waterfall Cave `(42, 22)`, cliff Rock Climb `(36, 22)`, and Bazza's subterranean pool for `Kajavaro`!
