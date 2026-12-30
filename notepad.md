@@ -529,6 +529,7 @@
   - **`Exchange Service Corner`** *(West Sector `(24, 21)`)* — 4 BP Clerks: Held Items (`Leftovers 24BP`, `Quick Claw 24BP`, `Weakness Policy 24BP`, `Air Balloon 24BP`, `Eject Pack 24BP`, `Life Orb 48BP`, etc.) + Husband & Wife **BP Move Tutors** (`Thunder Wave 12BP`, `Body Slam 12BP`, `Shadow Ball 24BP`, `Flamethrower 24BP`, `Psychic 24BP`, `Earthquake 24BP`, etc.).
   - **`Athanto Colosseum`** *(East Sector `(11, 19)`)* — Online Pokémon Showdown export/multiplayer (`https://monomyth.jp/showdown`, `TrainerTag`).
   - **IV Judge & Frontier Lounge** *(North Sector West `(5, 15)`)* — 70-year Pokémon Breeder IV Judge (`(7, 3)`).
+  - **Ranking Hall** *(North Sector East `(27, 15)`)* — 5 Ranking Boards tracking Single/Double records for all 5 Frontier facilities (`Battle Obelisk`, `Battle Satellite`, `Battle Simulator`, `Battle Deck`, `Battle Crucible`).
   - **Staff Union Elevator** *(West Sector NW Upper Terrace `(21, 2)`)* — Guarded by bald sunglasses NPC who grants Astra free access back down to Huan's Kitchen Workers' Union & Staff Tunnels (useful for returning to the Mousehole Supply Closet once we have Pokéblocks!).
 
 
