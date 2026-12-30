@@ -9,7 +9,7 @@
 6. [ ] **Escaped `Boss KCLN-285`:** Track down where `KCLN-285` fled after escaping the `Abandoned Lab`!
 
 ## Tier 2 — Post-Game NPC Reunions, Weddings & Sidequests
-7. [ ] **Fabrizia & Santana's Wedding:** Check `North Edelweiss` & `Speedwell` (mentioned by Monty in Chamomile Town!).
+7. [x] **Fabrizia & Santana's Wedding (True Ending Epilogue — COMPLETED T33055–T33320!):** Triggered via Santana's PokéNav call upon stepping off Magnus's Sky-Bridge Summit -> Don Luciano at `La Cosa Nostra (10, 13)` (auto-saved cleanly at `Time 609:25`). Completed Wedding ceremony, Sunset Riverside, Reception, Chamomile breakfast, Webbed Woods farewell, Motorcycle ride West, True Credits & `THE END`.
 8. [ ] **`Captain Stanley` on `Route 12` Hills** & **`Runaground` Surf Lower Deck** (stern cabin doors / stowaway girl lead).
 9. [ ] **`César` at the Old Caravan on `Route 9`** (`"Viva la Unión Rosa"` PokéNav call!).
 10. [ ] **Uncle Zhao in `Port Ginseng`** (report back about `Huan`'s Kitchen Workers' Union!).
