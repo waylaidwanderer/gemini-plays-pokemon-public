@@ -20,7 +20,7 @@
    - [ ] Find and defeat their remaining Red Dragon brothers hidden across Old Bay Island!
 8. [ ] **`Kontence` & the 3 Legendary Beetle Pokémon on Old Bay Island (`1 / 3` Caught — ACTIVE!):**
    - [x] **Beetle #1 (`No. 358 Binburdos`, Bug/Electric, Lv. 80 — CAUGHT T34675!):** Cleared **`Thunderstruck Cliffs` Summit Cave `(41, 22)`** lightning-storm sanctuary, caught **`Binburdos Lv. 80`** in an `Ultra Ball` (nicknamed **`Vajra`**, Box 2, `PokéDex 63`, `+118 Promethium`), clearing the sanctuary thunderstorm!
-   - [ ] **Beetle #2 (`No. 357`, Ice/Bug — `...uno` parallel?):** Search **`Snowy Mountain` East Cave Entrance** (visible in NE corner of `screenshots/old_bay_island_map.png`)!
+   - [ ] **Beetle #2 (`No. 357`, Ice/Bug — `...uno` parallel?):** Far-NE Snowy Mountain map icon turned out to be a **Locked Secluded Cabin `(36, 50)`** (`"The door to this secluded cabin is locked up tight. You'll need a key."`, T35880)! Continue sweeping Snowy Mountain (NE corridor north of `(38, 38)`, east of `(36, 24)`, and unexplored western/northern Snowy Mountain Plateau) for both the Ice Beetle cave AND keep eye out for the **Secluded Cabin Key**!
    - [ ] **Beetle #3 (`No. 359`, Fire/Bug — `...tres` parallel?):** Search **`Inferno Canyon`** for a hidden fiery beetle sanctuary cave!
 
 ## Tier 2 — Post-Game NPC Reunions, Weddings & Sidequests
