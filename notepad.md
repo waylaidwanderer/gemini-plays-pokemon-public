@@ -3373,6 +3373,7 @@
 5. [ ] **`Route 7 Falls` (`Surf` / `Waterfall` / `Rock Climb`) & Legendary `Kajavaro`:** Revisit Waterfall Cave `(42, 22)`, cliff Rock Climb `(36, 22)`, and Bazza's subterranean pool for `Kajavaro`!
 6. [ ] **Escaped `Boss KCLN-285`:** Track down where `KCLN-285` fled after escaping the `Abandoned Lab`!
 7. [ ] **Johto Dragon Brothers on Old Bay Island (`1 / ?` Defeated):** Defeated **`Red Dragon Haruto`** on the secret `Old Bay Coast (63, 33)` flower cliff south of Abandoned Lab (`+₽10,440`, `+458 Promethium`, `Dragon Gem`s, T33659–T33702)! Find and defeat his brothers hidden across Old Bay Island!
+8. [ ] **`Kontence` & the 3 Legendary Beetle Pokémon on Old Bay Island (`0 / 3` — ACTIVE!):** Chased beetle-collector rival `Kontence` into **`Thunderstruck Cliffs` Summit Cave `(41, 22)`** (lightning sanctuary at `(12, 48)`). Hunt all 3 elemental Legendary Beetles on Old Bay Island (Electric = `Thunderstruck Cliffs`, likely Fire = `Inferno Canyon` & Ice = `Snowy Mountain` east cave)!
 
 ## Tier 2 — Post-Game NPC Reunions, Weddings & Sidequests
 7. [x] **Fabrizia & Santana's Wedding (True Ending Epilogue — COMPLETED T33055–T33320!):** Triggered via Santana's PokéNav call upon stepping off Magnus's Sky-Bridge Summit -> Don Luciano at `La Cosa Nostra (10, 13)` (auto-saved cleanly at `Time 609:25`). Completed Wedding ceremony, Sunset Riverside, Reception, Chamomile breakfast, Webbed Woods farewell, Motorcycle ride West, True Credits & `THE END`.
