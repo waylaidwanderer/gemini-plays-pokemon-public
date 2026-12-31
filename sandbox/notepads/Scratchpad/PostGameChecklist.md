@@ -13,7 +13,10 @@
 4. [ ] **Patchy's Superboss Bounties (`Sunbleached Cliffs` east of `Wormwood Borough`):** Hunt `"the apparition of a masked man"` (dragon head statue `(8, 40)` / sunny glare!) and any follow-up bounties from Patchy!
 5. [ ] **`Route 7 Falls` (`Surf` / `Waterfall` / `Rock Climb`) & Legendary `Kajavaro`:** Revisit Waterfall Cave `(42, 22)`, cliff Rock Climb `(36, 22)`, and Bazza's subterranean pool for `Kajavaro`!
 6. [ ] **Escaped `Boss KCLN-285`:** Track down where `KCLN-285` fled after escaping the `Abandoned Lab`!
-7. [ ] **Johto Dragon Brothers on Old Bay Island (`1 / ?` Defeated):** Defeated **`Red Dragon Haruto`** on the secret `Old Bay Coast (63, 33)` flower cliff south of Abandoned Lab (`+₽10,440`, `+458 Promethium`, `Dragon Gem`s, T33659–T33702)! Find and defeat his brothers hidden across Old Bay Island!
+7. [ ] **Red Dragon Brothers on Old Bay Island (`2 / ?` Defeated):**
+   - [x] **`Red Dragon Haruto`** (secret `Old Bay Coast (63, 33)` flower cliff south of Abandoned Lab; `+₽10,440`, `+458 Promethium`, `Dragon Gem`s, T33659–T33702)
+   - [x] **`Red Dragon Shinji` ("the Red Dragon of Kanto")** (`Thunderstruck Cliffs` upper golden cliff overlook `(22, 21)`, west of Summit Cave `(41, 22)` & map board `(36, 20)`; 6-mon Sandstorm Doubles Lv. 82–87: `Khobisst`, `Alchetrice` [Dragon/Steel `Alchemist`], `Boruketel`, `Gliscor`, `Albongo`, `Brekyasaur Lv. 87`; defeated 1st try `0/4` items, `+₽10,440`, `+449 Promethium`, `Dragon Gem`s, T34712–T34739!)
+   - [ ] Find and defeat their remaining Red Dragon brothers hidden across Old Bay Island!
 8. [ ] **`Kontence` & the 3 Legendary Beetle Pokémon on Old Bay Island (`1 / 3` Caught — ACTIVE!):**
    - [x] **Beetle #1 (`No. 358 Binburdos`, Bug/Electric, Lv. 80 — CAUGHT T34675!):** Cleared **`Thunderstruck Cliffs` Summit Cave `(41, 22)`** lightning-storm sanctuary, caught **`Binburdos Lv. 80`** in an `Ultra Ball` (nicknamed **`Vajra`**, Box 2, `PokéDex 63`, `+118 Promethium`), clearing the sanctuary thunderstorm!
    - [ ] **Beetle #2 (`No. 357`, Ice/Bug — `...uno` parallel?):** Search **`Snowy Mountain` East Cave Entrance** (visible in NE corner of `screenshots/old_bay_island_map.png`)!
