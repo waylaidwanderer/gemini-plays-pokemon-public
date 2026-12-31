@@ -5,7 +5,8 @@
 2. [ ] **Old Bay Island Remaining Zones & `Motorcycle` Exploration:**
    - [x] `Inferno Canyon` & `Old Bay Lighthouse` (secret Waterfall route cracked; caught static `Tripowoodo` `Sequoia` Lv. 80)
    - [x] `Rocky Beach` (cleared dune boardwalk route to far-east Cave `(2, 43)`)
-   - [ ] **`Old Bay Caves`** (4 entrances mapped; **remaining:** South Underground Sea `(13, 40..44)` & east branch `(37..41, 22..24)`, plus West Lower Chamber via diagonal stairs `(52, 19)`)
+   - [x] **Secret `Black Sands Restricted Island` — Air Defense Array** (CLEARED T34288–T34421! Defeated 3 camo `Mercenary Rogue` holdouts + `Mercenary C.O.` Lv. 87–89 Doubles, resolved anti-air flak cannon mutiny cutscene, looted `PP Up`, `Abi. Capsule`, `Nugget`, `Net Ball`, `X Defend`)
+   - [ ] **`Old Bay Caves`** (6 entrances mapped; **remaining:** South Underground Sea `(13, 40..44)` & east branch `(37..41, 22..24)`, plus West Lower South Cavern `(50, 24+)` below diagonal stairs `(52, 19)`)
    - [ ] **Western `T.struck Cliffs` & `Elysium`** (walled ruins + tall tower in SW corner)
    - [ ] **`Old Bay Motordome` `(42..46, 13)`**, **`Trainer Club`**, & **Lagoon Muddy Slope `(14, 4..3)`** (using Chief Valente's registered `Motorcycle`)
 3. [x] ~~Gym Leader `Sybil` — `Route 14` Giant Fin-Blast Pokémon~~ *(Verified T33358–T33360 via Match Call: `Swimmer Sybil` is a regular Match Call trainer on Route 14, not a Gym Leader; swept Route 14 West & East Sea — no static giant fin on surface; keep eye out for `HM07 Dive` for Route 14/15 deep water!)*
