@@ -2379,7 +2379,22 @@
   - **Sailor Stanley `(18, 45)` (`north of stairs (17..18, 49)`) — DEFEATED Turn 3499:** 3 Pokémon — Red/Gold `Shellos` ♂ Lv25 (`Water`, `Water Pulse`) + **`Geckgrande` ♀ Lv26** (`1x` Grass & `1x` Psychic, `Slam`) + Green/Cyan `Shellos` ♀ Lv25 (`Dusk/Friend Ball`); prize **`¥936`** w/ `Amulet Coin` + registered in **PokéNav Match Call** (`Electra` hit Lv27!).
   - **Rusted Payphone `(24, 30..31)` (`north of stairs (22..23, 36)`, `Verified Turns 3506–3514`):** Calls **Big Bro** for `¥50` — checks PokéDex (`82` seen / `42` caught), shares East Coast pirate galleon lore (`"Athanto's East coast used to thrive with piracy. I wonder where those great galleons all ended up...?"`), and offers to save; west of east-facing jump ledge `(19, 33..35)` sit **Red Item Ball `(18, 34)`** + **Blue Apricorn Tree `(13, 34)`** (`gated by the Acro Bike pond rail / Surf pond at (19, 20) -> (9, 18), as Mandrake City's southwest edge (2..23, 46) is fenced`).
   - **Luchador El Místico `(31, 22)` — DEFEATED Turn 3541:** 2 Pokémon — `Meditite` ♂ Lv25 (`Detect`, `Calm Mind`, Fighting/Psychic) + `Barada` ♀ Lv26 (`Dusk/Friend Ball`, Psychic move); prize **`¥1,092`** w/ `Amulet Coin` + registered in **PokéNav Match Call** (`Demeter` hit Lv29 + learned `Synthesis` over `Mega Drain`, `Seraph` hit Lv28 + learned `Flame Burst` over `Incinerate`, `Anansi` hit Lv28 & skipped `Sucker Punch`; verified Badge #3 exact soft level cap = **`Lv29`**!).
-  - **Hidden Bush `(20, 23)` (`Collected Turn 3544`):** **`1x Ether`**! Adjacent Acro Bike pond rail `(19, 20) -> (12, 20)` has a 2-tile side-hop gap to `(12, 18) -> (9, 18)`.
+  - **Hidden Bush `(20, 23)` (`Collected Turn 3544`):** **`1x Ether`**!
+  - **Up-and-Coming Trainer `#9 / 16` (`Mandrake Border (23, 4)`, Safari-Hat Backpacker, `Verified Turns 35811–35812`):** `3v3`, stated level **`~Lv25`** (`"Let's make it fair. Three versus three. My Pokémon are about lv25."`).
+  - **Acro Bike Pond Rail & Western Ridge (`(19, 20) -> (12, 20) -> (12, 18) -> (8, 18)`, `Cleared Turns 35816–35822`):**
+    - Ride `Left` onto white Acro Bike rail `(19, 20) -> (12, 20)`, press **`["B+Up", "sleep 500", "B+Up", "sleep 500"]`** across intermediate 1-tile rail platform `(12, 19)` onto `(12, 18)`, and ride `Left` off `(9, 18)` onto western road `(6..8, 17..28)`.
+    - **Southern Pocket (`via (7, 28) -> (12, 28) -> (12, 33)`):** **`Blue Apricorn Tree (13, 34)`** (`1x Blu. Apricorn`, `Collected Turn 35819`) + **`Red Item Ball (18, 34)`** = **`1x PP Max`** (`Collected Turn 35820`; do not jump east off one-way ledge `(19, 33..35)` if continuing to `The Farmstead`).
+    - **Northwest Pass to `The Farmstead` (`via stairs (6..7, 16) -> (7, 13) -> (4, 13) -> (4, 11) -> (0, 11)`):** Crosses seamless west border **`Route 12 (0, 11) <-> The Farmstead (39, 6)`** (`Verified Turn 35822`).
+
+## The Farmstead (`Route 12 (0, 11) <-> The Farmstead (39, 6)`, `Entered Turn 35822`)
+- **Overview (`Resolving Otto's Turn 3326 Rancher Rumor`):** Overgrown, abandoned ranch gated by **`HM01 Cut` sapling `(30, 6)`** (`chopped Turn 35823`; grimy unreadable sign `(19, 6)`, `Secret Power` vine tree `(17, 5)`). Stepping onto stairs `(20, 17)` prints `"Something is lurking here..."`, and `(10, 21)` outside the collapsed red barn prints `"It must be close by..."`.
+- **Items & Landmarks:**
+  - **Northwest Greenhouse:** `(13, 9..10)` *(check after Douglas battle)*.
+  - **Northeast Crop Field Blue Item Ball:** `(27, 17)` *(reachable via `(22, 29) -> (23, 29) -> Up`; collect after Douglas battle)*.
+  - **Overgrown Farmhouse Front Porch Red Item Ball:** `(12, 34)` *(tree burst out through farmhouse roof; collect after Douglas battle)*.
+- **Post-Game Superboss — `Destitute Douglas` (`(11, 37)`, `Engaged Turn 35839`):**
+  - **Lore (`Turns 35834–35836`):** Ousted former Elite Four #1 tycoon hiding out at the ruined ranch after Iris replaced him on the Elite Four (`"with that dusted old thief!"` = `Don Luciano`) and defeated `Stenvard`, crashing his stockholders' faith in deregulated industry (`"Empty your pockets, cur! I'll be taking back what's mine!"`).
+  - **Format:** **`6v6` Post-Game Double Battle (`Lv86–87+`)**, leading **`Cubizorm` ♂ `Lv86`** + **`Vakontite` ♂ `Lv87`** (`Intimidate`, spread `Cragalanche`).
 
 ## Mandrake City (`Entered Turn 3552`)
 - **South Seamless Border (`Route 12 (x, 0) <-> Mandrake City (x + 12, 53)`, Verified Turn 3552):** Enters through blue-and-red archway `(24..27, 51..53)`; stepping onto `(26, 45)` plays `"Alright, we're rolling in... 3... 2... 1... Action!"` film-shoot intro! City sign `(28, 40)` reads: **`Mandrake City - Where the sun's warmth is no luxury!`**
