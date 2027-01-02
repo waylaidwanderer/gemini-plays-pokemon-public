@@ -4245,7 +4245,7 @@
 - [x] `East Route 16` (`walked Turn 35384 — 0 Up-and-Coming Trainers along main/east channel`) & `Sunbleached Cliffs` (`100% cleared Turn 35535 — 0 Up-and-Coming Trainers`)
 - [ ] `West Route 16` (`The Spirits' Bog`, between `Wood Avens` & `Wormwood Borough`)
 - [ ] `Route 17` (`Cascade City` to `Charnushka Stop`)
-- [ ] `Route 18` & `Route 19` (`Soot-Snow Trail`)
+- [x] `Route 18` & `Route 19` (`Soot-Snow Trail` — `100% swept Turns 35624–35638; #4 found at Route 18 (94, 10), 3v3 ~Lv45`)
 - [x] `Route 20` (`Fort Elderflower` south to `Onsen Bathhouse` / `Wood Avens` — `#3 found at (13, 127), 3v3 ~Lv50`)
 - [x] `Route 21` (`Upper Wood Avens` to `Camp Tarragon` — `100% swept Turn 35621, 0 Up-and-Coming Trainers`)
 - [x] `Route 22` (`#1 found at (18, 11)`!)
