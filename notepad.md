@@ -2540,8 +2540,8 @@
   - Pokémon Breeder inside reveals **Color Variant inheritance**: *"The offspring of two Pokémon in the same evolution family will have a coat color that is like its parents', if they both look similar."* (`Turn 4265`).
   - Day Care Man stands outside at `(122, 18)`.
 - **North Day Care Pond & Apricorn Alcove (`(119..120, 5..18)`):**
-  - `(119, 7)`: **`1x Blk. Apricorn`** (`Harvested Turn 4272`).
-  - Side stairs `(118, 10..12)` lead down to Day Care Pond `(111..117, 5..9)` (`Surf`-gated western shore visible at `(110, 8..10)`, `Verified Turn 4272`).
+  - `(119, 7)`: **`1x Blk. Apricorn`** (`Harvested Turns 4272 & 35801`).
+  - Side stairs `(118, 10..12)` lead down to Day Care Pond `(111..117, 5..9)` -> `Surf` west to `(110, 8)` -> **Blue-Capped Item Ball `(110, 6)` = `1x Net Ball`** (`Collected Turn 35803`).
 - **Central Pond `Cut` Shortcut (`(106, 24)`):** `Cut` bush at `(106, 24)` bypasses the southern tall grass `(104..109, 27..28)` (`Cleared Turn 4277`).
 - **West Tunnel Exit Apricorn Tree (`(25, 13)`):** **`1x Pnk. Apricorn`** (`Harvested Turn 4360`).
 - **Post-Game Up-and-Coming Trainer (`Route 13 — Edelweiss Side (26, 17)`, Safari-Hat Backpacker, `LOCATED Turn 35668`):** Stationary Gym Challenger outside `Reservoir Tunnel` west exit (`3v3`, stated level **`~Lv30`**).
@@ -4265,7 +4265,7 @@
 - [ ] `Route 4`, `Route 5`, `Route 6`, `Route 7` (+ `Route 7 South` Moldy Cave `(48..49, 45) -> (1..2, 0)`)
 - [ ] `Route 8`, `Route 9`, `Route 10`, `Stardust Dunes`
 - [ ] `Route 11`, `Overgrown Oasis`, `Route 12` (+ Otto's Route 12 outskirts ranch rumor)
-- [ ] `Route 13` (+ `Reservoir Tunnel` lake `(45, 14)` `"BIG DROMEDARY"` check)
+- [x] `Route 13` (`100% swept Turns 35668–35805; #8 found at Edelweiss Side (26, 17), 3v3 ~Lv30; Reservoir Tunnel 2F/3F/Peak cleared for Boss Warwolf's Egg, while "BIG DROMEDARY" awaits HM07 Dive in 1F pool (29..45, 9..17)`)
 - [x] `Route 14`, `Route 15` (`100% swept Turns 35652–35660; #7 found at Route 14 (17, 58), 3v3 ~Lv35`)
 - [x] `East Route 16` (`walked Turn 35384 — 0 Up-and-Coming Trainers along main/east channel`) & `Sunbleached Cliffs` (`100% cleared Turn 35535 — 0 Up-and-Coming Trainers`)
 - [x] `West Route 16` (`The Spirits' Bog` — `#6 found at (41, 19), 3v3 ~Lv40`)

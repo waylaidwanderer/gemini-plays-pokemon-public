@@ -22,7 +22,7 @@
 - [ ] `Route 4`, `Route 5`, `Route 6`, `Route 7` (+ `Route 7 South` Moldy Cave `(48..49, 45) -> (1..2, 0)`)
 - [ ] `Route 8`, `Route 9`, `Route 10`, `Stardust Dunes`
 - [ ] `Route 11`, `Overgrown Oasis`, `Route 12` (+ Otto's Route 12 outskirts ranch rumor)
-- [ ] `Route 13` (+ `Reservoir Tunnel` lake `(45, 14)` `"BIG DROMEDARY"` check)
+- [x] `Route 13` (`100% swept Turns 35668–35805; #8 found at Edelweiss Side (26, 17), 3v3 ~Lv30; Reservoir Tunnel 2F/3F/Peak cleared for Boss Warwolf's Egg, while "BIG DROMEDARY" awaits HM07 Dive in 1F pool (29..45, 9..17)`)
 - [x] `Route 14`, `Route 15` (`100% swept Turns 35652–35660; #7 found at Route 14 (17, 58), 3v3 ~Lv35`)
 - [x] `East Route 16` (`walked Turn 35384 — 0 Up-and-Coming Trainers along main/east channel`) & `Sunbleached Cliffs` (`100% cleared Turn 35535 — 0 Up-and-Coming Trainers`)
 - [x] `West Route 16` (`The Spirits' Bog` — `#6 found at (41, 19), 3v3 ~Lv40`)
