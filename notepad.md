@@ -3056,6 +3056,7 @@
     2. `Darmanitan` ♀ `Lv56` (`Fire`; `Superpower`)
   - **North Wind Ice-Type Move Tutor `(34, 102)` (`Verified Turns 10460–10462`):** Meditating Sage above `(33..34, 107)` offers: *"To any one Ice-type Pokémon of your choosing, I will teach the breath technique to summon the North Wind. Do you accept? > Yes / No"* (saved unused for an Ice-type Pokémon).
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
+  - **Post-Game Up-and-Coming Trainer (`Route 20 (13, 127)`, Safari-Hat Backpacker, `LOCATED Turn 35611`):** Stationary Gym Challenger at the southern U-turn (`3v3`, stated level **`~Lv50`**).
   - **Observed Wild Encounters (`Route 20`):**
     - `Wolfman` ♂ `Lv49` (`#263`, already caught as `Fenrir`)
     - **`Jolet` ♂ `Lv48`** (`#216`, Thunder Pokémon, **`Electric`**, Ability: **`Volt Absorb`**, signature move: `Bolt Chain`, immune to `Hail` chip?! — `CAUGHT Turn 10434` & nicknamed **`Ampere`**!)
@@ -4226,9 +4227,10 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`2 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`3 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
+3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`

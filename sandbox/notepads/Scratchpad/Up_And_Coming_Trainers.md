@@ -6,9 +6,10 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`2 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`3 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
+3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`

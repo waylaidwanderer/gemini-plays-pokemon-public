@@ -74,6 +74,7 @@
     2. `Darmanitan` ♀ `Lv56` (`Fire`; `Superpower`)
   - **North Wind Ice-Type Move Tutor `(34, 102)` (`Verified Turns 10460–10462`):** Meditating Sage above `(33..34, 107)` offers: *"To any one Ice-type Pokémon of your choosing, I will teach the breath technique to summon the North Wind. Do you accept? > Yes / No"* (saved unused for an Ice-type Pokémon).
   - **Southern Highway Bridge Underpass Ambush `(23, 39)` (`CLEARED & CAUGHT Turns 10201–10218`):** Stepping under the shattered southern highway deck at `(23, 39)` triggered `"You get the feeling something is above your head."` -> static/scripted ambush battle against **`#280 Draclobba` ♀ `Lv50`** (`Dragon / Fighting`, Wallop Pokémon, `4'07"`, `15.9 lbs.`; moves: `Seismic Toss`, `Taunt`; flavor prompts: `"Draclobba gestures bodaciously!"` / `"Snow blows between concrete and rebar."`; caught first `Ultra Ball` & nicknamed **`Bellona`**!).
+  - **Post-Game Up-and-Coming Trainer (`Route 20 (13, 127)`, Safari-Hat Backpacker, `LOCATED Turn 35611`):** Stationary Gym Challenger at the southern U-turn (`3v3`, stated level **`~Lv50`**).
   - **Observed Wild Encounters (`Route 20`):**
     - `Wolfman` ♂ `Lv49` (`#263`, already caught as `Fenrir`)
     - **`Jolet` ♂ `Lv48`** (`#216`, Thunder Pokémon, **`Electric`**, Ability: **`Volt Absorb`**, signature move: `Bolt Chain`, immune to `Hail` chip?! — `CAUGHT Turn 10434` & nicknamed **`Ampere`**!)
