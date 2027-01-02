@@ -386,6 +386,7 @@
 
 ## Route 17 — The Cascading Slopes (`South Entry: (12..13, 88) <-> Rest Stop (32..33, 0)`, `Entered Turn 7514`)
 - **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
+- **Post-Game Up-and-Coming Trainer (`Route 17 (15, 86)`, Safari-Hat Backpacker, `LOCATED Turn 35642`):** Stationary Gym Challenger at the southern `Route 17` entrance (`3v3`, stated level **`~Lv40`**).
 - **Wild Encounters (`Snowy Tall Grass`):**
   - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
   - **`Hviskinne`** (`#260` Fabric Tear Pokémon, **`Normal / Ghost`**, Lv38; caught ♀ **`Huldra`** at `(19, 57)` on Turns 7596–7614; uses `Hex`, `Double Team`)
@@ -4228,11 +4229,12 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`4 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`5 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
 3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
 4. **`Route 18` (`Eastern Lava Pass (94, 10)`, Female Safari-Hat Challenger):** `3v3`, stated level **`~Lv45`** (`Verified Turn 35625` — `"Let's make it fair. Three versus three. My Pokémon are about lv45."`).
+5. **`Route 17` (`Southern Entrance (15, 86)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv40`** (`Verified Turn 35642` — `"Let's make it fair. Three versus three. My Pokémon are about lv40."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`
@@ -4244,7 +4246,7 @@
 - [ ] `Route 14`, `Route 15`
 - [x] `East Route 16` (`walked Turn 35384 — 0 Up-and-Coming Trainers along main/east channel`) & `Sunbleached Cliffs` (`100% cleared Turn 35535 — 0 Up-and-Coming Trainers`)
 - [ ] `West Route 16` (`The Spirits' Bog`, between `Wood Avens` & `Wormwood Borough`)
-- [ ] `Route 17` (`Cascade City` to `Charnushka Stop`)
+- [x] `Route 17` (`#5 found at (15, 86), 3v3 ~Lv40`)
 - [x] `Route 18` & `Route 19` (`Soot-Snow Trail` — `100% swept Turns 35624–35638; #4 found at Route 18 (94, 10), 3v3 ~Lv45`)
 - [x] `Route 20` (`Fort Elderflower` south to `Onsen Bathhouse` / `Wood Avens` — `#3 found at (13, 127), 3v3 ~Lv50`)
 - [x] `Route 21` (`Upper Wood Avens` to `Camp Tarragon` — `100% swept Turn 35621, 0 Up-and-Coming Trainers`)

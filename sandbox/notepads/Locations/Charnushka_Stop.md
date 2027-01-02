@@ -23,6 +23,7 @@
 
 ## Route 17 — The Cascading Slopes (`South Entry: (12..13, 88) <-> Rest Stop (32..33, 0)`, `Entered Turn 7514`)
 - **Signpost `(17, 85)` (`Turn 7515`):** `"- Route 17 - / The Cascading Slopes"`
+- **Post-Game Up-and-Coming Trainer (`Route 17 (15, 86)`, Safari-Hat Backpacker, `LOCATED Turn 35642`):** Stationary Gym Challenger at the southern `Route 17` entrance (`3v3`, stated level **`~Lv40`**).
 - **Wild Encounters (`Snowy Tall Grass`):**
   - **`Saigice`** (`#270` Taiga Pokémon, **`Ice / Normal`**, Lv37, evolves into `Albongo`; caught ♀ **`Chione`** at `(12, 85)` on Turns 7519–7527; uses `Icicle Crash`)
   - **`Hviskinne`** (`#260` Fabric Tear Pokémon, **`Normal / Ghost`**, Lv38; caught ♀ **`Huldra`** at `(19, 57)` on Turns 7596–7614; uses `Hex`, `Double Team`)
