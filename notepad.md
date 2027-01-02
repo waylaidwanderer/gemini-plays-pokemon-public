@@ -4213,3 +4213,38 @@
 
 
 <hr>
+
+<h1><code>Scratchpad/Up_And_Coming_Trainers</code></h1>
+
+# Athanto League Rebuild — 16 Up-and-Coming Trainers Checklist
+
+- **Quest Giver:** `Ironbark League Lodgekeeper` (`East Route 26 (162, 0)`, accepted `Turn 15769`, mechanics verified `Turns 22901 & 35270–35271`).
+- **Battle Rules:** Newly spawned stationary talk-to NPCs across Mainland Athanto's routes (`"I'm challenging the Athanto League's Pokémon Gyms! Are you up for a battle?"`). Each enforces a **party-size limit** (`e.g., 3v3`) AND a **level-cap fairness check** (`rejecting teams way above their stated level`).
+- **Strategy:**
+  1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
+  2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
+
+## Discovered Up-and-Coming Trainers (`1 / 16` Located, `0 / 16` Defeated)
+1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
+
+## Mainland Route Sweep Tracker (`Post-Turn 15769`)
+- [ ] `Route 1` & `Route 2` & `Webbed Woods`
+- [ ] `Route 3`
+- [ ] `Route 4`, `Route 5`, `Route 6`, `Route 7` (+ `Route 7 South` Moldy Cave `(48..49, 45) -> (1..2, 0)`)
+- [ ] `Route 8`, `Route 9`, `Route 10`, `Stardust Dunes`
+- [ ] `Route 11`, `Overgrown Oasis`, `Route 12` (+ Otto's Route 12 outskirts ranch rumor)
+- [ ] `Route 13` (+ `Reservoir Tunnel` lake `(45, 14)` `"BIG DROMEDARY"` check)
+- [ ] `Route 14`, `Route 15`
+- [x] `East Route 16` (`walked Turn 35384 — 0 Up-and-Coming Trainers along main/east channel`) & `Sunbleached Cliffs` (`100% cleared Turn 35535 — 0 Up-and-Coming Trainers`)
+- [ ] `West Route 16` (`The Spirits' Bog`, between `Wood Avens` & `Wormwood Borough`)
+- [ ] `Route 17` (`Cascade City` to `Charnushka Stop`)
+- [ ] `Route 18` & `Route 19` (`Soot-Snow Trail`)
+- [ ] `Route 20` (`Fort Elderflower` south to `Onsen Bathhouse` / `Wood Avens`)
+- [ ] `Route 21` (`Upper Wood Avens` to `Camp Tarragon` — check full route; north half walked Turn 35225)
+- [x] `Route 22` (`#1 found at (18, 11)`!)
+- [ ] `Route 23` (`Fort Elderflower` west to `Mt. Thunder 1F`)
+- [ ] `Route 24` (`Barbed Cave` to `Victory Ruin` / `Ironbark Cabin`)
+- [ ] `Route 25` / `Route 26` (`Ironbark Plateau` / east of `Ironbark Cabin` — check if any spawned post-Turn 15769)
+
+
+<hr>
