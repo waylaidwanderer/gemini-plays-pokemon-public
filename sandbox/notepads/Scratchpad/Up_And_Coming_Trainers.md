@@ -25,6 +25,6 @@
 - [ ] `Route 20` (`Fort Elderflower` south to `Onsen Bathhouse` / `Wood Avens`)
 - [ ] `Route 21` (`Upper Wood Avens` to `Camp Tarragon` — check full route; north half walked Turn 35225)
 - [x] `Route 22` (`#1 found at (18, 11)`!)
-- [ ] `Route 23` (`Fort Elderflower` west to `Mt. Thunder 1F`)
+- [x] `Route 23` (`Fort Elderflower` west to `Mt. Thunder 1F` — `#2 found at (66, 36), 3v3 ~Lv55`)
 - [ ] `Route 24` (`Barbed Cave` to `Victory Ruin` / `Ironbark Cabin`)
 - [ ] `Route 25` / `Route 26` (`Ironbark Plateau` / east of `Ironbark Cabin` — check if any spawned post-Turn 15769)

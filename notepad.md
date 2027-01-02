@@ -3108,6 +3108,7 @@
     2. `Slepnolly` ♀ `Lv58` (`Psychic`-type 3-headed 8-legged sheep Fakemon; `Psychic`)
     3. `Shivor` ♀ `Lv58` (`Ice / Dark`[?] dark-cloaked snow maiden Fakemon, Ability: **`Snow Warning`**, `>122 Spe`, `<183 Spe`; `Night Slash`, OHKO'd by `+1` `Psyche`'s `Pollen Puff`)
   - **Elderflower West Gate Dragon Guards `(71, 40)` & `(71, 46)`** (`stationed outside Fort Elderflower's west stone rampart wall x = 72`, plus a guard atop the battlements `(74, 32)`; verified `Turn 11833` that they are non-hostile town guards saying `"Hail. Be well."`, not trainers, and `(67..71, 47..52)` is a closed elevated snow mound).
+  - **Post-Game Up-and-Coming Trainer (`Route 23 (66, 36)`, Safari-Hat Backpacker, `LOCATED Turn 35588`):** Stationary Gym Challenger in the NE pocket (`3v3`, stated level **`~Lv55`**).
 
 ---
 
@@ -4244,7 +4245,7 @@
 - [ ] `Route 20` (`Fort Elderflower` south to `Onsen Bathhouse` / `Wood Avens`)
 - [ ] `Route 21` (`Upper Wood Avens` to `Camp Tarragon` — check full route; north half walked Turn 35225)
 - [x] `Route 22` (`#1 found at (18, 11)`!)
-- [ ] `Route 23` (`Fort Elderflower` west to `Mt. Thunder 1F`)
+- [x] `Route 23` (`Fort Elderflower` west to `Mt. Thunder 1F` — `#2 found at (66, 36), 3v3 ~Lv55`)
 - [ ] `Route 24` (`Barbed Cave` to `Victory Ruin` / `Ironbark Cabin`)
 - [ ] `Route 25` / `Route 26` (`Ironbark Plateau` / east of `Ironbark Cabin` — check if any spawned post-Turn 15769)
 
