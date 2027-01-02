@@ -20,7 +20,7 @@
 - `(51, 27)`: **Snoozing Fisherman** on the east bank of Route 7 Falls — wake him up to receive the **Old Rod** (Key Item, obtained turn 1763!).
 - `(58, 22)`: **`PP Up`** on middle cliff shelf above **Rock Climb wall `(58, 24..26)`** (collected T39028!).
 - `(78, 23..24)` & `(79, 21)`: **Athanto League Gym Challenger `(79, 21)`** (level-matched `3v3 ~Lv. 15` — refuses battle if party is way overleveled!); descending **Rock Climb `(78, 23..24)`** reaches secluded terrace `(76..78, 25..28)` with a **Secret Base indent `(77, 24)`** (verified T39016–T39021).
-- `(37, 25)`: **Red Item Ball** on western waterfall cliff strip behind **horizontal Rock Climb wall `(36, 22)`** (confirmed `"The cliff is steep. A Pokémon may be able to climb it."` turn 1808; revisit with Rock Climb!).
+- `(37, 25)`: **`Carbos`** on western waterfall cliff strip behind **horizontal Rock Climb wall `(36, 22)`** (collected T39039!).
 - `(42, 22)`: **Secret Base indent** on northern edge of the Route 7 Falls water pool (verified T39030; lower bridge waterfall `(45..47, 20..22)` is non-climbable decorative foam).
 - `(84, 14)`: **Wht. Apricorn Tree** (upper-east cliff alcove above Edelweiss Gatehouse, harvested turn 1828).
 - `(55, 10)` & `(55, 8)`: Upper-falls overlook reached via stairs `(61..62, 12..13)` — **Secret Base indent** at `(55, 10)` and **`Calcium` at `(55, 8)`** above the 1st upper waterfall `(48, 10..9)` (collected T38899!). Climbing the **2nd upper waterfall `(49..50, 6..4)`** enters hidden secret map **`Serene Spring`** (see below!).
