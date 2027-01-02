@@ -53,9 +53,12 @@
     - `(18, 38)`: Eroded illegible signpost.
     - **`(15, 15)` (NW waterfall summit):** Blue item ball = **`Miracle Seed`** (collected turn 6599!). *(Waterfall pool `(18+, 17-)` requires Surf/Waterfall to explore further east/north.)*
     - **`(20, 28)` (eastern terrace down stairs `(19, 22)`):** Rope-ladder hole down to **B1F Flower Sanctuary `(20, 35)`**.
-- **B1F Flower Sanctuary & Legendary `Kajavaro` Cutscene (Turns 6615–6627):**
-  - Flower-bridge causeway north (`(20, 35) → (20, 12)`) leads to a peaceful subterranean pool (no wild encounters) guarded by **Barry ("Bazza")**, swimming in the water.
-  - **Cutscene:** We witness the resting legendary Pokémon **`Kajavaro`** (massive skull-masked mountain-backed quadruped!) wake up, nuzzle Bazza, and walk gracefully west across the water. Bazza explains Kajavaro wanders Athanto endlessly and always stops in **Reclaimed Cave** to rest. *(Revisit with **HM Surf** to talk to Bazza in the pool!)*
+- **1F Frigid Water (Verified T39050 & T39057):** Both the entrance lake `(19, 60)` and summit waterfall pool `(18, 17)` display `"This water is frigid - far too cold for any people or Pokémon to swim in."` (non-Surfable!).
+- **B1F Flower Sanctuary & Legendary `No. 354 Kajavaro Lv. 70` (CAUGHT T39156, nicknamed `Cairn`, Box 2, `PokéDex 68`!!):**
+  - Earlier visit (T6615–6627) showed **Barry ("Bazza")** swimming in the subterranean pool with resting `Kajavaro`. Post-game, `Kajavaro` rests peacefully on the east flower bank **`(25..27, 9..10)`** (interact with center tile `(26, 10)` from `(26, 11)`; souvenirs `screenshots/legendary_kajavaro.png` & `screenshots/legendary_kajavaro_battle.png`).
+  - **PokéDex:** `No. 354 Kajavaro`, **Trekking Pokémon**, **Pure Rock**, **`29'10"`**, **`1,093.5 lbs.`**, Ability **`Stamina`** — *"Since before recorded history, dozens of Trainers have 'caught' the endless wanderer, Kajavaro. When they die, it continues its solemn hike to nowhere."*
+  - **Moveset (Lv. 70):** `Thrash`, `Earthquake`, `Rock Slide`, `Stomping Tantrum` (40 PP; EarthBound captions: `"The eternal Kajavaro attacks!"` / `"It guided them over the land..."` / `"Old, solemn eyes peer down."`).
+  - **Capture Note:** Flower Sanctuary is NOT flagged as a dark cave (`Dusk Ball` = `1.0x`), so **`Ultra Ball` (`2.0x`)** / late-turn `Timer Ball` (or `Heavy Ball` at `1,093.5 lbs.`!) are far superior. Chipped to `~4%` red sliver via `Vulcan` `Intimidate` + `ExtremeSpeed` & `Wukong` `Body Slam` (`+4 Def`) and caught in **8 `Ultra Balls`**! *(Note Dex gap: `No. 355 ???` sits between `No. 354 Kajavaro` and `No. 356 Argantim`!)*
 
 ## Serene Spring (Hidden Secret Map North of `Route 7 Falls` via 2nd Upper Waterfall `(49..50, 6..4)`)
 - **Access:** From `Route 7 (55, 11)`, Surf west, climb 1st upper waterfall `(48, 10..9)` (`Calcium` at `(55, 8)`), then climb 2nd upper waterfall `(49..50, 6..4)` into **`Serene Spring (16..17, 51)`**.
