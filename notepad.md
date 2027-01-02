@@ -2789,6 +2789,7 @@
 
 ## Route 18 (`East Entry: (105, 11) <-> Charnushka Stop (-1, 18)`, `Entered Turn 9331`)
 - **Signpost `(104, 8)` (`Verified Turn 9331`):** `"- Route 18 & 19 - / Soot-Snow Trail"`
+- **Post-Game Up-and-Coming Trainer (`Route 18 (94, 10)`, Female Safari-Hat Challenger, `LOCATED Turn 35625`):** Stationary Gym Challenger below the eastern lava pool (`3v3`, stated level **`~Lv45`**).
 - **Environment (`Verified Turns 9331, 9804–9807, & 9921–9925`):** Ash-covered volcanic mountainside dusted with falling soot-snow (`overworld particle animation only — zero in-battle weather banner, so standard 5800ms Unnerve-lead flee timing applies!`) and bordered by molten lava pools (`(88..95, 8..16)`). Both cracked brown volcanic rock (`(85..103, 9..13)+`) AND smooth wavy white snow (`(25..36, 5..11)+`) are **normal non-encounter ground**; wild encounters ONLY spawn in the eastern soot-dusted ash-tuft patches (`(78..83, 9..16)+`) and the western criss-crossed dead winter bramble thickets (`(22..36, 9..16)+`).
 - **Wild Encounters (`Soot-Snow & Winter Bramble Tall Grass`):**
   - **`Monsmoke`** (`#240`, `Poison`, ♂ `Lv42` — spotted `Turn 9806`; already caught as `Fumarole`).
@@ -4227,10 +4228,11 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`3 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`4 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
 3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
+4. **`Route 18` (`Eastern Lava Pass (94, 10)`, Female Safari-Hat Challenger):** `3v3`, stated level **`~Lv45`** (`Verified Turn 35625` — `"Let's make it fair. Three versus three. My Pokémon are about lv45."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`
