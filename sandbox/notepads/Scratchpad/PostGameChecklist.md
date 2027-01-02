@@ -35,7 +35,7 @@
 
 ## Tier 2 — Post-Game NPC Reunions, Weddings & Sidequests
 7. [x] **Fabrizia & Santana's Wedding (True Ending Epilogue — COMPLETED T33055–T33320!):** Triggered via Santana's PokéNav call upon stepping off Magnus's Sky-Bridge Summit -> Don Luciano at `La Cosa Nostra (10, 13)` (auto-saved cleanly at `Time 609:25`). Completed Wedding ceremony, Sunset Riverside, Reception, Chamomile breakfast, Webbed Woods farewell, Motorcycle ride West, True Credits & `THE END`.
-8. [ ] **`Runaground` Surf Lower Deck** (stern cabin doors / stowaway girl lead; `Sailor Stanley` verified as regular Match Call trainer).
+8. [x] **`Runaground` Surf Lower Deck (100% RESOLVED T39185–T39230!):** Swept Route 12 Eastern Surf Archipelago (`Ultra Ball (27, 33)`, `Revive (11, 69)`). In post-game, the entire **SS Rumwagon** and crew have sailed away to the **Battle Frontier** (`Battle Deck`), leaving dry sand, zero hidden items, and one tipsy sailor at `(30, 30)` explaining Cap'n Zander left for the `"New Frontier"`!
 9. [ ] **Don Luciano's Optional Mob Job #1 (`Speedwell` / Augustus's `"the seasoning"`)** (`Rose Union César` verified as regular Match Call trainer).
 10. [x] **Uncle Zhao in `Port Ginseng`** *(Verified T33615–T33617: thanked Astra after Itamifuji's defeat; no extra quest/item after Huan's Kitchen Workers' Union.)*
 11. [x] **Old Bay Lighthouse Escort Quest (COMPLETED T33792–T33858!):** Escorted the West Pier Sailor (`Port Ginseng Docks (23, 44)`) across the canyon, defeated canyon ambush **`Boss Uvbeard ♀ Lv. 85`** (`0/4` items, **`+1,120 Promethium`**), reunited the Sailor & Lighthouse Girl in 4F Lamp Room (Grandpa hired him as the new keeper), and received the Sailor's Morse-code **`Chinchou ♀`** (nicknamed **`Pharos`**, Box 2)!
