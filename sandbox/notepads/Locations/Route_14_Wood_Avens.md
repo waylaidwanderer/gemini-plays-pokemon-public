@@ -9,6 +9,7 @@
 - **Layout & Landmarks:**
   - **South Gatehouse Entrance:** `(18, 68)` (`steps Down into (18, 69) <-> Gatehouse`).
   - **Route Sign `(16, 61)`:** *"-Routes 14 & 15- Athanto's Cold Divide"*
+  - **Post-Game Up-and-Coming Trainer (`Route 14 (17, 58)`, Safari-Hat Backpacker, `LOCATED Turn 35657`):** Stationary Gym Challenger on the southern shoreline cove (`3v3`, stated level **`~Lv35`**).
   - **Rival Reunion & `PKMN Trainer Monty` Boss Battle (`Triggered at (17, 61)`, `CLEARED First Try Turns 5749–5802`, `0` Items Used):**
     - Stepping to `(17, 61)` triggers **Willow** (`waiting at (18, 58)`), who prepares to battle us until **Monty** sprints out of North Gatehouse waving his 4th Badge (`Renaissance Badge`), cuts in front of Willow, and launches a 5-Pokémon Rival Battle (`"Monty's Pokémon look weary."`):
       1. **`#135 Barada`** ♂ Lv32 (`Dark / Psychic`, `Bad Dreams`, `Reflect`, `Hypnosis`, `Extrasensory`) — OHKO'd by `Psyche`'s `Signal Beam` after `Electra` set `Sticky Web`.

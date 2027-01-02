@@ -2588,6 +2588,7 @@
 - **Layout & Landmarks:**
   - **South Gatehouse Entrance:** `(18, 68)` (`steps Down into (18, 69) <-> Gatehouse`).
   - **Route Sign `(16, 61)`:** *"-Routes 14 & 15- Athanto's Cold Divide"*
+  - **Post-Game Up-and-Coming Trainer (`Route 14 (17, 58)`, Safari-Hat Backpacker, `LOCATED Turn 35657`):** Stationary Gym Challenger on the southern shoreline cove (`3v3`, stated level **`~Lv35`**).
   - **Rival Reunion & `PKMN Trainer Monty` Boss Battle (`Triggered at (17, 61)`, `CLEARED First Try Turns 5749–5802`, `0` Items Used):**
     - Stepping to `(17, 61)` triggers **Willow** (`waiting at (18, 58)`), who prepares to battle us until **Monty** sprints out of North Gatehouse waving his 4th Badge (`Renaissance Badge`), cuts in front of Willow, and launches a 5-Pokémon Rival Battle (`"Monty's Pokémon look weary."`):
       1. **`#135 Barada`** ♂ Lv32 (`Dark / Psychic`, `Bad Dreams`, `Reflect`, `Hypnosis`, `Extrasensory`) — OHKO'd by `Psyche`'s `Signal Beam` after `Electra` set `Sticky Web`.
@@ -4230,13 +4231,14 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`6 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`7 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
 3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
 4. **`Route 18` (`Eastern Lava Pass (94, 10)`, Female Safari-Hat Challenger):** `3v3`, stated level **`~Lv45`** (`Verified Turn 35625` — `"Let's make it fair. Three versus three. My Pokémon are about lv45."`).
 5. **`Route 17` (`Southern Entrance (15, 86)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv40`** (`Verified Turn 35642` — `"Let's make it fair. Three versus three. My Pokémon are about lv40."`).
 6. **`Route 16` (`Central Boardwalk (41, 19)`, Female Safari-Hat Challenger):** `3v3`, stated level **`~Lv40`** (`Verified Turn 35648` — `"Let's make it fair. Three versus three. My Pokémon are about lv40."`).
+7. **`Route 14` (`Southern Cove (17, 58)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv35`** (`Verified Turn 35657` — `"Let's make it fair. Three versus three. My Pokémon are about lv35."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`
