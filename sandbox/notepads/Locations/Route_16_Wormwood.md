@@ -66,9 +66,9 @@
 - **Rival `Monty` & `Willow` Confrontation Cutscene (`Triggered at (26, 19)`, `Turns 6570–6576`):**
   - Monty storms out complaining `Wormwood Borough` has no Gym. When Willow arrives and tries to apologize, Monty lashes out at both Willow and Iris (*"Willow, Iris. We're over! And if you don't stay out of my way, for good... You're gonna end up hurt"*) and marches east toward **`Cascade City`**.
   - Willow asks for Iris's help catching up to Monty before something bad happens, revealing **`Cascade City`** just ahead hosts a **Circus run by the 6th Athanto Gym Leader**, and heads east ahead of Iris.
-- **East Cabin `(27, 17)` — `Scientists Adam & Beaker` (`Registered on PokéNav Turn 6581`):**
+- **East Cabin `(27, 17)` — `Scientists Adam & Beaker` (`Registered on PokéNav Turn 6581`, `Re-verified In Person Turns 35893–35894`):**
   - Independent conservationists investigating falling swamp birth-rates and empty nests (`cf. Route 16 Woven Nests at (20..21, 4) & (38..39, 4)`).
-  - **Quest:** Call **`Scientists Adam & Beaker`** on the PokéNav whenever we find a **nest with a Pokémon Egg in it** for a reward!
+  - **Verified In-Person Dialogue (`Turns 35893–35894`, while carrying `Boss Warwolf's Egg`):** `Adam (5, 6)` asks `"Have you found a nest with live Pokémon Eggs?"` and `Beaker (6, 6)` explains `"If we don't study them, we may fail to save this swamp"`, proving `Boss Warwolf's Egg` (`Reservoir Tunnel Peak`) is an unrelated alpine quest and `Adam & Beaker` specifically require finding a **swamp nest with live Pokémon Eggs** (`check East Route 16 Cut-gated southern shore (32, 12 -> 30, 17)`!).
   - **Cabin Porch Exit Note (`Verified Turn 6584`):** Exiting a Wormwood cabin warps onto its elevated wooden porch (`e.g. (27, 18)` or `(12, 17)`), which is bounded on the sides by porch railings — always wait `"sleep 1500"` after exiting and press `Down` once to step off the porch onto the road before walking `Left`/`Right`!
 - **West Cabin `(12, 16)`:** Commune hangout cabin; trainers mention the **Double Battle and Trade Houses** and **ghost stories about the swamp East of Wormwood Borough**.
 - **`Trade Club` / `Trade House` `(25, 10)` (`Entered Turn 6647, Rare Trader Verified Turn 35505`):**
