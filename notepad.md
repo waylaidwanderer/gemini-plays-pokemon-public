@@ -288,6 +288,11 @@
   - **`Ninja Boy Jobin` `(15, 19)` (`CLEARED Turn 35410`, `3 Pokémon`):** Disguised at `(15, 19)`; `Koffing` ♀ `Lv38`, `Gunkluster` `Lv40`, `Koffing` ♂ `Lv39`.
   - **`Ace Trainer Savanna` `(11, 10)` (`CLEARED Turn 35415`, `3 Pokémon`, PokéNav registered):** `Jolet` ♀ `Lv39`, `Froslass` ♀ `Lv39`, `Khobisst` ♀ `Lv40`.
   - **Southwest `HM08 Rock Climb` Terrace `(11, 24..26) -> (11, 27)` (`CLEARED Turn 35422`):** Holds Blue-Capped Item Ball **`(14, 27)` = `1x Protect. Pads`**!
+  - **`Ace Trainer Clark` `(52, 34)` (`CLEARED Turn 35431`, `3 Pokémon`):** `Riotgeare` ♀ `Lv38` (`0.25x` Bug), `Scolipede` ♂ `Lv40`, `Poliwrath` ♀ `Lv40`.
+  - **Lower Signpost `(41, 36)` (`Verified Turn 35434`):** *"- Sunbleached Cliffs - May the sun's light stain all bright. / Hero's Beacon Memorial ahead."*
+  - **Southern Sunbleached Limestone Causeway & `Hero's Beacon Memorial` `(8, 40)` (`via staircase (43, 41..42)`, `Explored Turns 35437–35442`):**
+    - **Blue-Capped Item Ball `(30, 42)` (`COLLECTED Turn 35439`):** **`1x Max Revive`**!
+    - **`Hero's Beacon Memorial` `(8, 40)` (`Inspected at 05:37 AM pre-dawn on Turn 35441–35442`):** *"There was once a statue here. A memorial. / It's crumbled away, now."*
 
 
 <hr>
