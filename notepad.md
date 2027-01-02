@@ -2739,7 +2739,7 @@
 - `(37, 25)`: **Red Item Ball** on western waterfall cliff strip behind **horizontal Rock Climb wall `(36, 22)`** (confirmed `"The cliff is steep. A Pokémon may be able to climb it."` turn 1808; revisit with Rock Climb!).
 - `(42, 22)`: **Waterfall Cave Entrance** on northern edge of the Route 7 Falls water pool (Otto's rumor: cave full of ice-cold crystal-clear water; **Surf-gated** across the falls pool — revisit with HM Surf!).
 - `(84, 14)`: **Wht. Apricorn Tree** (upper-east cliff alcove above Edelweiss Gatehouse, harvested turn 1828).
-- `(55, 10)` & `(55, 8)`: Upper-falls overlook reached via stairs `(61..62, 12..13)` — **Secret Base indent** at `(55, 10)` and **Red Item Ball at `(55, 8)`** above the upper waterfall pool (revisit with Surf/Waterfall!).
+- `(55, 10)` & `(55, 8)`: Upper-falls overlook reached via stairs `(61..62, 12..13)` — **Secret Base indent** at `(55, 10)` and **`Calcium` at `(55, 8)`** above the 1st upper waterfall `(48, 10..9)` (collected T38899!). Climbing the **2nd upper waterfall `(49..50, 6..4)`** enters hidden secret map **`Serene Spring`** (see below!).
 
 ## Trainers
 - **Fisherman Finley `(25, 40)`:** Kokunai♂ Lv. 13 (Water/Dark?, `Feint Attack`), Kokunai♀ Lv. 13 (Swift Swim in Rain, `Feint Attack`) — defeated turn 1483, registered on **PokéNav Match Call** (turn 1487).
@@ -2772,6 +2772,15 @@
 - **B1F Flower Sanctuary & Legendary `Kajavaro` Cutscene (Turns 6615–6627):**
   - Flower-bridge causeway north (`(20, 35) → (20, 12)`) leads to a peaceful subterranean pool (no wild encounters) guarded by **Barry ("Bazza")**, swimming in the water.
   - **Cutscene:** We witness the resting legendary Pokémon **`Kajavaro`** (massive skull-masked mountain-backed quadruped!) wake up, nuzzle Bazza, and walk gracefully west across the water. Bazza explains Kajavaro wanders Athanto endlessly and always stops in **Reclaimed Cave** to rest. *(Revisit with **HM Surf** to talk to Bazza in the pool!)*
+
+## Serene Spring (Hidden Secret Map North of `Route 7 Falls` via 2nd Upper Waterfall `(49..50, 6..4)`)
+- **Access:** From `Route 7 (55, 11)`, Surf west, climb 1st upper waterfall `(48, 10..9)` (`Calcium` at `(55, 8)`), then climb 2nd upper waterfall `(49..50, 6..4)` into **`Serene Spring (16..17, 51)`**.
+- **Secret Mythical Encounter — `No. 356 Argantim Lv. 70` (CAUGHT T38948, nicknamed `Talos`, Box 2, `PokéDex 67`!):**
+  - Found floating on the central lake island **`(25, 28)`** (`screenshots/legendary_argantim.png`).
+  - **PokéDex:** `No. 356 Argantim`, **Sentinel Pokémon**, **Electric / Psychic**, `8'10"`, `249.8 lbs.` — *"Argantim is a peculiar species that floats around observing different forms of life on Earth. It makes a strange vibrating hum as it moves."*
+  - **Moveset (Lv. 70):** `Lock-On` (2-turn sure-hit), `Zap Cannon`, `Psychic`, `Cosmic Power` (40 total PP; EarthBound-style battle captions: `"The enigmatic Argantim attacks!"` / `"Cosmic voyager, purpose unknown."` / `"Argantim refuses to be compromised."`).
+  - **Strategy:** Ground-type `Shellie Lv. 100` (`Leftovers`) completely walls `Zap Cannon` & tanks `Psychic`; chipped to ~7% red HP and caught cleanly in an **`Ultra Ball`**.
+- **Layout:** Northern headwater river `(30..31, 17..23)` is sealed by river boulder `(30..31, 16)`. Western forest trail (`(18, 25)` shore -> `(14, 26)` -> `(10, 40)` -> `(13, 48)` -> `(14, 50)`) loops cleanly back to the entrance waterfall `(16..17, 52)` with no items/trainers.
 
 
 <hr>
@@ -3490,7 +3499,9 @@
      - [ ] **Minor Old Bay Pockets:** `Old Bay Caves` (`South (7..13, 40..44)` & `SW (54..57, 39..42)`), `Chunk 2 (59, 48)` item, `Chunk 2 (35, 46..47)` Rock Smash, `NW West Chunk (-3, 24)` item, `T.struck Cliffs (53..54, 67)` stairs. *(Cleared `Honeysuckle Farms` 100% T38213–T38225 & `Chunk 3 (35..36, 56..59)` Rock Climb -> `Chunk 5 (9..10, 45)` Rock Smash -> Nature Reserve Plaza T38231–T38283!)*
 3. [x] ~~Gym Leader `Sybil` — `Route 14` Giant Fin-Blast Pokémon~~ *(Verified T33358–T33360 via Match Call: `Swimmer Sybil` is a regular Match Call trainer on Route 14, not a Gym Leader; swept Route 14 West & East Sea — no static giant fin on surface; keep eye out for `HM07 Dive` for Route 14/15 deep water!)*
 4. [ ] **Patchy's Superboss Bounties (`Sunbleached Cliffs` east of `Wormwood Borough`):** Hunt `"the apparition of a masked man"` (dragon head statue `(8, 40)` / sunny glare!) and any follow-up bounties from Patchy!
-5. [ ] **`Route 7 Falls` (`Surf` / `Waterfall` / `Rock Climb`) & Legendary `Kajavaro`:** Revisit Waterfall Cave `(42, 22)`, cliff Rock Climb `(36, 22)`, and Bazza's subterranean pool for `Kajavaro`!
+5. [ ] **`Route 7 Falls` (`Surf` / `Waterfall` / `Rock Climb`) & Secret Legendaries (`Argantim` [CAUGHT!] & `Kajavaro`):**
+   - [x] **Hidden `Serene Spring` & Secret Mythical `No. 356 Argantim Lv. 70` (CAUGHT T38948!!):** Climbed upper waterfalls `(48, 10..9)` (`Calcium (55, 8)`) & `(49..50, 6..4)` into secret map `Serene Spring`, caught Electric/Psychic Sentinel Pokémon **`Argantim Lv. 70`** in an `Ultra Ball` (nicknamed **`Talos`**, Box 2, `PokéDex 67`, `screenshots/legendary_argantim.png`).
+   - [ ] Revisit `Route 7 Falls` basin: **`Waterfall Cave (42, 22)`**, **Rock Climb cliffs `(58, 24..26)` & `(36, 22)`**, **`Reclaimed Cave 1F`** waterfall pool, and **`Reclaimed Cave B1F`** (`Bazza` & Legendary `Kajavaro`)!
 6. [x] **Escaped `Boss KCLN-285` (COMPLETED T35439–T35699!):** Defeated lone Abandoned Lab survivor **`Mercenary Soldier?` (`Bravo`)** 6-0 (`0/4` items, Lv. 83–87 Doubles) in `Inferno Canyon`'s 50x50 pitch-black labyrinth (`screenshots/mercenary_soldier_superboss.png`), reached **`Flooded Cave`** via northern ridge waterfall `(8, 58)`, breached the hollow wall `(17, 35)` into the lush Kecleon nest, and soloed giant Protean mutant Kecleon **`Boss KCLN-285 ♀ Lv. 87`** (`1/4` items, `0` faints, `+2,485 EXP`, **`+1,226 Promethium`**, `screenshots/boss_kcln285.png`)! Bravo captured KCLN-285 to keep it safe forever, awarded Astra's squad the **`Rusty Medals`** ribbons, and returned to New Old Bay City for a fresh start!
 7. [ ] **Red Dragon Brothers on Old Bay Island (`2 / ?` Defeated):**
    - [x] **`Red Dragon Haruto`** (secret `Old Bay Coast (63, 33)` flower cliff south of Abandoned Lab; `+₽10,440`, `+458 Promethium`, `Dragon Gem`s, T33659–T33702)
