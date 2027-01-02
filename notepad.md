@@ -2780,7 +2780,7 @@
   - **PokéDex:** `No. 356 Argantim`, **Sentinel Pokémon**, **Electric / Psychic**, `8'10"`, `249.8 lbs.` — *"Argantim is a peculiar species that floats around observing different forms of life on Earth. It makes a strange vibrating hum as it moves."*
   - **Moveset (Lv. 70):** `Lock-On` (2-turn sure-hit), `Zap Cannon`, `Psychic`, `Cosmic Power` (40 total PP; EarthBound-style battle captions: `"The enigmatic Argantim attacks!"` / `"Cosmic voyager, purpose unknown."` / `"Argantim refuses to be compromised."`).
   - **Strategy:** Ground-type `Shellie Lv. 100` (`Leftovers`) completely walls `Zap Cannon` & tanks `Psychic`; chipped to ~7% red HP and caught cleanly in an **`Ultra Ball`**.
-- **Layout:** Northern headwater river `(30..31, 17..23)` is sealed by river boulder `(30..31, 16)`. Western forest trail (`(18, 25)` shore -> `(14, 26)` -> `(10, 40)` -> `(13, 48)` -> `(14, 50)`) loops cleanly back to the entrance waterfall `(16..17, 52)` with no items/trainers.
+- **Layout:** Northern headwater river `(30..31, 17..23)` is sealed by river boulder `(30..31, 16)`. Western forest trail (`(18, 25)` shore -> `(14, 26)` -> `(10, 40)` -> `(13, 48)` -> `(14, 50)`) loops cleanly back to the entrance waterfall `(16..17, 52)`. Southeast shore (`(26, 35)` -> `(33, 35)`) holds a flower-ringed makeshift stone sign at **`(33, 34)`** (*"Soak it in. You might not get another chance."*) and a **`Wht. Apricorn` Tree** at **`(33, 38)`** (harvested T38970!).
 
 
 <hr>
