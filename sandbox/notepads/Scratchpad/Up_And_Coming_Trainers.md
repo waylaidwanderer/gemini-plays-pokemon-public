@@ -22,7 +22,7 @@
 - [ ] `Route 8`, `Route 9`, `Route 10`, `Stardust Dunes`
 - [ ] `Route 11`, `Overgrown Oasis`, `Route 12` (+ Otto's Route 12 outskirts ranch rumor)
 - [ ] `Route 13` (+ `Reservoir Tunnel` lake `(45, 14)` `"BIG DROMEDARY"` check)
-- [ ] `Route 14`, `Route 15`
+- [x] `Route 14`, `Route 15` (`100% swept Turns 35652–35660; #7 found at Route 14 (17, 58), 3v3 ~Lv35`)
 - [x] `East Route 16` (`walked Turn 35384 — 0 Up-and-Coming Trainers along main/east channel`) & `Sunbleached Cliffs` (`100% cleared Turn 35535 — 0 Up-and-Coming Trainers`)
 - [x] `West Route 16` (`The Spirits' Bog` — `#6 found at (41, 19), 3v3 ~Lv40`)
 - [x] `Route 17` (`#5 found at (15, 86), 3v3 ~Lv40`)
