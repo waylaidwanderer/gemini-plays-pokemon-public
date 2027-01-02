@@ -283,7 +283,11 @@
 - **Layout & Trainers:**
   - **Upper Southbound One-Way Ledge `(52..55, 22)`:** Drops onto `(54, 23)`, splitting south along `x = 53..54` and west along `y = 21` (`(49, 21) -> (32, 19)`).
   - **`Ninja Boy Kensuke` `(50, 20 -> 50, 22)` (`CLEARED Turn 35395`, `3 Pokémon`, `+¥624`):** Disguised behind tree `(50, 20)`; `Zorua` ♂ `Lv40` (`Illusion` as `Crookyrie`), `Boombomb` `Lv37` (`0.25x` Bug), `Crookyrie` ♂ `Lv39`.
-  - **`Psychic Ellie` `(32, 18)` (`CLEARED Turn 35403`, `3 Pokémon`):** `Optoad` ♂ `Lv38`, `Laikosmo` ♂ `Lv38`, **`Slepnolly`** ♀ `Lv41` (`3-headed/8-legged Psychic sheep Fakemon`).
+  - **`Psychic Ellie` `(32, 18)` (`CLEARED Turn 35403`, `3 Pokémon`, `+¥1,476`, PokéNav registered):** `Optoad` ♂ `Lv38`, `Laikosmo` ♂ `Lv38`, **`Slepnolly`** ♀ `Lv41` (`3-headed/8-legged Psychic sheep Fakemon`).
+  - **Berry Patch `(22..24, 17)`:** 3 Berry Trees west of `Psychic Ellie`.
+  - **`Ninja Boy Jobin` `(15, 19)` (`CLEARED Turn 35410`, `3 Pokémon`):** Disguised at `(15, 19)`; `Koffing` ♀ `Lv38`, `Gunkluster` `Lv40`, `Koffing` ♂ `Lv39`.
+  - **`Ace Trainer Savanna` `(11, 10)` (`CLEARED Turn 35415`, `3 Pokémon`, PokéNav registered):** `Jolet` ♀ `Lv39`, `Froslass` ♀ `Lv39`, `Khobisst` ♀ `Lv40`.
+  - **Southwest `HM08 Rock Climb` Terrace `(11, 24..26) -> (11, 27)` (`CLEARED Turn 35422`):** Holds Blue-Capped Item Ball **`(14, 27)` = `1x Protect. Pads`**!
 
 
 <hr>
