@@ -278,6 +278,13 @@
         2. **`Medicham`** ♀ Lv42 (`Fighting / Psychic`; used `Zen Headbutt`; `Psyche` reached `Lv44`)
         3. **`Balluna`** ♀ Lv43 (`Fighting / Fairy`; used `Acrobatics`)
 
+## Sunbleached Cliffs (`North Connection: East Route 16 (54, 37) <-> Sunbleached Cliffs (54, 0)`, `Entered Turn 35386`)
+- **Access:** From `Wormwood Borough (35, 19) -> East Route 16 (0, 17)`, surf across eastern bog channel `(23, 15 -> 43, 14)`, and ride south along `x = 54` past Signpost `(53, 16)` (`"Cascade City ahead, Sunbleached Cliffs South."`).
+- **Layout & Trainers:**
+  - **Upper Southbound One-Way Ledge `(52..55, 22)`:** Drops onto `(54, 23)`, splitting south along `x = 53..54` and west along `y = 21` (`(49, 21) -> (32, 19)`).
+  - **`Ninja Boy Kensuke` `(50, 20 -> 50, 22)` (`CLEARED Turn 35395`, `3 Pokémon`, `+¥624`):** Disguised behind tree `(50, 20)`; `Zorua` ♂ `Lv40` (`Illusion` as `Crookyrie`), `Boombomb` `Lv37` (`0.25x` Bug), `Crookyrie` ♂ `Lv39`.
+  - **`Psychic Ellie` `(32, 18)` (`CLEARED Turn 35403`, `3 Pokémon`):** `Optoad` ♂ `Lv38`, `Laikosmo` ♂ `Lv38`, **`Slepnolly`** ♀ `Lv41` (`3-headed/8-legged Psychic sheep Fakemon`).
+
 
 <hr>
 
