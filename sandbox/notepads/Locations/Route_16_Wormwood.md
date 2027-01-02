@@ -2,6 +2,7 @@
 
 ## Route 16 — The Spirits' Bog (`West Connection: Wood Avens (49, 25) <-> Route 16 (0, 12)`, `Entered Turn 6157`)
 - **Route Sign `(7, 19)`:** *"-Route 16- The Spirits' Bog"*
+- **Post-Game Up-and-Coming Trainer (`Route 16 (41, 19)`, Female Safari-Hat Challenger, `LOCATED Turn 35648`):** Stationary Gym Challenger on the central bog Boardwalk (`3v3`, stated level **`~Lv40`**).
 - **Bog Terrain Mechanics:**
   - **Lily-Pad Vaults & Central Boardwalk (`Verified Turns 6159 & 6294–6296`):** Stepping from a shoreline onto a bog channel bridged by a 2x2 lily pad (`e.g. (15, 17) <-> (17..18, 17) <-> (20, 17)`, `(44, 20) <-> (46..47, 20) <-> (49, 20)`, and `(53, 22) <-> (55..56, 22) <-> (58..59, 22)`) vaults **2 tiles** onto/off the lily pad (`space with "sleep 550"`). A wooden plank **Boardwalk `(37..44, 19..20)`** bridges the central bog channel between `(35, 20)` and lily pad `(46..47, 20)` (`with a lily pad north at (39..40, 17)`).
   - **Murky Bog Water (`Verified Turn 6161`):** Pressing `A` while facing murky green bog water (`e.g. (22, 16) facing Up -> (22, 15)`) immediately launches **`HM03 Surf`** onto the bog water! Submerged stakes/branches (`e.g. (23, 14)`, `(20..21, 13)`, `(19, 12)`) and reeds (`(25, 12)`, `(26..27, 14)`, `(28, 13..14)`) act as water obstacles.
