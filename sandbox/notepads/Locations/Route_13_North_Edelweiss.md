@@ -100,10 +100,12 @@
     - Surfing north from `(27, 14)` reaches northern shore `(27, 9)` -> Blue-Capped Item Ball **`1x Moon Stone`** at `(27, 8)`.
     - Deep **`HM07 Dive` water** spans `(29..45, 9..17)` (`"below it"`).
     - Hidden northern stairs `(34, 5)` lead to **ladder `(37, 4) <-> Reservoir Tunnel 2F (8, 9)`** (`"above it"`).
-  - **`Reservoir Tunnel 2F` (`Explored Turns 35675–35697+`):**
-    - Multi-tier upper cavern where flat light-blue pools (`(30..32, 15..17)`, `(36..38, 11..13)`) are **walkable shallow puddles** (no `Surf` prompt), whereas dark rippled water (`(41..59+, 27+)`) is Surfable water.
-    - **Red/Maroon Item Ball `(38, 11)` (`via shallow puddle (38, 12..13)`, `Collected Turn 35685`):** **`1x Blue Flute`**!
-    - Giant 6-tier double staircase `(58..59, 21..16)` climbs onto the eastern summit plateau `(58..72, 9..15)` -> southern canyon `(74, 17..39)` -> westbound corridor `(74..?, 38..41)`. (Also note western upper-ridge `Rock Smash` boulder `(10, 6)` near entry ladder `(8, 9)` and mid-east corridor `(48, 19+)`.)
+  - **`Reservoir Tunnel 2F`, `3F` & `Reservoir Tunnel Peak — Warden's Base Camp` (`Explored Turns 35675–35718+`):**
+    - Multi-tier upper cavern where flat light-blue pools (`(30..32, 15..17)`, `(36..38, 11..13)`) are **walkable shallow puddles** (no `Surf` prompt), whereas dark rippled water (`(41..62, 27..36)`) is a **lower-elevation Surfable lake** accessed from its north shore `(47..59, 26)` *before* climbing the 6-tier staircase (`the south bank y = 37 is an elevated cliff overlooking the lake, so Item Ball (65, 34) on east beach (63, 34) and central lake island (43..49, 31..33) must be Surfed to from the north shore y = 26`).
+    - **Red/Maroon Item Ball `2F (38, 11)` (`via shallow puddle (38, 12..13)`, `Collected Turn 35685`):** **`1x Blue Flute`**!
+    - **Red/Maroon Item Ball `2F (57, 47)` (`high southern plateau SE corner`, `Collected Turn 35701`):** **`1x Hyper Potion`**!
+    - Giant 6-tier double staircase `2F (58..59, 21..16)` climbs onto the eastern summit plateau `(58..72, 9..15)` -> southern canyon `(74, 17..39)` -> high southern plateau `(74..43, 39..46) -> (43, 38) -> (28, 38)` -> stairs `(28..29, 37)` -> **ladder `2F (27, 32) <-> Reservoir Tunnel 3F (11, 46)`** (`also note unwalked 2F branches: (33..35, 29..37), lower lake Surf (52, 26), mid-east (48, 19+), and NW Rock Smash (10, 6)`).
+    - **`Reservoir Tunnel 3F` (`(11, 46) -> (7, 31)`):** Short summit passage leading out cave doorway `(7, 31)` onto outdoor alpine plateau **`Reservoir Tunnel Peak — Warden's Base Camp` (`(10, 31)`)**, featuring Signpost `(19, 44)` (`"- Reservoir Tunnel Peak - / Warden's Base Camp"`), Yurt `(13, 46)`, Firepit Warden `(22, 48)`, and **Otto's Camp** (`Otto (28, 45)` & `Togepi (25, 45)`).
 - **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `DEFEATED FIRST TRY Turns 4289–4336`, `¥900` w/ `Amulet Coin`):**
   - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"`; Badge #4 soft cap confirmed **`> Lv32`** since `Lv32 Demeter` still received `"Everybody got their fair share!"` on `Turn 4327`!):
     1. `Sinisign` ♂ Lv27 (`Poison / Dark` — used `Payback` & type-changing move; OHKO'd by `Athena`'s `Dig` on `Turn 4295`).
