@@ -2921,7 +2921,9 @@
     - Backline: `Mankey ♂ Lv. 24` (Port), `Boombomb Lv. 26` (Zander, Fire/Steel, Sturdy), `Poliwhirl ♀ Lv. 27` (Zander ace, `Mud Shot`).
     - **Rewards:** Registers **`SS Rumwagon Zander`** in **PokéNav**!
   - **Match Call Lore (Turns 7362–7365):** Zander jokes about rough waves/rum and adds: *"I also saw a girl with a bag of incense on the lower deck... But whenever I go to look for her, she up and disappears!"* (Stowaway is likely an Incense vendor on the lower deck.)
-- **Future Revisit (with Surf):** Lower beach surrounding the ship `(21..25, 30..36)` and stern cabin doors `(29, 30)` / `(31, 30)` (pirate at `(30, 31)`, stowaway girl lead) appear separated by cliffs/water and likely reachable via **Surf** (or south Route 12 Beach — check `y=73+` on the way back!).
+- **Post-Game Revisit (100% RESOLVED Turns 39185–39230!):**
+  - **Route 12 Beach Eastern Surf Islands (T39185–T39200):** Surfing east/south off Route 12 Beach uncovers a sandy island `(19..36, 31..37)` holding **`Ultra Ball (27, 33)`**, a palm island `(25..32, 45..54)`, an eastern cliffside beach `(39..44, 47..60)`, and a tiny 2x2 rock island holding **`Revive (11, 69)`**.
+  - **SS Rumwagon Departed to the Battle Frontier (T39207–T39230):** In the post-game, the entire **SS Rumwagon** and crew have **sailed away** (leaving the entire cove dry sand from `y=8..41`, empty bottles/anchor/driftwood, non-Surfable eastern backdrop water, and zero Itemfinder hits). Only one drunken old sailor remains at `(30, 30)`, explaining: *"Woke up 'n they were good's gone... Cap'n Zander was gettin' sick'a this Cove, 'nyway. She's got waaanderlust... She 'lways thought Old Baaay was tha 'New - hic - Frontier' or som'thin' or oth'r like that."* (Connects directly to the **`Battle Deck`** wooden ship at the **Battle Frontier**!) `SS Rumwagon Zander` is also no longer listed in PokéNav Match Call.
 
 
 <hr>
