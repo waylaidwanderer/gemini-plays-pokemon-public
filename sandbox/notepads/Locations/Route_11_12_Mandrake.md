@@ -78,12 +78,18 @@
 ## The Farmstead (`Route 12 (0, 11) <-> The Farmstead (39, 6)`, `Entered Turn 35822`)
 - **Overview (`Resolving Otto's Turn 3326 Rancher Rumor`):** Overgrown, abandoned ranch gated by **`HM01 Cut` sapling `(30, 6)`** (`chopped Turn 35823`; grimy unreadable sign `(19, 6)`, `Secret Power` vine tree `(17, 5)`). Stepping onto stairs `(20, 17)` prints `"Something is lurking here..."`, and `(10, 21)` outside the collapsed red barn prints `"It must be close by..."`.
 - **Items & Landmarks:**
-  - **Northwest Greenhouse:** `(13, 9..10)` *(check after Douglas battle)*.
-  - **Northeast Crop Field Blue Item Ball:** `(27, 17)` *(reachable via `(22, 29) -> (23, 29) -> Up`; collect after Douglas battle)*.
-  - **Overgrown Farmhouse Front Porch Red Item Ball:** `(12, 34)` *(tree burst out through farmhouse roof; collect after Douglas battle)*.
-- **Post-Game Superboss — `Destitute Douglas` (`(11, 37)`, `Engaged Turn 35839`):**
-  - **Lore (`Turns 35834–35836`):** Ousted former Elite Four #1 tycoon hiding out at the ruined ranch after Iris replaced him on the Elite Four (`"with that dusted old thief!"` = `Don Luciano`) and defeated `Stenvard`, crashing his stockholders' faith in deregulated industry (`"Empty your pockets, cur! I'll be taking back what's mine!"`).
-  - **Format:** **`6v6` Post-Game Double Battle (`Lv86–87+`)**, leading **`Cubizorm` ♂ `Lv86`** + **`Vakontite` ♂ `Lv87`** (`Intimidate`, spread `Cragalanche`).
+  - **Northwest Greenhouse:** `(13, 9..10)` *(inspecting on Turn 35887)*.
+  - **Northeast Crop Field Blue Item Ball `(27, 17)` (`Collected Turn 35885`):** **`1x Black Sludge`** (`reached via southern broken fence gap (14..15, 43) -> (21, 44) -> (27, 42) -> eastern stairs (27, 32) -> (25, 29..19) -> walkable tractor roof overhang (26, 19) -> (27, 19 -> 27, 18)`; cliff indent `(27, 16)` is `Secret Power`).
+  - **Overgrown Farmhouse Front Porch Red Item Ball `(12, 34)` (`Collected Turn 35881`):** **`1x Ultra Ball`**.
+- **Post-Game Superboss — `Destitute Douglas` (`(11, 37)`, `DEFEATED FIRST TRY 5v6 [w/ Egg in Slot 5] Turns 35839–35875`, `+¥704`):**
+  - **Lore (`Turns 35834–35836, 35876–35880`):** Ousted former Elite Four #1 oil/mining tycoon hiding out at the ruined ranch after Iris replaced him on the Elite Four (`"with that dusted old thief!"` = `Don Luciano`) and defeated `Stenvard`, crashing his stockholders' faith in deregulated industry. Confesses after losing his last `¥704` of life savings that one of his former company's nearby oil extraction operations suffered a poor-maintenance equipment failure years ago that poisoned this farmstead, ruined the Speedwell rancher's family, and let Douglas seize the worthless polluted tract in the ensuing wrongful-death suit (`resolving Otto's Turn 3326 Route 12 farmstead rumor!`).
+  - **Full Verified Post-Game Roster (`6v6` Double Battle, `Lv86–88`, `0` Full Restores used):**
+    1. `Cubizorm` ♂ `Lv86` (`Ground / Rock`, `151..170 Spe`, moves: `DiamondStorm` [`+2 Def` proc], `Drill Run`; `2,186` EXP)
+    2. `Vakontite` ♂ `Lv87` (`Rock / Dragon`, `Intimidate`, `<108 Spe`, move: spread `Cragalanche`; `2,597` EXP)
+    3. `Overgrove` ♂ `Lv86` (`Rock / Grass`, `<108 Spe`, move: `Wood Hammer`; `2,408` EXP)
+    4. `Tyranitar` ♂ `Lv88` (`Rock / Dark`, `Sand Stream`, `>108 Spe`, moves: `Crunch`, `Thunder Fang`; OHKO'd by `Lv87 Limulus`'s `Close Combat`)
+    5. `Vinccino` ♂ `Lv87` (`Normal`, scruffy evolved `Cinccino` Fakemon, `109..150 Spe`, move: `Rock Blast`; OHKO'd by `Lv87 Limulus`'s `Close Combat`; `2,050` EXP)
+    6. `Probopass` ♂ `Lv88` (`Rock / Steel`, `<108 Spe`, move: `Earth Power`; 2HKO'd by `Limulus`'s `Drain Punch` + `Seraph`'s `Fiery Dance`; `2,313` EXP)
 
 ## Mandrake City (`Entered Turn 3552`)
 - **South Seamless Border (`Route 12 (x, 0) <-> Mandrake City (x + 12, 53)`, Verified Turn 3552):** Enters through blue-and-red archway `(24..27, 51..53)`; stepping onto `(26, 45)` plays `"Alright, we're rolling in... 3... 2... 1... Action!"` film-shoot intro! City sign `(28, 40)` reads: **`Mandrake City - Where the sun's warmth is no luxury!`**
