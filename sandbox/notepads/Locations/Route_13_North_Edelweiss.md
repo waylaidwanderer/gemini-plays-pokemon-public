@@ -76,6 +76,7 @@
   - Side stairs `(118, 10..12)` lead down to Day Care Pond `(111..117, 5..9)` (`Surf`-gated western shore visible at `(110, 8..10)`, `Verified Turn 4272`).
 - **Central Pond `Cut` Shortcut (`(106, 24)`):** `Cut` bush at `(106, 24)` bypasses the southern tall grass `(104..109, 27..28)` (`Cleared Turn 4277`).
 - **West Tunnel Exit Apricorn Tree (`(25, 13)`):** **`1x Pnk. Apricorn`** (`Harvested Turn 4360`).
+- **Post-Game Up-and-Coming Trainer (`Route 13 — Edelweiss Side (26, 17)`, Safari-Hat Backpacker, `LOCATED Turn 35668`):** Stationary Gym Challenger outside `Reservoir Tunnel` west exit (`3v3`, stated level **`~Lv30`**).
 
 ## Wild Pokémon (`Route 13`)
 - `Anolite` ♂ Lv22 (`Normal` — already caught `Aurora` `#085`; encountered at `(102, 25)` on `Turn 4277`).

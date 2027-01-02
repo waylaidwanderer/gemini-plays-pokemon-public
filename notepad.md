@@ -2544,6 +2544,7 @@
   - Side stairs `(118, 10..12)` lead down to Day Care Pond `(111..117, 5..9)` (`Surf`-gated western shore visible at `(110, 8..10)`, `Verified Turn 4272`).
 - **Central Pond `Cut` Shortcut (`(106, 24)`):** `Cut` bush at `(106, 24)` bypasses the southern tall grass `(104..109, 27..28)` (`Cleared Turn 4277`).
 - **West Tunnel Exit Apricorn Tree (`(25, 13)`):** **`1x Pnk. Apricorn`** (`Harvested Turn 4360`).
+- **Post-Game Up-and-Coming Trainer (`Route 13 — Edelweiss Side (26, 17)`, Safari-Hat Backpacker, `LOCATED Turn 35668`):** Stationary Gym Challenger outside `Reservoir Tunnel` west exit (`3v3`, stated level **`~Lv30`**).
 
 ## Wild Pokémon (`Route 13`)
 - `Anolite` ♂ Lv22 (`Normal` — already caught `Aurora` `#085`; encountered at `(102, 25)` on `Turn 4277`).
@@ -4231,7 +4232,7 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`7 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`8 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
 3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
@@ -4239,6 +4240,7 @@
 5. **`Route 17` (`Southern Entrance (15, 86)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv40`** (`Verified Turn 35642` — `"Let's make it fair. Three versus three. My Pokémon are about lv40."`).
 6. **`Route 16` (`Central Boardwalk (41, 19)`, Female Safari-Hat Challenger):** `3v3`, stated level **`~Lv40`** (`Verified Turn 35648` — `"Let's make it fair. Three versus three. My Pokémon are about lv40."`).
 7. **`Route 14` (`Southern Cove (17, 58)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv35`** (`Verified Turn 35657` — `"Let's make it fair. Three versus three. My Pokémon are about lv35."`).
+8. **`Route 13` (`Edelweiss Side (26, 17)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv30`** (`Verified Turn 35668` — `"Let's make it fair. Three versus three. My Pokémon are about lv30."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`
