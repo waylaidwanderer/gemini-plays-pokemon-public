@@ -95,7 +95,15 @@
     - **`Twinz` ♂ Lv27** (`Ghost / Dark`, `#162` Dual Spirit Pokémon — Spaceworld '97 beta relative of Gastly; **caught first ball in a `Dusk Ball` & nicknamed `Janus`** at `(36, 20)` on `Turns 4377–4382`!).
     - **`Xiphoshell` ♂ Lv23** (`Water / Fighting`, `#167` Clubtailed Pokémon, Ability `Anticipation`, `Pursuit` / `Razor Shell` — **caught in a `PokéBall` & nicknamed `Limulus`** at `(60, 17)` on `Turns 4404–4410`!).
     - **`Wriglime` ♀ Lv25** (`Ground / Bug`, `#213` Polishing Pokémon, `Bug Bite` — **caught first ball in a `Great Ball` & nicknamed `Gaia`** on `Turns 4445–4452`!).
-  - Side stairs `(60, 15) -> (57, 16)` climb from the east entrance `(61, 19)` onto the main upper path `(57..48, 17) -> (48..28, 20)` (`lower floor (50..58, 20..22) is walled off at x = 49`; patrolling boy at `(52..54, 14)` hints: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it"*, `Turn 4286`); western reservoir lake at `(35..45, 10..18)` awaits `Surf`. Note `Route 10 (19, 43)` `Rock Smash` boulder stays permanently cleared across map reloads (`Verified Turn 4956`), whereas `Route 13 (106, 24)` `Cut` bush respawns.
+  - Side stairs `(60, 15) -> (57, 16)` climb from the east entrance `(61, 19)` onto the main upper path `(57..48, 17) -> (48..28, 20)` (`lower floor (50..58, 20..22) is walled off at x = 49`; patrolling boy at `(52..54, 14)` hints: *"While Reservoir Tunnel isn't impressive horizontally, it has quite significant views to see, both above and below it"*, `Turn 4286`). Note `Route 10 (19, 43)` `Rock Smash` boulder stays permanently cleared across map reloads (`Verified Turn 4956`), whereas `Route 13 (106, 24)` `Cut` bush respawns.
+  - **Underground Lake, `HM07 Dive` Pool & Ladder to `Reservoir Tunnel 2F` (`Verified Turns 35669–35675`):**
+    - Surfing north from `(27, 14)` reaches northern shore `(27, 9)` -> Blue-Capped Item Ball **`1x Moon Stone`** at `(27, 8)`.
+    - Deep **`HM07 Dive` water** spans `(29..45, 9..17)` (`"below it"`).
+    - Hidden northern stairs `(34, 5)` lead to **ladder `(37, 4) <-> Reservoir Tunnel 2F (8, 9)`** (`"above it"`).
+  - **`Reservoir Tunnel 2F` (`Explored Turns 35675–35697+`):**
+    - Multi-tier upper cavern where flat light-blue pools (`(30..32, 15..17)`, `(36..38, 11..13)`) are **walkable shallow puddles** (no `Surf` prompt), whereas dark rippled water (`(41..59+, 27+)`) is Surfable water.
+    - **Red/Maroon Item Ball `(38, 11)` (`via shallow puddle (38, 12..13)`, `Collected Turn 35685`):** **`1x Blue Flute`**!
+    - Giant 6-tier double staircase `(58..59, 21..16)` climbs onto the eastern summit plateau `(58..72, 9..15)` -> southern canyon `(74, 17..39)` -> westbound corridor `(74..?, 38..41)`. (Also note western upper-ridge `Rock Smash` boulder `(10, 6)` near entry ladder `(8, 9)` and mid-east corridor `(48, 19+)`.)
 - **Rival Boss Ambush (`Reservoir Tunnel (35, 20)`, `DEFEATED FIRST TRY Turns 4289–4336`, `¥900` w/ `Amulet Coin`):**
   - **PKMN Trainer Willow** (`5 Pokémon`, `"Whoop whoop!! Bully checkpoint!"`; Badge #4 soft cap confirmed **`> Lv32`** since `Lv32 Demeter` still received `"Everybody got their fair share!"` on `Turn 4327`!):
     1. `Sinisign` ♂ Lv27 (`Poison / Dark` — used `Payback` & type-changing move; OHKO'd by `Athena`'s `Dig` on `Turn 4295`).
