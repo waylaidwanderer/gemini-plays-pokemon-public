@@ -129,8 +129,15 @@
         - **Swimmer César `(9, 14)` (`DEFEATED Turn 5541`):** 2 Pokémon — `Poliwhirl` ♀ Lv32 + `Hydroskito` ♀ Lv31 (`bulky Special-Defense Water / Bug or Flying mosquito Fakemon, Bubble Beam`).
         - **Swimmer Penny `(15, 11)` (`DEFEATED Turn 5552`):** 3 Pokémon — `Staryu` Lv33, **`Pyukumuku` Lv32 (`Innards Out` — beware OHKO recoil!)**, & `Carvanha` ♂ Lv32 (`Ice Fang`).
         - **Swimmer Simone `(9, 8)` (`DEFEATED Turn 5566`):** 3 Pokémon — `Spawnge` ♀ Lv32 (`sea sponge Fakemon`), `Sacosap` ♂ Lv33 (`Sacoglossa leaf-sheep sea slug Fakemon, >48 Spe, Whirlpool`), & `Shellos` ♂ Lv32 (`super-effective Hidden Power`).
-        - **Gym Leader Fabrizia `(12, 4)` (`DEFEATED FIRST TRY Turns 5571–5614`):**
-          - **Roster (`5 Pokémon`):**
+        - **Gym Leader Fabrizia `(12, 4)` (`DEFEATED FIRST TRY Turns 5571–5614`; `POST-GAME REMATCH DEFEATED FIRST TRY Turns 35160–35186`!):**
+          - **Post-Game Champion Rematch Roster (`6 Pokémon`, Double Battle, `DEFEATED Turn 35185` w/ all `6/6` Champions conscious [`2x Revive`], `+¥17,600`, `"What a mystifying ending! I'd nearly gotten lost in the battle!"`):**
+            1. **Shiny `Politoed` ♀ `Lv86`** (`Lead Foe 0`, `Water`, non-`Drizzle`; OHKO'd Turn 1 by `Electra` `Thunder` crit, `2,764` EXP)
+            2. **`Hirameken` ♂ `Lv87`** (`Lead Foe 1`, **`>225 Spe`**, holds **`Life Orb`**, `Water / ...` [`2x` weak to Grass], Move: `Night Slash`; OHKO'd Turn 1 by `Demeter` `Giga Drain` auto-redirection, `2,162` EXP)
+            3. **`Poriferex` ♀ `Lv88`** (`123..170 Spe`, `Water / Dragon`, holds **`White Herb`** + `1x Full Restore` AI budget, Moves: `Draco Meteor`, `Giga Drain`, `Soak`; `2,828` EXP)
+            4. **`Optoad` ♀ `Lv90` (`Ace`)** (`<225 Spe`, `Water / ...` [`2x` weak to Electric], KO'd w/ `0` moves executed by `2x` `Electra` `Thunder`; `2,237` EXP)
+            5. **`Eelektross` ♀ `Lv89`** (`<171 Spe`, `Electric`, Ability: `Levitate`; slept by `Psyche` `Spore` & one-turn KO'd by `+1` `Psyche` `Pollen Puff` + `Seraph` `Sludge Bomb`, `2,670` EXP)
+            6. **Shiny `Gastrodon` ♀ `Lv86`** (`<122 Spe`, `Water / Ground`; slept by `+1` `Psyche` `Spore` & KO'd by `+1` `Pollen Puff` + `Demeter` `2.5x` `Giga Drain`, `2,039` EXP)
+          - **Original Gym #4 Roster (`5 Pokémon`):**
             1. `Politoed` ♀ Lv33 (`Shiny; signature move Watercolor`)
             2. `Gastrodon` ♀ Lv34 (`Shiny; Body Slam`)
             3. `Eelektrik` ♀ Lv35 (`Levitate, high bulk [Eviolite], Crunch, Discharge; 1x Hyper Potion used`)
