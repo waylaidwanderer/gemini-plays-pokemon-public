@@ -286,13 +286,17 @@
   - **`Psychic Ellie` `(32, 18)` (`CLEARED Turn 35403`, `3 Pokémon`, `+¥1,476`, PokéNav registered):** `Optoad` ♂ `Lv38`, `Laikosmo` ♂ `Lv38`, **`Slepnolly`** ♀ `Lv41` (`3-headed/8-legged Psychic sheep Fakemon`).
   - **Berry Patch `(22..24, 17)`:** 3 Berry Trees west of `Psychic Ellie`.
   - **`Ninja Boy Jobin` `(15, 19)` (`CLEARED Turn 35410`, `3 Pokémon`):** Disguised at `(15, 19)`; `Koffing` ♀ `Lv38`, `Gunkluster` `Lv40`, `Koffing` ♂ `Lv39`.
-  - **`Ace Trainer Savanna` `(11, 10)` (`CLEARED Turn 35415`, `3 Pokémon`, PokéNav registered):** `Jolet` ♀ `Lv39`, `Froslass` ♀ `Lv39`, `Khobisst` ♀ `Lv40`.
+  - **`Ace Trainer Savanna` `(8..13, 6..10)` (`CLEARED Turn 35415`, `3 Pokémon`, PokéNav registered):** Patrolling around pine cluster `(9..12, 7..9)`; `Jolet` ♀ `Lv39`, `Froslass` ♀ `Lv39`, `Khobisst` ♀ `Lv40`.
+  - **Northern One-Way Ledge Ridge `(20..50, 5..14)` (`CLEARED Turns 35522–35535`):** Accessed via eastbound one-way jump ledge `(19, 5..10)` east of `Ace Trainer Savanna`; exits via southbound jump ledge `(30..34, 15)` (above `Psychic Ellie`) or eastbound jump ledge `(51, 6..10)` (back onto northern entrance road `x = 53..54`):
+    - **Red Item Ball `(27, 6)` (`COLLECTED Turn 35523`):** **`1x HP Up`**.
+    - **`Pro Wrestler The Heat` `(38, 12)` (`CLEARED Turn 35529`, `2 Pokémon`, `+¥936`):** `Darmanitan` ♂ `Lv40`, `Uvbeard` ♂ `Lv39`.
+    - **`Psychic Lawrence` `(38, 8)` (`CLEARED Turn 35534`, `2 Pokémon`):** `Girafarig` ♂ `Lv37`, `Swoobat` ♂ `Lv41`.
   - **Southwest `HM08 Rock Climb` Terrace `(11, 24..26) -> (11, 27)` (`CLEARED Turn 35422`):** Holds Blue-Capped Item Ball **`(14, 27)` = `1x Protect. Pads`**!
   - **`Ace Trainer Clark` `(52, 34)` (`CLEARED Turn 35431`, `3 Pokémon`):** `Riotgeare` ♀ `Lv38` (`0.25x` Bug), `Scolipede` ♂ `Lv40`, `Poliwrath` ♀ `Lv40`.
   - **Lower Signpost `(41, 36)` (`Verified Turn 35434`):** *"- Sunbleached Cliffs - May the sun's light stain all bright. / Hero's Beacon Memorial ahead."*
-  - **Southern Sunbleached Limestone Causeway & `Hero's Beacon Memorial` `(8, 40)` (`via staircase (43, 41..42)`, `Explored Turns 35437–35442`):**
+  - **Southern Sunbleached Limestone Causeway & `Hero's Beacon Memorial` `(8, 40)` (`via staircase (43, 41..42)`, `Explored Turns 35437–35442, 35509`):**
     - **Blue-Capped Item Ball `(30, 42)` (`COLLECTED Turn 35439`):** **`1x Max Revive`**!
-    - **`Hero's Beacon Memorial` `(8, 40)` (`Inspected at 05:37 AM pre-dawn on Turn 35441–35442`):** *"There was once a statue here. A memorial. / It's crumbled away, now."*
+    - **`Hero's Beacon Memorial` `(8, 40)` (`Inspected at 05:37 AM pre-dawn & 06:32 AM early morning on Turns 35441–35442 & 35509`):** *"There was once a statue here. A memorial. / It's crumbled away, now."* (`100%` of `Sunbleached Cliffs` tiles are now mapped; re-check `(8, 40)` during Midday / High Noon `>= 10:00 AM` or `12:00 PM` for `Patchy`'s `Masked Man` glare apparition).
 
 
 <hr>
