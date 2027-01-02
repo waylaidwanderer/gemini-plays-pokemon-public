@@ -58,6 +58,14 @@
       - **Post-Battle Lore & `PokéNav` Registration (`Verified Turns 11152–11168`):**
         - Chief `Esau` warns Iris to **respect both `Pocozuna` and `Mt. Thunder` itself**, and recounts how the Tarragon arrived when the rift caused by the **Great Guardian Beast** filled with sea, avoiding old forts/castles because Athanto *"has a mind and body of its own... And an immune system that will purge unwelcome toxins at will."*
         - Speaking to `Adriel` at `(9, 7)` (via walkable `Tarragon Rug` pelts `(10, 12 -> 10, 7)`) reveals that **Athanto's League Champion (`Stenvard`)** was originally the **Champion of the Tarragon Tribe** who abandoned them decades ago to become a "'real' Champion and change the world" (leaving behind the beast-helm `Adriel` now wears), and **`Adriel` registers in `PokéNav` Match Call**!
+    - **Post-Game `Match Call` Rematch — `VillageChamp Adriel` (`DEFEATED FIRST TRY 5-0 w/ 0 Bag Items on Turns 35230–35245`, `+¥3,160`):**
+      - **Full Team (`6 Pokémon` in `Irn. Capsule`s):**
+        1. `Baskoil` ♂ `Lv76` (`Electric` — OHKO'd by `Limulus`'s `Close Combat`)
+        2. `Doedicrush` ♀ `Lv78` (`Electric / Ground` — walled `0x` & OHKO'd by `Athena`'s `Earth Power`)
+        3. `Albongo` ♂ `Lv77` (`Ice / Normal`; `Double-Edge`, no SE moves vs `Water / Fighting` — KO'd by `Limulus`'s `Drain Punch`)
+        4. Regional Winged `Pinsir` ♂ `Lv79` (`Bug`, Ability: `Mold Breaker`; `Thrash` — OHKO'd by `Athena`'s `Air Slash`)
+        5. `Warwolf` ♂ `Lv79` (`Ice`; `Blizzard` — OHKO'd by `Seraph`'s `Fiery Dance`)
+        6. Regional Green-Crystal `Gigalith` ♂ `Lv76` (`Rock`; `Stomping Tantrum`, `Explosion`)
   - **Central Firepit Rest Healer `(29, 10)` (`Verified Turns 10886, 11030–11032, & 11113–11114`):**
     - Woman sitting on log `(29, 10)` (west of solid stone firepit `(31, 11)`) offers free **6/6 full HP/PP rest healing** (`"Come, come. Rest by the fire, and quiet your aching bones. > Yes / No"` — opens `> Yes` on `1st A`; `"sleep 8500"` walks onto log `(29, 11)` + plays heal jingle; `3x B` dismisses `"The crackling fire..." -> "your face." -> "You and your Pokémon feel much better!"`, then wait `~3000ms` for screen fade-in before `3x B` dismisses `"Remember..." -> "Walk." -> "Just keep moving."`, ending at `(30, 11)` and setting `Camp Tarragon` respawn checkpoint!).
   - **Western Coastline (`x = 14..22, y = 6..14`):**
