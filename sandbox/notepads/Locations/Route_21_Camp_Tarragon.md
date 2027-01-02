@@ -35,8 +35,8 @@
 - **Signpost `(33, 24)` (`Verified Turn 10854`):** `"Tarragon People's Village / \"Camp Tarragon\""`
 - **Regional Map Position:** `(4, 6)` on `Athanto Map` (`zero snowfall particle delay indoors/outdoors`).
 - **Village Layout & Lodges (`Entered through Mammoth-Tusk Gate (31, 18..20)`):**
-  - **Southwest Lodge `(26, 14)` — `Khan`'s `Apricore Capsule` Craftshop (`Entered Turns 10856–10866`):**
-    - **`Khan` `(2, 3)`** crafts mined mountain **`Apricore`s** into Tarragon **`Apricore Capsules`** for free (`crafted 3x Irn. Apricore -> 3x Irn. Capsule on Turns 10862–10865`, and Iris briefed Khan on `Monty`, `Willow`, `Stenvard`, and `Mt. Thunder`).
+  - **Southwest Lodge `(26, 14)` — `Khan`'s `Apricore Capsule` Craftshop (`Entered Turns 10856–10866 & 35254–35257`):**
+    - **`Khan` `(2, 3)`** crafts mined mountain **`Apricore`s** into Tarragon **`Apricore Capsules`** for free (`crafted 3x Irn. Apricore -> 3x Irn. Capsule on Turns 10862–10865`, `1x Gld. Apricore -> 1x Gld. Capsule` [`"The best Capsule with the highest rate of capture."`] on `Turn 35256`, and `8x Slv. Apricore -> 8x Slv. Capsule` on `Turn 35257`).
   - **Northwest Lodge `(24, 9)` (`Entered Turns 10868–10871`):**
     - Left Elder `(1, 4)`: Hints at special location-based evolutions on **`Mt. Thunder`** (`"Even some Pokémon could leave behaving differently than they arrived."`).
     - Right Elder `(3, 4)`: Warns about the **`Mt. Thunder` Monks** (`"As you make your way up, you may even see a sect of monks that devoted their lives to its care. Their dedication to its sanctity is to the end; if you don't show respect and peace, they will remove you at all costs."` — **show respect & peace on `Mt. Thunder`!**).
