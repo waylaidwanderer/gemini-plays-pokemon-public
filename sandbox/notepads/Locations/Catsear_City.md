@@ -49,3 +49,4 @@
     2. *Why are you so tall?* — Suspects the **Golden Fleece** physically reshapes its bearer into a vessel like `Stenvard`; doctors told him his body aged over a decade in a single year (biologically in his 30s now).
     3. *What's in the letter?* — An apology to `Willow` for everything that happened, with no expectations from her.
     4. *How's training?* — Training under `Bastion` to learn honorable battling built on trust and bond rather than winning or losing (`"don't expect a battle anytime soon"` while he still has a lot to unpack).
+  - *Post-Letter Check (`Turns 35310–35314`):* Even after `Letter` is delivered to `Willow` (`verified absent from Key Items`), `Bastion` says `"I've been full up busy with new Challengers and helping Monty with his training lately -> If you're hoping for a proper rematch, it's going to take me a bit to get things [sorted]"` (`unlocks after further League Rebuild / Battle Frontier progression`).
