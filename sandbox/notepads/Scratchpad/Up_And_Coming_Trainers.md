@@ -6,7 +6,7 @@
   1. Scout all Mainland Athanto routes (`Routes 1–26`) to record every Up-and-Coming Trainer's `(Route, x, y, party_size, stated_level)` in one clean pass while checking remaining post-game route leads.
   2. Group the 16 trainers by stated level tier, assemble matching level-appropriate teams from PC Boxes `1–4` (`equipping Wise Glasses, Choice Specs, Choice Band, Focus Sash, Rocky Helmet, Protect. Pads, & reusable TMs`), defeat each tier batch, and report back to `Ironbark League Lodgekeeper`.
 
-## Discovered Up-and-Coming Trainers (`8 / 16` Located, `0 / 16` Defeated)
+## Discovered Up-and-Coming Trainers (`9 / 16` Located, `0 / 16` Defeated)
 1. **`Route 22` (`Pocozuna Ring (18, 11)`):** `3v3`, stated level **`~Lv58`** (`Verified Turn 35271` — `"Let's make it fair. Three versus three. My Pokémon are about lv58."`).
 2. **`Route 23` (`NE Pocket (66, 36)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv55`** (`Verified Turn 35588` — `"Let's make it fair. Three versus three. My Pokémon are about lv55."`).
 3. **`Route 20` (`Southern U-Turn (13, 127)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv50`** (`Verified Turn 35611` — `"Let's make it fair. Three versus three. My Pokémon are about lv50."`).
@@ -15,6 +15,7 @@
 6. **`Route 16` (`Central Boardwalk (41, 19)`, Female Safari-Hat Challenger):** `3v3`, stated level **`~Lv40`** (`Verified Turn 35648` — `"Let's make it fair. Three versus three. My Pokémon are about lv40."`).
 7. **`Route 14` (`Southern Cove (17, 58)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv35`** (`Verified Turn 35657` — `"Let's make it fair. Three versus three. My Pokémon are about lv35."`).
 8. **`Route 13` (`Edelweiss Side (26, 17)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv30`** (`Verified Turn 35668` — `"Let's make it fair. Three versus three. My Pokémon are about lv30."`).
+9. **`Route 12` (`Mandrake Border (23, 4)`, Safari-Hat Backpacker):** `3v3`, stated level **`~Lv25`** (`Verified Turn 35812` — `"Let's make it fair. Three versus three. My Pokémon are about lv25."`).
 
 ## Mainland Route Sweep Tracker (`Post-Turn 15769`)
 - [ ] `Route 1` & `Route 2` & `Webbed Woods`
